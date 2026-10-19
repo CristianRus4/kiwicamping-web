@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, CalendarDays, Clock, MapPin } from "lucide-react
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { DownloadCard } from "@/components/download-card";
+import { ContextCta, ContextEndCta, ctaVariantFor } from "@/components/context-cta";
 import { ArticleCard } from "@/components/article-card";
 import { CoverImage } from "@/components/site-image";
 import { SITE_URL, articles, articleHref, type Article } from "@/lib/site";
@@ -17,6 +18,7 @@ export function GuideArticle({ item }: { item: Article }) {
   const schema = articleSchema(item, `${SITE_URL}${articleHref(item)}`);
   // A date Google can see on the page, matching the one in the Article schema.
   const dates = articleDates(item.slug);
+  const ctaVariant = ctaVariantFor(item);
 
   return <>
     <Header />
@@ -54,13 +56,13 @@ export function GuideArticle({ item }: { item: Article }) {
               <p className="price-table-disclaimer">Currency figures are mechanical conversions of the NZD benchmark, not card or cash quotes. Banks and payment providers apply their own rates and fees.</p>
             </section>}
             {item.comparison && <section className="article-price-section article-comparison-section">
-              <span className="section-count">VS</span>
+              <span className="section-count">{item.comparison.badge ?? "VS"}</span>
               <h2>{item.comparison.caption}</h2>
               <p>{item.comparison.note}</p>
-              <div className="price-table-meta"><strong>Checked {item.comparison.asOf}</strong></div>
+              <div className="price-table-meta"><strong>{item.comparison.asOfLabel ?? "Checked"} {item.comparison.asOf}</strong></div>
               <div className="price-table-wrap">
-                <table className="price-table comparison-table">
-                  <thead><tr><th scope="col">App</th>{item.comparison.columns.map((column) => <th scope="col" key={column}>{column}</th>)}</tr></thead>
+                <table className={`price-table comparison-table${item.comparison.counts ? " counts-table" : ""}`}>
+                  <thead><tr><th scope="col">{item.comparison.rowHeader ?? "App"}</th>{item.comparison.columns.map((column) => <th scope="col" key={column}>{column}</th>)}</tr></thead>
                   <tbody>{item.comparison.rows.map((row) => <tr key={row.label}><th scope="row"><strong>{row.label}</strong></th>{row.cells.map((cell, index) => <td key={item.comparison!.columns[index]}>{cell}</td>)}</tr>)}</tbody>
                 </table>
               </div>
@@ -71,6 +73,7 @@ export function GuideArticle({ item }: { item: Article }) {
               {/* The only HTML here is the anchor linkProse inserted; the prose itself is escaped. */}
               {linkProse(part.body, item.slug).map((paragraph, position) => <p key={part.body[position]} dangerouslySetInnerHTML={{ __html: paragraph }} />)}
               {part.tips && <div className="article-tips"><strong>Keep in mind</strong><ul>{part.tips.map((tip) => <li key={tip}>{tip}</li>)}</ul></div>}
+              {index === 1 && <ContextCta variant={ctaVariant} />}
             </section>)}
             {item.places.length > 0 && <section>
               <span className="section-count">MAP</span>
@@ -87,10 +90,7 @@ export function GuideArticle({ item }: { item: Article }) {
               <h2>Common questions</h2>
               {item.faq.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}
             </section>}
-            <div className="article-end-cta">
-              <div><p className="eyebrow">Take it on the road</p><h2>Save the stops. Plan the whole trip.</h2><p>Build an ordered route from saved places, calculate the distance and keep dates, notes and to-dos attached.</p></div>
-              <DownloadCard compact />
-            </div>
+            <ContextEndCta variant={ctaVariant} />
           </div>
           <aside>
             <div className="article-side-card"><p className="eyebrow">Plan it in KiwiCamping</p><h3>Save the places. Build the route.</h3><p>Order the stops, see the distance and keep notes and to-dos with the trip.</p><DownloadCard compact /></div>

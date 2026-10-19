@@ -292,6 +292,8 @@ em { color: inherit; font: inherit; font-style: normal; }
 .comparison-table td { min-width: 170px; max-width: 230px; white-space: normal; text-align: left; vertical-align: top; line-height: 1.45; }
 .comparison-table th { text-align: left; }
 .comparison-table th:first-child { min-width: 140px; }
+.counts-table td { min-width: 90px; text-align: right; font-variant-numeric: tabular-nums; }
+.counts-table thead th:not(:first-child) { text-align: right; }
 .article-body .editorial-opening { padding: 18px 0 36px; border-top: 0; }
 .editorial-opening h2 { margin-bottom: 24px; font-size: 36px; }
 .editorial-opening blockquote { margin: 38px 0; padding: 12px 0 12px 28px; border-left: 4px solid var(--eucalyptus); color: var(--deep); font-size: clamp(27px, 3.4vw, 42px); font-weight: 720; letter-spacing: -0.015em; line-height: 1.22; }
@@ -317,6 +319,23 @@ em { color: inherit; font: inherit; font-style: normal; }
 .article-end-cta h2 { margin: 7px 0; font-size: 28px; }
 .article-end-cta p { margin-bottom: 0; }
 .article-end-cta .store-button { min-width: 205px; }
+/* In-article App Store calls to action (components/context-cta.tsx). */
+.article-body .context-cta { margin: 30px 0 4px; padding: 22px 24px; border-left: 4px solid var(--eucalyptus); border-radius: 6px; background: #e2e5df; }
+.context-cta h3 { margin: 6px 0 8px; font-size: 22px; line-height: 1.2; }
+.article-body .context-cta p { margin: 0 0 10px; font-size: 15px; }
+.article-body .context-cta-pass, .article-body .context-cta-iphone { color: var(--muted); font-size: 13px !important; }
+.context-cta-actions { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.context-cta-actions .store-button { min-width: 230px; }
+.context-end-cta { align-items: center; }
+.context-end-shot { flex: none; width: 140px; height: 290px; }
+.context-end-shot > img { height: 100%; }
+.context-end-copy { flex: 1; }
+.context-end-copy p { margin-bottom: 8px !important; }
+.context-end-cta .download-card:not(.download-card-compact) { width: 170px; }
+.context-end-cta .qr-image { width: 170px; height: 170px; }
+/* The App Store app runs only on iPhone (and iPad/Apple silicon as an iPhone app). iOS WebKit is the
+   only engine that supports -webkit-touch-callout, so iOS visitors do not see the "iPhone only" line. */
+@supports (-webkit-touch-callout: none) { .context-cta-iphone { display: none; } }
 .related-section { padding: 95px max(32px, calc((100% - 1120px) / 2)); background: #e7e8e4; }
 .related-section h2 { font-size: 44px; letter-spacing: -0.02em; }
 
@@ -472,6 +491,10 @@ em { color: inherit; font: inherit; font-style: normal; }
   .article-body h2 { font-size: 27px; }
   .article-end-cta { align-items: flex-start; flex-direction: column; }
   .article-end-cta .download-card, .article-end-cta .store-button { width: 100%; }
+  .context-end-cta .qr-image { display: none; }
+  .context-end-cta .download-card:not(.download-card-compact) { width: 100%; }
+  .context-end-shot { width: 120px; height: 250px; }
+  .context-cta-actions .store-button { width: 100%; }
   .related-section { padding: 70px 18px; }
   .support-shell { padding: 55px 18px 85px; }
   .contact-panel { grid-template-columns: 1fr; padding: 28px; }
@@ -537,7 +560,7 @@ em { color: inherit; font: inherit; font-style: normal; }
   .article-card { background: #191d17; }
   .article-card p, .article-body p { color: #b7beb3; }
   .article-intro { color: #dce1d8; }
-  .article-tips, .place-chips span, .article-end-cta { background: #252b22; }
+  .article-tips, .place-chips span, .article-end-cta, .article-body .context-cta { background: #252b22; }
   .editorial-opening blockquote { color: #eef1ea; }
   .article-side-card, .contact-panel { background: #0d130b; }
   .related-section { background: #171a16; }

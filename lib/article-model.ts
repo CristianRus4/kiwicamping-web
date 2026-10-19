@@ -2,11 +2,14 @@ export type ArticleCategory = "Road trips" | "Camping guides" | "Rules & safety"
 export type ArticleSection = { heading: string; body: string[]; tips?: string[] };
 export type ArticlePriceTable = { asOf: string; note: string; rows: { label: string; nzdLow: number; nzdHigh?: number; unit?: string }[] };
 /**
- * A dated side-by-side comparison, for the few guides that compare products or options. Text cells,
- * no currency conversion. English-only pages use it today; it is not part of the translation
- * contract in lib/localized.ts, so do not add one to a translated guide without extending that.
+ * A dated table of text cells, for the few guides that compare products or options or list counts
+ * by region. No currency conversion. English-only pages use it today; it is not part of the
+ * translation contract in lib/localized.ts, so do not add one to a translated guide without
+ * extending that. `rowHeader` names the first column (default "App"), `badge` replaces the "VS"
+ * section marker and `asOfLabel` the word "Checked" before the date. `counts` lays the table out
+ * for short numeric cells.
  */
-export type ArticleComparison = { asOf: string; caption: string; note: string; columns: string[]; rows: { label: string; cells: string[] }[] };
+export type ArticleComparison = { asOf: string; caption: string; note: string; columns: string[]; rows: { label: string; cells: string[] }[]; rowHeader?: string; badge?: string; asOfLabel?: string; counts?: boolean };
 export type Article = {
   slug: string; title: string; description: string; category: ArticleCategory; region: string; readTime: number;
   places: string[]; image: string; imageAlt: string; intro: string; sections: ArticleSection[];

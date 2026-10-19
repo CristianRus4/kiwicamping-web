@@ -142,7 +142,7 @@ export const migratedArticles: Article[] = [
       ]),
       s("Where a non-self-contained van can stay", [
         "The certification rule applies only to freedom camping on public land. The Board is clear that it does not apply at a campground, a holiday park or on private property where you have the owner's permission. Holiday parks are the most reliable option, with toilets and showers, and many have a dump station. Paid DOC campsites are camping grounds rather than freedom camping, and most take tents and uncertified vans, but a few, such as Whakaipo near Taupō, are for certified self-contained vehicles only, so check the campsite's DOC page.",
-        "Some councils also designate sites for vehicles that are not self-contained, usually with a toilet nearby, a short stay limit and sometimes a permit or fee. On conservation land, DOC notices prohibit camping at some places and restrict others to certified vehicles, and DOC-administered scenic and recreation reserves need a designated campsite. KiwiCamping shows DOC's conservation-land notices as prohibited, restricted or permitted on the map, but the council bylaw or DOC notice is what decides the night, and not every restricted area is signposted.",
+        "Some councils also designate sites for vehicles that are not self-contained, usually with a toilet nearby, a short stay limit and sometimes a permit or fee. On conservation land, DOC notices prohibit camping at some places and restrict others to certified vehicles, and DOC-administered scenic and recreation reserves need a designated campsite. The council bylaw or DOC notice is what decides the night, not an app or a listing, and not every restricted area is signposted, so read the council's freedom camping page before you rely on a spot.",
       ], ["Campgrounds and holiday parks need no certification", "Most DOC campsites take uncertified vans", "Some councils set aside non-self-contained sites"]),
       s("What the green warrant does not cover", [
         "A green warrant is not permission to camp. It does not override a bylaw that prohibits overnight stays, does not reserve a bay, and does not extend a stay limit. Where a council or DOC prohibits freedom camping, a certified vehicle is as prohibited as any other.",
@@ -218,7 +218,7 @@ export const migratedArticles: Article[] = [
       ], ["Hut Pass: about 11 standard-hut nights to break even", "Campsite Pass: still book bookable sites first", "Neither pass holds a bed or a pitch"]),
       s("Which huts and campsites are first come, first served", [
         "Most of DOC's network still cannot be booked: DOC says the majority of its roughly 950 huts are non-bookable. In KiwiCamping's DOC data, checked on 24 August 2026, that included 350 basic huts and bivvies and 401 standard huts. Basic huts are free. For a non-bookable standard hut you pay with a Backcountry Hut Ticket or a Hut Pass, and paper tickets go in the honesty box at the hut. Huts stay unlocked as emergency shelter in bad weather, but shelter is not a bunk, so carrying a tent on busy tracks is sensible.",
-        "Two changes land this season. Since 1 October 2026 every DOC serviced hut is on the booking system, and Serviced Hut Tickets are being retired; tickets already bought can be applied to a booking until they expire. From 1 November 2026 Backcountry Hut Tickets for non-bookable huts can be bought on DOC's online booking system, still $15 an adult a night for a standard hut; they are payment, not a booking, and paper tickets stay valid until 1 November 2027. On the campsite side, 110 of the 287 DOC campsites in KiwiCamping are self-registration: mostly basic and backcountry sites, plus some standard ones where you fill in an envelope and pay on arrival.",
+        "Two changes land this season. Since 1 October 2026 every DOC serviced hut is on the booking system, and Serviced Hut Tickets are being retired; tickets already bought can be applied to a booking until they expire. From 1 November 2026 Backcountry Hut Tickets for non-bookable huts can be bought on DOC's online booking system, still $15 an adult a night for a standard hut; they are payment, not a booking, and paper tickets stay valid until 1 November 2027. On the campsite side, 110 of the 287 DOC campsites in KiwiCamping's data cannot be booked: 61 basic, 25 backcountry and 24 standard sites, where you pay at the self-registration stand on arrival if a fee applies.",
       ], ["Basic huts are free; standard huts take tickets or the pass", "Hut tickets move online from 1 November 2026", "Every serviced hut is bookable since 1 October 2026"]),
       s("Changing or cancelling a booking", [
         "Cancel on the day you book or the following day, provided arrival is more than two days away, and DOC charges nothing. From 48 hours after booking to 15 days before arrival the fee is 10 per cent. Inside 14 days it climbs by type: huts 20 per cent, then 30 per cent from three days out; campgrounds 20 then 75 per cent; Great Walks 50 then 75 per cent; lodges, cabins and sole-occupancy huts 100 per cent. Cancelling the day before, on the day or after it forfeits the whole amount, and so does a no-show.",
@@ -226,7 +226,7 @@ export const migratedArticles: Article[] = [
       ]),
       s("When the hut or campsite you want is fully booked", [
         "Check the same place again on other dates, especially shoulder-season weeks either side of the school holidays, and look at campsites: DOC says many still had good availability when huts were full, although the Milford and Paparoa tracks have none. Swap a booked-out Great Walk for one with more room, or walk a non-bookable hut track nearby. DOC's own advice is to keep checking over the following months, because people cancel and even the Milford Track has cancellations across the year.",
-        "For a vehicle-based night, a holiday park or a self-registration DOC campsite is the realistic fallback. KiwiCamping shows every DOC hut and campsite in its data with its category, fee and whether it takes bookings, alongside holiday parks you can book through BookIt in the app, so you can find the nearest alternative without signal. DOC places in the app need the Pass; BookIt stays are free to browse and book.",
+        "For a vehicle-based night, a holiday park or a self-registration DOC campsite is the realistic fallback. KiwiCamping shows every DOC hut and campsite in its data with its category, fee and whether it takes bookings, alongside holiday parks you can book through BookIt in the app, and the place details stay readable without signal. DOC places in the app need the Pass; BookIt stays are free to browse and book.",
       ], ["Try shoulder dates and nearby campsites", "Heaphy, Waikaremoana and Whanganui often have space", "Hold a holiday park or first-come site as plan B"]),
       s("Before you go", [
         "Read the place's own DOC page as well as the booking: it lists the facilities, whether water is treated, fire and dog rules, road access and current alerts. Track and road closures after storms are common, and the alert on the DOC page outranks anything you booked months ago. Check-out is 10 am, check-in runs from 2 pm to 8.30 pm, and quiet hours are 10 pm to 7 am unless the site sets different ones.",
@@ -300,43 +300,84 @@ export const migratedArticles: Article[] = [
   a({
     slug: "camping-wastewater-rubbish-new-zealand",
     legacyPath: "/dump-stations-nz.html",
-    title: "Dump stations, wastewater and rubbish: doing it properly",
-    description: "How to find and use New Zealand dump stations, handle grey and black water, and avoid the fines that come with getting it wrong.",
+    title: "Dump Stations NZ: Locations by Region, Fees and Rules",
+    description: "Where New Zealand's dump stations are, region by region, which ones are free, how to empty a cassette and grey water properly, and the fine for dumping waste.",
     category: "Rules & safety",
     region: "New Zealand camps",
     readTime: 12,
-    places: ["Dump stations", "Grey water", "Black water", "Potable water", "Transfer stations"],
+    places: ["Dump stations", "Canterbury", "Otago", "Bay of Plenty", "Northland", "Auckland", "Grey water", "Black water"],
     imageAlt: "Campervan using a marked dump station",
     intro:
-      "Waste is where responsible camping becomes concrete, and where the penalties get serious. Discharging toilet or grey water in the wrong place carries substantially higher fines than an ordinary freedom camping infringement, and it is the behaviour most likely to get a popular site closed permanently.",
+      "A dump station is where a campervan empties its toilet cassette and grey water tank into the sewer. KiwiCamping's data lists 262 of them, 148 in the North Island and 114 in the South, and 240 cost nothing to use. Canterbury has the most with 38, then Otago with 28, Bay of Plenty with 23 and Northland with 19, while Fiordland and the Wairarapa have five each, so the long remote legs are where a full tank needs planning. Discharging waste anywhere else is the behaviour most likely to close a freedom camping site, and while freedom camping it carries an $800 infringement fee.",
+    comparison: {
+      asOf: "24 August 2026",
+      asOfLabel: "App data as of",
+      caption: "Dump stations by region",
+      note: "Counts from KiwiCamping's bundled data, not an official national total. Dump stations carry no region in the data, so each one is counted in the DOC region of its nearest DOC campsite or hut. DOC campsites are listed alongside for planning the night around the empty.",
+      rowHeader: "Region",
+      badge: "MAP",
+      counts: true,
+      columns: ["Dump stations", "DOC campsites"],
+      rows: [
+        { label: "Bay of Plenty", cells: ["23", "8"] },
+        { label: "Northland", cells: ["19", "14"] },
+        { label: "Auckland", cells: ["17", "9"] },
+        { label: "Hawke's Bay", cells: ["15", "7"] },
+        { label: "Wellington/Kāpiti", cells: ["15", "3"] },
+        { label: "Central North Island", cells: ["14", "14"] },
+        { label: "Waikato", cells: ["10", "7"] },
+        { label: "Coromandel", cells: ["9", "20"] },
+        { label: "Taranaki", cells: ["8", "0"] },
+        { label: "East Coast", cells: ["7", "14"] },
+        { label: "Manawatū/Whanganui", cells: ["6", "20"] },
+        { label: "Wairarapa", cells: ["5", "6"] },
+        { label: "North Island total", cells: ["148", "122"] },
+        { label: "Canterbury", cells: ["38", "22"] },
+        { label: "Otago", cells: ["28", "30"] },
+        { label: "West Coast", cells: ["14", "14"] },
+        { label: "Marlborough", cells: ["11", "44"] },
+        { label: "Nelson/Tasman", cells: ["10", "37"] },
+        { label: "Southland", cells: ["8", "5"] },
+        { label: "Fiordland", cells: ["5", "13"] },
+        { label: "South Island total", cells: ["114", "165"] },
+      ],
+    },
     sections: [
+      s("Where the dump stations are", [
+        "The network follows the population and the main touring routes rather than the scenery. In the South Island, Canterbury and Otago together hold 66 of the 114 dump stations in KiwiCamping's data, spread along State Highway 1 and the routes into the Mackenzie and Queenstown Lakes. The West Coast has 14 over more than 500 km of coast, Southland 8 and Fiordland 5, so fill and empty in Te Anau before the Milford road and in Greymouth or Hokitika before heading south to the glaciers.",
+        "In the North Island, Bay of Plenty, Northland and Auckland lead with 23, 19 and 17. The thin stretches are the East Coast with 7, Manawatū/Whanganui with 6 and the Wairarapa with 5, which matters on the loop around East Cape and the back roads to Castlepoint. Of all 262, 240 are free, 8 ask for a donation, 6 charge a fee and 8 list no fee information, so the cost of emptying is rarely the problem; reaching one at the right moment is.",
+      ], ["Canterbury and Otago have the most", "East Coast, Wairarapa and Fiordland are thin", "Most dump stations are free"]),
       s("Know your three waste streams", [
-        "Black water is toilet waste and goes only into a dump station inlet designed for it. Grey water is everything from the sink and shower, it contains food particles, soap, fats and bacteria, and despite looking harmless it is not something to tip on the ground. Solid rubbish is the third stream and generally has to leave with you.",
+        "Black water is toilet waste and goes only into a dump station inlet designed for it. Grey water is everything from the sink and shower: it contains food particles, soap, fats and bacteria, and despite looking harmless it is not something to tip on the ground. Solid rubbish is the third stream and generally has to leave with you.",
         "Treat all three as containment problems rather than disposal problems. The question on the road is not where you can get rid of something, but whether you have capacity to hold it until you reach the right facility.",
       ], ["Grey water is not clean water", "Plan capacity, not disposal", "Rubbish usually leaves with you"]),
-      s("Finding a dump station", [
-        "Dump stations are widely distributed across New Zealand, at holiday parks, council facilities, some service stations and many i-SITEs, and most are free or charge a small fee. They are mapped, and the sensible habit is to identify the next one on your route before you need it rather than searching when a tank is already full.",
-        "Facilities at holiday parks are often available to non-guests for a small charge, which is worth knowing on a long remote leg. Some are locked overnight, so arriving at 11pm with a full cassette is a planning failure rather than bad luck.",
+      s("Finding a dump station before you need one", [
+        "Dump stations sit at council facilities, holiday parks, some service stations and some i-SITE car parks. Many holiday parks let non-guests use theirs for a small charge, which helps on a long remote leg. Some are locked overnight or close for maintenance, so arriving at 11pm with a full cassette is a planning failure rather than bad luck.",
+        "Pick the next one on your route when you leave the last, not when the tank warning comes on. KiwiCamping shows the dump stations in its data on the same map as campsites and huts, with their fee notes, and the details stay readable without signal; council websites list the public ones in their district and are the authority when a station has moved or closed.",
       ]),
       s("Using one correctly", [
-        "Park so other vehicles can still pass, dump stations are frequently on a single access lane and a badly parked van blocks everyone. Use only the inlet marked for the waste you are emptying, empty black water first, then rinse, then grey water. Rinse without spraying the surrounding ground, and leave the area cleaner than you found it.",
+        "Park so other vehicles can still pass, because dump stations are frequently on a single access lane and a badly parked van blocks everyone. Use only the inlet marked for the waste you are emptying: empty black water first, then rinse, then grey water. Rinse without spraying the surrounding ground, and leave the area cleaner than you found it.",
         "Keep the drinking-water hose entirely separate from anything used at the dump point, and never fill fresh water from a tap at the dump station unless it is explicitly marked potable. Wash your hands afterwards, before touching anything in the vehicle.",
       ], ["Black water first, then rinse, then grey", "Keep hoses strictly separate", "Never fill drinking water at the dump point"]),
-      s("What not to do, and why it costs", [
+      s("What not to do, and what it costs", [
         "Stormwater drains discharge directly to waterways with no treatment, so emptying a tank into one is a discharge to the environment rather than to a sewer. Public toilets are not designed for cassette volumes and block. Emptying into a hedge, a bush or a stream is the offence that draws the largest penalties and the most attention.",
-        "Use only treatment chemicals compatible with the receiving system. Many rural dump stations feed septic tanks, and harsh formaldehyde-based products damage the biological process that makes them work. Where you are unsure, choose a product marked as septic-safe.",
+        "Under the Freedom Camping Act, depositing waste in or near a freedom camping area carries an $800 infringement fee, twice the $400 fee for most other freedom camping breaches, and a rental company can pass it on to the hirer. Use only treatment chemicals compatible with the receiving system: many rural dump stations feed septic tanks, and harsh formaldehyde-based products damage the biological process that makes them work, so choose a product marked as septic-safe.",
       ]),
       s("Rubbish and food waste", [
-        "DOC accommodation terms generally require all rubbish to leave with you, and many council sites operate pack-in, pack-out even where a toilet is provided. Assume there is no bin unless you can see one, and carry a sealed container so food waste does not attract birds, rodents or possums overnight.",
-        "Food scraps are not a free pass because they are organic. Left in the bush they spread seeds, alter animal behaviour and take far longer to break down than people assume. Do not burn plastic, foil or treated timber in a campfire, it produces toxic smoke and leaves residue that the next camper inherits.",
+        "DOC accommodation terms require all rubbish to leave with you, and many council sites operate pack-in, pack-out even where a toilet is provided. Assume there is no bin unless you can see one, and carry a sealed container so food waste does not attract birds, rodents or possums overnight.",
+        "Food scraps are not a free pass because they are organic. Left in the bush they spread seeds, alter animal behaviour and take far longer to break down than people assume. Do not burn plastic, foil or treated timber in a campfire: it produces toxic smoke and leaves residue that the next camper inherits.",
       ], ["Assume no bins", "Seal food waste overnight", "Never burn plastic or treated wood"]),
       s("Building it into the routine", [
         "The travellers who never have a waste problem are the ones who empty on a schedule rather than on demand, typically whenever they pass a facility with tanks more than half full, regardless of whether it feels necessary. That single habit removes almost every awkward situation.",
-        "Know your capacity in days: how long the fresh water lasts, how long before grey water needs attention, how many days the toilet supports at your party size. Those three numbers determine how far off-grid you can genuinely go, and they are more useful than any tank specification in litres.",
+        "Know your capacity in days: how long the fresh water lasts, how long before grey water needs attention, how many days the toilet supports at your party size. A certified self-contained vehicle is built to hold three days for its certified occupancy, and those three numbers determine how far off-grid you can genuinely go.",
       ]),
     ],
     sources: [
+      { label: "Freedom Camping (Penalties for Infringement Offences) Regulations 2023", url: "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/136/en/latest/" },
+      { label: "Freedom Camping Act 2011: offences and hire agreements", url: "https://www.legislation.govt.nz/act/public/2011/61/en/latest/" },
       { label: "DOC camping responsibly", url: "https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/camping-responsibly/" },
+      { label: "DOC huts, campsites, cabins and lodges terms and conditions", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-stay/bookings-terms-and-conditions/huts-campsites-cabins-and-lodges-terms-and-conditions/" },
+      { label: "Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Regulations 2023", url: "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/217/en/latest/" },
       { label: "MBIE freedom camping guidance", url: "https://www.mbie.govt.nz/immigration-and-tourism/tourism/tourism-projects/freedom-camping" },
     ],
   }),

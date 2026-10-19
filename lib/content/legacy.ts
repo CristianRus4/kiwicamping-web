@@ -26,11 +26,11 @@ export const legacyOnlyArticles: Article[] = [
       note: "Prices are from the New Zealand App Store in NZD. Data sources and offline features are as each developer describes them on its App Store listing or website; check the listing for changes before you rely on one.",
       columns: ["Price", "Platforms", "Where the data comes from", "Without signal", "Best at"],
       rows: [
-        { label: "KiwiCamping", cells: ["Free download; DOC places, dump stations and guides need the in-app Premium pass. BookIt stays and tours are free.", "iPhone", "DOC data for campsites, huts, tracks and freedom camping notices, plus BookIt holiday parks and tours", "Place details are stored on the phone; map tiles, routing and weather need signal", "DOC campsites and huts with fees and booking status, and an ordered trip planner"] },
+        { label: "KiwiCamping", cells: ["Free download; DOC places, dump stations and guides need the in-app Premium pass. BookIt stays and tours are free.", "iPhone", "DOC data for campsites, huts and tracks, plus BookIt holiday parks and tours", "Place details are stored on the phone; map tiles, routing and weather need signal", "DOC campsites and huts with fees and booking status, and an ordered trip planner"] },
         { label: "Rankers Camping NZ", cells: ["Free, no in-app purchases; funded by campground bookings and activity deals", "iPhone and Android", "Rankers' own list of 1,500+ places to stay, with 108,000+ traveller reviews checked by staff", "Campsite information works offline", "Reviews and local notes on legal places to stay"] },
-        { label: "CamperMate", cells: ["Free, no in-app purchases; bookings and deals", "iPhone, iPad and Android", "Campsites, holiday parks, freedom camping spots and services in NZ and Australia, with community reviews and photos", "Download maps and information for offline use", "Services such as toilets, Wi-Fi and dump stations, in 27 languages"] },
+        { label: "CamperMate", cells: ["Free, no in-app purchases; funded by bookings, deals and advertising", "iPhone, iPad and Android", "Campsites, holiday parks, freedom camping spots and services in NZ and Australia, with community reviews and photos", "Download maps and information for offline use", "Services such as toilets, Wi-Fi and dump stations, in 27 languages"] },
         { label: "WikiCamps New Zealand", cells: ["NZ$7.99 one-off purchase", "iPhone and Android", "Community-contributed listings, 12,000+ sites", "Offline mode downloads the data you need", "Detailed filters and a trip planner with a fuel estimate"] },
-        { label: "Campable", cells: ["Free app; you pay the host per night, with no guest booking fees", "iPhone and Android", "Hosts' own listings of private land such as vineyards, farms and orchards", "Not stated on its listing", "Booking private sites, with a self-contained or non-self-contained filter"] },
+        { label: "Campable", cells: ["Free app; you pay the nightly price in the app, with no guest booking fees", "iPhone and Android", "Hosts' own listings of private land such as vineyards, farms and orchards", "Its website says booking arrival details work offline", "Booking private sites, with a self-contained or non-self-contained filter"] },
       ],
     },
     sections: [
@@ -39,16 +39,16 @@ export const legacyOnlyArticles: Article[] = [
         "The third is trip planning that survives a changed plan: ordered stops, saved alternatives and notes attached to the right place. The fourth is how the app makes its money, because a tool funded by bookings has a reason to show you bookable places first. Weigh these against your own trip rather than against a feature count.",
       ], ["Open a place in flight mode before you leave", "Ask who authorises each site", "Know how the app is funded"]),
       s("KiwiCamping", [
-        "KiwiCamping is built on DOC's own data: campsites with their category, fee and whether they take bookings, huts with bunks and fees, tracks, and DOC's freedom camping notices showing where camping on conservation land is prohibited or restricted. Dump stations sit on the same map, and holiday parks and tours come from BookIt and can be booked in the app. Saved places become an ordered trip with distance, dates, notes and to-dos on each stop.",
-        "The limits are worth stating plainly. It is iPhone only. Place details are stored on the phone, but map tiles, routing, weather and photos need a connection. DOC's notices cover conservation land, not council bylaws, so check the council for town and roadside sites. Only BookIt stays and tours are free; DOC campsites, huts, dump stations, the notices and the guides need the Premium pass, sold as a one-off purchase or week by week in the App Store.",
+        "KiwiCamping is built on DOC's own data: campsites with their category, fee, dog rules and whether they take bookings, huts with bunks and fees, and tracks. Dump stations sit on the same map, and holiday parks and tours come from BookIt and can be booked in the app. Saved places become an ordered trip with distance, dates, notes and to-dos on each stop.",
+        "The limits are worth stating plainly. It is iPhone only. Place details are stored on the phone, but map tiles, routing, weather and photos you have not opened before need a connection. It does not replace council bylaws, so check the council for town and roadside freedom camping. Only BookIt stays and tours are free; DOC campsites, huts, dump stations and the guides need the Premium pass, sold in the app as a one-week or one-year pass with no subscription.",
       ]),
       s("Rankers Camping NZ", [
         "Rankers is a New Zealand-owned app that has collected camping information since 2007. It lists more than 1,500 places to stay where, in its words, the local community has said you are welcome, and more than 108,000 traveller reviews that its own staff read and check. If you want to know which end of a campground is quietest before a two-hour detour, it is the strongest source.",
         "It is free with no in-app purchases, and its listing says the campsite information works offline from the first launch. Rankers pays its way through about 500 bookable campgrounds and activity deals, which it is open about. Treat a review as colour rather than as the current rule: a bylaw or DOC notice can change after the review was written.",
       ]),
       s("CamperMate", [
-        "CamperMate covers New Zealand and Australia, and it is the official travel partner of the Apollo, Maui, Britz and Mighty rental brands, so many hire campervans come with it suggested. Beyond campsites and holiday parks it maps dump stations, public toilets, Wi-Fi and supermarkets, and it runs in 27 languages, which helps visitors who would rather not plan in English.",
-        "It is free and funded by bookings and deals, and you can download maps and information for offline use. The breadth that makes it useful can make the map busy when you are hunting for one specific thing, and much of the detail comes from community reviews, photos and updates, so confirm anything legally significant with the council or DOC.",
+        "CamperMate covers New Zealand and Australia, and it is the official travel partner of the Apollo, Maui, Britz and Mighty rental brands. Beyond campsites and holiday parks it maps dump stations, public toilets, Wi-Fi and supermarkets, and it runs in 27 languages, which helps visitors who would rather not plan in English.",
+        "It is free, funded by bookings, deals and advertising, and you can download maps and information for offline use. The breadth that makes it useful can make the map busy when you are hunting for one specific thing, and much of the detail comes from community reviews, photos and updates, so confirm anything legally significant with the council or DOC.",
       ]),
       s("WikiCamps New Zealand", [
         "WikiCamps New Zealand costs NZ$7.99 once on the App Store, with no subscription. It lists more than 12,000 sites contributed and kept up to date by its users, with detailed filters, collections and a trip planner that estimates fuel spend. An offline mode downloads what you need before you lose signal.",
@@ -67,7 +67,7 @@ export const legacyOnlyArticles: Article[] = [
         "Whatever you use, update it over Wi-Fi before you leave a main centre, and screenshot anything legally significant: a bylaw summary, a booking confirmation, an access note. A screenshot works in every app, on every phone, with no reception and a nearly flat battery.",
       ], ["Downloaded maps are not the same as stored details", "Update before leaving a main centre", "Screenshot anything legally important"]),
       s("How the apps make their money", [
-        "The five are funded in four ways, and each shapes what you see. Rankers and CamperMate are free and earn from bookings and deals, which gives them a reason to put bookable commercial sites in front of you. WikiCamps charges once and is then indifferent. Campable earns from the private stays it books.",
+        "The five are funded in four ways, and each shapes what you see. Rankers and CamperMate are free and earn from bookings and deals, CamperMate from advertising too, which gives them a reason to put bookable commercial sites in front of you. WikiCamps charges once and is then indifferent. Campable is funded through the private stays it books rather than through guest booking fees.",
         "KiwiCamping charges for a pass rather than earning from DOC places, and BookIt stays are the free part of the app. The App Store shows the current pass prices in your own currency, and those change more often than this page, so check the listing rather than relying on a figure copied here.",
       ]),
       s("Which combination suits your trip", [
@@ -88,6 +88,7 @@ export const legacyOnlyArticles: Article[] = [
       { label: "Campable: private land stays", url: "https://campable.com/" },
       { label: "NZMCA App on the New Zealand App Store", url: "https://apps.apple.com/nz/app/id1555394769" },
       { label: "DOC camping and accommodation", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-stay/" },
+      { label: "Plumbers, Gasfitters and Drainlayers Board: self-contained vehicles", url: "https://www.pgdb.co.nz/self_contained_vehicles/private_vehicle_owners/" },
       { label: "DOC alerts and closures", url: "https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/alerts/" },
     ],
   }),
