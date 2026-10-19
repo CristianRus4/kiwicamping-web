@@ -65,10 +65,11 @@ the app-side contract is resolved and tested.
 
 ## Localization architecture
 
-Localized routes use `/de`, `/es`, `/fr`, `/it`, `/nl`, and `/pt`. UI, support,
-legal, tools, and non-road-trip guide categories are translatable; road-trip
-guides remain English-only by policy. A structurally incomplete guide falls
-back as a whole to English, stays `noindex`, and is excluded from the sitemap.
+Localized routes use each registry locale's segment (`lib/locales.json`); only
+`live` locales are exported. Everything is translatable, road trips and the
+legacy `.html` guides included. A structurally incomplete guide or page falls
+back as a whole to English, stays `noindex`, and is excluded from the sitemap
+and hreflang. See `docs/LOCALIZATION.md`.
 
 The English source catalog is generated with:
 

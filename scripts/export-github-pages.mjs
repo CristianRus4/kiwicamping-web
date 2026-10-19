@@ -3,30 +3,33 @@ import { access, cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/pro
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { startProdServer } from "vinext/server/prod-server";
-// Run under tsx (`npm run export`), so the site's own TypeScript constants are the single source.
+// Run under tsx (`npm run export`), so the site's own TypeScript is the single source: constants,
+// the locale registry and the route manifest.
 import { APP_STORE_URL } from "../lib/site.ts";
 import { appStoreUrl } from "../lib/app-store.ts";
+import { htmlLangOf, isLive } from "../lib/locales.ts";
+import { exportRoutes } from "../lib/routes.ts";
+import { sitemapFiles } from "../lib/sitemap.ts";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const output = resolve(root, "pages-dist");
 // campingapp.nz is served from a custom domain, so the site lives at the root. Only override this
 // when deploying to a project-page subpath.
-const defaultLang = "en-NZ";
+const defaultLang = htmlLangOf("en");
 const siteName = "KiwiCamping";
 const basePath = (process.env.PAGES_BASE_PATH ?? "").replace(/\/$/, "");
-const sources = await Promise.all((await readdir(resolve(root,"lib/content"))).filter((name)=>name.endsWith(".ts")).map((name) => readFile(resolve(root,"lib/content",name), "utf8")));
-// Articles that already rank keep their published .html URL; everything else lives under /guides/.
-const entries = sources.flatMap((source) => [...source.matchAll(/slug:\s*"([^"]+)"(?:,\s*legacyPath:\s*"([^"]+)")?/g)].map((match) => ({ slug: match[1], legacyPath: match[2] })));
-const legacyRoutes = entries.filter((entry) => entry.legacyPath).map((entry) => entry.legacyPath);
-const guideSlugs = entries.filter((entry) => !entry.legacyPath).map((entry) => entry.slug);
-const rootRoutes = ["/", "/guides", ...guideSlugs.map((slug) => `/guides/${slug}`), ...legacyRoutes, "/tools", "/support", "/credits", "/privacy", "/terms"];
-// Every locale exports every guide; ones it has not translated are served in English.
-const localeRoutes=["de","es","fr","it","nl","pt"].flatMap((locale)=>["", "/guides", ...guideSlugs.map((slug)=>`/guides/${slug}`), "/tools", "/support", "/privacy", "/terms"].map((route)=>`/${locale}${route}`));
-const htmlRoutes = [...rootRoutes,...localeRoutes];
+
+// Every page comes from the route manifest (lib/routes.ts), the same list the static params and
+// the sitemaps use, so a new page type cannot be silently skipped. Draft locales are never
+// exported, even when the build was made with LOCALES_PREVIEW=1.
+const routes = exportRoutes().filter((route) => route.locale === "en" || isLive(route.locale));
+const htmlRoutes = routes.map((route) => route.path);
+const routeByPath = new Map(routes.map((route) => [route.path, route]));
+const legacyRoutes = routes.filter((route) => route.path.endsWith(".html")).map((route) => route.path);
 
 // A route ending in .html is a real file path, not a directory with an index inside it.
 const outputPath = (route) => route === "/" ? resolve(output, "index.html") : route.endsWith(".html") ? resolve(output, route.slice(1)) : resolve(output, route.slice(1), "index.html");
-const textRoutes = ["/robots.txt", "/sitemap.xml", "/llms.txt"];
+const textRoutes = ["/robots.txt", "/sitemap.xml", "/llms.txt", ...sitemapFiles().map(({ name }) => `/sitemaps/${name}.xml`)];
 
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
@@ -35,9 +38,8 @@ await cp(resolve(root, "dist/client"), output, { recursive: true });
 const {server,port}=await startProdServer({port:0,host:"127.0.0.1",outDir:resolve(root,"dist"),noCompression:true,purpose:"prerender"});
 
 // The root layout renders a single <html> element for every route, so localised pages inherited
-// `lang="en-NZ"`. Each exported file knows its own locale, so the tag is corrected here.
-const localeLang = { de: "de-DE", es: "es-ES", fr: "fr-FR", it: "it-IT", nl: "nl-NL", pt: "pt-PT" };
-const routeLang = (route) => localeLang[route.split("/")[1]] ?? "en-NZ";
+// the English lang. Each manifest route knows its locale, so the tag is set from the registry.
+const routeLang = (route) => htmlLangOf(routeByPath.get(route).locale);
 
 function prepareHtml(html, route) {
   return html
@@ -54,7 +56,8 @@ function prepareHtml(html, route) {
 }
 
 for (const route of htmlRoutes) {
-  const response = await fetch(`http://127.0.0.1:${port}${route}`, { headers: { accept: "text/html" } });
+  // The server answers the slash-less form directly; the file is written at the served path.
+  const response = await fetch(`http://127.0.0.1:${port}${route === "/" ? route : route.replace(/\/$/, "")}`, { headers: { accept: "text/html" } });
   assert.equal(response.status, 200, `Could not export ${route}`);
   const target = outputPath(route);
   await mkdir(dirname(target), { recursive: true });
@@ -64,6 +67,7 @@ for (const route of htmlRoutes) {
 for (const route of textRoutes) {
   const response = await fetch(`http://127.0.0.1:${port}${route}`);
   assert.equal(response.status, 200, `Could not export ${route}`);
+  await mkdir(dirname(resolve(output, route.slice(1))), { recursive: true });
   await writeFile(resolve(output, route.slice(1)), await response.text());
 }
 

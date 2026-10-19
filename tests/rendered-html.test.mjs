@@ -6,7 +6,8 @@ import { startProdServer } from "vinext/server/prod-server";
 import { APPLE_PROVIDER_TOKEN, APP_STORE_URL, GA_MEASUREMENT_ID } from "../lib/site.ts";
 import { appStoreUrl, ctaPlacements } from "../lib/app-store.ts";
 import { fixtureDir, fixtureName, legacyBody, legacyPaths } from "./legacy-body.mjs";
-import { isStaticPageTranslated, publishedLocales } from "../lib/localized.ts";
+import { isArticleTranslated, isStaticPageTranslated, isTranslated, publishedLocales } from "../lib/localized.ts";
+import { liveLocales, localeEntry, locales } from "../lib/locales.ts";
 
 const {server,port}=await startProdServer({port:0,host:"127.0.0.1",outDir:"dist",noCompression:true,purpose:"prerender"});
 after(()=>new Promise((resolve,reject)=>server.close(error=>error?reject(error):resolve())));
@@ -32,62 +33,85 @@ test("renders dated New Zealand cost tables in ten currencies",async()=>{const r
 
 test("renders tools with official benchmark defaults",async()=>{const response=await fetchPage("/tools");assert.equal(response.status,200);const html=await response.text();assert.match(html,/Currency converter/);assert.match(html,/Fuel calculator/);assert.match(html,/data-static-tools/);assert.match(html,/120\.0 L · NZ\$355\.20/)});
 
-test("publishes every guide in every locale",async()=>{
-  // Every guide is available in all six languages. Ones a locale has not translated are served whole
-  // in English, road trips included, so no localised URL is ever missing.
-  for(const locale of ["de","es","fr","it","nl","pt"]){
+/** Every URL the sitemap index lists, across its per-edition files. */
+async function sitemapUrls(){
+  const index=await (await fetchPage("/sitemap.xml")).text();
+  assert.match(index,/<sitemapindex/,"/sitemap.xml must be a sitemap index");
+  const urls=[];
+  for(const [,loc] of index.matchAll(/<loc>([^<]+)<\/loc>/g)){
+    const file=await fetchPage(new URL(loc).pathname);
+    assert.equal(file.status,200,`${loc} must be served`);
+    for(const [,url] of (await file.text()).matchAll(/<loc>([^<]+)<\/loc>/g))urls.push(url);
+  }
+  return urls;
+}
+const live=liveLocales.map((code)=>({code,segment:localeEntry(code).segment}));
+
+test("publishes every guide in every live locale, road trips and legacy guides included",async()=>{
+  // Ones a locale has not translated are served whole in English (noindex), so no localised URL is
+  // ever missing. A legacy guide's translation lives at /<segment>/guides/<slug>/.
+  assert.ok(live.length>=6,"the six existing editions stay live");
+  for(const {segment} of live){
     for(const route of ["", "/guides", "/tools", "/support", "/privacy", "/terms",
-                        "/guides/doc-hut-rules-etiquette", "/guides/coromandel-rotorua-road-trip"]){
-      assert.equal((await fetchPage(`/${locale}${route}`)).status,200,`${locale}${route}`);
+                        "/guides/doc-hut-rules-etiquette", "/guides/coromandel-rotorua-road-trip", "/guides/doc-campsites-new-zealand-guide"]){
+      assert.equal((await fetchPage(`/${segment}${route}`)).status,200,`${segment}${route}`);
     }
   }
 });
 
-test("road trips are never translated",async()=>{
-  for(const locale of ["de","es","fr","it","nl","pt"]){
-    const file=JSON.parse(await readFile(new URL(`../lib/translations/${locale}.json`,import.meta.url),"utf8"));
-    assert.ok(!file.articles?.["coromandel-rotorua-road-trip"],`${locale} must not translate a road trip`);
-  }
+test("every guide is offered for translation, with its links as markup",async()=>{
+  const source=JSON.parse(await readFile(new URL("../lib/translations/en.json",import.meta.url),"utf8"));
+  const list=await entries();
+  for(const {slug} of list)assert.ok(source.articles[slug],`en.json is missing ${slug}`);
+  assert.ok(source.articles["coromandel-rotorua-road-trip"]&&source.articles["doc-campsites-new-zealand-guide"],"road trips and legacy guides are translatable");
+  assert.ok(source.consent?.accept,"the consent strings are offered for translation");
+  // Link markup only ever names a guide that exists.
+  const slugs=new Set(list.map((entry)=>entry.slug));
+  for(const [,slug] of JSON.stringify(source.articles).matchAll(/<a data-guide=\\"([^"\\]+)\\">/g))assert.ok(slugs.has(slug),`en.json links a missing guide ${slug}`);
 });
 
 test("never serves a half-translated guide",async()=>{
-  // All or nothing per guide. Where a locale has no translation, the article's own prose must appear
-  // verbatim in English, so a reader never gets one paragraph in their language and the next in
-  // English. This is the exact defect that shipped once, when the English guides were rewritten from
-  // three sections to seven underneath their translations.
-  const slug="doc-hut-rules-etiquette";
-  const source=JSON.parse(await readFile(new URL("../lib/translations/en.json",import.meta.url),"utf8")).articles[slug];
-  const prose=[source.intro,...source.sections.flatMap((section)=>[section.heading,...section.body])];
-  const decode=(html)=>html.replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#x27;/g,"'").replace(/<!-- -->/g,"");
-  for(const locale of ["de","es","fr","it","nl","pt"]){
-    const file=JSON.parse(await readFile(new URL(`../lib/translations/${locale}.json`,import.meta.url),"utf8"));
-    if(file.articles?.[slug])continue;
-    const page=decode(await (await fetchPage(`/${locale}/guides/${slug}`)).text());
-    for(const text of prose) assert.ok(page.includes(text),`${locale}/${slug} is missing English prose it should be falling back to`);
+  // All or nothing per guide. Where a locale has no complete translation, the article's own prose
+  // must appear verbatim in English, so a reader never gets one paragraph in their language and the
+  // next in English. This is the exact defect that shipped once, when the English guides were
+  // rewritten from three sections to seven underneath their translations.
+  const source=JSON.parse(await readFile(new URL("../lib/translations/en.json",import.meta.url),"utf8")).articles;
+  const text=(html)=>html.replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#x27;/g,"'");
+  let checked=0;
+  for(const {code,segment} of live){
+    const slug=Object.keys(source).find((candidate)=>!isArticleTranslated(code,candidate));
+    if(!slug)continue;
+    const prose=[source[slug].intro,...source[slug].sections.flatMap((section)=>[section.heading,...section.body])].map(text);
+    const html=await (await fetchPage(`/${segment}/guides/${slug}`)).text();
+    const page=text(html);
+    for(const paragraph of prose)assert.ok(page.includes(paragraph),`${segment}/${slug} is missing English prose it should be falling back to`);
+    assert.match(html,/<article class="article-page" lang="en-NZ">/,`${segment}/${slug} must mark its English fallback as English`);
+    assert.match(html,/name="robots" content="noindex, follow"/,`${segment}/${slug} fallback must be noindex`);
+    checked+=1;
   }
+  assert.ok(checked>0,"no locale has an untranslated guide to check");
 });
 
 test("a published locale translates the whole interface",async()=>{
   // A locale goes live only when every UI string is done, so a live locale must not leak English
-  // chrome, and one that is not live must stay noindex and out of the sitemap.
-  const sitemap=await (await fetchPage("/sitemap.xml")).text();
-  const total=Object.keys(JSON.parse(await readFile(new URL("../lib/translations/en.json",import.meta.url),"utf8")).ui).length;
-  for(const locale of ["de","es","fr","it","nl","pt"]){
-    const file=JSON.parse(await readFile(new URL(`../lib/translations/${locale}.json`,import.meta.url),"utf8"));
-    const published=Object.keys(file.ui??{}).length===total;
-    assert.equal(sitemap.includes(`/${locale}/guides`),published,`${locale} sitemap presence must match its translation state`);
-    const html=await (await fetchPage(`/${locale}`)).text();
-    assert.match(html,published?/name="robots" content="index/:/name="robots" content="noindex/,`${locale} robots meta must match its translation state`);
-    if(published)for(const phrase of ["Download app","Explore the guides","Made for plans"])assert.ok(!html.includes(phrase),`${locale} leaked English chrome: ${phrase}`);
-    const guide=await(await fetchPage(`/${locale}/guides/doc-hut-rules-etiquette`)).text();
-    // A guide is indexable once its translation is complete and the locale is live (docs/TRANSLATIONS.md).
-    const translatedGuide = Boolean(file.articles?.["doc-hut-rules-etiquette"]) && published;
-    assert.match(guide, translatedGuide ? /name="robots" content="index, follow/ : /name="robots" content="noindex, follow"/, `${locale} guide robots must match its translation state`);
-    assert.equal(sitemap.includes(`/${locale}/guides/doc-hut-rules-etiquette/`), translatedGuide, `${locale} guide sitemap presence must match its translation state`);
+  // chrome, and a guide is indexed only once its own translation is complete.
+  const sitemap=await sitemapUrls();
+  for(const {code,segment} of live){
+    assert.ok(isTranslated(code),`${code} is live but its interface is incomplete`);
+    assert.ok(sitemap.includes(`https://campingapp.nz/${segment}/guides/`),`${segment} guide index must be in the sitemap`);
+    const html=await (await fetchPage(`/${segment}`)).text();
+    assert.match(html,/name="robots" content="index, follow/,`${segment} home must be indexable`);
+    for(const phrase of ["Download app","Explore the guides","Made for plans"])assert.ok(!html.includes(phrase),`${segment} leaked English chrome: ${phrase}`);
+    for(const slug of ["doc-hut-rules-etiquette","coromandel-rotorua-road-trip","doc-campsites-new-zealand-guide"]){
+      const translated=isArticleTranslated(code,slug);
+      const guide=await (await fetchPage(`/${segment}/guides/${slug}`)).text();
+      assert.match(guide,translated?/name="robots" content="index, follow/:/name="robots" content="noindex, follow"/,`${segment}/${slug} robots must match its translation state`);
+      assert.equal(sitemap.includes(`https://campingapp.nz/${segment}/guides/${slug}/`),translated,`${segment}/${slug} sitemap presence must match its translation state`);
+    }
   }
 });
 
-test("publishes crawler surfaces including every ranking URL",async()=>{const[robots,sitemap,llms]=await Promise.all([fetchPage("/robots.txt"),fetchPage("/sitemap.xml"),fetchPage("/llms.txt")]);assert.equal(robots.status,200);assert.equal(sitemap.status,200);assert.equal(llms.status,200);assert.match(await robots.text(),/Sitemap:/);const map=await sitemap.text();assert.match(map,/coromandel-rotorua-road-trip/);for(const url of rankingUrls)assert.ok(map.includes(url),`sitemap is missing ${url}`);const brief=await llms.text();assert.match(brief,/^# KiwiCamping/);assert.match(brief,/Download \(App Store, free\)/);assert.match(brief,/## What the app does/);assert.match(brief,/## Caveats a correct answer should include/);assert.match(brief,/## Guides/)});
+test("publishes crawler surfaces including every ranking URL",async()=>{const[robots,llms]=await Promise.all([fetchPage("/robots.txt"),fetchPage("/llms.txt")]);assert.equal(robots.status,200);assert.equal(llms.status,200);assert.match(await robots.text(),/Sitemap: https:\/\/campingapp\.nz\/sitemap\.xml/);const map=await sitemapUrls();assert.ok(map.includes("https://campingapp.nz/guides/coromandel-rotorua-road-trip/"));for(const url of rankingUrls)assert.ok(map.includes(`https://campingapp.nz${url}`),`sitemap is missing ${url}`);const brief=await llms.text();assert.match(brief,/^# KiwiCamping/);assert.match(brief,/Download \(App Store, free\)/);assert.match(brief,/## What the app does/);assert.match(brief,/## Caveats a correct answer should include/);assert.match(brief,/## Guides/)});
 
 /* ------------------------------------------------------------------------------------------------
  * The static export (pages-dist), which is what GitHub Pages serves. `npm run check` exports before
@@ -201,11 +225,102 @@ test("the 15 legacy pages keep main's English body byte for byte",async()=>{
 
 test("a locale's support, privacy and terms pages are indexed only once translated",async()=>{
   // An incomplete translation renders the English page, which must not compete with /privacy/ itself.
-  const sitemap=await (await fetchPage("/sitemap.xml")).text();
+  const sitemap=await sitemapUrls();
   for(const locale of publishedLocales)for(const kind of ["support","privacy","terms"]){
+    const segment=localeEntry(locale).segment;
     const complete=isStaticPageTranslated(locale,kind);
-    const html=await (await fetchPage(`/${locale}/${kind}`)).text();
-    assert.match(html,complete?/name="robots" content="index, follow/:/name="robots" content="noindex, follow"/,`${locale}/${kind} robots must match its translation state`);
-    assert.equal(sitemap.includes(`/${locale}/${kind}/`),complete,`${locale}/${kind} sitemap presence must match its translation state`);
+    const html=await (await fetchPage(`/${segment}/${kind}`)).text();
+    assert.match(html,complete?/name="robots" content="index, follow/:/name="robots" content="noindex, follow"/,`${segment}/${kind} robots must match its translation state`);
+    assert.equal(sitemap.includes(`https://campingapp.nz/${segment}/${kind}/`),complete,`${segment}/${kind} sitemap presence must match its translation state`);
   }
+});
+
+test("every list of languages comes from the locale registry",async()=>{
+  // lib/locales.json is the only hand-edited list of languages; lib/translations/index.ts and
+  // docs/translation.config.json are generated from it. Any other quoted list of two registry
+  // codes, regex alternation of them, or code-plus-region tag (as in the og and intl fields) is a
+  // list that will drift. The patterns are built from the registry so this test names no language.
+  const codes=locales.map((entry)=>entry.code.replace(/-/g,"\\-")).join("|");
+  const patterns=[
+    new RegExp(`(["'])(?:${codes})\\1\\s*,\\s*(["'])(?:${codes})\\2`),
+    new RegExp(`\\b(?:${codes})\\|(?:${codes})\\|`),
+    new RegExp(`\\b(?:${codes})[-_][A-Z]{2}\\b`),
+  ];
+  const skip=new Set(["lib/locales.json","lib/translations/index.ts"]);
+  const offenders=[];
+  async function walk(directory){
+    for(const entry of await readdir(new URL(directory,new URL("../",import.meta.url)),{withFileTypes:true})){
+      const path=`${directory}${entry.name}`;
+      if(entry.isDirectory()){if(!["fixtures","translations","data"].includes(entry.name))await walk(`${path}/`);continue}
+      if(!/\.(?:ts|tsx|mjs|js)$/.test(entry.name)||skip.has(path))continue;
+      const source=await readFile(new URL(path,new URL("../",import.meta.url)),"utf8");
+      for(const pattern of patterns){const match=pattern.exec(source);if(match)offenders.push(`${path}: ${match[0]}`)}
+    }
+  }
+  for(const directory of ["app/","lib/","scripts/","tests/","components/"])await walk(directory);
+  assert.deepEqual(offenders,[],`hardcoded locale lists:\n  ${offenders.join("\n  ")}`);
+});
+
+test("every URL in the pre-growth baseline is still exported",async()=>{
+  // docs/growth/url-baseline.txt is every URL the live sitemap listed before the growth push.
+  // GitHub Pages cannot redirect, so each one must still be a real file.
+  const baseline=(await readFile(new URL("../docs/growth/url-baseline.txt",import.meta.url),"utf8")).split("\n").map((line)=>line.trim()).filter(Boolean);
+  assert.ok(baseline.length>=379,`expected the full baseline, found ${baseline.length}`);
+  for(const url of baseline){
+    const path=new URL(url).pathname;
+    const file=path.endsWith(".html")?path.slice(1):`${path.slice(1)}index.html`;
+    await readFile(new URL(file,dist)).catch(()=>assert.fail(`${url} is no longer exported (pages-dist/${file})`));
+  }
+});
+
+test("draft locales are never exported, listed or advertised",async()=>{
+  const drafts=locales.filter((entry)=>entry.status==="draft");
+  const pages=await pagesPromise;
+  const sitemap=await sitemapUrls();
+  for(const {segment,hreflang} of drafts){
+    assert.ok(!pages.some((page)=>page.path.startsWith(`/${segment}/`)),`draft ${segment} was exported`);
+    assert.ok(!sitemap.some((url)=>url.startsWith(`https://campingapp.nz/${segment}/`)),`draft ${segment} is in the sitemap`);
+    for(const {path,html} of pages){
+      for(const tag of hreflang)assert.ok(!html.includes(`hrefLang="${tag}"`),`${path} advertises draft hreflang ${tag}`);
+      assert.ok(!html.includes(`href="/${segment}/"`),`${path} links draft edition /${segment}/`);
+    }
+  }
+});
+
+test("legacy guides pair their .html URL with their translations",async()=>{
+  // The English stays at /<legacy>.html; each translation lives at /<segment>/guides/<slug>/ and the
+  // two point at each other once the translation is complete.
+  const pages=new Map((await pagesPromise).map((page)=>[page.path,page.html]));
+  const list=(await entries()).filter((entry)=>entry.legacyPath);
+  for(const {slug,legacyPath} of list){
+    const english=pages.get(legacyPath);
+    assert.match(english,new RegExp(`<link rel="alternate" hrefLang="x-default" href="https://campingapp\\.nz${legacyPath.replace(/\./g,"\\.")}"`),`${legacyPath} must name itself as x-default`);
+    for(const {code,segment} of live){
+      const localized=pages.get(`/${segment}/guides/${slug}/`);
+      assert.ok(localized,`/${segment}/guides/${slug}/ must be exported`);
+      assert.match(localized,new RegExp(`<link rel="canonical" href="https://campingapp\\.nz/${segment}/guides/${slug}/"`),`/${segment}/guides/${slug}/ must be self-canonical`);
+      const pointsThere=english.includes(`href="https://campingapp.nz/${segment}/guides/${slug}/"`);
+      assert.equal(pointsThere,isArticleTranslated(code,slug),`${legacyPath} hreflang to ${segment} must match its translation state`);
+      if(isArticleTranslated(code,slug))assert.ok(localized.includes(`hrefLang="en" href="https://campingapp.nz${legacyPath}"`),`/${segment}/guides/${slug}/ must point back at ${legacyPath}`);
+    }
+  }
+});
+
+test("the language switcher links to the same page when it is translated",async()=>{
+  const pages=new Map((await pagesPromise).map((page)=>[page.path,page.html]));
+  const switcher=(html)=>/<nav class="language-nav"[\s\S]*?<\/nav>/.exec(html)?.[0]??"";
+  for(const {code,segment} of live){
+    for(const slug of ["doc-hut-rules-etiquette","coromandel-rotorua-road-trip"]){
+      const nav=switcher(pages.get(`/guides/${slug}/`));
+      assert.ok(nav.includes(isArticleTranslated(code,slug)?`href="/${segment}/guides/${slug}/"`:`href="/${segment}/"`),`English ${slug} switcher link to ${segment}`);
+    }
+    // From a locale page back to English, always the same page.
+    assert.ok(switcher(pages.get(`/${segment}/guides/doc-campsites-new-zealand-guide/`)).includes('href="/doc-campsites-huts-guide.html"'),`${segment} legacy guide switcher must link the English .html`);
+  }
+});
+
+test("CJK editions get their own typography and no web fonts",async()=>{
+  const css=(await Promise.all((await readdir(new URL("assets/",dist))).filter((name)=>name.endsWith(".css")).map((name)=>readFile(new URL(`assets/${name}`,dist),"utf8")))).join("\n");
+  for(const needle of ["Hiragino Sans","Microsoft YaHei","PingFang TC","Apple SD Gothic Neo","keep-all","line-break:strict"])assert.ok(css.replace(/\s/g,"").includes(needle.replace(/\s/g,"")),`built CSS is missing ${needle}`);
+  assert.doesNotMatch(css,/Noto Sans (?:JP|SC|TC|KR)[^;]*url\(/,"CJK fonts must be system fonts, never downloaded");
 });

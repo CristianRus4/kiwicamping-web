@@ -545,3 +545,20 @@ em { color: inherit; font: inherit; font-style: normal; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/*
+ * Japanese, Korean and Chinese editions (script "cjk" in lib/locales.json).
+ * DM Sans carries the Latin; each language's own system fonts carry the rest. No web fonts.
+ * The Latin display typography (negative tracking, 720 weights, tight leading, uppercase labels,
+ * italics) does not suit CJK text, so it is neutralised for these languages only. An English
+ * fallback inside a CJK page is marked lang="en-NZ" and keeps the Latin rules.
+ */
+body:lang(ja) { font-family: var(--font-sans), "Hiragino Sans", "Yu Gothic UI", Meiryo, "Noto Sans JP", sans-serif; }
+body:lang(zh-Hans) { font-family: var(--font-sans), "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+body:lang(zh-Hant) { font-family: var(--font-sans), "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif; }
+body:lang(ko) { font-family: var(--font-sans), "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+:is(:lang(ja), :lang(ko), :lang(zh-Hans), :lang(zh-Hant)) { letter-spacing: 0 !important; font-style: normal !important; text-transform: none !important; }
+body:is(:lang(ja), :lang(ko), :lang(zh-Hans), :lang(zh-Hant)), :is(:lang(ja), :lang(ko), :lang(zh-Hans), :lang(zh-Hant)) :is(p, li, blockquote, summary, td, th, small) { line-height: 1.8 !important; }
+:is(:lang(ja), :lang(ko), :lang(zh-Hans), :lang(zh-Hant)) :is(h1, h2, h3, h4) { font-weight: 700 !important; line-height: 1.3 !important; }
+:is(:lang(ja), :lang(zh-Hans), :lang(zh-Hant)) { line-break: strict; }
+:lang(ko) { word-break: keep-all; }

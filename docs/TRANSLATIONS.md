@@ -1,22 +1,27 @@
 # Translating the KiwiCamping site
 
-Six languages are wired up: **de, es, fr, it, nl, pt**. Each is served from its own URL prefix
-(`/de`, `/es`, …) and covers the home page, `/guides`, every translatable guide, `/tools`,
-`/support`, `/privacy` and `/terms`.
+The languages, live and draft, are listed in `lib/locales.json` (see [LOCALIZATION.md](LOCALIZATION.md)).
+Each is served from its own URL prefix (`/de`, `/zh-hans`, …) and covers the home page, `/guides`,
+every guide, `/tools`, `/support`, `/privacy` and `/terms`.
 
 ## What gets translated
 
-Everything **except the road trip guides**. Those stay English-only: they are long, heavily
-place-specific and lose more in translation than they gain. They are still published in every
-locale, just in English. Concretely, a translator receives:
+Everything in `lib/translations/en.json`:
 
 - all UI copy (navigation, hero, features, planner, FAQ, footer, tools, article chrome)
+- the `consent` strings (the analytics consent bar). These never gate publishing: each one falls
+  back to English on its own until translated
 - the support, privacy and terms pages
-- every guide in **Rules & safety**, **Camping guides**, **Trip planning**, **Costs & budget** and
-  **App guides**
+- every guide, road trips and the 15 legacy `.html` guides included
+- not the homepage testimonials (`review*` UI keys) for any new language (`reviews: false` in the
+  registry): they are never translated into a new language and `content:check` rejects them
 
-The rule lives in one place, `untranslatedCategories` in `lib/localized.ts`. Nothing else needs
-changing to move a category in or out.
+### Link markup
+Where the English prose links to another guide, `en.json` carries the link as markup:
+`<a data-guide="holiday-parks-new-zealand-guide">holiday parks</a>`. Keep the tags exactly (the
+engine checks they survive) and translate only the words between them; you may move the link within
+the paragraph. The site rewrites it to that guide's URL in your language and escapes everything
+else. Translations made before the markup existed render without it until they are retrofitted.
 
 ## The workflow
 
@@ -34,8 +39,13 @@ changing to move a category in or out.
 
 3. Save the result as `lib/translations/<code>.json` (`de.json`, `es.json`, …).
 
-4. `npm run check`. The content audit verifies the file is well-formed, carries no road trip and
-   translates nothing that is not an article on this site.
+4. `npm run translations:stamp -- --locale <code>` to record which English each translated string was
+   made from (`lib/translations/meta/<code>.json`).
+
+5. `npm run content:check`. The content audit verifies the file is well-formed, every guide in it is
+   complete, money amounts ($, NZ$, A$, NZD, AUD) keep the English values whatever the local number
+   format, and brand names appear as often as in the English. It also prints each locale's stale
+   and unstamped strings.
 
 ## Nothing is ever shown half-translated
 
@@ -61,28 +71,28 @@ contains a guide the site cannot render, and tells you which one.
 ### Whenever the English changes
 
 If an English guide gains a section or a paragraph, its existing translations become structurally
-stale and the page silently falls back to English until they are updated. That is deliberate: it is
-exactly the failure above, caught before a reader sees it. `npm run check` fails in that case and
-names the guide, so it cannot go unnoticed. Re-run `npm run translations:source` and re-translate it.
+stale and the page falls back to English until they are updated; `npm run check` fails and names the
+guide. A reworded English paragraph does not change the structure, so stamps catch it instead:
+`content:check` prints how many stamped strings are stale per locale, and
+`npm run translations:invalidate -- --locale <code>` empties exactly those strings so the engine
+lists them again. Translate them, stamp again, check.
 
 ## When a locale goes live
 
-A locale is published once **every** UI string is translated. A partial UI would put a translated
-hero above an English FAQ, which is the same defect as a half-translated guide.
+A new language starts as `draft` in `lib/locales.json`: nothing is exported for it. The orchestrator
+flips it to `live` once its UI (every string, less the testimonials where they are not shown), home,
+legal pages and first judged guides pass. `content:check` refuses a live locale with an incomplete
+interface, because a partial UI would put a translated hero above an English FAQ.
 
-That makes the locale shell indexable. Each guide still has its own gate: a complete article
-translation is required before that localised guide gets a self-canonical, `index` robots tag and a
-sitemap entry.
+Each page then has its own gate: a complete translation is required before that page gets an
+`index` robots tag, a sitemap entry and hreflang. Until then it renders wholly in English, `noindex`,
+and the language switcher sends readers of that language to their home page instead. There is no
+per-page flag to flip: completing the translation is the switch.
 
-Until then its pages still build and render — wholly in English — but they are marked `noindex`,
-kept out of `sitemap.xml` and hidden from the footer language switcher, so an untranslated scaffold
-never competes with the English site for the same search terms. There is no flag to flip: filling
-the file in is the switch.
-
-`npm run check` prints the progress of every locale:
+`npm run content:check` prints the progress of every locale:
 
 ```
-Translations: de 86/186 ui, 0/43 guides, 2/3 pages · es 86/186 ui, ...
+Translations: de 249/249 ui, 43/78 guides, 2/3 pages · … · ja (draft) 0/220 ui, 0/78 guides, 0/3 pages
 ```
 
 ## House rules

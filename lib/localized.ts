@@ -1,28 +1,20 @@
-import de from "./translations/de.json";
-import es from "./translations/es.json";
-import fr from "./translations/fr.json";
-import it from "./translations/it.json";
-import nl from "./translations/nl.json";
-import pt from "./translations/pt.json";
-import { consentStrings, staticPages, uiStrings, type ConsentKey, type ConsentStrings, type StaticPage, type StaticPageKind, type UiStrings } from "./source-strings";
+import { translationFiles } from "./translations/index";
+import { consentStrings, reviewKeys, staticPages, uiStrings, type ConsentKey, type ConsentStrings, type StaticPage, type StaticPageKind, type UiStrings } from "./source-strings";
 import { articles, categories, type Article, type ArticleCategory } from "./site";
+import { liveLocales, localeCodes, localeEntry, routedLocaleForSegment, routedLocales, type LocaleCode } from "./locales";
 
-export const localeCodes = ["de", "es", "fr", "it", "nl", "pt"] as const;
-export type LocaleCode = (typeof localeCodes)[number];
-export const localeLabels: Record<LocaleCode, string> = { de: "Deutsch", es: "Español", fr: "Français", it: "Italiano", nl: "Nederlands", pt: "Português" };
+export { liveLocales, localeCodes, routedLocales, type LocaleCode };
+export const localeLabel = (code: LocaleCode) => localeEntry(code).label;
 
 /**
- * Road trips are deliberately English-only. They are long, heavily place-specific and lose more in
- * machine or hurried translation than they gain, so `translatableArticles` is what a translator is
- * asked for and what a localised /guides/ index lists. Articles published at an existing
- * campingapp.nz URL are excluded for the same reason they are excluded from /guides/: that URL
- * already ranks in English and must not gain a second live copy.
+ * Every guide is translatable, road trips and the legacy .html articles included. A legacy article
+ * keeps its English URL (/best-nz-camping-apps.html); its translations live at
+ * /<segment>/guides/<slug>/ and point back at it through hreflang.
  */
-export const untranslatedCategories: ArticleCategory[] = ["Road trips"];
-/** Every guide a locale publishes. Untranslated ones are served whole, in English. */
-export const localeArticles = articles.filter((item) => !item.legacyPath);
-/** The subset a translator is asked for. Road trips are long, heavily place-specific and lose
- * more in translation than they gain, so they stay English everywhere. */
+export const untranslatedCategories: ArticleCategory[] = [];
+/** Every guide a locale publishes. Untranslated ones are served whole, in English, and noindex. */
+export const localeArticles = articles;
+/** What a translator is asked for: everything. */
 export const translatableArticles = localeArticles.filter((item) => !untranslatedCategories.includes(item.category));
 export const localeCategories = categories;
 
@@ -40,9 +32,10 @@ type TranslationFile = {
   pages?: Partial<Record<StaticPageKind, StaticPage>>;
 };
 
-const files: Record<LocaleCode, TranslationFile> = { de, es, fr, it, nl, pt } as unknown as Record<LocaleCode, TranslationFile>;
+const files = translationFiles as Record<LocaleCode, TranslationFile>;
 
-export const isLocale = (value: string): value is LocaleCode => localeCodes.includes(value as LocaleCode);
+/** A URL directory that is a routed locale ("de"); "zh-hans" and "zh-hant" are directories too. */
+export const isLocale = (value: string): value is LocaleCode => routedLocaleForSegment(value) === value;
 
 /**
  * Nothing is ever shown half-translated. That is the whole point of the three checks below.
@@ -58,7 +51,7 @@ export const isLocale = (value: string): value is LocaleCode => localeCodes.incl
  */
 const filled = (value: unknown): value is string => typeof value === "string" && value.trim().length > 0;
 
-function isArticleComplete(article: Article, item: TranslatedArticle | undefined): boolean {
+export function isArticleComplete(article: Article, item: TranslatedArticle | undefined): boolean {
   if (!item) return false;
   if (![item.title, item.description, item.region, item.imageAlt, item.intro].every(filled)) return false;
   if (item.sections?.length !== article.sections.length) return false;
@@ -91,6 +84,12 @@ function isPageComplete(kind: StaticPageKind, page: StaticPage | undefined): boo
   });
 }
 
+/** Every interface string a locale must translate: all of them, less the testimonials where it shows none. */
+export function requiredUiKeys(locale: LocaleCode): (keyof UiStrings)[] {
+  const keys = Object.keys(uiStrings) as (keyof UiStrings)[];
+  return localeEntry(locale).reviews ? keys : keys.filter((key) => !reviewKeys.includes(key));
+}
+
 /**
  * A locale is published only when **every** UI string is translated. A partial UI would put a German
  * hero above an English FAQ. Guides have a separate per-article indexability check below, so a
@@ -98,9 +97,14 @@ function isPageComplete(kind: StaticPageKind, page: StaticPage | undefined): boo
  */
 export const isTranslated = (locale: LocaleCode) => {
   const overrides = files[locale].ui ?? {};
-  return Object.keys(uiStrings).every((key) => filled(overrides[key as keyof UiStrings]));
+  return requiredUiKeys(locale).every((key) => filled(overrides[key as keyof UiStrings]));
 };
-export const publishedLocales = localeCodes.filter(isTranslated);
+/**
+ * Locales the site publishes: routed (live, or a draft while previewing) and completely translated.
+ * A live locale with an incomplete interface fails content:check, so in production this is every
+ * live locale.
+ */
+export const publishedLocales = routedLocales.filter(isTranslated);
 
 /** A localised guide is indexable only when its complete article has been translated. */
 export function isArticleTranslated(locale: LocaleCode, slug: string) {
@@ -118,8 +122,8 @@ export function translationProgress(locale: LocaleCode) {
   const overrides = files[locale].ui ?? {};
   const translatedArticles = files[locale].articles ?? {};
   return {
-    ui: Object.keys(uiStrings).filter((key) => filled(overrides[key as keyof UiStrings])).length,
-    uiTotal: Object.keys(uiStrings).length,
+    ui: requiredUiKeys(locale).filter((key) => filled(overrides[key as keyof UiStrings])).length,
+    uiTotal: requiredUiKeys(locale).length,
     articles: translatableArticles.filter((article) => isArticleComplete(article, translatedArticles[article.slug])).length,
     articlesTotal: translatableArticles.length,
     pages: (["support", "privacy", "terms"] as StaticPageKind[]).filter((kind) => isPageComplete(kind, files[locale].pages?.[kind])).length,
@@ -133,7 +137,7 @@ export function getTranslation(locale: LocaleCode): UiStrings {
 }
 
 /** The consent bar strings: each one in the locale when translated, otherwise English. Never gates publishing. */
-export function getConsent(locale: LocaleCode | "en"): ConsentStrings {
+export function getConsentStrings(locale: LocaleCode | "en"): ConsentStrings {
   const overrides = locale === "en" ? {} : files[locale].consent ?? {};
   return Object.fromEntries(Object.entries(consentStrings).map(([key, english]) => [key, filled(overrides[key as ConsentKey]) ? overrides[key as ConsentKey]! : english])) as ConsentStrings;
 }
@@ -154,21 +158,23 @@ export function getPage(locale: LocaleCode, kind: StaticPageKind): StaticPage {
  */
 export function localizedArticles(locale: LocaleCode): Article[] {
   const translated = files[locale].articles ?? {};
+  const cjk = localeEntry(locale).script === "cjk";
   return localeArticles.map((article) => {
     const item = translated[article.slug];
     if (!isArticleComplete(article, item)) return article;
-    return {
+    const sections = article.sections.map((section, index) => ({
+      heading: item!.sections![index].heading!,
+      body: item!.sections![index].body!,
+      tips: section.tips ? item!.sections![index].tips : undefined,
+    }));
+    const localized: Article = {
       ...article,
       title: item!.title!,
       description: item!.description!,
       region: item!.region!,
       imageAlt: item!.imageAlt!,
       intro: item!.intro!,
-      sections: article.sections.map((section, index) => ({
-        heading: item!.sections![index].heading!,
-        body: item!.sections![index].body!,
-        tips: section.tips ? item!.sections![index].tips : undefined,
-      })),
+      sections,
       faq: article.faq?.map((_, index) => item!.faq![index]),
       sources: article.sources?.map((source, index) => ({ ...source, label: item!.sources![index].label! })),
       priceTable: article.priceTable ? {
@@ -177,7 +183,20 @@ export function localizedArticles(locale: LocaleCode): Article[] {
         rows: article.priceTable.rows.map((row, index) => ({ ...row, label: item!.priceTable!.rows![index].label!, unit: item!.priceTable!.rows![index].unit || row.unit })),
       } : undefined,
     };
+    // Word counts mean nothing in Japanese, Korean or Chinese, so those read by character.
+    return cjk ? { ...localized, readTime: cjkReadingMinutes(localized) } : localized;
   });
+}
+
+const CJK_CHARACTERS_PER_MINUTE = 500;
+function cjkReadingMinutes(article: Article): number {
+  const text = [
+    article.intro,
+    ...article.sections.flatMap((part) => [part.heading, ...part.body, ...(part.tips ?? [])]),
+    ...(article.priceTable ? [article.priceTable.note, ...article.priceTable.rows.map((row) => `${row.label}${row.unit ?? ""}`)] : []),
+  ].join("").replace(/<[^>]+>/g, "");
+  const characters = text.match(/[\p{L}\p{N}]/gu)?.length ?? 0;
+  return Math.max(1, Math.round(characters / CJK_CHARACTERS_PER_MINUTE));
 }
 
 /** Slugs whose translation is complete, for the content audit and the build log. */

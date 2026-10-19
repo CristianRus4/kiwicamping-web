@@ -52,7 +52,8 @@ Then inspect `pages-dist` through a static server and verify:
   alternate languages, Open Graph, and structured data;
 - no internal notes, placeholders, broken sources, missing credits, or stale
   locale structure;
-- representative locale pages and English-only road-trip behavior.
+- representative locale pages, including an untranslated guide's English
+  fallback (noindex) and a legacy guide's translation.
 
 The site is live and `.github/workflows/pages.yml` deploys every push to
 `main`, so `main` must always be releasable. A claim that depends on an

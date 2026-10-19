@@ -229,6 +229,8 @@ export type ConsentKey = keyof typeof consentStrings;
 export type ConsentStrings = Record<ConsentKey, string>;
 
 export type UiKey = keyof typeof uiStrings;
+/** The homepage testimonials' strings, which a locale without testimonials neither shows nor translates. */
+export const reviewKeys = (Object.keys(uiStrings) as UiKey[]).filter((key) => key.startsWith("review"));
 export type UiStrings = Record<UiKey, string>;
 
 export type StaticPage = { effective?: string; title: string; lede: string; sections: { heading: string; paragraphs: string[] }[] };
