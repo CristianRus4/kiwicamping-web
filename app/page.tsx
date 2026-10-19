@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Binoculars, CalendarDays, Caravan, Check, CircleDollarSign, CloudSun, Heart, Layers, ListChecks, Map, MapPinned, Navigation, Route, Search, ShieldCheck, SlidersHorizontal, TentTree, Trees } from "lucide-react";
+import { ArrowRight, Binoculars, CalendarDays, Caravan, Check, CircleDollarSign, CloudSun, Droplets, Heart, Layers, ListChecks, Map, MapPinned, Mountain, Navigation, Route, Search, ShieldCheck, SlidersHorizontal, TentTree, Trees } from "lucide-react";
 import { FaApple } from "react-icons/fa6";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
@@ -14,8 +14,8 @@ import { mainData } from "@/lib/analytics";
 import { homeSchema, seoLanguageTags } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "KiwiCamping: NZ Camping Map, DOC Sites & Road Trip Planner" },
-  description: "Find 6,500+ campsites, DOC huts, holiday parks and freedom camping areas across New Zealand. Offline place details, sharp filters and a stop-by-stop road trip planner for iPhone.",
+  title: { absolute: "NZ Camping Map & App: DOC Campsites, Huts, Dump Stations" },
+  description: "NZ camping map and app for iPhone: 6,500+ places including DOC campsites, huts, holiday parks, freedom camping areas and dump stations, and a trip planner.",
   alternates: { canonical: "/", languages: seoLanguageTags("") },
 };
 
@@ -77,6 +77,15 @@ export default function Home() {
       </section>
 
       <section className="trust-strip"><p>Campsites, caravan parks and useful stops across New Zealand.</p><div>{[TentTree,Caravan,Trees,Navigation,Map,CloudSun].map((Icon,i)=><span key={i}><Icon/>{["Campsites","Caravan parks","National parks","Rest areas","Useful stops","Experiences"][i]}</span>)}</div></section>
+
+      <section className="section map-intent-section" id="camping-map">
+        <div className="section-head"><div><p className="eyebrow">The New Zealand camping map</p><h2>DOC campsites, huts<br/>and <em>dump stations.</em></h2></div><p>One map for DOC campsites and huts, the dump stations between them and DOC&apos;s freedom camping notices for conservation land, with holiday parks and tours you can book through BookIt alongside. Place details stay on your phone without signal; map tiles, routing and weather need a connection. DOC places, dump stations and the notices are part of the Premium pass, while BookIt stays and tours are free.</p></div>
+        <div className="steps-grid">
+          <article><TentTree/><h3>287 DOC campsites</h3><p>From free basic sites to serviced grounds, each with its fee per adult, whether it takes bookings, the dog rules and which vehicles can get in.</p></article>
+          <article><Mountain/><h3>927 DOC huts</h3><p>Serviced, standard, basic and Great Walk huts with bunk numbers, the nightly fee and whether you book ahead or turn up first come, first served.</p></article>
+          <article><Droplets/><h3>262 dump stations</h3><p>Public dump stations for toilet cassettes and grey water, with fee notes, so you can plan the next empty before the tank decides for you. Most are free.</p></article>
+        </div>
+      </section>
 
       <section className="section story-section" id="how-it-works">
         <div className="section-head"><div><p className="eyebrow">From idea to open road</p><h2>Find a camp.<br/>Build the trip.</h2></div><p>Filter down to tonight’s camp, save tomorrow’s possibilities into collections and keep the route, distance, dates, notes and to-dos together in one trip.</p></div>
