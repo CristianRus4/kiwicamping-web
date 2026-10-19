@@ -3,7 +3,7 @@
  *
  * Everything a locale can override lives in one file with the same shape as de.json/es.json/…:
  *
- *   { "ui": { … }, "pages": { support, privacy, terms }, "articles": { "<slug>": { … } } }
+ *   { "ui": { … }, "pages": { support, privacy, terms }, "tools": { shared, index, <tool> }, "articles": { "<slug>": { … } } }
  *
  * Translate the values, keep every key and every array position, save the result as
  * lib/translations/<code>.json, and the site picks it up on the next build. Partial files are fine:
@@ -15,7 +15,7 @@
  */
 import { mkdir, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
-import { consentStrings, uiStrings, staticPages } from "../lib/source-strings.ts";
+import { consentStrings, uiStrings, staticPages, toolStrings } from "../lib/source-strings.ts";
 import { translatableArticles } from "../lib/localized.ts";
 
 const forTranslation = (article) => ({
@@ -35,6 +35,9 @@ const source = {
   ui: uiStrings,
   consent: consentStrings,
   pages: staticPages,
+  // The calculator pages. Gated per tool (lib/tools.ts), so a partial `tools` block never
+  // unpublishes a locale; keep every {placeholder} exactly.
+  tools: toolStrings,
   articles: Object.fromEntries(translatableArticles.map((article) => [article.slug, forTranslation(article)])),
 };
 
