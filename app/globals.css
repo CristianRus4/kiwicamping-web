@@ -552,3 +552,53 @@ em { color: inherit; font: inherit; font-style: normal; }
 .tool-formula code { display: block; padding: 12px 16px; border-left: 4px solid var(--eucalyptus); background: var(--soft); font-size: 15px; white-space: normal; }
 .tool-assumptions li { margin-bottom: 8px; color: var(--muted); }
 .tools-directory ul { padding: 0; margin: 14px 0 0; list-style: none; display: grid; gap: 8px; }
+
+/* Data hubs (/camping/<region>/, /huts/<region>/, /freedom-camping/<district>/ and their indexes). */
+.hub-layout { grid-template-columns: minmax(0, 820px); justify-content: center; }
+.hub-map { margin: 22px 0 26px; }
+.hub-map-frame { position: relative; border: 1px solid var(--line); background: #d6e3e8; }
+.hub-map-frame > svg:first-child { display: block; width: 100%; height: auto; }
+.hub-map-sea { fill: #d6e3e8; }
+.hub-map-land { fill: #ecebe3; }
+.hub-map-lake { fill: #d6e3e8; }
+.hub-map-dots circle { fill: var(--fern); stroke: #ffffff; stroke-width: 1.3; }
+.hub-map-locator { position: absolute; width: 16%; max-width: 92px; height: auto; padding: 6px; background: rgba(255,255,255,0.75); }
+.hub-map-locator .hub-map-land { fill: #9aa394; }
+.hub-map-frame-box { fill: none; stroke: #b3261e; stroke-width: 1.5; }
+.hub-map-locator-top-left .hub-map-locator { top: 10px; left: 10px; }
+.hub-map-locator-top-right .hub-map-locator { top: 10px; right: 10px; }
+.hub-map-locator-bottom-left .hub-map-locator { bottom: 10px; left: 10px; }
+.hub-map-locator-bottom-right .hub-map-locator { bottom: 10px; right: 10px; }
+.hub-map figcaption { margin-top: 8px; color: var(--muted); font-size: 12px; }
+.hub-map figcaption a { text-decoration: underline; }
+.hub-facts .price-table { width: 100%; font-size: 13px; }
+.hub-facts .price-table th:first-child { min-width: 0; width: 46%; white-space: normal; }
+.hub-facts .price-table td { white-space: normal; text-align: left; }
+.hub-scope { margin: 0 0 10px; padding: 19px 22px; border-left: 4px solid #b3261e; background: var(--soft); }
+.hub-scope strong { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
+.hub-scope p { margin: 8px 0 0; font-size: 15px !important; }
+.hub-scope ul { margin: 8px 0 0; padding: 0; list-style: none; }
+.hub-scope a { padding: 6px 0; color: var(--fern); display: flex; align-items: center; justify-content: space-between; font-weight: 750; }
+.hub-scope svg { width: 16px; }
+.hub-places ol { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 0; }
+.hub-places li { padding: 16px 0; border-top: 1px solid var(--line); }
+.hub-places li p { margin: 4px 0 0 !important; font-size: 14px !important; line-height: 1.5 !important; }
+.hub-places li.is-closed { opacity: 0.7; }
+.hub-place-head { display: flex; flex-direction: column; gap: 2px; }
+.hub-place-head a, .hub-place-head strong { color: var(--fern); display: flex; align-items: center; gap: 8px; font-size: 17px; font-weight: 750; }
+.hub-place-head a svg { width: 15px; flex: none; }
+.hub-place-head span { color: var(--muted); font-size: 12px; letter-spacing: 0.04em; }
+.hub-places .place-chips { margin-top: 9px; }
+@media (min-width: 760px) { .hub-places ol { grid-template-columns: 1fr 1fr; column-gap: 34px; } }
+.hub-links small { margin-left: 10px; color: var(--muted); font-size: 12px; font-weight: 500; }
+.hub-attribution { margin-top: 30px !important; color: var(--muted) !important; font-size: 13px !important; line-height: 1.6 !important; }
+.hub-attribution a { text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  .hub-map-frame, .hub-map-sea, .hub-map-lake { background: #1d2a30; fill: #1d2a30; }
+  .hub-map-land { fill: #2c3229; }
+  .hub-map-dots circle { stroke: #10140e; }
+  .hub-map-locator { background: rgba(16,20,14,0.8); }
+  .hub-map-locator .hub-map-land { fill: #6d7568; }
+  .hub-map-frame-box { stroke: #ff8a80; }
+  .hub-scope { border-left-color: #ff8a80; }
+}

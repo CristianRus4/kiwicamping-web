@@ -116,6 +116,12 @@ const SENTENCE_STARTERS = new Set([
   "Such", "That", "The", "Their", "Then", "There", "These", "They", "This", "Those", "Three", "Through", "To",
   "Together", "Two", "Under", "Unlike", "Until", "Up", "Use", "Walkers", "Water", "We", "What", "When", "Where",
   "Whether", "Which", "While", "Who", "Why", "With", "Within", "Without", "Yet", "You", "Your",
+  "Above", "Almost", "Although", "Altogether", "Among", "Another", "Anyone", "Apart", "Between", "Beside",
+  "Bookings", "Busy", "Close", "Despite", "First", "Getting", "However", "Last", "Meanwhile", "Mostly",
+  "Nearby", "Next", "Note", "Often", "Otherwise", "Our", "Popular", "Quiet", "Reaching", "Remote", "Second",
+  "Sometimes", "Summer", "Third", "Though", "Towards", "Trampers", "Typically", "Unless", "Usually",
+  "Visitors", "Weekends", "Whatever", "Whichever", "Winter",
+  "Booking", "Dog", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve",
 ]);
 
 const NUMBER = /\d[\d,]*(?:\.\d+)?/g;

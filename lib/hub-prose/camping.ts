@@ -1,0 +1,114 @@
+import type { HubProse } from "../hub-prose";
+
+/** Prose for the /camping/<slug>/ hubs, keyed by hub id ("camping/<slug>"). See lib/hub-prose.ts. */
+export const campingProse: Record<string, HubProse> = {
+  "camping/canterbury": {
+    heading: "Where Canterbury's DOC campsites are",
+    paragraphs: [
+      "Arthur's Pass National Park has the biggest share of Canterbury's 22 DOC campsites, with four: Klondyke Corner, Avalanche Creek Shelter, Hawdon Shelter and Andrews Shelter. Lake Sumner Forest Park follows with Loch Katrine, Lake Taylor and Boyle, and Craigieburn Forest Park has Lake Pearson (Moana Rua) and Mistletoe Flats. The rest are scattered one or two at a time through the Geraldine area, the Hunters Hills area, Ruataniwha Conservation Park, Lewis Pass Scenic Reserve and the country around Twizel and Omarama. By landscape, ten are tagged rivers and lakes and nine forest.",
+      "Only six campsites are free, and all six are basic sites: Ahuriri Bridge, Quailburn, Temple, Round Bush, Loch Katrine and Andrews Shelter. Of the 15 that charge, two thirds ask $10 per adult per night, among them Wooded Gully, Waihī Gorge, Pioneer Park, Otaio Gorge, Mt Nimrod and Lake Middleton. Klondyke Corner, Lake Pearson (Moana Rua) and Mistletoe Flats cost $15, Avalanche Creek Shelter is $18, and Peel Forest Campground tops the range at $20 to $23.",
+      "Peel Forest Campground is also the only serviced campsite and the largest, with 81 sites, powered sites, hot showers, flush toilets and a cooking shelter. Expect much less elsewhere. Flush toilets appear at just four other campsites (Wooded Gully, Waihī Gorge, Avalanche Creek Shelter and Otaio Gorge), and Avalanche Creek Shelter is the one place with treated tap water. At the rest the supply is untreated tap water or stream water, so boil or treat it before drinking. Campfires are allowed at six campsites, including Temple, Pioneer Park and Lake Middleton, subject to fire season rules.",
+      "Most of the network suits a campervan: 18 campsites list campervan access, usually alongside car and caravan. Temple and Mistletoe Flats list car access only, and Round Bush has a boat ramp for anyone arriving on the water. Bookings can be made online through DOC at 14 campsites; the other eight cannot be reserved that way, so keep a second option in mind. Eight campsites accept dogs in some form. Orari Campsite in the Geraldine area was marked closed when the data was taken in August 2026, so check its DOC page before heading there.",
+    ],
+  },
+
+  "camping/central-north-island": {
+    heading: "Free forest camps and paid Tongariro sites",
+    paragraphs: [
+      "Kaimanawa Forest Park and Tongariro National Park between them hold all but two of the Central North Island's 14 DOC campsites, and they could hardly be more different. Kaimanawa's seven are all free basic campsites: Clements Clearing, Waikoko, Kaimanawa Road, Urchin, Army Road, Kakapo and Te Iringa. Tongariro's five all charge. The remaining two are Pokaka Mill Campsite in the Tongariro Forest Conservation Area and Whakaipo Campsite (self-contained only) in the Taupō area.",
+      "In Tongariro National Park, Mangahuia and Mangawhero are standard campsites you can drive to in a campervan, car or caravan, both at $18 per adult per night with non-flush toilets and untreated tap water; Mangahuia also has a cooking shelter. Mangatepopo, Oturere and Waihohonu are Great Walk campsites reached only on foot. Their adult rates run from $10 to $19 for NZ residents and $10 to $28 for international visitors, the top of the region's range.",
+      "The Kaimanawa sites are simpler. Each has non-flush toilets, and five list stream water (Clements Clearing, Waikoko, Urchin, Army Road and Kakapo), while Kaimanawa Road and Te Iringa list no water at all, so carry enough in. All seven permit campfires, subject to fire season rules, and Waikoko is the only one with a cooking shelter. Pokaka Mill is the largest campsite in the region with 30 sites and costs nothing, but its access is listed as 4WD. Whakaipo takes campervans only and lists stream water but no toilet, in line with its self-contained only label.",
+      "No campsite here lists flush toilets, showers or powered sites, so plan to be self-sufficient. Only five can be booked online through DOC, leaving nine where you turn up and take your chances. Nine campsites allow dogs in some form; read each campsite's rules before bringing one. Across the region there are 142 unpowered sites, and 16 DOC huts if you plan to go further on foot.",
+    ],
+  },
+
+  "camping/coromandel": {
+    heading: "The forest park and the northern bays",
+    paragraphs: [
+      "Coromandel Forest Park accounts for 14 of the Coromandel's 20 DOC campsites. Most of the rest are in Northern Coromandel, at Waikawau Bay, Port Jackson, Stony Bay, Fletcher Bay and Fantail Bay, with Broken Hills Campsite on its own in the Broken Hills area. Forest is the most common landscape tag (12), followed by rivers and lakes (9) and coastal (5).",
+      "The northern bays are where the bigger, pricier sites are. Waikawau Bay is the largest with 132 sites, charging $18 to $23 per adult per night, and offers powered sites, cold showers, non-flush toilets and wheelchair access. Port Jackson costs $18 to $20, while Stony Bay, Fletcher Bay and Fantail Bay are $18 each. These five are the only campsites in the region with showers, all of them cold. Port Jackson, Fletcher Bay and Fantail Bay are classed as backcountry campsites, yet each lists campervan, car and caravan access.",
+      "Within the forest park the standard rate drops to $10, at Booms Flat, Whangaiterenga, Catleys, Shag Stream, Totara Flat, Wainora and Hotoritori, all with stream water. Whangaiterenga has the only flush toilets in the region; the others have non-flush toilets. Kahikatea Campsite (self-contained only) is $13 with powered sites and campervan access only. Five campsites in the park are walk-in: Trestle View and Billygoat Basin at $10, Dancing Camp at $12.50, Crosbies Hut Backcountry at $12.50 to $15, and Moss Creek, the region's single free campsite.",
+      "Book ahead, because 19 of the 20 take online bookings through DOC. Wentworth Valley Campground has no fee, facilities or access listed, so check its DOC page directly. Dogs are allowed in some form at only two campsites. Across the region there are 30 powered and 652 unpowered sites, but just two DOC huts.",
+    ],
+  },
+
+  "camping/east-coast": {
+    heading: "Cheap and free camping on the East Coast",
+    paragraphs: [
+      "Te Urewera holds six of the East Coast's 14 DOC campsites: Te Pakau (Eight Acre), Mokau Landing, Omahuru (Ogilvies), Orangihikoia, Te Taita A Makoro and Rosie Bay. The Ōpōtiki area has Manganuku, Boulders and Whitikau, and Whirinaki Te Pua-a-Tāne Conservation Park has Mid Okahu Road, Sanctuary and Verns Camp. Waikaremoana Holiday Park in the Lake Waikaremoana area and Anaura Bay Campsite complete the set. Rivers and lakes are the setting at 11 of them.",
+      "Camping here costs little. Adult rates run only from $8 to $15 a night, and eight campsites are free: Boulders, Whitikau, Mid Okahu Road, Orangihikoia, Te Taita A Makoro, Rosie Bay, Sanctuary and Verns Camp. Mokau Landing is the cheapest paid site at $8 and comes with a boat ramp and wheelchair access. Te Pakau (Eight Acre), Omahuru (Ogilvies) and Manganuku each charge $10. Waikaremoana Holiday Park, the one serviced campsite, lists a fee without a rate, and is the place to head for powered sites, hot showers and flush toilets.",
+      "Facilities elsewhere are basic. Flush toilets are limited to the holiday park, Omahuru (Ogilvies) and Manganuku, and most of the rest have non-flush toilets. Stream water is the usual supply, with untreated tap water at Orangihikoia and Te Taita A Makoro, so plan to boil or filter. Campfires are permitted at nine campsites under fire season rules, and Boulders has a barbecue. A campervan can reach 12 campsites; Boulders is listed for cars only and Verns Camp is reached on foot.",
+      "Only three campsites can be booked online through DOC, so for the other 11 you simply turn up. Anaura Bay Campsite, the largest at 81 sites with a dump station and untreated tap water, was marked closed in the data as of August 2026; confirm it has reopened before you plan around it. Four campsites let dogs in under some conditions, and the region has 38 DOC huts for longer trips.",
+    ],
+  },
+
+  "camping/fiordland": {
+    heading: "Three ways to camp in Fiordland National Park",
+    paragraphs: [
+      "All 13 DOC campsites in Fiordland lie inside Fiordland National Park, and they fall into three groups. The first is seven standard campsites you can drive to, all at $18 per adult per night: Cascade Creek, Henry Creek, Totara, Deer Flat, Kiosk Creek, Walker Creek and Upper Eglinton. Cascade Creek is the largest in the region, with 120 sites, a cooking shelter and wheelchair access.",
+      "Those drive-in sites are simple. Every one has non-flush toilets, and none lists showers, flush toilets or powered sites. Henry Creek, Totara, Deer Flat, Walker Creek and Upper Eglinton list stream water; Cascade Creek and Kiosk Creek list no water source, so fill up before you arrive. All but Henry Creek permit campfires under fire season rules. Walker Creek and Upper Eglinton list campervan and car access but not caravan, which matters if you are towing.",
+      "The second group is the three Great Walk campsites, Brod Bay, Iris Burn and Lake Mackenzie, reached only on foot. They are the most expensive in the region: adults pay $10 to $28 a night as NZ residents and $10 to $42 as international visitors. Each has a cooking shelter, non-flush toilets and untreated tap water, so you still need to carry a stove and treat your water.",
+      "The third group costs nothing. South Arm Campsite (Lake Manapouri) is reached by boat or car, Hall Arm Campsite only by boat, and Monowai Campsite by campervan or car, with a boat ramp and campfires allowed. DOC takes online bookings for ten campsites, leaving three that cannot be reserved this way, so have a fallback in mind. Rivers and lakes are the setting at ten of the 13, there are 261 unpowered sites in all, and the park has 55 DOC huts for those heading further in.",
+    ],
+  },
+
+  "camping/manawatu-whanganui": {
+    heading: "Boat-access camping in Whanganui National Park",
+    paragraphs: [
+      "Whanganui National Park holds 16 of the 20 DOC campsites in Manawatū/Whanganui, and most of them are reached only by boat. The region has 11 Great Walk campsites, and nine of those list boat as their only access: Ngaporo, Tīeke Marae/Kāinga, John Coull, Mangawaiiti, Ohauora, Mangapapa, Maharanui, Poukaria and Mangapurua. In all, 17 campsites are reached only on foot or by boat, against just three with campervan access.",
+      "The boat-access Great Walk sites each charge $12 to $19 per adult per night and share the same kit: a cooking shelter, non-flush toilets and untreated tap water. The two exceptions are Ohinepane and Whakahoro, Great Walk campsites at $10 to $19 that can also be reached by campervan, car or caravan and have boat ramps and wheelchair access. Ohinepane, in the Ohinepane Recreation Reserve, is the largest campsite in the region with 36 sites.",
+      "Away from the water, six backcountry campsites are walk-in: Atene Skyline, Hellawell's, Johnsons, Mangapurua Trig, Mosley's and Bettjemann. All but Atene Skyline also allow mountain bikes. Mosley's and Bettjemann are free, the other four have no fee listed, and the only facility at most of them is a non-flush toilet, so carry your water. Atene Skyline adds a cooking shelter.",
+      "Outside the national park, Pohangina Base Campsite in the Pohangina Valley area is the region's one standard campsite and the only one with hot showers and flush toilets, at $12 per adult. Piripiri Campsite, also in the Pohangina Valley area, has no fee or facilities listed, and Simpsons Domain Campsite in the Hunterville area was marked closed in the data as of August 2026. Of the 20, 12 can be booked online through DOC, the same as the number that charge a fee. Dogs are permitted in some form at just two, and the region has 43 DOC huts.",
+    ],
+  },
+
+  "camping/marlborough": {
+    heading: "Sounds, coast and inland campsites in Marlborough",
+    paragraphs: [
+      "Marlborough has 44 DOC campsites, and 37 are tagged coastal. The biggest clusters are in the Pelorus Sound/Te Hoiere and Kenepuru Sound area (15) and the Queen Charlotte Sound/Tōtaranui area (11), followed by the French Pass and D'Urville Island Scenic Reserves (6). Inland, Molesworth Recreation Reserve has Acheron Accommodation House, Molesworth Cob Cottage and Lake Tennyson, and Mount Richmond Forest Park has Onamalutu, Butchers Flat and Mill Flat.",
+      "A boat opens up much of the region: 25 campsites are reached only on foot or by boat. Ratimera Bay, Wharehunga Bay, Jacobs Bay, Ferndale and Blumine Island/Oruawairua are boat-only at $10 per adult per night, and South Arm Campsite is boat-only and free. Black Rock and Schoolhouse Bay, both $10, can be reached on foot or by mountain bike, and Schoolhouse Bay and Nydia also take boats. Moawhitu is free and reached by boat or 4WD. Expect non-flush toilets and either untreated tap water or stream water at these sites.",
+      "For drive-in camping, Whites Bay Campsite in the Blenheim area is the largest with 67 sites, at $15 with flush toilets and cold showers. Rarangi and Marfells Beach are also $15 with flush toilets and cold showers, and Marfells Beach has a boat ramp. Pelorus Bridge Campground, the only serviced campsite, sits at the top of the $10 to $27 range at $25 to $27 and has powered sites, hot showers and treated tap water. French Pass Campsite costs $18 to $20 and adds a jetty, while Onamalutu offers powered sites for $10. Robin Hood Bay is free with car access, and Mill Flat is free but needs a 4WD.",
+      "Booking matters here. DOC lists 20 campsites as bookable online, so more than half the 44 cannot be reserved that way, and six were marked closed when the data was taken in August 2026. Other campsites in the region include Mistletoe Bay, Cowshed Bay, Kenepuru Head and Bay of Many Coves. Dog owners have 12 campsites that allow dogs in some form, and the region also has 60 DOC huts.",
+    ],
+  },
+
+  "camping/nelson-tasman": {
+    heading: "Great Walk camping and lakeside sites in Nelson/Tasman",
+    paragraphs: [
+      "Great Walk campsites make up 25 of the 37 DOC campsites in Nelson/Tasman, which shapes how camping works here. Abel Tasman National Park has 17 campsites, Kahurangi National Park nine and Nelson Lakes National Park six. Coastal is the most common landscape tag (18), ahead of forest, rivers and lakes, and alpine.",
+      "Most Abel Tasman Great Walk campsites cost $21 per adult per night for NZ residents and $21 to $31 for international visitors, and are reached on foot or by boat; Mosquito Bay is boat only. Flush toilets are listed at Bark Bay, Mutton Cove, Onetahuti Bay, Whariwharangi Bay, Waiharakeke Bay and Anapai Bay, and campfires are allowed at several, including Bark Bay and Tōtaranui Great Walk Campsite. Tōtaranui Campground is different: a standard campsite with 269 sites, the largest in the region, reached by campervan, car, caravan or boat, at $18 to $20 with treated tap water, a dump station and cold showers.",
+      "On the Kahurangi side, Heaphy, Brown and Scotts Beach are Great Walk campsites at $19 for NZ residents and $19 to $28 for international visitors. Heaphy and Brown have flush toilets and take walkers and mountain bikers; Scotts Beach is on foot only and allows campfires. Nelson Lakes is the place for a vehicle: Kerr Bay, the only serviced campsite, charges $25 to $30 for powered sites, hot showers, flush toilets and treated tap water, while the two West Bay zones (Buller and Jetty) are $20 and Teetotal and Lake Rotoroa are $15.",
+      "Only two campsites are free, and Cobb River in the Cobb Valley is one, a basic site with stream water and campfires, reached by car or 4WD. Coldwater Stream in the Upper Wairau River area lists a fee and needs a 4WD or mountain bike. Kawatiri ($10) and Canaan Downs ($15) are cheaper standard options. With 31 campsites bookable online through DOC and only eight with campervan access, sort out transport and bookings together. The region also has 99 DOC huts.",
+    ],
+  },
+
+  "camping/northland": {
+    heading: "Coastal DOC camping in Northland",
+    paragraphs: [
+      "Northland's 14 DOC campsites are overwhelmingly coastal, with 12 tagged that way. They include Kapowairua (Spirits Bay) and Tapotupotu at Cape Reinga/Te Rerenga Wairua, Rarawa Beach in the Wharekāpu/Paxton Point Conservation Area, Maitai Bay on the Karikari Peninsula, Otamure Bay (Whananaki), Puriri Bay (Whangaruru North Head) and Uretiti Beach in the Waipū area. Urupukapuka Island Recreation Reserve has three more: Urupukapuka Bay, Cable Bay and Sunset Bay.",
+      "Uretiti Beach is the giant, with 300 sites at $18 per adult per night, hot showers, treated tap water (the only campsite here with it), a cooking shelter and wheelchair access. Showers are common: 11 of the 14 have them, mostly cold. Trounson Kauri Park Campground is the one serviced campsite, at $20 to $23, the top of the region's range, with powered sites, hot showers and flush toilets. Otamure Bay (Whananaki) and Puriri Bay (Whangaruru North Head) charge $20 and both have boat ramps.",
+      "The three Urupukapuka Island sites are reached only by boat and cost $18 to $20; Urupukapuka Bay and Cable Bay have cold showers, and all three have non-flush toilets and untreated tap water. Twilight Campsite in Te Paki Recreation Reserve is a free backcountry site reached on foot, and Raetea North Side Campsite in the Raetea Forest and Mangamuka Gorge Scenic Reserve is the other free option, a basic site with stream water. Puketī Recreation Area Campsite is the cheapest paid site at $10 and the only one where campfires are allowed.",
+      "A campervan can reach ten of the campsites, and Kapowairua (Spirits Bay), Tapotupotu and Rarawa Beach can also be reached on foot. Flush toilets are listed at four campsites: Maitai Bay, Kapowairua (Spirits Bay), Rarawa Beach and Trounson Kauri Park Campground. With 11 bookable online through DOC, three are left that are first come, first served. Northland has only seven DOC huts, against 946 unpowered campsite sites.",
+    ],
+  },
+
+  "camping/otago": {
+    heading: "From lake edges to hut lawns in Otago",
+    paragraphs: [
+      "Otago's 30 DOC campsites are spread widely. Mount Aspiring National Park has six, the Glenorchy area and the Greenstone and Caples Conservation Areas three each, and the rest sit in places as varied as the Queenstown area, the Catlins coastal area, the Moeraki area, Hāwea Conservation Park, the Makarora area, the Lindis Valley area and the St Bathans area. Rivers and lakes are the most common setting (17), followed by alpine (8).",
+      "The lakeside and valley campsites you can drive to mostly cost $15 to $18 per adult per night. Twelve Mile Delta in the Queenstown area is the largest, with 100 sites at $18 and a boat ramp; Moke Lake, Sylvan and Kinloch are also $18, and Kinloch has a jetty as well as a boat ramp. Kidds Bush Reserve in Hāwea Conservation Park, Cameron Flat in the Makarora area and Pleasant Flat in Mount Aspiring National Park are $15, and Pleasant Flat has flush toilets. Down on the coast, Tawanui ($10) and Purakaunui Bay ($15) in the Catlins coastal area are the only two campsites that allow campfires.",
+      "Walkers get a different set. Greenstone, McKellar and Mid Caples campsites (all on the lawn at the hut), Shelter Rock (lawn at hut) and Dart Campsite (near hut) cost $10 each, are reached on foot and have flush toilets and untreated tap water. Aspiring Campsite in the Matukituki Valley area is the cheapest in the region at $5. Routeburn Flats, the one Great Walk campsite, runs $10 to $28 for NZ residents and $10 to $42 for international visitors. Greenstone Saddle (listed in Fiordland National Park) and Beach Point at Walter Peak are free; the latter also takes boats and mountain bikes and has a jetty.",
+      "Further off the tar seal, Skippers ($10) needs a 4WD or mountain bike, and Macetown is free and reached on foot, by 4WD or by mountain bike. Homestead in Oteake Conservation Park, Lindis Pass Historic Hotel and St Bathans Domain are free and take campervans. DOC accepts online bookings at 16 of the 30, two were marked closed in the data as of August 2026, and dogs are allowed in some form at 12.",
+    ],
+  },
+
+  "camping/west-coast": {
+    heading: "Lakes, beaches and walk-in sites on the West Coast",
+    paragraphs: [
+      "The West Coast's 14 DOC campsites are spread thinly, almost one per locality. Only Lewis Pass Scenic Reserve has two, Marble Hill and Lake Daniell. The others each stand alone: Kōhaihai in Kahurangi National Park, Ballroom Overhang in Paparoa National Park, Slab Hut Creek in Victoria Forest Park, Goldsborough, Lyell, Lake Māhinapua, a campsite in Lake Kaniere Scenic Reserve, Lake Ianthe Matahi, Otto/MacDonalds at Franz Josef Glacier/Kā Roimata o Hine Hukatere, Gillespies Beach, Lake Paringa and Welcome Flat in Westland Tai Poutini National Park. Rivers and lakes are the setting at eight of them.",
+      "Only Ballroom Overhang is free; the other 13 charge between $10 and $20 per adult per night. Kōhaihai, Goldsborough, Lake Ianthe Matahi and Lake Daniell are at the bottom of that range at $10. Marble Hill, Slab Hut Creek, Welcome Flat and the Lake Kaniere Scenic Reserve site are $15, Lake Māhinapua, Otto/MacDonalds, Lyell and Lake Paringa are $18, and Gillespies Beach is $18 to $20.",
+      "Lake Māhinapua is the largest campsite, with 100 sites, and the only one with showers (cold), along with flush toilets, a cooking shelter and a boat ramp. Boat ramps also feature at Lake Kaniere, Otto/MacDonalds, Lake Ianthe Matahi and Lake Paringa. Flush toilets are listed at five campsites, and barbecues at Kōhaihai, Marble Hill, Lyell and Slab Hut Creek. Slab Hut Creek relies on stream water, and many others list untreated tap water, which you should boil or treat; Lake Māhinapua, Lake Kaniere, Otto/MacDonalds and Lake Ianthe Matahi list no water source at all.",
+      "Campervan access is listed at 10 campsites, while Gillespies Beach is listed for cars only. Ballroom Overhang, Lake Daniell and Welcome Flat are reached only on foot, and all three have non-flush toilets. All but two can be booked online through DOC, so reserving ahead is straightforward. Dogs are welcome in some form at four, and the region has 140 DOC huts for anyone carrying on into the hills.",
+    ],
+  },
+};

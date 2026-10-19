@@ -15,7 +15,7 @@ import { resolve } from "node:path";
 const root = resolve(import.meta.dirname, "..");
 const read = async (path) => JSON.parse(await readFile(resolve(root, path), "utf8"));
 const [facts, data, meta, prints] = await Promise.all(["lib/data/product-facts.json", "lib/data/hubs.json", "lib/data/hubs.meta.json", "lib/data/hubs.fingerprints.json"].map(read));
-const { hubs, hubGate, groundingErrors, proseFor, HUB_GATE } = await import("../lib/hubs.ts");
+const { hubs, hubGate, groundingErrors, proseFor, proseWords, HUB_GATE } = await import("../lib/hubs.ts");
 const { hubProse } = await import("../lib/hub-prose.ts");
 
 /* Shape and provenance ------------------------------------------------------------------------- */
@@ -63,6 +63,15 @@ for (const hub of hubs) {
   assert.ok(hub.facts.every((fact) => fact.key && fact.label && fact.value !== "" && fact.value !== null), `${hub.id} has an empty fact`);
 }
 
+/* Map outline (lib/data/nz-outline.json, scripts/build-nz-outline.mjs) ------------------------------ */
+
+const outline = await read("lib/data/nz-outline.json");
+assert.equal(outline.licence, "Public domain", "The map outline must come from a public-domain source");
+assert.match(outline.sourceUrl, /^https:\/\/www\.naturalearthdata\.com\//, "The map outline must name its Natural Earth source");
+assert.ok(outline.rings.length > 0 && outline.rings.every((ring) => ring.length >= 8 && ring.length % 2 === 0), "The map outline has a malformed ring");
+const { minLon, maxLon, minLat, maxLat } = outline.bounds;
+for (const hub of hubs) for (const [lat, lon] of hub.points) assert.ok(lon >= minLon && lon <= maxLon && lat >= minLat && lat <= maxLat, `${hub.id} has a point outside the map outline`);
+
 /* Prose: grounding, copying and house rules ----------------------------------------------------- */
 
 const ids = new Set(hubs.map((hub) => hub.id));
@@ -80,8 +89,35 @@ const copiesDescription = (text) => {
 };
 const strings = (value) => typeof value === "string" ? [value] : Array.isArray(value) ? value.flatMap(strings) : value && typeof value === "object" ? Object.values(value).flatMap(strings) : [];
 
-const failures = [];
+/**
+ * Templated prose: a sentence whose shape (names and numbers masked) appears in two hubs is the
+ * "swap the region name" failure the plan forbids. Short sentences are exempt.
+ */
+const sentenceStarters = new Set("a an and as at be before but by check do dont each every for from get give go how if in is it its keep know leave make most no not on once one or plan read set so start stay take that the their then there these they this those to treat two use used using what when where which who why with without you your".split(" "));
+const skeleton = (sentence) => sentence
+  .normalize("NFD").replace(/\p{M}/gu, "")
+  .replace(/\$\s?[\d,.]+/g, "#")
+  .replace(/\b\d[\d,.]*\b/gu, "#")
+  .replace(/\p{Lu}[\p{L}'’-]*/gu, (word) => (sentenceStarters.has(word.toLowerCase()) ? word : "•"))
+  .toLowerCase().replace(/[^a-z0-9•# ]/g, "").replace(/\s+/g, " ")
+  .replace(/•(\s+•)+/g, "•").replace(/#(\s+#)+/g, "#").trim();
+const shapes = new Map();
 for (const hub of hubs) {
+  for (const paragraph of proseFor(hub)?.paragraphs ?? []) {
+    for (const sentence of paragraph.split(/(?<=[.!?])\s+/)) {
+      const shape = skeleton(sentence);
+      if (shape.split(" ").length < 8) continue;
+      shapes.set(shape, [...new Set([...(shapes.get(shape) ?? []), hub.id])]);
+    }
+  }
+}
+
+/** While writing one kind of hub, `HUBS_ONLY=huts npm run hubs:check` reports only that kind's prose. */
+const only = process.env.HUBS_ONLY;
+const failures = [];
+for (const [shape, ids] of shapes) if (ids.length > 1 && (!only || ids.some((id) => id.startsWith(`${only}/`)))) failures.push(`the same sentence shape appears in ${ids.join(", ")}: "${shape}"`);
+for (const hub of hubs) {
+  if (only && hub.kind !== only) continue;
   const prose = proseFor(hub);
   for (const text of [...strings(hub), ...strings(prose ?? {})]) {
     if (text.length > 80 && copiesDescription(text)) failures.push(`${hub.id} repeats source description text: "${text.slice(0, 80)}…"`);
@@ -91,6 +127,7 @@ for (const hub of hubs) {
   if (/—|\\u2014/.test(all)) failures.push(`${hub.id} prose contains an em dash`);
   if (/offline map|offline-map/i.test(all)) failures.push(`${hub.id} prose says "offline map"`);
   if (hub.kind === "freedom-camping" && !/council bylaw/i.test(all)) failures.push(`${hub.id} prose must say these are DOC notices, not council bylaws`);
+  if (hub.kind === "freedom-camping" && !(prose.sources ?? []).some((source) => /council/i.test(source.label))) failures.push(`${hub.id} prose must cite the council page for council land`);
   for (const source of prose.sources ?? []) if (!/^https:\/\/[a-z0-9.-]+\.(?:govt\.nz|org\.nz)\//.test(source.url)) failures.push(`${hub.id} cites ${source.url}, which is not an official New Zealand source`);
   for (const error of groundingErrors(hub, prose)) failures.push(error);
 }
@@ -122,4 +159,4 @@ const built = rows.filter((row) => row.gate.built);
 const indexable = built.filter((row) => row.gate.indexable);
 const byKind = (list) => Object.entries(list.reduce((counts, { hub }) => ({ ...counts, [hub.kind]: (counts[hub.kind] ?? 0) + 1 }), {})).map(([kind, count]) => `${count} ${kind}`).join(", ") || "none";
 console.log(`Hub audit passed: ${hubs.length} hub records from data as of ${data.dataAsOf}. Built ${built.length} (${byKind(built)}); indexable ${indexable.length} (${byKind(indexable)}); thresholds ${JSON.stringify(HUB_GATE)}.`);
-if (process.env.HUBS_VERBOSE) for (const { hub, gate } of rows) console.log(`  ${hub.id}: ${gate.indexable ? "indexable" : gate.built ? "noindex" : "not built"}${gate.reasons.length ? ` (${gate.reasons.join("; ")})` : ""}`);
+if (process.env.HUBS_VERBOSE) for (const { hub, gate } of rows) if (!only || hub.kind === only) console.log(`  ${hub.id}: ${gate.indexable ? "indexable" : gate.built ? "noindex" : "not built"}, ${proseWords(hub)} prose words${gate.reasons.length ? ` (${gate.reasons.join("; ")})` : ""}`);

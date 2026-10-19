@@ -5,6 +5,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import credits from "@/lib/image-credits.json";
 import dataMeta from "@/lib/data/hubs.meta.json";
+import outline from "@/lib/data/nz-outline.json";
 import { articleHref, articles } from "@/lib/site";
 import { mainData } from "@/lib/analytics";
 
@@ -85,6 +86,12 @@ export default function CreditsPage() {
                 <td>{source.licenceUrl ? <a href={source.licenceUrl}>{licenceLabel(source.licence)}</a> : licenceLabel(source.licence)}{source.termsUrl ? <> (<a href={source.termsUrl}>terms</a>)</> : null}</td>
                 <td>{source.files.join(", ")}</td>
               </tr>)}
+              <tr>
+                <th scope="row"><a href="https://www.naturalearthdata.com/">Natural Earth</a></th>
+                <td>Coastline and lake outlines for the region maps, simplified by KiwiCamping.</td>
+                <td><a href={outline.licenceUrl}>{outline.licence}</a></td>
+                <td>1:10m Admin 0 countries, 1:10m lakes</td>
+              </tr>
             </tbody>
           </table>
         </div>
