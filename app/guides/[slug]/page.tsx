@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { GuideArticle } from "@/components/guide-article";
 import { SITE_URL, getArticle, guideArticles, sitePath } from "@/lib/site";
-import { seoLanguageTags } from "@/lib/seo";
+import { guideTitle, seoLanguageTags } from "@/lib/seo";
 
 // Articles with a legacyPath are served at their existing campingapp.nz URL instead, so they are
 // deliberately absent here — one page, one live URL.
@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const item = getArticle(slug);
   if (!item || item.legacyPath) return {};
   return {
-    title: item.title,
+    title: guideTitle(item.title),
     description: item.description,
     alternates: { canonical: `/guides/${item.slug}/`, languages: seoLanguageTags(`/guides/${item.slug}`) },
     openGraph: {

@@ -305,7 +305,7 @@ export const migratedArticles: Article[] = [
     slug: "camping-wastewater-rubbish-new-zealand",
     legacyPath: "/dump-stations-nz.html",
     title: "Dump Stations NZ: Locations by Region, Fees and Rules",
-    description: "Where New Zealand's dump stations are, region by region, which ones are free, how to empty a cassette and grey water properly, and the fine for dumping waste.",
+    description: "Where New Zealand's dump stations are by region, which ones are free, how to empty a cassette and grey water properly, and the fine for dumping waste.",
     category: "Rules & safety",
     region: "New Zealand camps",
     readTime: 12,

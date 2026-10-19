@@ -195,11 +195,11 @@ export const articleFaqs: Record<string, readonly (readonly [string, string])[]>
   ],
   "kiwicamping-offline-data-guide": [
     ["What works in KiwiCamping without reception?", "The place directory is bundled with the app, so names, categories, descriptions, fees, facilities, opening hours and conditions all open with no signal. Search, filters and your saved places work offline too."],
-    ["What needs a connection?", "The live services: weather, routing and directions, Street View, place photos and provider booking pages. Those are fetched when asked for, so the place screen still opens without them."],
+    ["What needs a connection?", "The live services: weather, routing and directions, Look Around, place photos and provider booking pages. Those are fetched when asked for, so the place screen still opens without them."],
   ],
   "kiwicamping-weather-look-around": [
     ["Can you see the weather for a specific campsite?", "Yes. Current conditions and the forecast sit on each place screen and beside each stop in a trip, so a choice between two camps can be made with the sky in mind rather than a regional forecast."],
-    ["What is Street View useful for when choosing a campsite?", "Seeing the entrance and the road surface before you commit a van to a turnoff. Where Apple's Look Around imagery covers a road, it opens straight from the place screen, which answers the access question a listing cannot."],
+    ["What is Look Around useful for when choosing a campsite?", "Seeing the entrance and the road surface before you commit a van to a turnoff. Where Apple's Look Around imagery covers a road, it opens straight from the place screen, which answers the access question a listing cannot."],
   ],
   "kiwicamping-currency-place-costs": [
     ["Can KiwiCamping show prices in my own currency?", "Yes. Choose your currency in settings and set the conversion rate, and reported costs appear in that currency alongside the New Zealand dollar figure."],

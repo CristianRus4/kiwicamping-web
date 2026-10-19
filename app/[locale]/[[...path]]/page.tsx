@@ -4,7 +4,7 @@ import { LocalizedArticle, LocalizedGuides, LocalizedHome, LocalizedInformationP
 import { GuideArticle } from "@/components/guide-article";
 import { SITE_URL, getArticleByLegacyPath, legacyArticles , sitePath} from "@/lib/site";
 import { getTranslation, isArticleTranslated, isLocale, isTranslated, localeCodes, localizedArticles } from "@/lib/localized";
-import { defaultOgLocale, ogLocale, seoLanguageTags } from "@/lib/seo";
+import { defaultOgLocale, guideTitle, ogLocale, seoLanguageTags } from "@/lib/seo";
 import { smartBannerContent } from "@/lib/app-store";
 
 export const dynamicParams = false;
@@ -29,7 +29,7 @@ export async function generateMetadata({params}:{params:Promise<{locale:string;p
   const {locale,path=[]}=await params;
   const legacy=getArticleByLegacyPath(`/${locale}`);
   if(legacy)return{
-    title:legacy.title,
+    title:guideTitle(legacy.title),
     description:legacy.description,
     alternates:{canonical:legacy.legacyPath},
     openGraph:{type:"article",siteName:"KiwiCamping",locale:"en_NZ",title:legacy.title,description:legacy.description,url:`${SITE_URL}${legacy.legacyPath}`,images:[{url:legacy.image,alt:legacy.imageAlt}]},

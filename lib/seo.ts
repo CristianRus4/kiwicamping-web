@@ -9,6 +9,15 @@ export const defaultHreflang = "en-NZ";
 export const defaultOgLocale = "en_NZ";
 
 /**
+ * A guide's <title>. The layout appends " | KiwiCamping", but a title that leads with its search
+ * query and still runs past about 60 characters gets truncated in results, cutting the useful part.
+ * Long titles therefore drop the brand suffix rather than the words people searched for.
+ */
+export function guideTitle(title: string): string | { absolute: string } {
+  return title.length + " | KiwiCamping".length <= 60 ? title : { absolute: title };
+}
+
+/**
  * The reciprocal hreflang set for one page, given its path below the locale root.
  *
  * Every page exists in every language, so each one advertises all seven URLs plus x-default. Google
@@ -76,7 +85,7 @@ const application = {
     "Smart and custom collections",
     "Multi-stop road trip planner with distance, directions, dates and notes",
     "Weather on every place and every trip stop",
-    "Standard, satellite and 3D maps with Street View",
+    "Standard, satellite and 3D maps with Apple Look Around",
     "Reported costs converted into your own currency",
   ],
 };
