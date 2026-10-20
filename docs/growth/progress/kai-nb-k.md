@@ -10,7 +10,7 @@ Working files in `/tmp/nbk` (batches/nXX.input.json English, batches/nXX/<slug>.
 negcheck.py, merge.py, complete.py gate mirror). Queue order file: `/tmp/nbk-queue.json` (recreate from GSC pages-3m.tsv).
 
 ## Done
-n01-n10 (50 guides, nb 71/85 complete). n01-n03: doc-campsites-new-zealand-guide, camping-fees-new-zealand-2026, best-nz-camping-apps,
+n01-n11 (55 guides, nb 76/85 complete). n01-n03: doc-campsites-new-zealand-guide, camping-fees-new-zealand-2026, best-nz-camping-apps,
 campfire-rules-new-zealand, best-time-camping-new-zealand, where-to-camp-in-new-zealand, self-contained-campervan-green-warrant,
 freedom-camping-rules-new-zealand, camping-wastewater-rubbish-new-zealand, freedom-camping-new-zealand-guide,
 beer-wine-coffee-prices-new-zealand, holiday-parks-new-zealand-guide, scenic-campsites-new-zealand,
@@ -27,10 +27,11 @@ n09 (alone): christchurch-tekapo-aoraki-road-trip, camping-rules-local-councils-
 new-zealand-severe-weather-camping, one-lane-bridges-gravel-roads-new-zealand.
 n10 (alone): winter-driving-new-zealand-campervan, kiwicamping-currency-place-costs, kiwicamping-filters-guide,
 kiwicamping-offline-data-guide, kiwicamping-weather-look-around.
+n11 (alone): plan-trip-kiwicamping, save-places-kiwicamping, winter-camping-new-zealand, fiordland-camping-road-trip,
+north-island-two-week-road-trip.
 
 ## Next
-n11..n13 (14 guides left, working alone): n11 plan-trip-kiwicamping, save-places-kiwicamping,
-winter-camping-new-zealand, fiordland-camping-road-trip, north-island-two-week-road-trip; n12 queenstown-glenorchy-camping,
+n12..n13 (9 guides left, working alone): n12 queenstown-glenorchy-camping,
 south-island-two-week-road-trip, southern-scenic-route-camping, wellington-wairarapa-camping-loop, west-coast-south-island-road-trip;
 n13 campervan-budget-new-zealand, food-fuel-resupply-new-zealand-road-trip.
 Pipeline: draft to /tmp/nbk/batches/nXX/<slug>.json (inputs in nXX.input.json), `python3 /tmp/nbk/merge.py nXX`,
