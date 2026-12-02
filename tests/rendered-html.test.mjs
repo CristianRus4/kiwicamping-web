@@ -17,7 +17,8 @@ const locales=liveLocales;
 
 const {server,port}=await startProdServer({port:0,host:"127.0.0.1",outDir:"dist",noCompression:true,purpose:"prerender"});
 after(()=>new Promise((resolve,reject)=>server.close(error=>error?reject(error):resolve())));
-async function fetchPage(path="/"){return fetch(`http://127.0.0.1:${port}${path}`,{headers:{accept:"text/html"}})}
+// Retried once: the server closes idle keep-alive sockets, and a test that reads files for a few seconds before its first request can meet a closed one.
+async function fetchPage(path="/"){const url=`http://127.0.0.1:${port}${path}`,init={headers:{accept:"text/html",connection:"close"}};try{return await fetch(url,init)}catch{return fetch(url,init)}}
 async function entries(){const directory=new URL("../lib/content/",import.meta.url);const sources=await Promise.all((await readdir(directory)).filter(name=>name.endsWith(".ts")).map(name=>readFile(new URL(name,directory),"utf8")));return sources.flatMap(source=>[...source.matchAll(/slug:\s*"([^"]+)"(?:,\s*legacyPath:\s*"([^"]+)")?/g)].map(match=>({slug:match[1],legacyPath:match[2]})))}
 
 /** Every URL campingapp.nz ranks on today. These must keep resolving after the rebuild. */
