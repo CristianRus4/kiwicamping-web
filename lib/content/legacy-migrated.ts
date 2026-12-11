@@ -572,8 +572,8 @@ export const migratedArticles: Article[] = [
   a({
     slug: "scenic-campsites-new-zealand",
     legacyPath: "/top-scenic-campsites-nz.html", hubs: ["camping"],
-    title: "Best Scenic Campsites in New Zealand, Region by Region",
-    description: "24 DOC campsites with standout views, from Tapotupotu to Mavora Lakes, with each one's 2026 adult fee, vehicle access and whether to book ahead.",
+    title: "Best Camping Spots in NZ: 24 Scenic DOC Campsites by Region",
+    description: "The best camping spots in New Zealand for the view: 24 DOC campsites from Tapotupotu to Mavora Lakes, with each one's adult fee, vehicle access and booking.",
     category: "Camping guides",
     region: "New Zealand",
     readTime: 13,

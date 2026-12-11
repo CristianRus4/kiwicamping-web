@@ -56,6 +56,7 @@ const targets: LinkTarget[] = [
   { pattern: /\bone-lane bridges?\b|\bgravel roads?\b/i, slug: "one-lane-bridges-gravel-roads-new-zealand" },
   { pattern: /\bWarrant of Fitness\b|\bWoF\b/, slug: "wof-registration-campervan-new-zealand" },
   { pattern: /\boverseas (?:driver )?licence\b/i, slug: "overseas-driver-licence-new-zealand" },
+  { pattern: /\bdrive a campervan on a car licence\b/i, slug: "can-i-drive-a-campervan-on-a-car-licence-nz" },
   { pattern: /\bdriving on the left\b|\bleft-hand side\b/i, slug: "left-side-driving-new-zealand" },
   { pattern: /\bspeed limits?\b/i, slug: "speed-limits-new-zealand-visitors" },
   { pattern: /\btowing a caravan\b|\btow(?:ing)? a caravan\b/i, slug: "towing-caravan-new-zealand" },

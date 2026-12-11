@@ -40,7 +40,7 @@ export const articleFaqs: Record<string, readonly (readonly [string, string])[]>
     ["Is a holiday park membership worth it in New Zealand?", "The TOP 10 Club costs $55 for two years and takes 10 percent off each TOP 10 stay, up to $40 a stay, so it pays for itself once you spend about $550 at TOP 10 parks. That suits a long trip; for a weekend it rarely does."],
   ],
   "scenic-campsites-new-zealand": [
-    ["Which New Zealand campsites have the best views?", "Among DOC campsites, standouts include Tapotupotu near Cape Reinga, Waikawau Bay on the Coromandel, Tōtaranui in Abel Tasman, Lake Māhinapua on the West Coast, Kinloch on Lake Wakatipu and Cascade Creek on the Milford Road. Those six charge $18 to $23 per adult per night."],
+    ["What are the best camping spots in New Zealand?", "For the view from the tent, standouts among DOC campsites include Tapotupotu near Cape Reinga, Waikawau Bay on the Coromandel, Tōtaranui in Abel Tasman, Lake Māhinapua on the West Coast, Kinloch on Lake Wakatipu and Cascade Creek on the Milford Road. Those six charge $18 to $23 per adult per night."],
     ["Do scenic campsites need booking?", "Most popular DOC sites take online bookings and fill for summer weekends and January. Maitai Bay, Tapotupotu, Kapowairua (Spirits Bay), Ahuriri Bridge and Twelve Mile Delta were not taking bookings in October 2026, so arrive early in the day."],
   ],
 
@@ -86,7 +86,7 @@ export const articleFaqs: Record<string, readonly (readonly [string, string])[]>
     ["How long do you have to wait for a flooded river to drop?", "Often only hours. Most New Zealand rivers rise and fall quickly after rain, so an overnight wait usually solves it, which is why the huts are stocked for it and why turning back is a normal outcome rather than a failure."],
   ],
   "winter-driving-new-zealand-campervan": [
-    ["Do you need snow chains in New Zealand?", "On the alpine passes and access roads in winter, yes, and on some roads they are a legal requirement to proceed. Rental campervans usually carry them, and knowing how to fit them in the dark is the part people skip."],
+    ["Do you need snow chains for a campervan in New Zealand?", "In winter, yes, on any trip over an alpine pass or up a ski field road. Chains can be made compulsory on the Milford road, the Crown Range, the Lindis and Arthur's Pass when there is snow or ice, and some rental agreements require you to carry them all winter. Ask the rental company for chains that fit your van, often for a daily fee, and practise fitting them before you need them."],
     ["Which New Zealand roads close in winter?", "The alpine passes and ski access roads are the ones that close or go chain-only, particularly the Crown Range, the Lindis, Arthur's Pass, the Desert Road and the Milford road. NZTA publishes live status and it changes through the day."],
   ],
   "new-zealand-road-signs-visitors": [
@@ -303,6 +303,7 @@ export const articleFaqs: Record<string, readonly (readonly [string, string])[]>
   ],
   "new-zealand-road-trip-fuel-cost-2026": [
     ["How much does fuel cost in New Zealand?", "Regular 91 averaged $3.54 a litre in the week dated 9 October 2026 (MBIE), so 1,000 km at 11 L/100 km costs about $390 in fuel. Prices climb noticeably in remote areas, and diesel vehicles also pay road user charges, which people forget to budget."],
+    ["How much does fuel cost for a campervan road trip in New Zealand?", "At 12 L/100 km, a 2,000 km campervan trip uses about 240 litres, which costs about $850 at the $3.54 a litre MBIE reported for regular 91 in the week dated 9 October 2026. A diesel campervan pays less at the pump but also pays road user charges by the kilometre, so add those before comparing."],
     ["How do you estimate fuel for a New Zealand road trip?", "Take the route distance, add a third for detours and terrain, then divide by your vehicle's real consumption rather than its brochure figure. A campervan into a headwind on a hilly highway will not meet its rated economy."],
   ],
   "public-transport-costs-new-zealand-2026": [
@@ -319,6 +320,7 @@ export const articleFaqs: Record<string, readonly (readonly [string, string])[]>
   ],
   "camping-fees-new-zealand-2026": [
     ["How much does camping cost per night in New Zealand?", "From free at basic DOC campsites, through $10 to $20 an adult at standard sites and $25 at serviced sites, to holiday parks that often charge per site. Because DOC charges per adult, two similar-looking prices can mean very different totals for a family."],
+    ["How much do campsites cost in New Zealand?", "DOC basic campsites are free, standard sites cost $10 to $20 an adult a night and serviced sites about $25, for the 2026/27 season. Holiday park sites usually run $25 to $80 a night, often priced per site, so a family can pay less at a holiday park than at a DOC site that charges per adult."],
     ["Is camping in New Zealand cheaper than staying in hostels?", "Per night, clearly. Across a whole trip the answer depends on the vehicle, because the rental and fuel that make cheap sites reachable usually cost more than the accommodation they replace."],
   ],
   "christmas-summer-camping-new-zealand-2026-27": [

@@ -40,6 +40,10 @@ export const smokingArticles: Article[] = [
         "The cheapest packs of 20 cost about $37 to $42, mid-range and premium brands $45 to $55, and a pack of 25 runs from about $50 for a value brand to $68 for a premium one. Cigarettes come only in packs of 20 or 25, and a carton is simply ten packs at the same price each, so buying in bulk saves nothing.",
         "The brand sets the price, not the town, so an Auckland supermarket and a West Coast dairy charge much the same, give or take a dollar or two. Every pack is the same plain dark olive colour with large health warnings, so the brand name in small print is how you tell them apart.",
       ], ["Value 20s about $37 to $42", "Premium 20s up to about $55", "No discount for a carton"]),
+      s("What are the cheapest cigarettes in New Zealand?", [
+        "The cheapest legal cigarettes in New Zealand are value brands at about $37 to $42 for a pack of 20. In the recommended retail prices British American Tobacco reported to the Ministry of Health for 2025, its cheapest packs of 20 were Rothmans Blue and Rothmans Red at $35.90 and Rothmans Long Red at $36.50, against $43.50 for Club and $49 for Holiday. Tobacco tax rose again on 1 January 2026, so expect to pay a little more than those figures on the shelf.",
+        "The cheapest place to buy is any shop that stocks your brand, because a value pack costs much the same in a supermarket, a dairy or a petrol station. Packs offered for $13 to $15 are smuggled cigarettes that skip the excise of about $30 a pack. They are illegal to sell, and Customs can seize them.",
+      ], ["Value 20s about $37 to $42", "Rothmans: cheapest BAT brand in 2025", "$15 packs are smuggled"]),
       s("Rolling tobacco and other tobacco", [
         "Rolling tobacco is taxed by weight, so it is no longer the cheap option it once was. A 30 g pouch costs about $80 to $105 and a 50 g pouch proportionally more, and papers and filter tips add a few dollars. Per cigarette it works out about the same as a value pack of 20.",
         "Cigars, cigarillos and pipe tobacco carry the same weight-based tax and are sold mostly by tobacconists and some bottle stores. Heated tobacco sticks for devices such as IQOS are taxed at a lower rate than cigarettes, but fewer shops stock them.",
@@ -59,6 +63,7 @@ export const smokingArticles: Article[] = [
       s("Keeping the cost down on a trip", [
         "Prices barely change between towns, so there is little to gain from shopping around. What helps is planning: the West Coast, Fiordland, the East Cape and Stewart Island have few shops, and a small store may stock only a couple of brands, so buy enough of yours before a long stretch.",
         "Keep packs and pouches dry and out of the sun in the van, and carry a pocket ashtray, because butts are litter and a fire risk in summer. Rental campervans and holiday park cabins are smokefree inside, and a cleaning fee for smoke in a rental can run to several hundred dollars.",
+        "Where you sleep matters more than where you buy: a free or low-cost campsite found with one of the best camping apps for New Zealand saves more in a night than shopping around saves in a week.",
       ], ["Buy before remote stretches", "Carry a pocket ashtray", "No smoking inside rentals"]),
       s("Where to buy, and where to smoke", [
         "Cigarettes are sold in supermarkets, dairies, petrol stations and many bottle stores, always from a closed cabinet behind the counter, and you must be 18 to buy them. The guide on where to buy cigarettes and vapes covers the shops, ID and remote areas, and the rules guide covers smokefree places and fines.",
@@ -66,11 +71,13 @@ export const smokingArticles: Article[] = [
       ]),
     ],
     faq: [
+      ["What are the cheapest cigarettes in New Zealand?", "Value brands at about NZ$37 to $42 for a pack of 20. British American Tobacco's 2025 recommended prices put Rothmans Blue and Rothmans Red at $35.90 for 20, and tobacco tax rose again on 1 January 2026, so shelf prices are now a little higher."],
       ["How much is a pack of cigarettes in New Zealand?", "About NZ$37 to $55 for a pack of 20 and $50 to $68 for a pack of 25, depending on the brand. A 30 g pouch of rolling tobacco is about $80 to $105, and prices rise each January when tobacco tax goes up."],
       ["Is it cheaper to bring cigarettes into New Zealand duty free?", "Only for a small amount: each traveller aged 17 or over can bring 50 cigarettes or 50 g of tobacco duty free. Anything more must be declared and is charged duty and GST, which brings it close to the price in a New Zealand shop."],
     ],
     sources: [
       customsAllowances,
+      { label: "Ministry of Health: British American Tobacco cigarette sales and prices, 2025", url: "https://www.health.govt.nz/system/files/2026-08/BAT-Sales-Cigarettes-2025.pdf" },
       { label: "New Zealand Customs: tobacco excise rates from 1 January 2026", url: "https://www.customs.govt.nz/about-us/news/important-notices-archive/important-notices-archive-2025/new-excise-duty-rates-for-tobacco-products-from-1-january-2026" },
       smokefreeLaws,
     ],
@@ -118,6 +125,7 @@ export const smokingArticles: Article[] = [
       ]),
     ],
     faq: [
+      ["Is vaping legal in New Zealand?", "Yes. Anyone 18 or over can buy and use a vape, but single-use disposables have not been sold since June 2025, and dairies, petrol stations and supermarkets sell only tobacco, mint and menthol flavours. Vaping is banned wherever smoking is, including indoors in public places and in a car with anyone under 18."],
       ["Can I bring a vape to New Zealand?", "Yes. You can bring a vape and a personal supply of e-liquid or pods. Carry the device and batteries in your cabin bag, not in checked luggage, and do not use it on the plane. Disposable vapes are no longer sold in New Zealand, so a refillable device is easier to keep going."],
       ["Did New Zealand ban cigarettes?", "No. A law that would have banned sales to anyone born after 2008 was repealed in 2024 before it took effect. Anyone 18 or over can buy cigarettes, tobacco and vapes, with ID if they look under 25."],
     ],
