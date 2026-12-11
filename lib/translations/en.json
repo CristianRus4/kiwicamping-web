@@ -288,6 +288,7 @@
     "doc-campsite-rules": "In the <a>KiwiCamping app</a> every DOC campsite shows its category, fee, facilities and booking details, so you can check a site before you arrive.",
     "alcohol-fatigue-driving-new-zealand": "To build rest into the plan, the <a>KiwiCamping app</a> shows the distance of every leg between your stops, so you can keep the first days short and stop for the night before you get tired.",
     "eating-out-new-zealand-prices-2026": "To balance meals out with cheaper nights, the <a>KiwiCamping app</a> shows each campsite's fee before you arrive, in your own currency alongside the New Zealand dollar figure.",
+    "doc-hut-great-walk-booked-out": "When the hut you wanted is full, the <a>KiwiCamping app</a> lists DOC huts and campsites with their fees and whether they take bookings, so you can find another place to stay near the track.",
     "doc-huts-new-zealand-guide": "To plan a tramp around them, save huts as stops in the <a>KiwiCamping app</a>, which keeps them in order with dates, notes and the weather for each one.",
     "best-time-camping-new-zealand": "Whenever you go, the <a>KiwiCamping app</a> shows the current weather and forecast on every campsite and beside each stop of your trip.",
     "public-transport-costs-new-zealand-2026": "If you are heading beyond the city, the <a>KiwiCamping app</a> maps DOC campsites, huts and holiday parks across both islands, with fees and facilities on every place.",
@@ -8819,10 +8820,10 @@
     },
     "eating-out-new-zealand-prices-2026": {
       "title": "Eating Out in NZ: 2027 Meal and Coffee Prices",
-      "description": "What eating out costs in New Zealand in 2026: a cappuccino $5 to $7.50, a cheap meal $18 to $50, dinner for two $100 to $200, and how to budget it.",
+      "description": "Eating out in New Zealand: a cappuccino $5 to $7.50, a cheap meal $18 to $50 and dinner for two $100 to $200, from ranges updated June 2026, and how to budget it.",
       "region": "New Zealand towns and cities",
       "imageAlt": "Cafe meal and coffee in New Zealand",
-      "intro": "Eating out ranges from a bakery lunch to a three-course city dinner. The national figures provide useful scale, while exact venues and resort towns can sit outside them.",
+      "intro": "In New Zealand a cafe cappuccino costs about NZ$5 to $7.50, a meal at an inexpensive restaurant $18 to $50 and a three-course dinner for two at a mid-range restaurant $100 to $200, from community price ranges updated in June 2026. Bakeries, food courts and takeaway counters are the cheaper middle option, while waterfronts and resort towns sit above these ranges.",
       "sections": [
         {
           "heading": "Choose which meal matters",
@@ -9128,7 +9129,7 @@
     },
     "accommodation-costs-new-zealand-2026": {
       "title": "NZ Accommodation Costs 2027: Hostels, Cabins and Hotels",
-      "description": "What dorm beds, holiday park cabins and private rooms cost in New Zealand in 2026, and what each price band includes, so you can budget each night.",
+      "description": "A dorm bed costs about NZ$30 to $75 a night in New Zealand, a holiday park cabin $85 to $155 and a mid-range hotel $180 to $400, from 2026 prices. What each band includes.",
       "region": "New Zealand",
       "imageAlt": "New Zealand accommodation overlooking mountains",
       "intro": "In New Zealand a hostel dorm bed costs about NZ$30 to $75 a night, a holiday park cabin $85 to $155, a budget private room $110 to $220 and a mid-range hotel room $180 to $400, and Queenstown, school holidays and event nights can go higher. Price depends on the date and destination more than the national label: a shared-bathroom cabin can beat a hostel private room, while a remote mountain location can exceed a city hotel.",
@@ -14861,7 +14862,47 @@
             "Try the other direction",
             "Pick a quieter date or walk",
             "Carry a tent for first come huts"
-          ]
+          ],
+          "table": {
+            "caption": "Nearby multi-day walks to look at when a Great Walk is full. Booking rules differ from hut to hut and have changed in recent seasons, so check each track's DOC page before you go. Checked 11 December 2026.",
+            "head": [
+              "Great Walk",
+              "Nearby walk to try",
+              "Where it is"
+            ],
+            "rows": [
+              [
+                "Milford Track",
+                "Hollyford Track",
+                "Fiordland, from the Hollyford Road off the Milford Road"
+              ],
+              [
+                "Routeburn Track",
+                "Greenstone and Caples Tracks",
+                "Near Glenorchy; the Greenstone meets the Routeburn at Lake Howden"
+              ],
+              [
+                "Abel Tasman Coast Track",
+                "Abel Tasman Inland Track",
+                "The hills of the same national park"
+              ],
+              [
+                "Heaphy Track",
+                "Wangapeka Track",
+                "Kahurangi National Park, like the Heaphy"
+              ],
+              [
+                "Tongariro Northern Circuit",
+                "Round the Mountain Track",
+                "Around Ruapehu, sharing Waihohonu Hut"
+              ],
+              [
+                "Rakiura Track",
+                "North West Circuit",
+                "Rakiura/Stewart Island"
+              ]
+            ]
+          }
         },
         {
           "heading": "Changes, refunds and bad weather",

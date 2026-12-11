@@ -273,6 +273,7 @@ export const introCtaStrings = {
   "doc-campsite-rules": "In the <a>KiwiCamping app</a> every DOC campsite shows its category, fee, facilities and booking details, so you can check a site before you arrive.",
   "alcohol-fatigue-driving-new-zealand": "To build rest into the plan, the <a>KiwiCamping app</a> shows the distance of every leg between your stops, so you can keep the first days short and stop for the night before you get tired.",
   "eating-out-new-zealand-prices-2026": "To balance meals out with cheaper nights, the <a>KiwiCamping app</a> shows each campsite's fee before you arrive, in your own currency alongside the New Zealand dollar figure.",
+  "doc-hut-great-walk-booked-out": "When the hut you wanted is full, the <a>KiwiCamping app</a> lists DOC huts and campsites with their fees and whether they take bookings, so you can find another place to stay near the track.",
   "doc-huts-new-zealand-guide": "To plan a tramp around them, save huts as stops in the <a>KiwiCamping app</a>, which keeps them in order with dates, notes and the weather for each one.",
   "best-time-camping-new-zealand": "Whenever you go, the <a>KiwiCamping app</a> shows the current weather and forecast on every campsite and beside each stop of your trip.",
   "public-transport-costs-new-zealand-2026": "If you are heading beyond the city, the <a>KiwiCamping app</a> maps DOC campsites, huts and holiday parks across both islands, with fees and facilities on every place.",

@@ -248,7 +248,18 @@ export const seasonalArticles: Article[] = [
       s("Change the walk, not the trip", [
         "DOC's advice for a sold-out walk is to stay flexible: try quieter dates, a less popular Great Walk, or walking the track in the other direction, because the huts can have space that way. Most Great Walks have space somewhere in the season; the Milford Track is the one that sells out fast.",
         "Outside the Great Walks, about 60 of DOC's more than 900 huts take bookings, and the rest are first come, first served. A first come, first served hut means an early start and a tent in case it is full, but it can never be booked out. Our list of easy bookable huts is a good place to look for a first night.",
-      ], ["Try the other direction", "Pick a quieter date or walk", "Carry a tent for first come huts"]),
+      ], ["Try the other direction", "Pick a quieter date or walk", "Carry a tent for first come huts"], {
+        caption: "Nearby multi-day walks to look at when a Great Walk is full. Booking rules differ from hut to hut and have changed in recent seasons, so check each track's DOC page before you go. Checked 11 December 2026.",
+        head: ["Great Walk", "Nearby walk to try", "Where it is"],
+        rows: [
+          ["Milford Track", "Hollyford Track", "Fiordland, from the Hollyford Road off the Milford Road"],
+          ["Routeburn Track", "Greenstone and Caples Tracks", "Near Glenorchy; the Greenstone meets the Routeburn at Lake Howden"],
+          ["Abel Tasman Coast Track", "Abel Tasman Inland Track", "The hills of the same national park"],
+          ["Heaphy Track", "Wangapeka Track", "Kahurangi National Park, like the Heaphy"],
+          ["Tongariro Northern Circuit", "Round the Mountain Track", "Around Ruapehu, sharing Waihohonu Hut"],
+          ["Rakiura Track", "North West Circuit", "Rakiura/Stewart Island"],
+        ],
+      }),
       s("Changes, refunds and bad weather", [
         "Change dates online before the fees step up: a change that lowers the booking's value costs $10, and so does any change made at a visitor centre. Refunds go back to the card you paid with. Leaving early earns no refund for the nights you do not use, and a no-show gets nothing back.",
         "If DOC closes a track for weather, it does not refund automatically: request a refund of the unused nights within seven days. The same seven-day window applies to other closures, so keep your booking number handy.",
