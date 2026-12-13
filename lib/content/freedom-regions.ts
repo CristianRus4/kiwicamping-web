@@ -170,8 +170,8 @@ export const freedomRegionArticles: Article[] = [
   }),
   a({
     slug: "freedom-camping-taupo",
-    title: "Freedom Camping in Taupō 2027: Reid's Farm, the Lake and the Rules",
-    description: "Freedom camping around Taupō in 2026: who may stay where under the council's 2023 bylaw, Hipapatua Reid's Farm, Mangakino and Whakamaru, why most of the lake edge is closed, DOC land near Tūrangi, and fines.",
+    title: "Freedom Camping Taupō 2027: Reid's Farm and the Lake Rules",
+    description: "Taupō freedom camping: self-contained vehicles may stay outside the banned lakefront; tents and other vans only at Reid's Farm, Mangakino or Whakamaru.",
     category: "Rules & safety",
     region: "Taupō",
     places: ["Taupō", "Reid's Farm", "Mangakino", "Whakamaru", "Tūrangi", "Kinloch", "Five Mile Bay"],
@@ -284,8 +284,8 @@ export const freedomRegionArticles: Article[] = [
   }),
   a({
     slug: "freedom-camping-wanaka",
-    title: "Freedom Camping in Wānaka 2027: The Car Parks, Hāwea and Luggate",
-    description: "Where you can freedom camp around Wānaka in 2026: the council's designated car parks at the Recreation Centre, Beacon Point Road and Hāwea, Luggate Red Bridge, the Allenby Place closure, December's bylaw decision, DOC campsites and fines.",
+    title: "Freedom Camping Wānaka 2027: Car Parks, Hāwea and Luggate",
+    description: "Wānaka freedom camping is for certified self-contained vehicles only, at set sites: the Recreation Centre, Beacon Point Road, Hāwea and Luggate Red Bridge.",
     category: "Rules & safety",
     region: "Wānaka",
     places: ["Wānaka", "Lake Hāwea", "Luggate", "Albert Town", "Glendhu Bay", "Makarora"],
