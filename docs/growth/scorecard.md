@@ -32,12 +32,15 @@ Set on 6 Dec. New Zealand's camping peak runs from late December to February, so
 | Installs from the site, 28 days | 115 | 160 | 220 |
 | Installs per 1,000 search clicks | 23 | 23 | 25 |
 
+Proposed on 13 Dec, for Cristian to decide: indexed pages 9.5k by 5 Jan and 10.5k by 6 Mar (8.82k already beats both); installs from the site 130 by 5 Jan instead of 160 (the last three weeks ran 38, 31, 24, so 160 would be missed by more than a quarter unless the summer peak turns it around).
+
 Rules for changing a target: propose a new one when a measure beats its target two weeks running, or when the trend says it will miss by more than a quarter. Cristian decides.
 
 ## Weekly rows
 
-Clicks and impressions are the latest 28 days Search Console has (it lags about 2 days); installs are the latest 28 days Apple has (it lags 1 to 3 days).
+Clicks and impressions are the latest 28 days Search Console has (it lags about 2 days); installs are the latest 28 days Apple has (it lags 1 to 3 days). AI impressions and clicks come from Search Console's Generative AI features report (AI Overviews and AI Mode together), added from 13 Dec; for reference it showed 83.9k and 1,950 in the one-off check of 11 Dec (13 Nov to 10 Dec).
 
-| Week of | Indexed | Clicks, 28d | Impressions, 28d | CTR | Position | Installs from site, 28d | Installs from site, last 7d | GA4 App Store clicks, 28d | Notes |
-|---|---|---|---|---|---|---|---|---|---|
-| 6 Dec 2026 | 6.8k | 4,903 | 413k | 1.2% | 9.5 | 115 | 31 | 448 | Starting point. 8 pages reverted to their 2026 titles; 2 quick-win titles. |
+| Week of | Indexed | Clicks, 28d | Impressions, 28d | CTR | Position | Installs from site, 28d | Installs from site, last 7d | GA4 App Store clicks, 28d | AI impressions, 28d | AI clicks, 28d | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 6 Dec 2026 | 6.8k | 4,903 | 413k | 1.2% | 9.5 | 115 | 31 | 448 | not read | not read | Starting point. 8 pages reverted to their 2026 titles; 2 quick-win titles. |
+| 13 Dec 2026 | 8.82k | 5,787 | 508k | 1.1% | 10.1 | 122 | 24 | 476 | 87.5k | 2,022 | Indexed beat both its targets. Installs per 1,000 clicks 21. Web installs fell for a second week (38, 31, 24) while App Store search installs rose. Wānaka and Taupō freedom camping titles and descriptions shortened in all 29 languages. Nothing reverted. |
