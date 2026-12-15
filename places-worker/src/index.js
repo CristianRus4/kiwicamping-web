@@ -18,6 +18,7 @@
 import { json, linkKey, linksApi } from "./links-api.js";
 import { renderLinkPage } from "./link-page.js";
 import { pickLanguage, usesMiles } from "./labels.js";
+import { legacyRedirect } from "./legacy.js";
 
 // placeId: the app's place ids that can have a card (scripts/place-links.mjs); other stop ids show as plain rows.
 // support and contactSubject: the site's own contact address (lib/site.ts SUPPORT_MAILTO), for Report and the contact line.
@@ -112,6 +113,8 @@ async function linkPage(request, env, ctx, kind, id) {
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    const legacy = legacyRedirect(url);
+    if (legacy) return legacy;
     if (url.pathname.startsWith("/api/links/") && env.LINKS) {
       return linksApi(request, env, SITE, url.pathname.slice("/api/links/".length), limiter(request, env), clientKey(request.headers.get("cf-connecting-ip") ?? "local"), ctx);
     }

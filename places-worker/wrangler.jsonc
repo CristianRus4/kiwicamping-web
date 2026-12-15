@@ -26,6 +26,22 @@
     { "pattern": "campingapp.nz/places/*", "zone_name": "campingapp.nz" },
     { "pattern": "campingapp.nz/api/links/*", "zone_name": "campingapp.nz" },
     { "pattern": "campingapp.nz/trip/*", "zone_name": "campingapp.nz" },
-    { "pattern": "campingapp.nz/collection/*", "zone_name": "campingapp.nz" }
+    { "pattern": "campingapp.nz/collection/*", "zone_name": "campingapp.nz" },
+    // The legacy guides' addresses without .html: a 301 to the .html address (src/legacy.js).
+    { "pattern": "campingapp.nz/best-nz-camping-apps", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/campfire-rules-nz", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/camping-costs-nz", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/camping-packing-list-nz", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/doc-campsites-huts-guide", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/dump-stations-nz", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/free-camping-nz-legal", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/freedom-camping-rules-nz", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/holiday-parks-nz-booking-guide", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/nz-camping-seasons-weather-sandflies", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/responsible-camping-nz", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/self-contained-vehicles-nz", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/top-scenic-campsites-nz", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/two-week-camper-itinerary-nz", "zone_name": "campingapp.nz" },
+    { "pattern": "campingapp.nz/where-to-camp-in-new-zealand", "zone_name": "campingapp.nz" }
   ]
 }
