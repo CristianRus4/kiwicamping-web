@@ -13,7 +13,7 @@ import { APP_ID, APP_STORE_URL, APPLE_PROVIDER_TOKEN } from "@/lib/site";
  * place the store button on a place page · trip the store button on a trip shared from the app (/trip/) ·
  * shared the store button on a place shared from the app (/place/)
  */
-export const ctaPlacements = ["hdr", "hero", "card", "stick", "foot", "inl", "tool", "hub", "sb", "qr", "dl", "llms", "listicle", "ig", "tt", "fb", "ans", "intro", "place", "trip", "shared"] as const;
+export const ctaPlacements = ["hdr", "hero", "card", "stick", "foot", "inl", "tool", "hub", "sb", "qr", "dl", "llms", "listicle", "ig", "tt", "fb", "ans", "intro", "place", "trip", "shared", "top"] as const;
 export type CtaPlacement = (typeof ctaPlacements)[number];
 
 /** `en` for the English site, otherwise the locale's URL segment (`de`, `zh-hans`, ...). */

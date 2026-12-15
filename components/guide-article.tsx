@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, CalendarDays, Clock, ExternalLink, MapPin } from "lucide-react";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
-import { GuideMidCta, GuideSideCard, midAfter } from "@/components/guide-cta";
+import { GuideMidCta, GuideSideCard, midAfter, opensWithStore } from "@/components/guide-cta";
 import { uiStrings } from "@/lib/source-strings";
 import { IntroCta } from "@/components/intro-cta";
 import { guideIntroCta } from "@/lib/intro-cta";
@@ -76,6 +76,7 @@ export function GuideArticle({ item }: { item: Article }) {
         <div className="article-layout">
           <div className="article-body">
             <p className="article-intro">{item.intro}<IntroCta text={introCta} locale="en" /></p>
+            {opensWithStore(item.slug) && <GuideMidCta locale="en" placement="top" label={uiStrings.download} eyebrow={uiStrings.heroKicker} title={uiStrings.processTitle} />}
             {item.priceTable && <section className="article-price-section">
               <span className="section-count">NZD</span>
               <h2>Price table in 10 currencies</h2>
@@ -107,7 +108,7 @@ export function GuideArticle({ item }: { item: Article }) {
               {/* The only HTML here is the anchor linkProse inserted; the prose itself is escaped. */}
               {linkProse(part.body, item.slug).map((paragraph, position) => <Fragment key={part.body[position]}>
                 <p dangerouslySetInnerHTML={{ __html: paragraph }} />
-                {index === 0 && position === midAfter(part.body.length) && <GuideMidCta locale="en" placement={placement} label={uiStrings.download} eyebrow={uiStrings.heroKicker} title={uiStrings.processTitle} />}
+                {index === 0 && position === midAfter(part.body.length) && !opensWithStore(item.slug) && <GuideMidCta locale="en" placement={placement} label={uiStrings.download} eyebrow={uiStrings.heroKicker} title={uiStrings.processTitle} />}
               </Fragment>)}
               {part.figure && <GuideFigure src={part.figure.src} alt={part.figure.alt} />}
               {part.table && <SectionTable table={part.table} />}

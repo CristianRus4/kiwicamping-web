@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { LocalizedArticle, LocalizedGuides, LocalizedHome, LocalizedInformationPage, LocalizedTools } from "@/components/localized-site";
 import { GuideArticle } from "@/components/guide-article";
 import { SITE_URL, getArticleByLegacyPath } from "@/lib/site";
-import { getTranslation, localizedArticles } from "@/lib/localized";
+import { getTranslation, localizedArticles, getPage } from "@/lib/localized";
 import { routedLocaleForSegment } from "@/lib/locales";
 import { alternatesFor, articleOgImage, defaultOgLocale, guideTitle, homeOgImage, ogAlternates, ogLocale } from "@/lib/seo";
 import { exportRoutes, routeAt } from "@/lib/routes";
@@ -73,6 +73,8 @@ export async function generateMetadata({params}:{params:Promise<{locale:string;p
     :section==="guides"?ui.metaGuidesDescription
     :section==="tools"?ui.metaToolsDescription
     :section==="support"?ui.metaSupportDescription
+    // The privacy and terms pages describe themselves with their own translated lede, not the home page's text (15 Dec 2026).
+    :section==="privacy"||section==="terms"?getPage(locale,section).lede
     :ui.metaDescription;
   const canonical=`/${[segment,...path].join("/")}/`;
   const url=`${SITE_URL}${canonical}`;

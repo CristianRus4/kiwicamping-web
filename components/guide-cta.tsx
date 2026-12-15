@@ -69,5 +69,13 @@ export function GuideMidCta({ eyebrow, title, ...copy }: Copy & { eyebrow: strin
   return <div className="article-mid-cta"><div><div className="eyebrow">{eyebrow}</div><div className="article-mid-cta-title">{title}</div></div><StoreWithQr {...copy} reuse /></div>;
 }
 
+/**
+ * The guides where the box opens the article, right under the intro (placement `top`), instead of sitting in the
+ * first section: the camping guides whose readers are deciding where to sleep tonight. The 13 Dec weekly check found
+ * they lead to App Store clicks while the intro's text link brought 9 against the header's 312 (Cristian, 15 Dec).
+ */
+const TOP_STORE = new Set(["can-i-sleep-in-my-car-in-new-zealand", "can-i-park-a-campervan-on-the-street-overnight-nz", "camping-wastewater-rubbish-new-zealand"]);
+export const opensWithStore = (slug: string) => slug.startsWith("freedom-camping-") || TOP_STORE.has(slug);
+
 /** The box sits in the first section, after its second paragraph (or its only one). */
 export const midAfter = (paragraphs: number) => Math.min(2, paragraphs) - 1;

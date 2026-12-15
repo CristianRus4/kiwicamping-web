@@ -26,13 +26,15 @@ Set on 6 Dec. New Zealand's camping peak runs from late December to February, so
 
 | Measure | Start (6 Dec) | 30 days: 5 Jan 2027 | 90 days: 6 Mar 2027 |
 |---|---|---|---|
-| Indexed pages | 6.8k | 7.5k | 8.5k |
+| Indexed pages | 6.8k | 9.5k (was 7.5k) | 10.5k (was 8.5k) |
 | Search clicks, 28 days | 4,903 | 7,000 | 9,000 |
 | Search impressions, 28 days | 413k | 550k | 700k |
-| Installs from the site, 28 days | 115 | 160 | 220 |
+| Installs from the site, 28 days | 115 | 130 (was 160) | 220 |
 | Installs per 1,000 search clicks | 23 | 23 | 25 |
 
 Proposed on 13 Dec, for Cristian to decide: indexed pages 9.5k by 5 Jan and 10.5k by 6 Mar (8.82k already beats both); installs from the site 130 by 5 Jan instead of 160 (the last three weeks ran 38, 31, 24, so 160 would be missed by more than a quarter unless the summer peak turns it around).
+
+Approved by Cristian on 15 Dec 2026: indexed pages 9.5k by 5 Jan and 10.5k by 6 Mar; installs from the site 130 by 5 Jan. The other targets stay. In Amply the clicks and impressions goals for 5 Jan are set; indexed pages and installs from the site stay in this file, because Amply's indexed count is its own inspections and its downloads count only rows Apple names campingapp.nz.
 
 Rules for changing a target: propose a new one when a measure beats its target two weeks running, or when the trend says it will miss by more than a quarter. Cristian decides.
 
