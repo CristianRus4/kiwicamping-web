@@ -61,7 +61,7 @@ export function PlacesDirectory() {
       <div className="pl-wrap pl-index">
         <Crumbs trail={[{ name: "Home", path: "/" }, { name: "Places", path: placesPath() }]} />
         <header className="pl-header">
-          <h1>DOC campsites, huts and holiday parks across New Zealand</h1>
+          <h1>Places to camp across New Zealand</h1>
         </header>
         <PlaceMap points={places.map((place) => [place.lng, place.lat] as [number, number])} labels={places.map(mapLabel)} label="Places to camp" precision={3} />
         <SearchBox placeholder="Search by name, park or region" results />

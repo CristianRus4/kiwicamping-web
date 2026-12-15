@@ -107,6 +107,33 @@ const targets: LinkTarget[] = [
 
 const bySlug = new Map(allArticles.map((article) => [article.slug, article]));
 
+/** A place name as a pattern: words joined by spaces or hyphens, Māori macrons optional, apostrophes optional. */
+const placePattern = (place: string) => place.trim().split(/[\s-]+/).map((word) => word
+  .replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/['’]/g, "['’]?")
+  .replace(/[aā]/gi, "[aā]").replace(/[eē]/gi, "[eē]").replace(/[iī]/gi, "[iī]").replace(/[oō]/gi, "[oō]").replace(/[uū]/gi, "[uū]")).join("[\\s-]+");
+
+/**
+ * Links to the guides that had none (SEO audit, 15 Dec 2026): 217 of 283 guides had no link inside another
+ * guide's prose, among them the town freedom camping guides (the guides that lead to App Store clicks) and the
+ * drive guides, so "freedom camping" in a paragraph about Raglan always went to the national guide.
+ * Built from the guides' own titles, so a new town or drive guide is linked without a new rule:
+ *   - "Freedom Camping [in|at|on|Around] <Place>" links "freedom camping in|at|on|around|near <Place>";
+ *   - "<From> to <To> Drive|Road Trip" links "<From> to <To>".
+ * They come before the general topics, so the specific guide wins the paragraph.
+ */
+const derivedTargets: LinkTarget[] = allArticles.flatMap((article): LinkTarget[] => {
+  const camping = /^Freedom Camping (?:(?:in|at|on|Around) )?(?:the )?(.+?)(?: and .+?)?(?: \d{4})?(?::|$)/.exec(article.title);
+  if (camping && article.slug.startsWith("freedom-camping-") && !/with a tent|rules/i.test(article.title)) {
+    return [{ pattern: new RegExp(`\\bfreedom camping (?:in|at|on|around|near) (?:the )?${placePattern(camping[1])}\\b`, "i"), slug: article.slug }];
+  }
+  const drive = /^(.+?) to (.+?)(?: and .+?)? (?:Drive|Road Trip)\b/.exec(article.title);
+  if (drive && /-(?:drive-guide|road-trip)$/.test(article.slug)) {
+    return [{ pattern: new RegExp(`\\b${placePattern(drive[1])} to ${placePattern(drive[2])}\\b`, "i"), slug: article.slug }];
+  }
+  return [];
+});
+targets.splice(targets.findIndex((target) => target.slug === "freedom-camping-rules-new-zealand"), 0, ...derivedTargets);
+
 /**
  * A target only counts if the guide it points at actually exists. A scheduled guide counts too, so
  * the choice of links (and the markup in en.json) does not move on its publish day; until then the

@@ -59,7 +59,9 @@ export function placeMetadata(place: Place): Metadata {
 }
 
 export function placeStateMetadata(state: PlaceState): Metadata {
-  const title = `DOC campsites, huts and holiday parks in ${state.name}`;
+  // Led by the region, not "DOC campsites" (SEO audit, 15 Dec 2026): the 16 region pages all opened with "DOC campsites", so
+  // Google showed the Auckland page for "doc campsites" (1,499 impressions at 11.7) instead of the DOC campsites guide.
+  const title = `Camping in ${state.name}: Campsites, Huts and Holiday Parks`;
   const intro = regionIntros[state.slug];
   const description = intro ? (intro.length <= 155 ? intro : `${intro.slice(0, intro.lastIndexOf(" ", 154))}…`) : `DOC campsites, huts and holiday parks in ${state.name}, with photos, facilities, fees and holiday parks you can book.`;
   return { title, description, alternates: { canonical: placeStatePath(state) }, ...social(og(title, description, placeStatePath(state))), robots };
@@ -74,7 +76,7 @@ export function placeListingMetadata(state: PlaceState, listing: Listing, indexa
 }
 
 export function placesMetadata(): Metadata {
-  const title = "DOC campsites, huts and holiday parks across New Zealand";
+  const title = "Places to Camp in New Zealand: Campsites, Huts and Holiday Parks by Region";
   const description = "Search DOC campsites, huts and holiday parks by region, island or type, with photos, facilities, fees and holiday parks you can book.";
   return { title, description, alternates: { canonical: placesPath() }, ...social(og(title, description, placesPath())), robots };
 }
