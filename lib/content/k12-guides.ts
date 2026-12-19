@@ -17,7 +17,7 @@ export const k12Articles: Article[] = [
     category: "Trip planning",
     region: "New Zealand",
     places: ["Easter 2027", "Good Friday", "Easter Monday", "Daylight saving", "DOC campsites"],
-    imageAlt: "Tents and campervans on a grassy lakeside campsite in New Zealand on a calm autumn morning",
+    imageAlt: "Caravans and campervans at the Lake Clearwater camping ground beside the lake in inland Canterbury, with tussock hills behind",
     related: ["school-public-holidays-new-zealand-2027", "long-weekend-camping-new-zealand", "doc-campsites-new-zealand-guide", "holiday-parks-new-zealand-guide", "freedom-camping-rules-new-zealand", "matariki-camping-new-zealand-2027"],
     hubs: ["camping"],
     intro:
@@ -81,7 +81,7 @@ export const k12Articles: Article[] = [
     category: "Road trips",
     region: "Otago and West Coast",
     places: ["Queenstown", "Cardrona", "Wānaka", "Makarora", "Haast Pass", "Haast", "Fox Glacier", "Franz Josef"],
-    imageAlt: "The Haast River valley with forested mountains and a braided river under cloud on the West Coast side of the Haast Pass",
+    imageAlt: "The upper Haast River running over grey boulders between beech-forested slopes near Thunder Creek Falls on the Haast Pass road",
     related: ["christchurch-to-franz-josef-drive-guide", "franz-josef-fox-glacier-camping", "freedom-camping-haast", "freedom-camping-wanaka", "christchurch-to-wanaka-drive-guide", "new-zealand-driving-day-planner"],
     hubs: ["camping/otago", "camping/west-coast"],
     intro:
@@ -140,7 +140,7 @@ export const k12Articles: Article[] = [
     category: "App guides",
     region: "New Zealand",
     places: ["WikiCamps NZ", "CamperMate", "Rankers", "Campable", "NZMCA", "Hipcamp", "KiwiCamping"],
-    imageAlt: "A campervan parked at a lakeside campsite in New Zealand with mountains behind",
+    imageAlt: "A campervan parked at the Momorangi Bay campground beside Queen Charlotte Sound, with bush-covered hills behind",
     related: ["best-nz-camping-apps", "free-camping-apps-new-zealand", "wikicamps-nz-vs-kiwicamping", "campermate-alternatives", "rankers-alternatives", "campable-alternatives"],
     hubs: ["camping"],
     intro:
@@ -203,7 +203,7 @@ export const k12Articles: Article[] = [
     category: "Road trips",
     region: "Waikato and Bay of Plenty",
     places: ["Auckland", "Hamilton", "Cambridge", "Matamata", "Tīrau", "Rotorua"],
-    imageAlt: "Steam rising from a geothermal pool in Rotorua with bush and a walking track behind",
+    imageAlt: "Steam rising from the geysers and silica terraces at Whakarewarewa in Rotorua, with native bush in the foreground",
     related: ["rotorua-3-days-campervan", "freedom-camping-rotorua-2026", "auckland-to-waitomo-hobbiton-drive-guide", "auckland-to-taupo-drive-guide", "auckland-to-tauranga-drive-guide", "thermal-explorer-highway-camping-guide"],
     hubs: ["camping/bay-of-plenty", "camping/waikato"],
     intro:
@@ -260,7 +260,7 @@ export const k12Articles: Article[] = [
     category: "Road trips",
     region: "Canterbury",
     places: ["Christchurch", "Ashburton", "Geraldine", "Fairlie", "Lake Tekapo", "Lake Pukaki", "Twizel", "Aoraki Mount Cook Village"],
-    imageAlt: "Lake Pukaki's turquoise water with Aoraki Mount Cook and the Southern Alps rising beyond it",
+    imageAlt: "A road winding along Lake Pukaki's turquoise shore toward Aoraki Mount Cook and the Southern Alps",
     related: ["camping-base-hooker-valley-aoraki-mount-cook", "camping-in-tekapo", "christchurch-to-wanaka-drive-guide", "christchurch-to-queenstown-drive-guide", "winter-driving-new-zealand-campervan", "new-zealand-driving-day-planner"],
     hubs: ["camping/canterbury"],
     intro:
@@ -318,7 +318,7 @@ export const k12Articles: Article[] = [
     category: "Road trips",
     region: "Otago",
     places: ["Dunedin", "Milton", "Lawrence", "Roxburgh", "Alexandra", "Cromwell", "Queenstown"],
-    imageAlt: "The Clutha River running through dry rocky hills and orchards near Roxburgh in Central Otago",
+    imageAlt: "The State Highway 8 bridge over the Clutha River at Alexandra in Central Otago, with autumn trees reflected in the water",
     related: ["dunedin-3-days-campervan", "camping-in-queenstown", "christchurch-to-dunedin-drive-guide", "freedom-camping-dunedin-2026", "freedom-camping-queenstown-lakes-2026", "new-zealand-driving-day-planner"],
     hubs: ["camping/otago"],
     intro:
