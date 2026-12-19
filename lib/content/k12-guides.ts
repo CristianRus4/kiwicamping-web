@@ -57,7 +57,7 @@ export const k12Articles: Article[] = [
       ], ["DOC peak season runs to 30 April", "Expect minimum stays at holiday parks", "Freedom camping rules still apply"]),
       s("Planning Easter in KiwiCamping", [
         "KiwiCamping maps DOC campsites, huts, holiday parks, freedom camping notices and dump stations on one map, so when the first choice is full you can see the next bay or the next lake. Save a few options to a trip, and the app shows the forecast for each place on the days you plan to be there, which helps choose between the coast and the lakes.",
-        "Place details are stored on the phone, while the map, routing and weather need a connection. KiwiCamping is an iPhone app, free to download with in-app purchases, and DOC bookings stay on DOC's own site.",
+        "Plan the long weekend before you set off: place details stay on the phone, but the map, routing and weather only work with a connection. KiwiCamping is an iPhone app, free to download with in-app purchases, and DOC bookings stay on DOC's own site.",
       ], ["Find the next campsite fast", "Forecast for each stop", "Book DOC sites on DOC's site"], undefined, true),
     ],
     faq: [
@@ -236,7 +236,7 @@ export const k12Articles: Article[] = [
       ], ["Holiday parks with hot pools", "Paid lake reserves outside the city", "Free sites for self-contained vehicles only"]),
       s("Planning the Rotorua drive in KiwiCamping", [
         "Add Hamilton, Matamata or Tīrau and Rotorua to a trip in KiwiCamping and it shows the distance between each stop and a forecast at each one. The map shows Rotorua's holiday parks, DOC campsites, freedom camping notices and dump stations, so you can choose where to sleep before you arrive.",
-        "Place details are stored on the phone, while the map, routing and weather need a connection. KiwiCamping is an iPhone app, free to download with in-app purchases.",
+        "Save the trip before you leave Auckland, where coverage is easy: the places you saved and their details stay on the phone, and the map, routing and weather load whenever you have a connection. KiwiCamping is free on iPhone, with in-app purchases.",
       ], ["Add each stop in order", "Compare Rotorua campsites on one map", "Forecast at each stop"], undefined, true),
     ],
     faq: [
