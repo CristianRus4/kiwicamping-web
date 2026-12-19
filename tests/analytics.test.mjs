@@ -11,7 +11,7 @@ import { APP_STORE_URL } from "../lib/site.ts";
  * against a small stub DOM. The stub covers exactly what the script touches: localStorage, the time
  * zone, <main> data attributes, the consent bar, delegated clicks and cookies.
  */
-function run({ timeZone = "Pacific/Auckland", stored = null, storageThrows = false, main = { "data-page-kind": "guide", "data-locale": "de", "data-slug": "doc-hut-rules-etiquette", "data-category": "Rules & safety" }, bar = true, readyState = "loading", screen } = {}) {
+function run({ timeZone = "Pacific/Auckland", stored = null, storageThrows = false, main = { "data-page-kind": "guide", "data-locale": "de", "data-slug": "doc-hut-rules-etiquette", "data-category": "Rules & safety" }, bar = true, readyState = "loading", screen, navigator } = {}) {
   const listeners = {};
   const storage = new Map(stored ? [[CONSENT_STORAGE_KEY, stored]] : []);
   const classes = new Set();
@@ -33,6 +33,7 @@ function run({ timeZone = "Pacific/Auckland", stored = null, storageThrows = fal
   };
   const window = {
     screen,
+    navigator,
     localStorage: {
       getItem: (name) => { if (storageThrows) throw new Error("blocked"); return storage.get(name) ?? null; },
       setItem: (name, value) => { if (storageThrows) throw new Error("blocked"); storage.set(name, value); },
@@ -125,6 +126,28 @@ test("headless crawlers with a screen no real display has load nothing", () => {
   for (const screen of [{ width: 1920, height: 1080 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 800, height: 800 }]) {
     assert.equal(run({ screen }).appended.length, 1, `${screen.width}x${screen.height} still loads the tag`);
   }
+});
+
+test("automated browsers and the December 2026 Direct bots load no tag", () => {
+  const quiet = (options, label) => {
+    const page = run(options);
+    assert.equal(page.appended.length, 0, `${label} loads no tag`);
+    assert.equal(page.window.dataLayer, undefined, `${label} sends nothing`);
+    assert.doesNotThrow(() => page.window.acTrack("tool_used", { tool: "fuel" }));
+  };
+  for (const screen of [{ width: 1366, height: 1366 }, { width: 1280, height: 1200 }, { width: 800, height: 600 }, { width: 1600, height: 1200 }]) quiet({ screen }, `${screen.width}x${screen.height}`);
+  quiet({ navigator: { webdriver: true } }, "navigator.webdriver");
+  for (const userAgent of [
+    "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36",
+    "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36",
+  ]) quiet({ navigator: { userAgent } }, userAgent);
+  for (const timeZone of ["Asia/Shanghai", "Asia/Urumqi", "PRC"]) quiet({ timeZone }, timeZone);
+
+  for (const timeZone of ["Asia/Hong_Kong", "Asia/Taipei", "Asia/Singapore", "Pacific/Auckland"]) assert.equal(run({ timeZone }).appended.length, 1, `${timeZone} still loads the tag`);
+  for (const screen of [{ width: 1920, height: 1080 }, { width: 390, height: 844 }, { width: 800, height: 800 }]) assert.equal(run({ screen }).appended.length, 1, `${screen.width}x${screen.height} still loads the tag`);
+  const iphone = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1";
+  assert.equal(run({ navigator: { userAgent: iphone, webdriver: false } }).appended.length, 1, "a current iPhone still loads the tag");
 });
 
 test("blocked storage, a missing <main> and a missing bar never break the page", () => {

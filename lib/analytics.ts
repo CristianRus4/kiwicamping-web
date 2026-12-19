@@ -19,7 +19,14 @@ import { GA_MEASUREMENT_ID } from "@/lib/site";
  *
  * Headless crawlers that report a screen no real display has (square, like 1366 × 1366 or
  * 1600 × 1600, or 1280 × 1200) get nothing: no tag, no events, only a no-op `acTrack`. In November
- * 2026 they were about three in four of GA4's users, from Singapore and China, with no engagement.
+ * 2026 they were about three in four of GA4's users, from Singapore and China, with no engagement. *
+ * The same goes for the automated browsers that made up most of the "Direct" sessions in December
+ * 2026 (2 to 8% engaged, 0 to 5 seconds): a browser that says it is automated (`navigator.webdriver`),
+ * headless Chrome's default window sizes (800 × 600, 1600 × 1200), the phones Chrome's device
+ * emulation pretends to be (Android 6.0, iOS 13.2.3, neither able to run a current browser) and a
+ * mainland China time zone. China was 60% of each site's Direct users with under 1% engaged and
+ * no App Store clicks; Google search does not reach there, so real readers are a handful at most.
+ * Hong Kong, Taipei and Chinese-speaking readers elsewhere are unaffected.
  *
  * The consent bar itself is server-rendered hidden (components/consent-bar.tsx); this script shows
  * it only when no choice is stored and the browser's time zone is in Europe (CONSENT_TIME_ZONES).
@@ -68,8 +75,9 @@ export function mainData({ kind, locale, slug, category }: { kind: PageKind; loc
 
 export function analyticsScript(id: string = GA_MEASUREMENT_ID): string {
   return `(function(w,d){
-var sw=w.screen&&w.screen.width,sh=w.screen&&w.screen.height;
-if((sw>=1000&&sw===sh)||(sw===1280&&(sh===1200||sh===1600))){w.acTrack=function(){};return}
+var sw=w.screen&&w.screen.width,sh=w.screen&&w.screen.height,nv=w.navigator||{},ua=nv.userAgent||'',tz0='';
+try{tz0=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+if(nv.webdriver||(sw>=1000&&sw===sh)||(sw===1280&&(sh===1200||sh===1600))||(sw===800&&sh===600)||(sw===1600&&sh===1200)||/HeadlessChrome|Android 6\\.0|iPhone OS 13_2_3 /.test(ua)||/^(Asia\\/(Shanghai|Chongqing|Chungking|Harbin|Urumqi|Kashgar)|PRC)$/.test(tz0)){w.acTrack=function(){};return}
 var id=${JSON.stringify(id)},key=${JSON.stringify(CONSENT_STORAGE_KEY)},stored=null,tz='';
 w.dataLayer=w.dataLayer||[];
 function gtag(){w.dataLayer.push(arguments)}
