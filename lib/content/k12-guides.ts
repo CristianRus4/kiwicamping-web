@@ -294,7 +294,7 @@ export const k12Articles: Article[] = [
       ], ["Book White Horse Hill on DOC's site", "Holiday parks at Tekapo and Twizel", "Strict freedom camping rules in the Mackenzie"]),
       s("Planning the Mount Cook drive in KiwiCamping", [
         "Add Geraldine, Lake Tekapo and Aoraki Mount Cook Village to a trip in KiwiCamping and it shows the distance between each stop and a forecast at each one, which matters in a valley where the weather can close in. The map shows DOC campsites, holiday parks, freedom camping notices and dump stations in the Mackenzie.",
-        "Place details are stored on the phone, while the map, routing and weather need a connection. KiwiCamping is an iPhone app, free to download with in-app purchases, and DOC bookings stay on DOC's own site.",
+        "Open the trip in Twizel or Lake Tekapo in case signal drops further up the valley: saved places and their details stay readable on the phone, and map tiles, routing and weather return once you are back in coverage. The iPhone app is free to download, with in-app purchases, and White Horse Hill is booked on DOC's site, not in the app.",
       ], ["Add each stop in order", "Forecast at each stop", "Book White Horse Hill on DOC's site"], undefined, true),
     ],
     faq: [
@@ -353,7 +353,7 @@ export const k12Articles: Article[] = [
       ], ["Holiday parks in every town", "Stay at Cromwell and drive in", "Freedom camping is tightly limited"]),
       s("Planning the Queenstown drive in KiwiCamping", [
         "Add Lawrence, Alexandra, Cromwell and Queenstown to a trip in KiwiCamping and it shows the distance between each stop and a forecast at each one. The map shows the holiday parks, DOC campsites, freedom camping notices and dump stations in Central Otago, so you can pick where to sleep before you reach the busy end.",
-        "Place details are stored on the phone, while the map, routing and weather need a connection. KiwiCamping is an iPhone app, free to download with in-app purchases.",
+        "Set the trip up before you leave Dunedin in case signal drops in the gorges: saved places and their details stay readable on the phone, and the map, routing and weather come back when you have coverage again. KiwiCamping runs on iPhone and is free to download, with in-app purchases.",
       ], ["Add each stop in order", "Forecast at each stop", "Compare campsites before Queenstown"], undefined, true),
     ],
     faq: [
