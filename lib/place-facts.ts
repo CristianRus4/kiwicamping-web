@@ -1,5 +1,6 @@
+import { existsSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import townsFile from "./data/towns.json";
-import pointsFile from "./data/place-points.json";
 import { distanceKm, isListingType, placePath, places, placesAsOf, type Place } from "@/lib/places";
 import { sitePath } from "@/lib/site";
 
@@ -15,7 +16,11 @@ import { sitePath } from "@/lib/site";
 type TownRow = [name: string, lat: number, lng: number, population: number];
 type DumpRow = [path: string, name: string, locality: string | null, lat: number, lng: number];
 const towns = (townsFile as unknown as { towns: TownRow[] }).towns.map(([name, lat, lng, population]) => ({ name, lat, lng, population }));
-const dumps = (pointsFile as unknown as { dumpPoints?: DumpRow[] }).dumpPoints?.map(([path, name, locality, lat, lng]) => ({ path, name, locality, lat, lng })) ?? [];
+// Read, not imported: the file is written by the prebuild step (scripts/build-place-directory.ts) and is not in
+// the repository, and the content checks load this module before any build.
+const pointsPath = resolve(process.cwd(), "lib/data/place-points.json");
+const pointsFile: { dumpPoints?: DumpRow[] } = existsSync(pointsPath) ? JSON.parse(readFileSync(pointsPath, "utf8")) : {};
+const dumps = pointsFile.dumpPoints?.map(([path, name, locality, lat, lng]) => ({ path, name, locality, lat, lng })) ?? [];
 
 /** The day the facts sections went live: the place pages' sitemap date is at least this. */
 export const FACTS_DATE = "2026-12-19";
