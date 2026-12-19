@@ -230,3 +230,9 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2026-11-29 | dunedin-3-days-campervan | index |
 | 2026-11-29 | easy-campervan-meals-new-zealand | index |
 | 2026-11-29 | easy-doc-huts-families-first-timers | index |
+| 2026-12-23 | easter-camping-new-zealand-2027 | scheduled |
+| 2026-12-24 | queenstown-to-franz-josef-drive-guide | scheduled |
+| 2026-12-25 | camping-app-prices-new-zealand-2027 | scheduled |
+| 2026-12-26 | auckland-to-rotorua-drive-guide | scheduled |
+| 2026-12-27 | christchurch-to-aoraki-mount-cook-drive-guide | scheduled |
+| 2026-12-28 | dunedin-to-queenstown-drive-guide | scheduled |
