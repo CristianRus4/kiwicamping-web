@@ -46,3 +46,16 @@ if (extra.places.length === 0) {
   if (!existsSync(out) || readFileSync(out, "utf8") !== text) writeFileSync(out, text);
   console.log(`place directory: ${data.states.reduce((sum, state) => sum + state.listings.length, 0)} listings in ${data.states.length} states, ${data.indexed.length} indexable Worker pages.`);
 }
+
+// lib/data/place-points.json (lib/place-facts.ts): the open dump stations, for the nearest dump station each
+// place page names. Their pages are on the Worker (noindex), so the page names them and links them. Gitignored
+// like the data it comes from; without the place data an empty file keeps the import working.
+{
+  const pointsOut = resolve(repo, "lib/data/place-points.json");
+  type Point = { type: string; name: string; park?: string | null; lat: number; lng: number; closed?: boolean };
+  const dumps = (extra.places as unknown as (Row & Point)[]).filter((place) => place.type === "dump_station" && !place.closed && Number.isFinite(place.lat) && Number.isFinite(place.lng));
+  if (dumps.length || !existsSync(pointsOut)) {
+    writeFileSync(pointsOut, `${JSON.stringify({ dumpPoints: dumps.map((place) => [`/places/${place.stateSlug}/${place.slug}/`, place.name, place.park ?? null, place.lat, place.lng]) })}\n`);
+    console.log(`place points: ${dumps.length} dump stations.`);
+  }
+}

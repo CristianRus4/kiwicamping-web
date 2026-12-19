@@ -1,4 +1,5 @@
 import { feeLabel, isListingType, nearbyPlaces, type Place, typeLabel } from "@/lib/places";
+import { priceLines } from "@/lib/place-facts";
 
 /**
  * The words a place page writes from the app's facts: the summary under the photos, the questions and
@@ -51,7 +52,10 @@ export function placeQuestions(place: Place): PlaceQuestion[] {
   const fee = feeLabel(place.fee);
   if (place.type === "holiday_park" && place.booking) questions.push({ question: `How do I book ${place.name}?`, answer: "Use the Book now button on this page to see live prices and availability for your dates and book with the park." });
   else if (fee === "Free") questions.push({ question: `Is ${place.name} free?`, answer: `Yes. ${place.name} is listed as free. Conditions can change, so check the latest details in KiwiCamping before you go.` });
-  else if (fee) questions.push({ question: `How much does it cost to stay at ${place.name}?`, answer: "Fees apply and change with the season. KiwiCamping shows the current DOC fee and how to book." });
+  else if (fee) {
+    const price = priceLines(place);
+    questions.push({ question: `How much does it cost to stay at ${place.name}?`, answer: price.length ? `${price.join(" ")} Fees change each July, so check DOC's page before you go.` : "Fees apply and change with the season. KiwiCamping shows the current DOC fee and how to book." });
+  }
   if (place.bookingRequired) questions.push({ question: `Do you need to book ${place.name}?`, answer: `Yes. ${place.type === "doc_hut" ? "Bunks" : "Sites"} at ${place.name} must be booked ahead with DOC.` });
   if (place.dogs) questions.push({ question: `Are dogs allowed at ${place.name}?`, answer: dogText[place.dogs] });
   if (place.access.length) {

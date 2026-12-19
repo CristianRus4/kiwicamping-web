@@ -15,6 +15,8 @@ import { pageQrScript } from "@/lib/qr-source";
 import { articleHref, articles, getArticle } from "@/lib/site";
 import { placeGuides, rulesGuides } from "@/lib/place-guides";
 import { LinkList } from "@/components/places/listing";
+import { cheaperNearby, kmText, nearestDump, nearestTown, pageIndexable, priceLines, priceSource, prosAndCons } from "@/lib/place-facts";
+import { Check, X } from "lucide-react";
 
 /**
  * One place page. Every part that has more in the app (description, facilities, fees) shows a little
@@ -67,6 +69,16 @@ export function PlacePage({ place }: { place: Place }) {
   const guides = placeGuides(place).flatMap((slug) => getArticle(slug) ?? []);
   const shown = place.photos.length >= 5 ? 5 : place.photos.length >= 3 ? 3 : place.photos.length;
   const morePhotos = place.photoCount - shown;
+  const price = priceLines(place);
+  const priceGuide = getArticle("holiday-park-prices-new-zealand-2026");
+  const source = priceSource(place);
+  const town = nearestTown(place);
+  const dump = place.amenities.some((amenity) => /dump station|waste station/i.test(amenity)) ? undefined : nearestDump(place);
+  const cheaper = cheaperNearby(place);
+  const { pros, cons } = prosAndCons(place);
+  const vehicles = place.access.filter((mode) => ["car", "campervan", "caravan"].includes(mode));
+  const gettingThere = place.walk ? `${place.walk[0].toUpperCase()}${place.walk.slice(1)} on foot from the road end.`
+    : vehicles.length ? `By road: ${vehicles.join(", ")}.` : place.access.length ? (place.access.includes("foot") ? "On foot only." : "By boat only.") : undefined;
 
   const schema = {
     "@context": "https://schema.org",
@@ -118,6 +130,25 @@ export function PlacePage({ place }: { place: Place }) {
                 {place.description ? <Faded openApp={openApp} url={url}><p>{place.description}</p></Faded>
                   : <div className="pl-fade-cta"><StoreWithQr locale="en" placement="place" label={uiStrings.download} openApp={openApp} qrFile={PLACE_QR} qr={url} reuse /></div>}
               </section>
+              <section className="pl-glance">
+                <h2>{place.name} at a glance</h2>
+                <dl>
+                  {price.length > 0 && <div><dt>Price</dt><dd>{price.join(" ")}{place.type === "holiday_park" && priceGuide && <> Our <Link href={articleHref(priceGuide)}>holiday park price guide</Link> lists what parks charge by region.</>}{source && <small>{source.href ? <a href={source.href} rel="nofollow noopener" target="_blank">{source.text}</a> : source.text}</small>}</dd></div>}
+                  {town && <div><dt>Nearest town</dt><dd>{town.name} (about {town.population.toLocaleString("en-NZ")} people), {kmText(town.km)} in a straight line</dd></div>}
+                  {dump && <div><dt>Nearest dump station</dt><dd><Link href={dump.href!}>{dump.name}</Link>, {kmText(dump.km)}</dd></div>}
+                  {cheaper && <div><dt>{cheaper.note === "free" ? "Free camping nearby" : "Cheaper nearby"}</dt><dd><Link href={cheaper.href!}>{cheaper.name}</Link>, {kmText(cheaper.km)} away ({cheaper.note})</dd></div>}
+                  {gettingThere && <div><dt>Getting there</dt><dd>{gettingThere}</dd></div>}
+                  {(place.checkIn || place.checkOut) && <div><dt>Check-in</dt><dd>{[place.checkIn && `From ${place.checkIn}`, place.checkOut && `check-out by ${place.checkOut}`].filter(Boolean).join(", ")}</dd></div>}
+                </dl>
+                <p className="pl-glance-note">Distances are straight-line from the map pin; by road they are longer. Towns are places of over 1,000 people (GeoNames).</p>
+              </section>
+              {(pros.length > 0 || cons.length > 0) && <section className="pl-proscons">
+                <h2>Pros and cons</h2>
+                <div>
+                  {pros.length > 0 && <div className="pl-pros"><h3>Good</h3><ul>{pros.map((entry) => <li key={entry.text}><Check aria-hidden="true" />{entry.text}</li>)}</ul></div>}
+                  {cons.length > 0 && <div className="pl-cons"><h3>Watch out for</h3><ul>{cons.map((entry) => <li key={entry.text}><X aria-hidden="true" />{entry.text}</li>)}</ul></div>}
+                </div>
+              </section>}
               {place.amenities.length > 0 && <section>
                 <h2>Facilities</h2>
                 <Faded><ul className="pl-amenities">{place.amenities.map((amenity) => <li key={amenity}>{amenity}</li>)}</ul></Faded>
@@ -126,7 +157,7 @@ export function PlacePage({ place }: { place: Place }) {
                 <h2>Things to do</h2>
                 <Faded><ul className="pl-amenities">{place.activities.map((activity) => <li key={activity}>{activity}</li>)}</ul></Faded>
               </section>}
-              {!place.booking && (listing || fee) && <section>
+              {!place.booking && price.length === 0 && (listing || fee) && <section>
                 <h2>Fees</h2>
                 <Faded><p>{fee ? `${fee}. ` : ""}{listing && <>DOC fees change with the season, and some {place.type === "doc_hut" ? "huts" : "sites"} must be booked ahead. KiwiCamping shows the current fee, how to book and what each {place.type === "doc_hut" ? "hut" : "site"} offers.</>}</p></Faded>
               </section>}
@@ -158,7 +189,7 @@ export function PlacePage({ place }: { place: Place }) {
       </article>
     </main>
     <Footer pageKey={`place:${place.stateSlug}/${place.slug}`} openApp={openApp} />
-    {place.indexable !== false && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />}
+    {pageIndexable(place) && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />}
     <script data-static-tools src={PLACE_SCRIPT} defer />
   </>;
 }

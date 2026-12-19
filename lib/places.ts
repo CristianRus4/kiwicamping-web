@@ -26,10 +26,17 @@ export type Place = {
   /** Set on the places without a full listing (lib/data/place-stubs.json): every other place the app lists,
    * rendered by the same template but noindex. `typeName` is the app's name for a type with no label here. */
   indexable?: boolean; typeName?: string; closed?: boolean;
+  /** DOC's listed fee, read from its fee text by scripts/export-places.mjs (19 Dec 2026); `source` is the DOC page. */
+  price?: DocPrice | null; source?: string | null;
+};
+export type DocPrice = {
+  free?: boolean; adult?: number | null; child?: number | null; greatWalk?: boolean; perStay?: number | null; donation?: number | boolean; club?: boolean;
+  wholeHut?: { people: number; offPeak: number | null; peak: number | null }; pass?: string; pay?: string;
 };
 
 const file = placesFile as unknown as { exportedAt: string | null; places: Place[] };
-export const places: Place[] = file.places;
+// BookIt sends a rating of 1 for a park it has not rated: shown as one star, it read as a terrible park.
+export const places: Place[] = file.places.map((place) => (place.stars !== null && place.stars <= 1 ? { ...place, stars: null } : place));
 export const placesAsOf = file.exportedAt;
 
 export const typeLabels: Record<PlaceType, { one: string; many: string }> = {

@@ -197,6 +197,10 @@ function localTarget(reference) {
 // (docs/places-cloudflare.md), not this export; the region pages link them.
 const directory = JSON.parse(await readFile(resolve(root, "lib/data/place-directory.json"), "utf8"));
 const workerPages = new Set(directory.states.flatMap((state) => state.listings.map((slug) => resolve(output, `places/${state.slug}/${slug}`, "index.html"))));
+// The dump station pages that place pages name as the nearest (lib/place-facts.ts) are Worker pages too.
+const pointsFile = resolve(root, "lib/data/place-points.json");
+const points = await readFile(pointsFile, "utf8").then((text) => JSON.parse(text).dumpPoints ?? [], () => []);
+for (const [path] of points) workerPages.add(resolve(output, path.slice(1), "index.html"));
 
 // Read each page again instead of holding every page's HTML in memory (the site now exports thousands).
 for (const route of htmlRoutes) {

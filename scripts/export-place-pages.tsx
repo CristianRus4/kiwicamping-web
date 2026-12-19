@@ -38,7 +38,7 @@ const root = resolve(import.meta.dirname, "..");
 const output = resolve(root, process.env.PAGES_DIST ?? "pages-dist");
 const dataPath = resolve(root, "lib/data/place-stubs.json");
 // An extra place is noindex unless lib/place-directory.ts makes it indexable (its listing on, enough facts).
-const stubs: Place[] = (existsSync(dataPath) ? JSON.parse(readFileSync(dataPath, "utf8")).places as Place[] : []).map((place) => ({ ...place, indexable: isIndexedExtra(place) }));
+const stubs: Place[] = (existsSync(dataPath) ? JSON.parse(readFileSync(dataPath, "utf8")).places as Place[] : []).map((place) => ({ ...place, stars: place.stars !== null && place.stars <= 1 ? null : place.stars, indexable: isIndexedExtra(place) }));
 
 const escape = (value: string) => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const fileFor = (path: string) => resolve(output, path.slice(1), "index.html");

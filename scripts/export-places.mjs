@@ -134,6 +134,39 @@ function clock(value) {
   if (hour > 23) return null;
   return `${hour % 12 || 12}:${minute} ${hour < 12 ? "am" : "pm"}`;
 }
+/**
+ * A DOC campsite's or hut's listed fee, read from DOC's fee text (added 19 Dec 2026, so place pages can show
+ * the price, how to pay and which pass works). Where DOC lists a fee change ("Fees from 1 July 2025"), the
+ * newer fee is read. Great Walk seasons and club huts are only flagged: their rate tables change each season,
+ * so the page sends readers to DOC for them. Nothing is guessed: a field the text does not state stays out.
+ */
+function docPrice(value) {
+  const text = clean(value).replace(/\u00a0/g, " ").replace(/\s+/g, " ").trim();
+  if (!text) return null;
+  if (/^free\.?$/i.test(text) || (!/\$/.test(text) && /\bfree\b/i.test(text) && !/members/i.test(text))) return { free: true };
+  const amount = /\$(\d+(?:\.\d+)?)/.source;
+  const current = text.split(/(?:new )?fees from \d{1,2} [A-Z][a-z]+ \d{4}/i).at(-1);
+  const price = {};
+  if (/Prices are per person\s+per night\. NZ rates/i.test(text)) price.greatWalk = true;
+  else if (/fees are for up to (\d+) people/i.test(text)) {
+    price.wholeHut = { people: Number(/fees are for up to (\d+) people/i.exec(text)[1]),
+      offPeak: Number(new RegExp(`Off-peak[^$]{0,40}${amount}`).exec(current)?.[1]) || null, peak: Number(new RegExp(`Peak \\([^$]{0,40}${amount}`).exec(current)?.[1]) || null };
+  } else if (/per person for the length of your stay/i.test(text)) price.perStay = Number(new RegExp(`${amount} per person for the length of your stay`, "i").exec(text)?.[1]) || null;
+  else if (/donat/i.test(text) && !/Adult/.test(text)) {
+    const donation = new RegExp(`donation of ${amount}|donate ${amount}`, "i").exec(text);
+    price.donation = donation ? Number(donation[1] ?? donation[2]) : true;
+  } else {
+    price.adult = Number(new RegExp(`Adult[^$]{0,40}?${amount}`).exec(current)?.[1]) || null;
+    price.child = Number(new RegExp(`(?:Child|Youth)[^$]{0,40}?${amount}`).exec(current)?.[1]) || null;
+    if (price.adult === null) return /club/i.test(text) ? { club: true } : null;
+  }
+  if (/Campsite Pass can be used/i.test(text)) price.pass = "DOC Campsite Pass";
+  else if (/Backcountry Hut Passes? (can|are valid)/i.test(text) && !/cannot be used at this hut/i.test(text)) price.pass = "Backcountry Hut Pass";
+  if (/honesty box/i.test(text)) price.pay = "hut tickets in the honesty box";
+  else if (/self-registration/i.test(text)) price.pay = "cash at the self-registration stand";
+  else if (/pay (online )?at the time of booking|pay online/i.test(text)) price.pay = "online when you book";
+  return price;
+}
 const codes = (value, labels) => [...new Set((value ?? "").split(",").map((code) => code.trim()).filter((code) => labels[code]).map((code) => labels[code]))];
 const km = (a, b) => {
   const rad = Math.PI / 180, dLat = (b.lat - a.lat) * rad, dLng = (b.lng - a.lng) * rad;
@@ -215,7 +248,7 @@ const candidates = [
       amenities: codes(item.facilities, FACILITIES), activities: codes(item.activities, ACTIVITIES),
       dogs: /no dogs/i.test(item.dogs ?? "") ? "no" : /leash/i.test(item.dogs ?? "") ? "leash" : /permit/i.test(item.dogs ?? "") ? "permit" : /allowed/i.test(item.dogs ?? "") ? "yes" : null,
       access: (item.access ?? "").split(",").map((mode) => mode.trim()).filter(Boolean),
-      fee: /free/i.test(item.price ?? "") ? "free" : /paid/i.test(item.price ?? "") ? "paid" : null,
+      fee: /free/i.test(item.price ?? "") ? "free" : /paid/i.test(item.price ?? "") ? "paid" : null, price: docPrice(item.fees), source: /^https:\/\/www\.doc\.govt\.nz\//.test(item.website ?? "") ? item.website : null,
       bookingRequired: item.bookable === "True" ? true : null,
       sites: type === "doc_hut" ? (Number(item.bunks) || null) : (Number(item.powered_sites || 0) + Number(item.unpowered_sites || 0)) || null,
       walk: type === "doc_hut" && /hour/i.test(item.proximity_road ?? "") ? clean(item.proximity_road).toLowerCase() : null,
@@ -232,8 +265,8 @@ const candidates = [
       description: clean(item.description), park: clean(item.location || item.address) || null, category: null,
       amenities: [...new Set((item.holy_facilities ?? "").split(",").map((name) => name.trim()).filter(Boolean))], activities: [],
       dogs: /pets? (by arrangement|allowed|friendly)|dogs? (allowed|welcome)/i.test(`${item.holy_facilities} ${item.dogs}`) ? "yes" : null,
-      access: [], fee: "paid", bookingRequired: null, sites: null, walk: null,
-      credit: "the operator, via BookIt", booking: item.booking_link, stars: Number(item.rating) || null,
+      access: [], fee: "paid", price: null, source: null, bookingRequired: null, sites: null, walk: null,
+      credit: "the operator, via BookIt", booking: item.booking_link, stars: Number(item.rating) > 1 ? Number(item.rating) : null,
       checkIn: clock(/check in:\s*([\d:.]+)/i.exec(hours)?.[1]), checkOut: clock(/check out:\s*([\d:.]+)/i.exec(hours)?.[1]),
     };
   }),
@@ -264,7 +297,7 @@ const built = await pool(candidates, async (place) => {
     description: text.text, descriptionMore: text.more,
     amenities: holidayPark ? place.amenities : place.amenities.slice(0, SHOWN), amenityCount: place.amenities.length,
     activities: place.activities.slice(0, SHOWN), activityCount: place.activities.length,
-    fee: place.fee, dogs: place.dogs, access: place.access, sites: place.sites, walk: place.walk, bookingRequired: place.bookingRequired,
+    fee: place.fee, price: place.price, source: place.source, dogs: place.dogs, access: place.access, sites: place.sites, walk: place.walk, bookingRequired: place.bookingRequired,
     photos: files.map((photo) => photo.url), heroWidth: files[0].width, photoCount: place.urls.length,
     credit: place.credit, booking: place.booking && await bookable(place.booking) ? place.booking : null, checkIn: place.checkIn, checkOut: place.checkOut, stars: place.stars,
   };
@@ -318,7 +351,7 @@ for (const item of read("bookit.json")) {
   const [type, typeName] = bookitType(item);
   const hours = item.operator_hours ?? "";
   addSmall({
-    id: `bookit:${item.id}`, stable: true, kind: "bookit", type, typeName, stars: Number(item.rating) || null, name: clean(item.name), region: REGIONS[item.region], point: pointOf(item),
+    id: `bookit:${item.id}`, stable: true, kind: "bookit", type, typeName, stars: Number(item.rating) > 1 ? Number(item.rating) : null, name: clean(item.name), region: REGIONS[item.region], point: pointOf(item),
     locality: clean(item.location || item.address) || null, closed: false, description: shortText(item.description),
     photo: ["image", "image2", "image3"].map((field) => item[field]).find((url) => /^https:\/\//.test(url ?? "")) ?? null,
     fee: null, dogs: DOGS(item.dogs), sites: null, amenities: [...new Set((item.holy_facilities ?? "").split(",").map((name) => name.trim()).filter(Boolean))].slice(0, 10),
