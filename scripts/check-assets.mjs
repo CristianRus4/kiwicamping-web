@@ -35,7 +35,9 @@ for (const { slug, path } of present) {
 }
 assert.equal(new Set(hashes).size, hashes.length, "Every article must use a unique image file");
 
-const credits = await readFile(resolve(root, "docs/IMAGE-SOURCES.md"), "utf8");
+// Newer batches record their credits in dated files (docs/image-sources-*.md) beside the main list.
+const creditFiles = (await readdir(resolve(root, "docs"))).filter((name) => /^image-sources.*\.md$/i.test(name));
+const credits = (await Promise.all(creditFiles.map((name) => readFile(resolve(root, "docs", name), "utf8")))).join("\n");
 const unattributed = present.filter(({ slug }) => !credits.includes(`| \`${slug}\` |`)).map(({ slug }) => slug);
 assert.equal(unattributed.length, 0, `Missing image attribution for: ${unattributed.join(", ")}`);
 

@@ -77,7 +77,7 @@ export default a({
     ], ["NZeTA: 3 months a visit (6 for UK passports)", "A ticket out is checked at check-in", "Apply for a visa well before September to March"]),
     s("Booking and costs on a long trip", [
       "DOC's Great Walks page says bookings are open for stays up to 30 June 2027, so a walk later than that cannot be booked yet, and our Great Walks guides have the dates. For camping, DOC's Campsite Pass is valid for one year from the start date you pick, which must fall within 30 days of buying it, and DOC's terms limit it to 7 nights in 30 days at any one campsite. Our DOC Campsite Pass guide works out whether it pays for your trip.",
-      "Petrol or diesel and the daily spend are what grow with the weeks, so build them from our campervan budget guide instead of multiplying a two week total. A long trip also gives you room to book one thing ahead and leave the rest open: the ferry, the nights over Christmas or Easter, and any walk, and nothing else.",
+      "Petrol or diesel and the daily spend are what grow with the weeks, so build them from our campervan budget guide instead of multiplying a two week total. A long trip also gives you room to leave most nights open. Book only three things ahead: the ferry, the nights over Christmas or Easter, and any walk.",
     ]),
   ],
   sources: [
