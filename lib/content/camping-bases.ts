@@ -633,7 +633,7 @@ export const campingBaseArticles: Article[] = [
     category: "Camping guides",
     region: "Coromandel",
     places: ["Coromandel Town", "Colville", "Waikawau Bay", "Port Jackson", "Stony Bay", "Kauaeranga Valley", "Whitianga", "Thames"],
-    imageAlt: "Sandy Bay in the northern Coromandel, a wide beach of pale sand with calm blue water, a rock stack offshore and a bush-covered headland on the right",
+    imageAlt: "View from State Highway 25 over bush-covered hills to Coromandel Town, McGregor Bay and Whanganui Island, with the Hauraki Gulf stretching out beyond",
     related: ["hahei-hot-water-beach-camping", "freedom-camping-thames-coromandel-2026", "freedom-camping-whitianga", "coromandel-rotorua-road-trip", "doc-campsites-sell-out-summer-new-zealand", "christmas-summer-camping-new-zealand-2026-27", "doc-campsite-pass-new-zealand"],
     hubs: ["camping/coromandel"],
     intro:
