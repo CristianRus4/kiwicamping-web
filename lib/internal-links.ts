@@ -59,6 +59,7 @@ const targets: LinkTarget[] = [
   { pattern: /\bQueenstown to W[aā]naka guide\b/i, slug: "queenstown-to-wanaka-drive-guide" },
   { pattern: /\bfreedom camping in Rotorua\b/i, slug: "freedom-camping-rotorua-2026" },
   { pattern: /\bfreedom camping in Raglan\b/i, slug: "freedom-camping-raglan" },
+  { pattern: /\bChristchurch to Nelson drive guide\b/i, slug: "christchurch-to-nelson-drive-guide" },
   { pattern: /\bguide to parking overnight at a beach\b/i, slug: "can-i-park-overnight-at-a-beach-in-new-zealand" },
   { pattern: /\bAuckland to Napier\b/i, slug: "auckland-to-napier-drive-guide" },
   { pattern: /\bTaup[oō] camping guide\b/i, slug: "camping-in-taupo" },

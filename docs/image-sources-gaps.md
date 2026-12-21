@@ -14,3 +14,4 @@ Real photographs from Wikimedia Commons for the guides published from 9 to 19 Ja
 | `tekapo-to-queenstown-drive-guide` | Omarama Clay Cliffs.jpg | Bernard Spragg. NZ | CC0 | [Source](https://commons.wikimedia.org/wiki/File:Omarama_Clay_Cliffs.jpg) |
 | `best-beach-campsites-new-zealand` | Kaiteriteri. New Zealand. (9381113337).jpg | Bernard Spragg. NZ | CC0 | [Source](https://commons.wikimedia.org/wiki/File:Kaiteriteri._New_Zealand._(9381113337).jpg) |
 | `camping-napier-hawkes-bay` | Napier and bay.jpg | Robyn Gallagher | CC BY 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Napier_and_bay.jpg) |
+| `camping-in-nelson` | Maitai River, Nelson, Neuseeland.jpg | Ulrich Lange, Bochum, Germany | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Maitai_River,_Nelson,_Neuseeland.jpg) |
