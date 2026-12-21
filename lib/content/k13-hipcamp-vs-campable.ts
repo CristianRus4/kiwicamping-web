@@ -9,7 +9,7 @@ const s = (heading: string, body: string[], tips?: string[], table?: ArticleTabl
  * payments and cancellation pages; Hipcamp's New Zealand count from its New Zealand camping pages.
  */
 export const faq = [
-  ["Is Hipcamp or Campable better in New Zealand?", "For a campervan or motorhome, Campable: it is a New Zealand app built for vehicles on private land, charges guests no booking fee and has a New Zealand iPhone app. For tents, glamping, cabins or a wider choice of places, Hipcamp, which lists more than 3,300 New Zealand places on its website."],
+  ["Is Hipcamp or Campable better in New Zealand?", "For a campervan or motorhome, Campable: it is a New Zealand app built for vehicles on private land, charges guests no booking fee and has a New Zealand iPhone app. For tents, glamping, cabins or a wider choice of places, Hipcamp, which lists more than 3,400 New Zealand places on its website."],
   ["Does Hipcamp have an app in New Zealand?", "Hipcamp's iPhone app did not open in the New Zealand App Store when we checked on 21 December 2026, although it is listed in the AU and US stores. In New Zealand you browse and book on hipcamp.com."],
   ["Does Campable charge a booking fee?", "Campable says guests pay no booking fee: the price you see is the price you pay. If you cancel, the card processing fee of about 2.9% plus 30c is not refunded."],
   ["Do I need a self-contained vehicle for Campable or Hipcamp?", "Not always. Campable lets you filter for sites that take vehicles that are not certified self-contained, and for tents. On Hipcamp the host sets the rules, so read each listing. Private land stays are a host's choice, not freedom camping."],
@@ -24,11 +24,11 @@ export default a({
   category: "App guides",
   region: "New Zealand",
   places: ["Hipcamp", "Campable", "Private land stays", "Farm stays", "Campervans and tents"],
-  imageAlt: "A campervan parked in a green paddock on a New Zealand farm, with fenced hills and a few sheep behind",
+  imageAlt: "Green paddocks and farm sheds on rolling hills on a farm in the South Island of New Zealand",
   related: ["hipcamp-alternatives", "campable-alternatives", "best-campsite-booking-apps-new-zealand", "camping-app-prices-new-zealand-2027", "self-contained-campervan-green-warrant", "best-nz-camping-apps", "freedom-camping-rules-new-zealand", "holiday-parks-new-zealand-guide"],
   hubs: ["camping"],
   intro:
-    "Campable suits campervans and motorhomes that want a quiet night on a New Zealand farm, orchard or vineyard, with no guest booking fee and a New Zealand iPhone app. Hipcamp suits tents, glamping and cabins, with more than 3,300 New Zealand places on its website, but adds a service fee and had no app in the New Zealand App Store when we checked. Below we compare listings, fees, cancellation, vehicle rules and apps, from the New Zealand App Store and each company's own pages, checked on 21 December 2026. We make KiwiCamping, a different kind of app, and say where it fits at the end.",
+    "Campable suits campervans and motorhomes that want a quiet night on a New Zealand farm, orchard or vineyard, with no guest booking fee and a New Zealand iPhone app. Hipcamp suits tents, glamping and cabins, with more than 3,400 New Zealand places on its website, but adds a service fee and had no app in the New Zealand App Store when we checked. Below we compare listings, fees, cancellation, vehicle rules and apps, from the New Zealand App Store and each company's own pages, checked on 21 December 2026. We make KiwiCamping, a different kind of app, and say where it fits at the end.",
   sections: [
     s("Hipcamp vs Campable at a glance", [
       "Both are marketplaces where landowners set a price for a patch of their land and you book it ahead. The difference is who they are built for: Hipcamp is a global platform for every kind of outdoor stay, while Campable is a small New Zealand business that grew up around campervans and motorhomes.",
@@ -39,28 +39,28 @@ export default a({
       rows: [
         ["What it lists", "Private land, campgrounds, glamping, cabins and some holiday parks", "Farms, orchards, vineyards and lifestyle blocks"],
         ["Who it suits", "Tents, glamping, cabins and vans", "Campervans, motorhomes and caravans; some tent sites"],
-        ["NZ listings", "More than 3,300 on its NZ pages", "No national total published"],
+        ["NZ listings", "More than 3,400 on its NZ pages", "No national total published"],
         ["Guest fee", "Service fee, shown at checkout", "None; price shown is price paid"],
-        ["Cancellation", "Host picks a policy, Flexible to Strict", "Full refund 6+ days out, less card fee"],
+        ["Cancellation", "Host picks a policy, Super Flexible to Super Strict", "Full refund 6+ days out, less card fee"],
         ["iPhone app in NZ", "Not in the NZ App Store", "Free, 4.6 (17)"],
         ["Company", "Hipcamp, Inc (United States)", "Campable 2021 Ltd (New Zealand)"],
       ],
     }),
     s("What each one is", [
-      "Hipcamp started in the United States, bought Youcamp, an Aussie camping marketplace, in 2020 and now lists stays on both sides of the Tasman alongside North America. Its New Zealand pages mix hosted farmland and bush blocks with commercial campgrounds and some holiday parks, and they sort them by setting, such as river, beach and forest.",
+      "Hipcamp started in the United States, bought the private land marketplace Youcamp in 2020 and now lists stays on both sides of the Tasman alongside North America. Its New Zealand pages mix hosted farmland and bush blocks with commercial campgrounds and some holiday parks, and they are organised by region, from Northland to Fiordland.",
       "Campable is run by Campable 2021 Ltd, which describes itself as a small Kiwi team. Hosts open a paddock or a row of vines to travellers, and many offer extras such as fresh eggs, a cellar-door tasting, a farm tour or a meal. The host pays a share of each booking; there is no listing fee for them.",
     ], ["Hipcamp: global, US-based", "Campable: NZ-made, host extras", "Both pay hosts per booking"]),
     s("How many places each has", [
-      "Hipcamp's main New Zealand camping page counts more than 3,300 places, and its category pages break them down, with several hundred glamping sites and cabin rentals among them. Not all of them are private land, since some are campgrounds and parks that also take bookings elsewhere.",
-      "Campable does not publish a national total. Its regional pages show around ten to fifteen stays in each of Northland, Auckland and Wellington, so expect a few hundred across the country rather than thousands. Fewer choices, but nearly all of them are quiet private land.",
-    ], ["Hipcamp: 3,300+ NZ places", "Campable: no total, regions of 10 to 15", "Compare the map where you are going"]),
+      "Hipcamp's main New Zealand camping page counted 3,413 campsites on 21 December 2026, and its category pages break them down, with several hundred glamping sites and cabin rentals among them. Not all of them are private land, since some are campgrounds and parks that also take bookings elsewhere.",
+      "Campable does not publish a national total. Its regional pages list around ten to seventeen stays each in Northland, Auckland and Wellington, and its sitemap holds about 170 stay pages, so expect a couple of hundred across the country rather than thousands. Fewer choices, but nearly all of them are quiet private land.",
+    ], ["Hipcamp: 3,400+ NZ places", "Campable: no total, regions of 10 to 17", "Compare the map where you are going"]),
     s("Fees and what you actually pay", [
-      "Campable says guests pay no booking fee. Prices are per site, not per person, and set by the host, some hosts add charges for extra people or extras, and you see the total before paying by card through Stripe. Instant Book stays are charged 14 days before the first night.",
-      "Hipcamp adds a service fee to every booking that grows with the price, shown at checkout before you pay. Its help centre says the fee is not refunded if you cancel, only if the host cancels, so the fee is the cost of keeping your options open.",
+      "Campable says guests pay no booking fee. Prices are per site, not per person, and set by the host, some hosts add charges for extra people or extras, and you see the total before paying by card through Stripe. Instant Book stays are charged 14 days before the stay, or when you book if the stay is sooner.",
+      "Hipcamp adds a service fee to every booking that grows with the price, shown at checkout before you pay. Its terms say service fees are non-refundable, so even a full refund under the host's policy is minus the fee, and its help centre says the fee comes back only if the host cancels.",
     ], ["Campable: no guest fee", "Hipcamp: service fee at checkout", "Compare final totals"]),
     s("Cancelling a booking", [
       "Campable treats each night on its own date: cancel six or more days ahead and you get it back less the card fee of about 2.9% plus 30c; one to five days ahead returns half; on the day, nothing. Nights from 20 December to 15 January and on some holiday weekends are stricter, with no refund inside 14 days unless the site rebooks.",
-      "On Hipcamp the host chooses the policy. The flexible option refunds the booking if you cancel at least 24 hours before check-in, while moderate and strict policies need several days, a week or 14 days' notice. Read the policy on the listing before you book a summer weekend.",
+      "On Hipcamp the host chooses the policy. The Flexible policy refunds the booking if you cancel at least 24 hours before check-in, while Moderate needs 3 days, Strict a week or 14 days, and the strictest policies up to 30 days, always minus Hipcamp's fees. Read the policy on the listing before you book a summer weekend.",
     ], ["Campable peak: 20 Dec to 15 Jan", "Hipcamp: policy varies by host", "Book flexible if plans may change"]),
     s("Self-containment and vehicle rules", [
       "Freedom camping rules ask for a certified self-contained vehicle to sleep in a van on most council land, but a night on private land with the owner's permission is the owner's call. Campable's filters show sites that take vehicles that are not certified self-contained, sites that take tents and sites that take dogs, and each host sets house rules.",
@@ -68,7 +68,7 @@ export default a({
     ], ["Private land: the host decides", "Campable has a non-certified filter", "Check access for big rigs"]),
     s("Apps, ratings and using them on the road", [
       "Campable's iPhone app rates 4.6 from 17 New Zealand ratings and was updated in December 2026. The latest versions let you download New Zealand, or one island, so your map, saved places and trip work without signal, and you sign in with a six-digit code from your email. You can message the host, find dump stations and LPG refills, and keep bookings under My Trips.",
-      "Hipcamp's iPhone app did not open in the New Zealand App Store on the day; it is listed in the AU store, where it rates 4.8 from over 23,000 ratings. In New Zealand you book on hipcamp.com in a browser, so save the host's directions and arrival notes before you lose signal.",
+      "Hipcamp's iPhone app did not open in the New Zealand App Store on the day; it is listed in the AU store, where it rates 4.8 from about 23,000 ratings. In New Zealand you book on hipcamp.com in a browser, so save the host's directions and arrival notes before you lose signal.",
     ], ["Campable: NZ app with offline maps", "Hipcamp: website in NZ", "Screenshot the arrival notes"]),
     s("Which one should you choose?", [
       "Choose Campable if you travel in a campervan or motorhome, want the price with nothing added, like meeting a local host and want an app that works without signal. Choose Hipcamp for a tent, a glamping weekend, a cabin, or a region where Campable has few sites.",
@@ -88,8 +88,11 @@ export default a({
     { label: "Campable", url: "https://www.campable.com/" },
     { label: "Campable: payments, fees and tax", url: "https://campable.com/payments" },
     { label: "Campable: cancellation policy", url: "https://campable.com/cancellation-policy" },
+    { label: "Campable: guest FAQs", url: "https://campable.com/faq-guest" },
+    { label: "Campable: sitemap", url: "https://campable.com/sitemap.xml" },
     { label: "Hipcamp: camping in New Zealand", url: "https://www.hipcamp.com/en-AU/d/new-zealand/camping/all" },
     { label: "Hipcamp help centre: what is the Hipcamp service fee?", url: "https://support.hipcamp.com/hc/en-us/articles/360025121211-What-is-the-Hipcamp-service-fee" },
     { label: "Hipcamp: terms of use", url: "https://www.hipcamp.com/en-US/terms" },
+    { label: "Business Wire: Youcamp joins the Hipcamp family", url: "https://www.businesswire.com/news/home/20200827005260/en/Youcamp-Joins-the-Hipcamp-Family-in-First-Move-to-International-Expansion" },
   ],
 });

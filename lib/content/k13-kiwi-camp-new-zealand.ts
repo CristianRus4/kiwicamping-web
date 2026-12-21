@@ -24,7 +24,7 @@ export default a({
   category: "Camping guides",
   region: "New Zealand",
   places: ["Waimarino Park and Ride", "Hokitika", "Blenheim", "Waihi Beach", "TECT Park", "Kimihia Lake", "Marokopa"],
-  imageAlt: "Campervans parked at a gravel campsite in New Zealand with hills behind",
+  imageAlt: "Caravans parked on grass beside a gravel road at the Lake Clearwater campsite in New Zealand, with snow-capped mountains and a lake behind",
   related: ["freedom-camping-rules-new-zealand", "self-contained-campervan-green-warrant", "holiday-parks-new-zealand-guide", "doc-campsites-new-zealand-guide", "best-dump-station-apps-new-zealand", "free-camping-apps-new-zealand", "camping-app-prices-new-zealand-2027"],
   hubs: ["camping"],
   intro:
@@ -56,7 +56,7 @@ export default a({
     ], ["Key tag about NZ$5", "Top up, then swipe", "Buy the key before you arrive"]),
     s("What the services cost", [
       "Services are priced per activation and differ by site. A five-minute shower costs NZ$2 at TECT Park, NZ$3 at Hokitika, Blenheim and Waimarino, and NZ$4 at Kimihia Lake, while Marokopa charges NZ$4 for four minutes. Caravan power for 24 hours is NZ$7.50 at Hokitika, NZ$10 at Blenheim and Kimihia Lake, and NZ$12 in the gated area at Waimarino.",
-      "Laundry runs NZ$4 to NZ$8 a wash and NZ$4 to NZ$8 a dry. Hot water at the sink and potable water filling are free at some sites and cost a few cents to NZ$2 at others, and the dump stations at Blenheim and Waimarino are listed with them. Toilets are free, and wifi is free but limited where offered.",
+      "Laundry runs NZ$4 to NZ$8 a wash and NZ$4 to NZ$8 a dry. Hot water at the sink and potable water filling are free at some sites and cost from 20 cents to NZ$2 at others, while the water tap at Marokopa is NZ$5 for five minutes, and the dump stations at Blenheim and Waimarino are listed with them. Toilets are free, and wifi is free but limited where offered.",
     ], ["Showers NZ$2 to NZ$4", "Caravan power NZ$7.50 to NZ$12 a day", "Toilets and wifi free"]),
     s("Site rules to know before you go", [
       "Read each site's page, because the rules differ. Waihi Beach Bowentown allows only self-contained vehicles overnight, Blenheim has a 10-night maximum stay, and Hokitika, Blenheim and Waimarino are gravel or asphalt with no space for tent pegs, while Marokopa takes tents on grass. TECT Park closes when a red or orange weather warning is in place.",
@@ -100,5 +100,7 @@ export default a({
     { label: "KiwiCamp: Marokopa Holiday Park", url: "https://kiwicamp.nz/explore/marokopa-holiday-park" },
     { label: "Penny: get a key", url: "https://go-penny.com/keys" },
     { label: "Penny: about", url: "https://go-penny.com/about" },
+    { label: "DOC: campsite categories, facilities and fees", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-stay/stay-at-a-campsite/facilities-and-fees/" },
+    { label: "KiwiCamp: book a stay", url: "https://kiwicamp.nz/book" },
   ],
 });
