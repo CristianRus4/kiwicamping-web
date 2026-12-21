@@ -4,5 +4,5 @@ Real photographs from Wikimedia Commons for the guides of 22 and 23 December 202
 
 | Article | File | Creator | Licence | Source |
 |---|---|---|---|---|
-| `camping-in-coromandel` | Sandy Bay.png | Andrew Lynch | CC BY 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Sandy_Bay.png) |
+| `camping-in-coromandel` | Waikawau Bay.jpg | Whites Aviation | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Waikawau_Bay.jpg) |
 | `hahei-hot-water-beach-camping` | Hahei Beach 01.jpg | Krzysztof Golik | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Hahei_Beach_01.jpg) |
