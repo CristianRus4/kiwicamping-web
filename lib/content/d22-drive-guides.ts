@@ -138,7 +138,7 @@ export const d22DriveArticles: Article[] = [
       ], ["Peak season 26 December to 8 February", "3-night minimum at Pelorus Bridge, 24 to 31 December", "Book well ahead"]),
       s("Planning Picton to Nelson in KiwiCamping", [
         "KiwiCamping maps the holiday parks in Picton, Havelock and Nelson and the DOC campsite at Pelorus Bridge, and its campervan access filter is useful in the Sounds, where many DOC sites can only be reached by boat or on foot. Add the stops in order and the trip shows the distance between each and a forecast for each.",
-        "It does not take bookings or track closures, so book DOC sites with DOC and check NZTA before the drive. It is an iPhone app, free to download with in-app purchases.",
+        "It does not take bookings or track closures, so book DOC sites with DOC and check NZTA before the drive. It is an iPhone app.",
       ], ["Stops in driving order", "Campervan access filter", "Book DOC sites with DOC"], undefined, true),
     ],
     faq: [
