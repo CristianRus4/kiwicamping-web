@@ -16,6 +16,7 @@ import { cityTripArticles } from "@/lib/content/city-trips";
 import { k9Articles } from "@/lib/content/k9-guides";
 import { k10Articles } from "@/lib/content/k10-guides";
 import { k12Articles } from "@/lib/content/k12-guides";
+import { d22DriveArticles } from "@/lib/content/d22-drive-guides";
 import { k13Articles } from "@/lib/content/k13-guides";
 import { wikiK2Articles } from "@/lib/content/wiki-k2";
 import { greatWalksArticles } from "@/lib/content/great-walks";
@@ -95,6 +96,7 @@ export const allArticles: Article[] = applyScreenFigures([
   ...k9Articles,
   ...k10Articles,
   ...k12Articles,
+  ...d22DriveArticles,
   ...k13Articles,
   ...wikiK2Articles,
   ...greatWalksArticles,

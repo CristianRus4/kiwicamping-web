@@ -323,6 +323,8 @@ export const introCtaStrings = {
   "doc-huts-campsites-app-wikicamps-kiwicamping": "To see them yourself, <a>get KiwiCamping for iPhone</a> and open any DOC hut or campsite for its fees, dog rules and booking needs, with a link to DOC when you want to book.",
   "camping-in-coromandel": "Before you drive the gravel road to Port Jackson or Stony Bay, the <a>KiwiCamping app</a> shows each Coromandel DOC campsite's fee, dog rule and booking needs, beside the holiday parks in Coromandel Town and Whitianga.",
   "hahei-hot-water-beach-camping": "On the Hahei side, the <a>KiwiCamping app</a> puts the holiday parks at Hahei, Hot Water Beach and Cooks Beach on one map with their facilities, so you can see which sits nearest the sand before you book.",
+  "queenstown-to-wanaka-drive-guide": "Before you choose the Crown Range or Cromwell, <a>get KiwiCamping for iPhone</a> and put the holiday parks and DOC campsites around Queenstown and Wānaka on one map, with the distance and forecast between each stop on your trip.",
+  "picton-to-nelson-drive-guide": "Straight off the ferry, the <a>KiwiCamping app</a> shows the Picton holiday parks, the DOC campsite at Pelorus Bridge and the parks around Nelson on one map, with a campervan access filter for the Sounds.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 export type SummerKey = keyof typeof summerStrings;
