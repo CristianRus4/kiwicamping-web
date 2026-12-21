@@ -7,6 +7,8 @@ import { article as rotorua, faq as faqRotorua } from "@/lib/content/gaps-campin
 import { article as raglan, faq as faqRaglan } from "@/lib/content/gaps-camping-in-raglan";
 import { article as gisborne, faq as faqGisborne } from "@/lib/content/gaps-camping-in-gisborne";
 import { article as tekapoQueenstown, faq as faqTekapoQueenstown } from "@/lib/content/gaps-tekapo-to-queenstown-drive-guide";
+import { article as beaches, faq as faqBeaches } from "@/lib/content/gaps-best-beach-campsites-new-zealand";
+import { article as napier, faq as faqNapier } from "@/lib/content/gaps-camping-napier-hawkes-bay";
 
 const withFaq = (item: Article, faq: readonly (readonly [string, string])[]): Article => ({ ...item, faq: item.faq ?? faq });
 
@@ -15,6 +17,7 @@ const withFaq = (item: Article, faq: readonly (readonly [string, string])[]): Ar
  * New Zealand in January to March 2027 (9 Jan), hot pools and hot springs for campers (10 Jan),
  * camping in Tauranga, Mount Maunganui and Papamoa (11 Jan), camping in Wānaka (12 Jan),
  * camping in Rotorua (13 Jan), camping in Raglan (14 Jan),
+ * the best beach campsites (15 Jan), camping in Napier and Hawke's Bay (16 Jan),
  * camping in Gisborne (17 Jan) and the Tekapo to Queenstown drive (19 Jan).
  */
 export const gapsArticles: Article[] = [
@@ -24,6 +27,8 @@ export const gapsArticles: Article[] = [
   withFaq(wanaka, faqWanaka),
   withFaq(rotorua, faqRotorua),
   withFaq(raglan, faqRaglan),
+  withFaq(beaches, faqBeaches),
+  withFaq(napier, faqNapier),
   withFaq(gisborne, faqGisborne),
   withFaq(tekapoQueenstown, faqTekapoQueenstown),
 ];

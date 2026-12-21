@@ -12,3 +12,5 @@ Real photographs from Wikimedia Commons for the guides published from 9 to 19 Ja
 | `camping-in-raglan` | Raglan wharf and pontoon from the east in 2023.jpg | Johnragla | CC0 | [Source](https://commons.wikimedia.org/wiki/File:Raglan_wharf_and_pontoon_from_the_east_in_2023.jpg) |
 | `camping-in-gisborne` | Wainui Beach looking south.jpg | russellstreet | CC BY-SA 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Wainui_Beach_looking_south.jpg) |
 | `tekapo-to-queenstown-drive-guide` | Omarama Clay Cliffs.jpg | Bernard Spragg. NZ | CC0 | [Source](https://commons.wikimedia.org/wiki/File:Omarama_Clay_Cliffs.jpg) |
+| `best-beach-campsites-new-zealand` | Kaiteriteri. New Zealand. (9381113337).jpg | Bernard Spragg. NZ | CC0 | [Source](https://commons.wikimedia.org/wiki/File:Kaiteriteri._New_Zealand._(9381113337).jpg) |
+| `camping-napier-hawkes-bay` | Napier and bay.jpg | Robyn Gallagher | CC BY 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Napier_and_bay.jpg) |
