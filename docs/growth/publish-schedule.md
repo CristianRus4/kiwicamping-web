@@ -245,4 +245,6 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-03 | hipcamp-vs-campable | scheduled |
 | 2027-01-09 | new-zealand-in-january-february-march-camping | scheduled |
 | 2027-01-10 | hot-pools-hot-springs-camping-new-zealand | scheduled |
+| 2027-01-11 | camping-tauranga-mount-maunganui-papamoa | scheduled |
+| 2027-01-12 | camping-in-wanaka | scheduled |
 | 2027-01-20 | easter-camping-new-zealand-2027 | scheduled (moved from 2026-12-23 on 22 Dec to free that day) |

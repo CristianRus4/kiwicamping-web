@@ -51,6 +51,8 @@ const targets: LinkTarget[] = [
   { pattern: /\bguide to wet-weather camping\b/i, slug: "wet-weather-camping-new-zealand" },
   { pattern: /\bfreedom camping in Taup[oō]\b/i, slug: "freedom-camping-taupo" },
   { pattern: /\bChristchurch to Hanmer Springs drive guide\b/i, slug: "christchurch-to-hanmer-springs-drive-guide" },
+  { pattern: /\bfreedom camping in Tauranga\b/i, slug: "freedom-camping-tauranga-2026" },
+  { pattern: /\bfreedom camping in W[aā]naka\b/i, slug: "freedom-camping-wanaka" },
   { pattern: /\bNew Year(?:'|’)s Eve (?:and summer event )?camping\b/i, slug: "new-years-eve-summer-event-camping-new-zealand" },
   { pattern: /\bfreedom camping rules\b/i, slug: "freedom-camping-rules-new-zealand" },
   { pattern: /\bfreedom camping\b/i, slug: "freedom-camping-new-zealand-guide" },

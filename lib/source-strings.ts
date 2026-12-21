@@ -323,6 +323,8 @@ export const introCtaStrings = {
   "doc-huts-campsites-app-wikicamps-kiwicamping": "To see them yourself, <a>get KiwiCamping for iPhone</a> and open any DOC hut or campsite for its fees, dog rules and booking needs, with a link to DOC when you want to book.",
   "new-zealand-in-january-february-march-camping": "Add each night as a stop in the <a>KiwiCamping app</a> and the forecast for that place shows beside it, so you can choose between the dry east and the wet west.",
   "hot-pools-hot-springs-camping-new-zealand": "Add the pool and the campsite as two stops in the <a>KiwiCamping app</a> to see the drive between them and the forecast at each.",
+  "camping-tauranga-mount-maunganui-papamoa": "To compare the Papamoa, Mount Maunganui and McLaren Falls camps by distance and forecast, the <a>KiwiCamping app</a> puts them on one map and shows each leg of your Bay of Plenty trip.",
+  "camping-in-wanaka": "To compare the Outlet Camp, town, Glendhu Bay, Hāwea and DOC camps by distance and forecast, the <a>KiwiCamping app</a> puts them on one map and shows each leg of your Wānaka trip.",
   "camping-in-coromandel": "Before you drive the gravel road to Port Jackson or Stony Bay, the <a>KiwiCamping app</a> shows each Coromandel DOC campsite's fee, dog rule and booking needs, beside the holiday parks in Coromandel Town and Whitianga.",
   "hahei-hot-water-beach-camping": "On the Hahei side, the <a>KiwiCamping app</a> puts the holiday parks at Hahei, Hot Water Beach and Cooks Beach on one map with their facilities, so you can see which sits nearest the sand before you book.",
 } satisfies Record<string, string>;
