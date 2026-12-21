@@ -24,6 +24,9 @@ type LinkTarget = { pattern: RegExp; slug: string };
 const targets: LinkTarget[] = [
   // Twins on the sister site (lib/sister-links.ts): each phrase names AussieCamps, so it wins its paragraph.
   ...Object.entries(sisterLinks).map(([slug, { pattern }]) => ({ pattern, slug })),
+  // Coromandel guides (22 and 23 Dec 2026): phrases written for the link sentences, so they win their paragraph.
+  { pattern: /\bguide to camping in the Coromandel\b/i, slug: "camping-in-coromandel" },
+  { pattern: /\bH[aā]hei and Hot Water Beach camping guide\b/i, slug: "hahei-hot-water-beach-camping" },
   { pattern: /\bWikiCamps alternatives\b/i, slug: "wikicamps-alternatives" },
   { pattern: /\bwhether WikiCamps NZ is worth it\b/i, slug: "is-wikicamps-nz-worth-it" },
   { pattern: /\bWikiCamps NZ vs KiwiCamping\b/i, slug: "wikicamps-nz-vs-kiwicamping" },

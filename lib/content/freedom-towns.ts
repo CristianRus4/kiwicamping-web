@@ -286,7 +286,7 @@ export const freedomTownArticles: Article[] = [
         "The bylaw is council-wide, so Whitianga's two sites sit in the same list as places in Thames, Whangamatā, Tairua and Coromandel Town. The council publishes maps, but the written bylaw wins if they disagree, and the sign at the car park is the final word on the night.",
       ], ["Certified self-contained only, no tents", "Two nights, 5pm to 9am", "The bylaw's schedule beats the map"]),
       s("The two Whitianga car parks", [
-        "Lee Street car park at 2 Lee Street has eight marked spaces at its west end, next to number 14, shown by signs. It is close to the town centre and the harbour, which makes it the busiest of the district's sites in January. The Mercury Bay area office car park in Monk Street has four spaces, with the 5pm to 8am window, so you need to be gone earlier.",
+        "Lee Street car park at 2 Lee Street has eight marked spaces at its west end, next to number 14, shown by signs. It is close to the town centre and the harbour, which makes it the busiest of the district's sites in January. The Mercury Bay area office car park in Monk Street has four spaces, with the 5pm to 8am window, so you need to be gone earlier. Our guide to camping in the Coromandel compares the peninsula's DOC campsites, holiday parks and freedom camping.",
         "A full site means you cannot stay: the bylaw sets a maximum number of vehicles, and arriving after the spaces are taken means moving on. Outside the peak, an early evening arrival is usually enough, and the council can close either car park for events or maintenance, which it publicises by signs and its own channels.",
       ], ["Lee Street: 8 spaces", "Monk Street: 4 spaces, 5pm to 8am", "Sites can close for events"]),
       s("Where it is banned", [
@@ -302,7 +302,7 @@ export const freedomTownArticles: Article[] = [
       ], ["Book ahead for New Year", "20 DOC campsites on the Coromandel", "19 bookable through DOC"]),
       s("Using KiwiCamping around Whitianga", [
         "KiwiCamping shows the DOC campsites and huts on the peninsula, holiday parks with their facilities and dump stations, with filters for campervan access. It does not hold the council's two car parks, so use the council's page for those and keep a holiday park as the fallback.",
-        "Add Whitianga to a trip with its date and a note, and read the distance to Coromandel Town or Tairua. On the Coromandel's gaps in coverage you can still open the places and guides you saved, but the map, routing, forecast and photos need a signal. It costs nothing to download, with in-app purchases.",
+        "Add Whitianga to a trip with its date and a note, and read the distance to Coromandel Town or Tairua, and for Hahei and Hot Water Beach see our Hahei and Hot Water Beach camping guide. On the Coromandel's gaps in coverage you can still open the places and guides you saved, but the map, routing, forecast and photos need a signal. It costs nothing to download, with in-app purchases.",
       ], ["Council car parks: use the council's page", "Save a holiday park as the fallback", "Saved places stay on the phone"], undefined, true),
     ],
     faq: [
