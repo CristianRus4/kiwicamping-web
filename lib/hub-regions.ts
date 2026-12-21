@@ -34,7 +34,7 @@ const neighbours: Record<string, string[]> = {
 const regionGuides: Record<string, string[]> = {
   northland: ["northland-cape-reinga-camping-route", "bay-of-islands-camping-week", "auckland-to-bay-of-islands-drive-guide", "freedom-camping-whangarei-2026", "freedom-camping-far-north-2026"],
   auckland: ["auckland-to-bay-of-islands-drive-guide", "freedom-camping-auckland-2026", "north-island-two-week-road-trip"],
-  coromandel: ["coromandel-rotorua-road-trip", "freedom-camping-thames-coromandel-2026"],
+  coromandel: ["camping-in-coromandel", "hahei-hot-water-beach-camping", "coromandel-rotorua-road-trip", "freedom-camping-thames-coromandel-2026"],
   waikato: ["coromandel-rotorua-road-trip", "taranaki-forgotten-world-highway", "north-island-two-week-road-trip"],
   "bay-of-plenty": ["coromandel-rotorua-road-trip", "freedom-camping-tauranga-2026", "freedom-camping-whakatane-2026", "freedom-camping-rotorua-2026"],
   "east-coast": ["east-cape-road-trip", "lake-waikaremoana-great-walk-camping-2026-27"],

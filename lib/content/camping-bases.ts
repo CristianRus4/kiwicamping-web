@@ -625,4 +625,156 @@ export const campingBaseArticles: Article[] = [
       { label: "DOC: Roys Peak Track", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/roys-peak-track/" },
     ],
   }),
+  a({
+    slug: "camping-in-coromandel",
+    publishAt: "2026-12-22",
+    title: "Camping in the Coromandel 2027: DOC Campsites, Holiday Parks and Where to Book",
+    description: "Where to camp on the Coromandel Peninsula this summer: DOC's northern campsites, Kauaeranga, holiday parks and the freedom camping rules, with booking dates, fees and what to do when a site is full.",
+    category: "Camping guides",
+    region: "Coromandel",
+    places: ["Coromandel Town", "Colville", "Waikawau Bay", "Port Jackson", "Stony Bay", "Kauaeranga Valley", "Whitianga", "Thames"],
+    imageAlt: "Sandy Bay in the northern Coromandel, a wide beach of pale sand with calm blue water, a rock stack offshore and a bush-covered headland on the right",
+    related: ["hahei-hot-water-beach-camping", "freedom-camping-thames-coromandel-2026", "freedom-camping-whitianga", "coromandel-rotorua-road-trip", "doc-campsites-sell-out-summer-new-zealand", "christmas-summer-camping-new-zealand-2026-27", "doc-campsite-pass-new-zealand"],
+    hubs: ["camping/coromandel"],
+    intro:
+      "Book a DOC campsite if you have a tent or a campervan and want a beach: every Coromandel campsite we read on DOC's site on 22 December 2026 says bookings are required and open for stays up to 30 June 2027. Choose the five northern beach campsites for remote sand and no dogs, the Kauaeranga Valley for river camping near Thames, and a holiday park in Coromandel Town or Whitianga for power, showers and a pet policy you can plan around. Freedom camping is for certified self-contained vehicles only, so a tent needs one of the first three.",
+    sections: [
+      s("Four ways to camp, and the one rule for summer", [
+        "The peninsula gives you four choices: DOC beach campsites at the top, DOC river campsites in the Kauaeranga Valley behind Thames, holiday parks in the towns, and council freedom camping spots for certified self-contained vehicles. The rule that decides summer is booking. DOC's pages say to book well ahead for 1 December to 28 February and for public holiday weekends, that no spaces are kept for people without a booking, and that if no availability shows online for your dates the campsite is fully booked.",
+        "The table is what DOC's own campsite pages said on 22 December 2026. Fees are for adults per night; a child aged 5 to 17 pays half and under fives are free. Waikawau Bay and Port Jackson charge more from 26 December to 8 February, and the table shows both prices.",
+      ], ["Book DOC campsites now for January", "No walk-up spaces are held", "Child fee is half the adult fee"], {
+        caption: "DOC campsites on the Coromandel, as DOC's own pages listed them on 22 December 2026. Fees are adult nightly fees, with the 26 December to 8 February price second where DOC lists two.",
+        head: ["Campsite", "Sites", "Adult fee per night", "Dogs"],
+        rows: [
+          ["Waikawau Bay", "120 non-powered, 12 powered (up to 660 people)", "$18, $20 in peak (powered $21, $23)", "No"],
+          ["Port Jackson", "74 non-powered (up to 250 people)", "$18, $20 in peak", "No"],
+          ["Fletcher Bay", "45 non-powered (up to 300 people)", "$18", "No"],
+          ["Stony Bay", "60 non-powered (up to 300 people)", "$18", "No"],
+          ["Fantail Bay", "16 non-powered (up to 60 people)", "$18", "No"],
+          ["Booms Flat, Kauaeranga", "65 non-powered", "$10", "On a leash"],
+          ["Hotoritori, Kauaeranga", "15 non-powered (up to 50 people)", "$10", "On a leash"],
+          ["Kahikatea, Kauaeranga", "18 powered, self-contained only", "$13", "No"],
+          ["Broken Hills", "45 non-powered (up to 200 people)", "$18", "No"],
+        ],
+      }),
+      s("The five northern beach campsites", [
+        "Waikawau Bay is the one to book first. It is DOC's largest campsite, with a surf beach, a wetland and about a third of its campers children, and DOC says it is very popular over summer and Easter. The beachside area is open all year, the bushside paddock only from 15 December to 15 February, and 12 powered sites take caravans and campervans with a current Electrical Warrant of Fitness. Port Jackson sits right on a long golden beach, Stony Bay is the quiet east-side option with room for 60 sites, Fletcher Bay is a beachfront campsite in a farm setting where sites are chosen first come, first served, and Fantail Bay is tiny, with 16 sites and one toilet.",
+        "They share rules that catch people out. There is no rubbish or recycling collection, so everything goes home with you. Open fires and fireworks are banned at all times, and only gas cookers, fridge freezers and lanterns may be used. Dogs and other pets are not allowed in the campsites or in vehicles on DOC land. Stream water needs boiling or treating. The longest stay is 14 days, or 21 days from 20 December to 8 February, followed by a seven-day break, and check-in is from 2 pm with departure by 11 am.",
+        "Tents suit all five. A campervan is fine too, but the roads are the catch: the road to Port Jackson, Fantail Bay and Fletcher Bay is unsealed, narrow and winding, and DOC advises a reliable, well maintained 4WD and being ready to reverse if you are towing. There is a ford between Port Jackson and Fletcher Bay that can be hard to cross in heavy rain, and the Port Charles Road to Waikawau Bay and Stony Bay is unsealed too. The nearest public dump station DOC names for Waikawau Bay is at Patukerikeri Reserve in Coromandel, 38 km away.",
+      ], ["No dogs at any of the five", "Gas cookers only, no fires or fireworks", "Unsealed roads: allow extra time"]),
+      s("Kauaeranga Valley and the forest park", [
+        "DOC runs nine campsites beside the Kauaeranga River, 13 km up the valley from Thames and reached by a road that is sealed to the visitor centre and gravel for the next 9 km. Booms Flat has 65 sites, Hotoritori has 15, and and they are the only two campsites in the table that take dogs, on a leash. A booking is for the valley, not a particular campsite, so you pick yours on arrival, for up to three weeks in total. There are no showers, fires and fireworks are banned all year, and DOC asks you to wash your gear at the visitor centre to stop kauri dieback spreading.",
+        "Kahikatea across the road from the river is for certified self-contained vehicles only. It has 18 powered sites, tents are not allowed, and you collect the power key at the Kauaeranga Visitor Centre before 4 pm, with a current Electrical Warrant of Fitness to show. The visitor centre is closed on Christmas Day, so arrive before 24 December or sort the key ahead. On the Tairua side, Broken Hills campsite is beside the river in gold mining country, and DOC tells campers to book before arriving because there is no cell reception there.",
+      ], ["Valley booking: choose your site on arrival", "Kahikatea: self-contained only, key by 4 pm", "Visitor centre shut on Christmas Day"]),
+      s("Holiday parks by area", [
+        "In Coromandel Town, Tasman Holiday Parks Coromandel on Rings Road takes pets on campsites on a lead, and has a dump point and a heated pool. In Whitianga, Mercury Bay Holiday Park on Albert Street has powered sites that average 12 by 9 metres, each with power and water, and takes no pets. Cooks Beach Resort, between Whitianga and Hahei, has powered sites for tents, motorhomes and caravans. Its terms set a six-night minimum from 24 December to the first week of January, and it takes no pets in summer.",
+        "Mercury Bay Holiday Park's peak season runs from 20 December to 8 February, and a peak booking cancelled after 31 October is not refundable. Check each park's own booking page for rates, because they change with the dates, and read the cancellation terms before you pay. Hahei and Hot Water Beach have their own guide, which covers the parks there, the tides and Cathedral Cove.",
+      ], ["Coromandel Town: pets on a lead", "Whitianga: no pets", "Cooks Beach: six-night Christmas minimum"]),
+      s("Freedom camping, in one paragraph", [
+        "Thames-Coromandel District Council's bylaw page says freedom camping is only allowed in a certified self-contained vehicle, for no more than two consecutive nights, between 5 pm and 9 am, with the vehicle gone by 9 am. That rules out tents, and the council lists Hahei and Hot Water Beach as no-go settlements. The guides to freedom camping in Thames and Coromandel and to freedom camping in Whitianga have the signed sites and their vehicle limits.",
+      ], ["Certified self-contained only", "Two nights, 5 pm to 9 am", "Tents need a campsite or a park"]),
+      s("If everything is full", [
+        "DOC's rule is blunt: if no availability shows online for your dates, the campsite is fully booked. Same-day bookings are open online until 8 pm if spaces remain, so check again on the morning you travel, because cancellations free up pitches. Try a different campsite on the same road before you drive back, since Waikawau Bay, Port Jackson, Stony Bay and Fantail Bay book separately. The Kauaeranga Valley booking covers nine campsites at once, which makes it the easiest to find a space in.",
+        "Then ring a holiday park. Hot Water Beach TOP 10 says on its website that for 26 December 2026 to 9 January 2027 it may have more availability than its online calendar shows, and asks people who cannot find a site to call. The guide to DOC campsites that sell out in summer covers the wider pattern.",
+      ], ["Re-check on the day: same-day booking to 8 pm", "Try the next campsite on the same road", "Call a holiday park rather than trusting its calendar"]),
+      s("Getting there", [
+        "DOC measures the northern campsites from Coromandel Town: Waikawau Bay is 42 km, Fantail Bay 50 km, Stony Bay 55 km, Port Jackson 58 km and Fletcher Bay 64 km, all via the Colville Road to the Whangaahei Junction, then left for Port Jackson or right for Port Charles. Mercury Bay Holiday Park puts Whitianga about two and a half hours from Auckland, Hamilton and Tauranga. NZTA's journey planner on 22 December listed stop/go traffic management on State Highway 25 at Tairua for bridge repairs, and event traffic holds on SH25 near the Matarangi Road intersection from 3 January.",
+        "Allow for slow driving once you leave the seal, and look at DOC's Coromandel alerts page and the NZTA journey planner on the morning you go. Fuel and groceries are in Coromandel Town and Colville, and DOC says the next nearest shops to Waikawau Bay are there.",
+      ], ["Gravel from Colville", "Check NZTA and DOC alerts on the day", "Fill up and shop in Coromandel Town"]),
+      s("Using KiwiCamping on the Coromandel", [
+        "The KiwiCamping map shows every DOC campsite on the peninsula with its fee, dog rule and whether it needs a booking, next to the holiday parks in Coromandel Town, Whitianga, Cooks Beach and Hahei. The Coromandel page on the website lists all the DOC campsites with their fees on one page.",
+        "Save a first choice and a back-up as two stops on one night, so that if the first is full the second is already on your trip, with the distance of each leg and the forecast at the far end. KiwiCamping is free, with in-app purchases.",
+      ], ["Save a back-up for every night", "Filter by fee and facilities", "Compare each leg's distance"], undefined, true),
+    ],
+    faq: [
+      ["Do I need to book a DOC campsite on the Coromandel in summer?", "Yes. Every Coromandel campsite we read on DOC's site on 22 December 2026 says bookings are required, open for stays up to 30 June 2027, and DOC says to book well ahead for 1 December to 28 February."],
+      ["Can I take my dog camping on the Coromandel?", "Not to the northern campsites, where DOC bans dogs. In the Kauaeranga Valley, dogs on a leash are allowed at Booms Flat and Hotoritori, and Tasman Holiday Parks Coromandel takes pets on campsites on a lead."],
+      ["Can I put a tent on a freedom camping spot?", "No. The council's bylaw allows freedom camping only in a certified self-contained vehicle, so a tent needs a DOC campsite or a holiday park."],
+      ["What if the campsite I want is full?", "DOC treats no online availability as fully booked and keeps no walk-up spaces, but same-day bookings stay open until 8 pm while spaces remain. Try the next campsite on the road, then call a holiday park."],
+    ],
+    sources: [
+      { label: "DOC: Northern Coromandel campground rules", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/northern-coromandel/northern-coromandel-campground-rules/" },
+      { label: "DOC: Waikawau Bay Campsite", url: "https://www.doc.govt.nz/waikawaucampsite" },
+      { label: "DOC: Port Jackson Campsite", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/northern-coromandel/things-to-do/port-jackson-campsite/" },
+      { label: "DOC: Kauaeranga and Broken Hills campground rules", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-forest-park/kauaeranga-and-broken-hills-campground-rules/" },
+      { label: "DOC: Kahikatea Campsite", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-forest-park/things-to-do/campsites/kahikatea-campsite/" },
+      { label: "DOC: Kauaeranga Visitor Centre", url: "https://www.doc.govt.nz/footer-links/contact-us/visitor-centres/kauaeranga-visitor-centre/" },
+      { label: "DOC: Coromandel alerts", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/alerts/" },
+      { label: "Thames-Coromandel District Council: Freedom Camping Bylaw", url: "https://www.tcdc.govt.nz/freedomcamping" },
+      { label: "Mercury Bay Holiday Park", url: "https://mercurybayholidaypark.co.nz/" },
+      { label: "Cooks Beach Resort: terms and conditions", url: "https://cooksbeachresort.co.nz/terms-conditions/" },
+      { label: "Tasman Holiday Parks Coromandel", url: "https://tasmanholidayparks.com/north-island/the-coromandel/coromandel/" },
+      { label: "NZTA Waka Kotahi: Journey Planner", url: "https://www.journeys.nzta.govt.nz/" },
+    ],
+  }),
+
+  a({
+    slug: "hahei-hot-water-beach-camping",
+    publishAt: "2026-12-23",
+    title: "Hahei and Hot Water Beach Camping 2027: Where to Stay, Tides and Cathedral Cove",
+    description: "Where to camp at Hahei, Hot Water Beach and Cooks Beach for a tent, a campervan, a family or a dog, with Christmas minimum nights, the Hot Water Beach tide window and the current Cathedral Cove access.",
+    category: "Camping guides",
+    region: "Coromandel",
+    places: ["Hahei", "Hot Water Beach", "Cooks Beach", "Whitianga", "Cathedral Cove"],
+    imageAlt: "Hahei Beach from the hill above, with turquoise water, a line of sand beside pōhutukawa and houses, and a rocky headland at the far end of the bay",
+    related: ["camping-in-coromandel", "freedom-camping-whitianga", "coromandel-rotorua-road-trip", "freedom-camping-thames-coromandel-2026", "wet-weather-camping-new-zealand", "holiday-parks-new-zealand-guide"],
+    hubs: ["camping/coromandel"],
+    intro:
+      "Camp at Hahei if you want to be on the beach and near the Cathedral Cove track, at Hot Water Beach if the hot pools are the reason you came, and at Cooks Beach or Whitianga if you need more room or a cheaper night. All of these are holiday parks, because there is no DOC campsite there and the council bans freedom camping at Hahei and Hot Water Beach, so over Christmas and January you book a park and book early. The Mautohe Cathedral Cove track was listed as open on DOC's page when we read it on 22 December 2026, but it can close at short notice.",
+    sections: [
+      s("Where to stay at a glance", [
+        "Hahei is the closest to Cathedral Cove, with a beach, a few cafes and the start of the Cove walk within reach on foot or shuttle. Hot Water Beach is a quieter settlement about a 10 minute drive away, and its TOP 10 park is a 700 m walk from the sand. Cooks Beach is a 3 km crescent of sand with one big park, and Whitianga is the town, 40 minutes from Hahei by DOC's reckoning, with supermarkets.",
+        "The table is a summary of what each park's own pages said on 22 December 2026. Dogs are the sharpest difference between them, and the dog rules change over the peak weeks.",
+      ], ["Hahei: nearest the Cove", "Hot Water Beach: nearest the hot pools", "Whitianga: supermarkets and space"], {
+        caption: "Holiday parks around Hahei and Hot Water Beach, from each park's own website, 22 December 2026.",
+        head: ["Park", "Tents and vans", "Dogs", "Good to know"],
+        rows: [
+          ["Tasman Holiday Parks Hahei Beach", "Powered and unpowered beachfront sites, plus campervan hook-up sites", "Outside peak season (mid-October to after Easter), with prior approval", "Beach two minutes' walk"],
+          ["Hot Water Beach TOP 10", "Powered and unpowered sites, dump station", "Not over Christmas and New Year to Waitangi weekend, Easter, Labour Weekend or Auckland Anniversary; $2 a night", "700 m to the beach, cashless"],
+          ["Cooks Beach Resort", "Powered sites for tents, motorhomes and caravans, dump station", "Not in summer; 1 May to 30 September with approval", "Six-night Christmas minimum"],
+          ["Mercury Bay Holiday Park, Whitianga", "Powered sites with water, about 12 by 9 metres", "No pets", "Walk to Whitianga shops"],
+        ],
+      }),
+      s("The parks, and what each is good for", [
+        "Tasman Holiday Parks Hahei Beach on Harsant Avenue was long known as Hahei Beach Resort. It has hot showers, a camp kitchen, barbecues, free wifi and a cafe, and campsite check-in is from midday, earlier than the 2 pm for its cabins. Day visitors are welcome and must leave by 9 pm. If you want to walk to a cafe and the beach with the kids and no car, this is the one to book first.",
+        "Hot Water Beach TOP 10 is the park for tents and campervans that want facilities. It has a heated pool complex, a pizza bar and a fish and chip shop, a shop and a playground, and it is 700 m from the hot pools. Cooks Beach Resort suits a longer stay on a flat, sheltered beach, hires spades for the hot pools and sets a minimum of six nights from 24 December to the first week of January, with three nights on selected public holiday weekends. Mercury Bay Holiday Park in Whitianga has big sites close to the shops and the ferry, and is a back-up with space when the beach parks are full.",
+        "None of these is cheap to cancel in summer. Hot Water Beach TOP 10's terms charge a $25 fee to cancel up to 15 days before arrival in peak season and the full booking inside 14 days. Cooks Beach Resort's refund rate falls after 1 October and again after 1 December, and Mercury Bay Holiday Park makes peak bookings non-refundable after 31 October. Read the terms on the park's own page and ask for rates for your dates, since we do not quote prices that sit behind a booking engine.",
+      ], ["Tasman Hahei: walk to cafes and beach", "TOP 10: pool and dump station", "Read peak cancellation terms before paying"]),
+      s("Cathedral Cove: the position on 22 December 2026", [
+        "DOC's page for the Mautohe Cathedral Cove Track described it as a 5 km return walk of about 1 hour 30 minutes, Grade 2, with no booking needed, and carried no closure notice when we read it on 22 December 2026. It warns that the cove has a history of landslides and rockfall and that the track may close at short notice, that an orange or red weather warning for Hahei closes the track and stops the shuttles, and that nobody should visit during or just after heavy rain. Check the page the morning you go, not a blog or last year's trip.",
+        "You cannot park at the track start. The top of Grange Road is a drop-off and pick-up zone only. Park free at Hahei Visitor Car Park, which the council runs and which takes cars and campervans, and either ride the shuttle or walk the Hahei Short Walk, which DOC describes as a 30 minute, 500 m climb from Hahei Beach to the start of the track. The Cathedral Cove Park & Ride shuttle runs daily, including Christmas Day, from 9 am to 6 pm between 1 October and 30 April, with a bus about every 15 minutes. An adult return was $8 and children aged 14 and under were free, and you should buy the ticket on the day. There is paid parking at the Cathedral Cove Gateway Trail car park on Lees Road, and boats and kayaks run from Hahei.",
+        "Go at low tide if you can, because the beach is wider and easier to keep clear of the cliffs, and the beach can be cut off from the track at high tide. DOC says there is no drinking water on the track, no toilets on the beach and almost no shade, so take one to two litres a person, sun cover and sturdy shoes.",
+      ], ["Check DOC's page on the day", "Park at Hahei Visitor Car Park, not Grange Road", "Orange or red warning: closed, no shuttles"]),
+      s("Hot Water Beach and the tide window", [
+        "The hot water seeps up through the sand for about two hours either side of low tide, so the tide table decides your day. Hot Water Beach TOP 10, Tasman Holiday Parks and Cooks Beach Resort all give that same window. Look up low tide for Whitianga, which is the tide page DOC links from its Cove page, and be on the sand in good time, digging where the water already feels warm. Bring a spade or hire one, since Cooks Beach Resort hires spades for the hot pools and TOP 10 Club members get free spade hire at Hot Water Beach TOP 10.",
+        "A low tide in the middle of the night or at noon sets up very different holidays. If low tide falls at 6 am, the beach is quiet and cool, and if it falls at lunchtime in January it is crowded and exposed. Hot Water Beach TOP 10 says parking in the park is free for guests and that the middle beach car park by the sand is also free, so park once and walk if you are staying there. Do the Cove at low tide on one day and the hot pools on another, rather than squeezing both into one tide.",
+      ], ["Window: about two hours either side of low", "Use Whitianga's tide times", "Take a spade or hire one"]),
+      s("If everything is full", [
+        "Peak weeks sell out. Hot Water Beach TOP 10 says that for 26 December 2026 to 9 January 2027 it may have more availability than its online calendar shows and asks you to call. Otherwise widen the circle: Mercury Bay Holiday Park in Whitianga is about 40 minutes from Hahei, and the Camping in the Coromandel guide covers Coromandel Town, the Kauaeranga Valley and the five northern DOC campsites, which book separately.",
+        "Freedom camping will not rescue the night here. The council's bylaw is for certified self-contained vehicles only, and it lists the Hahei and Hot Water Beach settlements as areas where freedom camping is banned. The Whitianga guide has the two signed car parks in town. If it rains, our guide to wet-weather camping has ideas for the day.",
+      ], ["Call, don't trust the calendar", "Whitianga is 40 minutes from Hahei", "No freedom camping at Hahei or Hot Water Beach"]),
+      s("Using KiwiCamping at Hahei and Hot Water Beach", [
+        "The KiwiCamping map puts Hahei Beach, Hot Water Beach, Cooks Beach and Whitianga parks on one screen with their facilities, so you can see which is nearest the sand before you book. Save one as the base for two nights and the other as the back-up.",
+        "Add Hahei and Whitianga as stops on a trip and each leg shows its distance, with the forecast at the end of it, which helps when a Cove day needs dry weather and a tide day needs the opposite. KiwiCamping is free, with in-app purchases.",
+      ], ["Save a base and a back-up", "Check the forecast for the Cove day", "Compare park facilities side by side"], undefined, true),
+    ],
+    faq: [
+      ["Can I camp at Cathedral Cove?", "No. There is no campsite at the cove and no freedom camping at Hahei, so stay at a holiday park in Hahei, Hot Water Beach or Cooks Beach and walk or take the shuttle."],
+      ["When is the best time to dig at Hot Water Beach?", "For about two hours either side of low tide, which is when the hot water is within reach. Check the tide table for Whitianga on the day, and arrive in good time."],
+      ["Is Cathedral Cove open?", "DOC's page listed the track as open with no closure notice on 22 December 2026, but it can close at short notice and always closes under an orange or red weather warning for Hahei. Check DOC's page before you leave."],
+      ["Can I bring my dog to a Hahei or Hot Water Beach park?", "Mostly not over summer. Tasman Holiday Parks Hahei Beach takes dogs on campsites outside peak season, Hot Water Beach TOP 10 does not over Christmas and New Year to Waitangi weekend, and Cooks Beach Resort takes none in summer. Dogs are banned on the Cathedral Cove track."],
+    ],
+    sources: [
+      { label: "DOC: Mautohe Cathedral Cove Track", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/hahei-area/tracks/mautohe-cathedral-cove-walk/" },
+      { label: "Cathedral Cove Park & Ride", url: "https://www.cathedralcoveparkandride.co.nz/" },
+      { label: "Tasman Holiday Parks Hahei Beach", url: "https://tasmanholidayparks.com/north-island/the-coromandel/hahei-beach/" },
+      { label: "Hot Water Beach TOP 10 Holiday Park", url: "https://hampshireholidayparks.co.nz/hot-water-beach" },
+      { label: "Hampshire Holiday Parks: booking terms and conditions", url: "https://hampshireholidayparks.co.nz/terms-conditions" },
+      { label: "Cooks Beach Resort: terms and conditions", url: "https://cooksbeachresort.co.nz/terms-conditions/" },
+      { label: "Cooks Beach Resort: resort rules", url: "https://cooksbeachresort.co.nz/resort-rules/" },
+      { label: "Mercury Bay Holiday Park", url: "https://mercurybayholidaypark.co.nz/" },
+      { label: "MetService: Whitianga tides", url: "https://www.metservice.com/marine/regions/coromandel/tides/locations/whitianga" },
+      { label: "Thames-Coromandel District Council: Freedom Camping Bylaw", url: "https://www.tcdc.govt.nz/freedomcamping" },
+    ],
+  }),
 ];

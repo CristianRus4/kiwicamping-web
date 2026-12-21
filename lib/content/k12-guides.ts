@@ -11,7 +11,7 @@ const s = (heading: string, body: string[], tips?: string[], table?: ArticleTabl
 export const k12Articles: Article[] = [
   a({
     slug: "easter-camping-new-zealand-2027",
-    publishAt: "2026-12-23",
+    publishAt: "2027-01-20",
     title: "Easter 2027 Camping in New Zealand: Dates, Rules and Where to Go",
     description: "Easter 2027 in New Zealand runs from Good Friday 26 March to Easter Monday 29 March. What is open, the alcohol and shop rules, daylight saving, the busiest campsites and how to book.",
     category: "Trip planning",

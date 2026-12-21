@@ -9,6 +9,7 @@ import { appStoreUrl, ctaPlacements } from "../lib/app-store.ts";
 import { isArticleTranslated, isStaticPageTranslated, isTranslated, publishedLocales } from "../lib/localized.ts";
 import { liveLocales, localeCodes, localeEntry } from "../lib/locales.ts";
 import { allArticles, articles, isScheduled } from "../lib/site.ts";
+import { isPublished } from "../lib/publish.ts";
 import { redirects } from "../lib/redirects.ts";
 import { screenFigures } from "../lib/screen-figures.ts";
 import { introCtaStrings } from "../lib/source-strings.ts";
@@ -214,7 +215,9 @@ test("the top guides end their first paragraph with the app sentence and its int
     assert.equal(unescapeText(links[0][1]),splitIntroCta(expected).link,`${path} intro link text`);
     if(locale==="en")english.add(slug);
   }
-  assert.deepEqual([...english].sort(),Object.keys(introCtaStrings).sort(),"every English guide with a sentence shows it");
+  // A guide scheduled after the build date is not on any page yet, so its sentence cannot be either.
+  const dueSlugs=new Set(allArticles.filter((article)=>isPublished(article)).map((article)=>article.slug));
+  assert.deepEqual([...english].sort(),Object.keys(introCtaStrings).filter((slug)=>dueSlugs.has(slug)).sort(),"every published English guide with a sentence shows it");
 });
 
 test("schema install URLs stay the clean listing URL and the smart banner carries its campaign",async()=>{

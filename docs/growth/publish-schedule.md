@@ -230,7 +230,8 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2026-11-29 | dunedin-3-days-campervan | index |
 | 2026-11-29 | easy-campervan-meals-new-zealand | index |
 | 2026-11-29 | easy-doc-huts-families-first-timers | index |
-| 2026-12-23 | easter-camping-new-zealand-2027 | scheduled |
+| 2026-12-22 | camping-in-coromandel | scheduled |
+| 2026-12-23 | hahei-hot-water-beach-camping | scheduled |
 | 2026-12-24 | queenstown-to-franz-josef-drive-guide | scheduled |
 | 2026-12-25 | camping-app-prices-new-zealand-2027 | scheduled |
 | 2026-12-26 | auckland-to-rotorua-drive-guide | scheduled |
@@ -242,3 +243,4 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-01 | kiwi-camp-new-zealand | scheduled |
 | 2027-01-02 | rankers-vs-campermate | scheduled |
 | 2027-01-03 | hipcamp-vs-campable | scheduled |
+| 2027-01-20 | easter-camping-new-zealand-2027 | scheduled (moved from 2026-12-23 on 22 Dec to free that day) |
