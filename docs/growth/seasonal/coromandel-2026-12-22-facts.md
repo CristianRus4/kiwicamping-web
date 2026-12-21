@@ -4,7 +4,6 @@ Guides: `camping-in-coromandel` (publishes 2026-12-22) and `hahei-hot-water-beac
 
 - Date read for every row: 2026-12-22, by curl on the page named, read as text (not a search extract) unless a row says otherwise.
 - Prices that sit behind a booking engine are not quoted anywhere in the guides.
-- Rows marked **NOT CONFIRMED** are in the guides only as stated and need a human check.
 
 ## DOC, northern Coromandel
 
@@ -30,7 +29,8 @@ Guides: `camping-in-coromandel` (publishes 2026-12-22) and `hahei-hot-water-beac
 | Rules: no showers, total fire and fireworks ban year round, dogs only at Booms Flat and Hotoritori, 21 days then 7 day break, valley treated as one camp, Broken Hills has no cell reception so book before arrival | https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-forest-park/kauaeranga-and-broken-hills-campground-rules/ | "Our campgrounds do not have showers." "Dogs are permitted at only Booms Flat and Hotoritori camps." "At Broken Hills this needs to be done before you arrive as there is no cell phone reception there." |
 | Broken Hills: 45 non-powered, up to 200 people, $18, pay at booking | .../campsites/broken-hills-campsite/ | "Maximum number of people - 200." "Adult (18+ years): $18 per night" |
 | Valley road: 13 km from Thames, sealed to the visitor centre, 9 km gravel beyond | https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/places/coromandel-forest-park/kauaeranga-valley/ | "There is another 9 km of gravel road past the visitor centre" |
-| Kauaeranga Visitor Centre closed Christmas Day; 13 km (15 to 20 minutes) from Thames | https://www.doc.govt.nz/footer-links/contact-us/visitor-centres/kauaeranga-visitor-centre/ | "Closed Christmas day 25 December" |
+| Kauaeranga Visitor Centre: listed hours 8:30 am to 4 pm daily "off peak/shoulder season" (summer hours not listed), closed Christmas Day; keys for Kahikatea before 4 pm and, outside centre hours, "contact the staff during office hours to arrange key collection" (Kahikatea page); 13 km (15 to 20 minutes) from Thames | https://www.doc.govt.nz/footer-links/contact-us/visitor-centres/kauaeranga-visitor-centre/ | "Closed Christmas day 25 December" |
+| "Book online for your party, then pick a spot on arrival" (all northern campsites; Fletcher Bay also says sites are first come, first served, which is the same thing) | each northern campsite page | "Your booking will be for the number of people in your party – there are no designated sites. Find space for your party on arrival." |
 | DOC Coromandel alerts | https://www.doc.govt.nz/parks-and-recreation/places-to-go/coromandel/alerts/ | The list of alerts loads by script and was not readable by curl; the guide only tells readers to check it. |
 
 ## Cathedral Cove, Hahei and Hot Water Beach
@@ -58,10 +58,13 @@ Guides: `camping-in-coromandel` (publishes 2026-12-22) and `hahei-hot-water-beac
 | Fact | Page | What it said |
 |---|---|---|
 | Freedom camping: certified self-contained vehicles only, 2 consecutive nights, 5 pm to 9 am, vehicle gone by 9 am | https://www.tcdc.govt.nz/freedomcamping (read by a web-fetch agent; curl got 403) | "Freedom camp only in a certified self-contained vehicle." "(b) a vehicle must not stay in an area more than two consecutive nights" "(c) freedom camping is only allowed between the hours of 5pm to 9am." |
-| **NOT CONFIRMED verbatim:** Hahei and Hot Water Beach settlements are prohibited areas | same page, schedule 1 | The agent's page text stopped before the schedules; this comes from its extraction and from our existing guide (read 21 Oct), and the bylaw PDF could not be fetched. The guides say it in one clause each. |
+| Hahei and Hot Water Beach settlements are prohibited areas; Cathedral Cove is not mentioned | https://www.tcdc.govt.nz/freedomcamping (Freedom Camping Bylaw 2022), Schedule 1 and the bylaw PDF https://docs.tcdc.govt.nz/store/default/8359920.pdf, read with Aside on 22 Dec (public page, no sign-in, no CAPTCHA) | Under "Schedule 1 – Areas where freedom camping is prohibited": "Hāhei Settlement, all areas in road reserves within the urban area ... Pa Road car park (20 Pa Road); all Council reserves" (map MB11) and "Hot Water Beach Settlement, all areas within the road reserves of Hot Water Beach Road ... Pye Place car park ... all Council reserves" (MB12). Clause 7: "A person must not freedom camp in the areas defined in Schedule 1." The guides say it only for the roads and council reserves of the two settlements. |
 | NZTA events: SH25 Tairua bridge repairs, stop/go; SH25 near Matarangi Road intersection, event holds from 3 Jan 2027; SH2 Waihi maintenance from 5 Jan | NZTA Journey Planner data feed, https://www.journeys.nzta.govt.nz/assets/map-data-cache/delays.json, last updated 22 Dec 2026 | "Due to bridge works, there is stop/go traffic management with a 30km/h temporary speed restriction" (SH 25 Tairua). No SH25A event was listed. |
 
 ## Not used because it could not be read
 - Dickson Holiday Park (Thames) and Coromandel Shelly Beach TOP 10: their sites did not load, so neither is named.
 - DOC booking opening date for 2027/28: not published on the pages read; not stated.
 - Fire season status for the Coromandel: checkitsalright.nz loads by script; the guide relies on DOC's year-round fire ban at these campsites.
+
+## Link rules
+- `lib/internal-links.ts` has four new narrow phrases ("guide to camping in the Coromandel", "guide to camping at Hahei and Hot Water Beach", "guide to DOC campsites that sell out in summer", "our guide to wet-weather camping") and the generic holiday parks link now skips "Tasman Holiday Parks" and "Mercury Bay Holiday Park". Checked with `selectLinks` over all guides: no other guide's links change.
