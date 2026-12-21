@@ -321,6 +321,8 @@ export const introCtaStrings = {
   "is-wikicamps-nz-free": "For a camping app with no login, <a>get KiwiCamping for iPhone</a>, free to download, and browse DOC campsites, huts and holiday parks on one map without any ads.",
   "campermate-vs-wikicamps-nz": "If you want a third option, the <a>KiwiCamping app</a> has no ads and no login, and maps DOC campsites, huts and holiday parks with their fees and facilities.",
   "doc-huts-campsites-app-wikicamps-kiwicamping": "To see them yourself, <a>get KiwiCamping for iPhone</a> and open any DOC hut or campsite for its fees, dog rules and booking needs, with a link to DOC when you want to book.",
+  "new-zealand-in-january-february-march-camping": "Add each night as a stop in the <a>KiwiCamping app</a> and the forecast for that place shows beside it, so you can choose between the dry east and the wet west.",
+  "hot-pools-hot-springs-camping-new-zealand": "Add the pool and the campsite as two stops in the <a>KiwiCamping app</a> to see the drive between them and the forecast at each.",
   "camping-in-coromandel": "Before you drive the gravel road to Port Jackson or Stony Bay, the <a>KiwiCamping app</a> shows each Coromandel DOC campsite's fee, dog rule and booking needs, beside the holiday parks in Coromandel Town and Whitianga.",
   "hahei-hot-water-beach-camping": "On the Hahei side, the <a>KiwiCamping app</a> puts the holiday parks at Hahei, Hot Water Beach and Cooks Beach on one map with their facilities, so you can see which sits nearest the sand before you book.",
 } satisfies Record<string, string>;

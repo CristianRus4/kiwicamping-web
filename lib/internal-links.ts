@@ -47,6 +47,10 @@ const targets: LinkTarget[] = [
   { pattern: /\bguide to camping at Hahei and Hot Water Beach\b/i, slug: "hahei-hot-water-beach-camping" },
   { pattern: /\bguide to DOC campsites that sell out in summer\b/i, slug: "doc-campsites-sell-out-summer-new-zealand" },
   { pattern: /\bour guide to wet-weather camping\b/i, slug: "wet-weather-camping-new-zealand" },
+  // Gaps guides (Jan 2027): phrases written for their link sentences, narrow so only guides that use these words link.
+  { pattern: /\bguide to wet-weather camping\b/i, slug: "wet-weather-camping-new-zealand" },
+  { pattern: /\bfreedom camping in Taup[oō]\b/i, slug: "freedom-camping-taupo" },
+  { pattern: /\bChristchurch to Hanmer Springs drive guide\b/i, slug: "christchurch-to-hanmer-springs-drive-guide" },
   { pattern: /\bNew Year(?:'|’)s Eve (?:and summer event )?camping\b/i, slug: "new-years-eve-summer-event-camping-new-zealand" },
   { pattern: /\bfreedom camping rules\b/i, slug: "freedom-camping-rules-new-zealand" },
   { pattern: /\bfreedom camping\b/i, slug: "freedom-camping-new-zealand-guide" },
