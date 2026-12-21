@@ -1,0 +1,28 @@
+# Camping in Rotorua: facts
+
+Read on 22 December 2026. Guide: `lib/content/gaps-camping-in-rotorua.ts`, publishes 2027-01-13. Parks' own sites and booking tools were read with Aside (public pages, no sign-in, nothing booked) for 2 adults on 16 Feb 2027 (an off-peak night; Rotorua TOP 10 and Holdens Bay needed 2 nights, 16 to 18 Feb, and the per-night figure is the page's average or total divided by 2).
+
+| Fact | Page | What it said | Date read |
+| --- | --- | --- | --- |
+| Rotorua Thermal: 2 adults, 1 night: unpowered $60, powered $65 (1 person $30 / $35); dogs by arrangement, not in cabins; free hot pools (3), dump station, kids bike track; 463 Old Taupo Road | https://rotoruathermal.co.nz/campsites/ , booking at https://fbs.ibexres.com/production/rotoruahp/fbs189.html?bc=7507 | As stated | 22 Dec 2026 |
+| Blue Lake TOP 10: 2 adults 1 night: unpowered $56, powered grass $61, Economy Lake View Room $132, Standard 1 Bedroom Cabin $175; dog-friendly area year-round; peak notice 28 Dec 2026 to 5 Jan 2027 call to book; lake walk, kayaks, hot tub and sauna hire, pump track, jumping pillow | https://hampshireholidayparks.co.nz/blue-lake , https://book.hampshireholidayparks.co.nz/ | As stated | 22 Dec 2026 |
+| Rotorua TOP 10 (67 Whittaker Road): 2 nights 16 to 18 Feb: tent $129, powered $156, Manuka Basic Cabin $315 (guest price); 2 night minimum in Feb; pet-friendly with conditions; thermal pools, hangi steam oven | https://top10.co.nz/park/bay-of-plenty/rotorua-city-thermal-top-10-holiday-park/ | As stated; guest count shown as 2, not confirmed as adults | 22 Dec 2026 |
+| Tasman Holiday Parks Rotorua: 2 adults 1 night: unpowered $49, powered grass $69 (hard standing $75), Standard Cabin $244 (flexible rate) | https://book.tasmanholidayparks.com/rotorua/ | As stated | 22 Dec 2026 |
+| Holdens Bay Holiday Park, 5 Stonebridge Park Dr: 52 sites, dump station and water taps free, pets by prior arrangement, outdoor pool, indoor hot pools; 2 nights: powered $120 ($60 avg), Standard Cabin $188 ($94 avg), unpowered sold out; 1 night sold out (2 night minimum) | https://holdensbay.co.nz/accommodation/campsite , https://betaibe12.rmscloud.com/4231/53 | As stated | 22 Dec 2026 |
+| Rotorua Family Holiday Park, 22 Beaumont Road, Ngongotahā: powered from $56, cabins $75, tent sites by contacting the park; pets by arrangement, not in cabins unless arranged | https://www.rotoruafamilypark.co.nz/ | As stated | 22 Dec 2026 |
+| Lake Rotoiti Holiday Park, 103 Okere Road: cabins and rooms only online ($150 to $400), no dogs; permanent leased sites | https://lakerotoitiholidaypark.co.nz/ | As stated | 22 Dec 2026 |
+| Council sites: 6 sites, 2 consecutive nights per calendar month; 3 free self-contained only; Boyes Beach $20 adult $10 child, showers $2, no tents, dogs banned 9am to 7pm 15 Dec to 1 Mar; Ōkaro and Guy Roe $10 adult $5 child, tents allowed, boil water; under 5 free; self-contained certification from 7 June 2026 | https://www.rotorualakescouncil.nz/parks-lakes-recreation/freedom-camping | As stated; 07 348 4199 taken from our existing guide | 22 Dec 2026 |
+| DOC Lake Ōkāreka: 12 sites, no booking, $18 / $9, no dogs, boil lake water | https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-okareka-scenic-reserve/things-to-do/lake-okareka-campsite/ | As stated | 22 Dec 2026 |
+| DOC Hot Water Beach (Te Rātā Bay): 30 sites, $18 / $9, booking required, walk in via Tarawera Trail, sites 1, 2, 4, 5, 6, 25, 28, 29, 30 closed for rockfall, no lake water near beach (arsenic), very popular in summer, no dogs | https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-tarawera-scenic-reserve/things-to-do/hot-water-beach-campsite/ | As stated; closure has no end date shown | 22 Dec 2026 |
+| DOC Lake Tarawera Outlet: 50 sites, $15 / $7.50, booking required, no road access (walk or boat), Kawerau private road not allowed, water unreliable, no dogs | https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-tarawera-scenic-reserve/things-to-do/lake-tarawera-outlet-campsite/ | As stated | 22 Dec 2026 |
+| DOC Rerewhakaaitu Ash Pit Road: 51 sites, $15 / $7.50, booking required, no dogs, Crater Road to Mount Tarawera private | https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-rerewhakaaitu-recreation-reserve/things-to-do/rerewhakaaitu-ash-pit-rd-campsite/ | As stated | 22 Dec 2026 |
+| DOC Rerewhakaaitu Brett Road: 25 sites, $15 / $7.50, booking required, no dogs | https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-rerewhakaaitu-recreation-reserve/things-to-do/rerewhakaaitu-brett-road-campsite/ | As stated | 22 Dec 2026 |
+| Lake Okataina reserve page lists no campsite | https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-okataina-scenic-reserve/ | No campsite mentioned | 22 Dec 2026 |
+| Waikite Valley: from $65 unpowered / $76 powered for 2; pools included to 8pm, early entry; no dump station; pets outside peak and holidays, leashed, not at pools | https://www.hotpools.co.nz/camp/ | As stated | 22 Dec 2026 |
+| Drives from central Rotorua: Auckland 226 km 172 min, Tauranga 64 km 57 min, Taupō 81 km 68 min, Hamilton 106 km 89 min, Waikite 35 km 33 min, Rerewhakaaitu 38 km 44 min | https://router.project-osrm.org | OSRM car routing | 22 Dec 2026 |
+
+## Could not confirm
+- Rotorua Thermal cabin price (not searched), and its extra-person rule.
+- All Seasons Holiday Park: no official site found, left out.
+- Lake Rotomā: no holiday park found; the council flyer lists Matahi Spit but not as a park, so left out.
+- Rotorua TOP 10 guest count was the default 2, not confirmed as adults.

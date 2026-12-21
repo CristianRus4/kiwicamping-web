@@ -325,6 +325,8 @@ export const introCtaStrings = {
   "hot-pools-hot-springs-camping-new-zealand": "Add the pool and the campsite as two stops in the <a>KiwiCamping app</a> to see the drive between them and the forecast at each.",
   "camping-tauranga-mount-maunganui-papamoa": "To compare the Papamoa, Mount Maunganui and McLaren Falls camps by distance and forecast, the <a>KiwiCamping app</a> puts them on one map and shows each leg of your Bay of Plenty trip.",
   "camping-in-wanaka": "To compare the Outlet Camp, town, Glendhu Bay, Hāwea and DOC camps by distance and forecast, the <a>KiwiCamping app</a> puts them on one map and shows each leg of your Wānaka trip.",
+  "camping-in-rotorua": "Save your town park, a lake night and the Taupō or Tauranga leg as stops in the <a>KiwiCamping app</a> to see each drive and the forecast for every night.",
+  "camping-in-raglan": "Put Raglan between Hamilton and Waitomo as stops in the <a>KiwiCamping app</a> to see the drive each way and the forecast at the harbour before you book.",
   "camping-in-coromandel": "Before you drive the gravel road to Port Jackson or Stony Bay, the <a>KiwiCamping app</a> shows each Coromandel DOC campsite's fee, dog rule and booking needs, beside the holiday parks in Coromandel Town and Whitianga.",
   "hahei-hot-water-beach-camping": "On the Hahei side, the <a>KiwiCamping app</a> puts the holiday parks at Hahei, Hot Water Beach and Cooks Beach on one map with their facilities, so you can see which sits nearest the sand before you book.",
 } satisfies Record<string, string>;
