@@ -348,7 +348,7 @@ export const freedomTownArticles: Article[] = [
       ], ["44 DOC campsites in Marlborough", "25 are boat or foot access only", "DOC notices ban camping at 10 places"]),
       s("Using KiwiCamping from Picton", [
         "The campervan-access filter in KiwiCamping earns its keep in the Sounds, where many DOC campsites are boat- or track-only; the app also lists Picton's parks and dump stations. It does not hold the council's Renwick and Blenheim sites, so use the council's page for those.",
-        "Add the first night off the ferry to a trip with its date, and read the distance to Blenheim, Nelson or Kaikōura. Saved Marlborough places and guides stay on the phone for the patchy Sounds roads, while maps, routes, weather and photos load only with signal. Free to download, with in-app purchases.",
+        "Add the first night off the ferry to a trip with its date, and read the distance to Blenheim, Nelson or Kaikōura. Saved Marlborough places and guides stay on the phone for the patchy Sounds roads, while maps, routes, weather and photos load only with signal. Free to download, with in-app purchases. For the road to Nelson, our Picton to Nelson drive guide compares Queen Charlotte Drive with State Highway 6.",
       ], ["Filter for campervan access", "Plan the first night before boarding", "Saved places stay on the phone"], undefined, true),
     ],
     faq: [

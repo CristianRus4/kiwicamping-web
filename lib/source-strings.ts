@@ -329,6 +329,11 @@ export const introCtaStrings = {
   "camping-in-raglan": "Put Raglan between Hamilton and Waitomo as stops in the <a>KiwiCamping app</a> to see the drive each way and the forecast at the harbour before you book.",
   "camping-in-coromandel": "Before you drive the gravel road to Port Jackson or Stony Bay, the <a>KiwiCamping app</a> shows each Coromandel DOC campsite's fee, dog rule and booking needs, beside the holiday parks in Coromandel Town and Whitianga.",
   "hahei-hot-water-beach-camping": "On the Hahei side, the <a>KiwiCamping app</a> puts the holiday parks at Hahei, Hot Water Beach and Cooks Beach on one map with their facilities, so you can see which sits nearest the sand before you book.",
+  "queenstown-to-wanaka-drive-guide": "Before you choose the Crown Range or Cromwell, <a>get KiwiCamping for iPhone</a> and put the holiday parks and DOC campsites around Queenstown and Wānaka on one map, with the distance and forecast between each stop on your trip.",
+  "picton-to-nelson-drive-guide": "Straight off the ferry, the <a>KiwiCamping app</a> shows the Picton holiday parks, the DOC campsite at Pelorus Bridge and the parks around Nelson on one map, with a campervan access filter for the Sounds.",
+  "doc-booking-cancellation-refund-policy-new-zealand": "While you sort the refund, the <a>KiwiCamping app</a> shows which nearby DOC campsites take bookings and which are first come, first served, so a replacement night is a quick look.",
+  "dangerous-animals-new-zealand-camping": "Before you pitch near dunes, a river or the bush, the <a>KiwiCamping app</a> lets you look at a campsite's photos and facilities first, so nothing about its setting is a surprise.",
+  "new-zealand-campervan-4-to-6-weeks-itinerary": "For a trip this long, the <a>KiwiCamping app</a> lets you save each week's camps to a dated trip and see the distance of every leg, so six weeks stay one plan.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 export type SummerKey = keyof typeof summerStrings;

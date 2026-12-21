@@ -27,6 +27,9 @@ const targets: LinkTarget[] = [
   // Coromandel guides (22 and 23 Dec 2026): phrases written for the link sentences, so they win their paragraph.
   { pattern: /\bguide to camping in the Coromandel\b/i, slug: "camping-in-coromandel" },
   { pattern: /\bH[aā]hei and Hot Water Beach camping guide\b/i, slug: "hahei-hot-water-beach-camping" },
+  { pattern: /\bDOC cancellation and refund guide\b/i, slug: "doc-booking-cancellation-refund-policy-new-zealand" },
+  { pattern: /\bguide to dangerous animals in New Zealand\b/i, slug: "dangerous-animals-new-zealand-camping" },
+  { pattern: /\b4 to 6 week itinerary\b/i, slug: "new-zealand-campervan-4-to-6-weeks-itinerary" },
   { pattern: /\bWikiCamps alternatives\b/i, slug: "wikicamps-alternatives" },
   { pattern: /\bwhether WikiCamps NZ is worth it\b/i, slug: "is-wikicamps-nz-worth-it" },
   { pattern: /\bWikiCamps NZ vs KiwiCamping\b/i, slug: "wikicamps-nz-vs-kiwicamping" },
@@ -53,6 +56,7 @@ const targets: LinkTarget[] = [
   { pattern: /\bChristchurch to Hanmer Springs drive guide\b/i, slug: "christchurch-to-hanmer-springs-drive-guide" },
   { pattern: /\bfreedom camping in Tauranga\b/i, slug: "freedom-camping-tauranga-2026" },
   { pattern: /\bfreedom camping in W[aā]naka\b/i, slug: "freedom-camping-wanaka" },
+  { pattern: /\bQueenstown to W[aā]naka guide\b/i, slug: "queenstown-to-wanaka-drive-guide" },
   { pattern: /\bfreedom camping in Rotorua\b/i, slug: "freedom-camping-rotorua-2026" },
   { pattern: /\bfreedom camping in Raglan\b/i, slug: "freedom-camping-raglan" },
   { pattern: /\bhot pools and hot springs guide\b/i, slug: "hot-pools-hot-springs-camping-new-zealand" },

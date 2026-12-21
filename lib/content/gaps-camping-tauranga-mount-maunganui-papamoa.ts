@@ -24,7 +24,7 @@ export const article = a({
   category: "Camping guides",
   region: "Bay of Plenty",
   places: ["Tauranga", "Mount Maunganui", "Papamoa", "McLaren Falls", "TECT Park", "Welcome Bay"],
-  imageAlt: "A wide sandy beach at Mount Maunganui curving towards the bush-covered Moturiki Island on a clear day, with a few people in the distance and Norfolk pines along the foreshore",
+  imageAlt: "The sandy beach at Mount Maunganui on a clear day, with the bush-covered Mount rising behind the surf club, a tall apartment building and Norfolk pines on the foreshore",
   related: ["freedom-camping-tauranga-2026", "auckland-to-tauranga-drive-guide", "holiday-parks-new-zealand-guide", "self-contained-campervan-green-warrant", "new-years-eve-summer-event-camping-new-zealand", "camping-in-coromandel"],
   hubs: ["camping/bay-of-plenty"],
   intro:

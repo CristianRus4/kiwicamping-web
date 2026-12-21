@@ -314,7 +314,7 @@ export const freedomRegionArticles: Article[] = [
         ],
       }),
       s("Luggate Red Bridge", [
-        "Luggate Red Bridge Reserve, beside the Clutha River about 15 minutes east of Wānaka, is the one council reserve where the council allows camping, subject to the conditions on its signs. It is popular with travellers heading for Cromwell or the Lindis Pass, and its river edge is a good place for a swim on a hot afternoon.",
+        "Luggate Red Bridge Reserve, beside the Clutha River about 15 minutes east of Wānaka, is the one council reserve where the council allows camping, subject to the conditions on its signs. It is popular with travellers heading for Cromwell or the Lindis Pass, and its river edge is a good place for a swim on a hot afternoon. From Queenstown, our Queenstown to Wānaka drive guide compares the Crown Range with the road through Cromwell.",
         "Read the board on arrival, because the conditions set there are what officers enforce, and the council's release lists breaching them at the top of its fine scale.",
       ], ["The one reserve open to camping", "Read the board on arrival", "Close to SH6 and SH8A"]),
       s("The December 2026 decision", [

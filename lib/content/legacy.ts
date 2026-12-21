@@ -225,7 +225,7 @@ export const legacyOnlyArticles: Article[] = [
         "Day thirteen crosses Southland to the Catlins coast at Curio Bay for penguins and sea lions, and day fourteen drives back up to Queenstown, roughly four hours, to drop the vehicle. If your flight leaves early on day fourteen, skip the Catlins and drive Te Anau to Queenstown, about two hours, on day thirteen instead.",
       ]),
       s("Where to lose a day if you need to", [
-        "This route has three natural compression points. The Napier leg can be cut by running Taupō to Wellington directly, the Catlins can be dropped entirely, and Milford can become a scenic flight or a shorter Te Anau day if the weather closes in.",
+        "This route has three natural compression points. The Napier leg can be cut by running Taupō to Wellington directly, the Catlins can be dropped entirely, and Milford can become a scenic flight or a shorter Te Anau day if the weather closes in. With more days to spare, our 4 to 6 week itinerary shows what to add.",
         "What should not be compressed is the ferry day or the West Coast. Both punish a tight schedule, one with rebooking fees, the other with long stretches between fuel, food and reception.",
       ]),
       s("Season changes the route more than the plan", [

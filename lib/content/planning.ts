@@ -81,7 +81,7 @@ export const planningArticles: Article[] = [
         "Avoid scheduling a long alpine drive or a difficult road straight off the ship, particularly on an evening sailing. Queen Charlotte Drive is beautiful and slow, and it is not a road to meet for the first time while tired at dusk.",
       ]),
       s("Use Picton or Wellington as a recovery night", [
-        "Book a night close to the terminal on the arrival side when the sailing lands late. A short drive to a known campground beats pushing on towards a site hours away, and it means the next morning starts properly rather than as damage control.",
+        "Book a night close to the terminal on the arrival side when the sailing lands late. A short drive to a known campground beats pushing on towards a site hours away, and it means the next morning starts properly rather than as damage control. If you are heading for Nelson, our Picton to Nelson drive guide covers the two roads and the first night.",
         "The same applies before an early sailing. A night near the terminal is worth more than a slightly better site an hour away, because a missed check-in window is a missed crossing.",
       ], ["Stay near the terminal for late arrivals", "Do not drive far after an evening sailing", "Miss the window, miss the sailing"]),
     ],
