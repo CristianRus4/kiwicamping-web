@@ -363,7 +363,7 @@
       ]
     },
     "privacy": {
-      "effective": "Velja od 19. oktobra 2026",
+      "effective": "Velja od 21. decembra 2026",
       "title": "Politika zasebnosti",
       "lede": "KiwiCamping vam pomaga načrtovati potovanje, ne da bi iz vaše poti naredil oglaševalski profil.",
       "sections": [
@@ -383,6 +383,14 @@
           "heading": "Spletne storitve Apple",
           "paragraphs": [
             "Prikaz zemljevida, navodila za pot, Look Around, vreme, integracija koledarja in pripomočki lahko uporabljajo ogrodja Apple. Za zahteve in obdelavo podatkov pri teh storitvah velja Applova ureditev. Dostop do koledarja se zgodi šele po vašem dovoljenju in se uporablja za dodajanje podatkov o poteku potovanja, ki jih zahtevate."
+          ]
+        },
+        {
+          "heading": "Analitika aplikacije in poročila o zrušitvah",
+          "paragraphs": [
+            "Aplikacija KiwiCamping uporablja storitvi Google Firebase Analytics in Firebase Crashlytics, ki ju zagotavlja Google kot naš obdelovalec, da razumemo, katere funkcije se uporabljajo, in odpravljamo zrušitve. Analitika beleži anonimne, združene dogodke, na primer kateri zasloni se odpirajo, kateri filtri in vrste krajev se izbirajo, kako se uporabljata uvodni vodnik in zaslon Premium ter ali je bil nakup dokončan, skupaj z modelom vaše naprave, različico sistema iOS, različico aplikacije, jezikom in približno državo.",
+            "Crashlytics pošlje poročilo o zrušitvi, ko se aplikacija zruši ali pride do resne napake: tehnično stanje aplikacije v tistem trenutku, model vaše naprave, različico sistema iOS in različico aplikacije.",
+            "Obe storitvi uporabljata naključni identifikator namestitve aplikacije, ki se ponastavi, če aplikacijo znova namestite. Nikoli ne prejmeta vašega imena, e-poštnega naslova, natančne lokacije, zapiskov, iskalnega besedila ali česar koli, kar shranite v aplikaciji, aplikacija pa ne uporablja oglaševalskega identifikatorja. Ti podatki se ne uporabljajo za oglaševanje ali za sledenje vam v aplikacijah ali na spletnih mestih drugih podjetij, analitični podatki pa se izbrišejo po 14 mesecih."
           ]
         },
         {

@@ -363,7 +363,7 @@
       ]
     },
     "privacy": {
-      "effective": "Yürürlük tarihi: 19 Ekim 2026",
+      "effective": "Yürürlük tarihi: 21 Aralık 2026",
       "title": "Gizlilik politikası",
       "lede": "KiwiCamping, yolculuğunuzu bir reklam profiline dönüştürmeden seyahatinizi planlamanıza yardımcı olur.",
       "sections": [
@@ -383,6 +383,14 @@
           "heading": "Canlı Apple hizmetleri",
           "paragraphs": [
             "Harita görünümü, yol tarifleri, Look Around, hava durumu, takvim entegrasyonu ve widget'lar Apple çerçevelerini kullanabilir. Bu hizmetlerin istekleri ve veri işleme süreçleri Apple tarafından yönetilir. Takvim erişimi yalnızca izin verdikten sonra gerçekleşir ve istediğiniz gezi programı bilgilerini eklemek için kullanılır."
+          ]
+        },
+        {
+          "heading": "Uygulama analitiği ve çökme raporları",
+          "paragraphs": [
+            "KiwiCamping uygulaması, hangi özelliklerin kullanıldığını anlamak ve çökmeleri gidermek için Google'ın işlemcimiz olarak sağladığı Google Firebase Analytics ve Firebase Crashlytics'i kullanır. Analytics; hangi ekranların açıldığı, hangi filtrelerin ve yer türlerinin seçildiği, tanıtım ekranlarının ve Premium ekranının nasıl kullanıldığı ve bir satın alma işleminin tamamlanıp tamamlanmadığı gibi anonim, toplu olayları cihaz modeliniz, iOS sürümünüz, uygulama sürümünüz, diliniz ve yaklaşık ülkenizle birlikte kaydeder.",
+            "Crashlytics, uygulama çöktüğünde veya ciddi bir hata oluştuğunda bir çökme raporu gönderir: uygulamanın o andaki teknik durumu, cihaz modeliniz, iOS sürümünüz ve uygulama sürümünüz.",
+            "Her ikisi de uygulamayı yeniden yüklediğinizde sıfırlanan rastgele bir uygulama örneği tanımlayıcısı kullanır. Adınızı, e-posta adresinizi, tam konumunuzu, notlarınızı, arama metninizi veya uygulamada kaydettiğiniz herhangi bir şeyi asla almazlar ve uygulama reklam tanımlayıcısını kullanmaz. Bu veriler reklam amacıyla veya sizi diğer şirketlerin uygulamalarında ya da web sitelerinde takip etmek için kullanılmaz ve analiz verileri 14 ay sonra silinir."
           ]
         },
         {
