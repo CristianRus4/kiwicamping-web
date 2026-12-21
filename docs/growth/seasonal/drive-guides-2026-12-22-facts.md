@@ -44,3 +44,10 @@ Guides: `queenstown-to-wanaka-drive-guide` (publishes 2027-01-05) and `picton-to
 | Tāhuna Beach Holiday Park: 70 Beach Road, 54 acres beside Tāhunanui Beach, unpowered campsites and cabins, land cared for since 1926 by Tahuna Beach Camp Inc | https://www.tahunabeach.co.nz/ | "It covers 54 acres of parkland" "from unpowered campsites" "land cared for by Tahuna Beach Camp Inc (formerly the Tahuna Sands Association) since 1926". Fees not quoted |
 | Nelson City Council camping rules | https://nelson.govt.nz/ (camping page address 404) | Not read. The guide links to our freedom-camping-nelson guide and does not state council rules |
 | NZTA Journey Planner (road status), Queen Charlotte Drive and SH6 works | https://www.journeys.nzta.govt.nz/ | A script-loaded page, not readable by curl. **NOT CONFIRMED** road status on the day; guides only tell readers to check |
+
+## Order of places on State Highway 6 (checked 22 December 2026, after review)
+
+| Fact | Page | What it said |
+|---|---|---|
+| From Blenheim, SH6 runs through Renwick and up the Kaituna valley to Havelock (not over a saddle). From Havelock to Nelson the order is Pelorus Bridge, Rai Valley, Rai Saddle, Whangamoa Saddle | OpenStreetMap: Nominatim place positions and OSRM geometry for Havelock to Nelson | Distance along the road from Havelock: Pelorus Bridge 18.9 km, Rai Valley 27.1 km, Rai Saddle 32.8 km, Whangamoa Saddle 50.1 km (each within 0.05 km of the route). Blenheim to Havelock passes Renwick (-41.485, 173.827) and the Kaituna valley (about -41.37, 173.76). DOC puts Pelorus Bridge 18 km west of Havelock, which matches |
+| Times are for a car | OSRM car profile | Both guides say "by car" where times are first given and tell readers to allow longer in a campervan, with no figure |

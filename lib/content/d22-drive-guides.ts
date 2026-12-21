@@ -12,7 +12,7 @@ export const d22DriveArticles: Article[] = [
     slug: "queenstown-to-wanaka-drive-guide",
     publishAt: "2027-01-05",
     title: "Queenstown to Wānaka Drive 2027: Crown Range or Cromwell, Time, Stops and Camping",
-    description: "Queenstown to Wānaka is 67 km and about 1 h 15 over the Crown Range, or 114 km and about 1 h 35 via Cromwell. Which road suits a campervan, where to stop and where to camp.",
+    description: "By car, Queenstown to Wānaka is 67 km and about 1 h 15 over the Crown Range, or 114 km and about 1 h 35 via Cromwell. Allow longer in a campervan. Which road, where to stop and camp.",
     category: "Road trips",
     region: "Otago",
     places: ["Queenstown", "Arrow Junction", "Cardrona", "Cromwell", "Lowburn", "Albert Town", "Wānaka"],
@@ -20,10 +20,10 @@ export const d22DriveArticles: Article[] = [
     related: ["camping-in-queenstown", "freedom-camping-wanaka", "freedom-camping-queenstown-lakes-2026", "wanaka-haast-pass-route", "queenstown-glenorchy-camping", "camping-base-roys-peak-wanaka", "queenstown-to-franz-josef-drive-guide"],
     hubs: ["camping/otago", "freedom-camping/wakatipu"],
     intro:
-      "The Crown Range is the short way from Queenstown to Wānaka, about 67 km and 1 h 15, but in a hired campervan the road through the Kawarau Gorge and Cromwell, about 114 km and 1 h 35, is the one to plan on. Britz, for one, does not let its campervans onto the Crown Range Road, and in winter the Crown Range wants chains and can close its gates. This guide gives the real distances, what each road is like, where to stop, where to camp on the way and at Wānaka, and what changes in summer.",
+      "The Crown Range is the short way from Queenstown to Wānaka, about 67 km and 1 h 15 by car, but in a hired campervan the road through the Kawarau Gorge and Cromwell, about 114 km and 1 h 35 by car, is the one to plan on, and either takes longer in a campervan. Britz, for one, does not let its campervans onto the Crown Range Road, and when there is snow or ice the Crown Range needs chains and its gates can close. This guide gives the real distances, what each road is like, where to stop, where to camp on the way and at Wānaka, and what changes in summer.",
     sections: [
       s("Which road to take in a campervan", [
-        "Take the Cromwell road if you are in a hire campervan, towing, or driving between the first snow and the end of winter. Take the Crown Range in your own campervan, in dry weather, when you want the shorter drive and the view back over the Wakatipu basin.",
+        "Take the Cromwell road if you are in a hire campervan, towing, or driving when snow or ice is forecast. Take the Crown Range in your own campervan, in dry weather, when you want the shorter drive and the view back over the Wakatipu basin.",
         "Your hire agreement settles it more often than the road does. Britz lists the Crown Range Road among the roads its campervans must not use, and other operators write their own lists, so read yours before you turn off State Highway 6 at Arrow Junction. Set the route in your maps app before you leave, because it will not know what your agreement says.",
       ], ["Cromwell road for hire campervans", "Crown Range saves 47 km", "Read your hire agreement first"], {
         caption: "Central Queenstown to central Wānaka by car without stops, from OSRM routing on OpenStreetMap data computed on 22 December 2026, rounded. Allow longer in a campervan.",
@@ -58,7 +58,7 @@ export const d22DriveArticles: Article[] = [
         "Albert Town has its own summer rules. Between 20 December and 3 January wristbands must be worn at all times, the Clutha side takes campers aged 21 or over unless they are with a parent or guardian, and the Hāwea side is for family groups only. Bookings are still not taken, so arrive early in the day.",
       ], ["Wristbands at Albert Town to 3 January", "Cherries in Cromwell", "Arrive early in the day"]),
       s("Making it a loop", [
-        "If your agreement allows the Crown Range, go over it one way and back through Cromwell. The two roads together are about 181 km and 2 h 50 of driving, with Cardrona on one leg and Cromwell on the other, and a night in Wānaka between them.",
+        "If your agreement allows the Crown Range, go over it one way and back through Cromwell. The two roads together are about 181 km and 2 h 50 of driving by car, with Cardrona on one leg and Cromwell on the other, and a night in Wānaka between them.",
         "From Wānaka the highway carries on to the Haast Pass and the West Coast, and our Queenstown to Franz Josef guide takes the whole of that drive.",
       ], ["Over one way, back the other", "About 181 km in all", "Wānaka is the natural night"]),
       s("Planning Queenstown to Wānaka in KiwiCamping", [
@@ -67,7 +67,7 @@ export const d22DriveArticles: Article[] = [
       ], ["Stops in driving order", "Forecast at each stop", "Check closures with the council"], undefined, true),
     ],
     faq: [
-      ["Which is better from Queenstown to Wānaka, the Crown Range or Cromwell?", "The Crown Range is shorter, about 67 km and 1 h 15, and the Cromwell road is about 114 km and 1 h 35 and is easier for a large vehicle. Hire campervans often have to use Cromwell, so check your agreement."],
+      ["Which is better from Queenstown to Wānaka, the Crown Range or Cromwell?", "By car the Crown Range is shorter, about 67 km and 1 h 15, and the Cromwell road is about 114 km and 1 h 35 and is easier for a large vehicle. Hire campervans often have to use Cromwell, so check your agreement."],
       ["Do I need chains on the Crown Range?", "Only when conditions call for them. The council fines drivers $750 for not fitting chains in snowy or icy conditions, and the gates can close in severe weather, so check its winter road report."],
     ],
     sources: [
@@ -85,18 +85,18 @@ export const d22DriveArticles: Article[] = [
     slug: "picton-to-nelson-drive-guide",
     publishAt: "2027-01-06",
     title: "Picton to Nelson Drive 2027: Queen Charlotte Drive or SH6, Time, Stops and Camping",
-    description: "Picton to Nelson is 107 km and about 1 h 55 by Queen Charlotte Drive, or 143 km and about 2 h 10 through Blenheim. Which road suits a campervan, where to stop and where to camp.",
+    description: "By car, Picton to Nelson is 107 km and about 1 h 55 by Queen Charlotte Drive, or 143 km and about 2 h 10 through Blenheim. Allow longer in a campervan. Which road, where to stop and camp.",
     category: "Road trips",
     region: "Marlborough and Nelson",
-    places: ["Picton", "Momorangi Bay", "Havelock", "Pelorus Bridge", "Whangamoa", "Nelson"],
+    places: ["Picton", "Momorangi Bay", "Blenheim", "Havelock", "Pelorus Bridge", "Rai Valley", "Whangamoa Saddle", "Nelson"],
     imageAlt: "Calm blue water of the Grove Arm in Queen Charlotte Sound beyond native bush and tall grass, with forested hills and a band of low cloud behind",
     related: ["freedom-camping-picton", "cook-strait-ferry-campervan-guide", "top-of-the-south-itinerary-nelson-golden-bay-marlborough", "freedom-camping-nelson", "abel-tasman-coast-track-campsites-2026-27", "nelson-abel-tasman-golden-bay", "christchurch-to-nelson-drive-guide", "freedom-camping-marlborough-2026"],
     hubs: ["camping/marlborough", "camping/nelson-tasman"],
     intro:
-      "From Picton to Nelson, take Queen Charlotte Drive if you have daylight and a vehicle under 12.6 metres, about 107 km and 1 h 55, and take State Highway 1 and 6 through Blenheim if you land late or drive something longer, about 143 km and 2 h 10. The two roads meet at Havelock, so the choice is only about how you get from Picton to Havelock. This guide gives the real times, what each road is like, where to stop, where to camp on the way and in Nelson, and what changes in summer.",
+      "From Picton to Nelson, take Queen Charlotte Drive if you have daylight and a vehicle under 12.6 metres, about 107 km and 1 h 55 by car, and take State Highway 1 and 6 through Blenheim if you land late or drive something longer, about 143 km and 2 h 10 by car. Allow longer in a campervan on either. The two roads meet at Havelock, so the choice is only about how you get from Picton to Havelock. This guide gives the real times, what each road is like, where to stop, where to camp on the way and in Nelson, and what changes in summer.",
     sections: [
       s("Queen Charlotte Drive or State Highway 6", [
-        "Queen Charlotte Drive follows the water to Havelock and is the better drive. State Highway 1 to Blenheim and then State Highway 6 is the easier one, wider and with fewer bends, and the one to use at night, in rain, or in anything long. From Havelock the road to Nelson is the same either way.",
+        "Queen Charlotte Drive follows the water to Havelock and is the better drive. State Highway 1 to Blenheim and then State Highway 6 is the easier one, and the one to use at night, in rain, or in anything long. From Havelock the road to Nelson is the same either way.",
         "Queen Charlotte Drive has a length limit. Marlborough District Council's page says an overlength permit is needed for vehicles over 12.6 metres between Linkwater and Picton, and DOC's page for Momorangi Bay warns of speed restrictions, traffic signals, one-way sections and roadworks at any time. Check NZTA's Journey Planner on the day.",
       ], ["Same road from Havelock", "Queen Charlotte Drive: under 12.6 metres", "Blenheim road for night or rain"], {
         caption: "Central Picton to central Nelson by car without stops, from OSRM routing on OpenStreetMap data computed on 22 December 2026, rounded. Allow longer in a campervan.",
@@ -114,9 +114,9 @@ export const d22DriveArticles: Article[] = [
         "Give it a clear head and daylight. It is slow, and a campervan driver who has just come off the Cook Strait ferry is better off on the Blenheim road or in bed in Picton.",
       ], ["Momorangi Bay is the stop", "Joins the Link path to Havelock", "Daylight only after the ferry"]),
       s("The road through Blenheim", [
-        "State Highway 1 takes you to Blenheim, 28 km and about 25 minutes from Picton, and State Highway 6 then climbs over the Rai Saddle to Havelock. It is the road to use for a late ferry, and it passes through the wine country if you want a lunch stop.",
-        "Both routes then share State Highway 6 over the Whangamoa Saddle to Nelson. DOC's history of the area notes that this route, over the Whangamoa and Rai Saddles, opened in 1885.",
-      ], ["Blenheim is 28 km from Picton", "Over the Rai Saddle to Havelock", "Shared road over the Whangamoa Saddle"]),
+        "State Highway 1 takes you to Blenheim, 28 km and about 25 minutes from Picton, and State Highway 6 then runs through Renwick and up the Kaituna valley to Havelock. It is the road to use for a late ferry, and it passes through the wine country if you want a lunch stop.",
+        "From Havelock both routes share State Highway 6 past Pelorus Bridge and Rai Valley, over the Rai Saddle and then the Whangamoa Saddle, and down to Nelson. DOC's history of the area notes that this route over the Whangamoa and Rai Saddles opened in 1885.",
+      ], ["Blenheim is 28 km from Picton", "Renwick and the Kaituna valley to Havelock", "Shared road over the Rai and Whangamoa Saddles"]),
       s("Havelock and Pelorus Bridge", [
         "Havelock sits at the head of Pelorus Sound and calls itself the Greenshell mussel capital of the world. Its main street has galleries, cafes and food places, so it is the natural lunch stop.",
         "Pelorus Bridge Scenic Reserve is midway between Blenheim and Nelson on State Highway 6, 18 km west of Havelock, in one of the last stands of river flat forest in Marlborough. Short walks start at the campground. Dogs, fires and mountain bikes are not allowed in the reserve, and DOC warns of wasps on the beech trunks in late summer and autumn.",
@@ -142,7 +142,7 @@ export const d22DriveArticles: Article[] = [
       ], ["Stops in driving order", "Campervan access filter", "Book DOC sites with DOC"], undefined, true),
     ],
     faq: [
-      ["Which road is better from Picton to Nelson?", "Queen Charlotte Drive is the better drive at about 107 km and 1 h 55, but it has a 12.6 metre vehicle limit and many bends. State Highway 1 and 6 through Blenheim is about 143 km and 2 h 10 and is easier at night or in a long motorhome."],
+      ["Which road is better from Picton to Nelson?", "By car, Queen Charlotte Drive is the better drive at about 107 km and 1 h 55, but it has a 12.6 metre vehicle limit and many bends. State Highway 1 and 6 through Blenheim is about 143 km and 2 h 10 and is easier at night or in a long motorhome."],
       ["Where can I camp between Picton and Nelson?", "DOC runs campgrounds at Momorangi Bay, Whatamango Bay and Pelorus Bridge, all by booking, and there are holiday parks in Picton, Havelock and Nelson. Freedom camping is not allowed in Picton's car parks."],
     ],
     sources: [

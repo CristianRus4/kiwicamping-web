@@ -223,7 +223,7 @@ export const campingBaseArticles: Article[] = [
       ], ["Peak: Christmas to February, and ski season", "Book months ahead for New Year", "Winter needs frost-ready kit"]),
       s("Using KiwiCamping around Queenstown", [
         "Around Queenstown, KiwiCamping sorts the holiday parks from Frankton to Arthur's Point, the DOC campsites up the lake and the dump stations, and its access filter keeps the van-friendly ones. Save where you will sleep each night and set them out as a trip with dates and notes.",
-        "The trip view then shows how far Glenorchy, Wānaka or Te Anau is from each base, and the forecast for each, which helps when the Crown Range is icy. Saved places open without a connection; maps and photos do not. KiwiCamping is free to try, with paid extras in the app.",
+        "The trip view then shows how far Glenorchy, Wānaka or Te Anau is from each base, and the forecast for each, which helps when the Crown Range is icy. Saved places open without a connection; maps and photos do not. KiwiCamping is free to try, with paid extras in the app. Our Queenstown to Wānaka drive guide explains when to take the Crown Range and when to go round by Cromwell.",
       ], ["Save a holiday park and a DOC campsite", "Check the forecast for each leg", "Saved places stay on the phone"], undefined, true),
     ],
     faq: [
