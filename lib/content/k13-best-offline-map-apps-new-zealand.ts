@@ -23,7 +23,7 @@ export default a({
   category: "App guides",
   region: "New Zealand",
   places: ["Offline maps", "West Coast", "Milford Road", "Haast Pass", "Topo maps"],
-  imageAlt: "A campervan on an empty road through tussock country in the South Island, with mountains ahead",
+  imageAlt: "A sealed road winding through tussock-covered hills at Lindis Pass in the South Island, with a red car on the road and a blue sky above",
   related: ["road-trip-planner-apps-new-zealand", "best-tramping-great-walks-apps-new-zealand", "kiwicamping-offline-data-guide", "does-wikicamps-nz-work-offline", "best-south-island-road-trip-apps-new-zealand", "new-zealand-driving-day-planner", "best-nz-camping-apps", "best-weather-apps-new-zealand"],
   intro:
     "The best map app for New Zealand is whichever one you have downloaded before the signal goes: for most drivers that means Google Maps or Apple Maps with offline areas saved, and Organic Maps if you want a free app that searches and routes with no connection at all. Trampers need a LINZ topo app on top. We compared seven apps on what they do with no signal, using New Zealand App Store prices and ratings checked on 21 December 2026, and we put KiwiCamping first as the stop planner to pair with them, while saying plainly that it is not an offline map.",
@@ -46,7 +46,7 @@ export default a({
     }),
     s("1. KiwiCamping: the stop planner to pair with your offline map", [
       "KiwiCamping is the app we make, and it is here for one job: deciding where you will sleep and what is near it, then saving that plan to the phone before the road leaves coverage. Its August 2026 data holds 287 DOC campsites, 927 DOC huts, 1,453 DOC tracks and 262 dump stations alongside holiday parks, each with fees, facilities and booking notes, and you can put the nights in order with dates and see the drive between them.",
-      "Be clear about its limits. KiwiCamping has no offline map: the place details are stored on the phone and open with no signal, but map tiles, directions, weather and photos need a connection. It runs on iPhone only (iOS 26 or later), it has no traveller reviews, and it has 4 New Zealand ratings averaging 3.8. Nobody paid to appear on this list.",
+      "Be clear about its limits. KiwiCamping has no offline map: the place details are stored on the phone and open with no signal, but map tiles, directions, weather and photos need a connection. It needs iOS 26 or later, it has no traveller reviews, and it has 4 New Zealand ratings averaging 3.8. Nobody paid to appear on this list.",
     ], ["Plan tonight's stop with signal", "Details open offline, the map does not", "Pair it with any app below"], undefined, true),
     s("2. Google Maps: best for driving directions you already know", [
       "Most visitors already have Google Maps, and its offline areas cover driving well. Google's help pages say offline directions only work when the whole route sits inside a downloaded area, that you lose live traffic and alternative routes, and that walking, cycling and transit directions are not available offline. It rated 4.7 from 74,539 New Zealand ratings.",
@@ -65,13 +65,13 @@ export default a({
       "Pro costs NZ$5.49 a month, NZ$55 a year or NZ$164.99 once on the New Zealand App Store. It suits a driver who also walks, because one app covers the road to the trailhead and a rough picture of the hills.",
     ], ["Offline lane guidance", "Contours and hillshade", "Pro is optional"]),
     s("6. NZ Topo Maps: best for LINZ topo sheets on a tramp", [
-      "NZ Topo Maps pulls Topo50 and Topo250 maps straight from the LINZ data service, so you download only the sheets for your walk and delete them after. It also shows DOC huts and campsites with current alerts and DOC recreational hunting areas, and it rated 4.3 from 1,775 New Zealand ratings, the most of any New Zealand topo app we found.",
+      "NZ Topo Maps pulls Topo50 and Topo250 maps straight from the LINZ data service, so you download only the sheets for your walk and delete them after. It also shows DOC huts and campsites with current alerts and DOC recreational hunting areas, and it rated 4.3 from 1,775 New Zealand ratings.",
       "Extra sheets cost NZ$14.99 as one purchase and a Routes option NZ$6.99. MapToaster NZ Topo Maps is another LINZ-based choice, with 1:50,000 coverage at NZ$6.99 per island and a 4.7 rating from 98. Our tramping apps guide goes deeper on trip plans and mountain weather.",
     ], ["Official LINZ maps", "Download only your sheets", "A map for walking, not driving"]),
     s("7. Gaia GPS: best for backcountry layers, at a price", [
-      "Gaia GPS is a US-made backcountry navigator sold on the New Zealand App Store, with route planning, track recording and many map layers. Its listing puts offline maps in the paid tier, and Gaia GPS Premium shows at NZ$99.90, with a bundle including Outside+ at NZ$149.99. It rated 4.7 from 88 New Zealand ratings.",
-      "Much of its marketing is about American public land, so for New Zealand walking a LINZ topo app gives you the official sheets for less. Gaia makes sense if you already pay for it at home and want one app for every country.",
-    ], ["Offline maps need Premium", "Built for US land first", "Worth it if you already have it"]),
+      "Gaia GPS is a US-made backcountry navigator sold on the New Zealand App Store, with route planning, track recording and many map layers. Gaia's Premium page lists offline maps with Gaia GPS Premium, which shows at NZ$99.90 on the New Zealand App Store, with a bundle including Outside+ at NZ$149.99. It rated 4.7 from 88 New Zealand ratings.",
+      "Its listing leans on national parks, forests and public land, so for New Zealand walking a LINZ topo app gives you the official sheets for less. Gaia makes sense if you already pay for it at home and want one app for every country.",
+    ], ["Offline maps need Premium", "Listing leans on public land", "Worth it if you already have it"]),
     s("Download these before you lose signal", [
       "The long gaps on a New Zealand road trip tend to be the scenic ones: the Haast Pass and the West Coast south of Fox Glacier, the Milford Road past Te Anau, the Lewis Pass, the East Cape and much of inland Northland. Download a whole region rather than a corridor where you can, so a slip or a closure that sends you the long way round stays on your map.",
       "Do it on holiday park Wi-Fi the night before, plug the phone in while it navigates, and screenshot the next morning's road status from NZTA Journeys while you still have a connection. Offline maps will not tell you a road has closed since you downloaded them.",
@@ -89,6 +89,8 @@ export default a({
     { label: "Guru Maps", url: "https://gurumaps.app/" },
     { label: "MapToaster NZ Topo Maps", url: "https://www.maptoaster.com/" },
     { label: "Gaia GPS", url: "https://www.gaiagps.com/" },
+    { label: "Gaia GPS Premium", url: "https://www.gaiagps.com/premium/" },
+    { label: "LINZ Data Service", url: "https://data.linz.govt.nz/" },
     { label: "OsmAnd", url: "https://osmand.net/" },
     { label: "NZTA Journeys: road conditions and closures", url: "https://www.journeys.nzta.govt.nz/" },
   ],
