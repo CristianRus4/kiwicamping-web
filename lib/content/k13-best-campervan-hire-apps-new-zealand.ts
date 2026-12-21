@@ -17,7 +17,7 @@ export const faq = [
 export default a({
   slug: "best-campervan-hire-apps-new-zealand",
   listicle: true,
-  publishAt: "2026-12-30",
+  publishAt: "2027-01-04",
   title: "Best Campervan Hire Apps and Sites for New Zealand in 2027: Rentals, Relocations and Peer-to-Peer",
   description: "The best apps and sites to hire or relocate a campervan in New Zealand in 2027: Motorhome Republic, Camplify, Imoova, Transfercar and the big rental brands compared, with the green warrant check that decides where you can camp. Checked 21 December 2026.",
   category: "App guides",

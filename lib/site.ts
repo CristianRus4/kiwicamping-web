@@ -18,6 +18,7 @@ import { k10Articles } from "@/lib/content/k10-guides";
 import { k12Articles } from "@/lib/content/k12-guides";
 import { d22DriveArticles } from "@/lib/content/d22-drive-guides";
 import { k13Articles } from "@/lib/content/k13-guides";
+import { d22ThreeArticles } from "@/lib/content/d22-three-guides";
 import { wikiK2Articles } from "@/lib/content/wiki-k2";
 import { greatWalksArticles } from "@/lib/content/great-walks";
 import { costsWhvArticlesA } from "@/lib/content/costs-whv-a";
@@ -98,6 +99,7 @@ export const allArticles: Article[] = applyScreenFigures([
   ...k12Articles,
   ...d22DriveArticles,
   ...k13Articles,
+  ...d22ThreeArticles,
   ...wikiK2Articles,
   ...greatWalksArticles,
   ...costsWhvArticlesA,

@@ -238,11 +238,14 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2026-12-27 | christchurch-to-aoraki-mount-cook-drive-guide | scheduled |
 | 2026-12-28 | dunedin-to-queenstown-drive-guide | scheduled |
 | 2026-12-29 | best-offline-map-apps-new-zealand | scheduled |
-| 2026-12-30 | best-campervan-hire-apps-new-zealand | scheduled |
+| 2026-12-30 | doc-booking-cancellation-refund-policy-new-zealand | scheduled |
 | 2026-12-31 | doc-hut-cancellation-alerts-new-zealand | scheduled |
 | 2027-01-01 | kiwi-camp-new-zealand | scheduled |
 | 2027-01-02 | rankers-vs-campermate | scheduled |
 | 2027-01-03 | hipcamp-vs-campable | scheduled |
+| 2027-01-04 | best-campervan-hire-apps-new-zealand | scheduled (moved from 2026-12-30 on 22 Dec to free that day) |
 | 2027-01-05 | queenstown-to-wanaka-drive-guide | scheduled |
 | 2027-01-06 | picton-to-nelson-drive-guide | scheduled |
+| 2027-01-07 | dangerous-animals-new-zealand-camping | scheduled |
+| 2027-01-08 | new-zealand-campervan-4-to-6-weeks-itinerary | scheduled |
 | 2027-01-20 | easter-camping-new-zealand-2027 | scheduled (moved from 2026-12-23 on 22 Dec to free that day) |
