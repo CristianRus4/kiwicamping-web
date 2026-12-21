@@ -10,7 +10,7 @@ import { mainData } from "@/lib/analytics";
 import { hubIndexPageKey, hubPageKey } from "@/lib/routes/hubs";
 import { SITE_URL, articles, articleHref, sitePath } from "@/lib/site";
 import { builtHubs, hubGate, listedHubs, proseFor, type BuiltHubKind, type Hub } from "@/lib/hubs";
-import { hubSource } from "@/lib/hub-strings";
+import { fill, hubSource } from "@/lib/hub-strings";
 import { regionIntros } from "@/lib/region-intros";
 import { hubGuides, nearbyHubs, noteSources } from "@/lib/hub-regions";
 import { hubLocalGuides } from "@/lib/place-guides";
@@ -141,6 +141,10 @@ export function HubPage({ hub }: { hub: Hub }) {
         {listed.length > 0 && <section className="pl-block">
           <h2>{copy.listTitle}</h2>
           <PlaceCards places={listed} more={{ href: placeStatePath({ slug: hub.slug }), label: `Explore all places in ${hub.name}` }} />
+        </section>}
+        {kind === "camping" && prose && <section className="pl-block pl-notes">
+          <h2>{fill(notes.proseTitle, { name: hub.name })}</h2>
+          {prose.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
         </section>}
         {kind === "freedom-camping" && hub.places.length > 0 && <LinkList title={copy.listTitle} links={hub.places.map((place) => ({ href: place.url ?? hub.path, label: place.name, external: Boolean(place.url) }))} />}
         {kind === "freedom-camping" && <section className="pl-block pl-notes">
