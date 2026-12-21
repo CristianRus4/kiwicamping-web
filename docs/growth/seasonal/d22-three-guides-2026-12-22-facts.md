@@ -3,7 +3,7 @@
 Guides: `doc-booking-cancellation-refund-policy-new-zealand` (publishes 2026-12-30), `dangerous-animals-new-zealand-camping` (2027-01-07), `new-zealand-campervan-4-to-6-weeks-itinerary` (2027-01-08). `best-campervan-hire-apps-new-zealand` moved from 2026-12-30 to 2027-01-04.
 
 - Date read for every row: 2026-12-22, by curl on the page named, read as text (not a search extract), unless a row says otherwise.
-- No distance, drive time or road status is quoted in the long trip guide.
+- The long trip guide quotes distances and drive times from OSRM routing, not from any official page (section below). No road status is quoted.
 - Rows marked **NOT CONFIRMED** are not in the guides as fact.
 
 ## Guide 1. DOC cancellations and refunds
@@ -65,3 +65,47 @@ Guides: `doc-booking-cancellation-refund-policy-new-zealand` (publishes 2026-12-
 | Britz: 5% off the daily rate for hires of 21 days or more, book and travel before 31 March 2027 | https://www.britz.com/nz/en/ | "5% Off Daily Vehicle Rate ... when you book for 21+ days ... Book before 31 March 2027" |
 | Campsite Pass valid one year from nominated start date (within 30 days of purchase); 7 nights in 30 days at one campsite | https://www.doc.govt.nz/parks-and-recreation/places-to-stay/bookings-terms-and-conditions/campsite-pass-terms-and-conditions/ | "Passes are valid for one year (365 days) from the Pass's nominated start date" |
 | Overseas licence 12 month rule on NZTA's own page | https://www.nzta.govt.nz/driver-licences/getting-a-nz-driver-licence/driving-in-nz-on-an-overseas-licence/ | **NOT CONFIRMED on NZTA**: the page showed an Imperva hCaptcha block to curl and to Aside, and we stopped there. The guide attributes the one year rule to Wilderness only |
+
+## Distances and times for the 4 to 6 week routes (OSRM, 22 December 2026)
+
+Source: router.project-osrm.org, car profile, OpenStreetMap data, fastest route between the centre of each town, computed 2026-12-22 (the same method as `drive-guides-2026-12-22-facts.md`). Rounded in the guide to the nearest 5 km. Whitianga stands for the Coromandel stops, Marahau for Abel Tasman, Aoraki Village for Aoraki Mount Cook. Not checked against road works or closures: **road status NOT CONFIRMED**.
+
+| Leg | Distance | Time |
+|---|---|---|
+| Auckland to Coromandel Town | 168.4 km | 142 min |
+| Coromandel Town to Whitianga | 44.3 km | 41 min |
+| Whitianga to Rotorua | 221.7 km | 189 min |
+| Rotorua to Taupō | 80.9 km | 67 min |
+| Taupō to National Park village | 101.3 km | 89 min |
+| National Park village to Wellington | 315.6 km | 255 min |
+| Picton to Nelson | 107.7 km | 116 min |
+| Nelson to Marahau | 64.8 km | 66 min |
+| Marahau to Westport | 239.8 km | 198 min |
+| Westport to Greymouth | 101.0 km | 83 min |
+| Greymouth to Franz Josef | 173.1 km | 140 min |
+| Franz Josef to Wānaka | 286.2 km | 229 min |
+| Wānaka to Queenstown | 67.2 km | 74 min |
+| Queenstown to Aoraki Village | 262.2 km | 204 min |
+| Aoraki Village to Christchurch | 328.9 km | 262 min |
+| Queenstown to Te Anau | 171.2 km | 135 min |
+| Te Anau to Queenstown | 171.5 km | 136 min |
+| Auckland to Paihia (Bay of Islands) | 225.6 km | 192 min |
+| Paihia to Auckland | 225.9 km | 192 min |
+| Te Anau to Curio Bay | 228.5 km | 199 min |
+| Curio Bay to Dunedin | 192.3 km | 172 min |
+| Dunedin to Christchurch | 360.2 km | 305 min |
+
+| Week in the guide | Legs added up | Total |
+|---|---|---|
+| Week 1 (4 and 5 weeks): Auckland, Coromandel, Rotorua | 168.4 + 44.3 + 221.7 | 434 km, about 435 |
+| Week 2 (4 and 5 weeks): Taupō, Tongariro, Wellington | 80.9 + 101.3 + 315.6 | 498 km, about 500 |
+| Week 3 (4 and 5 weeks): Picton to Franz Josef | 107.7 + 64.8 + 239.8 + 101.0 + 173.1 | 686 km, about 685 |
+| Week 4 (4 weeks): Franz Josef, Wānaka, Queenstown, Aoraki, Christchurch | 286.2 + 67.2 + 262.2 + 328.9 | 945 km |
+| Week 4 (5 weeks): Franz Josef, Wānaka, Queenstown, Te Anau | 286.2 + 67.2 + 171.2 | 525 km |
+| Week 5 (5 weeks): Te Anau, Queenstown, Aoraki, Christchurch | 171.5 + 262.2 + 328.9 | 763 km, about 760 |
+| Week 1 (6 weeks): Northland, Auckland to Paihia and back | 225.6 + 225.9 | 451 km, about 450 (more if you go on to the Far North) |
+| Week 6 (6 weeks), by Aoraki | as week 5 of 5 weeks | about 760 km |
+| Week 6 (6 weeks), by the Catlins and Dunedin | 228.5 + 192.3 + 360.2 | 781 km, about 780 |
+| Fiordland detour on 4 weeks (skipped) | 171.2 + 171.5 | 343 km |
+
+Longest single leg: Aoraki Village to Christchurch, 328.9 km, 262 min (4 h 22). The guide's "no leg over about 4½ hours" rests on that figure and the next longest, National Park village to Wellington at 255 min.
