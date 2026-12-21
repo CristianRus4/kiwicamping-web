@@ -8,7 +8,7 @@
 | Tāhuna Beach Holiday Park | https://tahuna.nz/terms-conditions/ , /stay/sites/ , /faqs/ | 70 Beach Road; 4.5 km from city centre; 54 acres beside Tāhunanui Beach; 500+ campsites in five zones; powered and non-powered; dump stations free for guests; peak 26 Dec to 9 Jan; minimum stays may apply weekends, public holidays, school holidays and peak; maximum campsite stay 30 days; check-in 2 pm, out 10 am. | 22 Dec 2026 |
 | Tāhuna pets | https://tahuna.nz/pet-policy/ | Green Zone (camping), Classic Studios and apartments 18 and 19, 1 Feb to 19 Dec; no pets 20 Dec to 31 Jan; max two dogs a site; book direct. | 22 Dec 2026 |
 | Tāhuna Beach prices | https://tahuna.nz/book-online/ | Wednesday 3 March 2027, two adults: unpowered $74, powered $80 (read for the beach campsites guide). | 22 Dec 2026 |
-| Nelson City TOP 10 | https://top10.co.nz/park/nelson-tasman/nelson-city-top-10-holiday-park/ | 230 Vanguard Street; closest holiday park to the city, walking distance to shops, supermarkets, hospital; powered and non-powered sites; dump station; pet friendly, call first; check-in 2 pm, out 10 am. | 22 Dec 2026 |
+| Nelson City TOP 10 | https://top10.co.nz/park/nelson-tasman/nelson-city-top-10-holiday-park/ | 230 Vanguard Street; closest holiday park to the city, walking distance to shops, supermarkets, hospital; powered and non-powered sites; dump station; pet friendly, call first; check-in 2 pm, out 10 am. For 2 adults, 16 to 18 February 2027: powered $70 and small tent site without a car $55 a night (the site shows the two-night total). | 22 Dec 2026 |
 | Maitai Valley Camp | https://maitaivalley.co.nz/ | 6 km from city centre; dog friendly; natural swimming hole; sauna run by Ahi Mahi Sauna Nelson; dump station; shower $2 for 6 minutes; booked through Penny, gate needs booking. Availability view (22 to 23 Dec 2026): powered from $30, unpowered from $20 (unit not stated). | 22 Dec 2026 |
 | Brook Valley Holiday Reserve | https://www.brookvalleyholidayreserve.nz/accommodation and home page | 600 Brook St; 5 km, 10 minutes; next to Brook Waimārama Sanctuary; eBus route 4; powered $30 per adult, unpowered $20 per adult, child 6 to 14 $10; showers $2 for 8 minutes; no dogs. | 22 Dec 2026 |
 | Cable Bay Holiday Park | https://www.cablebayfarm.co.nz/campground.html and /fees.html | Powered and non-powered sites, kitchen, showers, laundry, native bush. Fees page says $18 per person per night (looks old, a third-party listing says more), so no price used. Dogs: check with owners first. | 22 Dec 2026 |
@@ -19,7 +19,6 @@
 | Climate | https://niwa.co.nz/climate-and-weather/climate-data-and-activities (1991 to 2020 spreadsheets, Nelson Aero) | Max/min/rain: Dec 20.9/12.5/93; Jan 22.5/13.7/73; Feb 22.7/13.7/63; Mar 21.2/11.7/71; Jun 13.4/3.5/100; Jul 12.7/2.6/79; year rain 976 mm, sunshine 2,497 h. | 22 Dec 2026 |
 
 ## Could not confirm
-- Nelson City TOP 10 site prices (its booking page needs a browser, and none was available).
 - Cable Bay has no online booking page; its fees page was last changed in 2012.
 - Whether Maitai Valley's starting prices are per site or per person.
 - Cable Bay current prices.

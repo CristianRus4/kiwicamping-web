@@ -38,7 +38,7 @@ export const article = a({
       head: ["Camp", "Two adults a night", "Drive from the centre", "Dogs"],
       rows: [
         ["Tāhuna Beach Holiday Park", "Powered $80, tent $74 (3 March 2027)", "About 5 km, 8 min", "1 February to 19 December"],
-        ["Nelson City TOP 10", "See its booking page", "About 2 km, 4 min", "Call first"],
+        ["Nelson City TOP 10", "Powered $70, small tent site $55 (February)", "About 2 km, 4 min", "Call first"],
         ["Maitai Valley Camp", "From $30 powered, $20 unpowered", "About 6 km, 10 min", "Welcome"],
         ["Brook Valley Holiday Reserve", "Powered $60, unpowered $40", "About 5 km, 8 min", "Not allowed"],
         ["Cable Bay Holiday Park", "Ask the park", "About 17 km, 17 min", "Check first"],
@@ -52,7 +52,7 @@ export const article = a({
       "The dog rule catches people out. Pets are allowed in the Green Zone (camping only) and a few units from 1 February to 19 December, with a two dog limit, and there are no pets at all from 20 December to 31 January. Pet bookings have to be made with the park directly.",
     ], ["500 plus sites by the beach", "Peak 26 December to 9 January", "No pets 20 December to 31 January"]),
     s("Nelson City TOP 10 and the two valleys", [
-      "Nelson City TOP 10 at 230 Vanguard Street is the closest holiday park to the city, within easy walking distance of shops, supermarkets and Nelson Hospital. It has powered and unpowered sites, cabins and motel units, a communal kitchen, laundry, a playground and a dump station. You can arrive from 2 pm, and departures are due by 10 am. Pets are by arrangement, so ring before booking.",
+      "Nelson City TOP 10 at 230 Vanguard Street is the closest holiday park to the city, within easy walking distance of shops, supermarkets and Nelson Hospital. It has powered and unpowered sites, cabins and motel units, a communal kitchen, laundry, a playground and a dump station. You can arrive from 2 pm, and departures are due by 10 am. Pets are by arrangement, so ring before booking. For two nights in mid-February 2027 a powered site worked out at $70 a night for two, and a small tent site with no car parking at $55.",
       "Maitai Valley Camp is 6 km from the centre in a bush-like setting by the river, with a natural swimming hole and a sauna run by a separate business on site. It is dog friendly and has a dump station, and showers cost $2 for 6 minutes. It runs on Penny, so you book online and your vehicle registration opens the gate. Its booking page started at $30 a night for powered sites and $20 for unpowered ones.",
       "Brook Valley Holiday Reserve at 600 Brook Street is about 5 km and 10 minutes from town, next to the Brook Waimārama Sanctuary, and the number 4 eBus stops there. Camping is $30 an adult powered or $20 unpowered, $10 a child aged 6 to 14, with showers at $2 for 8 minutes. No dogs are allowed.",
     ], ["TOP 10: walk to the shops", "Maitai: dogs, swimming hole", "Brook: sanctuary next door"]),

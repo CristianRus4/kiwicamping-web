@@ -9,7 +9,7 @@ const s = (heading: string, body: string[], tips?: string[], table?: ArticleTabl
  */
 export const faq = [
   ["Where is the best place to camp near Whangārei?", "For beaches and diving, stay on the Tutukaka Coast, about half an hour from town by car. For a long sandy beach and the cheapest booked site, take DOC's Uretiti Beach campsite on Bream Bay. For shops and an easy first night, take a holiday park in town."],
-  ["How much does a campsite cost in Whangārei?", "For two adults, DOC's Uretiti is $36 a night and Ōtamure Bay $40. Holiday park sites ran from about $38 in town at the cheapest to about $112 at Whangārei Top 10. Summer and holiday weekends can cost more or ask for a minimum stay."],
+  ["How much does a campsite cost in Whangārei?", "For two adults, DOC's Uretiti is $36 a night and Ōtamure Bay $40. Holiday park sites ran from about $38 in town at the cheapest to $72 powered at Whananaki. Summer and holiday weekends can cost more or ask for a minimum stay."],
   ["Is there free camping in Whangārei?", "Yes, at sites the Whangārei District Council lists, with different lists for certified self-contained vehicles, other vehicles and tents. Read the signs, since rules change between sites."],
   ["Can I take my dog camping near Whangārei?", "Not to the DOC campsites at Uretiti, Ōtamure Bay or Puriri Bay, which do not allow dogs. Whangārei Top 10 takes well-behaved dogs on powered and non-powered sites by prior arrangement."],
   ["Is Whangārei worth visiting with a tent or campervan?", "Yes, if you want beaches within an hour of a proper town. It has supermarkets and services, the Tutukaka Coast and Whangārei Heads are close, and the Poor Knights boats leave from Tutukaka."],
@@ -45,15 +45,15 @@ export const article = a({
       ],
     }),
     s("Whangārei holiday parks and what two adults pay", [
-      "Whangārei Central Holiday Park had the lowest price for a site in town, from $19 an adult for a tent and $22 an adult powered, or about $38 and $44 for two. Whangārei Top 10's own page showed from $108 for a tent site and from $112 for a powered one, without a date, so check yours. It takes dogs on those sites if you ask first. Its powered pads are concrete, for vans and caravans without awnings.",
+      "Whangārei Central Holiday Park had the lowest price for a site in town, from $19 an adult for a tent and $22 an adult powered, or about $38 and $44 for two. Whangārei Top 10 worked out at $54 a night for a non-powered site and $56 for a powered one over two nights in mid-February 2027, and it takes dogs on those sites if you ask first. Its powered pads are concrete, for vans and caravans without awnings.",
       "Out of town, expect about $50 to $72 a night for two on the beach side. Camp Waipū Cove charged $64 non-powered and $68 powered, with dune front sites from $78. Ruakākā Beach Holiday Park, on Bream Bay, showed from $50 and $56. Ask each park about its minimum stay before you plan one night over New Year.",
       "Prices were read on 22 December 2026 and some are for one night in late January 2027, so holiday weekends will differ. Further north, Bland Bay and Whangaruru Beachfront Camp take campers too, and you need to ask them for the price.",
     ], ["Central is the low-cost town base", "Top 10 takes dogs on sites by arrangement", "Ask about minimum stays"], {
-      caption: "Nightly prices for two adults, from each park's own pages, read on 22 December 2026. Camp Waipū Cove, Ruakākā and Whananaki are for a night in late January 2027.",
+      caption: "Nightly prices for two adults, from each park's own pages, read on 22 December 2026. Camp Waipū Cove, Ruakākā and Whananaki are for a night in late January 2027, and Whangārei Top 10 is per night over two nights in mid-February 2027.",
       head: ["Park", "Where", "Non-powered", "Powered"],
       rows: [
         ["Whangārei Central Holiday Park", "Town", "From $38", "From $44"],
-        ["Whangārei Top 10 Holiday Park", "Town", "From $108", "From $112"],
+        ["Whangārei Top 10 Holiday Park", "Town", "$54", "$56"],
         ["Tutukaka Holiday Park", "Tutukaka", "$50 in summer", "$10 extra in summer"],
         ["Whananaki Holiday Park", "Whananaki", "$60, 4 night minimum", "$72, 4 night minimum"],
         ["Ruakākā Beach Holiday Park", "Ruakākā", "From $50", "From $56"],
