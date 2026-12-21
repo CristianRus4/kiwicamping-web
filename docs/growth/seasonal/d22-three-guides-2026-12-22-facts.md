@@ -109,3 +109,22 @@ Source: router.project-osrm.org, car profile, OpenStreetMap data, fastest route 
 | Fiordland detour on 4 weeks (skipped) | 171.2 + 171.5 | 343 km |
 
 Longest single leg: Aoraki Village to Christchurch, 328.9 km, 262 min (4 h 22). The guide's "no leg over about 4½ hours" rests on that figure and the next longest, National Park village to Wellington at 255 min.
+
+### Added for the three week comparison and the Fiordland swap (OSRM, 22 December 2026, same method)
+
+| Leg | Distance | Time |
+|---|---|---|
+| Picton to Kaikōura | 155.9 km | 129 min |
+| Kaikōura to Christchurch | 180.1 km | 157 min |
+| Christchurch to Lake Tekapo | 225.9 km | 184 min |
+| Aoraki Village to Lake Tekapo | 103.6 km | 80 min |
+| Wānaka to Aoraki Village | 207.1 km | 160 min |
+| Te Anau to Christchurch (direct) | 640.3 km | 503 min |
+| Te Anau to Dunedin | 290.0 km | 235 min |
+| Dunedin to Christchurch | 360.2 km | 305 min |
+| Picton to Westport | 285.5 km | 236 min |
+
+- Our 3 week itinerary (new-zealand-three-week-campervan-route) South Island, read 22 December 2026: Picton, Kaikōura, Christchurch, Tekapo and Aoraki, Wānaka or Queenstown, Te Anau, return to Christchurch. Legs added: 155.9 + 180.1 + 225.9 + 103.6 + 207.1 + 67.2 + 171.2 + 640.3 = 1,751 km, about 1,750 km. The guide says "Travel through Kaikōura and Christchurch toward Tekapo and Aoraki" and "base in Te Anau for Fiordland"; it does not include Nelson, Abel Tasman or the West Coast.
+- 4 week South Island in this guide: week 3 (686 km) + week 4 (945 km) = 1,631 km, about 1,630 km.
+- Fiordland swap on 4 weeks: Franz Josef to Wānaka 286.2 + Wānaka to Queenstown 67.2 + Queenstown to Te Anau 171.2 + Te Anau to Dunedin 290.0 + Dunedin to Christchurch 360.2 = 1,174.8 km, about 1,175 km; longest leg Dunedin to Christchurch 305 min (5 h 05), which is over the 4½ hour limit stated for the plain 4 week route.
+- Week 3 without Nelson and Abel Tasman: Picton to Westport 285.5 + Westport to Greymouth 101.0 + Greymouth to Franz Josef 173.1 = 559.6 km, about 560 km (against 686 km). The guide says this "frees two or three days", which is a judgement (Nelson and Abel Tasman take about three days with a walk), not a measured figure.

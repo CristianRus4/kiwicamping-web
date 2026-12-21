@@ -9,7 +9,7 @@ const s = (heading: string, body: string[], tips?: string[], table?: ArticleTabl
  * docs/growth/seasonal/d22-three-guides-2026-12-22-facts.md.
  */
 export const faq = [
-  ["How long should a campervan trip in New Zealand be?", "Four weeks is the shortest trip that covers both islands with no driving leg over about 4½ hours, and its last two weeks are full. Five weeks adds Fiordland, and six weeks adds Northland and gives every week a clear rest day. Three weeks works with tight planning."],
+  ["How long should a campervan trip in New Zealand be?", "Four weeks is the shortest trip that covers both islands with no driving leg over about 4½ hours, but it trades routes: it has Nelson, Abel Tasman, the West Coast and the glaciers, where our 3 week route has Kaikōura, Aoraki and Fiordland. Five weeks puts Fiordland back, and six weeks adds Northland and a rest day in every week."],
   ["Can I stay 6 weeks in New Zealand without a visa?", "If your passport lets you travel on an NZeTA, yes. Immigration New Zealand says an NZeTA allows visits of up to 3 months at a time, or up to 6 months for UK passport holders, and the NZeTA is valid for 2 years. Check whether you need a visa or an NZeTA for your own passport on Immigration New Zealand's site."],
   ["Do I cross Cook Strait once or twice?", "Once, for any one-way trip, which is why a one way hire from Auckland to Christchurch or the reverse suits 4 to 6 weeks. A round trip from one city means two crossings and a second ferry fare."],
   ["Is it cheaper to hire a campervan for longer?", "Sometimes. Britz was offering 5% off the daily rate for hires of 21 days or more on 22 December 2026, for bookings and travel before 31 March 2027, and other operators have their own long-hire offers. Ask for the one way fee and the long hire discount in the same quote."],
@@ -26,27 +26,28 @@ export default a({
   imageAlt: "A white campervan parked on a pebble beach beside a turquoise lake, with two folding chairs and a table in front and mountains behind",
   related: ["new-zealand-three-week-campervan-route", "two-week-camper-itinerary-new-zealand", "one-week-campervan-itinerary-new-zealand", "campervan-budget-new-zealand", "campervan-relocations-new-zealand", "north-island-vs-south-island-campervan", "new-zealand-driving-day-planner", "doc-campsite-pass-new-zealand"],
   intro:
-    "Four weeks is the shortest campervan trip that covers both islands without a driving leg over about 4½ hours, but weeks 3 and 4 are full and Fiordland does not fit. Five weeks adds Fiordland, and six weeks adds Northland and is the first length with a rest day in every week. All three fit inside the 3 months a visit on an NZeTA allows, or 6 months for UK passports, so your hire dates and budget set the length, not your entry paperwork.",
+    "Four weeks is the shortest campervan trip that covers both islands without a driving leg over about 4½ hours, but it swaps places with our 3 week route: four weeks adds Nelson, Abel Tasman, the West Coast and the glaciers, and drops Kaikōura and Fiordland. Five weeks puts Fiordland back, and six weeks adds Northland and is the first length with a rest day in every week. All three fit inside the 3 months a visit on an NZeTA allows, or 6 months for UK passports, so your hire dates and budget set the length, not your entry paperwork.",
   sections: [
     s("What the extra weeks buy", [
-      "Our 2 week and 3 week itineraries are routes: they pick the places that fit and leave the rest. Past three weeks the question changes from what to cut to what to add, and the answer is time on the busiest legs rather than more kilometres. The 1 week guide is the North Island loop if you only have a short trip.",
-      "The honest limit is the South Island. On four weeks the last two weeks cover about 685 km and then about 945 km, so the spare days there go on walks and sightseeing, not rest. Each extra week takes distance out of a week that was too full.",
-    ], ["Extra weeks thin out the full weeks", "Cross Cook Strait once on any one-way trip", "Keep the last two days soft"], {
-      caption: "What each trip length gives you, for a one-way hire from Auckland to Christchurch.",
+      "Our 3 week itinerary spends its South Island on Kaikōura, Mackenzie Country and Fiordland, about 1,750 km, and leaves out Nelson, Abel Tasman and the West Coast. Four weeks here is a different trip, not a longer copy: it keeps the north and takes the South Island down the top and the West Coast to the glaciers, about 1,630 km, so Kaikōura and Fiordland drop out. The 1 week guide is the North Island loop if you only have a short trip, and the 2 week guide is one route through both islands.",
+      "Past that, each extra week takes distance out of a week that was too full. On four weeks the last two weeks cover about 685 km and then about 945 km, so the spare days there go on walks and sightseeing, not rest.",
+    ], ["Four weeks swaps Fiordland for the West Coast", "Cross Cook Strait once on any one-way trip", "Keep the last two days soft"], {
+      caption: "What each trip length gives you, for a one-way hire from Auckland to Christchurch. The 3 week row follows our 3 week itinerary.",
       head: ["Length", "What it buys", "What does not fit"],
       rows: [
         ["2 weeks", "Both islands as a single route", "Almost everything else"],
-        ["3 weeks", "A comfortable two-island trip", "Fiordland as well as the glaciers and Aoraki"],
-        ["4 weeks", "Both islands, no leg over about 4½ hours", "Fiordland, Northland and a rest day in weeks 3 and 4"],
-        ["5 weeks", "Fiordland added, with Aoraki kept", "Northland"],
-        ["6 weeks", "Northland added and a rest day every week", "Napier, East Cape and Taranaki"],
+        ["3 weeks", "Both islands with Kaikōura, Aoraki and Fiordland", "Nelson, Abel Tasman, the West Coast and the glaciers"],
+        ["4 weeks", "Both islands with Nelson, Abel Tasman, the West Coast, the glaciers and Aoraki, no leg over about 4½ hours", "Fiordland and Kaikōura, unless you swap, and a rest day in weeks 3 and 4"],
+        ["5 weeks", "Fiordland added back, with Aoraki kept", "Northland and Kaikōura"],
+        ["6 weeks", "Northland added and a rest day every week", "Napier, East Cape, Taranaki and Kaikōura"],
       ],
     }),
     s("Week by week for 4, 5 and 6 weeks", [
       "Read the table down a column for one trip length. Every route runs Auckland to Wellington, crosses Cook Strait once, then goes down the South Island to Christchurch, and each longer trip adds a week where the shorter one was full. Where a place has its own guide, that guide has the camps, rules and day-by-day detail.",
-      "On four weeks, reach Wellington by day 13 and cross on the last day of week 2, so week 3 starts in Picton. Week 3 takes in Nelson, Abel Tasman and the West Coast as far as Franz Josef, and week 4 runs Franz Josef, Wānaka, Queenstown, Aoraki and Christchurch. Fiordland is the stop to skip: Queenstown to Te Anau and back is another 343 km. Napier, East Cape and Taranaki do not fit at any of these lengths.",
+      "On four weeks, reach Wellington by day 13 and cross on the last day of week 2, so week 3 starts in Picton. Week 3 takes in Nelson, Abel Tasman and the West Coast as far as Franz Josef, and week 4 runs Franz Josef, Wānaka, Queenstown, Aoraki and Christchurch. Fiordland is the stop that is left out: Queenstown to Te Anau and back is another 343 km. Napier, East Cape, Taranaki and Kaikōura do not fit at any of these lengths.",
+      "If you want Fiordland on four weeks, swap it for Aoraki and for Nelson and Abel Tasman. Finish week 4 at Te Anau and drive to Christchurch by Dunedin, 290 km and then 360 km, instead of Queenstown to Aoraki to Christchurch (262 km and 329 km). That makes week 4 about 1,175 km with a 5 hour leg at the end. To make room, go from Picton straight to Westport, 286 km, which takes week 3 down to about 560 km and frees two or three days for week 4. Without the second swap the week is too full.",
       "Five weeks keeps weeks 1 to 3 and splits the old week 4: Franz Josef to Fiordland in week 4, then back through Queenstown and Aoraki to Christchurch in week 5. Six weeks puts Northland in front of everything, so the ferry moves to the end of week 3 and every week has room for a rest day. On six weeks the last week can finish by the Catlins and Dunedin instead of Aoraki, at about the same distance.",
-    ], ["Skip Fiordland on four weeks", "Five weeks buys Fiordland, six buys Northland", "Cross on the last day of week 2 (week 3 on six weeks)"], {
+    ], ["Four weeks leaves out Fiordland, or swap it for Aoraki and Nelson", "Five weeks buys Fiordland, six buys Northland", "Cross on the last day of week 2 (week 3 on six weeks)"], {
       caption: "Week by week for a one-way hire, Auckland to Christchurch. Distances are OSRM car routing between town centres on 22 December 2026, rounded to the nearest 5 km, using Whitianga for the Coromandel and Marahau for Abel Tasman. The longest single leg is Aoraki to Christchurch at about 330 km and 4 h 20.",
       head: ["Week", "4 weeks", "5 weeks", "6 weeks"],
       rows: [
