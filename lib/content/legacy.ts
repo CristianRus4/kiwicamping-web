@@ -29,7 +29,7 @@ export const legacyOnlyArticles: Article[] = [
         caption: "Checked 20 October 2026 on the New Zealand App Store and each developer's site. Ratings are New Zealand App Store averages with the number of ratings.",
         head: ["App", "Best for", "Price", "Platforms", "NZ rating", "Without signal"],
         rows: [
-          ["KiwiCamping", "DOC sites, huts and trip planning", "Free; Pass NZ$3.99 to NZ$12.99", "iPhone (iOS 26+)", "3.8 (4)", "Place details yes, map tiles no"],
+          ["KiwiCamping", "DOC sites, huts and trip planning", "Free; Pass NZ$3.99 to NZ$18.99", "iPhone (iOS 26+)", "3.8 (4)", "Place details yes, map tiles no"],
           ["Rankers Camping NZ", "Traveller reviews", "Free", "iPhone, iPad, Android, web", "4.7 (3,322)", "Campsite info built in; maps by Wi-Fi download"],
           ["CamperMate", "Booking, deals, NZ and Australia", "Free; contains ads", "iPhone, iPad, Android, web", "4.4 (606)", "Downloadable maps and info"],
           ["WikiCamps New Zealand", "Most NZ sites listed", "NZ$7.99 upfront (iPhone)", "iPhone, iPad, Android", "4.5 (137)", "Offline Mode for sites and trips"],
@@ -41,7 +41,7 @@ export const legacyOnlyArticles: Article[] = [
       s("1. KiwiCamping: best for DOC campsites, huts and planning the route", [
         "KiwiCamping is a New Zealand camping map and trip planner built on the Department of Conservation's own data. In its August 2026 data the app carried 287 DOC campsites, 927 DOC huts with 7,661 bunks and 1,453 DOC tracks, with the fees, dog rules and booking requirements DOC publishes, where it publishes them. The place details live on the phone, so a campsite's facilities and fees still open on the West Coast or in Fiordland with no reception. Map tiles, routing, weather and photos still need signal, so it does not replace a downloaded map.",
         "Where it pulls ahead is planning. Places go into Liked, Starred, Visited, Want to Visit or your own collections, and a trip holds the ones you choose as ordered stops with dates, notes, to-dos, the total route distance and how much of the trip you have visited. Place screens add the local weather, costs converted into your own currency and Apple Look Around where Apple has it.",
-        "Price and platform: free to download, but the free version opens only BookIt stays and tours. DOC campsites, huts, tracks and dump stations, saved collections, trips and the guides all need the KiwiCamping Pass, which the New Zealand App Store lists in options from NZ$3.99 to NZ$12.99. It runs on iPhone only and needs iOS 26 or later.",
+        "Price and platform: free to download, but the free version opens only BookIt stays and tours. DOC campsites, huts, tracks and dump stations, saved collections, trips and the guides all need the KiwiCamping Pass, which the New Zealand App Store lists in options from NZ$3.99 to NZ$18.99. It runs on iPhone only and needs iOS 26 or later.",
         "The honest drawbacks: it is new, with 4 ratings on the New Zealand App Store (3.8) against Rankers' 3,322, there are no traveller reviews in the app, and there is no Android version. If you want to read what the last ten campers thought of a site, Rankers or CamperMate will tell you more.",
       ], ["Best for: DOC-heavy trips and route planning", "Pass needed for DOC places, collections and trips", "iPhone only, iOS 26 or later"], undefined, true),
       s("2. Rankers Camping NZ: best for traveller reviews", [
