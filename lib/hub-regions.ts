@@ -44,7 +44,7 @@ const regionGuides: Record<string, string[]> = {
   "manawatu-whanganui": ["taranaki-forgotten-world-highway", "auckland-to-wellington-drive-guide"],
   wairarapa: ["wellington-wairarapa-camping-loop", "wellington-to-napier-drive-guide"],
   "wellington-kapiti": ["wellington-wairarapa-camping-loop", "freedom-camping-wellington-2026", "auckland-to-wellington-drive-guide"],
-  "nelson-tasman": ["nelson-abel-tasman-golden-bay", "abel-tasman-coast-track-campsites-2026-27", "freedom-camping-tasman-2026"],
+  "nelson-tasman": ["abel-tasman-coast-track-campsites-2026-27", "nelson-abel-tasman-golden-bay", "freedom-camping-tasman-2026", "christchurch-to-nelson-drive-guide"],
   marlborough: ["picton-kaikoura-christchurch-route", "freedom-camping-marlborough-2026"],
   "west-coast": ["west-coast-south-island-road-trip", "freedom-camping-west-coast", "arthurs-pass-camping-route", "wanaka-haast-pass-route", "paparoa-track-huts-booking-2026-27", "freedom-camping-westland-2026"],
   canterbury: ["banks-peninsula-camping-weekend", "christchurch-tekapo-aoraki-road-trip", "arthurs-pass-camping-route", "christchurch-to-queenstown-drive-guide"],
