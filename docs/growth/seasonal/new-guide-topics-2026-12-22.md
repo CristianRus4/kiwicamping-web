@@ -45,7 +45,7 @@ Outline (1,400 to 1,800 words, FAQ of 4): how long you need and why 4 weeks is t
 
 Facts to verify and sources: visitor visa length and NZeTA rules (Immigration New Zealand), overseas licence 12 month rule (NZTA, already in `overseas-driver-licence-new-zealand`), DOC Campsite Pass price and validity (DOC, already in `doc-campsite-pass-new-zealand`), road user charges for hired campervans (NZTA), ferry fares (`cook-strait-ferry-campervan-guide`, operator pages), campervan hire rates (hire companies' own pages; `campervan-hire-cost-new-zealand-2026`).
 
-Links in: `new-zealand-three-week-campervan-route`, `two-week-camper-itinerary-new-zealand`, `one-week-campervan-itinerary-new-zealand`, `new-zealand-three-week-campervan-route`, `campervan-budget-new-zealand`, `campervan-relocations-new-zealand`. Links out: those, `north-island-vs-south-island-campervan`, `new-zealand-driving-day-planner`, `doc-campsite-pass-new-zealand`. Translations: 28 languages, Dutch and German first. Risk: operators dominate English; if no Dutch gain by 31 Jan, do not write 5 and 6 week variants.
+Links in: `new-zealand-three-week-campervan-route`, `two-week-camper-itinerary-new-zealand`, `one-week-campervan-itinerary-new-zealand`, `campervan-budget-new-zealand`, `campervan-relocations-new-zealand`. Links out: those, `north-island-vs-south-island-campervan`, `new-zealand-driving-day-planner`, `doc-campsite-pass-new-zealand`. Translations: 28 languages, Dutch and German first. Risk: operators dominate English; if no Dutch gain by 31 Jan, do not write 5 and 6 week variants.
 
 ## Guide 2. DOC booking cancellations and refunds
 
@@ -77,7 +77,7 @@ No search row. Reason to write: `freedom-camping-picton` is our best gainer (79 
 
 ## Ideas I rejected, and why
 
-- Generic lake or beach guides. The only lake and beach queries we show for are named campsites (Moke Lake 438 at 12, Lake Middleton 269 at 8, Diamond Lake, Lake Rotoroa, Moke Lake: 1,402 impressions, 9 clicks in 90d) and belong to place pages. `lakeside-camping-south-island` already exists with 117 impressions.
+- Generic lake or beach guides. The only lake and beach queries we show for are named campsites (Moke Lake 438 at 12, Lake Middleton 269 at 8, Diamond Lake, Lake Rotoroa: 1,402 impressions, 9 clicks in 90d) and belong to place pages. `lakeside-camping-south-island` already exists with 117 impressions.
 - More Coromandel, Northland, Bay of Plenty and Nelson Tasman pieces: settled in the other file.
 - Waipu Cove, Orewa, Mangawhai, Miranda, Raglan, Waihī Beach camping guides. 691, 194, 56, 951 and 374 impressions are all park-name searches shown by place pages at positions 7 to 12 with no clicks, so a guide would compete with our own place pages.
 - A Wairarapa or Castlepoint camping guide. "camping wairarapa" 135 at 42, "campgrounds wairarapa" 227 at 46, Castlepoint 103 at 25 to 28 (90d); the `wellington-wairarapa-camping-loop` guide is not shown for them. Improve that guide's title and first paragraph first (not counted in the 5 above; judgement that it is the better move).
