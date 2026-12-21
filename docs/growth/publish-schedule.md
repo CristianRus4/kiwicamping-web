@@ -260,3 +260,4 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-18 | camping-in-nelson | scheduled |
 | 2027-01-19 | tekapo-to-queenstown-drive-guide | scheduled |
 | 2027-01-20 | easter-camping-new-zealand-2027 | scheduled (moved from 2026-12-23 on 22 Dec to free that day) |
+| 2027-01-21 | camping-in-whangarei | scheduled |

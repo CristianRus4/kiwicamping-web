@@ -101,8 +101,10 @@ export const article = a({
     { label: "Twizel Holiday Park", url: "https://twizelholidaypark.co.nz/accommodation/" },
     { label: "Omarama Top 10 Holiday Park", url: "https://www.omaramatop10.co.nz/" },
     { label: "Lake Ruataniwha Holiday Park", url: "https://holidaytwizel.co.nz/" },
-    { label: "Queenstown Holiday Park Creeksyde", url: "https://www.queenstownholidaypark.co.nz/" },
-    { label: "NZTA Journey Planner", url: "https://www.journeys.nzta.govt.nz/" },
+    { label: "Queenstown Holiday Park Creeksyde", url: "https://camp.co.nz/" },
+    { label: "Lakes Edge Holiday Park, Tekapo", url: "https://lakesedgeholidaypark.co.nz/" },
+    { label: "Parking on Pearson, Cromwell", url: "https://parkingonpearson.com/camping-in-cromwell" },
+    { label: "Queenstown Top 10 and Driftaway: online booking", url: "https://book.hampshireholidayparks.co.nz/?hotel=100805" },
   ],
 });
 
