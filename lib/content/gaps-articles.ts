@@ -5,6 +5,8 @@ import { article as tauranga, faq as faqTauranga } from "@/lib/content/gaps-camp
 import { article as wanaka, faq as faqWanaka } from "@/lib/content/gaps-camping-in-wanaka";
 import { article as rotorua, faq as faqRotorua } from "@/lib/content/gaps-camping-in-rotorua";
 import { article as raglan, faq as faqRaglan } from "@/lib/content/gaps-camping-in-raglan";
+import { article as gisborne, faq as faqGisborne } from "@/lib/content/gaps-camping-in-gisborne";
+import { article as tekapoQueenstown, faq as faqTekapoQueenstown } from "@/lib/content/gaps-tekapo-to-queenstown-drive-guide";
 
 const withFaq = (item: Article, faq: readonly (readonly [string, string])[]): Article => ({ ...item, faq: item.faq ?? faq });
 
@@ -12,7 +14,8 @@ const withFaq = (item: Article, faq: readonly (readonly [string, string])[]): Ar
  * Guides added from the gaps research of 22 December 2026, in publishing order:
  * New Zealand in January to March 2027 (9 Jan), hot pools and hot springs for campers (10 Jan),
  * camping in Tauranga, Mount Maunganui and Papamoa (11 Jan), camping in Wānaka (12 Jan),
- * camping in Rotorua (13 Jan) and camping in Raglan (14 Jan).
+ * camping in Rotorua (13 Jan), camping in Raglan (14 Jan),
+ * camping in Gisborne (17 Jan) and the Tekapo to Queenstown drive (19 Jan).
  */
 export const gapsArticles: Article[] = [
   withFaq(janToMarch, faqJanToMarch),
@@ -21,4 +24,6 @@ export const gapsArticles: Article[] = [
   withFaq(wanaka, faqWanaka),
   withFaq(rotorua, faqRotorua),
   withFaq(raglan, faqRaglan),
+  withFaq(gisborne, faqGisborne),
+  withFaq(tekapoQueenstown, faqTekapoQueenstown),
 ];

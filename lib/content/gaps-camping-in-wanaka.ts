@@ -32,7 +32,7 @@ export const article = a({
   sections: [
     s("Which Wānaka camp to choose", [
       "Pick by what you want to walk to and what you want to spend. Outlet Camp is the simple one by the lake outlet, the town parks are for cafes and the lakefront, Glendhu Bay is for the lake and the trails, Albert Town is for the river, and Lake Hāwea and the DOC campsites are for a quieter night out of town.",
-      "The holiday park prices are each park's own rates or booking quote for two adults for the nights of 20 to 22 January 2027, taken on 22 December 2026, so they move with the date and what is left. Drive times are by car from central Wānaka, from OSRM routing on OpenStreetMap data, rounded. Allow longer in a campervan.",
+      "The holiday park prices are each park's own rates or booking quote for two adults for the nights of 20 to 22 January 2027, taken on 22 December 2026, so they move with the date and what is left. We rounded each car journey out of Wānaka town centre, as routed by OSRM over OpenStreetMap roads, so a campervan will usually need more time than shown.",
     ], ["Outlet Camp for the lowest price", "Town parks for cafes on foot", "DOC campsites need a booking"], {
       caption: "Camps at and near Wānaka, with a 'from' price for two adults per night from each camp's own rates or booking page. Drive times from central Wānaka, rounded.",
       head: ["Camp", "Drive from town", "From, two adults a night", "Dogs"],
@@ -72,7 +72,7 @@ export const article = a({
       "The camps are busiest from 20 December to Waitangi Weekend, and Outlet Camp and Sundale both run their summer seasons from 1 December to mid-April. For the best chance of a site and a pet-friendly park, come after Waitangi Weekend in early February, or in March.",
     ], ["Three nights is enough", "Busiest 20 December to Waitangi", "February and March are easier"]),
     s("Planning Wānaka in KiwiCamping", [
-      "KiwiCamping maps the holiday parks, DOC campsites and dump stations around Wānaka, Albert Town and Hāwea. Add your nights in order and the trip shows the distance between each stop and a forecast for each, which helps when you are choosing between a lakeside camp and a night in town.",
+      "On the KiwiCamping map, Wānaka, Albert Town and Hāwea each show their nearby parks and DOC sites, along with places to empty a waste tank. Add your nights in order and the trip shows the distance between each stop and a forecast for each, which helps when you are choosing between a lakeside camp and a night in town.",
       "The app doesn't take bookings or know about council changes, so book with the park or DOC and check the council's map. It is an iPhone app.",
     ], ["Camps and dump stations on one map", "Forecast at each stop", "Book with the park or DOC"], undefined, true),
   ],

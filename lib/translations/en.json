@@ -342,6 +342,8 @@
     "camping-in-wanaka": "To compare the Outlet Camp, town, Glendhu Bay, Hāwea and DOC camps by distance and forecast, the <a>KiwiCamping app</a> puts them on one map and shows each leg of your Wānaka trip.",
     "camping-in-rotorua": "Save your town park, a lake night and the Taupō or Tauranga leg as stops in the <a>KiwiCamping app</a> to see each drive and the forecast for every night.",
     "camping-in-raglan": "Put Raglan between Hamilton and Waitomo as stops in the <a>KiwiCamping app</a> to see the drive each way and the forecast at the harbour before you book.",
+    "camping-in-gisborne": "To compare Gisborne's camps with the ones up the coast, the <a>KiwiCamping app</a> lays Waikanae Beach, Tatapouri, Tolaga Bay and Anaura Bay on one map with the distance between each.",
+    "tekapo-to-queenstown-drive-guide": "Add Tekapo, Twizel, Ōmārama, Cromwell and Queenstown as stops in the <a>KiwiCamping app</a> to see the distance and forecast for each leg.",
     "camping-in-coromandel": "Before you drive the gravel road to Port Jackson or Stony Bay, the <a>KiwiCamping app</a> shows each Coromandel DOC campsite's fee, dog rule and booking needs, beside the holiday parks in Coromandel Town and Whitianga.",
     "hahei-hot-water-beach-camping": "On the Hahei side, the <a>KiwiCamping app</a> puts the holiday parks at Hahei, Hot Water Beach and Cooks Beach on one map with their facilities, so you can see which sits nearest the sand before you book.",
     "queenstown-to-wanaka-drive-guide": "Before you choose the Crown Range or Cromwell, <a>get KiwiCamping for iPhone</a> and put the holiday parks and DOC campsites around Queenstown and Wānaka on one map, with the distance and forecast between each stop on your trip.",
@@ -32933,7 +32935,7 @@
           "heading": "Which Wānaka camp to choose",
           "body": [
             "Pick by what you want to walk to and what you want to spend. Outlet Camp is the simple one by the lake outlet, the town parks are for cafes and the lakefront, Glendhu Bay is for the lake and the trails, Albert Town is for the river, and Lake Hāwea and the <a data-guide=\"doc-campsites-new-zealand-guide\">DOC campsites</a> are for a quieter night out of town.",
-            "The <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> prices are each park's own rates or booking quote for two adults for the nights of 20 to 22 January 2027, taken on 22 December 2026, so they move with the date and what is left. Drive times are by car from central Wānaka, from OSRM routing on OpenStreetMap data, rounded. Allow longer in a campervan."
+            "The <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> prices are each park's own rates or booking quote for two adults for the nights of 20 to 22 January 2027, taken on 22 December 2026, so they move with the date and what is left. We rounded each car journey out of Wānaka town centre, as routed by OSRM over OpenStreetMap roads, so a campervan will usually need more time than shown."
           ],
           "tips": [
             "Outlet Camp for the lowest price",
@@ -33072,7 +33074,7 @@
         {
           "heading": "Planning Wānaka in KiwiCamping",
           "body": [
-            "KiwiCamping maps the holiday parks, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC campsites</a> and dump stations around Wānaka, Albert Town and Hāwea. Add your nights in order and the trip shows the distance between each stop and a forecast for each, which helps when you are choosing between a lakeside camp and a night in town.",
+            "On the KiwiCamping map, Wānaka, Albert Town and Hāwea each show their nearby parks and DOC sites, along with places to empty a waste tank. Add your nights in order and the trip shows the distance between each stop and a forecast for each, which helps when you are choosing between a lakeside camp and a night in town.",
             "The app doesn't take bookings or know about council changes, so book with the park or DOC and check the council's map. It is an iPhone app."
           ],
           "tips": [
@@ -33669,6 +33671,535 @@
         },
         {
           "label": "DOC: Karamū Walkway South"
+        }
+      ],
+      "priceTable": null
+    },
+    "camping-in-gisborne": {
+      "title": "Camping in Gisborne 2027: Holiday Parks, Tatapouri, Tolaga Bay and Anaura Bay",
+      "description": "Where to camp in Gisborne in 2027: Waikanae Beach, the showgrounds, Tatapouri, Tolaga Bay and Anaura Bay, with prices for two from $30, dog rules, dump stations and drive times.",
+      "region": "East Coast",
+      "imageAlt": "Wainui Beach near Gisborne from the dunes, with sand and surf curving away to Tuaheni Point under heavy cloud and a surfer walking the shore in the distance",
+      "intro": "Camp at Waikanae Beach TOP 10 if you want to walk into Gisborne, at Showgrounds Park Motor Camp or Tatapouri Bay if you want a cheaper or quieter night, and at Tolaga Bay or Anaura Bay if you are heading up the East Cape. For two people the holiday parks and motor camps cost roughly $44 to $76 a night, and DOC's Anaura Bay campsite is $30. Each camp is listed below with its price, dog rule and drive time, along with what the council allows for self-contained vehicles and tents.",
+      "sections": [
+        {
+          "heading": "Which Gisborne camp to choose",
+          "body": [
+            "Choose by what you want next to you. Waikanae Beach is for the town and the beach together, the showgrounds for the lowest price near the city, Tatapouri Bay for a beachfront site and a surf break, and Tolaga Bay and Anaura Bay for the road north.",
+            "Prices are for two adults on a powered site unless the table says otherwise, as each park showed them on 22 December 2026 for a night in the summer holidays. Peak rates, minimum stays and card fees can change what you pay, so confirm with the park. Drive times are by car from central Gisborne, from OSRM routing on OpenStreetMap data computed that day, rounded. Allow longer in a campervan."
+          ],
+          "tips": [
+            "Waikanae Beach: in town, beachfront",
+            "Showgrounds: cheapest near the city",
+            "Tolaga and Anaura Bay: on the road north"
+          ],
+          "table": {
+            "caption": "Camps at and near Gisborne, from each camp's own page, read on 22 December 2026. Prices are for two adults, and drive times are from central Gisborne.",
+            "head": [
+              "Camp",
+              "Two adults a night",
+              "Drive from the centre",
+              "Dogs"
+            ],
+            "rows": [
+              [
+                "Waikanae Beach TOP 10, Grey Street",
+                "Powered $62, beach view $76",
+                "About 2.5 km, 4 min",
+                "By arrangement"
+              ],
+              [
+                "Showgrounds Park Motor Camp, Makaraka",
+                "Powered $60, unpowered $50",
+                "About 5 km, 8 min",
+                "Welcome, not in cabins"
+              ],
+              [
+                "Tatapouri Bay, Whangara Road",
+                "Powered $52, unpowered $47.50",
+                "About 14 km, 17 min",
+                "Dog friendly"
+              ],
+              [
+                "Tolaga Bay Holiday Park, Wharf Road",
+                "Powered $60, unpowered from $50",
+                "About 55 km, 55 min",
+                "Approval, $5 a dog a night"
+              ],
+              [
+                "Anaura Bay Motor Camp",
+                "Powered $50 to $54, unpowered $44 to $50",
+                "About 75 km, 1 h 20",
+                "Ask the camp"
+              ],
+              [
+                "Anaura Bay DOC campsite",
+                "$30 ($15 an adult)",
+                "About 75 km, 1 h 20",
+                "On a lead"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "In town: Waikanae Beach and the showgrounds",
+          "body": [
+            "Waikanae Beach TOP 10 <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> at 280 Grey Street is the one to book if you want to leave the campervan parked. It sits on the beachfront, with the centre a 10-minute walk away, and has powered sites, motels, units and cabins, a communal kitchen, a playground, laundry and a dump station. Check-in is from 2 pm and check-out is 10 am. A powered site was quoted at $62 for two, and a beach view site at $76 for a night in February.",
+            "Book early for the holidays. On 22 December 2026 its powered sites showed no availability from 27 December to 1 January, and a minimum stay applied from 2 to 9 January. Dogs are only taken by prior arrangement, so ring before you book.",
+            "Showgrounds Park Motor Camp at 20 Main Road, Makaraka, is the cheaper town option, about 5 km and 8 minutes from the centre next to the golf course. It charges per adult, so two people pay $60 for a powered site or $50 for an unpowered one from 1 November to 31 March, and a shower costs a $1 coin. Dogs are welcome on the grounds but not in the cabins, and there is a <a data-guide=\"camping-wastewater-rubbish-new-zealand\">dump station</a> that non-campers can use for a small charge. The office opens 8.30 am to 3 pm on weekdays, so ring if you will arrive later."
+          ],
+          "tips": [
+            "Waikanae: 280 Grey Street, 2 pm check-in",
+            "Showgrounds: $60 powered for two",
+            "Ring about dogs at Waikanae"
+          ]
+        },
+        {
+          "heading": "Tatapouri Bay, 14 km up the coast",
+          "body": [
+            "Tatapouri Bay, at 516 Whangara Road, is the camp to pick for a beachfront night close to the city. Its booking page showed a powered site at $52 and an unpowered site at $47.50 for two, with a 10% discount for booking on its own website and a 2.9% card fee. Both sites take up to six people.",
+            "It calls itself a dog friendly campground, with dogs on a lead and off the beds, but dogs are not allowed in the beachfront accommodation. Arrivals start at 3 pm there, and you need to be gone by 10 am. The <a data-guide=\"camping-wastewater-rubbish-new-zealand\">dump station</a> is for guests staying in its accommodation only, so a camper in a van should use another one. Peak and holiday minimum stays can apply, and it was sold out on 29 and 30 December."
+          ],
+          "tips": [
+            "$52 powered, $47.50 unpowered",
+            "Dogs on a lead",
+            "Its dump station is for accommodation guests"
+          ]
+        },
+        {
+          "heading": "Tolaga Bay and Anaura Bay",
+          "body": [
+            "Tolaga Bay <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> at 167 Wharf Road is the first real stop on State Highway 35, about 55 km and an hour from Gisborne. A powered site was $60 for two and an unpowered one from $50, with a 2% card surcharge. Dogs are allowed on camping sites with prior approval at $5 a dog a night. Check-in is 2 pm to 7 pm, or to 8 pm over Christmas and summer, and the park says minimum stays vary around public holidays and peak periods. The wharf nearby is the long one, but only the first part is open to the public, so follow the signs on the day.",
+            "Anaura Bay is 24 km further, about 75 km and 1 h 20 from Gisborne. Anaura Bay Motor Camp reopened for the season on 15 December 2026, and it shuts again after summer, as it did on 8 February last season. It has 69 unpowered and 30 powered sites, 18 of them on the beachfront. Rates are per adult, $22 to $25 unpowered and $25 to $27 powered, so $44 to $54 for two. Children are $13 to $17, there is a camp shop, a communal kitchen, Wi-Fi and kayak hire, and you pay on arrival. Check-in is after 1 pm and check-out is strictly 10 am.",
+            "Next door, DOC's Anaura Bay campsite has 81 non-powered sites at $15 an adult, and bookings are required. DOC says water is limited, so bring your own, and there are no toilets, so campers need a chemical toilet. Fires are not allowed. It is open from Labour Weekend to 7 April, takes campervans, cars and caravans, and allows dogs on a lead. Our <a data-guide=\"doc-campsites-new-zealand-guide\">DOC campsites</a> guide explains how its booking system works."
+          ],
+          "tips": [
+            "Tolaga Bay: 55 km, $5 a dog",
+            "Anaura Bay camp: $44 to $54 for two",
+            "DOC Anaura Bay: book, bring a toilet"
+          ]
+        },
+        {
+          "heading": "Freedom camping and summer tent camping",
+          "body": [
+            "The council allows freedom camping only at signed areas, and only in a vehicle certified self-contained, with a green warrant displayed. The town areas are the Midway Beach surf club car park, Kaiti Beach and Bright Street car park, parked inside the painted blue lines. Makorori car park and Motu rest area are the others near the coast. The limit is 3 nights, and you can stay no more than 3 nights within 1 km of an area you freedom camped in during the last 4 weeks. The Gisborne urban area, Wainui and Okitu, Makorori Beach and Tolaga Bay are prohibited. Our <a data-guide=\"freedom-camping-gisborne\">freedom camping in Gisborne guide</a> has the full list and the fines.",
+            "Tents cannot use those areas. The council runs seasonal camping areas with a permit from Labour Weekend to 30 April, at Turihaua, Pouawa, Waihau, Tolaga Bay, Kaiaua and Tokomaru Bay. Overnight camping at Doneraille Park is closed for the 2026/27 summer while its grass recovers, though the reserve is open for day visits. Read the council's summer camping page for the permit before you drive out."
+          ],
+          "tips": [
+            "Self-contained only, 3 nights",
+            "Tents need a seasonal permit",
+            "Doneraille Park closed this summer"
+          ]
+        },
+        {
+          "heading": "Dump stations and supplies",
+          "body": [
+            "The council's public <a data-guide=\"camping-wastewater-rubbish-new-zealand\">dump station</a> is at 49 Wainui Road, on the corner of Hirini Street, and its page gives no fee. Campgrounds it lists as having a dump station, where fees may apply, are Waikanae Beach, Showgrounds Park, Tatapouri, Tolaga Bay and the Mayfair Store and Cabins at Tokomaru Bay. The council has said a new dump station is a matter for its next Long Term Plan, so plan on the ones above.",
+            "Fill the tank and stock up in Gisborne before heading north, because supplies thin out on State Highway 35. Our East Cape road trip guide covers the route past Anaura Bay."
+          ],
+          "tips": [
+            "Wainui Road: public dump station",
+            "Others may charge",
+            "Stock up before State Highway 35"
+          ]
+        },
+        {
+          "heading": "When to camp and what to do nearby",
+          "body": [
+            "Gisborne is warmest from December to March and its coldest nights are from June to August. NIWA's averages for Gisborne are a daily high of 25.8 degrees in January and 25.7 in February, with lows of about 14, against highs of about 15 and lows of about 5.5 to 6 in June to August. Rain falls through the year, with about 1,000 mm in all, and June and July the wettest months.",
+            "Rere Rockslide, 47 km and an hour from the centre, is free and open all year according to the regional tourism site, with free parking. Mōrere Hot Springs is about 58 km and 46 minutes down State Highway 2 towards Wairoa. DOC lists it open Thursday to Monday, 10 am to 5 pm, closed Tuesday and Wednesday, with adults at $20 and children (5 to 18) at $12. From Gisborne, Napier is about 217 km and 2 h 55 by car, and our Napier guide covers where to stay there."
+          ],
+          "tips": [
+            "Warmest December to March",
+            "Rere Rockslide is free",
+            "Mōrere closed Tuesday and Wednesday"
+          ],
+          "table": {
+            "caption": "NIWA climate normals for Gisborne, 1991 to 2020, rounded.",
+            "head": [
+              "Month",
+              "Average high",
+              "Average low",
+              "Rain"
+            ],
+            "rows": [
+              [
+                "January",
+                "25.8 °C",
+                "14.3 °C",
+                "71 mm"
+              ],
+              [
+                "February",
+                "25.7 °C",
+                "14.7 °C",
+                "66 mm"
+              ],
+              [
+                "March",
+                "23.8 °C",
+                "12.8 °C",
+                "94 mm"
+              ],
+              [
+                "June",
+                "15.7 °C",
+                "5.9 °C",
+                "107 mm"
+              ],
+              [
+                "July",
+                "14.7 °C",
+                "5.5 °C",
+                "119 mm"
+              ],
+              [
+                "December",
+                "23.8 °C",
+                "13.1 °C",
+                "60 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Planning Gisborne camping in KiwiCamping",
+          "body": [
+            "KiwiCamping maps the holiday parks, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC campsites</a> and dump stations along the East Coast. Add Gisborne, Tolaga Bay and Anaura Bay to a trip in order and it shows the distance between each pair and a forecast for each stop.",
+            "The app does not take bookings or know about the council's seasonal closures, so book with the park or DOC and read the council's page before you park. It is an iPhone app."
+          ],
+          "tips": [
+            "Stops in driving order",
+            "Forecast at each stop",
+            "Book with the park or DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Where is the best place to camp in Gisborne?",
+          "For the town, Waikanae Beach TOP 10 on Grey Street, on the beach and a 10-minute walk from the centre. For a cheaper, quieter night, Showgrounds Park Motor Camp at Makaraka or Tatapouri Bay, 14 km up the coast. For a beach on the way up the East Cape, Tolaga Bay or Anaura Bay."
+        ],
+        [
+          "Can you freedom camp in Gisborne?",
+          "Yes, but only in a certified self-contained vehicle at the council's signed areas, for up to 3 nights, and tents are not allowed. Midway Beach, Kaiti Beach and Bright Street car park are the town ones. Our freedom camping in Gisborne guide has the rules."
+        ],
+        [
+          "Can you camp in Gisborne with a dog?",
+          "At some camps. Tatapouri Bay calls itself dog friendly and Showgrounds Park welcomes dogs. Tolaga Bay Holiday Park allows them on camping sites with prior approval at $5 a dog a night, and Waikanae Beach TOP 10 takes dogs only by arrangement. Always ask before you book."
+        ],
+        [
+          "How much does camping in Gisborne cost?",
+          "For two people, about $44 to $76 a night at the holiday parks and motor camps, and $30 at DOC's Anaura Bay campsite. Powered sites at Waikanae Beach, Tolaga Bay and Showgrounds Park are around $60."
+        ],
+        [
+          "Is there a dump station in Gisborne?",
+          "Yes. The council lists a public dump station at 49 Wainui Road, on the corner of Hirini Street. Waikanae Beach, Showgrounds Park, Tatapouri and Tolaga Bay also have one, and some charge a fee or are for guests only."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM routing on OpenStreetMap data (computed 22 December 2026)"
+        },
+        {
+          "label": "Gisborne District Council: freedom camping"
+        },
+        {
+          "label": "Waikanae Beach TOP 10 Holiday Park"
+        },
+        {
+          "label": "Showgrounds Park Motor Camp"
+        },
+        {
+          "label": "Tatapouri Bay"
+        },
+        {
+          "label": "Tolaga Bay Holiday Park"
+        },
+        {
+          "label": "Anaura Bay Motor Camp"
+        },
+        {
+          "label": "DOC: Anaura Bay Campsite"
+        },
+        {
+          "label": "DOC: Ngā Hua o Mōrere"
+        },
+        {
+          "label": "Tairāwhiti Gisborne: Rere Rockslide"
+        },
+        {
+          "label": "NIWA: climate data, Gisborne normals 1991 to 2020"
+        }
+      ],
+      "priceTable": null
+    },
+    "tekapo-to-queenstown-drive-guide": {
+      "title": "Tekapo to Queenstown Drive 2027: Time, Route, Stops and Camping",
+      "description": "By car, Tekapo to Queenstown is 256 km and about 3 h 20 via Twizel, Ōmārama, the Lindis Pass and Cromwell. Allow longer in a campervan. Where to stop, camp free and what a site costs.",
+      "region": "Canterbury and Otago",
+      "imageAlt": "Tall pale pinnacles and ridges of the Clay Cliffs near Ōmārama against a deep blue sky, with green shrubs at their base",
+      "intro": "Tekapo to Queenstown is about 256 km and 3 h 20 by car on State Highway 8 and State Highway 6, through Twizel, Ōmārama, the Lindis Pass, Cromwell and the Kawarau Gorge, and a campervan needs longer. Most of the road is open country with few towns, so the useful decisions are where to fill up, where to stop for the night and whether to finish over the Crown Range. The rest of this page gives the real times, the stops in order, the free camps and what the holiday parks charged for two people.",
+      "sections": [
+        {
+          "heading": "Cromwell or Wānaka: which road to take",
+          "body": [
+            "Take the Cromwell road. It is the shorter drive, about 256 km and 3 h 20 by car, and it has no mountain road after the Lindis Pass. The other choice is to turn off at Tarras for Wānaka and finish over the Crown Range, about 268 km and 3 h 50, which makes sense if you want a night in Wānaka.",
+            "A hire campervan is the usual reason to skip the Crown Range, because many hire agreements list it as a road you cannot use. Read yours before you decide. Our <a data-guide=\"queenstown-to-wanaka-drive-guide\">Queenstown to Wānaka guide</a> covers the Crown Range and its winter rules in full."
+          ],
+          "tips": [
+            "Cromwell: 256 km, 3 h 20",
+            "Wānaka and Crown Range: 268 km, 3 h 50",
+            "Check your hire agreement first"
+          ],
+          "table": {
+            "caption": "Central Tekapo to central Queenstown by car without stops, from OSRM routing on OpenStreetMap data computed on 22 December 2026, rounded. Allow longer in a campervan.",
+            "head": [
+              "Leg",
+              "Distance",
+              "Driving time"
+            ],
+            "rows": [
+              [
+                "Tekapo to Twizel",
+                "About 58 km",
+                "About 45 min"
+              ],
+              [
+                "Twizel to Ōmārama",
+                "About 31 km",
+                "About 25 min"
+              ],
+              [
+                "Ōmārama to Cromwell, over the Lindis Pass",
+                "About 110 km",
+                "About 1 h 25"
+              ],
+              [
+                "Cromwell to Queenstown, through the Kawarau Gorge",
+                "About 60 km",
+                "About 50 min"
+              ],
+              [
+                "Tekapo to Queenstown via Cromwell",
+                "About 256 km",
+                "About 3 h 20"
+              ],
+              [
+                "Tekapo to Wānaka",
+                "About 201 km",
+                "About 2 h 35"
+              ],
+              [
+                "Wānaka to Queenstown over the Crown Range",
+                "About 67 km",
+                "About 1 h 15"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "The drive, stop by stop",
+          "body": [
+            "From Tekapo the road runs south to Lake Pūkaki and Twizel, 58 km and about 45 minutes, and Twizel is the best place on the drive to fill the tank and buy food before the long empty stretch to Cromwell. Our Christchurch to Tekapo and Aoraki guide covers Aoraki Mt Cook, which is a long detour from this road rather than a stop on it.",
+            "Ōmārama is 31 km on from Twizel and is the halfway point, 88 km and about 1 h 10 from Tekapo. The Clay Cliffs are a short detour from the village and make a good leg stretch. From Ōmārama the highway climbs to the Lindis Pass and drops into Tarras, and the road is quiet and open, with few places to stop.",
+            "At Tarras you choose. Carry on to Cromwell, then follow State Highway 6 through the Kawarau Gorge and past Arrow Junction into Queenstown, or turn for Wānaka."
+          ],
+          "tips": [
+            "Fuel and food at Twizel",
+            "Ōmārama is halfway",
+            "Choose Cromwell or Wānaka at Tarras"
+          ]
+        },
+        {
+          "heading": "Free camping on the way",
+          "body": [
+            "There are four free <a data-guide=\"where-to-camp-in-new-zealand\">places to camp</a> between Tekapo and Queenstown, and none can be booked. Land Information New Zealand runs Pines Camp on State Highway 8 at Pūkaki, Bendigo on State Highway 8 near Tarras and Lowburn on State Highway 6 near Cromwell, all first come, first served. Each allows 3 nights in a calendar month and has toilets. Pines Camp and Lowburn take self-contained vehicles but not tents, and Bendigo takes both. Fires are not permitted at any of them.",
+            "The fourth is DOC's Lindis Pass Historic Hotel campsite, a basic site with 16 non-powered and tent sites that is free and needs no booking. It is down Old Faithful Road, 6 km of narrow, steep gravel opposite Timburn Road, and DOC says it is not suitable for large campervans. No dogs, no fires, and no camping within 20 m of the hotel ruins.",
+            "Council land is a separate matter, and in this district it is for certified self-contained vehicles only. Our freedom camping guides for Mackenzie, Twizel and Queenstown Lakes list the sites, and our guide to <a data-guide=\"camping-without-self-contained-vehicle-new-zealand\">camping without a self-contained vehicle</a> covers the alternatives."
+          ],
+          "tips": [
+            "Pines Camp, Bendigo, Lowburn: 3 nights a month",
+            "Bendigo is the one that takes tents",
+            "Lindis Pass site: not for large campervans"
+          ],
+          "table": {
+            "caption": "Free camps on the route, from LINZ and DOC, read on 22 December 2026. Both agencies' sites are first come, first served.",
+            "head": [
+              "Camp",
+              "Road",
+              "Tents",
+              "Limit"
+            ],
+            "rows": [
+              [
+                "Pines Camp, Pūkaki (LINZ)",
+                "State Highway 8",
+                "No",
+                "3 nights a month"
+              ],
+              [
+                "Lindis Pass Historic Hotel campsite (DOC)",
+                "6 km gravel off State Highway 8",
+                "Yes",
+                "No limit stated, no booking"
+              ],
+              [
+                "Bendigo (LINZ)",
+                "State Highway 8",
+                "Yes",
+                "3 nights a month"
+              ],
+              [
+                "Lowburn (LINZ)",
+                "State Highway 6",
+                "No",
+                "3 nights a month"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Holiday parks and what two people pay",
+          "body": [
+            "For a night on a powered site, expect about $55 to $70 for two at Twizel and Ōmārama and about $76 at Tekapo. Cromwell is cheaper and Queenstown costs the most. The prices below are from each park's own booking page, read on 22 December 2026 for the night of 26 January 2027 and for two adults, so peak dates and long weekends will cost more.",
+            "Twizel <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> says its non-powered sites do not suit 4 to 6 berth campervans, so book a powered site for a big hire van. Ōmārama's park takes well-behaved pets on its campsites by arrangement, with none allowed on long weekends and school holidays unless arranged."
+          ],
+          "tips": [
+            "Twizel and Ōmārama: from about $50",
+            "Tekapo costs more",
+            "Prices are for 26 January 2027"
+          ],
+          "table": {
+            "caption": "Nightly prices for two adults on 26 January 2027, from each park's own booking page, read on 22 December 2026. Cromwell's price is a base rate, and the park says peak rates apply from December to February.",
+            "head": [
+              "Park",
+              "Non-powered site",
+              "Powered site"
+            ],
+            "rows": [
+              [
+                "Lakes Edge Holiday Park, Tekapo",
+                "From $64",
+                "From $76"
+              ],
+              [
+                "Lake Ruataniwha Holiday Park, Twizel",
+                "From $48",
+                "$55"
+              ],
+              [
+                "Twizel Holiday Park",
+                "$50",
+                "$60"
+              ],
+              [
+                "Omarama Top 10 Holiday Park",
+                "$59",
+                "$68"
+              ],
+              [
+                "Parking on Pearson, Cromwell",
+                "From $40",
+                "From $50"
+              ],
+              [
+                "Queenstown Holiday Park Creeksyde",
+                "No tent sites",
+                "From $85"
+              ],
+              [
+                "Queenstown Top 10 Holiday Park",
+                "Check the park",
+                "$105"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Where to stay in Queenstown",
+          "body": [
+            "Book ahead and take a powered site at a holiday park, because Queenstown is the dearest stop on the route and free camping is limited to designated council car parks for <a data-guide=\"self-contained-campervan-green-warrant\">certified self-contained</a> vehicles. Creeksyde has campervan powered sites from $85 and no tent sites. Queenstown Top 10 charged $105 for a powered site on the same night.",
+            "Driftaway Queenstown charged $120 for a grass non-powered site and $135 for a powered one that night.",
+            "Our <a data-guide=\"camping-in-queenstown\">Queenstown camping guide</a> compares the parks by what you are driving, and the Queenstown Lakes freedom camping guide lists the council car parks and the rules."
+          ],
+          "tips": [
+            "Creeksyde: no tents, from $85",
+            "Top 10: $105 powered",
+            "Cromwell and Wānaka are cheaper"
+          ]
+        },
+        {
+          "heading": "Winter and the Lindis Pass",
+          "body": [
+            "In winter the Lindis Pass is the part of the drive that can stop you, because snow and ice can close State Highway 8 between Ōmārama and Tarras. Check NZTA's Journey Planner before you leave Tekapo. If the pass is shut there is no short way round, so wait for it to reopen or plan a long detour.",
+            "Carry chains from the start of winter and know how to fit them, and expect Tekapo and Twizel to be cold at night in a campervan without a heater. Our <a data-guide=\"winter-driving-new-zealand-campervan\">winter driving</a> guide covers chains, black ice and what to carry."
+          ],
+          "tips": [
+            "Check NZTA before leaving",
+            "Chains in winter",
+            "No short way round"
+          ]
+        },
+        {
+          "heading": "Planning Tekapo to Queenstown in KiwiCamping",
+          "body": [
+            "KiwiCamping shows the holiday parks, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC campsites</a> and dump stations along State Highway 8 and State Highway 6. Add Tekapo, Twizel, Ōmārama, Cromwell and Queenstown as stops in order, and the trip shows the distance between each pair and a forecast for each, which helps when you are choosing between the Crown Range and Cromwell.",
+            "The app does not know about closures or your hire terms, so check NZTA and your agreement. It is an iPhone app."
+          ],
+          "tips": [
+            "Stops in driving order",
+            "Forecast at each stop",
+            "Check NZTA for closures"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "How long is the drive from Tekapo to Queenstown?",
+          "By car it is about 256 km and 3 h 20 through Twizel, Ōmārama, the Lindis Pass and Cromwell. Over the Crown Range via Wānaka it is about 268 km and 3 h 50. Allow longer in a campervan, and more for stops."
+        ],
+        [
+          "Is Tekapo to Queenstown a good one-day drive in a campervan?",
+          "Yes, if you start by mid-morning and stop for lunch. It is about 3 h 20 of driving with no long climbs on the Cromwell route apart from the Lindis Pass. Leave the Crown Range for a dry day in your own vehicle."
+        ],
+        [
+          "Can I camp for free between Tekapo and Queenstown?",
+          "Yes. Land Information New Zealand runs free camping areas at Pines Camp, Bendigo and Lowburn, and DOC's Lindis Pass Historic Hotel campsite is free. Pines Camp and Lowburn do not take tents."
+        ],
+        [
+          "Is the Lindis Pass safe for a campervan?",
+          "In dry weather it is an ordinary sealed highway with long gradients. In snow or ice it can be closed or need chains, so check NZTA's Journey Planner on the morning you drive and carry chains in winter."
+        ],
+        [
+          "Where is the best place to break the drive?",
+          "Ōmārama is the natural halfway stop, 88 km and about 1 h 10 from Tekapo. Twizel is closer to Tekapo and has more shops, and Cromwell is the last town before Queenstown."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM routing on OpenStreetMap data (computed 22 December 2026)"
+        },
+        {
+          "label": "LINZ: camping areas in Central Otago and South Canterbury"
+        },
+        {
+          "label": "DOC: Lindis Pass Historic Hotel campsite"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Omarama Top 10 Holiday Park"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde"
+        },
+        {
+          "label": "NZTA Journey Planner"
         }
       ],
       "priceTable": null
