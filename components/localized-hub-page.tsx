@@ -72,6 +72,10 @@ export function LocalizedHubPage({ hub, locale }: { hub: Hub; locale: LocaleCode
           <h2>{copy.listTitle}</h2>
           <PlaceCards places={listed} />
         </section>}
+        {kind === "camping" && t.prose[hub.id] && <section className="pl-block pl-notes">
+          <h2>{fill(copy.proseTitle, values)}</h2>
+          {t.prose[hub.id].map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        </section>}
         {kind === "freedom-camping" && hub.places.length > 0 && <LinkList title={copy.listTitle} links={hub.places.map((place) => ({ href: place.url ?? localizedHubPath(hub, locale), label: place.name, external: Boolean(place.url) }))} />}
         {kind === "freedom-camping" && <LinkList title={t.common.councilTitle} links={[...(english?.councils ?? []).map((council) => ({ href: council.url, label: link(t, council.label), external: true })), ...(councilGuide ? [{ href: hrefFor(guidePageKey(councilGuide.slug), locale), label: councilGuide.title }] : [])]} />}
         <section className="pl-block pl-notes">
