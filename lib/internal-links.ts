@@ -42,6 +42,11 @@ const targets: LinkTarget[] = [
   { pattern: /\ba DOC app for huts and campsites\b/i, slug: "doc-huts-campsites-app-wikicamps-kiwicamping" },
   // Seasonal guides first: their anchor phrases are specific, so they win a paragraph over the broader topics below.
   { pattern: /\bcamping over Christmas\b/i, slug: "christmas-summer-camping-new-zealand-2026-27" },
+  // The two Coromandel guides and the guides they lean on: narrow phrases, so only guides that use these words link.
+  { pattern: /\bguide to camping in the Coromandel\b/i, slug: "camping-in-coromandel" },
+  { pattern: /\bguide to camping at Hahei and Hot Water Beach\b/i, slug: "hahei-hot-water-beach-camping" },
+  { pattern: /\bguide to DOC campsites that sell out in summer\b/i, slug: "doc-campsites-sell-out-summer-new-zealand" },
+  { pattern: /\bour guide to wet-weather camping\b/i, slug: "wet-weather-camping-new-zealand" },
   { pattern: /\bNew Year(?:'|’)s Eve (?:and summer event )?camping\b/i, slug: "new-years-eve-summer-event-camping-new-zealand" },
   { pattern: /\bfreedom camping rules\b/i, slug: "freedom-camping-rules-new-zealand" },
   { pattern: /\bfreedom camping\b/i, slug: "freedom-camping-new-zealand-guide" },
@@ -49,7 +54,8 @@ const targets: LinkTarget[] = [
   { pattern: /\bDOC campsites?\b/, slug: "doc-campsites-new-zealand-guide" },
   { pattern: /\bbackcountry huts?\b|\bDOC huts?\b/, slug: "doc-huts-new-zealand-guide" },
   { pattern: /\bhut etiquette\b|\bhut rules\b/i, slug: "doc-hut-rules-etiquette" },
-  { pattern: /\bholiday parks?\b/i, slug: "holiday-parks-new-zealand-guide" },
+  // Never link the "Holiday Park(s)" inside a brand name (Tasman Holiday Parks, Mercury Bay Holiday Park): half a brand is not a link.
+  { pattern: /(?<!\b(?:Tasman|Mercury Bay) )\bholiday parks?\b/i, slug: "holiday-parks-new-zealand-guide" },
   { pattern: /\bdump stations?\b|\bwastewater\b/i, slug: "camping-wastewater-rubbish-new-zealand" },
   { pattern: /\bsandflies\b/i, slug: "sandflies-new-zealand-camping" },
   { pattern: /\bfire seasons?\b|\bfire restrictions?\b|\bcampfires?\b/i, slug: "campfire-rules-new-zealand" },
