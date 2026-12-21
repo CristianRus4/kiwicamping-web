@@ -236,3 +236,9 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2026-12-26 | auckland-to-rotorua-drive-guide | scheduled |
 | 2026-12-27 | christchurch-to-aoraki-mount-cook-drive-guide | scheduled |
 | 2026-12-28 | dunedin-to-queenstown-drive-guide | scheduled |
+| 2026-12-29 | best-offline-map-apps-new-zealand | scheduled |
+| 2026-12-30 | best-campervan-hire-apps-new-zealand | scheduled |
+| 2026-12-31 | doc-hut-cancellation-alerts-new-zealand | scheduled |
+| 2027-01-01 | kiwi-camp-new-zealand | scheduled |
+| 2027-01-02 | rankers-vs-campermate | scheduled |
+| 2027-01-03 | hipcamp-vs-campable | scheduled |
