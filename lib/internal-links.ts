@@ -59,6 +59,25 @@ const targets: LinkTarget[] = [
   { pattern: /\bQueenstown to W[aā]naka guide\b/i, slug: "queenstown-to-wanaka-drive-guide" },
   { pattern: /\bfreedom camping in Rotorua\b/i, slug: "freedom-camping-rotorua-2026" },
   { pattern: /\bfreedom camping in Raglan\b/i, slug: "freedom-camping-raglan" },
+  { pattern: /\bfreedom camping in Taup[oō] guide\b/i, slug: "freedom-camping-taupo" },
+  { pattern: /\bManawat[uū] road trip guide\b/i, slug: "manawatu-road-trip-camping" },
+  { pattern: /\bRotorua to Taup[oō] drive guide\b/i, slug: "rotorua-to-taupo-drive-guide" },
+  { pattern: /\bfreedom camping in W[aā]naka guide\b/i, slug: "freedom-camping-wanaka" },
+  { pattern: /\bcamping in W[aā]naka guide\b/i, slug: "camping-in-wanaka" },
+  { pattern: /\bcamping in Twizel guide\b/i, slug: "camping-in-twizel" },
+  { pattern: /\bfreedom camping in Twizel guide\b/i, slug: "freedom-camping-twizel" },
+  { pattern: /\bTekapo to Queenstown drive guide\b/i, slug: "tekapo-to-queenstown-drive-guide" },
+  { pattern: /\bChristchurch to Te Anau road trip\b/i, slug: "christchurch-to-te-anau-drive-guide" },
+  { pattern: /\bfreedom camping in Lumsden\b/i, slug: "freedom-camping-lumsden" },
+  { pattern: /\bTe Anau to Milford Sound drive\b/i, slug: "te-anau-to-milford-sound-drive-guide" },
+  { pattern: /\bcamping in Rotorua guide\b/i, slug: "camping-in-rotorua" },
+  { pattern: /\bDunedin to Queenstown guide\b/i, slug: "dunedin-to-queenstown-drive-guide" },
+  { pattern: /\bDunedin in 3 days\b/i, slug: "dunedin-3-days-campervan" },
+  { pattern: /\bfreedom camping in Dunedin\b/i, slug: "freedom-camping-dunedin-2026" },
+  { pattern: /\bMilford Track guide\b/i, slug: "milford-track-2026-27-huts-booking-fees" },
+  { pattern: /\bTekapo to Queenstown drive\b/i, slug: "tekapo-to-queenstown-drive-guide" },
+  { pattern: /\bHooker Valley camping base\b/i, slug: "camping-base-hooker-valley-aoraki-mount-cook" },
+  { pattern: /\bfreedom camping in Twizel\b/i, slug: "freedom-camping-twizel" },
   { pattern: /\bNorthland camping route guide\b/i, slug: "northland-cape-reinga-camping-route" },
   { pattern: /\bChristchurch to Nelson drive guide\b/i, slug: "christchurch-to-nelson-drive-guide" },
   { pattern: /\bguide to parking overnight at a beach\b/i, slug: "can-i-park-overnight-at-a-beach-in-new-zealand" },
@@ -148,6 +167,9 @@ const placePattern = (place: string) => place.trim().split(/[\s-]+/).map((word) 
   .replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/['’]/g, "['’]?")
   .replace(/[aā]/gi, "[aā]").replace(/[eē]/gi, "[eē]").replace(/[iī]/gi, "[iī]").replace(/[oō]/gi, "[oō]").replace(/[uū]/gi, "[uū]")).join("[\\s-]+");
 
+/** Gaps drive guides whose title link would change live guides' prose; remove once those guides are retranslated. */
+const noTitleLink = new Set(["te-anau-to-milford-sound-drive-guide", "queenstown-to-te-anau-drive-guide"]);
+
 /**
  * Links to the guides that had none (SEO audit, 15 Dec 2026): 217 of 283 guides had no link inside another
  * guide's prose, among them the town freedom camping guides (the guides that lead to App Store clicks) and the
@@ -158,6 +180,7 @@ const placePattern = (place: string) => place.trim().split(/[\s-]+/).map((word) 
  * They come before the general topics, so the specific guide wins the paragraph.
  */
 const derivedTargets: LinkTarget[] = allArticles.flatMap((article): LinkTarget[] => {
+  if (noTitleLink.has(article.slug)) return [];
   const camping = /^Freedom Camping (?:(?:in|at|on|Around) )?(?:the )?(.+?)(?: and .+?)?(?: \d{4})?(?::|$)/.exec(article.title);
   if (camping && article.slug.startsWith("freedom-camping-") && !/with a tent|rules/i.test(article.title)) {
     return [{ pattern: new RegExp(`\\bfreedom camping (?:in|at|on|around|near) (?:the )?${placePattern(camping[1])}\\b`, "i"), slug: article.slug }];

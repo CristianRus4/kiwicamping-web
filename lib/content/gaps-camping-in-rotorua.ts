@@ -64,7 +64,7 @@ export const article: Article = a({
       ],
     }),
     s("Camp where you soak: Waikite Valley", [
-      "Waikite Valley Hot Pools campground is 35 km and about 33 minutes from Rotorua and the best choice if the pool matters more than the town. Sites are from $65 unpowered or $76 powered for two, camping fees include the pools until 8 pm, and campers get early entry before the pools open to the public.",
+      "Waikite Valley Hot Pools campground is 35 km and about 33 minutes from Rotorua and the best choice if the pool matters more than the town. Sites are from $65 unpowered or $76 powered for two, camping fees include the pools until 8 pm, and campers get early entry before the pools open to the public. The hot pools close for maintenance from 9 to 23 February 2027, so check with the campground before you plan a night then.",
       "There is no dump station, so empty in Rotorua or Taupō first. Pets are allowed outside peak season and public holidays on a leash, but never in the pool complex. Our hot pools and hot springs guide has the free and paid soaks and the amoeba safety rule.",
     ], ["Pools included in the fee", "No dump station", "Pets on a leash off-peak"]),
     s("Dogs, kids and cabins", [
