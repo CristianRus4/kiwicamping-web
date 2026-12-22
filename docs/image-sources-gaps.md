@@ -1,6 +1,6 @@
 # KiwiCamping article image sources, gaps guides, January 2027
 
-Real photographs from Wikimedia Commons for the guides published from 9 to 25 January 2027, centre-cropped to 1600 by 900 pixels with an 800 pixel variant and metadata stripped. See each source page for the full attribution and licence terms.
+Real photographs from Wikimedia Commons for the guides published from 9 to 27 January 2027, centre-cropped to 1600 by 900 pixels with an 800 pixel variant and metadata stripped. See each source page for the full attribution and licence terms.
 
 | Article | File | Creator | Licence | Source |
 |---|---|---|---|---|
@@ -20,3 +20,5 @@ Real photographs from Wikimedia Commons for the guides published from 9 to 25 Ja
 | `camping-in-te-anau` | Lake Te Anau from the shore 09.jpg | Szilas | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Lake_Te_Anau_from_the_shore_09.jpg) |
 | `camping-in-dunedin` | Dunedin and inner Otago Harbour in the morning from Otago Peninsula.jpg | Pseudopanax at English Wikipedia | Public domain | [Source](https://commons.wikimedia.org/wiki/File:Dunedin_and_inner_Otago_Harbour_in_the_morning_from_Otago_Peninsula.jpg) |
 | `rotorua-to-taupo-drive-guide` | Huka falls Taupo NZ.jpg | Antilived | CC BY-SA 3.0 | [Source](https://commons.wikimedia.org/wiki/File:Huka_falls_Taupo_NZ.jpg) |
+| `te-anau-to-milford-sound-drive-guide` | Fiordland National Park, Part II - Fiordland9048.jpg | lumoplank | CC0 | [Source](https://commons.wikimedia.org/wiki/File:Fiordland_National_Park,_Part_II_-_Fiordland9048.jpg) |
+| `queenstown-to-te-anau-drive-guide` | The Devil's Staircase.JPG | Anszu | CC BY-SA 3.0 | [Source](https://commons.wikimedia.org/wiki/File:The_Devil%27s_Staircase.JPG) |
