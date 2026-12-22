@@ -16,6 +16,8 @@ import { article as teAnau, faq as faqTeAnau } from "@/lib/content/gaps-camping-
 import { article as dunedin, faq as faqDunedin } from "@/lib/content/gaps-camping-in-dunedin";
 import { article as rotoruaTaupo, faq as faqRotoruaTaupo } from "@/lib/content/gaps-rotorua-to-taupo-drive-guide";
 import { article as teAnauMilford, faq as faqTeAnauMilford } from "@/lib/content/gaps-te-anau-to-milford-sound-drive-guide";
+import queenCharlotte, { faq as faqQueenCharlotte } from "@/lib/content/gaps-queen-charlotte-track-camping";
+import fishing, { faq as faqFishing } from "@/lib/content/gaps-fishing-licence-camping-new-zealand";
 import { article as tekapoWanaka, faq as faqTekapoWanaka } from "@/lib/content/gaps-tekapo-to-wanaka-drive-guide";
 import { article as rotoruaWellington, faq as faqRotoruaWellington } from "@/lib/content/gaps-rotorua-to-wellington-drive-guide";
 import { article as queenstownTeAnau, faq as faqQueenstownTeAnau } from "@/lib/content/gaps-queenstown-to-te-anau-drive-guide";
@@ -31,7 +33,7 @@ const withFaq = (item: Article, faq: Article["faq"]): Article => ({ ...item, faq
  * the Tekapo to Queenstown drive (19 Jan), camping in Whangārei (21 Jan), camping in Twizel (22 Jan),
  * camping in Te Anau (23 Jan), camping in Dunedin (24 Jan), then the drives from Rotorua to Taupō (25 Jan),
  * Te Anau to Milford Sound (26 Jan), Queenstown to Te Anau (27 Jan), Tekapo to Wānaka (28 Jan)
- * and Rotorua to Wellington (29 Jan).
+ * and Rotorua to Wellington (29 Jan), then the Queen Charlotte Track (30 Jan) and fishing licences (31 Jan).
  */
 export const gapsArticles: Article[] = [
   withFaq(janToMarch, faqJanToMarch),
@@ -54,4 +56,6 @@ export const gapsArticles: Article[] = [
   withFaq(queenstownTeAnau, faqQueenstownTeAnau),
   withFaq(tekapoWanaka, faqTekapoWanaka),
   withFaq(rotoruaWellington, faqRotoruaWellington),
+  withFaq(queenCharlotte, faqQueenCharlotte),
+  withFaq(fishing, faqFishing),
 ];

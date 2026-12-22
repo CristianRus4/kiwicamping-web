@@ -341,6 +341,8 @@ export const introCtaStrings = {
   "queenstown-to-te-anau-drive-guide": "Pick a Kingston, Mavora or Te Anau night before you leave Queenstown, with the <a>KiwiCamping app</a> showing the distance from each to the next.",
   "tekapo-to-wanaka-drive-guide": "Line up Tekapo, the Clay Cliffs turnoff at Ōmārama and your Wānaka camp in the <a>KiwiCamping app</a> to see each leg before you set off.",
   "rotorua-to-wellington-drive-guide": "Put Rotorua, your halfway night and Wellington in order in the <a>KiwiCamping app</a> to see how long each day really is.",
+  "queen-charlotte-track-camping": "Mark your boat drop-off and each camp as stops in the <a>KiwiCamping app</a>, with your booking numbers in the notes, before you sail from Picton.",
+  "fishing-licence-camping-new-zealand": "Find a campsite beside your trout water or surf beach on the map in the <a>KiwiCamping app</a>, then save it with your licence dates in the notes.",
   "camping-in-coromandel": "Before you drive the gravel road to Port Jackson or Stony Bay, the <a>KiwiCamping app</a> shows each Coromandel DOC campsite's fee, dog rule and booking needs, beside the holiday parks in Coromandel Town and Whitianga.",
   "hahei-hot-water-beach-camping": "On the Hahei side, the <a>KiwiCamping app</a> puts the holiday parks at Hahei, Hot Water Beach and Cooks Beach on one map with their facilities, so you can see which sits nearest the sand before you book.",
   "queenstown-to-wanaka-drive-guide": "Before you choose the Crown Range or Cromwell, <a>get KiwiCamping for iPhone</a> and put the holiday parks and DOC campsites around Queenstown and Wānaka on one map, with the distance and forecast between each stop on your trip.",

@@ -1,6 +1,6 @@
 # KiwiCamping article image sources, gaps guides, January 2027
 
-Real photographs from Wikimedia Commons for the guides published from 9 to 29 January 2027, centre-cropped to 1600 by 900 pixels with an 800 pixel variant and metadata stripped. See each source page for the full attribution and licence terms.
+Real photographs from Wikimedia Commons for the guides published from 9 to 31 January 2027, centre-cropped to 1600 by 900 pixels with an 800 pixel variant and metadata stripped. See each source page for the full attribution and licence terms.
 
 | Article | File | Creator | Licence | Source |
 |---|---|---|---|---|
@@ -24,3 +24,5 @@ Real photographs from Wikimedia Commons for the guides published from 9 to 29 Ja
 | `queenstown-to-te-anau-drive-guide` | The Devil's Staircase.JPG | Anszu | CC BY-SA 3.0 | [Source](https://commons.wikimedia.org/wiki/File:The_Devil%27s_Staircase.JPG) |
 | `tekapo-to-wanaka-drive-guide` | Lindis Pass1.jpg | russellstreet | CC BY-SA 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Lindis_Pass1.jpg) |
 | `rotorua-to-wellington-drive-guide` | Rangitikei-River01.JPG | Prankster | Public domain | [Source](https://commons.wikimedia.org/wiki/File:Rangitikei-River01.JPG) |
+| `queen-charlotte-track-camping` | Queen Charlotte Track (3380053425).jpg | Weldon Kennedy | CC BY 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Queen_Charlotte_Track_(3380053425).jpg) |
+| `fishing-licence-camping-new-zealand` | Parkinsons Lake.jpg | itravelNZ® - New Zealand in your pocket™ | CC BY 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Parkinsons_Lake.jpg) |
