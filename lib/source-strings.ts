@@ -335,6 +335,8 @@ export const introCtaStrings = {
   "camping-in-whangarei": "Compare the camps on the Tutukaka Coast, Bream Bay and in town on one map in the <a>KiwiCamping app</a> before you pick a side of Whangārei.",
   "camping-in-twizel": "To weigh a lake site at Ruataniwha against a night at White Horse Hill, the <a>KiwiCamping app</a> shows both on one map with the drive between your Twizel stops.",
   "camping-in-te-anau": "To choose between a town park, Manapouri and a Milford Road camp, the <a>KiwiCamping app</a> maps them all with the drive from each to your next Fiordland stop.",
+  "camping-in-dunedin": "Choosing between a beach, peninsula or out-of-town night gets easier when the <a>KiwiCamping app</a> shows each camp on one map of Dunedin.",
+  "rotorua-to-taupo-drive-guide": "Put your geothermal stop and your Taupō night in order in the <a>KiwiCamping app</a> to see each leg and the forecast at the far end.",
   "camping-in-coromandel": "Before you drive the gravel road to Port Jackson or Stony Bay, the <a>KiwiCamping app</a> shows each Coromandel DOC campsite's fee, dog rule and booking needs, beside the holiday parks in Coromandel Town and Whitianga.",
   "hahei-hot-water-beach-camping": "On the Hahei side, the <a>KiwiCamping app</a> puts the holiday parks at Hahei, Hot Water Beach and Cooks Beach on one map with their facilities, so you can see which sits nearest the sand before you book.",
   "queenstown-to-wanaka-drive-guide": "Before you choose the Crown Range or Cromwell, <a>get KiwiCamping for iPhone</a> and put the holiday parks and DOC campsites around Queenstown and Wānaka on one map, with the distance and forecast between each stop on your trip.",
