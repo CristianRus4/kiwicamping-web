@@ -11,6 +11,8 @@ import { article as beaches, faq as faqBeaches } from "@/lib/content/gaps-best-b
 import { article as napier, faq as faqNapier } from "@/lib/content/gaps-camping-napier-hawkes-bay";
 import { article as nelson, faq as faqNelson } from "@/lib/content/gaps-camping-in-nelson";
 import { article as whangarei, faq as faqWhangarei } from "@/lib/content/gaps-camping-in-whangarei";
+import { article as twizel, faq as faqTwizel } from "@/lib/content/gaps-camping-in-twizel";
+import { article as teAnau, faq as faqTeAnau } from "@/lib/content/gaps-camping-in-te-anau";
 
 const withFaq = (item: Article, faq: readonly (readonly [string, string])[]): Article => ({ ...item, faq: item.faq ?? faq });
 
@@ -20,7 +22,7 @@ const withFaq = (item: Article, faq: readonly (readonly [string, string])[]): Ar
  * camping in Tauranga, Mount Maunganui and Papamoa (11 Jan), camping in Wānaka (12 Jan),
  * camping in Rotorua (13 Jan), camping in Raglan (14 Jan),
  * the best beach campsites (15 Jan), camping in Napier and Hawke's Bay (16 Jan),
- * camping in Gisborne (17 Jan), camping in Nelson (18 Jan) the Tekapo to Queenstown drive (19 Jan) and camping in Whangārei (21 Jan).
+ * camping in Gisborne (17 Jan), camping in Nelson (18 Jan) the Tekapo to Queenstown drive (19 Jan) camping in Whangārei (21 Jan), camping in Twizel (22 Jan) and camping in Te Anau (23 Jan).
  */
 export const gapsArticles: Article[] = [
   withFaq(janToMarch, faqJanToMarch),
@@ -35,4 +37,6 @@ export const gapsArticles: Article[] = [
   withFaq(nelson, faqNelson),
   withFaq(tekapoQueenstown, faqTekapoQueenstown),
   withFaq(whangarei, faqWhangarei),
+  withFaq(twizel, faqTwizel),
+  withFaq(teAnau, faqTeAnau),
 ];

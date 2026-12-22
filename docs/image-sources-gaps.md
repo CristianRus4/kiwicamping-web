@@ -1,6 +1,6 @@
 # KiwiCamping article image sources, gaps guides, January 2027
 
-Real photographs from Wikimedia Commons for the guides published from 9 to 21 January 2027, centre-cropped to 1600 by 900 pixels with an 800 pixel variant and metadata stripped. See each source page for the full attribution and licence terms.
+Real photographs from Wikimedia Commons for the guides published from 9 to 23 January 2027, centre-cropped to 1600 by 900 pixels with an 800 pixel variant and metadata stripped. See each source page for the full attribution and licence terms.
 
 | Article | File | Creator | Licence | Source |
 |---|---|---|---|---|
@@ -16,3 +16,5 @@ Real photographs from Wikimedia Commons for the guides published from 9 to 21 Ja
 | `camping-napier-hawkes-bay` | Napier and bay.jpg | Robyn Gallagher | CC BY 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Napier_and_bay.jpg) |
 | `camping-in-nelson` | Maitai River, Nelson, Neuseeland.jpg | Ulrich Lange, Bochum, Germany | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Maitai_River,_Nelson,_Neuseeland.jpg) |
 | `camping-in-whangarei` | Rahomaunu Island off the Tutukaka Coast.jpg | Pseudopanax | Public domain | [Source](https://commons.wikimedia.org/wiki/File:Rahomaunu_Island_off_the_Tutukaka_Coast.jpg) |
+| `camping-in-twizel` | Lake Ruataniwha 01.jpg | Krzysztof Golik (Tournasol7) | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Lake_Ruataniwha_01.jpg) |
+| `camping-in-te-anau` | Lake Te Anau from the shore 09.jpg | Szilas | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Lake_Te_Anau_from_the_shore_09.jpg) |
