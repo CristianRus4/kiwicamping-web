@@ -265,6 +265,9 @@ export const k10Articles: Article[] = [
     faq: [
       ["How much money do I need for two weeks in New Zealand?", "Roughly NZ$1,050 to $1,700 per person for a lean camping trip, $2,100 to $3,600 for a comfortable one and more with private rooms, before the vehicle and flights."],
       ["What is the biggest cost of a two-week campervan trip?", "Usually the vehicle, especially in summer. Fuel, the Cook Strait ferry and two or three big activities come next."],
+        ["How much spending money do I need for 10 days in New Zealand?", "About NZ$750 to $1,200 per person for a lean camping trip, $1,500 to $2,600 for a comfortable one and $2,800 to $4,500 with private rooms and paid activities, which is the daily range times 10, before the vehicle and flights."],
+        ["How much spending money do I need for 3 weeks in New Zealand?", "About NZ$1,575 to $2,520 per person for a lean camping trip, $3,150 to $5,460 for a comfortable one and $5,880 to $9,450 with private rooms and paid activities, which is the daily range times 21, before the vehicle and flights."],
+        ["How much spending money do I need for 4 weeks in New Zealand?", "About NZ$2,100 to $3,360 per person for a lean camping trip, $4,200 to $7,280 for a comfortable one and $7,840 to $12,600 with private rooms and paid activities, which is the daily range times 28, before the vehicle and flights. Fuel depends on how far you drive, so work it out from your own route."],
     ],
     sources: [
       { label: "Tourism New Zealand: plan your trip", url: "https://www.newzealand.com/" },
