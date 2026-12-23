@@ -275,3 +275,5 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-02-02 | esim-sim-card-phone-coverage-new-zealand-camping | scheduled |
 | 2027-02-03 | holiday-park-cabins-new-zealand | scheduled |
 | 2027-02-04 | otago-central-rail-trail-camping | scheduled |
+| 2027-02-05 | queenstown-to-invercargill-drive-guide | scheduled |
+| 2027-02-06 | lord-of-the-rings-locations-campervan-route | scheduled |

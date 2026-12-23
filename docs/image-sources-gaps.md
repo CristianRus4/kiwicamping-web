@@ -1,6 +1,6 @@
 # KiwiCamping article image sources, gaps guides, January and February 2027
 
-Real photographs from Wikimedia Commons for the guides published from 9 January to 4 February 2027, centre-cropped to 1600 by 900 pixels with an 800 pixel variant and metadata stripped. See each source page for the full attribution and licence terms.
+Real photographs from Wikimedia Commons for the guides published from 9 January to 6 February 2027, centre-cropped to 1600 by 900 pixels with an 800 pixel variant and metadata stripped. See each source page for the full attribution and licence terms.
 
 | Article | File | Creator | Licence | Source |
 |---|---|---|---|---|
@@ -30,3 +30,5 @@ Real photographs from Wikimedia Commons for the guides published from 9 January 
 | `esim-sim-card-phone-coverage-new-zealand-camping` | 2Degrees Taradale Cell Tower, September 2026.jpg | Jakob (TheLoyalOrder) | CC BY 4.0 | [Source](https://commons.wikimedia.org/wiki/File:2Degrees_Taradale_Cell_Tower,_September_2026.jpg) |
 | `holiday-park-cabins-new-zealand` | Reefton Motor Camp small cabins.jpg | GenesisNZ | CC0 | [Source](https://commons.wikimedia.org/wiki/File:Reefton_Motor_Camp_small_cabins.jpg) |
 | `otago-central-rail-trail-camping` | Poolburn Viaduct - December 2025.jpg | Jun Jie Yam | CC BY 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Poolburn_Viaduct_-_December_2025.jpg) |
+| `queenstown-to-invercargill-drive-guide` | Invercargill Water Tower. (52083405924).jpg | Bernard Spragg. NZ | Public domain | [Source](https://commons.wikimedia.org/wiki/File:Invercargill_Water_Tower._(52083405924).jpg) |
+| `lord-of-the-rings-locations-campervan-route` | EMC Walk Mt Sunday - Lord of Rings Location.jpg | Experience Mid Canterbury | CC BY 4.0 | [Source](https://commons.wikimedia.org/wiki/File:EMC_Walk_Mt_Sunday_-_Lord_of_Rings_Location.jpg) |

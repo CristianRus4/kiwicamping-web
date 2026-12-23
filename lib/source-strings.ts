@@ -347,6 +347,8 @@ export const introCtaStrings = {
   "esim-sim-card-phone-coverage-new-zealand-camping": "Before the signal drops, save your next camps in the <a>KiwiCamping app</a>, where their core details stay readable without reception.",
   "holiday-park-cabins-new-zealand": "Before you book a roof for the night, the <a>KiwiCamping app</a> shows which holiday parks sit along your route and what else you could stay at nearby.",
   "otago-central-rail-trail-camping": "Before you load the panniers, the <a>KiwiCamping app</a> lets you mark the campgrounds near each night's stop and see the forecast at every one.",
+  "queenstown-to-invercargill-drive-guide": "Choose a Lumsden, Invercargill or Bluff night before you leave Queenstown, with the <a>KiwiCamping app</a> showing the distance between them.",
+  "lord-of-the-rings-locations-campervan-route": "Save the camp nearest each film location in the <a>KiwiCamping app</a> and put them in driving order before you leave Auckland.",
   "camping-in-coromandel": "Before you drive the gravel road to Port Jackson or Stony Bay, the <a>KiwiCamping app</a> shows each Coromandel DOC campsite's fee, dog rule and booking needs, beside the holiday parks in Coromandel Town and Whitianga.",
   "hahei-hot-water-beach-camping": "On the Hahei side, the <a>KiwiCamping app</a> puts the holiday parks at Hahei, Hot Water Beach and Cooks Beach on one map with their facilities, so you can see which sits nearest the sand before you book.",
   "queenstown-to-wanaka-drive-guide": "Before you choose the Crown Range or Cromwell, <a>get KiwiCamping for iPhone</a> and put the holiday parks and DOC campsites around Queenstown and Wānaka on one map, with the distance and forecast between each stop on your trip.",

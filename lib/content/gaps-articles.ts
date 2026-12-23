@@ -20,6 +20,8 @@ import carHire, { faq as faqCarHire } from "@/lib/content/gaps-car-hire-new-zeal
 import esim, { faq as faqEsim } from "@/lib/content/gaps-esim-sim-card-phone-coverage-new-zealand-camping";
 import cabins, { faq as faqCabins } from "@/lib/content/gaps-holiday-park-cabins-new-zealand";
 import railTrail, { faq as faqRailTrail } from "@/lib/content/gaps-otago-central-rail-trail-camping";
+import { article as invercargill, faq as faqInvercargill } from "@/lib/content/gaps-queenstown-to-invercargill-drive-guide";
+import { article as lotr, faq as faqLotr } from "@/lib/content/gaps-lord-of-the-rings-locations-campervan-route";
 import queenCharlotte, { faq as faqQueenCharlotte } from "@/lib/content/gaps-queen-charlotte-track-camping";
 import fishing, { faq as faqFishing } from "@/lib/content/gaps-fishing-licence-camping-new-zealand";
 import { article as tekapoWanaka, faq as faqTekapoWanaka } from "@/lib/content/gaps-tekapo-to-wanaka-drive-guide";
@@ -37,7 +39,7 @@ const withFaq = (item: Article, faq: Article["faq"]): Article => ({ ...item, faq
  * the Tekapo to Queenstown drive (19 Jan), camping in Whangārei (21 Jan), camping in Twizel (22 Jan),
  * camping in Te Anau (23 Jan), camping in Dunedin (24 Jan), then the drives from Rotorua to Taupō (25 Jan),
  * Te Anau to Milford Sound (26 Jan), Queenstown to Te Anau (27 Jan), Tekapo to Wānaka (28 Jan)
- * and Rotorua to Wellington (29 Jan), then the Queen Charlotte Track (30 Jan), fishing licences (31 Jan), car hire (1 Feb) eSIMs, SIM cards and coverage (2 Feb), holiday park cabins (3 Feb) and the Otago Central Rail Trail (4 Feb).
+ * and Rotorua to Wellington (29 Jan), then the Queen Charlotte Track (30 Jan), fishing licences (31 Jan), car hire (1 Feb), eSIMs, SIM cards and coverage (2 Feb), holiday park cabins (3 Feb), the Otago Central Rail Trail (4 Feb), the Queenstown to Invercargill drive (5 Feb) and Lord of the Rings locations (6 Feb).
  */
 export const gapsArticles: Article[] = [
   withFaq(janToMarch, faqJanToMarch),
@@ -66,4 +68,6 @@ export const gapsArticles: Article[] = [
   withFaq(esim, faqEsim),
   withFaq(cabins, faqCabins),
   withFaq(railTrail, faqRailTrail),
+  withFaq(invercargill, faqInvercargill),
+  withFaq(lotr, faqLotr),
 ];
