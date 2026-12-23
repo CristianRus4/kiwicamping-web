@@ -316,7 +316,9 @@
     "camping-in-gisborne": "ギズボーンのキャンプ場と海岸沿いのキャンプ場を比べるなら、<a>KiwiCampingアプリ</a>が便利です。ワイカナエ・ビーチ、タタプーリ、トラガ・ベイ、アナウラ・ベイを1つの地図に並べ、それぞれの間の距離を表示します。",
     "camping-in-raglan": "<a>KiwiCampingアプリ</a>で、ハミルトンとワイトモの間にラグランを立ち寄り先として追加すると、各区間のドライブと港の天気予報を予約前に確認できます。",
     "camping-in-rotorua": "町のパーク、湖での1泊、タウポ（Taupō）かタウランガ方面の区間を<a>KiwiCampingアプリ</a>の立ち寄り先に保存すると、各区間のドライブと毎晩の天気予報を確認できます。",
-    "tekapo-to-queenstown-drive-guide": "<a>KiwiCampingアプリ</a>でTekapo、Twizel、Ōmārama、Cromwell、クイーンズタウンを立ち寄り先に追加すると、各区間の距離と天気予報を確認できます。"
+    "tekapo-to-queenstown-drive-guide": "<a>KiwiCampingアプリ</a>でTekapo、Twizel、Ōmārama、Cromwell、クイーンズタウンを立ち寄り先に追加すると、各区間の距離と天気予報を確認できます。",
+    "best-beach-campsites-new-zealand": "ルート上のビーチを調べるなら、<a>KiwiCampingアプリ</a>が海岸沿いのDOCのキャンプ場とホリデーパークを各サイトの設備と料金つきで地図に表示します。砂利道の先にあるのがどこかも確認できます。",
+    "camping-napier-hawkes-bay": "ネイピアの宿泊を組み立てるなら、<a>KiwiCampingアプリ</a>でホークスベイ周辺のホリデーパーク、汚水廃棄場、フリーダムキャンプのエリアと、立ち寄り先どうしの距離を確認できます。"
   },
   "pages": {
     "support": {
@@ -44699,6 +44701,654 @@
         },
         {
           "label": "Queenstown Top 10とDriftaway：オンライン予約"
+        }
+      ]
+    },
+    "best-beach-campsites-new-zealand": {
+      "title": "ニュージーランドのビーチキャンプ場2027：予約先と料金",
+      "description": "Tapotupotu、Maitai Bay、Waikawau Bay、Kaiteriteri、Punakaikiなど、ニュージーランドで予約したいビーチのキャンプ場を、大人2人の料金つきで紹介します。環境保全省（DOC）のビーチのキャンプ場は1泊30NZドル〜40NZドルです。",
+      "region": "ニュージーランド",
+      "imageAlt": "タスマン地方のKaiteriteriで、岩場の海岸に打ち寄せる波。原生林に覆われた岬、弧を描く浜辺、曇り空の下にかすむ丘",
+      "intro": "ニュージーランドのビーチキャンプ場でおすすめなのは、芝生のすぐ先が浜辺になるDOCのキャンプ場です。ファーノースのRarawaやMaitai Bay、コロマンデルのWaikawau Bay、エイベル・タスマンのTōtaranuiがその例で、大人2人で1泊およそ36NZドルです。Ōhope Beach TOP 10、Kaiteriteri、Punakaiki Beach Campなどのホリデーパークは料金が上がる分、シャワーと電源が使えます。ここでは予約したいビーチのキャンプ場と、それぞれの大人2人の料金、キャンピングカーなら外したほうがよい場所を紹介します。",
+      "sections": [
+        {
+          "heading": "ニュージーランドではビーチでキャンプできますか？",
+          "body": [
+            "ビーチの上ではなく、浜辺の裏手でキャンプします。ここで紹介するキャンプ場はどれも砂浜の裏の芝生か原生林の中にあり、Tōtaranuiでは、キャンプ道路の浜辺側を<a data-guide=\"nelson-abel-tasman-golden-bay\">エイベル・タスマン</a>・コースト・トラックを歩く人専用にしています。",
+            "海辺の駐車場で泊まれるかどうかは、また別の問題です。決めるのは自治体で、<a data-guide=\"can-i-park-overnight-at-a-beach-in-new-zealand\">ビーチでの一晩駐車のガイド</a>に、どこがどのルールかをまとめています。たとえばハヘイとホットウォーター・ビーチは、公共の土地で一晩過ごす「フリーダムキャンプ」が両方の集落で禁止されているため、ホリデーパークに泊まることになります。"
+          ],
+          "tips": [
+            "浜辺の上ではなく裏手でキャンプ",
+            "Tōtaranuiの浜辺側は歩行者専用",
+            "ハヘイとホットウォーター・ビーチはフリーダムキャンプ禁止"
+          ]
+        },
+        {
+          "heading": "北島のビーチのキャンプ場と料金",
+          "body": [
+            "いちばん安く泊まるならDOCか自治体のキャンプ場、シャワーや電源、プールがほしいなら<a data-guide=\"holiday-parks-new-zealand-guide\">ホリデーパーク</a>がおすすめです。レンタルのキャンピングカーなら、舗装道路沿いのホリデーパークを選びましょう。",
+            "表の「テント」は電源なしサイトの料金です。ホリデーパークは夏のホリデー期間に料金が上がり、最低泊数を設けるパークもあるため、表は秋の料金の目安として見てください。"
+          ],
+          "tips": [
+            "DOCのキャンプ場：2人で30NZドル〜40NZドル",
+            "ホリデーパーク：シャワーと電源",
+            "夏のホリデー期間は割高"
+          ],
+          "table": {
+            "caption": "2027年3月3日（水）に大人2人が1泊する場合の料金。各事業者の料金ページまたは予約ページに基づき、2026年12月に確認しました。",
+            "head": [
+              "キャンプ場",
+              "エリア",
+              "大人2人1泊",
+              "犬"
+            ],
+            "rows": [
+              [
+                "TapotupotuとSpirits Bay (DOC)",
+                "ファーノース",
+                "テントNZ$36",
+                "不可"
+              ],
+              [
+                "Rarawa Beach (DOC)",
+                "ファーノース",
+                "テントNZ$36",
+                "不可"
+              ],
+              [
+                "Maitai Bay (DOC)",
+                "Karikari Peninsula",
+                "テントNZ$36",
+                "不可"
+              ],
+              [
+                "Matauri Bay Holiday Park",
+                "ノースランド",
+                "テントNZ$44から、電源付きNZ$58",
+                "繁忙期は不可"
+              ],
+              [
+                "Puriri Bay (DOC)",
+                "Whangaruru",
+                "テントNZ$40",
+                "不可"
+              ],
+              [
+                "Uretiti Beach (DOC)",
+                "Waipū",
+                "テントNZ$36",
+                "不可"
+              ],
+              [
+                "Tāwharanui Regional Park",
+                "オークランド",
+                "テントNZ$37",
+                "不可"
+              ],
+              [
+                "Waikawau Bay (DOC)",
+                "コロマンデル",
+                "テントNZ$36、電源付きNZ$42",
+                "不可"
+              ],
+              [
+                "Hot Water Beach TOP 10",
+                "コロマンデル",
+                "テントNZ$67、電源付きNZ$72",
+                "ピーク期間は不可"
+              ],
+              [
+                "Waihi Beach (Tasman)",
+                "ベイ・オブ・プレンティ",
+                "電源付きNZ$70から",
+                "3月1日〜11月30日、事前に電話"
+              ],
+              [
+                "Papamoa Beach (Tasman)",
+                "ベイ・オブ・プレンティ",
+                "テントNZ$49、電源付きNZ$119",
+                "12月19日〜2月9日は不可"
+              ],
+              [
+                "Ōhope Beach TOP 10",
+                "ベイ・オブ・プレンティ",
+                "テントNZ$50、電源付きNZ$55",
+                "承認されたサイトのみ"
+              ],
+              [
+                "Anaura Bay (DOC)",
+                "ギズボーン",
+                "テントNZ$30",
+                "リードをつければ可"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "ファーノース：TapotupotuからMatauri Bayまで",
+          "body": [
+            "白い砂浜と静けさならRarawa、波の穏やかな湾ならMaitai Bay、Cape Reingaまで5分の場所で眠るならTapotupotuがおすすめです。これらのDOCのキャンプ場は大人1人18NZドルで、犬も焚き火も認めていません。",
+            "TapotupotuとSpirits Bay（Kapowairua）はそれぞれテントサイトが45あり、予約はNgāti Kuri経由で、DOC Campsite Passは使えません。泳ぐなら波打ち際ではなくTapotupotuのラグーンで。DOCは両方の浜辺で荒波と強い流れを警告しており、ライフガードのいる場所まで1時間以上かかります。Spirits BayはWaitiki Landingから砂利道を16kmです。",
+            "RarawaはKaitaiaから北へ54km、さらに砂利道を4km進んだ川沿いにサイトが45あり、こちらもNgāti Kuri経由で予約します。Maitai BayはKaitaiaから北東へ44km、ポフツカワの木々の間にサイトが100あります。Top Campは予約制、Bottom Campは先着順ですが、クリスマスから1月は通常キャンプ場全体が満員になるため、空きを期待せず早めに予約しましょう。",
+            "電源がほしいなら、この一帯ではMatauri Bay <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>が候補です。ビーチ前のサイトは10NZドル高く、繁忙期は犬が不可で、12月19日から2月8日は1サイト最低70NZドルになります。"
+          ],
+          "tips": [
+            "Tapotupotu：Cape Reingaのすぐそば",
+            "Maitai Bay：Top Campを予約",
+            "DOCのキャンプ場は犬も焚き火も不可"
+          ]
+        },
+        {
+          "heading": "WhangaruruからTāwharanuiまで",
+          "body": [
+            "波の穏やかな海ならPuriri Bay、長いサーフビーチならUretiti、オークランドから行きやすいキャンプ場ならTāwharanuiがおすすめです。3か所とも、テントか、設備を自分でまかなうキャンプで、浜辺の近くに電源付きサイトはありません。",
+            "Puriri BayはWhangaruru Harbourを見下ろす場所にサイトが90あり、泳ぎやボートに向く穏やかな海で、大人1人20NZドル、犬は不可です。UretitiはWaipūの5km北にサイトが300あり、コイン式の温水シャワーがあって、12月28日から1月1日は最低3泊です。Bream Bayには離岸流があるため、泳ぐならRuakākāのそばでライフガードが見守る区間にしましょう。",
+            "Tāwharanui Regional ParkはAuckland Council（オークランドの自治体）が運営しています。キャンプ場はテント専用で電源はなく、大人1人18.50NZドル、最長7泊で、通年犬は不可です。"
+          ],
+          "tips": [
+            "Puriri Bay：波の穏やかな海",
+            "Uretiti：泳ぐのはRuakākāの監視区間で",
+            "Tāwharanui：テント専用"
+          ]
+        },
+        {
+          "heading": "コロマンデル：Waikawau Bay、ハヘイ、ホットウォーター・ビーチ",
+          "body": [
+            "半島で最大のビーチのキャンプ場ならWaikawau Bay、有名な砂浜ならハヘイかホットウォーター・ビーチのホリデーパークを選びましょう。半島のほかの場所は<a data-guide=\"camping-in-coromandel\">コロマンデルのキャンプガイド</a>で紹介しています。",
+            "Waikawau BayはDOCで最大のキャンプ場で、電源なしサイトが120、電源付きサイトが12あります。料金は大人1人18NZドル、電源付きは21NZドルで、12月26日から2月8日は20NZドルと23NZドルです。電源付きサイトには有効な電気設備の<a data-guide=\"wof-registration-campervan-new-zealand\">Warrant of Fitness</a>が必要で、アクセス道路は未舗装で狭く、曲がりくねった区間があります。",
+            "Tasman Holiday Parks Hahei Beachは、3月上旬で電源なしサイトが2人59NZドルから、電源付きが79NZドルです。Hot Water Beach TOP 10は浜辺まで700mで、干潮の前後2時間に自分で砂を掘って温泉のプールを作ります。Cooks Beach Resortは電源付きサイトが2人66NZドルで、12月24日から1月上旬は6泊が条件です。詳しくは<a data-guide=\"hahei-hot-water-beach-camping\">ハヘイとホットウォーター・ビーチのキャンプガイド</a>をご覧ください。"
+          ],
+          "tips": [
+            "Waikawau：砂利道",
+            "掘るのは干潮の前後2時間",
+            "Cooks Beach：ピーク時は6泊"
+          ]
+        },
+        {
+          "heading": "ベイ・オブ・プレンティと東海岸",
+          "body": [
+            "子ども連れで泳ぐならŌhopeがおすすめです。Ōhope Beach TOP 10はPort Ōhopeの浜辺沿いにあり、片側に11kmの砂浜、反対側にŌhiwa Harbourが広がり、ウォータースライダー2本とプールがあります。",
+            "Waihi BeachとPapamoa Beachには、どちらもTasman Holiday Parksがあります。Waihiは3月上旬に電源なしサイトがなく、テントも電源付きサイトになります。Papamoaは電源なしの安いテントサイトが49NZドルで、電源付きは119NZドルからです。Mount Maunganuiの自治体運営のBeachside <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>は閉鎖中です。2026年1月22日のMauaoの地滑り以来閉まっており、再開日は未定のため、Papamoaを選びましょう。",
+            "さらに先では、ギズボーンの北約67kmにあり、そこからAnaura Roadを8.7km進んだところにあるDOCのAnaura Bayキャンプ場が浜辺沿いで、大人1人15NZドルです。トイレがないため、ケミカルトイレを持参する必要があり、イースター明けからレイバー・ウィークエンドまで閉鎖されます。湾では強い離岸流が出ることがあります。"
+          ],
+          "tips": [
+            "Ōhope：プールとスライダー",
+            "Mount Maunganuiのパークは閉鎖中",
+            "Anaura Bay：トイレを持参"
+          ]
+        },
+        {
+          "heading": "南島：エイベル・タスマン、ゴールデン・ベイ、ウェストコースト、カトリンズ",
+          "body": [
+            "泳げる浜辺の大きなキャンプ場ならKaiteriteri、国立公園で朝を迎えるならTōtaranui、ウェストコーストならPunakaikiがおすすめです。公園そのものは<a data-guide=\"nelson-abel-tasman-golden-bay\">エイベル・タスマン</a>のガイドで紹介しています。",
+            "Kaiteriteri Recreation Reserveのキャンプ場は浜辺に面していて、保護区内はどこでもペット不可です。Marahau Beach Campはウォータータクシーとカヤックツアーの乗り場のすぐそばにあります。Pōhara Beach TOP 10はゴールデン・ベイの砂浜に面し、Tāhuna Beachはネルソンから4.5km、Tāhunanui Beachの隣です。",
+            "Tōtaranuiには浜辺とキャンプ道路をはさんだ向かい側にDOCのサイトが269あり、12月26日から2月8日は1泊最低40NZドルです。最後の12kmは狭く、曲がりくねった未舗装路です。Punakaiki Beach Campには電源付きサイトが30と<a data-guide=\"camping-wastewater-rubbish-new-zealand\">汚水廃棄場</a>があり、海まで徒歩1分、Pancake Rocksにも近い場所です。キャンピングカーではPurakaunui Bayは避けましょう。DOCがキャンピングカーや重量のある車には不向きとしており、携帯電話も圏外です。"
+          ],
+          "tips": [
+            "Kaiteriteri：ペット不可",
+            "Tōtaranui：最後の12kmは未舗装",
+            "Purakaunui：テントか乗用車のみ"
+          ],
+          "table": {
+            "caption": "2027年3月3日（水）に大人2人が1泊する場合の料金。各事業者の料金ページまたは予約ページに基づき、2026年12月に確認しました。",
+            "head": [
+              "キャンプ場",
+              "エリア",
+              "大人2人1泊",
+              "犬"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach Holiday Park",
+                "ネルソン",
+                "テントNZ$74、電源付きNZ$80",
+                "12月20日〜1月31日は不可"
+              ],
+              [
+                "Kaiteriteri Recreation Reserve",
+                "エイベル・タスマン",
+                "電源付きNZ$79から",
+                "不可"
+              ],
+              [
+                "Marahau Beach Camp",
+                "エイベル・タスマン",
+                "テントNZ$53、電源付きNZ$58",
+                "2月8日〜12月1日"
+              ],
+              [
+                "Tōtaranui (DOC)",
+                "エイベル・タスマン",
+                "テントNZ$36",
+                "不可"
+              ],
+              [
+                "Pōhara Beach TOP 10",
+                "ゴールデン・ベイ",
+                "テント・電源付きともNZ$70から",
+                "3月1日〜11月30日"
+              ],
+              [
+                "Punakaiki Beach Camp",
+                "ウェストコースト",
+                "テントNZ$52、電源付きNZ$64",
+                "12月20日〜1月20日は不可"
+              ],
+              [
+                "Purakaunui Bay (DOC)",
+                "カトリンズ",
+                "テントNZ$30",
+                "リードをつければ可"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "予約、犬、ビーチの安全",
+          "body": [
+            "DOCのビーチのキャンプ場はできるだけ早く予約しましょう。予約なしで来る人のための空きは、DOCが確保していないためです。12月1日から2月28日と祝日の週末は、十分に前もって予約するようDOCが求めています。希望日が埋まったときの対処法は、<a data-guide=\"doc-campsites-sell-out-summer-new-zealand\">夏に満室になるDOCのキャンプ場のガイド</a>をご覧ください。",
+            "泳ぐのは安全な場所だけにして、迷ったときは管理人に聞きましょう。海岸は<a data-guide=\"earthquake-tsunami-camping-new-zealand\">津波</a>の影響も受けやすいので、到着したらサイトの掲示で避難経路を覚えておきます。Te Pakiでは1月から4月にハチが多く、DOCは抗ヒスタミン薬を持ち歩くよう勧めています。"
+          ],
+          "tips": [
+            "出発前に予約",
+            "津波の避難経路を確認",
+            "ファーノースのハチ"
+          ]
+        },
+        {
+          "heading": "KiwiCampingでビーチキャンプの計画を立てる",
+          "body": [
+            "KiwiCampingは、海岸沿いの<a data-guide=\"doc-campsites-new-zealand-guide\">DOCのキャンプ場</a>、ホリデーパーク、汚水廃棄場を地図に表示し、各サイトの設備と料金も確認できます。気に入ったビーチを旅行に追加すると、立ち寄り先どうしの距離と各地の天気が分かります。砂利道を通る場合に役立ちます。",
+            "予約の受け付けや閉鎖情報には対応していません。DOCかパークで予約し、先に事業者の公式ページを確認しましょう。iPhone向けのアプリです。"
+          ],
+          "tips": [
+            "立ち寄り先を走る順に表示",
+            "各ビーチの天気",
+            "予約は事業者で"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "ニュージーランドではビーチでキャンプできますか？",
+          "砂浜の上でできることはほとんどありません。ここで紹介するビーチのキャンプ場は、浜辺の裏手の芝生か原生林の中にあります。それ以外の場所は、自治体かDOCの標識で判断します。ルールは、ビーチでの一晩駐車のガイドで解説しています。"
+        ],
+        [
+          "ニュージーランドでおすすめのビーチキャンプ場は？",
+          "静かな浜辺ならファーノースのRarawaを予約しましょう。家族向けの大きなビーチのキャンプ場なら、コロマンデルのWaikawau Bayがおすすめです。子どもとプールや安全な海水浴を楽しむなら、Ōhope Beach TOP 10を選びます。キャンピングカーなら、砂利道の先にあるDOCのキャンプ場ではなく、ホリデーパークにしましょう。"
+        ],
+        [
+          "ニュージーランドのビーチキャンプはいくらかかりますか？",
+          "2027年3月上旬に大人2人が1泊する場合、DOCのビーチのキャンプ場は30NZドル〜40NZドル、ホリデーパークのテントサイトはMatauri Bayの44NZドルからTāhuna Beachの74NZドルまでです。電源付きサイトはŌhopeの55NZドルからPapamoaの119NZドルまでです。夏のホリデー期間は料金が上がります。"
+        ],
+        [
+          "ニュージーランドのビーチのキャンプ場に犬を連れて行けますか？",
+          "DOCのキャンプ場の多くは不可です。Anaura BayとPurakaunui Bayはリードをつければ犬を受け入れますが、ここで紹介するほかのDOCのビーチのキャンプ場は不可です。夏の期間以外なら犬を認めるホリデーパークもいくつかありますが、事前に問い合わせが必要なことが多いです。"
+        ],
+        [
+          "Mount Maunganui Beachside Holiday Parkは営業していますか？",
+          "いいえ、閉鎖中です。2026年1月22日のMauaoの地滑り以来閉まっており、再開日は未定で、先の日付の予約も受け付けていません。代わりにPapamoa Beachでキャンプしましょう。計画に入れる前に、パークの公式ページも確認してください。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC：Tapotupotuキャンプ場"
+        },
+        {
+          "label": "DOC：Kapowairua（Spirits Bay）キャンプ場"
+        },
+        {
+          "label": "DOC：Puriri Bayキャンプ場"
+        },
+        {
+          "label": "DOC：Uretiti Beachキャンプ場"
+        },
+        {
+          "label": "DOC：Anaura Bayキャンプ場"
+        },
+        {
+          "label": "Auckland Council：Tāwharanuiキャンプ場"
+        },
+        {
+          "label": "Matauri Bay Holiday Park：シーズン別料金"
+        },
+        {
+          "label": "Tasman Holiday Parks：Waihi Beach"
+        },
+        {
+          "label": "Tasman Holiday Parks：Papamoa Beach"
+        },
+        {
+          "label": "Experience Kaiteriteri：キャンプ場"
+        },
+        {
+          "label": "Pōhara Beach TOP 10：オンライン予約"
+        },
+        {
+          "label": "DOC：Rarawa Beachキャンプ場"
+        },
+        {
+          "label": "DOC：Maitai Bayキャンプ場"
+        },
+        {
+          "label": "DOC：Waikawau Bayキャンプ場"
+        },
+        {
+          "label": "DOC：Tōtaranuiキャンプ場"
+        },
+        {
+          "label": "DOC：Purakaunui Bayキャンプ場"
+        },
+        {
+          "label": "Thames-Coromandel District Council：フリーダムキャンプ"
+        },
+        {
+          "label": "Hampshire Holiday Parks：Hot Water Beach TOP 10"
+        },
+        {
+          "label": "Tasman Holiday Parks：Hahei Beach"
+        },
+        {
+          "label": "Cooks Beach Resort：利用規約"
+        },
+        {
+          "label": "Ōhope Beach TOP 10"
+        },
+        {
+          "label": "Mount Maunganui Beachside Holiday Park"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park"
+        },
+        {
+          "label": "Marahau Beach Camp"
+        },
+        {
+          "label": "Punakaiki Beach Camp：キャンプサイト"
+        }
+      ]
+    },
+    "camping-napier-hawkes-bay": {
+      "title": "ネイピアとホークスベイのキャンプ2027：ホリデーパーク、無料サイト、ビーチ",
+      "description": "ネイピアとホークスベイのキャンプ場ガイド。2人1泊40NZドルからのホリデーパーク、セルフコンテインドの無料サイト、ワイパティキとワイマラマのビーチキャンプ、ケープ・キッドナッパーズの閉鎖情報を紹介します。",
+      "region": "ホークスベイ",
+      "imageAlt": "ブラフ・ヒルから見たネイピア。低い建物と木々の向こうに青い太平洋が弧を描き、遠くにケープ・キッドナッパーズの岬が見える",
+      "intro": "ネイピアのキャンプは、町に近いKennedy Park Resort、砂浜がすぐそばのNapier Beach TOP 10かワイパティキ（Waipatiki）が候補です。自治体の駐車場は、セルフコンテインド認証（トイレと給排水タンクを備えた車両）のキャンピングカーだけが使えます。3月上旬のホリデーパークは、大人2人で1泊40NZドル〜72NZドルほどです。どのパークが誰に向くか、テ・アワンガ（Te Awanga）近くの無料サイト、環境保全省（DOC）の無料キャンプ場、ケープ・キッドナッパーズ（Cape Kidnappers）の現状を順に紹介します。",
+      "sections": [
+        {
+          "heading": "ネイピアのキャンプ場は車の種類で選ぶ",
+          "body": [
+            "テントや普通の車、グリーンステッカー（緑のステッカー、正式にはグリーンウォラント）のないキャンピングカーならホリデーパークです。自治体の駐車場は、ステッカーがあり、水辺の近くで1〜2泊したい場合に向いています。Napier City Councilは、<a data-guide=\"self-contained-campervan-green-warrant\">セルフコンテインド認証</a>のない車両はほかの宿泊施設を使うよう定めており、Kennedy Park Resort、Westshore Holiday Park、Bay View Hotel and Holiday Park、Napier Beach TOP 10、そしてミーニー（Meeanee）にあるNZMCA（ニュージーランド・モーターキャラバン協会）のパークを挙げています。ただし、NZMCAのパークは会員専用です。",
+            "夏休みの時期は料金が上がり、最低泊数を決めるパークもあります。12月下旬から1月は早めに予約しましょう。"
+          ],
+          "tips": [
+            "テントや車：ホリデーパーク",
+            "グリーンステッカー：自治体の駐車場",
+            "夏は早めに予約"
+          ]
+        },
+        {
+          "heading": "ネイピアとホークスベイのホリデーパーク比較",
+          "body": [
+            "たいていの人にはKennedy Park Resortが使いやすく、町の近くで浜辺に泊まるならNapier Beach TOP 10、静かなビーチの休暇ならワイマラマかワイパティキが合います。テントの料金は電源なしサイトのものです。",
+            "Kennedy Parkには電源付きサイトが92、テントサイトが78あり、温水プール、レストラン、汚水廃棄場（Dump Station）を備えています。ペットは不可です。Westshoreは、夏はライフガードが見守るWestshore Beachまで歩けて、敷地のすぐそばにAhuriri Estuaryの遊歩道が通っています。Napier Beach TOP 10は砂浜にそのまま面していて、共用シャワーは5分1NZドルです。Bay View Hotel and <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>は、その隣にある安めの選択肢です。"
+          ],
+          "tips": [
+            "町の拠点：Kennedy Park",
+            "ビーチ：Napier Beach TOP 10",
+            "町の近くで最安：Bay View"
+          ],
+          "table": {
+            "caption": "2027年3月3日（水曜）に大人2人で1泊した場合の料金。各パークの料金表または予約ページに基づき、2026年12月に確認しました。距離は、Marine Parade沿いのネイピアi-SITE（観光案内所）から車で走る距離で、OSRMの経路計算によります。キャンピングカーでは余裕を見ておきましょう。",
+            "head": [
+              "パーク",
+              "ネイピアから",
+              "大人2人1泊",
+              "向いている人"
+            ],
+            "rows": [
+              [
+                "Kennedy Park Resort",
+                "3km",
+                "テント60NZドル、電源付き65NZドル",
+                "町の拠点、プール"
+              ],
+              [
+                "Westshore Holiday Park",
+                "6km",
+                "電源付き50NZドルから",
+                "Westshore Beach"
+              ],
+              [
+                "Napier Beach TOP 10",
+                "12km",
+                "テント69NZドル、電源付き71NZドル",
+                "浜辺のサイト"
+              ],
+              [
+                "Bay View Hotel and Holiday Park",
+                "13km",
+                "テント40NZドル、電源付き50NZドル",
+                "低料金"
+              ],
+              [
+                "Waipatiki Beach Holiday Park",
+                "37km",
+                "テント60NZドル、電源付き68NZドル",
+                "浜辺まで150m"
+              ],
+              [
+                "Te Awanga Point Holiday Park",
+                "21km",
+                "パークに電話で確認",
+                "ケープ・キッドナッパーズの近く"
+              ],
+              [
+                "Waimārama Holiday Park",
+                "44km",
+                "テント50NZドル、電源付き60NZドル",
+                "ビーチの休暇、犬連れ"
+              ],
+              [
+                "Hastings TOP 10",
+                "22km",
+                "テント55NZドル、電源付き60NZドル",
+                "プール、スパプール"
+              ],
+              [
+                "Havelock North Holiday Park",
+                "23km",
+                "テントも電源付きも70NZドル",
+                "温水プール、ウォータースライダー"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "ケープ・キッドナッパーズ周辺のキャンプ：テ・アワンガ、ハウモアナ、クリフトン",
+          "body": [
+            "ケープの近くに泊まるなら、テ・アワンガかハウモアナです。遊歩道の入口にあったClifton Motor Campは完全に閉鎖されました。Hastings District Councilによると、リース契約の終了と、深刻な地滑りの危険を示す地盤調査の報告を受けて2026年7月に閉鎖されたため、古い掲載情報は当てになりません。",
+            "Kuku StreetにあるTe Awanga Point Holiday Parkには電源付きサイトとテントサイトがあり、料金と空きは事前に電話で確認します。<a data-guide=\"self-contained-campervan-green-warrant\">セルフコンテインド認証</a>のある車両なら、自治体はハウモアナとテ・アワンガの間にあるトイレ付きの海辺の保護区Clifton Road Reserveと、Tukituki River沿いのHaumoana Domainでの駐車泊を認めています。どちらも1か所につき月に最大2泊までで、料金の記載はありません。テントや認証のないバンはホリデーパークを使う決まりです。",
+            "クリフトンからケープへ向かう浜辺の道は閉鎖中です。2026年12月11日の土砂崩れを受けて自治体が閉鎖し、再開は未定で、2027年1月5日の週に再評価の予定です。出発前に自治体のClifton Beachのページを確認しましょう。通行できる場合も、歩けるのは干潮時だけです。浜辺は地滑りや落石の危険にさらされており、DOCは危険性が現実的で重大だとしています。DOCは、クリフトンを干潮の2時間30分以上前に出発し、ケープを干潮の1時間30分後までに出るよう示しています。ガネットを見るもう一つの方法は陸路のツアーで、このルートに犬は連れて行けません。"
+          ],
+          "tips": [
+            "Clifton Motor Camp：閉鎖",
+            "クリフトンの浜辺：当面閉鎖",
+            "保護区：セルフコンテインドのみ"
+          ]
+        },
+        {
+          "heading": "ビーチのキャンプ：ベイビュー、ワイパティキ、ワイマラマ",
+          "body": [
+            "町から車で15分ほどの浜辺のキャンプならNapier Beach TOP 10、北へ37km、約55分の浜辺のパークならワイパティキ、南の浜辺ならワイマラマです。外側の2か所は曲がりくねった道を通るので、キャンピングトレーラーでは余裕を持ちましょう。",
+            "タンゴイオ（Tangoio）にあるWaipatiki Beach <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>には、電源付きサイトとテントサイト、砂浜から150mのキャビンがあります。料金は大人1人あたりで（3月上旬はテント30NZドル、電源付き34NZドル）、ペットは不可です。Waimārama Holiday Parkには電源付きサイトとテントサイトがあり、大人1人あたり25NZドルと30NZドルで、リードをつけた犬は歓迎です。シャワーは5分1NZドルです。クリスマスから1月上旬は事前に予約しましょう。"
+          ],
+          "tips": [
+            "Bay View：15分",
+            "Waipatiki：ペット不可",
+            "Waimārama：犬歓迎"
+          ]
+        },
+        {
+          "heading": "フリーダムキャンプとDOCのキャンプ場",
+          "body": [
+            "ネイピアでフリーダムキャンプができるのは、セルフコンテインド認証の車両だけで、場所もいくつかの駐車場に限られます。Ellison StreetのPump Track（3泊）、Perfume PointのTe Karaka、Marine Parade北端、National Aquariumの駐車場（それぞれ2泊で、Aquariumは午後5時30分から午前7時30分まで）です。テント、焚き火、アルコールは禁止で、自治体の土地では、どの30日間でもフリーダムキャンプは10泊までです。詳しいルールは、<a data-guide=\"freedom-camping-napier-hastings\">ネイピアのフリーダムキャンプ</a>とヘイスティングスのガイドで紹介しています。",
+            "テントで無料で泊まれるのはDOCのキャンプ場です。下の3か所はいずれも予約を受け付けておらず、焚き火はすべて禁止です。ネイピアの公共の<a data-guide=\"camping-wastewater-rubbish-new-zealand\">汚水廃棄場</a>は、Westshoreの7 Domain Road、Pump Trackの駐車場、Marewaの104A Latham Streetにあります。"
+          ],
+          "tips": [
+            "ネイピア：標識のある駐車場4か所",
+            "公共の汚水廃棄場は3か所",
+            "DOCのキャンプ場は無料"
+          ],
+          "table": {
+            "caption": "ネイピアから行ける無料のDOCキャンプ場。DOCのページに基づき、2026年12月に確認しました。",
+            "head": [
+              "DOCのキャンプ場",
+              "場所",
+              "ポイント"
+            ],
+            "rows": [
+              [
+                "Lake Tūtira",
+                "Bay Viewの北約31km",
+                "水遊びとカヤック、犬は不可"
+              ],
+              [
+                "Waikari River Mouth",
+                "北へ約1時間15分",
+                "テントサイト10か所、大型のキャンピングカーは不可"
+              ],
+              [
+                "Kuripapango (Ox Bow)",
+                "内陸へ60km",
+                "Ngaruroro River沿いに50サイト、アクセスは砂利道"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "ヘイスティングスとハブロック・ノース",
+          "body": [
+            "ネイピアの海沿いより、ワイナリー、サイクリング、テ・マタ・ピークが目的なら、ヘイスティングス（Hastings）かハブロック・ノース（Havelock North）に泊まりましょう。どちらもMarine Paradeから車で約25分です。",
+            "Hastings TOP 10には電源付きサイトとテントサイト、屋外プール、個室のスパプール2つ、レンタサイクルがあります。キャンプサイトでのペットは、時期が限られ、事前の取り決めが必要です。Havelock North Holiday Parkには、村の近くに季節営業の温水プール、ウォータースライダー、レンタサイクルがあり、犬は夏の禁止期間以外なら1泊5NZドルです。ワイナリーの試飲所と飲酒運転のルールは、<a data-guide=\"hawkes-bay-wairarapa-wine-trail-campervan\">ホークスベイとワイララパのワイントレイルのガイド</a>で紹介しています。"
+          ],
+          "tips": [
+            "Hastings：スパプール",
+            "Havelock North：ウォータースライダー",
+            "ワインとサイクリングの拠点"
+          ]
+        },
+        {
+          "heading": "ネイピアへの行き方と先のルート",
+          "body": [
+            "ネイピアはタウポから車で約145km、2時間10分、ワイロア（Wairoa）から約120km、1時間40分、ギズボーン（Gisborne）から約217km、2時間55分です。キャンピングカーでは余裕を見て、ネイピアとタウポを結ぶ道路はNZTA（NZ交通局）のJourney Plannerで確認しましょう。",
+            "長い道のりは、ウェリントンからネイピアへのドライブガイドと、<a data-guide=\"auckland-to-napier-drive-guide\">オークランドからネイピア</a>へのドライブガイドで紹介しています。東海岸を通る場合は、パシフィック・コースト・ハイウェイのガイドがワイヒ（Waihi）からネイピアまでの宿泊を、タウポのキャンプガイドが内陸ルートのもう一方の端を扱っています。"
+          ],
+          "tips": [
+            "タウポ：約2時間10分",
+            "ワイロア：約1時間40分",
+            "ギズボーン：約2時間55分"
+          ]
+        },
+        {
+          "heading": "KiwiCampingでネイピアとホークスベイの旅を計画",
+          "body": [
+            "KiwiCampingは、ネイピア、ヘイスティングス、海岸沿いのホリデーパーク、汚水廃棄場、<a data-guide=\"freedom-camping-new-zealand-guide\">フリーダムキャンプ</a>のエリアを地図で見せます。泊まる順に追加すると、立ち寄り先どうしの距離と、それぞれの天気がわかります。",
+            "予約は受け付けておらず、閉鎖情報や車両の認証の有無も把握していません。予約はパークで行い、自治体のページを確認しましょう。iPhone向けのアプリです。"
+          ],
+          "tips": [
+            "走る順に立ち寄り先を並べる",
+            "各パークの天気",
+            "予約はパークで"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "ネイピアではどこでキャンプできますか？",
+          "ホリデーパークか、セルフコンテインド認証の車両で自治体の駐車場4か所のいずれかです。Kennedy Park Resortは中心部にいちばん近いパークで、車で約3km、大人2人でテント1泊60NZドルからです。Napier City Councilは、Pump Track、Te Karaka、Marine Parade北、National Aquariumの駐車場でフリーダムキャンプを認めています。"
+        ],
+        [
+          "ネイピア周辺に無料のキャンプ場はありますか？",
+          "はい。セルフコンテインド認証の車両なら、標識のあるネイピアの駐車場4か所と、ヘイスティングス地区のテ・アワンガのClifton RoadやHaumoana Domainなどの保護区を、月2泊まで使えます。テントの場合、無料で泊まれるのはBay Viewの北にあるLake TūtiraなどのDOCのキャンプ場です。"
+        ],
+        [
+          "ネイピアでおすすめのホリデーパークはどこですか？",
+          "町の近くで温水プール付きの大きなパークならKennedy Park Resort、Westshore Beachまで歩きたいならWestshore Holiday Park、浜辺にサイトがあるのはNapier Beach TOP 10で、北へ約12kmです。"
+        ],
+        [
+          "ネイピアで犬を連れてキャンプできますか？",
+          "すべてのパークではできません。Kennedy ParkとWaipatikiはペット不可です。Napier Beach TOP 10は12月20日から2月15日まで、Havelock North Holiday Parkは12月20日から1月31日まで犬を受け入れていません。Westshoreは事前の取り決めがあればペット可で、Waimārama Holiday Parkは犬連れ歓迎です。"
+        ],
+        [
+          "キャンプ場からケープ・キッドナッパーズへ歩いて行けますか？",
+          "計画する前に確認しましょう。自治体は、2026年12月11日の土砂崩れを受けて、遊歩道にあたるClifton beachを当面閉鎖しています。遊歩道の入口にあったClifton Motor Campも完全に閉鎖されました。いちばん近い宿泊先は、セルフコンテインド認証の車両ならClifton Road Reserve、そうでなければTe Awanga Point Holiday Parkです。"
+        ],
+        [
+          "ネイピアには何日必要ですか？",
+          "2泊あれば、アールデコの中心街、Marine Parade、テ・マタ・ピークやワイナリーへの日帰りを回れます。ワイパティキやワイマラマでビーチのキャンプをしたいなら、もう1泊加えましょう。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Bay View Hotel and Holiday Park"
+        },
+        {
+          "label": "Waimārama Holiday Park：料金"
+        },
+        {
+          "label": "Hastings District Council：Clifton Beachの閉鎖とモーターキャンプ場"
+        },
+        {
+          "label": "Hastings District Council：セルフコンテインド車両の駐車泊"
+        },
+        {
+          "label": "DOC：Lake Tūtira campsite"
+        },
+        {
+          "label": "DOC：Waikari River Mouth campsite"
+        },
+        {
+          "label": "DOC：Kuripapango (Ox Bow) campsite"
+        },
+        {
+          "label": "Napier City Council：フリーダムキャンプのルール"
+        },
+        {
+          "label": "Kennedy Park Resort"
+        },
+        {
+          "label": "Kennedy Park Resort：電源付きサイト"
+        },
+        {
+          "label": "Kennedy Park Resort：電源なしサイト"
+        },
+        {
+          "label": "Westshore Holiday Park"
+        },
+        {
+          "label": "Napier Beach TOP 10 Holiday Park"
+        },
+        {
+          "label": "Napier Beach TOP 10：電源付きサイト"
+        },
+        {
+          "label": "Waipatiki Beach Holiday Park"
+        },
+        {
+          "label": "Hastings TOP 10 Holiday Park"
+        },
+        {
+          "label": "Havelock North Holiday Park"
+        },
+        {
+          "label": "DOC：Cape Kidnappers/Te Kauwae-a-Māui route"
+        },
+        {
+          "label": "DOC：Cape Kidnappers/Te Kauwae-a-Māui Gannet Reserve"
+        },
+        {
+          "label": "OpenStreetMapのデータに基づくOSRMの経路計算（2026年12月22日算出）"
         }
       ]
     }

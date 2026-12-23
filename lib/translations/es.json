@@ -345,7 +345,9 @@
     "camping-in-gisborne": "Para comparar los campings de Gisborne con los de más arriba en la costa, la <a>app KiwiCamping</a> sitúa Waikanae Beach, Tatapouri, Tolaga Bay y Anaura Bay en un mismo mapa con la distancia entre cada uno.",
     "camping-in-raglan": "Añade Raglan entre Hamilton y Waitomo como paradas en la <a>app KiwiCamping</a> para ver el trayecto de cada tramo y la previsión del tiempo en el puerto antes de reservar.",
     "camping-in-rotorua": "Guarda tu parque del pueblo, una noche junto a un lago y el tramo a Taupō o Tauranga como paradas en la <a>app KiwiCamping</a> para ver cada trayecto y la previsión del tiempo de cada noche.",
-    "tekapo-to-queenstown-drive-guide": "Añade Tekapo, Twizel, Ōmārama, Cromwell y Queenstown como paradas en la <a>app KiwiCamping</a> para ver la distancia y la previsión de cada tramo."
+    "tekapo-to-queenstown-drive-guide": "Añade Tekapo, Twizel, Ōmārama, Cromwell y Queenstown como paradas en la <a>app KiwiCamping</a> para ver la distancia y la previsión de cada tramo.",
+    "best-beach-campsites-new-zealand": "Para las playas de tu ruta, la <a>app KiwiCamping</a> muestra en el mapa los campings del DOC y los holiday parks de la costa con los servicios y las tarifas de cada uno, para que veas cuáles están al final de una pista de grava.",
+    "camping-napier-hawkes-bay": "Para organizar tus noches en Napier, la <a>app KiwiCamping</a> muestra los holiday parks, los puntos de vaciado y las zonas de acampada libre de Hawke's Bay con la distancia de una parada a la siguiente."
   },
   "pages": {
     "support": {
@@ -44991,6 +44993,654 @@
         },
         {
           "label": "Queenstown Top 10 y Driftaway: reserva en línea"
+        }
+      ]
+    },
+    "best-beach-campsites-new-zealand": {
+      "title": "Mejores campings de playa en Nueva Zelanda 2027: dónde reservar y precios",
+      "description": "Los campings de playa que merece la pena reservar en Nueva Zelanda, de Tapotupotu y Maitai Bay a Waikawau Bay, Kaiteriteri y Punakaiki, con precios para dos adultos. Los del DOC cuestan de 30 NZD a 40 NZD por noche.",
+      "region": "Nueva Zelanda",
+      "imageAlt": "Olas rompiendo en una costa rocosa en Kaiteriteri, en Tasman, con un promontorio cubierto de bush, una curva de playa y colinas brumosas bajo un cielo nublado",
+      "intro": "Los mejores campings de playa de Nueva Zelanda son los del DOC (Department of Conservation, el organismo público que gestiona los parques y espacios protegidos de Nueva Zelanda) con la playa al final de la hierba, como Rarawa y Maitai Bay en el Far North, Waikawau Bay en Coromandel y Tōtaranui en Abel Tasman, donde dos adultos pagan unos 36 NZD por noche. Los holiday parks (campings privados con cabañas y servicios) como Ōhope Beach TOP 10, Kaiteriteri y Punakaiki Beach Camp cuestan más y ofrecen duchas y electricidad. Más abajo tienes los campings de playa que merece la pena reservar, lo que pagan dos adultos en cada uno y cuáles descartar si conduces una camper.",
+      "sections": [
+        {
+          "heading": "¿Se puede acampar en la playa en Nueva Zelanda?",
+          "body": [
+            "Se acampa detrás de la playa, no en ella. Los campings de esta guía están sobre hierba o bush detrás de la arena, y en Tōtaranui el DOC reserva el lado de la playa de la carretera del camping solo para quienes recorren el Coast Track de <a data-guide=\"nelson-abel-tasman-golden-bay\">Abel Tasman</a>.",
+            "Un aparcamiento junto al mar es otra cuestión. Lo deciden los ayuntamientos, y nuestra <a data-guide=\"can-i-park-overnight-at-a-beach-in-new-zealand\">guía para pasar la noche aparcado en una playa</a> explica quién manda dónde. Hahei y Hot Water Beach, por ejemplo, prohíben la acampada libre (freedom camping) en los dos núcleos, así que allí necesitas un holiday park."
+          ],
+          "tips": [
+            "Acampa detrás de la playa, no en ella",
+            "El lado de la playa de Tōtaranui es para senderistas",
+            "Hahei y Hot Water Beach prohíben la acampada libre"
+          ]
+        },
+        {
+          "heading": "Campings de playa de la North Island y lo que cuestan",
+          "body": [
+            "Para pagar lo mínimo, elige un camping del DOC o municipal, y para tener duchas, electricidad o piscina, un <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a>. Si llevas una camper de alquiler, escoge un holiday park en una carretera asfaltada.",
+            "Tienda significa parcela sin electricidad. Los precios de los holiday parks suben en las vacaciones de verano y algunos parques exigen entonces una estancia mínima, así que toma la tabla como una referencia del precio de otoño."
+          ],
+          "tips": [
+            "Campings del DOC: de 30 NZD a 40 NZD para dos",
+            "Holiday parks: duchas y electricidad",
+            "El verano sale más caro"
+          ],
+          "table": {
+            "caption": "Dos adultos una noche, el miércoles 3 de marzo de 2027, según las tarifas o la página de reservas de cada operador, consultadas en diciembre de 2026.",
+            "head": [
+              "Camping",
+              "Zona",
+              "Dos adultos por noche",
+              "Perros"
+            ],
+            "rows": [
+              [
+                "Tapotupotu y Spirits Bay (DOC)",
+                "Far North",
+                "36 NZD en tienda",
+                "No se admiten"
+              ],
+              [
+                "Rarawa Beach (DOC)",
+                "Far North",
+                "36 NZD en tienda",
+                "No se admiten"
+              ],
+              [
+                "Maitai Bay (DOC)",
+                "Karikari Peninsula",
+                "36 NZD en tienda",
+                "No se admiten"
+              ],
+              [
+                "Matauri Bay Holiday Park",
+                "Northland",
+                "Desde 44 NZD en tienda y 58 NZD con electricidad",
+                "No en temporada alta"
+              ],
+              [
+                "Puriri Bay (DOC)",
+                "Whangaruru",
+                "40 NZD en tienda",
+                "No se admiten"
+              ],
+              [
+                "Uretiti Beach (DOC)",
+                "Waipū",
+                "36 NZD en tienda",
+                "No se admiten"
+              ],
+              [
+                "Tāwharanui Regional Park",
+                "Auckland",
+                "37 NZD en tienda",
+                "No se admiten"
+              ],
+              [
+                "Waikawau Bay (DOC)",
+                "Coromandel",
+                "36 NZD en tienda y 42 NZD con electricidad",
+                "No se admiten"
+              ],
+              [
+                "Hot Water Beach TOP 10",
+                "Coromandel",
+                "67 NZD en tienda y 72 NZD con electricidad",
+                "No en las semanas de temporada alta"
+              ],
+              [
+                "Waihi Beach (Tasman)",
+                "Bay of Plenty",
+                "Desde 70 NZD con electricidad",
+                "Del 1 de marzo al 30 de noviembre, llama antes"
+              ],
+              [
+                "Papamoa Beach (Tasman)",
+                "Bay of Plenty",
+                "49 NZD en tienda y 119 NZD con electricidad",
+                "No del 19 de diciembre al 9 de febrero"
+              ],
+              [
+                "Ōhope Beach TOP 10",
+                "Bay of Plenty",
+                "50 NZD en tienda y 55 NZD con electricidad",
+                "En parcelas autorizadas"
+              ],
+              [
+                "Anaura Bay (DOC)",
+                "Gisborne",
+                "30 NZD en tienda",
+                "Con correa"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "El Far North: de Tapotupotu a Matauri Bay",
+          "body": [
+            "Elige Rarawa para arena blanca y poca gente, Maitai Bay para una bahía resguardada y Tapotupotu si quieres dormir a cinco minutos de Cape Reinga. Estos campings del DOC cuestan 18 NZD por adulto y en ninguno se admiten perros ni hogueras.",
+            "Tapotupotu y Spirits Bay (Kapowairua) tienen 45 parcelas para tienda cada uno, se reservan a través de Ngāti Kuri y no aceptan el DOC Campsite Pass. Báñate en la laguna de Tapotupotu, no en el oleaje: el DOC avisa de mar bravo y fuertes corrientes en las dos playas, con socorristas a más de una hora. Spirits Bay queda a 16 km de grava desde Waitiki Landing.",
+            "Rarawa tiene 45 parcelas junto a un río, a 54 km al norte de Kaitaia y luego 4 km de grava, y también se reserva a través de Ngāti Kuri. Maitai Bay tiene 100 parcelas entre pōhutukawa, a 44 km al nordeste de Kaitaia. Top Camp se reserva y Bottom Camp funciona por orden de llegada, pero el camping entero suele estar lleno de Navidad a enero, así que reserva con tiempo en vez de confiar en encontrar sitio.",
+            "Matauri Bay <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> es la opción aquí si quieres electricidad: las parcelas frente a la playa cuestan 10 NZD más, no se admiten perros en temporada alta y del 19 de diciembre al 8 de febrero el mínimo es de 70 NZD por parcela."
+          ],
+          "tips": [
+            "Tapotupotu: junto a Cape Reinga",
+            "Maitai Bay: reserva Top Camp",
+            "Sin perros ni hogueras en los campings del DOC"
+          ]
+        },
+        {
+          "heading": "De Whangaruru a Tāwharanui",
+          "body": [
+            "Elige Puriri Bay para bañarte en aguas resguardadas, Uretiti para una larga playa con oleaje y Tāwharanui para un camping a un paso de Auckland. Los tres son para tienda o acampada autónoma, sin parcelas con electricidad junto a la playa.",
+            "Puriri Bay tiene 90 parcelas con vistas a Whangaruru Harbour, con aguas resguardadas para bañarse y navegar, a 20 NZD por adulto y sin perros. Uretiti tiene 300 parcelas, a 5 km al norte de Waipū, con duchas de agua caliente de monedas y un mínimo de 3 noches del 28 de diciembre al 1 de enero. Bream Bay tiene corrientes de resaca, así que báñate en la zona con socorristas junto a Ruakākā.",
+            "Tāwharanui Regional Park lo gestiona Auckland Council. El camping es solo para tiendas, no tiene electricidad, cuesta 18,50 NZD por adulto, permite 7 noches como máximo y no admite perros en ningún momento."
+          ],
+          "tips": [
+            "Puriri Bay: aguas resguardadas",
+            "Uretiti: báñate en la zona vigilada de Ruakākā",
+            "Tāwharanui: solo tiendas"
+          ]
+        },
+        {
+          "heading": "Coromandel: Waikawau Bay, Hahei y Hot Water Beach",
+          "body": [
+            "Elige Waikawau Bay por el mayor camping de playa de la península, y un holiday park en Hahei o Hot Water Beach por su famosa arena. Nuestra <a data-guide=\"camping-in-coromandel\">guía para acampar en Coromandel</a> cubre el resto de la península.",
+            "Waikawau Bay es el mayor camping del DOC, con 120 parcelas sin electricidad y 12 con electricidad, a 18 NZD por adulto y 21 NZD con electricidad, o 20 NZD y 23 NZD del 26 de diciembre al 8 de febrero. Las parcelas con electricidad exigen un Electrical <a data-guide=\"wof-registration-campervan-new-zealand\">Warrant of Fitness</a> vigente, y el camino de acceso es de tierra, estrecho y con curvas en algunos tramos.",
+            "Tasman Holiday Parks Hahei Beach cuesta desde 59 NZD para dos en una parcela sin electricidad y 79 NZD con electricidad a principios de marzo. Hot Water Beach TOP 10 está a 700 m de la playa, donde cavas tu poza en las dos horas anteriores y posteriores a la marea baja. Cooks Beach Resort cobra 66 NZD por una parcela con electricidad para dos y pide 6 noches del 24 de diciembre a principios de enero. Nuestra <a data-guide=\"hahei-hot-water-beach-camping\">guía para acampar en Hahei y Hot Water Beach</a> tiene los detalles."
+          ],
+          "tips": [
+            "Waikawau: camino de grava",
+            "Cava dos horas antes y después de la marea baja",
+            "Cooks Beach: 6 noches en temporada alta"
+          ]
+        },
+        {
+          "heading": "Bay of Plenty y la East Coast",
+          "body": [
+            "Para bañarte con niños, elige Ōhope. Ōhope Beach TOP 10 está frente a la playa en Port Ōhope, con 11 km de arena a un lado y Ōhiwa Harbour al otro, dos toboganes acuáticos y una piscina.",
+            "Waihi Beach y Papamoa Beach tienen cada uno un Tasman Holiday Parks. En Waihi no hay parcelas sin electricidad a principios de marzo, así que las tiendas ocupan una con electricidad. Papamoa tiene una parcela de tienda económica sin servicios a 49 NZD y parcelas con electricidad desde 119 NZD. El Beachside <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> de Mount Maunganui, gestionado por el ayuntamiento, está cerrado: lleva cerrado desde el corrimiento de tierras de Mauao del 22 de enero de 2026, sin fecha de reapertura, así que elige Papamoa.",
+            "Más adelante, el camping del DOC de Anaura Bay, a unos 67 km al norte de Gisborne y luego 8,7 km por Anaura Road, está junto a la playa a 15 NZD por adulto. No tiene baños, así que tienes que llevar un váter químico (de casete), y cierra desde el final de Semana Santa hasta el Labour Weekend. La bahía puede tener corrientes de resaca fuertes."
+          ],
+          "tips": [
+            "Ōhope: piscina y toboganes",
+            "El parque de Mount Maunganui está cerrado",
+            "Anaura Bay: lleva un váter"
+          ]
+        },
+        {
+          "heading": "La South Island: Abel Tasman, Golden Bay, la West Coast y los Catlins",
+          "body": [
+            "Elige Kaiteriteri para un camping grande en una playa donde bañarse, Tōtaranui para despertar en el parque nacional y Punakaiki para la West Coast. Nuestra guía de <a data-guide=\"nelson-abel-tasman-golden-bay\">Abel Tasman</a> cubre el parque en sí.",
+            "El camping de Kaiteriteri Recreation Reserve está justo en la playa y no se admiten mascotas en ninguna parte de la reserva. Marahau Beach Camp está junto a los taxis acuáticos y las excursiones en kayak. Pōhara Beach TOP 10 da directamente a la arena en Golden Bay, y Tāhuna Beach está a 4,5 km de Nelson, junto a Tāhunanui Beach.",
+            "Tōtaranui tiene 269 parcelas del DOC al otro lado de la carretera del camping respecto a la playa, con un mínimo de 40 NZD por noche del 26 de diciembre al 8 de febrero. Los últimos 12 km de acceso son estrechos, con curvas y sin asfaltar. Punakaiki Beach Camp tiene 30 parcelas con electricidad y un <a data-guide=\"camping-wastewater-rubbish-new-zealand\">punto de vaciado</a>, a un minuto a pie del mar y cerca de las Pancake Rocks. Descarta Purakaunui Bay en camper: el DOC lo considera inadecuado para campers y vehículos pesados, y no hay cobertura de móvil."
+          ],
+          "tips": [
+            "Kaiteriteri: sin mascotas",
+            "Tōtaranui: últimos 12 km sin asfaltar",
+            "Purakaunui: solo tienda o coche"
+          ],
+          "table": {
+            "caption": "Dos adultos una noche, el miércoles 3 de marzo de 2027, según las tarifas o la página de reservas de cada operador, consultadas en diciembre de 2026.",
+            "head": [
+              "Camping",
+              "Zona",
+              "Dos adultos por noche",
+              "Perros"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach Holiday Park",
+                "Nelson",
+                "74 NZD en tienda y 80 NZD con electricidad",
+                "No del 20 de diciembre al 31 de enero"
+              ],
+              [
+                "Kaiteriteri Recreation Reserve",
+                "Abel Tasman",
+                "Desde 79 NZD con electricidad",
+                "No se admiten"
+              ],
+              [
+                "Marahau Beach Camp",
+                "Abel Tasman",
+                "53 NZD en tienda y 58 NZD con electricidad",
+                "Del 8 de febrero al 1 de diciembre"
+              ],
+              [
+                "Tōtaranui (DOC)",
+                "Abel Tasman",
+                "36 NZD en tienda",
+                "No se admiten"
+              ],
+              [
+                "Pōhara Beach TOP 10",
+                "Golden Bay",
+                "Desde 70 NZD en tienda o con electricidad",
+                "Del 1 de marzo al 30 de noviembre"
+              ],
+              [
+                "Punakaiki Beach Camp",
+                "West Coast",
+                "52 NZD en tienda y 64 NZD con electricidad",
+                "No del 20 de diciembre al 20 de enero"
+              ],
+              [
+                "Purakaunui Bay (DOC)",
+                "Catlins",
+                "30 NZD en tienda",
+                "Con correa"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Reservas, perros y seguridad en la playa",
+          "body": [
+            "Reserva los campings de playa del DOC con la mayor antelación posible, porque el DOC no guarda plazas para quien no ha reservado. Pide reservar con mucha antelación del 1 de diciembre al 28 de febrero y en los fines de semana de días festivos. Nuestra <a data-guide=\"doc-campsites-sell-out-summer-new-zealand\">guía de campings del DOC que se agotan en verano</a> explica qué hacer cuando se han acabado tus fechas.",
+            "Báñate solo donde sea seguro y pregunta al encargado del camping si tienes dudas. La costa también está expuesta a <a data-guide=\"earthquake-tsunami-camping-new-zealand\">tsunamis</a>, así que aprende la ruta de evacuación del cartel del camping al llegar. Las avispas abundan de enero a abril en Te Paki, y el DOC sugiere llevar antihistamínico."
+          ],
+          "tips": [
+            "Reserva antes de ir",
+            "Aprende la ruta de evacuación de tsunamis",
+            "Avispas en el Far North"
+          ]
+        },
+        {
+          "heading": "Planifica campings de playa con KiwiCamping",
+          "body": [
+            "KiwiCamping muestra en el mapa los <a data-guide=\"doc-campsites-new-zealand-guide\">campings del DOC</a>, los holiday parks y los puntos de vaciado de toda la costa, con los servicios y las tarifas de cada uno. Añade las playas que te gusten a un viaje y verás la distancia entre ellas y el tiempo en cada parada, algo útil cuando se llega por una pista de grava.",
+            "No gestiona reservas ni conoce los cierres, así que reserva con el DOC o con el parque y consulta antes la página del operador. Es una app para iPhone."
+          ],
+          "tips": [
+            "Paradas en orden de ruta",
+            "El tiempo en cada playa",
+            "Reserva con el operador"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "¿Se puede acampar en la playa en Nueva Zelanda?",
+          "Casi nunca sobre la arena. Los campings de playa de esta guía están sobre hierba o bush detrás de la playa, y un cartel del ayuntamiento o del DOC resuelve cualquier otro sitio. Nuestra guía para pasar la noche aparcado en una playa explica las normas."
+        ],
+        [
+          "¿Cuáles son los mejores campings de playa de Nueva Zelanda?",
+          "Para una playa tranquila, reserva Rarawa en el Far North. Para un camping de playa grande y familiar, reserva Waikawau Bay en Coromandel. Para piscina y baño seguro con niños, elige Ōhope Beach TOP 10. En camper, escoge un holiday park, no un camping del DOC al final de una pista de grava."
+        ],
+        [
+          "¿Cuánto cuesta acampar en la playa en Nueva Zelanda?",
+          "Para dos adultos una noche a principios de marzo de 2027, los campings de playa del DOC cuestan de 30 NZD a 40 NZD y las parcelas de tienda de los holiday parks van desde 44 NZD en Matauri Bay hasta 74 NZD en Tāhuna Beach. Las parcelas con electricidad van desde 55 NZD en Ōhope hasta 119 NZD en Papamoa. Las fechas de vacaciones de verano cuestan más."
+        ],
+        [
+          "¿Se puede llevar un perro a un camping de playa en Nueva Zelanda?",
+          "En la mayoría de los del DOC no. Anaura Bay y Purakaunui Bay admiten perros con correa, pero los demás campings de playa del DOC de esta guía no. Varios holiday parks admiten perros fuera de las semanas de verano, a menudo solo si preguntas antes."
+        ],
+        [
+          "¿Está abierto el Mount Maunganui Beachside Holiday Park?",
+          "No. Está cerrado desde el corrimiento de tierras de Mauao del 22 de enero de 2026, sin fecha de reapertura y sin reservas futuras. Acampa en Papamoa Beach y consulta la página del propio parque antes de organizar el viaje en torno a él."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: camping de Tapotupotu"
+        },
+        {
+          "label": "DOC: camping de Kapowairua (Spirits Bay)"
+        },
+        {
+          "label": "DOC: camping de Puriri Bay"
+        },
+        {
+          "label": "DOC: camping de Uretiti Beach"
+        },
+        {
+          "label": "DOC: camping de Anaura Bay"
+        },
+        {
+          "label": "Auckland Council: camping de Tāwharanui"
+        },
+        {
+          "label": "Matauri Bay Holiday Park: tarifas por temporada"
+        },
+        {
+          "label": "Tasman Holiday Parks: Waihi Beach"
+        },
+        {
+          "label": "Tasman Holiday Parks: Papamoa Beach"
+        },
+        {
+          "label": "Experience Kaiteriteri: camping"
+        },
+        {
+          "label": "Pōhara Beach TOP 10: reserva online"
+        },
+        {
+          "label": "DOC: camping de Rarawa Beach"
+        },
+        {
+          "label": "DOC: camping de Maitai Bay"
+        },
+        {
+          "label": "DOC: camping de Waikawau Bay"
+        },
+        {
+          "label": "DOC: camping de Tōtaranui"
+        },
+        {
+          "label": "DOC: camping de Purakaunui Bay"
+        },
+        {
+          "label": "Thames-Coromandel District Council: acampada libre"
+        },
+        {
+          "label": "Hampshire Holiday Parks: Hot Water Beach TOP 10"
+        },
+        {
+          "label": "Tasman Holiday Parks: Hahei Beach"
+        },
+        {
+          "label": "Cooks Beach Resort: términos y condiciones"
+        },
+        {
+          "label": "Ōhope Beach TOP 10"
+        },
+        {
+          "label": "Mount Maunganui Beachside Holiday Park"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park"
+        },
+        {
+          "label": "Marahau Beach Camp"
+        },
+        {
+          "label": "Punakaiki Beach Camp: parcelas"
+        }
+      ]
+    },
+    "camping-napier-hawkes-bay": {
+      "title": "Acampar en Napier y Hawke's Bay 2027: holiday parks, zonas gratuitas y campings de playa",
+      "description": "Dónde acampar en Napier y Hawke's Bay: holiday parks desde 40 NZD la noche para dos, zonas gratuitas para vehículos self-contained, campings de playa en Waipatiki y Waimārama, y qué está cerrado en Cape Kidnappers.",
+      "region": "Hawke's Bay",
+      "imageAlt": "Napier vista desde Bluff Hill, con los edificios bajos y los árboles de la ciudad debajo y el azul del Pacífico curvándose hacia el promontorio lejano de Cape Kidnappers",
+      "intro": "Para acampar en Napier, alójate en Kennedy Park Resort si quieres estar cerca de la ciudad, en Napier Beach TOP 10 o Waipatiki si quieres la arena a la puerta, y usa un aparcamiento municipal solo si tu camper tiene el certificado self-contained. Las parcelas de los holiday parks (campings privados con cabañas y servicios) cuestan entre 40 NZD y 72 NZD la noche para dos adultos a principios de marzo. A continuación verás qué parque va mejor a cada viajero, las zonas gratuitas cerca de Te Awanga, los campings gratuitos del DOC (Department of Conservation, el organismo público que gestiona los parques y espacios protegidos de Nueva Zelanda) y cómo está Cape Kidnappers.",
+      "sections": [
+        {
+          "heading": "Dónde acampar en Napier: elige según tu vehículo",
+          "body": [
+            "Elige un holiday park si tienes tienda, coche o una camper sin la etiqueta verde, y un aparcamiento municipal solo si tienes la etiqueta y quieres pasar una o dos noches cerca del agua. El Napier City Council (el ayuntamiento) indica que los vehículos que no son <a data-guide=\"self-contained-campervan-green-warrant\">self-contained certificados</a> deben usar otro alojamiento, y cita Kennedy Park Resort, Westshore Holiday Park, Bay View Hotel and Holiday Park, Napier Beach TOP 10 y el parque de la NZMCA en Meeanee, que es solo para socios de la NZMCA.",
+            "Los precios suben en las vacaciones de verano y algunos parques exigen una estancia mínima en esas fechas, así que reserva con tiempo para finales de diciembre y enero."
+          ],
+          "tips": [
+            "Tienda o coche: holiday park",
+            "Etiqueta verde: aparcamiento municipal",
+            "Reserva pronto en verano"
+          ]
+        },
+        {
+          "heading": "Comparativa de holiday parks de Napier y Hawke's Bay",
+          "body": [
+            "Kennedy Park Resort es la opción práctica para la mayoría, Napier Beach TOP 10 es la de playa cerca de la ciudad, y Waimārama o Waipatiki son para unas vacaciones de playa más tranquilas. Tienda significa parcela sin electricidad.",
+            "Kennedy Park tiene 92 parcelas con electricidad y 78 para tienda, una piscina climatizada, un restaurante y un punto de vaciado, y no admite mascotas. Westshore está a un paseo de Westshore Beach, con vigilancia de socorristas en verano, y tiene la pasarela del Ahuriri Estuary en su límite. Napier Beach TOP 10 da directamente a la playa, con duchas compartidas a 1 NZD por 5 minutos. Bay View Hotel and <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> es la opción más barata a su lado."
+          ],
+          "tips": [
+            "Base en la ciudad: Kennedy Park",
+            "Playa: Napier Beach TOP 10",
+            "Lo más barato cerca: Bay View"
+          ],
+          "table": {
+            "caption": "Dos adultos una noche el miércoles 3 de marzo de 2027, según las tarifas o la página de reservas de cada parque, comprobadas en diciembre de 2026. Las distancias son en coche desde la i-SITE (oficina de turismo) de Napier en Marine Parade, según el cálculo de rutas de OSRM. Cuenta con más tiempo en camper.",
+            "head": [
+              "Parque",
+              "Desde Napier",
+              "Dos adultos por noche",
+              "Ideal para"
+            ],
+            "rows": [
+              [
+                "Kennedy Park Resort",
+                "3 km",
+                "60 NZD tienda, 65 NZD con electricidad",
+                "Base en la ciudad, piscina"
+              ],
+              [
+                "Westshore Holiday Park",
+                "6 km",
+                "Desde 50 NZD con electricidad",
+                "Westshore Beach"
+              ],
+              [
+                "Napier Beach TOP 10",
+                "12 km",
+                "69 NZD tienda, 71 NZD con electricidad",
+                "Parcelas en la playa"
+              ],
+              [
+                "Bay View Hotel and Holiday Park",
+                "13 km",
+                "40 NZD tienda, 50 NZD con electricidad",
+                "Precio bajo"
+              ],
+              [
+                "Waipatiki Beach Holiday Park",
+                "37 km",
+                "60 NZD tienda, 68 NZD con electricidad",
+                "Playa a 150 m"
+              ],
+              [
+                "Te Awanga Point Holiday Park",
+                "21 km",
+                "Llama al parque",
+                "Cerca de Cape Kidnappers"
+              ],
+              [
+                "Waimārama Holiday Park",
+                "44 km",
+                "50 NZD tienda, 60 NZD con electricidad",
+                "Vacaciones de playa, perros"
+              ],
+              [
+                "Hastings TOP 10",
+                "22 km",
+                "55 NZD tienda, 60 NZD con electricidad",
+                "Piscina, jacuzzis"
+              ],
+              [
+                "Havelock North Holiday Park",
+                "23 km",
+                "70 NZD tienda o con electricidad",
+                "Piscina climatizada, toboganes de agua"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Acampar cerca de Cape Kidnappers: Te Awanga, Haumoana y Clifton",
+          "body": [
+            "Alójate en Te Awanga o Haumoana para estar cerca del cabo, porque el Clifton Motor Camp, al inicio de la ruta, ha cerrado de forma definitiva. El Hastings District Council (el ayuntamiento) dice que el camping cerró en julio de 2026 al terminar el contrato de arrendamiento y tras un informe geotécnico que halló un grave riesgo de desprendimiento, así que no te fíes de los listados antiguos.",
+            "Te Awanga Point Holiday Park, en Kuku Street, tiene parcelas con electricidad y para tienda, así que llama antes para consultar precio y disponibilidad. Para un vehículo <a data-guide=\"self-contained-campervan-green-warrant\">self-contained certificado</a>, el ayuntamiento permite aparcar de noche en Clifton Road Reserve, una zona frente a la playa con baños entre Haumoana y Te Awanga, y en Haumoana Domain, junto al río Tukituki, un máximo de dos noches al mes en cada una. No indica ninguna tarifa. Las tiendas y las furgonetas sin certificado deben usar un holiday park.",
+            "El paseo por la playa de Clifton al cabo está cerrado: el ayuntamiento lo cerró tras un desprendimiento el 11 de diciembre de 2026, hasta nuevo aviso, y volverá a evaluarlo la semana del 5 de enero de 2027. Consulta la página de Clifton Beach del ayuntamiento antes de ir. Cuando la ruta está abierta, solo se puede hacer con marea baja. La playa está expuesta a deslizamientos y caída de rocas, y el DOC califica el riesgo de real y significativo. El DOC indica que hay que salir de Clifton al menos 2 horas y 30 minutos antes de la marea baja y salir del cabo como máximo 1 hora y 30 minutos después. Una excursión por tierra es la otra forma de ver los alcatraces, y en la ruta no se admiten perros."
+          ],
+          "tips": [
+            "Clifton Motor Camp: cerrado",
+            "Playa de Clifton: cerrada hasta nuevo aviso",
+            "Terrenos municipales: solo self-contained"
+          ]
+        },
+        {
+          "heading": "Campings de playa: Bay View, Waipatiki y Waimārama",
+          "body": [
+            "Elige Napier Beach TOP 10 para un camping de playa a un cuarto de hora de la ciudad, Waipatiki para un parque frente a la playa a 37 km y unos 55 minutos al norte, y Waimārama para una playa al sur. Los dos más alejados están en carreteras con curvas, así que cuenta con más tiempo si llevas caravana.",
+            "Waipatiki Beach <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, en Tangoio, tiene parcelas con electricidad y para tienda, y cabañas a 150 m de la arena, cobra por adulto (30 NZD tienda y 34 NZD con electricidad a principios de marzo) y no admite mascotas. Waimārama Holiday Park tiene parcelas con electricidad y para tienda a 25 NZD y 30 NZD por adulto, y admite perros con correa. Las duchas cuestan 1 NZD por 5 minutos. Reserva con tiempo para Navidad y principios de enero."
+          ],
+          "tips": [
+            "Bay View: 15 minutos",
+            "Waipatiki: no admite mascotas",
+            "Waimārama: admite perros"
+          ]
+        },
+        {
+          "heading": "Acampada libre y campings del DOC",
+          "body": [
+            "Napier solo permite vehículos self-contained certificados, y solo en una corta lista de aparcamientos: el Pump Track en Ellison Street (tres noches), Te Karaka en Perfume Point, el extremo norte de Marine Parade y el aparcamiento del National Aquarium (dos noches cada uno, el del Aquarium de 17:30 a 7:30). Están prohibidas las tiendas, los fuegos y el alcohol, y nadie puede hacer acampada libre más de 10 noches de cada 30 en terrenos municipales. Nuestra guía de <a data-guide=\"freedom-camping-napier-hastings\">acampada libre en Napier</a> y Hastings recoge todas las normas.",
+            "Si llevas tienda, la opción gratuita es el DOC. Ninguno de los tres siguientes admite reservas, y en todos está prohibido hacer fuego. Los <a data-guide=\"camping-wastewater-rubbish-new-zealand\">puntos de vaciado</a> públicos de Napier están en 7 Domain Road, en Westshore, en el aparcamiento del Pump Track y en 104A Latham Street, en Marewa."
+          ],
+          "tips": [
+            "Napier: cuatro aparcamientos señalizados",
+            "Tres puntos de vaciado públicos",
+            "Los campings del DOC son gratuitos"
+          ],
+          "table": {
+            "caption": "Campings gratuitos del DOC al alcance de Napier, según las páginas del DOC, comprobadas en diciembre de 2026.",
+            "head": [
+              "Camping del DOC",
+              "Dónde",
+              "Conviene saber"
+            ],
+            "rows": [
+              [
+                "Lake Tūtira",
+                "A unos 31 km al norte de Bay View",
+                "Baño y kayak, no se admiten perros"
+              ],
+              [
+                "Waikari River Mouth",
+                "A cerca de 1 h 15 al norte",
+                "10 parcelas para tienda, sin autocaravanas grandes"
+              ],
+              [
+                "Kuripapango (Ox Bow)",
+                "A 60 km tierra adentro",
+                "50 parcelas junto al río Ngaruroro, acceso de grava"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hastings y Havelock North",
+          "body": [
+            "Alójate en Hastings o Havelock North si tus días son de bodegas, bicicleta y Te Mata Peak, y no del paseo marítimo de Napier. Los dos están a unos 25 minutos en coche de Marine Parade.",
+            "Hastings TOP 10 tiene parcelas con electricidad y para tienda, una piscina exterior, dos jacuzzis privados y alquiler de bicicletas, y solo admite mascotas en las parcelas de acampada en ciertas fechas y previo acuerdo. Havelock North Holiday Park tiene una piscina climatizada de temporada, toboganes de agua y alquiler de bicicletas cerca del pueblo, y los perros pagan 5 NZD por noche fuera de su veto de verano. Nuestra <a data-guide=\"hawkes-bay-wairarapa-wine-trail-campervan\">guía de la ruta del vino de Hawke's Bay y Wairarapa</a> recoge las bodegas y las normas sobre alcohol al volante."
+          ],
+          "tips": [
+            "Hastings: jacuzzis",
+            "Havelock North: toboganes de agua",
+            "Base para vino y bicicleta"
+          ]
+        },
+        {
+          "heading": "Cómo llegar y seguir",
+          "body": [
+            "Napier está a unos 145 km y 2 h 10 en coche de Taupō, a unos 120 km y 1 h 40 de Wairoa y a unos 217 km y 2 h 55 de Gisborne. Cuenta con más tiempo en camper y consulta el Journey Planner de la NZTA (la agencia de transporte de Nueva Zelanda) para la carretera Napier-Taupō.",
+            "Nuestras guías de viaje de Wellington a Napier y de <a data-guide=\"auckland-to-napier-drive-guide\">Auckland a Napier</a> cubren los trayectos largos de llegada. Si llegas por la costa este, la guía de la Pacific Coast Highway recoge las noches entre Waihi y Napier, y nuestra guía para acampar en Taupō cubre el otro extremo de la carretera del interior."
+          ],
+          "tips": [
+            "Taupō: unas 2 h 10",
+            "Wairoa: unas 1 h 40",
+            "Gisborne: unas 2 h 55"
+          ]
+        },
+        {
+          "heading": "Planifica Napier y Hawke's Bay en KiwiCamping",
+          "body": [
+            "KiwiCamping sitúa en el mapa los holiday parks, los puntos de vaciado y las zonas de <a data-guide=\"freedom-camping-new-zealand-guide\">acampada libre</a> de Napier, Hastings y la costa. Añade tus noches por orden y el viaje te muestra la distancia entre cada parada y el tiempo en cada una.",
+            "No gestiona reservas ni conoce los cierres ni el certificado de tu vehículo, así que reserva en el propio parque y consulta las páginas del ayuntamiento. Es una app para iPhone."
+          ],
+          "tips": [
+            "Paradas en orden de ruta",
+            "Tiempo en cada parque",
+            "Reserva en el parque"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "¿Dónde puedo acampar en Napier?",
+          "En un holiday park, o en un vehículo self-contained certificado en uno de los cuatro aparcamientos municipales. Kennedy Park Resort es el parque más cercano al centro, a unos 3 km en coche, y dos adultos pagan desde 60 NZD la noche con tienda. El Napier City Council permite la acampada libre en los aparcamientos del Pump Track, Te Karaka, Marine Parade norte y National Aquarium."
+        ],
+        [
+          "¿Hay acampada gratuita cerca de Napier?",
+          "Sí. Los vehículos self-contained certificados pueden usar los cuatro aparcamientos señalizados de Napier y, en el distrito de Hastings, zonas como Clifton Road en Te Awanga y Haumoana Domain durante dos noches al mes. Con tienda, las opciones gratuitas son campings del DOC como Lake Tūtira, al norte de Bay View."
+        ],
+        [
+          "¿Cuál es el mejor holiday park de Napier?",
+          "Kennedy Park Resort si quieres un parque grande cerca de la ciudad con piscina climatizada. Westshore Holiday Park si quieres ir andando a Westshore Beach. Napier Beach TOP 10 si quieres parcelas en la playa, a unos 12 km al norte."
+        ],
+        [
+          "¿Puedo acampar con mi perro en Napier?",
+          "No en todos los parques. Kennedy Park y Waipatiki no admiten mascotas. Napier Beach TOP 10 no admite perros del 20 de diciembre al 15 de febrero, y Havelock North Holiday Park del 20 de diciembre al 31 de enero. Westshore admite mascotas previo acuerdo, y Waimārama Holiday Park admite perros."
+        ],
+        [
+          "¿Puedo ir andando a Cape Kidnappers desde un camping?",
+          "Comprueba antes de planearlo. El ayuntamiento cerró la playa de Clifton, la ruta a pie, tras un desprendimiento el 11 de diciembre de 2026, hasta nuevo aviso. El Clifton Motor Camp, al inicio de la ruta, ha cerrado definitivamente. Los lugares más cercanos para alojarte son Clifton Road Reserve para vehículos self-contained y Te Awanga Point Holiday Park."
+        ],
+        [
+          "¿Cuántos días hacen falta en Napier?",
+          "Con dos noches ves el centro art déco, Marine Parade y una excursión a Te Mata Peak o a las bodegas. Añade una noche si quieres un camping de playa en Waipatiki o Waimārama."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Bay View Hotel and Holiday Park"
+        },
+        {
+          "label": "Waimārama Holiday Park: precios"
+        },
+        {
+          "label": "Hastings District Council: cierre de Clifton Beach y del motor camp"
+        },
+        {
+          "label": "Hastings District Council: aparcamiento nocturno para vehículos self-contained"
+        },
+        {
+          "label": "DOC: camping de Lake Tūtira"
+        },
+        {
+          "label": "DOC: camping de Waikari River Mouth"
+        },
+        {
+          "label": "DOC: camping de Kuripapango (Ox Bow)"
+        },
+        {
+          "label": "Napier City Council: normas de acampada libre"
+        },
+        {
+          "label": "Kennedy Park Resort"
+        },
+        {
+          "label": "Kennedy Park Resort: parcelas con electricidad"
+        },
+        {
+          "label": "Kennedy Park Resort: parcelas sin electricidad"
+        },
+        {
+          "label": "Westshore Holiday Park"
+        },
+        {
+          "label": "Napier Beach TOP 10 Holiday Park"
+        },
+        {
+          "label": "Napier Beach TOP 10: parcelas con electricidad"
+        },
+        {
+          "label": "Waipatiki Beach Holiday Park"
+        },
+        {
+          "label": "Hastings TOP 10 Holiday Park"
+        },
+        {
+          "label": "Havelock North Holiday Park"
+        },
+        {
+          "label": "DOC: ruta de Cape Kidnappers/Te Kauwae-a-Māui"
+        },
+        {
+          "label": "DOC: reserva de alcatraces de Cape Kidnappers/Te Kauwae-a-Māui"
+        },
+        {
+          "label": "Cálculo de rutas de OSRM con datos de OpenStreetMap (calculado el 22 de diciembre de 2026)"
         }
       ]
     }
