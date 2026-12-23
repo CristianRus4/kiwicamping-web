@@ -74,7 +74,7 @@ export const freedomTownArticles: Article[] = [
   a({
     slug: "freedom-camping-nelson",
     title: "Freedom Camping in Nelson: Where You Can Stay",
-    description: "Where campervans can park overnight in Nelson: the council's Responsible Camping Bylaw, the central car parks, night limits, what is banned, DOC land nearby and the holiday parks to use instead.",
+    description: "Where campervans can park overnight in Nelson: the council's Responsible Camping Bylaw, the signed overnight sites, night limits, what is banned, DOC land nearby and the holiday parks to use instead.",
     category: "Rules & safety",
     region: "Nelson Tasman",
     places: ["Nelson", "Richmond", "Atawhai", "Maitai Valley", "Tāhunanui"],
@@ -82,35 +82,35 @@ export const freedomTownArticles: Article[] = [
     related: ["freedom-camping-rules-new-zealand", "self-contained-campervan-green-warrant", "freedom-camping-tasman-2026", "nelson-abel-tasman-golden-bay", "holiday-parks-new-zealand-guide"],
     hubs: ["camping/nelson-tasman", "freedom-camping/nelson-lakes", "freedom-camping/motueka"],
     intro:
-      "Nelson City Council allows overnight camping in a campervan only in signed car parks near the centre, and has done so under a new Responsible Camping Bylaw since 1 October 2025. The city is strict outside those places: no camping in tents, no camping in the parks and reserves, and short stays wherever it is allowed. The reliable options are a signed central car park for a certified self-contained vehicle or one of the holiday parks around the bay.",
+      "Nelson City Council lets certified self-contained campervans stay overnight at a handful of signed sites, under a Responsible Camping Bylaw in force since 1 October 2025, and Buxton also has room for some vehicles that are not self-contained. The city is strict outside those places: no camping in tents or in other parks and reserves. A stay runs to 2 nights in a row, at most twice in a calendar month. If that does not suit, use one of the holiday parks around the bay.",
     sections: [
       s("What the council's bylaw does", [
         "The Responsible Camping Bylaw replaced the older 2017 Freedom Camping Bylaw, and the council adopted it in July 2025 and brought it into force on 1 October 2025. It keeps the same basic idea as before: overnight stays are allowed only in a small set of listed places, each with its own vehicle limit, and everywhere else on council land is closed to camping.",
         "A night under the bylaw runs from 10pm to 7am, and stays at the listed places are short, usually a couple of nights at a time. The council's page and the signs at each car park carry the exact limit, which has changed with the bylaw, so treat the numbers on the sign as the rule.",
       ], ["Listed places only", "Night means 10pm to 7am", "The sign states the limit"]),
       s("Where you can park", [
-        "The council's central-city car parks carry the freedom camping spaces: Buxton Car Park, Montgomery Car Park and Wakatu Car Park are the ones that have appeared on its lists, close to toilets and the centre of town. The council has added spaces in the central car parks while closing others, including Kinzett Terrace, Isel Park and the Maitai cricket ground, which are among the places that earlier lists used to include.",
-        "Spaces are limited, and the vehicle numbers differ from one car park to the next. Buxton has also had a small number of spaces for vehicles that are not certified self-contained, which the council introduced with the new bylaw; the number has been quoted differently by different council documents, so check the current figure on the council's page before relying on it. Arrive early in summer, when the central car parks fill before dark.",
-      ], ["Central car parks only", "A few non-certified spaces at Buxton, check the number", "Arrive early in summer"]),
+        "Five signed sites take certified self-contained vehicles. Wakapuaka Reserve has room for 3, Buxton for 20, Wakatu for 19 and Montgomery for 31, though Montgomery is out on Friday and Saturday nights. At QEII Drive Gardens you must keep to the sealed area. The council has closed some places that earlier lists included, such as Kinzett Terrace, Isel Park and the Maitai cricket ground.",
+        "A vehicle without self-containment certification has one option, a separate set of 10 spaces at Buxton. Whichever site you pick, you may sleep there 2 nights running and come back only once more that calendar month. Arrive early in summer, when spaces fill before dark.",
+      ], ["Five signed council sites", "10 Buxton spaces without certification", "Arrive early in summer"]),
       s("Where you cannot", [
         "Camping in tents is not allowed on council land, and neither is camping in the parks and reserves around the city, the Maitai Valley, the foreshore at Tāhunanui or the beach car parks, which is the kind of place visitors expect to find a spot. Anywhere not on the council's list should be treated as closed.",
         "The council patrols and enforces the bylaw, and a breach can bring a $400 fine for camping where it is not allowed, with $800 for damage or waste under the national fees from the Freedom Camping (Penalties for Infringement Offences) Regulations 2023. In a rental, the notice reaches the hire company first, and they bill you.",
       ], ["No tents on council land", "Parks, reserves and beaches: closed", "$400 for most breaches"]),
       s("Dump stations and the next town", [
-        "The council lists free public dump stations for campervans on its camping page, and Nelson sits on the route between the ferry at Picton and the west coast, so it is a natural place to empty tanks and refill water. The guide to wastewater and rubbish explains the etiquette.",
-        "If the central car parks are full, the next tier is Richmond and Tasman District, whose rules are different, so read Tasman District Council's page before you drive on. The holiday parks around Tāhunanui and Richmond are the dependable alternative in January.",
-      ], ["Free public dump stations", "Richmond is a different council", "Holiday parks fill in January"]),
+        "The council points campervans to a single free public dump station, run at NPD on St Vincent Street, and Nelson sits on the route between the ferry at Picton and the west coast, so it is a natural place to empty tanks and refill water. The guide to wastewater and rubbish explains the etiquette.",
+        "If the council sites are full, the next tier is Richmond and Tasman District, whose rules are different, so read Tasman District Council's page before you drive on. The holiday parks around Tāhunanui and Richmond are the dependable alternative in January.",
+      ], ["One public dump station: NPD", "Richmond is a different council", "Holiday parks fill in January"]),
       s("DOC land near Nelson", [
         "Conservation land around Nelson is in Nelson Lakes National Park, the Abel Tasman and Kahurangi parks and the Richmond Range. KiwiCamping's DOC data (11 August 2026) lists 37 DOC campsites in Nelson Tasman, 35 of them with a fee and 31 bookable online through DOC, with adult nightly rates from $10 to $31, but only 8 have campervan access and 26 are reached on foot or by boat.",
         "DOC's freedom camping notices cover 8 places around Nelson Lakes and 7 around Motueka, and they are DOC's rules, separate from the council's. The Nelson, Abel Tasman and Golden Bay guide covers the wider route.",
       ], ["37 DOC campsites in Nelson Tasman", "Only 8 with campervan access", "DOC notices are separate from the council's"]),
       s("Using KiwiCamping around Nelson", [
-        "KiwiCamping shows the DOC campsites and huts in Nelson Tasman, holiday parks with their facilities and dump stations, with filters for campervan access. It does not hold the council's central car parks, so the council page is the source for those.",
+        "KiwiCamping shows the DOC campsites and huts in Nelson Tasman, holiday parks with their facilities and dump stations, with filters for campervan access. It does not hold the council's overnight sites, so the council page is the source for those.",
         "Add the Nelson night to a trip with its date and a holiday park as the fallback, and read the distance to the next stop, whether that is Abel Tasman, Golden Bay or the drive south. Saved Nelson places and guides open offline, which helps on the Takaka Hill, though the map, routes, weather and photos wait for a connection. It is free to download, with in-app purchases.",
-      ], ["Council car parks: use the council's page", "Save a holiday park as the fallback", "Saved places stay on the phone"], undefined, true),
+      ], ["Council sites: use the council's page", "Save a holiday park as the fallback", "Saved places stay on the phone"], undefined, true),
     ],
     faq: [
-      ["Can I freedom camp in Nelson?", "Only in the signed central car parks the council lists, such as Buxton and Montgomery, with short stays and limited spaces. Parks, reserves, beaches and tent camping are not allowed."],
+      ["Can I freedom camp in Nelson?", "Yes, if your vehicle is certified self-contained: Wakapuaka Reserve (3 spaces), Buxton (20), Montgomery (31, not Friday or Saturday nights), the sealed area at QEII Drive Gardens and Wakatu (19). Buxton has 10 more spaces for other vehicles. The limit is 2 nights in a row, twice a calendar month at most. Tents and unlisted parks, reserves and beaches are out."],
       ["When did Nelson's camping rules change?", "The Responsible Camping Bylaw came into force on 1 October 2025 and replaced the 2017 bylaw. Check the sign at each car park for the current limit."],
     ],
     sources: [
