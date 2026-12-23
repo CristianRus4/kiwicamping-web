@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
+import { fork } from "node:child_process";
+import { once } from "node:events";
 import { access, cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { startProdServer } from "vinext/server/prod-server";
 // Run under tsx (`npm run export`), so the site's own TypeScript is the single source: the route
 // manifest decides what is exported, the registry decides each page's language.
 import { APP_STORE_URL, SITE_URL } from "../lib/site.ts";
@@ -52,7 +53,13 @@ await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 await cp(resolve(root, "dist/client"), output, { recursive: true });
 
-const {server,port}=await startProdServer({port:0,host:"127.0.0.1",outDir:resolve(root,"dist"),noCompression:true,purpose:"prerender"});
+// The built server runs in its own plain node process: this script runs under tsx, which must not load it
+// (scripts/render-server.mjs says why). An empty execArgv keeps tsx's loader out of the child.
+const renderer = fork(resolve(root, "scripts/render-server.mjs"), [], { cwd: root, execArgv: [] });
+const [{ port }] = await Promise.race([
+  once(renderer, "message"),
+  once(renderer, "exit").then(([code, signal]) => { throw new Error(`The page server stopped before it was ready (${signal ?? `exit code ${code}`})`); }),
+]);
 
 // The root layout renders a single <html> element for every route, so it says English everywhere.
 // Each exported file knows its own edition, so the tag (lang and dir) is corrected here from the registry.
@@ -173,7 +180,7 @@ await writeFile(resolve(output, "404.html"), `<!doctype html>
 <body><main><h1>Page not found</h1><p><a href="${basePath || ""}/">Return to ${siteName}</a></p></main></body>
 </html>
 `);
-await new Promise((resolveClose,reject)=>server.close(error=>error?reject(error):resolveClose()));
+renderer.disconnect();
 
 for (const route of htmlRoutes) {
   const html = await readFile(outputPath(route), "utf8");
