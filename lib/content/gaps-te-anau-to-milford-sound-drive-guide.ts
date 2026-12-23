@@ -8,7 +8,7 @@ const s = (heading: string, body: string[], tips?: string[], table?: ArticleTabl
  * records what each page said and what could not be confirmed.
  */
 export const faq = [
-  ["How long does it take to drive from Te Anau to Milford Sound?", "Allow about 2 hours 30 by car each way without stops, which is DOC's advice, and longer in a campervan. With short walks, parking and a cruise it fills a whole day."],
+  ["How long does it take to drive from Te Anau to Milford Sound?", "About 2 to 2.5 hours by car each way without stops, and longer in a campervan. DOC's advice is to allow 2.5 hours. With short walks, parking and a cruise it fills a whole day."],
   ["Can you drive to Milford Sound yourself in a campervan?", "Yes. State Highway 94 is shared by cars, coaches and campervans. It is narrow and winding after The Divide, the Homer Tunnel is steep, and in winter you may need chains. Check your hire agreement and the road status first."],
   ["Can you stay overnight in a campervan at Milford Sound?", "Only at Milford Sound Lodge, which has 20 powered sites for self-contained vehicles and is typically full from October to April. Otherwise book a DOC campsite on the Milford Road, the nearest being Cascade Creek, about 50 km back."],
   ["Is there fuel on the Milford Road?", "No. There are no fuel stations or shops between Te Anau and Milford Sound, so leave Te Anau with a full tank."],
@@ -20,7 +20,7 @@ export const article = a({
   slug: "te-anau-to-milford-sound-drive-guide",
   publishAt: "2027-01-26",
   title: "Te Anau to Milford Sound Drive 2027: Stops, Time, Parking and Campsites",
-  description: "Te Anau to Milford Sound is 120 km, about 2 h 30 by car each way. The Milford Road stops in order, DOC campsites at $18 an adult, Milford parking fees and when to leave.",
+  description: "Te Anau to Milford Sound is 120 km, about 2 to 2.5 hours by car each way. The Milford Road stops in order, DOC campsites at $18 an adult, Milford parking fees and when to leave.",
   category: "Road trips",
   region: "Fiordland",
   places: ["Te Anau", "Eglinton Valley", "Mirror Lakes", "Knobs Flat", "The Divide", "Homer Tunnel", "Milford Sound"],
@@ -28,12 +28,12 @@ export const article = a({
   related: ["queenstown-to-milford-sound-drive-guide", "camping-in-te-anau", "freedom-camping-te-anau", "fiordland-camping-road-trip", "milford-track-2026-27-huts-booking-fees", "routeburn-track-camping-2026-27", "winter-driving-new-zealand-campervan"],
   hubs: ["camping/fiordland"],
   intro:
-    "The drive from Te Anau to Milford Sound is 120 km on State Highway 94, and DOC says to allow about 2 hours 30 each way by car without stops. Give it the whole day, fill the tank in town and leave early enough for Mirror Lakes, the Lake Gunn walk and any wait at the Homer Tunnel before your cruise. To sleep along the way, book one of the seven DOC campsites at $18 an adult.",
+    "The drive from Te Anau to Milford Sound is 120 km on State Highway 94, about 2 to 2.5 hours each way by car without stops. Give it the whole day, fill the tank in town and leave early enough for Mirror Lakes, the Lake Gunn walk and any wait at the Homer Tunnel before your cruise. To sleep along the way, book one of the seven DOC campsites at $18 an adult.",
   sections: [
     s("How long the drive takes and when to leave", [
-      "Allow about 2 hours 30 each way, and more in a campervan or if you stop. DOC says the journey takes longer than many visitors expect and to allow more time than Google or other journey planners advise. The Homer Tunnel's traffic lights can add up to 20 minutes.",
+      "Allow about 2 to 2.5 hours each way without stops, and more in a campervan. DOC says the journey takes longer than many visitors expect and to allow more time than Google or other journey planners advise. The Homer Tunnel's traffic lights can add up to 20 minutes.",
       "The busiest time for traffic and parking is between 9.30 am and 1.30 pm, mostly from October to April, and DOC suggests arriving after 1.30 pm to avoid the crowds. For a cruise around 3 pm, leave Te Anau by 10 am: that covers the drive, an hour to park and walk to the terminal, and about an hour and a half of stops. Cruise check-in is usually 20 minutes before departure, so confirm it with your operator.",
-    ], ["120 km, about 2 h 30 each way", "Arrive after 1.30 pm for fewer crowds", "Allow an hour to park and walk in"]),
+    ], ["120 km, about 2 to 2.5 hours each way", "Arrive after 1.30 pm for fewer crowds", "Allow an hour to park and walk in"]),
     s("Stops from Te Anau to Milford Sound, in order", [
       "Mirror Lakes, Lake Gunn and The Chasm are the stops for almost everyone, and Key Summit is the one for walkers with half a day. The distances run north from Te Anau, so you can tick them off against your trip meter.",
       "Save the Pops View lookout over the Hollyford Valley for the drive home. At Monkey Creek watch for whio (blue duck) and kea, and do not feed them: human food harms kea.",
