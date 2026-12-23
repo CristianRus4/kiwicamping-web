@@ -277,3 +277,5 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-02-04 | otago-central-rail-trail-camping | scheduled |
 | 2027-02-05 | queenstown-to-invercargill-drive-guide | scheduled |
 | 2027-02-06 | lord-of-the-rings-locations-campervan-route | scheduled |
+| 2027-02-07 | new-zealand-and-australia-one-trip | scheduled |
+| 2027-02-08 | travel-new-zealand-without-a-car | scheduled |
