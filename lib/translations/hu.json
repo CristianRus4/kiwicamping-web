@@ -323,7 +323,9 @@
     "camping-in-rotorua": "Mentsd el a városi parkot, egy tavi éjszakát és a Taupō vagy Tauranga felé vezető szakaszt megállóként a <a>KiwiCamping alkalmazásban</a>, hogy lásd az egyes útszakaszokat és az időjárás-előrejelzést minden éjszakára.",
     "tekapo-to-queenstown-drive-guide": "Add hozzá Tekapót, Twizelt, Ōmāramát, Cromwellt és Queenstownt megállóként a <a>KiwiCamping alkalmazásban</a>, hogy lásd az egyes szakaszok távolságát és előrejelzését.",
     "best-beach-campsites-new-zealand": "Az útvonaladon lévő strandokhoz a <a>KiwiCamping alkalmazás</a> térképre teszi a part menti DOC kempingeket és nyaralóparkokat, mindegyik helyszín felszereltségével és díjaival, így látod, melyik van kavicsút végén.",
-    "camping-napier-hawkes-bay": "Napieri éjszakáid összeállításához a <a>KiwiCamping alkalmazás</a> megmutatja a nyaralóparkokat, ürítőállomásokat és szabad kempingezési területeket Hawke's Bayben, az egyik megállótól a következőig mért távolsággal."
+    "camping-napier-hawkes-bay": "Napieri éjszakáid összeállításához a <a>KiwiCamping alkalmazás</a> megmutatja a nyaralóparkokat, ürítőállomásokat és szabad kempingezési területeket Hawke's Bayben, az egyik megállótól a következőig mért távolsággal.",
+    "camping-in-nelson": "Ha strandos, völgyi vagy tavi éjszakát szeretnél beilleszteni Nelson körül, a <a>KiwiCamping app</a> egy térképen mutatja a nyaralóparkokat, a DOC-kempingeket és az ürítőállomásokat, a megállóid közötti távolsággal.",
+    "camping-in-whangarei": "Hasonlítsd össze a Tutukaka Coast, a Bream Bay és a város kempingjeit egy térképen a <a>KiwiCamping appban</a>, mielőtt kiválasztod, Whangārei melyik oldalát választod."
   },
   "pages": {
     "support": {
@@ -45617,6 +45619,564 @@
         },
         {
           "label": "OSRM útvonaltervezés OpenStreetMap adatokon (számítva 2026. december 22-én)"
+        }
+      ]
+    },
+    "camping-in-nelson": {
+      "title": "Kemping Nelsonban 2027: Tāhuna Beach, Maitai Valley, Brook Valley és még több",
+      "description": "Hol kempingezz Nelsonban 2027-ben: Tāhuna Beach a várostól 4,5 km-re, Maitai Valley és Brook Valley, Nelson City TOP 10, Mapua és Nelson Lakes, árakkal, kutyaszabályokkal és ürítőállomással.",
+      "region": "Nelson Tasman",
+      "imageAlt": "A Maitai River alacsony vízállással halad a világos kavics fölött Nelson központján át, mögötte erdős domb, alacsony épületek és kék nyári ég",
+      "intro": "A Tāhuna Beach Holiday Parkban kempingezz, ha a homokot közvetlenül a sátrad előtt akarod, a Nelson City TOP 10-ben, ha gyalog be akarsz sétálni a városba, Maitai Valleyben vagy Brook Valleyben pedig, ha fákat és folyóvölgyet szeretnél a központtól 10 percen belül. Mind a négy elég közel van ahhoz, hogy Nelsont használd bázisnak Abel Tasmanhoz, Mapuához és Nelson Lakeshez. Két felnőttnek nagyjából $40 és $80 közötti éjszakánkénti árral számolj, Maitai Valleyben kevesebbel, ahol az árak $20-tól indulnak.",
+      "sections": [
+        {
+          "heading": "Melyik nelsoni kempinget válaszd",
+          "body": [
+            "Aszerint válassz, mit szeretnél magad mellett. Tāhunanui a strandra és a családoknak való, a Vanguard Street a gyalogosan elérhető szupermarketekhez és kávézókhoz, a két völgy a csendhez, Cable Bay vagy Mapua pedig akkor jó, ha inkább a víz mellett aludnál a várostól távol.",
+            "Az árak két felnőttre vonatkoznak éjszakánként, ahogy az egyes kempingek saját oldala 2026. december 22-én mutatta, a csúcsidőszaki árak és a minimális tartózkodás pedig változtathat a fizetendőn. Hogy megbecsüljük az utakat Nelson városának közepéről, aznap az OSRM útvonaltervezőt futtattuk OpenStreetMap utakon, és az eredményt kerekítettük. Lakóautóval számolj hosszabb idővel."
+          ],
+          "tips": [
+            "Tāhunanui: strand és családok",
+            "Vanguard Street: gyalog a városba",
+            "Maitai és Brook: völgyi csend"
+          ],
+          "table": {
+            "caption": "Kempingek Nelsonban és környékén. Az árak az egyes kempingek saját oldaláról származnak, 2026. december 22-i állapot szerint, az autóút ideje Nelson központjától értendő.",
+            "head": [
+              "Kemping",
+              "Két felnőtt éjszakánként",
+              "Autóút a központból",
+              "Kutya"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach Holiday Park",
+                "Áramos $80, sátor $74 (2027. március 3.)",
+                "Kb. 5 km, 8 perc",
+                "Február 1. és december 19. között"
+              ],
+              [
+                "Nelson City TOP 10",
+                "Áramos $70, kis sátorhely $55 (február)",
+                "Kb. 2 km, 4 perc",
+                "Előbb hívd fel őket"
+              ],
+              [
+                "Maitai Valley Camp",
+                "$30-tól áramos, $20-tól áram nélküli",
+                "Kb. 6 km, 10 perc",
+                "Szívesen látják"
+              ],
+              [
+                "Brook Valley Holiday Reserve",
+                "Áramos $60, áram nélküli $40",
+                "Kb. 5 km, 8 perc",
+                "Nem engedélyezett"
+              ],
+              [
+                "Cable Bay Holiday Park",
+                "Kérdezd a parkot",
+                "Kb. 17 km, 17 perc",
+                "Előbb érdeklődj"
+              ],
+              [
+                "Mapua Holiday Park",
+                "Áramos $73, sátor $54 (főszezon)",
+                "Kb. 32 km, 35 perc",
+                "Kérdezd a parkot"
+              ],
+              [
+                "DOC Kerr Bay, Nelson Lakes",
+                "Áramos $60, áram nélküli $54",
+                "Kb. 87 km, 1 óra 20 perc",
+                "Nem engedélyezett"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tāhuna Beach Holiday Park",
+          "body": [
+            "A Beach Road 70. alatti Tāhuna Beach <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> a nagy tengerparti park: több mint 500 kempinghellyel, 54 acre területen a Tāhunanui Beach mellett, a várostól 4,5 km-re. A helyek öt színes zónára oszlanak, a legtöbbhöz saját konyha, fürdőszoba és mosókonyha tartozik, van áramos és áram nélküli hely, faház és motel. Az ürítőállomások a vendégeknek ingyenesek.",
+            "Az ünnepekre foglalj előre. A park csúcsszezonja december 26-tól január 9-ig tart, ekkor és az ünnepnapos hétvégéken minimális tartózkodás is érvényes lehet, a kempinghelyek foglalása pedig legfeljebb 30 napra szólhat, hacsak a vezetőség másként nem állapodik meg. A bejelentkezés 14 órától lehetséges, a kijelentkezés 10 óráig. 2027. március 3-ra, szerdára a foglalási oldal két felnőttnek $80-t mutatott áramos helyre és $74-et áram nélküli helyre. Az árak évszakonként eltérnek, ezért a saját időpontjaidra kérj árat.",
+            "A kutyaszabály sokakat meglep. Háziállat a Green Zone-ban (csak kempingezés) és néhány egységben február 1. és december 19. között jöhet, legfeljebb két kutyával, december 20. és január 31. között pedig egyáltalán nem. A kedvencek foglalását közvetlenül a parkkal kell intézni."
+          ],
+          "tips": [
+            "500 feletti hely a strandnál",
+            "Csúcsidőszak: december 26. és január 9.",
+            "December 20. és január 31. között háziállat nem jöhet"
+          ]
+        },
+        {
+          "heading": "Nelson City TOP 10 és a két völgy",
+          "body": [
+            "A Vanguard Street 230. alatti Nelson City TOP 10 a városhoz legközelebbi <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralópark</a>, a boltok, a szupermarketek és a Nelson Hospital gyalog könnyen elérhetők. Van áramos és áram nélküli hely, faház és motelegység, közös konyha, mosókonyha, játszótér és ürítőállomás. 14 órától érkezhetsz, a távozás 10 óráig esedékes. Háziállat megegyezés szerint jöhet, ezért foglalás előtt hívd fel őket. 2027 februárjának közepén két éjszakára egy áramos hely két főre éjszakánként $70-be került, egy kis sátorhely autóparkoló nélkül pedig $55-be.",
+            "A Maitai Valley Camp 6 km-re van a központtól, vadonszerű környezetben a folyó mellett, természetes úszóhellyel és egy külön vállalkozás által üzemeltetett szaunával a helyszínen. Kutyabarát, van <a data-guide=\"camping-wastewater-rubbish-new-zealand\">ürítőállomása</a>, a zuhany 6 percre $2. Penny rendszerrel működik, ezért online foglalsz, és a rendszámod nyitja a kaput. A foglalási oldal éjszakánként $30-tól indult az áramos és $20-tól az áram nélküli helyeken.",
+            "A Brook Street 600. alatti Brook Valley Holiday Reserve nagyjából 5 km-re és 10 percre van a várostól, a Brook Waimārama Sanctuary mellett, és a 4-es eBus is megáll ott. A kemping felnőttenként $30 áramos vagy $20 áram nélküli helyen, 6 és 14 év közötti gyerekeknek $10, a zuhany 8 percre $2. Kutya nem engedélyezett."
+          ],
+          "tips": [
+            "TOP 10: gyalog a boltokhoz",
+            "Maitai: kutyák, úszóhely",
+            "Brook: szomszédban a sanctuary"
+          ]
+        },
+        {
+          "heading": "Távolabb: Cable Bay, Mapua és Nelson Lakes",
+          "body": [
+            "A Cable Bay <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> Nelsontól 17 km-re északra van, áramos és áram nélküli helyekkel, védett környéken, őshonos bozótos hátterében, teljes konyhával, forró zuhanyokkal és mosókonyhával. A jelenlegi árakat telefonon kérdezd meg, és kutya hozatala előtt egyeztess a tulajdonosokkal.",
+            "A Mapua Holiday Park nagyjából 35 perccel nyugatra van, ez a választás, ha tengerparti helyet akarsz közeli faluval. Főszezoni árai két főre: $75 a vízparti áramos helyért, $73 a többi áramos helyért és $54 a sátorhelyért, kempingezésre kétéjszakás minimummal. Mapua Tasman District területén van, ezért a <a data-guide=\"freedom-camping-rules-new-zealand\">szabad kempingezés szabályai</a> itt eltérnek Nelsonétól.",
+            "Tóra és bükkerdőre a DOC St Arnaud-i Kerr Bay Campsite-ja a Lake Rotoiti partján van, 500 m-re a falusi boltól. 15 áram nélküli és 10 áramos hely van, lakóautókat fogad és egész évben nyitva van, de egész évben kötelező a foglalás. Október 19. és április 30. között a felnőttek $27-et fizetnek áram nélküli vagy $30-at áramos helyért, a gyerekek a felét. Kutya és tűz nem engedélyezett. A főzőfedett tér mellett szennyvíz-<a data-guide=\"camping-wastewater-rubbish-new-zealand\">ürítőállomás</a> van."
+          ],
+          "tips": [
+            "Cable Bay: 17 km-re északra",
+            "Mapua: minimum 2 éjszaka",
+            "Kerr Bay: foglalás, kutya nem"
+          ]
+        },
+        {
+          "heading": "Szabad kempingezés önellátó járművekkel",
+          "body": [
+            "A Nelson City Council engedi, hogy <a data-guide=\"self-contained-campervan-green-warrant\">tanúsított önellátó</a> járművek megálljanak a kijelölt parkolókban: Wakapuaka Reserve (3 hely), Buxton (20), Montgomery (31, péntek és szombat éjszaka nem), QEII Drive Gardens (csak a burkolt terület) és Wakatu (19). Buxtonban 10 hely nem önellátó járműveknek is van. Mindenhol legfeljebb 2 egymást követő éjszaka lehet, és naptári hónapban legfeljebb kétszer, érkezési sorrendben.",
+            "A szabályok megszegése $400 bírsággal járhat. A <a data-guide=\"freedom-camping-nelson\">szabad kempingezés Nelsonban</a> útmutatónk leírja, mi tilos. A Montgomery parkoló mosdóblokkjában olcsó zuhany, szekrények és mosókonyha is van, ami jól jön, ha a városközpontban vagy hely nélkül."
+          ],
+          "tips": [
+            "2 éjszaka, havonta kétszer",
+            "Montgomery: péntek és szombat nem",
+            "$400 bírság"
+          ]
+        },
+        {
+          "heading": "Ürítőállomások és idejutás",
+          "body": [
+            "Nelson ingyenes nyilvános <a data-guide=\"camping-wastewater-rubbish-new-zealand\">ürítőállomása</a> a St Vincent Street-i NPD benzinkútnál van, szürke és fekete vizet is fogad. A Pascoe Street Transfer Station ingyen fogad újrahasznosítandó hulladékot, Tasman District pedig további ingyenes ürítőállomásokkal rendelkezik.",
+            "A Cook Strait kompjától Picton és Nelson között nagyjából 107 km és 1 óra 55 perc a Queen Charlotte Drive-on, vagy 143 km és 2 óra 10 perc Blenheimen át autóval, ahogy a Picton és Nelson közötti autóútról szóló útmutatónk leírja. Délről a <a data-guide=\"christchurch-to-nelson-drive-guide\">Christchurch és Nelson közötti autóút útmutatója</a> ismerteti az utakat. A várostól nyugatra a Nelson, Abel Tasman és Golden Bay útmutatónk Motueka mellett tovább visz a nemzeti parkig."
+          ],
+          "tips": [
+            "Ürítőállomás: St Vincent Street",
+            "Újrahasznosítás a Pascoe Streeten",
+            "Picton nagyjából 2 óra"
+          ]
+        },
+        {
+          "heading": "Mikor kempingezz Nelsonban",
+          "body": [
+            "A nyár a sátrak ideje, január és február a legmelegebb hónap. A NIWA átlagai szerint a napi maximum 22,5 és 22,7 fok, a minimum 13,7. A téli éjszakák nagyjából 3 fokig hűlnek, ilyenkor az áramos hely és a fűtés megéri az árát. Az eső elég egyenletesen oszlik el az évben, összesen nagyjából 980 mm, és Nelsonban átlagosan körülbelül 2500 napsütéses óra van.",
+            "Karácsonykor és újévkor a Tāhuna Beachet, a Nelson City TOP 10-et és a Kerr Bayt foglald le minél korábban. Az ünnepeken kívül gyakran közelebb a naphoz is dönthetsz, de hétvégékre és rendezvényekre tarts készenlétben egy második választást."
+          ],
+          "tips": [
+            "Január és február a legmelegebb",
+            "Hideg téli éjszakák",
+            "Ünnepekre foglalj korán"
+          ],
+          "table": {
+            "caption": "NIWA éghajlati normálértékek Nelsonra, 1991 és 2020 között, kerekítve.",
+            "head": [
+              "Hónap",
+              "Átlagos maximum",
+              "Átlagos minimum",
+              "Eső"
+            ],
+            "rows": [
+              [
+                "december",
+                "20,9 °C",
+                "12,5 °C",
+                "93 mm"
+              ],
+              [
+                "január",
+                "22,5 °C",
+                "13,7 °C",
+                "73 mm"
+              ],
+              [
+                "február",
+                "22,7 °C",
+                "13,7 °C",
+                "63 mm"
+              ],
+              [
+                "március",
+                "21,2 °C",
+                "11,7 °C",
+                "71 mm"
+              ],
+              [
+                "június",
+                "13,4 °C",
+                "3,5 °C",
+                "100 mm"
+              ],
+              [
+                "július",
+                "12,7 °C",
+                "2,6 °C",
+                "79 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Nelsoni kempingezés tervezése a KiwiCampingben",
+          "body": [
+            "A KiwiCamping feltérképezi a nyaralóparkokat, a <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kempingeket</a> és az ürítőállomásokat Nelson és Tasman környékén. Tedd egy útra a nelsoni, mapuai és St Arnaud-i éjszakáidat, hogy összehasonlítsd, milyen messze vannak egymástól, és milyen időjárás várható mindháromnál.",
+            "Az app nem fogad foglalásokat, ezért a parknál vagy a DOC-nál foglalj, és parkolás előtt olvasd el az önkormányzat oldalát. iPhone-os app."
+          ],
+          "tips": [
+            "Megállók autózási sorrendben",
+            "Előrejelzés minden megállóhoz",
+            "Foglalj a parknál vagy a DOC-nál"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hol a legjobb kempingezni Nelsonban?",
+          "Strandért a Tāhuna Beach Holiday Park, a központtól 4,5 km-re. Ha gyalog akarsz bemenni a városba, a Vanguard Streeten a Nelson City TOP 10. Folyóvölgyért kutyával a Maitai Valley Camp, 6 km-re. Erdőért és csendért kutya nélkül a Brook Valley Holiday Reserve."
+        ],
+        [
+          "Van ingyenes kempingezés Nelsonban?",
+          "Csak az önkormányzat kijelölt parkolóiban, többnyire tanúsított önellátó járműveknek, egymás után 2 éjszakára és naptári hónapban legfeljebb kétszer. A Buxton parkolóban 10 hely nem önellátó járműveknek is van. A szabad kempingezés Nelsonban útmutatónkban megtalálod a részleteket."
+        ],
+        [
+          "Kempingezhetsz Nelsonban kutyával?",
+          "Igen, a Maitai Valley Campben, amely kutyabarát. A Tāhuna Beach a Green Zone-ban csak február 1. és december 19. között fogad kutyát. A Brook Valley és a DOC Kerr Bay kempingje nem engedi a kutyát. A Nelson City TOP 10-nél és a Cable Baynél foglalás előtt kérdezz."
+        ],
+        [
+          "Mennyibe kerül a kempingezés Nelsonban?",
+          "Két felnőttnek nagyjából $40 és $80 között éjszakánként: Brook Valleyben $40 és $60 között, a Mapua Holiday Parkban főszezonban $54 és $75 között, a DOC Kerr Bayében $54 és $60 között, Tāhuna Beachen pedig márciusi eleji éjszakára $74 sátorral vagy $80 áramos hellyel. A Maitai Valley foglalási oldala $20-tól indul áram nélküli és $30-tól áramos helyre."
+        ],
+        [
+          "Hány napra van szükség Nelsonban?",
+          "Két-három éjszaka jó bázis: egy nap a városban és a Tāhunanui Beachen, egy nap Abel Tasmanre, és egy tartalék a dombokra vagy Mapuára. Maradj tovább, ha Nelson Lakest is szeretnéd."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap adatokon (számítva 2026. december 22-én)"
+        },
+        {
+          "label": "Nelson City Council: felelős szabad kempingezés"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: általános szerződési feltételek"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: házi kedvenc szabályzat"
+        },
+        {
+          "label": "Nelson City TOP 10 Holiday Park"
+        },
+        {
+          "label": "Maitai Valley Camp"
+        },
+        {
+          "label": "Brook Valley Holiday Reserve: szállás és árak"
+        },
+        {
+          "label": "Cable Bay Holiday Park"
+        },
+        {
+          "label": "Mapua Holiday Park: árak"
+        },
+        {
+          "label": "DOC: Kerr Bay Campsite"
+        },
+        {
+          "label": "NIWA: éghajlati adatok, Nelson normálértékei 1991 és 2020 között"
+        }
+      ]
+    },
+    "camping-in-whangarei": {
+      "title": "Kemping Whangāreiben 2027: nyaralóparkok, DOC-kempingek és Tutukaka Coast",
+      "description": "Kemping Whangāreiben és a Tutukaka Coaston: mennyibe kerül egy hely kettőnek, DOC-kempingek felnőttenként $18-tól, nyaralóparkok a városban és a tengerparton, és melyik bázist válaszd.",
+      "region": "Northland",
+      "imageAlt": "Sziklás zöld földnyelv és házak a domboldalon kék tenger fölött a Tutukaka Coaston, hajóról nézve",
+      "intro": "A Tutukaka Coaston kempingezz, ha strandok és merülés miatt jöttél, Uretitiben vagy Waipū Cove-ban, ha hosszú homokos partot szeretnél Auckland felől észak felé tartva, magában Whangāreiben pedig, ha boltok kellenek és gyors indulás. Mindegyik nagyjából 50 percen belül van autóval a várostól. Whangārei nagyjából 165 km-re és két és fél órára van északra Aucklandtól, lakóautóval érdemes több időt számolni. Itt vannak a kempingek, hogy mennyit fizet két felnőtt, és azok a szabályok, amelyek nyáron meglepik az embereket.",
+      "sections": [
+        {
+          "heading": "Whangārei melyik részén kempingezz",
+          "body": [
+            "Válassz aszerint, mit szeretnél reggel csinálni. A várostól északkeletre fekvő Tutukaka Coast a merülésé, a snorkelingé és a kis öblöké. Délen a Bream Bay egyetlen hosszú strand a legnagyobb kempinggel. A várostól 27 km-re délkeletre lévő Whangārei Heads a hegyi túráké. A város a bevásárlásra való, északon Whananaki pedig hosszabb tengerparti tartózkodásra.",
+            "Ha egy éjszakát töltesz a Bay of Islands felé menet, állj meg Uretitiben vagy a városban. Három vagy több éjszakára válassz egy partszakaszt, és hagyd parkolni az autót. A <a data-guide=\"northland-cape-reinga-camping-route\">northlandi kempingútvonal-útmutatónk</a> megmutatja, hol illeszkedik Whangārei egy hosszabb Cape Reinga-i útba."
+          ],
+          "tips": [
+            "Tutukaka: merülés és öblök",
+            "Uretiti: hosszú strand",
+            "A város: boltok"
+          ],
+          "table": {
+            "caption": "Whangārei belvárosától autóval megállás nélkül, az OpenStreetMap-adatokon alapuló OSRM útvonaltervezéssel, 2026. december 22-én számolva, kerekítve. Lakóautóval számolj hosszabb idővel.",
+            "head": [
+              "Terület",
+              "Távolság",
+              "Vezetési idő"
+            ],
+            "rows": [
+              [
+                "Ngunguru",
+                "Kb. 27 km",
+                "Kb. 30 perc"
+              ],
+              [
+                "Tutukaka",
+                "Kb. 30 km",
+                "Kb. 30 perc"
+              ],
+              [
+                "Matapouri",
+                "Kb. 36 km",
+                "Kb. 35 perc"
+              ],
+              [
+                "Ruakākā",
+                "Kb. 31 km",
+                "Kb. 30 perc"
+              ],
+              [
+                "Uretiti",
+                "Kb. 33 km",
+                "Kb. 30 perc"
+              ],
+              [
+                "Waipū Cove",
+                "Kb. 49 km",
+                "Kb. 50 perc"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whangārei nyaralóparkjai, és mennyit fizet két felnőtt",
+          "body": [
+            "A Whangārei Central <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> kínálta a legalacsonyabb árat a városban: sátorhelyre felnőttenként $19-től, áramos helyre felnőttenként $22-től, vagyis kettőnek nagyjából $38 és $44. A Whangārei Top 10 két éjszakára 2027. február közepén éjszakánként $54 volt áram nélküli és $56 áramos helyre, és ezeken a helyeken kutyát is befogad, ha előre megkérdezed. Az áramos állóhelyei betonozottak, előtető nélküli lakóautóknak és lakókocsiknak.",
+            "A városon kívül a tengerpart felé kettőnek éjszakánként nagyjából $50 és $72 között számolj. A Camp Waipū Cove $64-t kért áram nélküli és $68-t áramos helyért, a dűne előtti helyek $78-tól kezdődnek. A Bream Bayen lévő Ruakākā Beach Holiday Parkban $50-tól és $56-tól indultak az árak. Mielőtt újév körül egyetlen éjszakát terveznél, kérdezd meg minden parktól a minimális tartózkodást.",
+            "Az árakat 2026. december 22-én olvastuk le, és néhány 2027. január végi egy éjszakára vonatkozik, így az ünnepi hétvégéken eltérhetnek. Északabbra a Bland Bay és a Whangaruru Beachfront Camp is fogad kempingezőket, náluk az árat meg kell kérdezned."
+          ],
+          "tips": [
+            "A Central az olcsó városi bázis",
+            "A Top 10 megegyezés szerint fogad kutyát a helyeken",
+            "Kérdezz rá a minimális tartózkodásra"
+          ],
+          "table": {
+            "caption": "Éjszakánkénti árak két felnőttre, az egyes parkok saját oldalai alapján, 2026. december 22-én olvasva. A Camp Waipū Cove, a Ruakākā és a Whananaki ára 2027. január végi egy éjszakára vonatkozik, a Whangārei Top 10 pedig éjszakánként értendő, két éjszakára 2027. február közepén.",
+            "head": [
+              "Park",
+              "Hol",
+              "Áram nélkül",
+              "Áramos"
+            ],
+            "rows": [
+              [
+                "Whangārei Central Holiday Park",
+                "Város",
+                "$38-tól",
+                "$44-től"
+              ],
+              [
+                "Whangārei Top 10 Holiday Park",
+                "Város",
+                "$54",
+                "$56"
+              ],
+              [
+                "Tutukaka Holiday Park",
+                "Tutukaka",
+                "$50 nyáron",
+                "$10 felár nyáron"
+              ],
+              [
+                "Whananaki Holiday Park",
+                "Whananaki",
+                "$60, legalább 4 éjszaka",
+                "$72, legalább 4 éjszaka"
+              ],
+              [
+                "Ruakākā Beach Holiday Park",
+                "Ruakākā",
+                "$50-től",
+                "$56-tól"
+              ],
+              [
+                "Camp Waipū Cove",
+                "Waipū Cove",
+                "$64",
+                "$68"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kempingezés a Tutukaka Coaston",
+          "body": [
+            "A Matapouri Roadon lévő Tutukaka <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> az itteni kézenfekvő bázis. Nyáron a sátorhely felnőttenként $25, gyerekenként $10, az áramos sátorhelyek nyáron $10 felárat jelentenek, december 20. és február 10. között pedig kempinghelyenként legalább két felnőtt díját kell fizetni. Van konyha, zuhanyblokk és zárt terület neoprénruhák mosására és szárítására.",
+            "A búvárok azért szállnak meg itt, mert a Poor Knights Islands Marine Reserve a parttól nagyjából 22 km-re van, a hajók fő kiindulópontja pedig a Tutukaka Marina. A rezervátumon belül tilos a horgászat és bármi elvétele, a kagylókat is beleértve, a szigeteken pedig senki nem szállhat partra.",
+            "Ngunguru néhány percre délre, Matapouri néhány percre északra van. Az önkormányzat a körzet ezen végén néhány éjszakai megállóhelyet sorol fel önellátó járműveknek, ezeket a Whangārei <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezésről</a> szóló útmutatónk tartalmazza."
+          ],
+          "tips": [
+            "Nyáron legalább két felnőtt",
+            "A Poor Knights hajói a kikötőből indulnak",
+            "A rezervátumban tilos a horgászat"
+          ]
+        },
+        {
+          "heading": "Bream Bay: Uretiti, Ruakākā és Waipū Cove",
+          "body": [
+            "Uretiti az a <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kemping</a>, amelyet a várostól délre tengerparti tartózkodásra foglalj. 300 sátor- és áram nélküli helye van rögzített kiosztás nélkül, így érkezéskor találsz helyet a társaságodnak. Kempinggondnokok egész évben a helyszínen vannak, a forró zuhany $2 érmével fizethető, a Tip Road mentén 4 km-re pedig van egy újrahasznosító központ.",
+            "December 28. és január 1. között legalább három éjszakát kell tölteni, és a foglalás nélkül érkezőknek nem tartanak fenn helyet. A Bream Bayen erős az áramlás és sok a szívóáramlat, ezért a DOC azt javasolja, hogy a Ruakākā melletti, életmentők által őrzött strandrészen fürödj.",
+            "Waipū Cove a jó választás a déli végen, ha áramos és dűne előtti helyekkel rendelkező <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralóparkot</a> keresel. Ruakākā annak való, aki az őrzött strandon akar fürödni."
+          ],
+          "tips": [
+            "Uretitit foglald le, mielőtt elindulsz",
+            "Újévkor legalább három éjszaka",
+            "Fürdj a zászlók között"
+          ]
+        },
+        {
+          "heading": "DOC-kempingek Whangārei közelében",
+          "body": [
+            "Három <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kemping</a> van a környéken, és mindháromhoz foglalás kell. Uretiti felnőttenként $18, gyerekenként $9, az Ōtamure Bay Whananakiban és a Puriri Bay Whangaruruban felnőttenként $20, gyerekenként $10. A négyéves és fiatalabb gyerekek ingyenesek. Egyikben sem szabad kutyát vinni, Ōtamure-ben és Puririben pedig tilos a tűzgyújtás.",
+            "Ōtamure-nek 130 sátorhelye van pōhutukawák alatt, Whangāreitől majdnem 30 km-re északra, és a saját helyedet foglalod le. Hagyd el a State Highway 1-et a Whananaki North Roadnál, Hikurangi után. Foglalj korán december 1. és február 28. közé.",
+            "Puriri Bayben 90 hely van a Whangaruru Harbour védett torkolatánál, fürdésre és csónakázásra jó. Hosszabb az út: a DOC a Russell Roadot adja meg, Whangāreitől 22 km-re északra, majd nagyjából 30 km a Whangaruru North Roadig."
+          ],
+          "tips": [
+            "Érkezés előtt foglalj online",
+            "Mindhárom helyen tilos a kutya",
+            "Ōtamure-ben és Puririben tilos a tűz"
+          ],
+          "table": {
+            "caption": "DOC díjak éjszakánként, a DOC kempingoldalairól olvasva 2026. december 22-én. A személyzet által érkezéskor felvett kempingfoglalás $10 szolgáltatási díjjal járhat.",
+            "head": [
+              "Kemping",
+              "Felnőtt",
+              "Gyerek 5 és 17 év között",
+              "Helyek"
+            ],
+            "rows": [
+              [
+                "Uretiti Beach",
+                "$18",
+                "$9",
+                "300"
+              ],
+              [
+                "Ōtamure Bay (Whananaki)",
+                "$20",
+                "$10",
+                "130"
+              ],
+              [
+                "Puriri Bay (Whangaruru)",
+                "$20",
+                "$10",
+                "90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ingyenes kempingezés, kutyák és kauri",
+          "body": [
+            "Whangāreiben csak ott kempingezhetsz ingyen, ahol az önkormányzat engedi, és a lista más a tanúsított önellátó járműveknél, más járműveknél és a sátraknál. Néhány helyen nyári szabályok is vannak, ezért mindenhol olvasd el a táblát. A Whangārei szabad kempingezési útmutatónk minden helyet felsorol, az <a data-guide=\"camping-without-self-contained-vehicle-new-zealand\">önellátó jármű nélküli kempingezésről</a> szóló útmutatónk pedig azt, mit tegyél, ha a tiéd nincs tanúsítva.",
+            "A három <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kempingben</a> és a Bream Head rezervátumban tilos a kutya. Ha viszel egyet, foglalás előtt kérdezz rá a nyaralóparknál, és nézd meg a kutyaszabályokat azon a strandon, ahol sétálni szeretnél.",
+            "A kauri-betegség valós kockázat Northland erdeiben. Mosd le a cipődről és a felszerelésedről az összes földet séta előtt és után, és maradj a kijelölt ösvényen. A <a data-guide=\"kauri-dieback-camping-travel\">kauri-pusztulásról</a> szóló útmutatónk elmagyarázza, hogyan."
+          ],
+          "tips": [
+            "Ingyenes kempingezés csak önkormányzati helyeken",
+            "Kutyáról előbb kérdezd a parkot",
+            "Tisztítsd meg a bakancsod"
+          ]
+        },
+        {
+          "heading": "Látnivalók Whangārei közelében",
+          "body": [
+            "Sétálj Whangārei Headsnél, ahol a Bream Head Scenic Reserve a Te Whara gerincén fut, a Te Whara 476 m, a Matariki (Mt Lion) 371 m magas. Maradj a kijelölt ösvényeken, amelyek eső után csúszhatnak, és figyelj a gyerekekre a meredek szélek közelében.",
+            "A városban a Tikipungában lévő Whangārei Falls rezervátum és a Town Basin könnyű fél napos megállók. A várostól északra a DOC Waro Limestone Scenic Reserve mészkőképződményekkel várja a látogatókat a régi szénbányavidék mellett.",
+            "Strandokhoz kis öblökkel Ngunguruból Matapouriig vezet a tengerparti út, hosszú homokért pedig Ruakākā és Uretiti a jó választás. Gyerekekkel válassz őrzött strandot, és tartsd őket távol a szívóáramlatoktól."
+          ],
+          "tips": [
+            "Bream Head hegyi túrákhoz",
+            "Vízesés és Town Basin a városban",
+            "Őrzött strandok gyerekekkel"
+          ]
+        },
+        {
+          "heading": "Kempingtervezés Whangāreiben a KiwiCamping appal",
+          "body": [
+            "A KiwiCamping egy térképen mutatja a nyaralóparkokat, a <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kempingeket</a> és az ürítőállomásokat Whangārei, a Tutukaka Coast és a Bream Bay körül. Mentsd el a kedvelt kempingeket, add hozzá őket egy úthoz sorrendben, és nézd meg az előrejelzést minden megállónál, mielőtt a partszakaszok között döntesz.",
+            "Az app nem fogad DOC-foglalást, és nem ismeri a park aktuális szabad kapacitását, ezért a DOC-nál vagy a parknál foglalj. Ez egy iPhone-app."
+          ],
+          "tips": [
+            "Kempingek egy térképen",
+            "Előrejelzés minden megállónál",
+            "Foglalj a DOC-nál vagy a parknál"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hol a legjobb kempingezni Whangārei közelében?",
+          "Strandokhoz és merüléshez a Tutukaka Coaston szállj meg, ami autóval nagyjából fél óra a várostól. Hosszú homokos partért és a legolcsóbb lefoglalható helyért válaszd a DOC Uretiti Beach kempingjét a Bream Bayen. Boltokhoz és könnyű első éjszakához válassz nyaralóparkot a városban."
+        ],
+        [
+          "Mennyibe kerül egy kempinghely Whangāreiben?",
+          "Két felnőttnek a DOC Uretitije éjszakánként $36, az Ōtamure Bay $40. A nyaralóparki helyek a városi legolcsóbb, nagyjából $38-tól az áramos whananakii $72-ig terjedtek. Nyáron és ünnepi hétvégéken többe kerülhetnek, vagy minimális tartózkodást kérhetnek."
+        ],
+        [
+          "Van ingyenes kempingezés Whangāreiben?",
+          "Igen, a Whangārei District Council által felsorolt helyeken, külön listával a tanúsított önellátó járműveknek, más járműveknek és a sátraknak. Olvasd el a táblákat, mert a szabályok helyenként változnak."
+        ],
+        [
+          "Elvihetem a kutyámat kempingezni Whangārei közelében?",
+          "Az Uretiti, az Ōtamure Bay és a Puriri Bay DOC-kempingjeibe nem, mert ott tilos a kutya. A Whangārei Top 10 előzetes megegyezés alapján fogad jól nevelt kutyákat áramos és áram nélküli helyeken."
+        ],
+        [
+          "Megéri Whangāreibe látogatni sátorral vagy lakóautóval?",
+          "Igen, ha egy rendes várostól egy órán belüli strandokat szeretnél. Vannak szupermarketek és szolgáltatások, a Tutukaka Coast és a Whangārei Heads közel van, és a Poor Knights hajói Tutukakáról indulnak."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Uretiti Beach kemping"
+        },
+        {
+          "label": "DOC: Ōtamure Bay (Whananaki) kemping"
+        },
+        {
+          "label": "DOC: Puriri Bay (Whangaruru North Head) kemping"
+        },
+        {
+          "label": "DOC: Poor Knights Islands Marine Reserve"
+        },
+        {
+          "label": "DOC: Bream Head Scenic Reserve"
+        },
+        {
+          "label": "DOC: Whangārei Heads környéke"
+        },
+        {
+          "label": "DOC: Whangārei környéke"
+        },
+        {
+          "label": "Whangārei Central Holiday Park"
+        },
+        {
+          "label": "Whangārei TOP 10 Holiday Park"
+        },
+        {
+          "label": "Tutukaka Holiday Park"
+        },
+        {
+          "label": "Ruakākā Beach Holiday Park"
+        },
+        {
+          "label": "Camp Waipū Cove: online foglalás"
+        },
+        {
+          "label": "Whananaki Holiday Park: online foglalás"
+        },
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (számolva 2026. december 22-én)"
         }
       ]
     }

@@ -323,7 +323,9 @@
     "camping-in-rotorua": "Kasaba parkınızı, bir göl gecesini ve Taupō ya da Tauranga etabını <a>KiwiCamping uygulamasında</a> durak olarak kaydedin; her sürüşü ve her gece için hava tahminini görün.",
     "tekapo-to-queenstown-drive-guide": "Her etabın mesafesini ve hava tahminini görmek için Tekapo, Twizel, Ōmārama, Cromwell ve Queenstown'u <a>KiwiCamping uygulamasında</a> durak olarak ekleyin.",
     "best-beach-campsites-new-zealand": "Güzergâhınızdaki plajlar için <a>KiwiCamping uygulaması</a> kıyı boyunca DOC kamp alanlarını ve tatil parklarını her alanın olanakları ve ücretleriyle haritalar; böylece hangilerinin çakıl yolun ucunda olduğunu görebilirsiniz.",
-    "camping-napier-hawkes-bay": "Napier gecelerinizi sıralamak için <a>KiwiCamping uygulaması</a>, Hawke's Bay çevresindeki tatil parklarını, atık boşaltma istasyonlarını ve serbest kamp alanlarını, bir duraktan ötekine mesafeyle birlikte gösterir."
+    "camping-napier-hawkes-bay": "Napier gecelerinizi sıralamak için <a>KiwiCamping uygulaması</a>, Hawke's Bay çevresindeki tatil parklarını, atık boşaltma istasyonlarını ve serbest kamp alanlarını, bir duraktan ötekine mesafeyle birlikte gösterir.",
+    "camping-in-nelson": "Nelson çevresinde bir plaj, vadi ya da göl gecesini ayarlamak için <a>KiwiCamping uygulaması</a> tatil parklarını, DOC kamp alanlarını ve atık boşaltma istasyonlarını, duraklarınız arasındaki mesafeyle birlikte tek haritada gösterir.",
+    "camping-in-whangarei": "Whangārei'nin hangi tarafını seçeceğinize karar vermeden önce Tutukaka Coast, Bream Bay ve kasabadaki kampları <a>KiwiCamping uygulamasında</a> tek haritada karşılaştırın."
   },
   "pages": {
     "support": {
@@ -45617,6 +45619,564 @@
         },
         {
           "label": "OpenStreetMap verileri üzerinde OSRM rotalaması (22 Aralık 2026'da hesaplandı)"
+        }
+      ]
+    },
+    "camping-in-nelson": {
+      "title": "Nelson'da Kamp 2027: Tāhuna Beach, Maitai Valley, Brook Valley ve Daha Fazlası",
+      "description": "Nelson'da 2027'de nerede kamp yapılır: şehre 4,5 km'deki Tāhuna Beach, Maitai ve Brook vadileri, Nelson City TOP 10, Mapua ve Nelson Lakes; fiyatlar, köpek kuralları ve atık boşaltma istasyonu ile.",
+      "region": "Nelson Tasman",
+      "imageAlt": "Nelson şehir merkezinde açık renkli çakılın üzerinden alçak seviyede akan Maitai River; arkada ağaçlı bir tepe, alçak binalar ve mavi bir yaz göğü",
+      "intro": "Kumsal kapınızın önünde olsun istiyorsanız Tāhuna Beach Holiday Park'ta, şehre yürüyerek gitmek istiyorsanız Nelson City TOP 10'da, merkeze 10 dakika içinde ağaçlar ve nehir vadisi istiyorsanız Maitai Valley ya da Brook Valley'de kamp yapın. Dördü de Nelson'ı Abel Tasman, Mapua ve Nelson Lakes için üs olarak kullanacak kadar yakındır. İki yetişkin için geceliği yaklaşık $40 ile $80 arası bekleyin; fiyatların $20'den başladığı Maitai Valley'de ise daha az.",
+      "sections": [
+        {
+          "heading": "Nelson'da hangi kampı seçmeli",
+          "body": [
+            "Yanınızda ne istediğinize göre seçin. Tāhunanui plaj ve aileler içindir, Vanguard Street yürüyerek marketlere ve kafelere gitmek içindir, iki vadi sessizlik içindir; şehirden uzakta suyun kıyısında kalmayı tercih ediyorsanız Cable Bay ya da Mapua size uygundur.",
+            "Fiyatlar, her kampın kendi sitesinde 22 Aralık 2026'da gösterildiği şekliyle iki yetişkin için gecelik fiyatlardır; yoğun sezon tarifeleri ve asgari kalış süreleri ödeyeceğiniz tutarı değiştirebilir. Nelson şehir merkezinden her yolculuğu tahmin etmek için o gün OpenStreetMap yolları üzerinde OSRM rota planlayıcısını çalıştırdık ve sonucunu yuvarladık. Karavanla daha uzun süre ayırın."
+          ],
+          "tips": [
+            "Tāhunanui: plaj ve aileler",
+            "Vanguard Street: şehre yürüyüş",
+            "Maitai ve Brook: vadi sessizliği"
+          ],
+          "table": {
+            "caption": "Nelson'daki ve çevresindeki kamplar. Fiyatlar her kampın kendi sitesinden, 22 Aralık 2026'da okunmuştur; sürüş süreleri Nelson merkezinden hesaplanmıştır.",
+            "head": [
+              "Kamp",
+              "İki yetişkin için gecelik",
+              "Merkezden sürüş",
+              "Köpekler"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach Holiday Park",
+                "Elektrikli $80, çadır $74 (3 Mart 2027)",
+                "Yaklaşık 5 km, 8 dk",
+                "1 Şubat ile 19 Aralık arası"
+              ],
+              [
+                "Nelson City TOP 10",
+                "Elektrikli $70, küçük çadır alanı $55 (Şubat)",
+                "Yaklaşık 2 km, 4 dk",
+                "Önce arayın"
+              ],
+              [
+                "Maitai Valley Camp",
+                "Elektrikli $30'dan, elektriksiz $20'dan başlar",
+                "Yaklaşık 6 km, 10 dk",
+                "Kabul edilir"
+              ],
+              [
+                "Brook Valley Holiday Reserve",
+                "Elektrikli $60, elektriksiz $40",
+                "Yaklaşık 5 km, 8 dk",
+                "Yasak"
+              ],
+              [
+                "Cable Bay Holiday Park",
+                "Parka sorun",
+                "Yaklaşık 17 km, 17 dk",
+                "Önce sorun"
+              ],
+              [
+                "Mapua Holiday Park",
+                "Elektrikli $73, çadır $54 (yoğun sezon)",
+                "Yaklaşık 32 km, 35 dk",
+                "Parka sorun"
+              ],
+              [
+                "DOC Kerr Bay, Nelson Lakes",
+                "Elektrikli $60, elektriksiz $54",
+                "Yaklaşık 87 km, 1 sa 20 dk",
+                "Yasak"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tāhuna Beach Holiday Park",
+          "body": [
+            "70 Beach Road'daki Tāhuna Beach <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, şehre 4,5 km uzaklıkta, Tāhunanui Beach'in yanında 54 akre üzerinde 500'den fazla kamp alanı olan büyük plaj kenarı parkıdır. Alanlar beş renkli bölgeye ayrılmıştır, çoğunun kendi mutfağı, banyosu ve çamaşırhanesi vardır; elektrikli ve elektriksiz alanlar, bungalovlar ve moteller bulunur. Atık boşaltma istasyonları konuklar için ücretsizdir.",
+            "Tatiller için önceden rezerve edin. Parkın yoğun sezonu 26 Aralık'tan 9 Ocak'a sürer; o dönemde ve resmi tatil hafta sonlarında asgari kalış uygulanabilir, kamp alanı konaklamaları ise yönetim başka türlü kabul etmedikçe 30 günle sınırlıdır. Giriş 14.00'ten itibaren, çıkış 10.00'a kadardır. 3 Mart 2027 Çarşamba için rezervasyon sayfası iki yetişkin için elektrikli alanı $80, elektriksiz alanı $74 olarak gösteriyordu. Fiyatlar sezona göre değişir; bu yüzden kendi tarihlerinizin fiyatına bakın.",
+            "Köpek kuralı insanları şaşırtır. Evcil hayvanlara Green Zone'da (yalnızca kamp) ve birkaç ünitede 1 Şubat'tan 19 Aralık'a kadar izin verilir, iki köpek sınırıyla; 20 Aralık'tan 31 Ocak'a kadar hiç evcil hayvan kabul edilmez. Evcil hayvan rezervasyonları doğrudan parkla yapılmalıdır."
+          ],
+          "tips": [
+            "Plajın yanında 500'den fazla alan",
+            "Yoğun sezon 26 Aralık ile 9 Ocak",
+            "20 Aralık ile 31 Ocak arası evcil hayvan yok"
+          ]
+        },
+        {
+          "heading": "Nelson City TOP 10 ve iki vadi",
+          "body": [
+            "230 Vanguard Street'teki Nelson City TOP 10, şehre en yakın <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parkıdır</a>; dükkânlara, marketlere ve Nelson Hospital'a rahatça yürünebilir. Elektrikli ve elektriksiz alanları, bungalovları ve motel birimleri, ortak mutfağı, çamaşırhanesi, bir oyun alanı ve atık boşaltma istasyonu vardır. 14.00'ten itibaren gelebilirsiniz, çıkış 10.00'a kadardır. Evcil hayvanlar önceden anlaşmaya bağlıdır, bu yüzden rezerve etmeden önce arayın. 2027 Şubat ortasında iki gece için elektrikli alan iki kişi için geceliği $70, araç park yeri olmayan küçük çadır alanı ise $55 tuttu.",
+            "Maitai Valley Camp merkeze 6 km uzaklıkta, nehir kıyısında ormansı bir ortamdadır; doğal bir yüzme havuzu ve sahada ayrı bir işletmenin işlettiği bir sauna vardır. Köpeklere uygundur ve bir <a data-guide=\"camping-wastewater-rubbish-new-zealand\">atık boşaltma istasyonu</a> vardır; duşlar 6 dakika için $2'dir. Penny ile çalışır: çevrimiçi rezerve edersiniz ve araç plakanız kapıyı açar. Rezervasyon sayfasında elektrikli alanlar geceliği $30'dan, elektriksiz alanlar $20'dan başlıyordu.",
+            "600 Brook Street'teki Brook Valley Holiday Reserve şehre yaklaşık 5 km ve 10 dakikadır, Brook Waimārama Sanctuary'nin yanındadır ve 4 numaralı eBus orada durur. Kamp, elektrikli alanda yetişkin başına $30, elektriksiz alanda $20'dır; 6 ile 14 yaş arası çocuk için $10'dur; duşlar 8 dakika için $2'dir. Köpeklere izin verilmez."
+          ],
+          "tips": [
+            "TOP 10: dükkânlara yürüyüş",
+            "Maitai: köpekler, yüzme havuzu",
+            "Brook: yanında koruma alanı"
+          ]
+        },
+        {
+          "heading": "Daha uzakta: Cable Bay, Mapua ve Nelson Lakes",
+          "body": [
+            "Cable Bay <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, Nelson'ın 17 km kuzeyindedir; yerli ormanla çevrili korunaklı bir yerde elektrikli ve elektriksiz alanlar, tam donanımlı bir mutfak, sıcak duşlar ve çamaşırhane vardır. Aradığınızda güncel fiyatları sorun ve köpek getirmeden önce sahiplerine danışın.",
+            "Mapua Holiday Park yaklaşık 35 dakika batıdadır; yakınında bir köy bulunan plaj kenarı alan için doğru seçimdir. İki kişi için yoğun sezon fiyatları su kenarı elektrikli alanda $75, diğer elektrikli alanlarda $73 ve çadır alanında $54'tür; kampta iki gece asgari kalış vardır. Mapua, Tasman District'te olduğundan <a data-guide=\"freedom-camping-rules-new-zealand\">serbest kamp kuralları</a> Nelson'dan farklıdır.",
+            "Göl ve kayın ormanı için DOC'un St Arnaud'daki Kerr Bay Campsite alanı Lake Rotoiti kıyısındadır ve köy dükkânına 500 m uzaklıktadır. 15 elektriksiz ve 10 elektrikli alanı vardır, karavan kabul eder ve tüm yıl açıktır, ancak tüm yıl rezervasyon gerekir. 19 Ekim'den 30 Nisan'a kadar yetişkinler elektriksiz alan için $27, elektrikli alan için $30 öder; çocuklar yarısını öder. Köpek ve ateş yasaktır. Mutfak barınağının yanında bir kanalizasyon <a data-guide=\"camping-wastewater-rubbish-new-zealand\">atık boşaltma istasyonu</a> vardır."
+          ],
+          "tips": [
+            "Cable Bay: 17 km kuzeyde",
+            "Mapua: asgari 2 gece",
+            "Kerr Bay: rezervasyon, köpek yok"
+          ]
+        },
+        {
+          "heading": "Kendi kendine yeten araçlar için serbest kamp",
+          "body": [
+            "Nelson City Council, <a data-guide=\"self-contained-campervan-green-warrant\">sertifikalı kendi kendine yeten</a> araçların tabelalı otoparklarda kalmasına izin verir: Wakapuaka Reserve (3 yer), Buxton (20 yer), Montgomery (31 yer, Cuma ve Cumartesi geceleri hariç), QEII Drive Gardens (yalnızca asfalt alan) ve Wakatu (19 yer). Buxton'da ayrıca kendi kendine yetmeyen araçlar için 10 yer vardır. Her yerde sınır art arda 2 gecedir ve bir takvim ayında en fazla iki kezdir; yerler ilk gelen alır esasıyla verilir.",
+            "Kuralları çiğnemek $400 para cezasına mal olabilir. <a data-guide=\"freedom-camping-nelson\">Nelson'da serbest kamp</a> rehberimiz nelerin yasak olduğunu anlatır. Montgomery otoparkının tuvalet bloğunda ayrıca ucuz duşlar, dolaplar ve çamaşırhane vardır; şehrin ortasında kamp alanınız yoksa işinize yarar."
+          ],
+          "tips": [
+            "2 gece, ayda iki kez",
+            "Montgomery: Cuma ve Cumartesi yok",
+            "$400 para cezası"
+          ]
+        },
+        {
+          "heading": "Atık boşaltma istasyonları ve ulaşım",
+          "body": [
+            "Nelson'ın ücretsiz halka açık <a data-guide=\"camping-wastewater-rubbish-new-zealand\">atık boşaltma istasyonu</a> St Vincent Street'teki NPD benzin istasyonundadır ve gri ve siyah su kabul eder. Pascoe Street Transfer Station geri dönüşümü ücretsiz kabul eder; Tasman District'te daha fazla ücretsiz atık boşaltma istasyonu vardır.",
+            "Cook Strait vapurundan geliyorsanız, Picton'dan Nelson'a arabayla Queen Charlotte Drive üzerinden yaklaşık 107 km ve 1 sa 55 dk, Blenheim üzerinden 143 km ve 2 sa 10 dk sürer; Picton'dan Nelson'a sürüş rehberimiz bunu ayrıntılı anlatır. Güneyden gelirken <a data-guide=\"christchurch-to-nelson-drive-guide\">Christchurch'ten Nelson'a sürüş rehberi</a> yolları anlatır. Kasabanın batısı için Nelson, Abel Tasman ve Golden Bay rehberimiz sizi Motueka üzerinden milli parka götürür."
+          ],
+          "tips": [
+            "Boşaltma istasyonu: St Vincent Street",
+            "Geri dönüşüm Pascoe Street'te",
+            "Picton yaklaşık 2 saat"
+          ]
+        },
+        {
+          "heading": "Nelson'da ne zaman kamp yapılır",
+          "body": [
+            "Çadır için zaman yazdır; Ocak ve Şubat en sıcak aylardır. NIWA ortalamalarına göre günlük en yüksek sıcaklıklar 22,5 ve 22,7 derece, en düşükler 13,7 derecedir. Kış geceleri yaklaşık 3 dereceye düşer; o zaman elektrikli alan ve bir ısıtıcı karşılığını verir. Yağmur yıla oldukça eşit dağılır, toplamda yaklaşık 980 mm düşer ve Nelson'da yılda ortalama yaklaşık 2.500 saat güneş vardır.",
+            "Noel ve Yılbaşı'nda Tāhuna Beach, Nelson City TOP 10 ve Kerr Bay'i olabildiğince erken rezerve edin. Tatiller dışında çoğu zaman güne daha yakın karar verebilirsiniz, ancak hafta sonları ve etkinlikler için ikinci bir seçenek tutun."
+          ],
+          "tips": [
+            "Ocak ve Şubat'ta en sıcak",
+            "Soğuk kış geceleri",
+            "Tatiller için erken rezerve edin"
+          ],
+          "table": {
+            "caption": "Nelson için NIWA iklim normalleri, 1991 ile 2020, yuvarlanmış.",
+            "head": [
+              "Ay",
+              "Ortalama en yüksek",
+              "Ortalama en düşük",
+              "Yağış"
+            ],
+            "rows": [
+              [
+                "Aralık",
+                "20,9 °C",
+                "12,5 °C",
+                "93 mm"
+              ],
+              [
+                "Ocak",
+                "22,5 °C",
+                "13,7 °C",
+                "73 mm"
+              ],
+              [
+                "Şubat",
+                "22,7 °C",
+                "13,7 °C",
+                "63 mm"
+              ],
+              [
+                "Mart",
+                "21,2 °C",
+                "11,7 °C",
+                "71 mm"
+              ],
+              [
+                "Haziran",
+                "13,4 °C",
+                "3,5 °C",
+                "100 mm"
+              ],
+              [
+                "Temmuz",
+                "12,7 °C",
+                "2,6 °C",
+                "79 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "KiwiCamping ile Nelson kampını planlama",
+          "body": [
+            "KiwiCamping, Nelson ve Tasman çevresindeki tatil parklarını, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanlarını</a> ve atık boşaltma istasyonlarını haritalar. Nelson, Mapua ve St Arnaud gecelerinizi tek bir gezide toplayıp aralarındaki mesafeyi ve üçünde de beklenen havayı karşılaştırın.",
+            "Uygulama rezervasyon almaz; bu yüzden parkla ya da DOC ile rezerve edin ve park etmeden önce belediyenin sayfasını okuyun. Bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Duraklar sürüş sırasıyla",
+            "Her durakta hava tahmini",
+            "Parkla ya da DOC ile rezerve edin"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Nelson'da kamp yapmak için en iyi yer neresidir?",
+          "Plaj için merkeze 4,5 km uzaktaki Tāhuna Beach Holiday Park. Şehre yürümek için Vanguard Street'teki Nelson City TOP 10. Köpekle nehir vadisi için 6 km uzaktaki Maitai Valley Camp. Köpeksiz orman ve sessizlik için Brook Valley Holiday Reserve."
+        ],
+        [
+          "Nelson'da ücretsiz kamp var mı?",
+          "Yalnızca belediyenin tabelalı otoparklarında var; çoğunlukla sertifikalı kendi kendine yeten araçlar içindir, art arda 2 gece ve bir takvim ayında en fazla iki kez geçerlidir. Buxton otoparkında kendi kendine yetmeyen araçlar için de 10 yer vardır. Nelson'da serbest kamp rehberimizde ayrıntılar var."
+        ],
+        [
+          "Nelson'da köpekle kamp yapılır mı?",
+          "Evet, köpeklere uygun Maitai Valley Camp'te yapılır. Tāhuna Beach köpekleri yalnızca 1 Şubat ile 19 Aralık arasında Green Zone'unda kabul eder. Brook Valley ve DOC'un Kerr Bay kamp alanı köpeklere izin vermez. Rezerve etmeden önce Nelson City TOP 10'a ve Cable Bay'e sorun."
+        ],
+        [
+          "Nelson'da kamp ne kadar tutar?",
+          "İki yetişkin için geceliği yaklaşık $40 ile $80 arasındadır: Brook Valley'de $40 ile $60 arası, Mapua Holiday Park'ta yoğun sezonda $54 ile $75 arası, DOC'un Kerr Bay alanında $54 ile $60 arası ve Mart başında bir gece için Tāhuna Beach'te çadırla $74, elektrikli alanda $80. Maitai Valley'nin rezervasyon sayfası elektriksiz alanda $20'dan, elektrikli alanda $30'dan başlar."
+        ],
+        [
+          "Nelson'da kaç güne ihtiyacınız var?",
+          "İki ya da üç gece iyi bir üs sağlar: bir gün şehirde ve Tāhunanui Beach'te, bir gün Abel Tasman için ve bir yedek gün tepeler ya da Mapua için. Nelson Lakes'i de istiyorsanız daha uzun kalın."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rotalama (22 Aralık 2026'da hesaplandı)"
+        },
+        {
+          "label": "Nelson City Council: sorumlu serbest kamp"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: şartlar ve koşullar"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: evcil hayvan politikası"
+        },
+        {
+          "label": "Nelson City TOP 10 Holiday Park"
+        },
+        {
+          "label": "Maitai Valley Camp"
+        },
+        {
+          "label": "Brook Valley Holiday Reserve: konaklama ve fiyatlar"
+        },
+        {
+          "label": "Cable Bay Holiday Park"
+        },
+        {
+          "label": "Mapua Holiday Park: fiyatlar"
+        },
+        {
+          "label": "DOC: Kerr Bay Campsite"
+        },
+        {
+          "label": "NIWA: iklim verileri, Nelson normalleri 1991 ile 2020"
+        }
+      ]
+    },
+    "camping-in-whangarei": {
+      "title": "Whangārei'de Kamp 2027: Tatil Parkları, DOC Alanları ve Tutukaka Coast",
+      "description": "Whangārei ve Tutukaka Coast'ta kamp: iki kişilik bir alanın maliyeti, yetişkin başına $18'den başlayan DOC kamp alanları, şehirde ve plajda tatil parkları ve hangi üssün seçileceği.",
+      "region": "Northland",
+      "imageAlt": "Tutukaka Coast'ta bir tekneden görülen, mavi denizin üstündeki tepede kayalık yeşil bir burun ve evler",
+      "intro": "Plajlar ve dalış için geldiyseniz Tutukaka Coast'ta, Auckland'dan yukarı giderken uzun kumlu bir plaj istiyorsanız Uretiti'de ya da Waipū Cove'da, dükkânlara ve hızlı bir başlangıca ihtiyacınız varsa Whangārei'nin kendisinde kamp yapın. Hepsi şehre arabayla yaklaşık 50 dakika mesafededir. Whangārei, Auckland'ın yaklaşık 165 km ve iki buçuk saat kuzeyindedir; karavanla daha uzun süre ayırın. İşte kamplar, iki yetişkinin ödediği ücret ve yazın insanların başını ağrıtan kurallar.",
+      "sections": [
+        {
+          "heading": "Whangārei'nin hangi bölgesinde kamp yapılır",
+          "body": [
+            "Sabah ne yapmak istediğinize göre seçin. Şehrin kuzeydoğusundaki Tutukaka Coast dalış, şnorkelle yüzme ve küçük koylar içindir. Güneydeki Bream Bay, en büyük kamp alanının bulunduğu tek bir uzun plajdır. Şehrin 27 km güneydoğusundaki Whangārei Heads tepe yürüyüşleri içindir. Kasaba alışveriş içindir, kuzeydeki Whananaki ise deniz kenarında daha uzun kalmak içindir.",
+            "Bay of Islands yolunda tek bir gece için Uretiti'de ya da kasabada durun. Üç gece ya da daha fazlası için bir kıyı seçin ve arabayı park halinde bırakın. <a data-guide=\"northland-cape-reinga-camping-route\">Northland kamp rotası rehberimiz</a>, Whangārei'nin Cape Reinga'ya uzanan daha uzun bir gezide nereye oturduğunu gösterir."
+          ],
+          "tips": [
+            "Tutukaka: dalış ve koylar",
+            "Uretiti: uzun plaj",
+            "Kasaba: alışveriş"
+          ],
+          "table": {
+            "caption": "Whangārei merkezinden duraksız arabayla, 22 Aralık 2026'da OpenStreetMap verileri üzerinde OSRM rotalamasıyla hesaplanmış, yuvarlanmış. Karavanla daha uzun süre ayırın.",
+            "head": [
+              "Bölge",
+              "Mesafe",
+              "Sürüş süresi"
+            ],
+            "rows": [
+              [
+                "Ngunguru",
+                "Yaklaşık 27 km",
+                "Yaklaşık 30 dk"
+              ],
+              [
+                "Tutukaka",
+                "Yaklaşık 30 km",
+                "Yaklaşık 30 dk"
+              ],
+              [
+                "Matapouri",
+                "Yaklaşık 36 km",
+                "Yaklaşık 35 dk"
+              ],
+              [
+                "Ruakākā",
+                "Yaklaşık 31 km",
+                "Yaklaşık 30 dk"
+              ],
+              [
+                "Uretiti",
+                "Yaklaşık 33 km",
+                "Yaklaşık 30 dk"
+              ],
+              [
+                "Waipū Cove",
+                "Yaklaşık 49 km",
+                "Yaklaşık 50 dk"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whangārei tatil parkları ve iki yetişkinin ödediği ücret",
+          "body": [
+            "Whangārei Central <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> kasabadaki en düşük alan fiyatına sahipti: çadır için yetişkin başına $19'dan, elektrikli alan için yetişkin başına $22'den; yani iki kişi için yaklaşık $38 ve $44. Whangārei Top 10, Şubat 2027 ortasında iki gece için elektriksiz alanda gecelik $54, elektrikli alanda gecelik $56 tuttu ve önceden sorarsanız bu alanlarda köpekleri kabul eder. Elektrikli alanları betondur ve tentesiz karavanlar ile çekme karavanlar içindir.",
+            "Şehir dışında plaj tarafında iki kişi için gecelik yaklaşık $50 ile $72 arası bekleyin. Camp Waipū Cove elektriksiz alan için $64, elektrikli alan için $68 aldı; kumul önü alanlar $78'den başlıyordu. Bream Bay'deki Ruakākā Beach Holiday Park $50'den ve $56'dan başlayan fiyatlar gösterdi. Yılbaşında bir gece planlamadan önce her parka asgari kalış süresini sorun.",
+            "Fiyatlar 22 Aralık 2026'da okundu ve bazıları Ocak 2027 sonundaki bir gece içindir; bu yüzden tatil hafta sonlarında farklı olacaktır. Daha kuzeyde Bland Bay ve Whangaruru Beachfront Camp da kampçıları kabul eder; fiyatı onlara sormanız gerekir."
+          ],
+          "tips": [
+            "Central, düşük maliyetli kasaba üssüdür",
+            "Top 10 köpekleri anlaşmayla alanlarda kabul eder",
+            "Asgari kalış süresini sorun"
+          ],
+          "table": {
+            "caption": "İki yetişkin için gecelik fiyatlar, her parkın kendi sayfalarından, 22 Aralık 2026'da okundu. Camp Waipū Cove, Ruakākā ve Whananaki Ocak 2027 sonundaki bir gece içindir; Whangārei Top 10 ise Şubat 2027 ortasında iki gece üzerinden gecelik fiyattır.",
+            "head": [
+              "Park",
+              "Nerede",
+              "Elektriksiz",
+              "Elektrikli"
+            ],
+            "rows": [
+              [
+                "Whangārei Central Holiday Park",
+                "Kasaba",
+                "$38'den",
+                "$44'den"
+              ],
+              [
+                "Whangārei Top 10 Holiday Park",
+                "Kasaba",
+                "$54",
+                "$56"
+              ],
+              [
+                "Tutukaka Holiday Park",
+                "Tutukaka",
+                "Yazın $50",
+                "Yazın $10 ek"
+              ],
+              [
+                "Whananaki Holiday Park",
+                "Whananaki",
+                "$60 (asgari 4 gece)",
+                "$72 (asgari 4 gece)"
+              ],
+              [
+                "Ruakākā Beach Holiday Park",
+                "Ruakākā",
+                "$50'den",
+                "$56'dan"
+              ],
+              [
+                "Camp Waipū Cove",
+                "Waipū Cove",
+                "$64",
+                "$68"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tutukaka Coast'ta kamp",
+          "body": [
+            "Matapouri Road üzerindeki Tutukaka <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> buradaki en bariz üstür. Yazın çadır alanı yetişkin başına $25 ve çocuk başına $10'dur, elektrikli çadır alanları yazın $10 ek ödetir ve 20 Aralık ile 10 Şubat arasında alan başına en az iki yetişkin ücreti uygulanır. Bir mutfağı, bir duş bloğu ve dalış elbiselerini yıkamak ve kurutmak için kilitli bir alanı vardır.",
+            "Dalgıçların burada kalma nedeni, kıyıdan yaklaşık 22 km açıktaki Poor Knights Islands Marine Reserve'dir; teknelerin kalktığı ana yer Tutukaka Marina'dır. Rezerv içinde balık avı ve kabuklu deniz ürünleri dahil herhangi bir şey almak yasaktır ve kimse adalara çıkamaz.",
+            "Ngunguru birkaç dakika güneyde, Matapouri ise birkaç dakika kuzeydedir. Belediye, bölgenin bu ucunda kendi kendine yeten araçlar için birkaç gecelik konaklama noktası listeler ve Whangārei <a data-guide=\"freedom-camping-new-zealand-guide\">serbest kamp</a> rehberimizde bunlar yer alır."
+          ],
+          "tips": [
+            "Yazın en az iki yetişkin",
+            "Poor Knights tekneleri marinadan kalkar",
+            "Rezervde balık avı yasak"
+          ]
+        },
+        {
+          "heading": "Bream Bay: Uretiti, Ruakākā ve Waipū Cove",
+          "body": [
+            "Uretiti, şehrin güneyinde plaj konaklaması için rezerve edilecek <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanıdır</a>. Sabit bir düzeni olmayan 300 çadır ve elektriksiz alanı vardır; bu yüzden vardığınızda grubunuza yer bulursunuz. Kamp görevlileri tüm yıl alanda bulunur, sıcak duşlar madeni parayla $2'dir ve Tip Road'un 4 km yukarısında bir geri dönüşüm merkezi vardır.",
+            "28 Aralık ile 1 Ocak arasında asgari üç gece uygulanır ve rezervasyonu olmadan gelenler için yer tutulmaz. Bream Bay'de güçlü akıntılar ve ters akıntılar vardır; bu yüzden DOC, Ruakākā'nın yanındaki cankurtaranlı plaj bölümünde yüzmeyi önerir.",
+            "Elektrikli ve kumul önü alanları olan bir <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parkı</a> istiyorsanız güney ucunda Waipū Cove tercih edilir. Cankurtaranlı plajda yüzmek isteyen herkese Ruakākā uygundur."
+          ],
+          "tips": [
+            "Yola çıkmadan önce Uretiti'yi rezerve edin",
+            "Yılbaşında asgari üç gece",
+            "Bayraklar arasında yüzün"
+          ]
+        },
+        {
+          "heading": "Whangārei yakınındaki DOC kamp alanları",
+          "body": [
+            "Bölgeyi üç <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanı</a> kapsar ve üçü de rezervasyon gerektirir. Uretiti yetişkin başına $18 ve çocuk başına $9'dur; Whananaki'deki Ōtamure Bay ile Whangaruru'daki Puriri Bay yetişkin başına $20 ve çocuk başına $10'dur. Dört yaş ve altı çocuklar ücretsizdir. Hiçbiri köpeğe izin vermez ve Ōtamure ile Puriri'de ateş yakmak yasaktır.",
+            "Ōtamure, Whangārei'nin 30 km'ye yakın kuzeyinde, pōhutukawa ağaçlarının altında 130 çadır alanına sahiptir ve kendi alanınızı rezerve edersiniz. Hikurangi'yi geçince State Highway 1'den Whananaki North Road'a sapın. 1 Aralık ile 28 Şubat arasında erken rezerve edin.",
+            "Puriri Bay, Whangaruru Harbour'un korunaklı ağzında 90 alana sahiptir; yüzme ve tekne için iyidir. Sürüş daha uzundur: DOC, Whangārei'nin 22 km kuzeyindeki Russell Road'u, ardından Whangaruru North Road'a kadar yaklaşık 30 km'yi verir."
+          ],
+          "tips": [
+            "Gelmeden önce çevrimiçi rezerve edin",
+            "Üçünde de köpek yasak",
+            "Ōtamure ve Puriri'de ateş yasak"
+          ],
+          "table": {
+            "caption": "Gecelik DOC ücretleri, 22 Aralık 2026'da DOC'un kamp alanı sayfalarından okundu. Varışta personel tarafından yapılan kamp alanı rezervasyonunda $10 hizmet bedeli olabilir.",
+            "head": [
+              "Kamp alanı",
+              "Yetişkin",
+              "5 ile 17 yaş arası çocuk",
+              "Alanlar"
+            ],
+            "rows": [
+              [
+                "Uretiti Beach",
+                "$18",
+                "$9",
+                "300"
+              ],
+              [
+                "Ōtamure Bay (Whananaki)",
+                "$20",
+                "$10",
+                "130"
+              ],
+              [
+                "Puriri Bay (Whangaruru)",
+                "$20",
+                "$10",
+                "90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ücretsiz kamp, köpekler ve kauri",
+          "body": [
+            "Whangārei'de yalnızca belediyenin izin verdiği yerlerde ücretsiz kamp yapabilirsiniz; liste sertifikalı kendi kendine yeten araçlar, diğer araçlar ve çadırlar için farklıdır. Bazı yerlerde ayrıca yaz kuralları vardır; bu yüzden her yerdeki tabelayı okuyun. Whangārei serbest kamp rehberimiz tüm alanları sıralar, <a data-guide=\"camping-without-self-contained-vehicle-new-zealand\">kendi kendine yeten araç olmadan kamp</a> rehberimiz ise aracınız sertifikalı değilse ne yapacağınızı anlatır.",
+            "Üç <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanında</a> ve Bream Head koruma alanında köpeklere izin verilmez. Köpekle seyahat ediyorsanız rezerve etmeden önce bir tatil parkına sorun ve yürümeyi planladığınız plajın köpek kurallarını kontrol edin.",
+            "Kauri hastalığı Northland'ın ormanlarında gerçek bir risktir. Yürüyüşten önce ve sonra ayakkabılarınızdaki ve ekipmanınızdaki tüm toprağı fırçalayarak temizleyin ve işaretli patikada kalın. <a data-guide=\"kauri-dieback-camping-travel\">kauri dieback</a> rehberimiz bunun nasıl yapılacağını anlatır."
+          ],
+          "tips": [
+            "Ücretsiz kamp yalnızca belediye alanlarında",
+            "Önce parklara köpekleri sorun",
+            "Botlarınızı temizleyin"
+          ]
+        },
+        {
+          "heading": "Whangārei yakınında yapılacaklar",
+          "body": [
+            "Bream Head Scenic Reserve'in Te Whara sırtı boyunca uzandığı Whangārei Heads'te yürüyün; Te Whara 476 m, Matariki (Mt Lion) 371 m'dir. Yağmurdan sonra kayganlaşabilen işaretli patikalarda kalın ve uçurumların yakınında çocukları izleyin.",
+            "Şehirde Tikipunga'daki Whangārei Falls koruma alanı ve Town Basin kolay yarım günlük duraklardır. Kasabanın kuzeyinde DOC'un Waro Limestone Scenic Reserve'inde eski kömür madeni bölgesinin yanında kireçtaşı oluşumları vardır.",
+            "Plajlar için küçük koylar isterseniz Ngunguru'dan Matapouri'ye kıyı yolunu, uzun kumsal isterseniz Ruakākā ve Uretiti'yi izleyin. Çocuklarla cankurtaranlı bir plaj seçin ve onları ters akıntılardan uzak tutun."
+          ],
+          "tips": [
+            "Tepe yürüyüşleri için Bream Head",
+            "Şehirde Falls ve Town Basin",
+            "Çocuklarla cankurtaranlı plajlar"
+          ]
+        },
+        {
+          "heading": "KiwiCamping ile Whangārei'de kamp planlamak",
+          "body": [
+            "KiwiCamping, Whangārei, Tutukaka Coast ve Bream Bay çevresindeki tatil parklarını, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanlarını</a> ve atık boşaltma istasyonlarını tek haritada gösterir. Beğendiğiniz kampları kaydedin, sırayla bir geziye ekleyin ve kıyılar arasında seçim yapmadan önce her durakta hava tahminine bakın.",
+            "Uygulama DOC rezervasyonlarını almaz ve bir parkın güncel doluluk durumunu bilmez; bu yüzden DOC'tan ya da parktan rezerve edin. Bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Kamplar tek haritada",
+            "Her durakta hava tahmini",
+            "DOC'tan ya da parktan rezerve edin"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Whangārei yakınında kamp yapmak için en iyi yer neresi?",
+          "Plajlar ve dalış için kasabaya arabayla yaklaşık yarım saat mesafedeki Tutukaka Coast'ta kalın. Uzun kumlu bir plaj ve rezerve edilen en ucuz alan için Bream Bay'deki DOC'un Uretiti Beach kamp alanını seçin. Alışveriş ve kolay bir ilk gece için kasabadaki bir tatil parkını seçin."
+        ],
+        [
+          "Whangārei'de bir kamp alanı ne kadar tutar?",
+          "İki yetişkin için DOC'un Uretiti kamp alanı gecelik $36, Ōtamure Bay ise $40'dır. Tatil parkı alanları kasabada en ucuz yaklaşık $38'den Whananaki'de elektrikli $72'ye kadar çıktı. Yaz ve tatil hafta sonları daha pahalı olabilir ya da asgari kalış isteyebilir."
+        ],
+        [
+          "Whangārei'de ücretsiz kamp var mı?",
+          "Evet, Whangārei District Council'in listelediği alanlarda; sertifikalı kendi kendine yeten araçlar, diğer araçlar ve çadırlar için listeler farklıdır. Kurallar alanlar arasında değiştiği için tabelaları okuyun."
+        ],
+        [
+          "Köpeğimi Whangārei yakınında kampa götürebilir miyim?",
+          "Köpeklere izin vermeyen Uretiti, Ōtamure Bay ya da Puriri Bay'deki DOC kamp alanlarına götüremezsiniz. Whangārei Top 10, terbiyeli köpekleri elektrikli ve elektriksiz alanlarda önceden anlaşmayla kabul eder."
+        ],
+        [
+          "Whangārei'yi çadır ya da karavanla ziyaret etmeye değer mi?",
+          "Evet, gerçek bir kasabanın bir saat içinde plajlar istiyorsanız. Marketleri ve hizmetleri vardır, Tutukaka Coast ile Whangārei Heads yakındır ve Poor Knights tekneleri Tutukaka'dan kalkar."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Uretiti Beach Kamp Alanı"
+        },
+        {
+          "label": "DOC: Ōtamure Bay (Whananaki) Kamp Alanı"
+        },
+        {
+          "label": "DOC: Puriri Bay (Whangaruru North Head) Kamp Alanı"
+        },
+        {
+          "label": "DOC: Poor Knights Islands Marine Reserve"
+        },
+        {
+          "label": "DOC: Bream Head Scenic Reserve"
+        },
+        {
+          "label": "DOC: Whangārei Heads bölgesi"
+        },
+        {
+          "label": "DOC: Whangārei bölgesi"
+        },
+        {
+          "label": "Whangārei Central Holiday Park"
+        },
+        {
+          "label": "Whangārei TOP 10 Holiday Park"
+        },
+        {
+          "label": "Tutukaka Holiday Park"
+        },
+        {
+          "label": "Ruakākā Beach Holiday Park"
+        },
+        {
+          "label": "Camp Waipū Cove: çevrimiçi rezervasyon"
+        },
+        {
+          "label": "Whananaki Holiday Park: çevrimiçi rezervasyon"
+        },
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rotalama (22 Aralık 2026'da hesaplandı)"
         }
       ]
     }

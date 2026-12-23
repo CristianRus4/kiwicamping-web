@@ -323,7 +323,9 @@
     "camping-in-rotorua": "Simpan park kota Anda, satu malam di danau, dan etape Taupō atau Tauranga sebagai perhentian di <a>aplikasi KiwiCamping</a> untuk melihat setiap perjalanan dan prakiraan cuaca untuk tiap malam.",
     "tekapo-to-queenstown-drive-guide": "Tambahkan Tekapo, Twizel, Ōmārama, Cromwell, dan Queenstown sebagai perhentian di <a>aplikasi KiwiCamping</a> untuk melihat jarak dan prakiraan cuaca setiap etape.",
     "best-beach-campsites-new-zealand": "Untuk pantai di rute Anda, <a>aplikasi KiwiCamping</a> memetakan area perkemahan DOC dan holiday park di sepanjang pesisir lengkap dengan fasilitas dan biaya tiap lokasi, sehingga Anda bisa melihat mana yang berada di ujung jalan kerikil.",
-    "camping-napier-hawkes-bay": "Untuk menyusun malam-malam Anda di Napier, <a>aplikasi KiwiCamping</a> menampilkan holiday park, dump station, dan area freedom camping di sekitar Hawke's Bay beserta jarak dari satu pemberhentian ke pemberhentian berikutnya."
+    "camping-napier-hawkes-bay": "Untuk menyusun malam-malam Anda di Napier, <a>aplikasi KiwiCamping</a> menampilkan holiday park, dump station, dan area freedom camping di sekitar Hawke's Bay beserta jarak dari satu pemberhentian ke pemberhentian berikutnya.",
+    "camping-in-nelson": "Untuk mengatur malam di pantai, lembah, atau danau di sekitar Nelson, <a>aplikasi KiwiCamping</a> menampilkan holiday park, area perkemahan DOC, dan dump station dalam satu peta beserta jarak antarpemberhentian Anda.",
+    "camping-in-whangarei": "Bandingkan tempat berkemah di Tutukaka Coast, Bream Bay, dan di kota dalam satu peta di <a>aplikasi KiwiCamping</a> sebelum Anda memilih sisi Whangārei."
   },
   "pages": {
     "support": {
@@ -45617,6 +45619,564 @@
         },
         {
           "label": "Rute OSRM pada data OpenStreetMap (dihitung 22 Desember 2026)"
+        }
+      ]
+    },
+    "camping-in-nelson": {
+      "title": "Berkemah di Nelson 2027: Tāhuna Beach, Maitai Valley, Brook Valley, dan Lainnya",
+      "description": "Tempat berkemah di Nelson tahun 2027: Tāhuna Beach 4,5 km dari kota, lembah Maitai dan Brook, Nelson City TOP 10, Mapua, dan Nelson Lakes, dengan harga, aturan anjing, dan dump station.",
+      "region": "Nelson Tasman",
+      "imageAlt": "Sungai Maitai mengalir dangkal di atas kerikil pucat melintasi pusat Nelson, dengan bukit berhutan, bangunan rendah, dan langit musim panas yang biru di belakangnya",
+      "intro": "Berkemahlah di Tāhuna Beach Holiday Park jika Anda ingin pasir di depan pintu, di Nelson City TOP 10 jika ingin berjalan kaki ke kota, dan di Maitai Valley atau Brook Valley jika ingin pepohonan dan lembah sungai dalam 10 menit dari pusat kota. Keempatnya cukup dekat untuk menjadikan Nelson basis bagi Abel Tasman, Mapua, dan Nelson Lakes. Untuk dua orang dewasa, perkirakan sekitar $40 sampai $80 per malam, dan lebih murah di Maitai Valley, tempat harga mulai dari $20.",
+      "sections": [
+        {
+          "heading": "Memilih tempat berkemah di Nelson",
+          "body": [
+            "Pilih menurut apa yang Anda inginkan di dekat Anda. Tāhunanui untuk pantai dan keluarga, Vanguard Street untuk supermarket dan kafe yang terjangkau dengan jalan kaki, kedua lembah untuk ketenangan, dan Cable Bay atau Mapua cocok jika Anda lebih suka bermalam di tepi air, jauh dari kota.",
+            "Harga untuk dua orang dewasa per malam, sebagaimana tampil di situs masing-masing tempat berkemah pada 22 Desember 2026, dan tarif musim puncak serta minimum menginap bisa mengubah yang Anda bayar. Untuk memperkirakan setiap perjalanan dari pusat kota Nelson, kami menjalankan perencana rute OSRM di atas jalan OpenStreetMap pada hari itu dan membulatkan hasilnya. Sediakan waktu lebih lama jika memakai campervan."
+          ],
+          "tips": [
+            "Tāhunanui: pantai dan keluarga",
+            "Vanguard Street: jalan kaki ke kota",
+            "Maitai dan Brook: ketenangan lembah"
+          ],
+          "table": {
+            "caption": "Tempat berkemah di Nelson dan sekitarnya. Harga berasal dari situs masing-masing tempat berkemah, dibaca pada 22 Desember 2026, dan waktu berkendara dihitung dari pusat kota Nelson.",
+            "head": [
+              "Tempat berkemah",
+              "Dua orang dewasa per malam",
+              "Berkendara dari pusat kota",
+              "Anjing"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach Holiday Park",
+                "Berlistrik $80, tenda $74 (3 Maret 2027)",
+                "Sekitar 5 km, 8 menit",
+                "1 Februari sampai 19 Desember"
+              ],
+              [
+                "Nelson City TOP 10",
+                "Berlistrik $70, lokasi tenda kecil $55 (Februari)",
+                "Sekitar 2 km, 4 menit",
+                "Telepon dulu"
+              ],
+              [
+                "Maitai Valley Camp",
+                "Dari $30 berlistrik, $20 tanpa listrik",
+                "Sekitar 6 km, 10 menit",
+                "Diterima"
+              ],
+              [
+                "Brook Valley Holiday Reserve",
+                "Berlistrik $60, tanpa listrik $40",
+                "Sekitar 5 km, 8 menit",
+                "Tidak boleh"
+              ],
+              [
+                "Cable Bay Holiday Park",
+                "Tanyakan ke park",
+                "Sekitar 17 km, 17 menit",
+                "Periksa dulu"
+              ],
+              [
+                "Mapua Holiday Park",
+                "Berlistrik $73, tenda $54 (musim tinggi)",
+                "Sekitar 32 km, 35 menit",
+                "Tanyakan ke park"
+              ],
+              [
+                "DOC Kerr Bay, Nelson Lakes",
+                "Berlistrik $60, tanpa listrik $54",
+                "Sekitar 87 km, 1 jam 20 menit",
+                "Tidak boleh"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tāhuna Beach Holiday Park",
+          "body": [
+            "Tāhuna Beach <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> di 70 Beach Road adalah park besar di tepi pantai, dengan lebih dari 500 lokasi berkemah di atas lahan 54 acre di samping Tāhunanui Beach, 4,5 km dari kota. Lokasinya dibagi menjadi lima zona warna, kebanyakan dengan dapur, kamar mandi, dan laundry sendiri, dan tersedia lokasi berlistrik dan tanpa listrik, kabin, dan motel. Dump station gratis bagi tamu.",
+            "Pesan lebih awal untuk musim liburan. Musim puncak park berlangsung dari 26 Desember sampai 9 Januari, minimum menginap bisa berlaku saat itu dan pada akhir pekan hari libur nasional, dan masa menginap di lokasi berkemah dibatasi 30 hari kecuali manajemen menyetujui lain. Check-in mulai pukul 14.00 dan check-out paling lambat pukul 10.00. Untuk Rabu 3 Maret 2027, halaman pemesanannya menampilkan $80 untuk lokasi berlistrik dan $74 untuk lokasi tanpa listrik bagi dua orang dewasa. Tarif berbeda menurut musim, jadi hitunglah harga untuk tanggal Anda sendiri.",
+            "Aturan anjing sering mengejutkan orang. Hewan peliharaan diizinkan di Green Zone (hanya untuk berkemah) dan beberapa unit dari 1 Februari sampai 19 Desember, dengan batas dua anjing, dan tidak ada hewan peliharaan sama sekali dari 20 Desember sampai 31 Januari. Pemesanan dengan hewan peliharaan harus dilakukan langsung dengan park."
+          ],
+          "tips": [
+            "Lebih dari 500 lokasi di tepi pantai",
+            "Puncak 26 Desember sampai 9 Januari",
+            "Tanpa hewan peliharaan 20 Desember sampai 31 Januari"
+          ]
+        },
+        {
+          "heading": "Nelson City TOP 10 dan kedua lembah",
+          "body": [
+            "Nelson City TOP 10 di 230 Vanguard Street adalah <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> terdekat dengan kota, dalam jarak jalan kaki yang mudah ke toko, supermarket, dan Nelson Hospital. Tempat ini punya lokasi berlistrik dan tanpa listrik, kabin dan unit motel, dapur bersama, laundry, taman bermain, dan dump station. Anda bisa tiba mulai pukul 14.00, dan keberangkatan paling lambat pukul 10.00. Hewan peliharaan berdasarkan kesepakatan, jadi telepon sebelum memesan. Untuk dua malam di pertengahan Februari 2027, lokasi berlistrik berharga $70 per malam untuk dua orang, dan lokasi tenda kecil tanpa parkir mobil $55.",
+            "Maitai Valley Camp berjarak 6 km dari pusat kota dengan suasana seperti hutan di tepi sungai, dengan kolam renang alami dan sauna yang dijalankan bisnis terpisah di lokasi. Tempat ini ramah anjing dan punya <a data-guide=\"camping-wastewater-rubbish-new-zealand\">dump station</a>, dan pancuran berharga $2 untuk 6 menit. Pengelolaannya memakai Penny, jadi Anda memesan secara online dan nomor registrasi kendaraan Anda membuka gerbang. Halaman pemesanannya mulai dari $30 per malam untuk lokasi berlistrik dan $20 untuk lokasi tanpa listrik.",
+            "Brook Valley Holiday Reserve di 600 Brook Street berjarak sekitar 5 km dan 10 menit dari kota, di samping Brook Waimārama Sanctuary, dan eBus nomor 4 berhenti di sana. Berkemah $30 per orang dewasa untuk lokasi berlistrik atau $20 tanpa listrik, dan $10 per anak usia 6 sampai 14 tahun, dengan pancuran $2 untuk 8 menit. Anjing tidak diizinkan."
+          ],
+          "tips": [
+            "TOP 10: jalan kaki ke toko",
+            "Maitai: anjing, kolam renang alami",
+            "Brook: sanctuary di sebelahnya"
+          ]
+        },
+        {
+          "heading": "Lebih jauh: Cable Bay, Mapua, dan Nelson Lakes",
+          "body": [
+            "Cable Bay <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> berjarak 17 km di utara Nelson, dengan lokasi berlistrik dan tanpa listrik di tempat terlindung berlatar hutan asli, dapur lengkap, pancuran air panas, dan laundry. Tanyakan tarif terbaru saat Anda menelepon, dan periksa dengan pemiliknya sebelum membawa anjing.",
+            "Mapua Holiday Park, sekitar 35 menit ke barat, adalah pilihan untuk lokasi tepi pantai dengan desa di dekatnya. Tarif musim tinggi untuk dua orang adalah $75 untuk lokasi berlistrik di tepi air, $73 untuk lokasi berlistrik lainnya, dan $54 untuk lokasi tenda, dengan minimum dua malam untuk berkemah. Mapua berada di Tasman District, jadi <a data-guide=\"freedom-camping-rules-new-zealand\">aturan freedom camping</a>-nya berbeda dari Nelson.",
+            "Untuk danau dan hutan beech, Kerr Bay Campsite milik DOC di St Arnaud terletak di Lake Rotoiti, 500 m dari toko desa. Ada 15 lokasi tanpa listrik dan 10 lokasi berlistrik, menerima campervan, dan buka sepanjang tahun, tetapi pemesanan wajib sepanjang tahun. Dari 19 Oktober sampai 30 April orang dewasa membayar $27 untuk lokasi tanpa listrik atau $30 untuk lokasi berlistrik, dan anak-anak setengahnya. Tanpa anjing dan tanpa api unggun. Ada <a data-guide=\"camping-wastewater-rubbish-new-zealand\">dump station</a> limbah di dekat pondok memasak."
+          ],
+          "tips": [
+            "Cable Bay: 17 km ke utara",
+            "Mapua: minimum 2 malam",
+            "Kerr Bay: pesan, tanpa anjing"
+          ]
+        },
+        {
+          "heading": "Freedom camping untuk kendaraan self-contained",
+          "body": [
+            "Nelson City Council mengizinkan kendaraan <a data-guide=\"self-contained-campervan-green-warrant\">self-contained bersertifikat</a> bermalam di tempat parkir bertanda: Wakapuaka Reserve (3 tempat), Buxton (20), Montgomery (31, tidak pada malam Jumat atau Sabtu), QEII Drive Gardens (hanya area beraspal), dan Wakatu (19). Buxton juga punya 10 tempat untuk kendaraan yang tidak self-contained. Batasnya di mana-mana adalah 2 malam berturut-turut, dan tidak lebih dari dua kali dalam sebulan kalender, dengan sistem siapa cepat dia dapat.",
+            "Melanggar aturan bisa berujung denda $400. Panduan <a data-guide=\"freedom-camping-nelson\">freedom camping di Nelson</a> kami membahas apa saja yang dilarang. Blok toilet di tempat parkir Montgomery juga punya pancuran murah, loker, dan laundry, yang berguna jika Anda berada di tengah kota tanpa lokasi berkemah."
+          ],
+          "tips": [
+            "2 malam, dua kali sebulan",
+            "Montgomery: tidak Jumat atau Sabtu",
+            "Denda $400"
+          ]
+        },
+        {
+          "heading": "Dump station dan cara menuju ke sini",
+          "body": [
+            "<a data-guide=\"camping-wastewater-rubbish-new-zealand\">Dump station</a> umum gratis di Nelson ada di pom bensin NPD di St Vincent Street, dan menerima air limbah kelabu dan hitam. Pascoe Street Transfer Station menerima daur ulang secara gratis, dan Tasman District punya lebih banyak dump station gratis.",
+            "Dari feri Cook Strait, Picton ke Nelson sekitar 107 km dan 1 jam 55 menit lewat Queen Charlotte Drive, atau 143 km dan 2 jam 10 menit lewat Blenheim dengan mobil, seperti dipaparkan panduan berkendara Picton ke Nelson kami. Dari selatan, <a data-guide=\"christchurch-to-nelson-drive-guide\">panduan berkendara Christchurch ke Nelson</a> membahas jalan-jalannya. Di barat kota, panduan Nelson, Abel Tasman, dan Golden Bay kami membawa Anda melewati Motueka sampai ke taman nasional."
+          ],
+          "tips": [
+            "Dump station: St Vincent Street",
+            "Daur ulang di Pascoe Street",
+            "Picton sekitar 2 jam"
+          ]
+        },
+        {
+          "heading": "Kapan berkemah di Nelson",
+          "body": [
+            "Musim panas adalah waktu untuk tenda, dengan Januari dan Februari sebagai bulan terhangat. Rata-rata NIWA memberi suhu tertinggi harian 22,5 dan 22,7 derajat dan suhu terendah 13,7 derajat. Malam musim dingin turun sampai sekitar 3 derajat, jadi lokasi berlistrik dan pemanas sepadan dengan harganya saat itu. Hujan tersebar cukup merata sepanjang tahun, sekitar 980 mm seluruhnya, dan Nelson rata-rata mendapat sekitar 2.500 jam sinar matahari.",
+            "Saat Natal dan Tahun Baru, pesan Tāhuna Beach, Nelson City TOP 10, dan Kerr Bay sedini mungkin. Di luar musim liburan Anda sering bisa memutuskan mendekati harinya, tetapi siapkan pilihan kedua untuk akhir pekan dan acara."
+          ],
+          "tips": [
+            "Terhangat Januari dan Februari",
+            "Malam musim dingin yang dingin",
+            "Pesan lebih awal untuk musim liburan"
+          ],
+          "table": {
+            "caption": "Normal iklim NIWA untuk Nelson, 1991 sampai 2020, dibulatkan.",
+            "head": [
+              "Bulan",
+              "Rata-rata tertinggi",
+              "Rata-rata terendah",
+              "Hujan"
+            ],
+            "rows": [
+              [
+                "Desember",
+                "20,9 °C",
+                "12,5 °C",
+                "93 mm"
+              ],
+              [
+                "Januari",
+                "22,5 °C",
+                "13,7 °C",
+                "73 mm"
+              ],
+              [
+                "Februari",
+                "22,7 °C",
+                "13,7 °C",
+                "63 mm"
+              ],
+              [
+                "Maret",
+                "21,2 °C",
+                "11,7 °C",
+                "71 mm"
+              ],
+              [
+                "Juni",
+                "13,4 °C",
+                "3,5 °C",
+                "100 mm"
+              ],
+              [
+                "Juli",
+                "12,7 °C",
+                "2,6 °C",
+                "79 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Merencanakan berkemah di Nelson dengan KiwiCamping",
+          "body": [
+            "KiwiCamping memetakan holiday park, <a data-guide=\"doc-campsites-new-zealand-guide\">area perkemahan DOC</a>, dan dump station di sekitar Nelson dan Tasman. Masukkan malam Anda di Nelson, Mapua, dan St Arnaud ke dalam satu perjalanan untuk membandingkan jarak antarlokasi dan cuaca yang diperkirakan di ketiganya.",
+            "Aplikasi ini tidak menerima pemesanan, jadi pesanlah langsung ke park atau DOC, dan baca halaman dewan sebelum Anda parkir. Aplikasi ini untuk iPhone."
+          ],
+          "tips": [
+            "Pemberhentian sesuai urutan berkendara",
+            "Prakiraan cuaca di setiap pemberhentian",
+            "Pesan lewat park atau DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Di mana tempat terbaik untuk berkemah di Nelson?",
+          "Untuk pantai, Tāhuna Beach Holiday Park, 4,5 km dari pusat kota. Untuk berjalan kaki ke kota, Nelson City TOP 10 di Vanguard Street. Untuk lembah sungai bersama anjing, Maitai Valley Camp, 6 km dari kota. Untuk hutan dan ketenangan tanpa anjing, Brook Valley Holiday Reserve."
+        ],
+        [
+          "Apakah ada camping gratis di Nelson?",
+          "Hanya di tempat parkir bertanda milik dewan, kebanyakan untuk kendaraan self-contained bersertifikat, selama 2 malam berturut-turut dan tidak lebih dari dua kali dalam sebulan kalender. Tempat parkir Buxton juga punya 10 tempat untuk kendaraan yang tidak self-contained. Panduan freedom camping di Nelson kami punya rinciannya."
+        ],
+        [
+          "Bisakah berkemah di Nelson bersama anjing?",
+          "Bisa di Maitai Valley Camp, yang ramah anjing. Tāhuna Beach menerima anjing di Green Zone-nya hanya dari 1 Februari sampai 19 Desember. Brook Valley dan Kerr Bay milik DOC tidak mengizinkan anjing. Tanyakan ke Nelson City TOP 10 dan Cable Bay sebelum memesan."
+        ],
+        [
+          "Berapa biaya berkemah di Nelson?",
+          "Untuk dua orang dewasa, sekitar $40 sampai $80 per malam: $40 sampai $60 di Brook Valley, $54 sampai $75 di Mapua Holiday Park saat musim tinggi, $54 sampai $60 di Kerr Bay milik DOC, dan $74 untuk tenda atau $80 untuk lokasi berlistrik di Tāhuna Beach untuk satu malam di awal Maret. Halaman pemesanan Maitai Valley mulai dari $20 untuk lokasi tanpa listrik dan $30 untuk lokasi berlistrik."
+        ],
+        [
+          "Berapa hari yang dibutuhkan di Nelson?",
+          "Dua atau tiga malam adalah basis yang baik: sehari di kota dan di Tāhunanui Beach, sehari untuk Abel Tasman, dan satu hari cadangan untuk perbukitan atau Mapua. Menginaplah lebih lama jika Anda juga ingin ke Nelson Lakes."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Rute OSRM pada data OpenStreetMap (dihitung 22 Desember 2026)"
+        },
+        {
+          "label": "Nelson City Council: freedom camping yang bertanggung jawab"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: syarat dan ketentuan"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: kebijakan hewan peliharaan"
+        },
+        {
+          "label": "Nelson City TOP 10 Holiday Park"
+        },
+        {
+          "label": "Maitai Valley Camp"
+        },
+        {
+          "label": "Brook Valley Holiday Reserve: akomodasi dan tarif"
+        },
+        {
+          "label": "Cable Bay Holiday Park"
+        },
+        {
+          "label": "Mapua Holiday Park: tarif"
+        },
+        {
+          "label": "DOC: Kerr Bay Campsite"
+        },
+        {
+          "label": "NIWA: data iklim, normal Nelson 1991 sampai 2020"
+        }
+      ]
+    },
+    "camping-in-whangarei": {
+      "title": "Berkemah di Whangārei 2027: Holiday Park, Area DOC, dan Tutukaka Coast",
+      "description": "Berkemah di Whangārei dan Tutukaka Coast: biaya lokasi untuk dua orang, area perkemahan DOC mulai $18 per orang dewasa, holiday park di kota dan di pantai, serta pangkalan mana yang dipilih.",
+      "region": "Northland",
+      "imageAlt": "Tanjung berbatu yang hijau dan rumah-rumah di bukit di atas laut biru di Tutukaka Coast, dilihat dari perahu",
+      "intro": "Berkemahlah di Tutukaka Coast jika Anda datang untuk pantai dan menyelam, di Uretiti atau Waipū Cove jika Anda ingin pantai berpasir panjang dalam perjalanan ke utara dari Auckland, dan di Whangārei sendiri jika Anda butuh toko dan awal perjalanan yang cepat. Semuanya berjarak sekitar 50 menit dari kota dengan mobil. Whangārei berada sekitar 165 km dan dua setengah jam di utara Auckland, dan campervan sebaiknya menyediakan waktu lebih lama. Berikut tempat-tempat berkemahnya, biaya untuk dua orang dewasa, dan aturan yang sering mengejutkan orang di musim panas.",
+      "sections": [
+        {
+          "heading": "Di bagian mana Whangārei sebaiknya berkemah",
+          "body": [
+            "Pilihlah menurut apa yang ingin Anda lakukan di pagi hari. Tutukaka Coast, di timur laut kota, cocok untuk menyelam, snorkeling, dan teluk-teluk kecil. Bream Bay, di selatan, adalah satu pantai panjang dengan area perkemahan terbesar. Whangārei Heads, 27 km di tenggara kota, cocok untuk berjalan di perbukitan. Kota cocok untuk berbelanja perbekalan, dan Whananaki, di utara, cocok untuk tinggal lebih lama di tepi laut.",
+            "Untuk satu malam dalam perjalanan ke Bay of Islands, berhentilah di Uretiti atau di kota. Untuk tiga malam atau lebih, pilih satu pesisir dan biarkan mobil terparkir. <a data-guide=\"northland-cape-reinga-camping-route\">Panduan rute berkemah Northland</a> kami menunjukkan posisi Whangārei dalam perjalanan lebih panjang ke Cape Reinga."
+          ],
+          "tips": [
+            "Tutukaka untuk menyelam dan teluk",
+            "Uretiti untuk pantai panjang",
+            "Kota untuk toko"
+          ],
+          "table": {
+            "caption": "Dari pusat Whangārei dengan mobil tanpa berhenti, dari perutean OSRM pada data OpenStreetMap yang dihitung pada 22 Desember 2026, dibulatkan. Sediakan waktu lebih lama dengan campervan.",
+            "head": [
+              "Kawasan",
+              "Jarak",
+              "Waktu berkendara"
+            ],
+            "rows": [
+              [
+                "Ngunguru",
+                "Sekitar 27 km",
+                "Sekitar 30 menit"
+              ],
+              [
+                "Tutukaka",
+                "Sekitar 30 km",
+                "Sekitar 30 menit"
+              ],
+              [
+                "Matapouri",
+                "Sekitar 36 km",
+                "Sekitar 35 menit"
+              ],
+              [
+                "Ruakākā",
+                "Sekitar 31 km",
+                "Sekitar 30 menit"
+              ],
+              [
+                "Uretiti",
+                "Sekitar 33 km",
+                "Sekitar 30 menit"
+              ],
+              [
+                "Waipū Cove",
+                "Sekitar 49 km",
+                "Sekitar 50 menit"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Holiday park di Whangārei dan biaya untuk dua orang dewasa",
+          "body": [
+            "Whangārei Central <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> memiliki harga terendah untuk lokasi di kota, mulai $19 per orang dewasa untuk tenda dan $22 per orang dewasa untuk lokasi berlistrik, atau sekitar $38 dan $44 untuk dua orang. Whangārei Top 10 berkisar $54 per malam untuk lokasi tanpa listrik dan $56 untuk lokasi berlistrik selama dua malam di pertengahan Februari 2027, dan park ini menerima anjing di lokasi tersebut jika Anda bertanya lebih dulu. Lahan berlistriknya berupa beton, untuk van dan karavan tanpa kanopi.",
+            "Di luar kota, perkirakan sekitar $50 sampai $72 per malam untuk dua orang di sisi pantai. Camp Waipū Cove menetapkan $64 untuk lokasi tanpa listrik dan $68 untuk lokasi berlistrik, dengan lokasi di depan bukit pasir mulai $78. Ruakākā Beach Holiday Park, di Bream Bay, menampilkan harga mulai $50 dan $56. Tanyakan kepada masing-masing park tentang minimum menginapnya sebelum Anda merencanakan satu malam saat Tahun Baru.",
+            "Harga dibaca pada 22 Desember 2026 dan sebagian untuk satu malam di akhir Januari 2027, jadi akhir pekan libur akan berbeda. Lebih jauh ke utara, Bland Bay dan Whangaruru Beachfront Camp juga menerima pekemah, dan Anda perlu menanyakan harganya kepada mereka."
+          ],
+          "tips": [
+            "Central adalah pangkalan kota yang murah",
+            "Top 10 menerima anjing di lokasi dengan perjanjian",
+            "Tanyakan soal minimum menginap"
+          ],
+          "table": {
+            "caption": "Harga per malam untuk dua orang dewasa, dari halaman masing-masing park, dibaca pada 22 Desember 2026. Camp Waipū Cove, Ruakākā, dan Whananaki untuk satu malam di akhir Januari 2027, dan Whangārei Top 10 per malam selama dua malam di pertengahan Februari 2027.",
+            "head": [
+              "Park",
+              "Lokasi",
+              "Tanpa listrik",
+              "Berlistrik"
+            ],
+            "rows": [
+              [
+                "Whangārei Central Holiday Park",
+                "Kota",
+                "Mulai $38",
+                "Mulai $44"
+              ],
+              [
+                "Whangārei Top 10 Holiday Park",
+                "Kota",
+                "$54",
+                "$56"
+              ],
+              [
+                "Tutukaka Holiday Park",
+                "Tutukaka",
+                "$50 saat musim panas",
+                "Tambahan $10 saat musim panas"
+              ],
+              [
+                "Whananaki Holiday Park",
+                "Whananaki",
+                "$60 dengan minimum 4 malam",
+                "$72 dengan minimum 4 malam"
+              ],
+              [
+                "Ruakākā Beach Holiday Park",
+                "Ruakākā",
+                "Mulai $50",
+                "Mulai $56"
+              ],
+              [
+                "Camp Waipū Cove",
+                "Waipū Cove",
+                "$64",
+                "$68"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Berkemah di Tutukaka Coast",
+          "body": [
+            "Tutukaka <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> di Matapouri Road adalah pangkalan yang paling jelas di sini. Lokasi tenda di musim panas berharga $25 per orang dewasa dan $10 per anak, lokasi tenda berlistrik menambah $10 saat musim panas, dan dari 20 Desember sampai 10 Februari berlaku tarif minimum untuk dua orang dewasa per lokasi. Park ini punya dapur, blok pancuran, dan area terkunci untuk mencuci dan mengeringkan wetsuit.",
+            "Alasan para penyelam menginap di sini adalah Poor Knights Islands Marine Reserve, sekitar 22 km dari pantai, dengan Tutukaka Marina sebagai tempat utama perahu berangkat. Memancing dan mengambil apa pun, termasuk kerang, dilarang di dalam cagar, dan tidak seorang pun boleh mendarat di pulau-pulau itu.",
+            "Ngunguru berjarak beberapa menit ke selatan dan Matapouri beberapa menit ke utara. Dewan mencantumkan beberapa tempat menginap semalam di ujung distrik ini untuk kendaraan self-contained, dan panduan <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> Whangārei kami memuatnya."
+          ],
+          "tips": [
+            "Minimum musim panas dua orang dewasa",
+            "Perahu Poor Knights berangkat dari marina",
+            "Dilarang memancing di cagar"
+          ]
+        },
+        {
+          "heading": "Bream Bay: Uretiti, Ruakākā, dan Waipū Cove",
+          "body": [
+            "Uretiti adalah <a data-guide=\"doc-campsites-new-zealand-guide\">area perkemahan DOC</a> yang dipesan untuk menginap di pantai di selatan kota. Tempat ini punya 300 lokasi tenda dan tanpa listrik tanpa tata letak tetap, jadi Anda mencari tempat untuk rombongan Anda saat tiba. Camp host berada di tempat sepanjang tahun, pancuran air panas berbayar $2 dalam koin, dan ada pusat daur ulang 4 km di Tip Road.",
+            "Dari 28 Desember sampai 1 Januari berlaku minimum tiga malam, dan tidak ada tempat yang disisihkan bagi orang yang datang tanpa pemesanan. Bream Bay memiliki arus kuat dan arus balik, jadi DOC menyarankan berenang di bagian pantai yang diawasi penjaga pantai di samping Ruakākā.",
+            "Waipū Cove adalah pilihan di ujung selatan jika Anda ingin <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> dengan listrik dan lokasi di depan bukit pasir. Ruakākā cocok bagi siapa pun yang ingin berenang di pantai yang diawasi penjaga pantai."
+          ],
+          "tips": [
+            "Pesan Uretiti sebelum Anda berangkat",
+            "Minimum tiga malam saat Tahun Baru",
+            "Berenanglah di antara bendera"
+          ]
+        },
+        {
+          "heading": "Area perkemahan DOC dekat Whangārei",
+          "body": [
+            "Tiga <a data-guide=\"doc-campsites-new-zealand-guide\">area perkemahan DOC</a> mencakup kawasan ini, dan ketiganya memerlukan pemesanan. Uretiti berharga $18 per orang dewasa dan $9 per anak, sedangkan Ōtamure Bay di Whananaki dan Puriri Bay di Whangaruru berharga $20 per orang dewasa dan $10 per anak. Anak usia empat tahun ke bawah gratis. Tidak satu pun menerima anjing, dan api unggun dilarang di Ōtamure dan Puriri.",
+            "Ōtamure punya 130 lokasi tenda di bawah pohon pōhutukawa, hampir 30 km di utara Whangārei, dan Anda memesan lokasi Anda sendiri. Belok dari State Highway 1 di Whananaki North Road, setelah Hikurangi. Pesanlah lebih awal untuk 1 Desember sampai 28 Februari.",
+            "Puriri Bay punya 90 lokasi di muara Whangaruru Harbour yang terlindung, bagus untuk berenang dan berperahu. Perjalanannya lebih jauh: DOC menyebut Russell Road, 22 km di utara Whangārei, lalu sekitar 30 km ke Whangaruru North Road."
+          ],
+          "tips": [
+            "Pesan online sebelum tiba",
+            "Tidak ada anjing di ketiganya",
+            "Tidak ada api unggun di Ōtamure atau Puriri"
+          ],
+          "table": {
+            "caption": "Biaya DOC per malam, dibaca dari halaman area perkemahan DOC pada 22 Desember 2026. Pemesanan area perkemahan oleh petugas saat kedatangan dapat dikenai biaya layanan $10.",
+            "head": [
+              "Area perkemahan",
+              "Dewasa",
+              "Anak 5 sampai 17",
+              "Lokasi"
+            ],
+            "rows": [
+              [
+                "Uretiti Beach",
+                "$18",
+                "$9",
+                "300"
+              ],
+              [
+                "Ōtamure Bay (Whananaki)",
+                "$20",
+                "$10",
+                "130"
+              ],
+              [
+                "Puriri Bay (Whangaruru)",
+                "$20",
+                "$10",
+                "90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Berkemah gratis, anjing, dan kauri",
+          "body": [
+            "Anda bisa berkemah gratis di Whangārei hanya di tempat yang diizinkan dewan, dan daftarnya berbeda untuk kendaraan self-contained bersertifikat, kendaraan lain, dan tenda. Beberapa tempat juga punya aturan musim panas, jadi bacalah papan di setiap tempat. Panduan freedom camping Whangārei kami memuat setiap lokasi, dan panduan kami tentang <a data-guide=\"camping-without-self-contained-vehicle-new-zealand\">berkemah tanpa kendaraan self-contained</a> membahas apa yang harus dilakukan jika kendaraan Anda tidak bersertifikat.",
+            "Anjing tidak diizinkan di tiga <a data-guide=\"doc-campsites-new-zealand-guide\">area perkemahan DOC</a> atau di cagar Bream Head. Jika Anda bepergian dengan anjing, tanyakan kepada holiday park sebelum memesan, dan periksa aturan anjing untuk pantai yang ingin Anda telusuri.",
+            "Penyakit kauri adalah risiko nyata di hutan Northland. Bersihkan semua tanah dari sepatu dan perlengkapan Anda sebelum dan sesudah berjalan, dan tetaplah di jalur yang bertanda. Panduan <a data-guide=\"kauri-dieback-camping-travel\">kauri dieback</a> kami menjelaskan caranya."
+          ],
+          "tips": [
+            "Hanya lokasi dewan untuk berkemah gratis",
+            "Tanyakan soal anjing ke park lebih dulu",
+            "Bersihkan sepatu Anda"
+          ]
+        },
+        {
+          "heading": "Hal yang bisa dilakukan di dekat Whangārei",
+          "body": [
+            "Berjalanlah di Whangārei Heads, tempat Bream Head Scenic Reserve membentang di sepanjang punggung bukit Te Whara, dengan Te Whara setinggi 476 m dan Matariki (Mt Lion) setinggi 371 m. Tetaplah di jalur yang bertanda, yang bisa licin setelah hujan, dan awasi anak-anak di dekat tebing.",
+            "Di kota, cagar Whangārei Falls di Tikipunga dan Town Basin adalah perhentian setengah hari yang mudah. Di utara kota, Waro Limestone Scenic Reserve milik DOC memiliki formasi batu kapur di samping kawasan bekas tambang batu bara.",
+            "Untuk pantai, ambil jalan pesisir dari Ngunguru ke Matapouri untuk teluk-teluk kecil, atau Ruakākā dan Uretiti untuk pasir panjang. Bersama anak-anak, pilih pantai yang diawasi penjaga pantai dan jauhkan mereka dari arus balik."
+          ],
+          "tips": [
+            "Bream Head untuk berjalan di perbukitan",
+            "Falls dan Town Basin di kota",
+            "Pantai berpenjaga bersama anak"
+          ]
+        },
+        {
+          "heading": "Merencanakan perkemahan di Whangārei dengan KiwiCamping",
+          "body": [
+            "KiwiCamping menampilkan holiday park, <a data-guide=\"doc-campsites-new-zealand-guide\">area perkemahan DOC</a>, dan dump station di sekitar Whangārei, Tutukaka Coast, dan Bream Bay dalam satu peta. Simpan tempat berkemah yang Anda suka, tambahkan ke satu perjalanan secara berurutan, dan periksa prakiraan cuaca di setiap perhentian sebelum Anda memilih antara kedua pesisir.",
+            "Aplikasi ini tidak menerima pemesanan DOC dan tidak mengetahui ketersediaan terkini sebuah park, jadi pesanlah lewat DOC atau park itu. Ini adalah aplikasi iPhone."
+          ],
+          "tips": [
+            "Tempat berkemah dalam satu peta",
+            "Prakiraan cuaca di setiap perhentian",
+            "Pesan lewat DOC atau park"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Di mana tempat terbaik untuk berkemah dekat Whangārei?",
+          "Untuk pantai dan menyelam, menginaplah di Tutukaka Coast, sekitar setengah jam dari kota dengan mobil. Untuk pantai berpasir panjang dan lokasi pesanan termurah, pilih area perkemahan DOC Uretiti Beach di Bream Bay. Untuk toko dan malam pertama yang mudah, pilih holiday park di kota."
+        ],
+        [
+          "Berapa biaya area perkemahan di Whangārei?",
+          "Untuk dua orang dewasa, Uretiti milik DOC berharga $36 per malam dan Ōtamure Bay $40. Lokasi holiday park berkisar dari sekitar $38 di kota yang paling murah sampai $72 untuk lokasi berlistrik di Whananaki. Musim panas dan akhir pekan libur bisa lebih mahal atau mensyaratkan minimum menginap."
+        ],
+        [
+          "Apakah ada berkemah gratis di Whangārei?",
+          "Ya, di lokasi yang dicantumkan Whangārei District Council, dengan daftar berbeda untuk kendaraan self-contained bersertifikat, kendaraan lain, dan tenda. Bacalah papan, karena aturan berbeda antarlokasi."
+        ],
+        [
+          "Bolehkah saya membawa anjing berkemah dekat Whangārei?",
+          "Tidak ke area perkemahan DOC di Uretiti, Ōtamure Bay, atau Puriri Bay, yang tidak mengizinkan anjing. Whangārei Top 10 menerima anjing yang berperilaku baik di lokasi berlistrik dan tanpa listrik dengan perjanjian sebelumnya."
+        ],
+        [
+          "Apakah Whangārei layak dikunjungi dengan tenda atau campervan?",
+          "Ya, jika Anda menginginkan pantai dalam jarak satu jam dari kota yang layak. Kota ini punya supermarket dan layanan, Tutukaka Coast dan Whangārei Heads dekat, dan perahu Poor Knights berangkat dari Tutukaka."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Area Perkemahan Uretiti Beach"
+        },
+        {
+          "label": "DOC: Area Perkemahan Ōtamure Bay (Whananaki)"
+        },
+        {
+          "label": "DOC: Area Perkemahan Puriri Bay (Whangaruru North Head)"
+        },
+        {
+          "label": "DOC: Poor Knights Islands Marine Reserve"
+        },
+        {
+          "label": "DOC: Bream Head Scenic Reserve"
+        },
+        {
+          "label": "DOC: Kawasan Whangārei Heads"
+        },
+        {
+          "label": "DOC: Kawasan Whangārei"
+        },
+        {
+          "label": "Whangārei Central Holiday Park"
+        },
+        {
+          "label": "Whangārei TOP 10 Holiday Park"
+        },
+        {
+          "label": "Tutukaka Holiday Park"
+        },
+        {
+          "label": "Ruakākā Beach Holiday Park"
+        },
+        {
+          "label": "Camp Waipū Cove: pemesanan online"
+        },
+        {
+          "label": "Whananaki Holiday Park: pemesanan online"
+        },
+        {
+          "label": "Perutean OSRM pada data OpenStreetMap (dihitung 22 Desember 2026)"
         }
       ]
     }

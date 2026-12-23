@@ -347,7 +347,9 @@
     "camping-in-rotorua": "Enregistrez votre parc en ville, une nuit au lac et le tronçon vers Taupō ou Tauranga comme étapes dans l’<a>app KiwiCamping</a> pour voir chaque trajet et la météo de chaque nuit.",
     "tekapo-to-queenstown-drive-guide": "Ajoutez Tekapo, Twizel, Ōmārama, Cromwell et Queenstown comme étapes dans l’<a>app KiwiCamping</a> pour voir la distance et la météo de chaque tronçon.",
     "best-beach-campsites-new-zealand": "Pour les plages de votre itinéraire, l’<a>app KiwiCamping</a> place sur la carte les campings du DOC et les holiday parks le long de la côte, avec les équipements et les tarifs de chaque site : vous voyez ainsi lesquels sont au bout d’une piste en gravier.",
-    "camping-napier-hawkes-bay": "Pour organiser vos nuits à Napier, l’<a>app KiwiCamping</a> affiche les holiday parks, les aires de vidange et les zones de freedom camping autour de la Hawke's Bay, avec la distance d’une étape à la suivante."
+    "camping-napier-hawkes-bay": "Pour organiser vos nuits à Napier, l’<a>app KiwiCamping</a> affiche les holiday parks, les aires de vidange et les zones de freedom camping autour de la Hawke's Bay, avec la distance d’une étape à la suivante.",
+    "camping-in-nelson": "Pour organiser une nuit de plage, de vallée ou de lac autour de Nelson, l’<a>app KiwiCamping</a> affiche sur une seule carte les holiday parks, les campings du DOC et les aires de vidange, avec la distance entre vos étapes.",
+    "camping-in-whangarei": "Comparez sur une seule carte les camps de la Tutukaka Coast, de Bream Bay et de la ville dans l’<a>app KiwiCamping</a> avant de choisir un côté de Whangārei."
   },
   "pages": {
     "support": {
@@ -45378,6 +45380,564 @@
         },
         {
           "label": "Calcul d’itinéraire OSRM sur données OpenStreetMap (réalisé le 22 décembre 2026)"
+        }
+      ]
+    },
+    "camping-in-nelson": {
+      "title": "Camping à Nelson 2027 : Tāhuna Beach, Maitai Valley, Brook Valley et plus",
+      "description": "Où camper à Nelson en 2027 : Tāhuna Beach à 4,5 km de la ville, vallées de Maitai et de Brook, Nelson City TOP 10, Mapua et Nelson Lakes, avec prix, règles pour les chiens et aire de vidange.",
+      "region": "Nelson Tasman",
+      "imageAlt": "La Maitai River coule bas sur des graviers clairs au centre de Nelson, avec une colline boisée, des bâtiments bas et un ciel d’été bleu en arrière-plan",
+      "intro": "Campez au Tāhuna Beach Holiday Park si vous voulez le sable devant la porte, au Nelson City TOP 10 si vous voulez marcher jusqu’en ville, et à Maitai Valley ou Brook Valley si vous voulez des arbres et une vallée de rivière à moins de 10 minutes du centre. Les quatre sont assez proches pour faire de Nelson une base pour Abel Tasman, Mapua et Nelson Lakes. Pour deux adultes, comptez environ de 40 $ à 80 $ la nuit, et moins à Maitai Valley, où les prix démarrent à 20 $.",
+      "sections": [
+        {
+          "heading": "Quel camping choisir à Nelson",
+          "body": [
+            "Choisissez selon ce que vous voulez à côté de vous. Tāhunanui convient à la plage et aux familles, Vanguard Street aux supermarchés et aux cafés à pied, les deux vallées au calme, et Cable Bay ou Mapua si vous préférez dormir au bord de l’eau, loin de la ville.",
+            "Les prix sont ceux de deux adultes par nuit, tels que le site de chaque camping les affichait le 22 décembre 2026 ; la haute saison et les séjours minimum peuvent changer ce que vous paierez. Pour estimer chaque trajet depuis le centre de la ville de Nelson, nous avons utilisé le calculateur d’itinéraires OSRM sur les routes d’OpenStreetMap ce jour-là et arrondi le résultat. Prévoyez plus long en van."
+          ],
+          "tips": [
+            "Tāhunanui : plage et familles",
+            "Vanguard Street : la ville à pied",
+            "Maitai et Brook : le calme des vallées"
+          ],
+          "table": {
+            "caption": "Campings à Nelson et aux alentours. Les prix viennent du site de chaque camping, consulté le 22 décembre 2026, et les temps de trajet sont comptés depuis le centre de Nelson.",
+            "head": [
+              "Camping",
+              "Deux adultes par nuit",
+              "Trajet depuis le centre",
+              "Chiens"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach Holiday Park",
+                "Avec électricité 80 $, tente 74 $ (3 mars 2027)",
+                "Environ 5 km, 8 min",
+                "Du 1er février au 19 décembre"
+              ],
+              [
+                "Nelson City TOP 10",
+                "Avec électricité 70 $, petit emplacement de tente 55 $ (février)",
+                "Environ 2 km, 4 min",
+                "Appelez d’abord"
+              ],
+              [
+                "Maitai Valley Camp",
+                "Dès 30 $ avec électricité, 20 $ sans",
+                "Environ 6 km, 10 min",
+                "Bienvenus"
+              ],
+              [
+                "Brook Valley Holiday Reserve",
+                "Avec électricité 60 $, sans électricité 40 $",
+                "Environ 5 km, 8 min",
+                "Interdits"
+              ],
+              [
+                "Cable Bay Holiday Park",
+                "À demander au parc",
+                "Environ 17 km, 17 min",
+                "À vérifier avant"
+              ],
+              [
+                "Mapua Holiday Park",
+                "Avec électricité 73 $, tente 54 $ (haute saison)",
+                "Environ 32 km, 35 min",
+                "À demander au parc"
+              ],
+              [
+                "DOC Kerr Bay, Nelson Lakes",
+                "Avec électricité 60 $, sans électricité 54 $",
+                "Environ 87 km, 1 h 20",
+                "Interdits"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tāhuna Beach Holiday Park",
+          "body": [
+            "Le Tāhuna Beach <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> (camping privé tout équipé), au 70 Beach Road, est le grand parc en bord de plage, avec plus de 500 emplacements sur 54 acres le long de Tāhunanui Beach, à 4,5 km de la ville. Les emplacements sont répartis en cinq zones de couleur, la plupart avec leur propre cuisine, salle de bains et laverie, et le parc propose des emplacements avec ou sans électricité, des bungalows et des motels. Les aires de vidange sont gratuites pour les clients.",
+            "Réservez à l’avance pour les vacances. La haute saison du parc court du 26 décembre au 9 janvier, des séjours minimum peuvent alors s’appliquer, de même que lors des week-ends de jours fériés, et les séjours sur emplacement sont limités à 30 jours, sauf accord de la direction. L’arrivée se fait dès 14 h et le départ avant 10 h. Pour le mercredi 3 mars 2027, sa page de réservation affichait 80 $ pour un emplacement avec électricité et 74 $ pour un emplacement sans électricité, pour deux adultes. Les tarifs varient selon la saison : calculez le prix de vos propres dates.",
+            "La règle sur les chiens piège plus d’un voyageur. Les animaux sont admis dans la zone verte (camping uniquement) et dans quelques logements du 1er février au 19 décembre, avec une limite de deux chiens, et ils sont totalement interdits du 20 décembre au 31 janvier. Les réservations avec animaux se font directement auprès du parc."
+          ],
+          "tips": [
+            "Plus de 500 emplacements près de la plage",
+            "Haute saison du 26 décembre au 9 janvier",
+            "Pas d’animaux du 20 décembre au 31 janvier"
+          ]
+        },
+        {
+          "heading": "Nelson City TOP 10 et les deux vallées",
+          "body": [
+            "Le Nelson City TOP 10, au 230 Vanguard Street, est le <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> le plus proche de la ville, à distance de marche des commerces, des supermarchés et de l’hôpital de Nelson. Il propose des emplacements avec ou sans électricité, des bungalows et des chambres de motel, une cuisine commune, une laverie, une aire de jeux et une aire de vidange. Vous pouvez arriver dès 14 h, et le départ se fait avant 10 h. Les animaux sont admis sur demande : appelez avant de réserver. Pour deux nuits à la mi-février 2027, un emplacement avec électricité revenait à 70 $ la nuit pour deux, et un petit emplacement de tente sans place de stationnement pour la voiture à 55 $.",
+            "Le Maitai Valley Camp se trouve à 6 km du centre, dans un cadre boisé de type bush au bord de la rivière, avec un coin de baignade naturel et un sauna exploité par une entreprise distincte sur place. Il accepte les chiens et dispose d’une <a data-guide=\"camping-wastewater-rubbish-new-zealand\">aire de vidange</a> ; les douches coûtent 2 $ les 6 minutes. Il fonctionne avec Penny : vous réservez en ligne et la plaque d’immatriculation de votre véhicule ouvre la barrière. Sa page de réservation démarre à 30 $ la nuit pour les emplacements avec électricité et à 20 $ pour ceux sans électricité.",
+            "La Brook Valley Holiday Reserve, au 600 Brook Street, est à environ 5 km et 10 minutes de la ville, à côté du Brook Waimārama Sanctuary, et l’eBus n° 4 s’y arrête. Le camping coûte 30 $ par adulte avec électricité ou 20 $ sans électricité, 10 $ par enfant de 6 à 14 ans, avec des douches à 2 $ les 8 minutes. Les chiens sont interdits."
+          ],
+          "tips": [
+            "TOP 10 : les commerces à pied",
+            "Maitai : chiens, coin de baignade",
+            "Brook : sanctuaire voisin"
+          ]
+        },
+        {
+          "heading": "Plus loin : Cable Bay, Mapua et Nelson Lakes",
+          "body": [
+            "Le Cable Bay <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> est à 17 km au nord de Nelson, avec des emplacements avec ou sans électricité dans un site abrité adossé à la forêt indigène, une cuisine complète, des douches chaudes et une laverie. Demandez les tarifs en vigueur quand vous appelez, et renseignez-vous auprès des propriétaires avant d’amener un chien.",
+            "Le Mapua Holiday Park, à environ 35 minutes à l’ouest, convient pour un emplacement en bord de plage avec un village tout proche. Ses tarifs de haute saison pour deux sont de 75 $ pour un emplacement avec électricité en bord de mer, de 73 $ pour les autres emplacements avec électricité et de 54 $ pour un emplacement de tente, avec deux nuits minimum pour le camping. Mapua se trouve dans le Tasman District, si bien que ses <a data-guide=\"freedom-camping-rules-new-zealand\">règles de freedom camping</a> (camping libre, sur terrain public, hors camping aménagé) diffèrent de celles de Nelson.",
+            "Pour un lac et une forêt de hêtres, le Kerr Bay Campsite du DOC (Department of Conservation, l’organisme public qui gère les espaces naturels protégés), à St Arnaud, se trouve au bord du Lake Rotoiti, à 500 m de la boutique du village. Il compte 15 emplacements sans électricité et 10 avec électricité, accepte les vans et ouvre toute l’année, mais la réservation est obligatoire toute l’année. Du 19 octobre au 30 avril, les adultes paient 27 $ sans électricité ou 30 $ avec électricité, et les enfants moitié prix. Chiens et feux interdits. Une <a data-guide=\"camping-wastewater-rubbish-new-zealand\">aire de vidange</a> des eaux usées se trouve près de l’abri de cuisine."
+          ],
+          "tips": [
+            "Cable Bay : à 17 km au nord",
+            "Mapua : 2 nuits minimum",
+            "Kerr Bay : réservation, pas de chiens"
+          ]
+        },
+        {
+          "heading": "Freedom camping : véhicules self-contained",
+          "body": [
+            "Nelson City Council autorise les véhicules <a data-guide=\"self-contained-campervan-green-warrant\">certifiés self-contained</a> à séjourner sur des parkings signalés : Wakapuaka Reserve (3 places), Buxton (20), Montgomery (31, pas les nuits du vendredi et du samedi), QEII Drive Gardens (zone goudronnée uniquement) et Wakatu (19). Buxton compte aussi 10 places pour les véhicules qui ne sont pas self-contained. La limite partout est de 2 nuits consécutives, et pas plus de deux fois par mois civil, selon le principe du premier arrivé, premier servi.",
+            "Enfreindre les règles peut coûter une amende de 400 $. Notre guide du <a data-guide=\"freedom-camping-nelson\">freedom camping à Nelson</a> détaille ce qui est interdit. Le bloc sanitaire du parking de Montgomery propose aussi des douches bon marché, des casiers et une laverie, pratique si vous êtes en plein centre-ville sans emplacement."
+          ],
+          "tips": [
+            "2 nuits, deux fois par mois",
+            "Montgomery : pas le vendredi ni le samedi",
+            "Amende de 400 $"
+          ]
+        },
+        {
+          "heading": "Aires de vidange et accès",
+          "body": [
+            "L’<a data-guide=\"camping-wastewater-rubbish-new-zealand\">aire de vidange</a> publique gratuite de Nelson se trouve à la station-service NPD, sur St Vincent Street, et accepte les eaux grises et noires. La Pascoe Street Transfer Station (déchetterie) reprend gratuitement le recyclage, et le Tasman District compte d’autres aires de vidange gratuites.",
+            "Depuis le ferry du détroit de Cook, comptez environ 107 km et 1 h 55 en voiture de Picton à Nelson par la Queen Charlotte Drive, ou 143 km et 2 h 10 en passant par Blenheim, comme le détaille notre guide du trajet de Picton à Nelson. Depuis le sud, le <a data-guide=\"christchurch-to-nelson-drive-guide\">guide du trajet de Christchurch à Nelson</a> décrit les routes. À l’ouest de la ville, notre guide Nelson, Abel Tasman et Golden Bay vous mène plus loin, après Motueka, jusqu’au parc national."
+          ],
+          "tips": [
+            "Aire de vidange : St Vincent Street",
+            "Recyclage à Pascoe Street",
+            "Picton à environ 2 heures"
+          ]
+        },
+        {
+          "heading": "Quand camper à Nelson",
+          "body": [
+            "L’été est la saison des tentes, janvier et février étant les mois les plus chauds. Les moyennes du NIWA donnent des maximales quotidiennes de 22,5 °C et 22,7 °C et des minimales de 13,7 °C. Les nuits d’hiver descendent à environ 3 °C : un emplacement avec électricité et un chauffage valent alors leur prix. La pluie est répartie assez régulièrement sur l’année, environ 980 mm au total, et Nelson compte en moyenne environ 2 500 heures d’ensoleillement.",
+            "À Noël et au Nouvel An, réservez Tāhuna Beach, Nelson City TOP 10 et Kerr Bay le plus tôt possible. Hors vacances, vous pouvez souvent décider plus près de la date, mais gardez un second choix pour les week-ends et les événements."
+          ],
+          "tips": [
+            "Le plus chaud en janvier et février",
+            "Nuits d’hiver froides",
+            "Réservez tôt pour les vacances"
+          ],
+          "table": {
+            "caption": "Normales climatiques du NIWA pour Nelson, 1991 à 2020, arrondies.",
+            "head": [
+              "Mois",
+              "Maximale moyenne",
+              "Minimale moyenne",
+              "Pluie"
+            ],
+            "rows": [
+              [
+                "Décembre",
+                "20,9 °C",
+                "12,5 °C",
+                "93 mm"
+              ],
+              [
+                "Janvier",
+                "22,5 °C",
+                "13,7 °C",
+                "73 mm"
+              ],
+              [
+                "Février",
+                "22,7 °C",
+                "13,7 °C",
+                "63 mm"
+              ],
+              [
+                "Mars",
+                "21,2 °C",
+                "11,7 °C",
+                "71 mm"
+              ],
+              [
+                "Juin",
+                "13,4 °C",
+                "3,5 °C",
+                "100 mm"
+              ],
+              [
+                "Juillet",
+                "12,7 °C",
+                "2,6 °C",
+                "79 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Préparer son camping à Nelson dans KiwiCamping",
+          "body": [
+            "KiwiCamping repère sur la carte les holiday parks, les <a data-guide=\"doc-campsites-new-zealand-guide\">campings du DOC</a> et les aires de vidange autour de Nelson et du Tasman. Réunissez vos nuits à Nelson, Mapua et St Arnaud dans un seul voyage pour comparer les distances et la météo prévue aux trois endroits.",
+            "L’app ne prend pas de réservations : réservez auprès du parc ou du DOC, et lisez la page de la municipalité avant de vous garer. C’est une app pour iPhone."
+          ],
+          "tips": [
+            "Étapes dans l’ordre du trajet",
+            "Météo à chaque étape",
+            "Réservez auprès du parc ou du DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Où camper le mieux à Nelson ?",
+          "Pour la plage, le Tāhuna Beach Holiday Park, à 4,5 km du centre. Pour aller en ville à pied, le Nelson City TOP 10 sur Vanguard Street. Pour une vallée de rivière avec un chien, le Maitai Valley Camp, à 6 km. Pour le bush et le calme sans chien, la Brook Valley Holiday Reserve."
+        ],
+        [
+          "Peut-on camper gratuitement à Nelson ?",
+          "Uniquement sur les parkings signalés de la municipalité, surtout pour les véhicules certifiés self-contained, 2 nuits de suite et pas plus de deux fois par mois civil. Le parking de Buxton compte aussi 10 places pour les véhicules qui ne sont pas self-contained. Notre guide du freedom camping à Nelson donne le détail."
+        ],
+        [
+          "Peut-on camper à Nelson avec un chien ?",
+          "Oui au Maitai Valley Camp, qui accepte les chiens. Tāhuna Beach les accepte dans sa zone verte du 1er février au 19 décembre seulement. Brook Valley et le camping de Kerr Bay du DOC les interdisent. Renseignez-vous auprès de Nelson City TOP 10 et de Cable Bay avant de réserver."
+        ],
+        [
+          "Combien coûte le camping à Nelson ?",
+          "Pour deux adultes, environ de 40 $ à 80 $ la nuit : de 40 $ à 60 $ à Brook Valley, de 54 $ à 75 $ au Mapua Holiday Park en haute saison, de 54 $ à 60 $ à Kerr Bay du DOC, et 74 $ en tente ou 80 $ avec électricité à Tāhuna Beach pour une nuit début mars. La page de réservation de Maitai Valley démarre à 20 $ sans électricité et à 30 $ avec électricité."
+        ],
+        [
+          "Combien de jours faut-il à Nelson ?",
+          "Deux ou trois nuits font une bonne base : une journée en ville et sur Tāhunanui Beach, une journée pour Abel Tasman et une de réserve pour les collines ou Mapua. Restez plus longtemps si vous voulez aussi voir Nelson Lakes."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Routage OSRM sur données OpenStreetMap (calculé le 22 décembre 2026)"
+        },
+        {
+          "label": "Nelson City Council : freedom camping responsable"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park : conditions générales"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park : politique sur les animaux"
+        },
+        {
+          "label": "Nelson City TOP 10 Holiday Park"
+        },
+        {
+          "label": "Maitai Valley Camp"
+        },
+        {
+          "label": "Brook Valley Holiday Reserve : hébergement et tarifs"
+        },
+        {
+          "label": "Cable Bay Holiday Park"
+        },
+        {
+          "label": "Mapua Holiday Park : tarifs"
+        },
+        {
+          "label": "DOC : Kerr Bay Campsite"
+        },
+        {
+          "label": "NIWA : données climatiques, normales de Nelson 1991 à 2020"
+        }
+      ]
+    },
+    "camping-in-whangarei": {
+      "title": "Camping à Whangārei 2027 : holiday parks, sites du DOC, Tutukaka Coast",
+      "description": "Camping à Whangārei et sur la Tutukaka Coast : prix d’un emplacement pour deux, campings du DOC dès 18 $ par adulte, holiday parks en ville et à la plage, et quelle base choisir.",
+      "region": "Northland",
+      "imageAlt": "Un promontoire rocheux et verdoyant et des maisons sur la colline au-dessus d’une mer bleue sur la Tutukaka Coast, vus depuis un bateau",
+      "intro": "Campez sur la Tutukaka Coast si vous êtes venu pour les plages et la plongée, à Uretiti ou à Waipū Cove pour une longue plage de sable sur la route depuis Auckland, et à Whangārei même si vous avez besoin de commerces et d’un départ rapide. Tous se trouvent à environ 50 minutes de la ville en voiture. Whangārei est à environ 165 km et deux heures et demie au nord d’Auckland ; en van, prévoyez plus. Voici les campings, ce que paient deux adultes et les règles qui piègent les voyageurs en été.",
+      "sections": [
+        {
+          "heading": "Dans quel secteur de Whangārei camper",
+          "body": [
+            "Choisissez selon ce que vous voulez faire le matin. La Tutukaka Coast, au nord-est de la ville, convient à la plongée, au snorkeling et aux petites baies. Bream Bay, au sud, est une longue plage avec le plus grand camping. Whangārei Heads, à 27 km au sud-est de la ville, est le point de départ des randonnées en colline. La ville sert à faire le plein de provisions, et Whananaki, au nord, à un séjour plus long en bord de mer.",
+            "Pour une seule nuit sur la route de la Bay of Islands, arrêtez-vous à Uretiti ou en ville. Pour trois nuits ou plus, choisissez une côte et laissez la voiture au parking. Notre <a data-guide=\"northland-cape-reinga-camping-route\">guide de l’itinéraire de camping dans le Northland</a> montre où Whangārei s’inscrit dans un voyage plus long jusqu’à Cape Reinga."
+          ],
+          "tips": [
+            "Tutukaka pour la plongée et les baies",
+            "Uretiti pour une longue plage",
+            "La ville pour les commerces"
+          ],
+          "table": {
+            "caption": "Depuis le centre de Whangārei en voiture sans arrêt, d’après le calcul d’itinéraire OSRM sur les données OpenStreetMap du 22 décembre 2026, chiffres arrondis. Prévoyez plus long en van.",
+            "head": [
+              "Secteur",
+              "Distance",
+              "Durée de trajet"
+            ],
+            "rows": [
+              [
+                "Ngunguru",
+                "Environ 27 km",
+                "Environ 30 min"
+              ],
+              [
+                "Tutukaka",
+                "Environ 30 km",
+                "Environ 30 min"
+              ],
+              [
+                "Matapouri",
+                "Environ 36 km",
+                "Environ 35 min"
+              ],
+              [
+                "Ruakākā",
+                "Environ 31 km",
+                "Environ 30 min"
+              ],
+              [
+                "Uretiti",
+                "Environ 33 km",
+                "Environ 30 min"
+              ],
+              [
+                "Waipū Cove",
+                "Environ 49 km",
+                "Environ 50 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Les holiday parks de Whangārei et ce que paient deux adultes",
+          "body": [
+            "Le Whangārei Central <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> (camping privé tout équipé) affichait le prix le plus bas pour un emplacement en ville, à partir de 19 $ par adulte pour une tente et 22 $ par adulte avec électricité, soit environ 38 $ et 44 $ pour deux. Le Whangārei Top 10 revenait à 54 $ la nuit pour un emplacement sans électricité et à 56 $ pour un emplacement avec électricité sur deux nuits à la mi-février 2027, et il accepte les chiens sur ces emplacements si vous demandez d’abord. Ses emplacements avec électricité sont en béton, pour les vans et les caravanes sans auvent.",
+            "Hors de la ville, comptez environ de 50 $ à 72 $ la nuit pour deux du côté de la plage. Camp Waipū Cove a facturé 64 $ sans électricité et 68 $ avec électricité, et les emplacements en front de dune démarrent à 78 $. Ruakākā Beach Holiday Park, sur Bream Bay, affichait à partir de 50 $ et de 56 $. Demandez à chaque parc son séjour minimum avant de prévoir une seule nuit au Nouvel An.",
+            "Les prix ont été relevés le 22 décembre 2026 et certains valent pour une nuit fin janvier 2027 ; les week-ends fériés seront donc différents. Plus au nord, Bland Bay et Whangaruru Beachfront Camp accueillent aussi les campeurs, et il faut leur demander le prix."
+          ],
+          "tips": [
+            "Central, la base économique en ville",
+            "Top 10 accepte les chiens sur certains emplacements, sur accord préalable",
+            "Demandez le séjour minimum"
+          ],
+          "table": {
+            "caption": "Prix par nuit pour deux adultes, d’après les pages de chaque parc, relevés le 22 décembre 2026. Camp Waipū Cove, Ruakākā et Whananaki valent pour une nuit fin janvier 2027, et Whangārei Top 10 est un prix par nuit sur deux nuits à la mi-février 2027.",
+            "head": [
+              "Parc",
+              "Lieu",
+              "Sans électricité",
+              "Avec électricité"
+            ],
+            "rows": [
+              [
+                "Whangārei Central Holiday Park",
+                "Ville",
+                "À partir de 38 $",
+                "À partir de 44 $"
+              ],
+              [
+                "Whangārei Top 10 Holiday Park",
+                "Ville",
+                "54 $",
+                "56 $"
+              ],
+              [
+                "Tutukaka Holiday Park",
+                "Tutukaka",
+                "50 $ en été",
+                "Supplément de 10 $ en été"
+              ],
+              [
+                "Whananaki Holiday Park",
+                "Whananaki",
+                "60 $ avec un minimum de 4 nuits",
+                "72 $ avec un minimum de 4 nuits"
+              ],
+              [
+                "Ruakākā Beach Holiday Park",
+                "Ruakākā",
+                "À partir de 50 $",
+                "À partir de 56 $"
+              ],
+              [
+                "Camp Waipū Cove",
+                "Waipū Cove",
+                "64 $",
+                "68 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Camping sur la Tutukaka Coast",
+          "body": [
+            "Le Tutukaka <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, sur Matapouri Road, est la base évidente ici. Un emplacement de tente en été coûte 25 $ par adulte et 10 $ par enfant, les emplacements de tente avec électricité ajoutent 10 $ en été, et du 20 décembre au 10 février, la facturation minimale est de deux adultes par emplacement. Le parc dispose d’une cuisine, d’un bloc sanitaire et d’un local fermé à clé pour laver et faire sécher les combinaisons de plongée.",
+            "Les plongeurs viennent ici pour la réserve marine des Poor Knights Islands, à environ 22 km au large, Tutukaka Marina étant le principal point de départ des bateaux. La pêche et le prélèvement de quoi que ce soit, coquillages compris, sont interdits dans la réserve, et nul ne peut débarquer sur les îles.",
+            "Ngunguru est à quelques minutes au sud et Matapouri à quelques minutes au nord. Le conseil de district recense quelques haltes de nuit à cette extrémité du district pour les véhicules self-contained (certifiés autonomes), et notre guide du <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> (camping libre, sur terrain public, hors camping aménagé) à Whangārei les présente."
+          ],
+          "tips": [
+            "Minimum de deux adultes en été",
+            "Les bateaux des Poor Knights partent de la marina",
+            "Pêche interdite dans la réserve"
+          ]
+        },
+        {
+          "heading": "Bream Bay : Uretiti, Ruakākā et Waipū Cove",
+          "body": [
+            "Uretiti est le <a data-guide=\"doc-campsites-new-zealand-guide\">camping du DOC</a> (Department of Conservation, l’organisme public qui gère les espaces naturels protégés) à réserver pour un séjour à la plage au sud de la ville. Il compte 300 emplacements pour tentes et sans électricité, sans plan fixe : vous trouvez une place pour votre groupe à l’arrivée. Des hôtes du camping sont présents toute l’année, les douches chaudes coûtent 2 $ en pièces, et un centre de recyclage se trouve à 4 km sur Tip Road.",
+            "Du 28 décembre au 1er janvier, le minimum est de trois nuits, et aucune place n’est gardée pour ceux qui arrivent sans réservation. Bream Bay a de forts courants et des courants d’arrachement, donc le DOC recommande de se baigner sur la partie de la plage surveillée par des sauveteurs, près de Ruakākā.",
+            "Waipū Cove est le bon choix à l’extrémité sud si vous voulez un <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> avec électricité et emplacements en front de dune. Ruakākā convient à qui veut se baigner sur la plage surveillée."
+          ],
+          "tips": [
+            "Réservez Uretiti avant de prendre la route",
+            "Trois nuits minimum au Nouvel An",
+            "Baignez-vous entre les drapeaux"
+          ]
+        },
+        {
+          "heading": "Campings du DOC près de Whangārei",
+          "body": [
+            "Trois <a data-guide=\"doc-campsites-new-zealand-guide\">campings du DOC</a> couvrent la région, et tous exigent une réservation. Uretiti coûte 18 $ par adulte et 9 $ par enfant, et Ōtamure Bay à Whananaki ainsi que Puriri Bay à Whangaruru coûtent 20 $ par adulte et 10 $ par enfant. Les enfants de quatre ans et moins sont gratuits. Aucun n’accepte les chiens, et les feux sont interdits à Ōtamure et à Puriri.",
+            "Ōtamure compte 130 emplacements pour tentes sous les pōhutukawa, à presque 30 km au nord de Whangārei, et vous réservez votre propre emplacement. Quittez la State Highway 1 à Whananaki North Road, après Hikurangi. Réservez tôt pour la période du 1er décembre au 28 février.",
+            "Puriri Bay compte 90 emplacements à l’embouchure abritée de Whangaruru Harbour, idéale pour la baignade et le bateau. Le trajet est plus long : le DOC indique Russell Road, à 22 km au nord de Whangārei, puis environ 30 km jusqu’à Whangaruru North Road."
+          ],
+          "tips": [
+            "Réservez en ligne avant d’arriver",
+            "Chiens interdits dans les trois campings",
+            "Pas de feux à Ōtamure ni à Puriri"
+          ],
+          "table": {
+            "caption": "Tarifs du DOC par nuit, relevés sur les pages des campings du DOC le 22 décembre 2026. Une réservation de camping faite par le personnel à l’arrivée peut entraîner des frais de service de 10 $.",
+            "head": [
+              "Camping",
+              "Adulte",
+              "Enfant de 5 à 17 ans",
+              "Emplacements"
+            ],
+            "rows": [
+              [
+                "Uretiti Beach",
+                "18 $",
+                "9 $",
+                "300"
+              ],
+              [
+                "Ōtamure Bay (Whananaki)",
+                "20 $",
+                "10 $",
+                "130"
+              ],
+              [
+                "Puriri Bay (Whangaruru)",
+                "20 $",
+                "10 $",
+                "90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Camping gratuit, chiens et kauri",
+          "body": [
+            "À Whangārei, vous ne pouvez camper gratuitement que là où le conseil de district l’autorise, et la liste diffère pour les véhicules certifiés self-contained, les autres véhicules et les tentes. Certains sites ont aussi des règles d’été : lisez le panneau sur place. Notre guide du freedom camping à Whangārei détaille chaque site, et notre guide du <a data-guide=\"camping-without-self-contained-vehicle-new-zealand\">camping sans véhicule self-contained</a> explique que faire si le vôtre n’est pas certifié.",
+            "Les chiens ne sont pas admis dans les trois <a data-guide=\"doc-campsites-new-zealand-guide\">campings du DOC</a> ni dans la réserve de Bream Head. Si vous voyagez avec un chien, demandez d’abord à un holiday park avant de réserver, et vérifiez les règles pour les chiens sur la plage où vous comptez marcher.",
+            "La maladie du kauri est un vrai risque dans le bush du Northland. Retirez toute la terre de vos chaussures et de votre équipement avant et après une randonnée, et restez sur le sentier balisé. Notre guide sur le <a data-guide=\"kauri-dieback-camping-travel\">dépérissement du kauri</a> explique comment faire."
+          ],
+          "tips": [
+            "Camping gratuit uniquement sur les sites du conseil de district",
+            "Demandez d’abord aux parcs pour les chiens",
+            "Nettoyez vos chaussures"
+          ]
+        },
+        {
+          "heading": "À faire près de Whangārei",
+          "body": [
+            "Randonnez à Whangārei Heads, où la réserve panoramique de Bream Head longe la crête de Te Whara, avec Te Whara à 476 m et Matariki (Mt Lion) à 371 m. Restez sur les sentiers balisés, parfois glissants après la pluie, et surveillez les enfants près des à-pics.",
+            "En ville, la réserve de Whangārei Falls à Tikipunga et le Town Basin sont des haltes faciles d’une demi-journée. Au nord de la ville, la réserve panoramique de Waro Limestone, gérée par le DOC, offre des formations calcaires au cœur d’une ancienne région de mines de charbon.",
+            "Pour les plages, prenez la route côtière de Ngunguru à Matapouri pour de petites baies, ou Ruakākā et Uretiti pour de longues étendues de sable. Avec des enfants, choisissez une plage surveillée et tenez-les à l’écart des courants d’arrachement."
+          ],
+          "tips": [
+            "Bream Head pour les randonnées en colline",
+            "Chutes et Town Basin en ville",
+            "Plages surveillées avec des enfants"
+          ]
+        },
+        {
+          "heading": "Préparer son camping à Whangārei dans KiwiCamping",
+          "body": [
+            "KiwiCamping affiche sur une seule carte les holiday parks, les <a data-guide=\"doc-campsites-new-zealand-guide\">campings du DOC</a> et les aires de vidange autour de Whangārei, de la Tutukaka Coast et de Bream Bay. Enregistrez les camps qui vous plaisent, ajoutez-les à un voyage dans l’ordre, et consultez la météo à chaque étape avant de choisir entre les côtes.",
+            "L’app ne prend pas les réservations du DOC et ne connaît pas les disponibilités d’un parc : réservez auprès du DOC ou du parc. C’est une app pour iPhone."
+          ],
+          "tips": [
+            "Les camps sur une seule carte",
+            "Météo à chaque étape",
+            "Réservez auprès du DOC ou du parc"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Quel est le meilleur endroit pour camper près de Whangārei ?",
+          "Pour les plages et la plongée, restez sur la Tutukaka Coast, à une demi-heure de la ville en voiture. Pour une longue plage de sable et l’emplacement réservé le moins cher, choisissez le camping d’Uretiti Beach du DOC sur Bream Bay. Pour les commerces et une première nuit facile, optez pour un holiday park en ville."
+        ],
+        [
+          "Combien coûte un emplacement de camping à Whangārei ?",
+          "Pour deux adultes, Uretiti du DOC coûte 36 $ la nuit et Ōtamure Bay 40 $. Les emplacements des holiday parks allaient d’environ 38 $ en ville, le prix le plus bas, à 72 $ avec électricité à Whananaki. L’été et les week-ends fériés peuvent coûter plus cher ou exiger un séjour minimum."
+        ],
+        [
+          "Peut-on camper gratuitement à Whangārei ?",
+          "Oui, sur les sites que recense le Whangārei District Council, avec des listes différentes pour les véhicules certifiés self-contained, les autres véhicules et les tentes. Lisez les panneaux, car les règles changent d’un site à l’autre."
+        ],
+        [
+          "Puis-je emmener mon chien camper près de Whangārei ?",
+          "Pas dans les campings du DOC d’Uretiti, d’Ōtamure Bay ou de Puriri Bay, qui n’acceptent pas les chiens. Le Whangārei Top 10 accepte les chiens bien élevés sur les emplacements avec ou sans électricité, sur accord préalable."
+        ],
+        [
+          "Whangārei vaut-il le détour en tente ou en van ?",
+          "Oui, si vous voulez des plages à moins d’une heure d’une vraie ville. Elle a des supermarchés et des services, la Tutukaka Coast et Whangārei Heads sont proches, et les bateaux des Poor Knights partent de Tutukaka."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC : camping d’Uretiti Beach"
+        },
+        {
+          "label": "DOC : camping d’Ōtamure Bay (Whananaki)"
+        },
+        {
+          "label": "DOC : camping de Puriri Bay (Whangaruru North Head)"
+        },
+        {
+          "label": "DOC : réserve marine des Poor Knights Islands"
+        },
+        {
+          "label": "DOC : réserve panoramique de Bream Head"
+        },
+        {
+          "label": "DOC : secteur de Whangārei Heads"
+        },
+        {
+          "label": "DOC : secteur de Whangārei"
+        },
+        {
+          "label": "Whangārei Central Holiday Park"
+        },
+        {
+          "label": "Whangārei TOP 10 Holiday Park"
+        },
+        {
+          "label": "Tutukaka Holiday Park"
+        },
+        {
+          "label": "Ruakākā Beach Holiday Park"
+        },
+        {
+          "label": "Camp Waipū Cove : réservation en ligne"
+        },
+        {
+          "label": "Whananaki Holiday Park : réservation en ligne"
+        },
+        {
+          "label": "Calcul d’itinéraire OSRM sur les données OpenStreetMap (calculé le 22 décembre 2026)"
         }
       ]
     }

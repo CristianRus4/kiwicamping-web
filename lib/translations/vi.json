@@ -323,7 +323,9 @@
     "camping-in-rotorua": "Hãy lưu park trong thị trấn, một đêm ở hồ và chặng đến Taupō hoặc Tauranga thành các điểm dừng trong <a>ứng dụng KiwiCamping</a> để xem từng quãng lái xe và dự báo thời tiết cho mỗi đêm.",
     "tekapo-to-queenstown-drive-guide": "Hãy thêm Tekapo, Twizel, Ōmārama, Cromwell và Queenstown làm các điểm dừng trong <a>ứng dụng KiwiCamping</a> để xem khoảng cách và dự báo cho từng chặng.",
     "best-beach-campsites-new-zealand": "Với các bãi biển trên lộ trình của bạn, <a>ứng dụng KiwiCamping</a> hiển thị trên bản đồ các khu cắm trại DOC và holiday park dọc bờ biển, kèm tiện nghi và phí của từng nơi, để bạn thấy nơi nào nằm ở cuối một con đường sỏi.",
-    "camping-napier-hawkes-bay": "Để sắp xếp các đêm của bạn ở Napier, <a>ứng dụng KiwiCamping</a> hiển thị các holiday park, trạm xả thải và khu cắm trại tự do quanh Hawke's Bay kèm khoảng cách từ điểm dừng này đến điểm dừng tiếp theo."
+    "camping-napier-hawkes-bay": "Để sắp xếp các đêm của bạn ở Napier, <a>ứng dụng KiwiCamping</a> hiển thị các holiday park, trạm xả thải và khu cắm trại tự do quanh Hawke's Bay kèm khoảng cách từ điểm dừng này đến điểm dừng tiếp theo.",
+    "camping-in-nelson": "Để sắp xếp một đêm ở bãi biển, thung lũng hay hồ quanh Nelson, <a>ứng dụng KiwiCamping</a> hiển thị holiday park, khu cắm trại DOC và trạm xả thải trên một bản đồ, cùng khoảng cách giữa các điểm dừng của bạn.",
+    "camping-in-whangarei": "So sánh các điểm cắm trại ở Tutukaka Coast, Bream Bay và trong thị trấn trên một bản đồ trong <a>ứng dụng KiwiCamping</a> trước khi bạn chọn một phía của Whangārei."
   },
   "pages": {
     "support": {
@@ -45614,6 +45616,564 @@
         },
         {
           "label": "DOC: Cape Kidnappers/Te Kauwae-a-Māui Gannet Reserve"
+        },
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 22 tháng 12 năm 2026)"
+        }
+      ]
+    },
+    "camping-in-nelson": {
+      "title": "Cắm trại ở Nelson 2027: Tāhuna Beach, Maitai Valley, Brook Valley và hơn thế nữa",
+      "description": "Nên cắm trại ở đâu tại Nelson năm 2027: Tāhuna Beach cách thị trấn 4,5 km, Maitai và Brook Valley, Nelson City TOP 10, Mapua và Nelson Lakes, kèm giá, quy định về chó và trạm xả thải.",
+      "region": "Nelson Tasman",
+      "imageAlt": "Sông Maitai chảy cạn trên lớp sỏi nhạt màu qua trung tâm Nelson, phía sau là một ngọn đồi phủ cây, những tòa nhà thấp và bầu trời mùa hè xanh",
+      "intro": "Hãy cắm trại ở Tāhuna Beach Holiday Park nếu muốn bãi cát ngay trước cửa, ở Nelson City TOP 10 nếu muốn đi bộ vào thị trấn, và ở Maitai Valley hoặc Brook Valley nếu muốn có cây cối và một thung lũng sông trong vòng 10 phút từ trung tâm. Cả bốn nơi đều đủ gần để dùng Nelson làm căn cứ đi Abel Tasman, Mapua và Nelson Lakes. Với hai người lớn, hãy tính khoảng $40 đến $80 một đêm, và rẻ hơn ở Maitai Valley, nơi giá bắt đầu từ $20.",
+      "sections": [
+        {
+          "heading": "Nên chọn nơi cắm trại nào ở Nelson",
+          "body": [
+            "Hãy chọn theo điều bạn muốn có ngay bên cạnh. Tāhunanui dành cho bãi biển và gia đình, Vanguard Street dành cho siêu thị và quán cà phê đi bộ được, hai thung lũng dành cho sự yên tĩnh, còn Cable Bay hoặc Mapua hợp với bạn nếu bạn thích nghỉ đêm bên mặt nước, xa thành phố.",
+            "Giá là cho hai người lớn một đêm, đúng như website của từng nơi hiển thị vào ngày 22 tháng 12 năm 2026, và giá cao điểm cùng số đêm tối thiểu có thể làm thay đổi số tiền bạn trả. Để ước tính từng quãng đường từ trung tâm thành phố Nelson, chúng tôi đã chạy công cụ lập lộ trình OSRM trên đường của OpenStreetMap vào ngày đó và làm tròn kết quả. Hãy tính thêm thời gian nếu đi campervan."
+          ],
+          "tips": [
+            "Tāhunanui: biển và gia đình",
+            "Vanguard Street: đi bộ vào thị trấn",
+            "Maitai và Brook: thung lũng yên tĩnh"
+          ],
+          "table": {
+            "caption": "Các nơi cắm trại ở Nelson và lân cận. Giá lấy từ website của từng nơi, đọc ngày 22 tháng 12 năm 2026, và thời gian lái xe tính từ trung tâm Nelson.",
+            "head": [
+              "Nơi cắm trại",
+              "Hai người lớn một đêm",
+              "Lái xe từ trung tâm",
+              "Chó"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach Holiday Park",
+                "Chỗ có điện $80; lều $74 (ngày 3 tháng 3 năm 2027)",
+                "Khoảng 5 km, 8 phút",
+                "Từ ngày 1 tháng 2 đến ngày 19 tháng 12"
+              ],
+              [
+                "Nelson City TOP 10",
+                "Chỗ có điện $70; chỗ lều nhỏ $55 (tháng 2)",
+                "Khoảng 2 km, 4 phút",
+                "Gọi trước"
+              ],
+              [
+                "Maitai Valley Camp",
+                "Từ $30 chỗ có điện; $20 chỗ không có điện",
+                "Khoảng 6 km, 10 phút",
+                "Chào đón"
+              ],
+              [
+                "Brook Valley Holiday Reserve",
+                "Chỗ có điện $60; chỗ không có điện $40",
+                "Khoảng 5 km, 8 phút",
+                "Không cho phép"
+              ],
+              [
+                "Cable Bay Holiday Park",
+                "Hỏi park",
+                "Khoảng 17 km, 17 phút",
+                "Hỏi trước"
+              ],
+              [
+                "Mapua Holiday Park",
+                "Chỗ có điện $73; lều $54 (mùa cao điểm)",
+                "Khoảng 32 km, 35 phút",
+                "Hỏi park"
+              ],
+              [
+                "DOC Kerr Bay, Nelson Lakes",
+                "Chỗ có điện $60; chỗ không có điện $54",
+                "Khoảng 87 km, 1 giờ 20",
+                "Không cho phép"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tāhuna Beach Holiday Park",
+          "body": [
+            "Tāhuna Beach <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> ở 70 Beach Road là park lớn bên bờ biển, với hơn 500 chỗ cắm trại trên 54 acres cạnh Tāhunanui Beach, cách thành phố 4,5 km. Các chỗ được chia thành năm khu theo màu, phần lớn có bếp, phòng tắm và khu giặt riêng, và có các chỗ có điện và không có điện, nhà gỗ và motel. Trạm xả thải miễn phí cho khách lưu trú.",
+            "Hãy đặt trước cho dịp lễ. Mùa cao điểm của park kéo dài từ ngày 26 tháng 12 đến ngày 9 tháng 1, vào lúc đó và vào các cuối tuần lễ có thể áp dụng số đêm tối thiểu, và thời gian ở khu cắm trại tối đa là 30 ngày trừ khi ban quản lý đồng ý khác. Nhận chỗ từ 2 giờ chiều và trả chỗ trước 10 giờ sáng. Cho thứ Tư, ngày 3 tháng 3 năm 2027, trang đặt chỗ của park hiển thị $80 cho chỗ có điện và $74 cho chỗ không có điện, dành cho hai người lớn. Giá thay đổi theo mùa, nên hãy tính giá theo đúng ngày của bạn.",
+            "Quy định về chó dễ khiến người ta bất ngờ. Thú cưng được phép ở Green Zone (chỉ để cắm trại) và một số căn từ ngày 1 tháng 2 đến ngày 19 tháng 12, giới hạn hai con chó, và hoàn toàn không nhận thú cưng từ ngày 20 tháng 12 đến ngày 31 tháng 1. Việc đặt chỗ cho thú cưng phải làm trực tiếp với park."
+          ],
+          "tips": [
+            "Hơn 500 chỗ cạnh bãi biển",
+            "Cao điểm từ 26 tháng 12 đến 9 tháng 1",
+            "Không nhận thú cưng từ 20 tháng 12 đến 31 tháng 1"
+          ]
+        },
+        {
+          "heading": "Nelson City TOP 10 và hai thung lũng",
+          "body": [
+            "Nelson City TOP 10 ở 230 Vanguard Street là <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> gần thành phố nhất, đi bộ dễ dàng đến các cửa hàng, siêu thị và Nelson Hospital. Nơi này có các chỗ có điện và không có điện, nhà gỗ và phòng motel, bếp chung, khu giặt, sân chơi và trạm xả thải. Bạn có thể đến từ 2 giờ chiều, và phải trả chỗ trước 10 giờ sáng. Thú cưng tùy theo thỏa thuận, nên hãy gọi trước khi đặt. Với hai đêm vào giữa tháng 2 năm 2027, một chỗ có điện tính ra $70 một đêm cho hai người, và một chỗ lều nhỏ không có chỗ đậu xe là $55.",
+            "Maitai Valley Camp cách trung tâm 6 km, trong khung cảnh như rừng bụi bên sông, có một hồ bơi tự nhiên và một phòng xông hơi do một doanh nghiệp riêng điều hành tại chỗ. Nơi này thân thiện với chó và có <a data-guide=\"camping-wastewater-rubbish-new-zealand\">trạm xả thải</a>, còn vòi sen tính $2 cho 6 phút. Nơi này vận hành bằng Penny, nên bạn đặt chỗ trực tuyến và biển số xe của bạn sẽ mở cổng. Trang đặt chỗ bắt đầu từ $30 một đêm cho chỗ có điện và $20 cho chỗ không có điện.",
+            "Brook Valley Holiday Reserve ở 600 Brook Street cách thị trấn khoảng 5 km và 10 phút, cạnh Brook Waimārama Sanctuary, và xe buýt điện số 4 dừng ở đó. Cắm trại có giá $30 một người lớn cho chỗ có điện hoặc $20 cho chỗ không có điện, và $10 cho mỗi trẻ em từ 6 đến 14 tuổi, vòi sen $2 cho 8 phút. Không cho phép chó."
+          ],
+          "tips": [
+            "TOP 10: đi bộ đến cửa hàng",
+            "Maitai: cho chó, hồ bơi tự nhiên",
+            "Brook: khu bảo tồn ngay cạnh"
+          ]
+        },
+        {
+          "heading": "Xa hơn: Cable Bay, Mapua và Nelson Lakes",
+          "body": [
+            "Cable Bay <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> cách Nelson 17 km về phía bắc, với các chỗ có điện và không có điện ở một nơi kín gió, phía sau là rừng bản địa, có bếp đầy đủ, vòi sen nước nóng và khu giặt. Hãy hỏi giá hiện tại khi gọi điện, và hỏi chủ park trước khi mang chó theo.",
+            "Mapua Holiday Park, cách khoảng 35 phút về phía tây, là lựa chọn cho một chỗ sát bãi biển với một ngôi làng gần đó. Giá mùa cao điểm cho hai người là $75 cho chỗ có điện sát mặt nước, $73 cho các chỗ có điện khác và $54 cho chỗ lều, với tối thiểu hai đêm khi cắm trại. Mapua thuộc Tasman District, nên <a data-guide=\"freedom-camping-rules-new-zealand\">quy định cắm trại tự do</a> ở đó khác với của Nelson.",
+            "Nếu muốn có hồ và rừng sồi, Kerr Bay Campsite của DOC ở St Arnaud nằm bên Lake Rotoiti, cách cửa hàng của làng 500 m. Khu có 15 chỗ không có điện và 10 chỗ có điện, nhận campervan và mở quanh năm, nhưng phải đặt chỗ quanh năm. Từ ngày 19 tháng 10 đến ngày 30 tháng 4, người lớn trả $27 cho chỗ không có điện hoặc $30 cho chỗ có điện, và trẻ em trả một nửa. Không cho chó và không được đốt lửa. Có một <a data-guide=\"camping-wastewater-rubbish-new-zealand\">trạm xả thải</a> nước thải cạnh nhà nấu ăn có mái che."
+          ],
+          "tips": [
+            "Cable Bay: 17 km về phía bắc",
+            "Mapua: tối thiểu 2 đêm",
+            "Kerr Bay: phải đặt chỗ, không cho chó"
+          ]
+        },
+        {
+          "heading": "Cắm trại tự do cho xe tự túc",
+          "body": [
+            "Nelson City Council cho phép các xe <a data-guide=\"self-contained-campervan-green-warrant\">được chứng nhận tự túc</a> ở lại tại các bãi đỗ xe có biển báo: Wakapuaka Reserve (3 chỗ), Buxton (20 chỗ), Montgomery (31 chỗ, không nhận vào đêm thứ Sáu hoặc thứ Bảy), QEII Drive Gardens (chỉ khu trải nhựa) và Wakatu (19 chỗ). Buxton còn có 10 chỗ cho các xe không tự túc. Giới hạn ở mọi nơi là 2 đêm liên tiếp, và không quá hai lần trong một tháng dương lịch, theo nguyên tắc đến trước được phục vụ trước.",
+            "Vi phạm quy định có thể bị phạt $400. Hướng dẫn <a data-guide=\"freedom-camping-nelson\">cắm trại tự do ở Nelson</a> của chúng tôi nêu rõ những nơi bị cấm. Khu vệ sinh của bãi đỗ xe Montgomery còn có vòi sen giá rẻ, tủ khóa và khu giặt, rất tiện nếu bạn đang ở giữa thị trấn mà chưa có chỗ cắm trại."
+          ],
+          "tips": [
+            "2 đêm, hai lần một tháng",
+            "Montgomery: không nhận đêm thứ Sáu và thứ Bảy",
+            "Phạt $400"
+          ]
+        },
+        {
+          "heading": "Trạm xả thải và cách đến đây",
+          "body": [
+            "<a data-guide=\"camping-wastewater-rubbish-new-zealand\">Trạm xả thải</a> công cộng miễn phí của Nelson nằm ở trạm xăng NPD trên St Vincent Street, nhận cả nước xám và nước đen. Pascoe Street Transfer Station nhận đồ tái chế miễn phí, và Tasman District có thêm các trạm xả thải miễn phí.",
+            "Từ phà Cook Strait, quãng đường Picton đến Nelson khoảng 107 km và 1 giờ 55 phút theo Queen Charlotte Drive, hoặc 143 km và 2 giờ 10 phút qua Blenheim bằng ô tô, như hướng dẫn lái xe từ Picton đến Nelson của chúng tôi nêu. Từ phía nam, <a data-guide=\"christchurch-to-nelson-drive-guide\">hướng dẫn lái xe từ Christchurch đến Nelson</a> nói về các tuyến đường. Về phía tây thị trấn, hướng dẫn Nelson, Abel Tasman và Golden Bay của chúng tôi đưa bạn đi tiếp qua Motueka đến vườn quốc gia."
+          ],
+          "tips": [
+            "Trạm xả thải: St Vincent Street",
+            "Tái chế ở Pascoe Street",
+            "Picton khoảng 2 giờ"
+          ]
+        },
+        {
+          "heading": "Khi nào nên cắm trại ở Nelson",
+          "body": [
+            "Mùa hè là thời điểm dành cho lều, với tháng 1 và tháng 2 là những tháng ấm nhất. Số liệu trung bình của NIWA cho mức cao ban ngày là 22,5 độ và 22,7 độ, còn mức thấp là 13,7 độ. Đêm mùa đông xuống khoảng 3 độ, nên một chỗ có điện và một máy sưởi đáng đồng tiền vào lúc đó. Mưa trải khá đều quanh năm, tổng cộng khoảng 980 mm, và Nelson trung bình có khoảng 2.500 giờ nắng.",
+            "Dịp Giáng sinh và năm mới, hãy đặt Tāhuna Beach, Nelson City TOP 10 và Kerr Bay càng sớm càng tốt. Ngoài các kỳ nghỉ, bạn thường có thể quyết định sát ngày hơn, nhưng hãy giữ một lựa chọn thứ hai cho cuối tuần và các sự kiện."
+          ],
+          "tips": [
+            "Ấm nhất vào tháng 1 và tháng 2",
+            "Đêm mùa đông lạnh",
+            "Đặt sớm cho dịp lễ"
+          ],
+          "table": {
+            "caption": "Số liệu khí hậu trung bình của NIWA cho Nelson, 1991 đến 2020, đã làm tròn.",
+            "head": [
+              "Tháng",
+              "Cao trung bình",
+              "Thấp trung bình",
+              "Mưa"
+            ],
+            "rows": [
+              [
+                "Tháng 12",
+                "20,9 °C",
+                "12,5 °C",
+                "93 mm"
+              ],
+              [
+                "Tháng 1",
+                "22,5 °C",
+                "13,7 °C",
+                "73 mm"
+              ],
+              [
+                "Tháng 2",
+                "22,7 °C",
+                "13,7 °C",
+                "63 mm"
+              ],
+              [
+                "Tháng 3",
+                "21,2 °C",
+                "11,7 °C",
+                "71 mm"
+              ],
+              [
+                "Tháng 6",
+                "13,4 °C",
+                "3,5 °C",
+                "100 mm"
+              ],
+              [
+                "Tháng 7",
+                "12,7 °C",
+                "2,6 °C",
+                "79 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Lên kế hoạch cắm trại ở Nelson bằng KiwiCamping",
+          "body": [
+            "KiwiCamping lập bản đồ các holiday park, <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> và trạm xả thải quanh Nelson và Tasman. Hãy đưa các đêm ở Nelson, Mapua và St Arnaud vào một chuyến đi để so sánh khoảng cách giữa chúng và thời tiết dự báo tại cả ba nơi.",
+            "Ứng dụng không nhận đặt chỗ, nên hãy đặt với park hoặc DOC, và đọc trang của hội đồng trước khi đỗ xe. Đây là ứng dụng iPhone."
+          ],
+          "tips": [
+            "Các điểm dừng theo thứ tự lái xe",
+            "Dự báo tại mỗi điểm dừng",
+            "Đặt với park hoặc DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Nên cắm trại ở đâu tại Nelson là tốt nhất?",
+          "Nếu muốn biển, hãy chọn Tāhuna Beach Holiday Park, cách trung tâm 4,5 km. Muốn đi bộ vào thị trấn, hãy chọn Nelson City TOP 10 trên Vanguard Street. Muốn một thung lũng sông khi có chó đi cùng, hãy chọn Maitai Valley Camp, cách 6 km. Muốn thiên nhiên hoang dã và yên tĩnh khi không có chó, hãy chọn Brook Valley Holiday Reserve."
+        ],
+        [
+          "Ở Nelson có cắm trại miễn phí không?",
+          "Chỉ tại các bãi đỗ xe có biển báo của hội đồng, chủ yếu dành cho xe được chứng nhận tự túc, 2 đêm liên tiếp và không quá hai lần mỗi tháng dương lịch. Bãi đỗ xe Buxton còn có 10 chỗ cho các xe không tự túc. Hướng dẫn cắm trại tự do ở Nelson của chúng tôi có chi tiết."
+        ],
+        [
+          "Có thể cắm trại ở Nelson với chó không?",
+          "Có ở Maitai Valley Camp, nơi thân thiện với chó. Tāhuna Beach chỉ nhận chó ở Green Zone từ ngày 1 tháng 2 đến ngày 19 tháng 12. Brook Valley và khu cắm trại Kerr Bay của DOC không cho phép chó. Hãy hỏi Nelson City TOP 10 và Cable Bay trước khi đặt."
+        ],
+        [
+          "Cắm trại ở Nelson tốn bao nhiêu?",
+          "Với hai người lớn, khoảng $40 đến $80 một đêm: $40 đến $60 ở Brook Valley, $54 đến $75 ở Mapua Holiday Park vào mùa cao điểm, $54 đến $60 ở Kerr Bay của DOC, và $74 cho lều hoặc $80 cho chỗ có điện ở Tāhuna Beach cho một đêm đầu tháng 3. Trang đặt chỗ của Maitai Valley bắt đầu từ $20 cho chỗ không có điện và $30 cho chỗ có điện."
+        ],
+        [
+          "Bạn cần bao nhiêu ngày ở Nelson?",
+          "Hai hoặc ba đêm là một căn cứ tốt: một ngày ở thị trấn và Tāhunanui Beach, một ngày cho Abel Tasman và một ngày dự phòng cho các ngọn đồi hoặc Mapua. Hãy ở lâu hơn nếu bạn muốn đến cả Nelson Lakes."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 22 tháng 12 năm 2026)"
+        },
+        {
+          "label": "Nelson City Council: cắm trại tự do có trách nhiệm"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: điều khoản và điều kiện"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: chính sách về thú cưng"
+        },
+        {
+          "label": "Nelson City TOP 10 Holiday Park"
+        },
+        {
+          "label": "Maitai Valley Camp"
+        },
+        {
+          "label": "Brook Valley Holiday Reserve: chỗ ở và giá"
+        },
+        {
+          "label": "Cable Bay Holiday Park"
+        },
+        {
+          "label": "Mapua Holiday Park: giá"
+        },
+        {
+          "label": "DOC: Kerr Bay Campsite"
+        },
+        {
+          "label": "NIWA: dữ liệu khí hậu, số liệu trung bình của Nelson 1991 đến 2020"
+        }
+      ]
+    },
+    "camping-in-whangarei": {
+      "title": "Cắm trại ở Whangārei 2027: holiday park, khu DOC và Tutukaka Coast",
+      "description": "Cắm trại ở Whangārei và Tutukaka Coast: chi phí một chỗ cho hai người, khu cắm trại DOC từ $18 một người lớn, holiday park trong thị trấn và ở bãi biển, và nên chọn nơi nào làm căn cứ.",
+      "region": "Northland",
+      "imageAlt": "Một mũi đất đá xanh và những ngôi nhà trên đồi phía trên biển xanh ở Tutukaka Coast, nhìn từ một chiếc thuyền",
+      "intro": "Hãy cắm trại ở Tutukaka Coast nếu bạn đến vì bãi biển và lặn, ở Uretiti hoặc Waipū Cove nếu muốn một bãi cát dài trên đường từ Auckland đi lên, và ngay trong Whangārei nếu cần cửa hàng và muốn xuất phát nhanh. Nơi nào cũng cách thành phố khoảng 50 phút lái xe. Whangārei cách Auckland khoảng 165 km về phía bắc và mất hai tiếng rưỡi, còn campervan nên tính thêm thời gian. Dưới đây là các điểm cắm trại, số tiền hai người lớn phải trả và những quy định dễ khiến người ta vướng vào mùa hè.",
+      "sections": [
+        {
+          "heading": "Nên cắm trại ở khu vực nào của Whangārei",
+          "body": [
+            "Hãy chọn theo việc bạn muốn làm vào buổi sáng. Tutukaka Coast, phía đông bắc thành phố, dành cho lặn, lặn ống thở và những vịnh nhỏ. Bream Bay, ở phía nam, là một bãi biển dài với khu cắm trại lớn nhất. Whangārei Heads, cách thành phố 27 km về phía đông nam, dành cho đi bộ đường đồi. Thị trấn là nơi mua sắm tích trữ, còn Whananaki, ở phía bắc, dành cho kỳ nghỉ dài hơn bên bờ biển.",
+            "Nếu chỉ ở một đêm trên đường đến Bay of Islands, hãy dừng ở Uretiti hoặc trong thị trấn. Nếu ở từ ba đêm trở lên, hãy chọn một bờ biển và để xe đậu yên. <a data-guide=\"northland-cape-reinga-camping-route\">Hướng dẫn tuyến cắm trại Northland</a> của chúng tôi cho thấy Whangārei nằm ở đâu trong một chuyến đi dài hơn đến Cape Reinga."
+          ],
+          "tips": [
+            "Tutukaka cho lặn và các vịnh nhỏ",
+            "Uretiti cho bãi biển dài",
+            "Thị trấn cho cửa hàng"
+          ],
+          "table": {
+            "caption": "Từ trung tâm Whangārei bằng ô tô, không dừng, theo định tuyến OSRM trên dữ liệu OpenStreetMap tính ngày 22 tháng 12 năm 2026, đã làm tròn. Hãy tính thêm thời gian nếu đi campervan.",
+            "head": [
+              "Khu vực",
+              "Khoảng cách",
+              "Thời gian lái xe"
+            ],
+            "rows": [
+              [
+                "Ngunguru",
+                "Khoảng 27 km",
+                "Khoảng 30 phút"
+              ],
+              [
+                "Tutukaka",
+                "Khoảng 30 km",
+                "Khoảng 30 phút"
+              ],
+              [
+                "Matapouri",
+                "Khoảng 36 km",
+                "Khoảng 35 phút"
+              ],
+              [
+                "Ruakākā",
+                "Khoảng 31 km",
+                "Khoảng 30 phút"
+              ],
+              [
+                "Uretiti",
+                "Khoảng 33 km",
+                "Khoảng 30 phút"
+              ],
+              [
+                "Waipū Cove",
+                "Khoảng 49 km",
+                "Khoảng 50 phút"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Các holiday park ở Whangārei và số tiền hai người lớn phải trả",
+          "body": [
+            "Whangārei Central <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> có giá thấp nhất cho một chỗ trong thị trấn, từ $19 một người lớn cho lều và $22 một người lớn cho chỗ có điện, tức khoảng $38 và $44 cho hai người. Whangārei Top 10 tính ra $54 một đêm cho chỗ không có điện và $56 cho chỗ có điện khi ở hai đêm vào giữa tháng 2 năm 2027, và park nhận chó ở các chỗ đó nếu bạn hỏi trước. Các bệ có điện của park bằng bê tông, dành cho xe van và caravan không có mái hiên.",
+            "Ngoài thị trấn, hãy dự kiến khoảng $50 đến $72 một đêm cho hai người ở phía bờ biển. Camp Waipū Cove tính $64 cho chỗ không có điện và $68 cho chỗ có điện, còn các chỗ sát đụn cát từ $78. Ruakākā Beach Holiday Park, ở Bream Bay, ghi từ $50 và từ $56. Hãy hỏi từng park về số đêm tối thiểu trước khi lên kế hoạch ở một đêm dịp năm mới.",
+            "Giá được đọc ngày 22 tháng 12 năm 2026 và một số là giá cho một đêm cuối tháng 1 năm 2027, nên các cuối tuần lễ sẽ khác. Xa hơn về phía bắc, Bland Bay và Whangaruru Beachfront Camp cũng nhận khách cắm trại, và bạn cần hỏi họ về giá."
+          ],
+          "tips": [
+            "Central là căn cứ giá rẻ trong thị trấn",
+            "Top 10 nhận chó ở các chỗ nếu thỏa thuận trước",
+            "Hỏi về số đêm tối thiểu"
+          ],
+          "table": {
+            "caption": "Giá mỗi đêm cho hai người lớn, lấy từ trang của từng park, đọc ngày 22 tháng 12 năm 2026. Camp Waipū Cove, Ruakākā và Whananaki là giá một đêm cuối tháng 1 năm 2027, còn Whangārei Top 10 là giá mỗi đêm khi ở hai đêm vào giữa tháng 2 năm 2027.",
+            "head": [
+              "Park",
+              "Nơi",
+              "Không có điện",
+              "Có điện"
+            ],
+            "rows": [
+              [
+                "Whangārei Central Holiday Park",
+                "Thị trấn",
+                "Từ $38",
+                "Từ $44"
+              ],
+              [
+                "Whangārei Top 10 Holiday Park",
+                "Thị trấn",
+                "$54",
+                "$56"
+              ],
+              [
+                "Tutukaka Holiday Park",
+                "Tutukaka",
+                "$50 vào mùa hè",
+                "Thêm $10 vào mùa hè"
+              ],
+              [
+                "Whananaki Holiday Park",
+                "Whananaki",
+                "$60 (tối thiểu 4 đêm)",
+                "$72 (tối thiểu 4 đêm)"
+              ],
+              [
+                "Ruakākā Beach Holiday Park",
+                "Ruakākā",
+                "Từ $50",
+                "Từ $56"
+              ],
+              [
+                "Camp Waipū Cove",
+                "Waipū Cove",
+                "$64",
+                "$68"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Cắm trại ở Tutukaka Coast",
+          "body": [
+            "Tutukaka <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> trên Matapouri Road là căn cứ hiển nhiên ở đây. Một chỗ lều mùa hè giá $25 một người lớn và $10 một trẻ em, các chỗ lều có điện thêm $10 vào mùa hè, và từ ngày 20 tháng 12 đến ngày 10 tháng 2 mức tính tối thiểu là hai người lớn mỗi chỗ. Park có bếp, khu vòng sen và một khu có khóa để giặt và phơi đồ lặn.",
+            "Lý do thợ lặn ở lại đây là Poor Knights Islands Marine Reserve, cách bờ khoảng 22 km, với Tutukaka Marina là nơi chính các tàu xuất phát. Câu cá và lấy bất cứ thứ gì, kể cả động vật có vỏ, đều bị cấm trong khu bảo tồn, và không ai được lên đảo.",
+            "Ngunguru cách vài phút về phía nam và Matapouri cách vài phút về phía bắc. Hội đồng liệt kê một vài điểm qua đêm ở đầu này của huyện dành cho xe self-contained, và hướng dẫn <a data-guide=\"freedom-camping-new-zealand-guide\">cắm trại tự do</a> ở Whangārei của chúng tôi có danh sách đó."
+          ],
+          "tips": [
+            "Mùa hè tối thiểu hai người lớn",
+            "Tàu đi Poor Knights xuất phát từ bến du thuyền",
+            "Không câu cá trong khu bảo tồn"
+          ]
+        },
+        {
+          "heading": "Bream Bay: Uretiti, Ruakākā và Waipū Cove",
+          "body": [
+            "Uretiti là <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> nên đặt cho kỳ nghỉ ở bãi biển phía nam thành phố. Khu có 300 chỗ cho lều và không có điện, không bố trí cố định, nên bạn tự tìm chỗ cho nhóm mình khi đến. Người phụ trách trại có mặt quanh năm, vòi sen nước nóng tính $2 bằng tiền xu, và có một trung tâm tái chế cách 4 km trên Tip Road.",
+            "Từ ngày 28 tháng 12 đến ngày 1 tháng 1 phải ở tối thiểu ba đêm, và không giữ chỗ nào cho người đến mà không đặt trước. Bream Bay có dòng chảy mạnh và dòng xoáy, nên DOC khuyên bơi ở phần bãi biển có nhân viên cứu hộ cạnh Ruakākā.",
+            "Waipū Cove là lựa chọn ở đầu phía nam nếu bạn muốn một <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> có điện và các chỗ sát đụn cát. Ruakākā phù hợp với ai muốn bơi ở bãi biển có nhân viên cứu hộ."
+          ],
+          "tips": [
+            "Đặt Uretiti trước khi lái xe",
+            "Tối thiểu ba đêm dịp năm mới",
+            "Bơi giữa hai lá cờ"
+          ]
+        },
+        {
+          "heading": "Các khu cắm trại DOC gần Whangārei",
+          "body": [
+            "Ba <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> phủ khu vực này, và cả ba đều cần đặt chỗ. Uretiti giá $18 một người lớn và $9 một trẻ em, còn Ōtamure Bay ở Whananaki và Puriri Bay ở Whangaruru giá $20 một người lớn và $10 một trẻ em. Trẻ em từ bốn tuổi trở xuống được miễn phí. Không nơi nào cho phép chó, và cấm lửa ở Ōtamure và Puriri.",
+            "Ōtamure có 130 chỗ lều dưới những cây pōhutukawa, cách Whangārei gần 30 km về phía bắc, và bạn tự đặt chỗ của mình. Rẽ khỏi State Highway 1 ở Whananaki North Road, qua Hikurangi. Hãy đặt sớm cho thời gian từ ngày 1 tháng 12 đến ngày 28 tháng 2.",
+            "Puriri Bay có 90 chỗ ở cửa vịnh Whangaruru Harbour được che chắn, thích hợp để bơi và đi thuyền. Đường lái xe dài hơn: DOC chỉ dẫn đi Russell Road, cách Whangārei 22 km về phía bắc, rồi khoảng 30 km nữa đến Whangaruru North Road."
+          ],
+          "tips": [
+            "Đặt trực tuyến trước khi đến",
+            "Cả ba nơi đều không nhận chó",
+            "Cấm lửa ở Ōtamure và Puriri"
+          ],
+          "table": {
+            "caption": "Phí DOC mỗi đêm, đọc trên các trang khu cắm trại của DOC ngày 22 tháng 12 năm 2026. Đặt chỗ khu cắm trại do nhân viên thực hiện khi bạn đến có thể bị tính phí dịch vụ $10.",
+            "head": [
+              "Khu cắm trại",
+              "Người lớn",
+              "Trẻ em 5 đến 17 tuổi",
+              "Số chỗ"
+            ],
+            "rows": [
+              [
+                "Uretiti Beach",
+                "$18",
+                "$9",
+                "300"
+              ],
+              [
+                "Ōtamure Bay (Whananaki)",
+                "$20",
+                "$10",
+                "130"
+              ],
+              [
+                "Puriri Bay (Whangaruru)",
+                "$20",
+                "$10",
+                "90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Cắm trại miễn phí, chó và kauri",
+          "body": [
+            "Bạn chỉ được cắm trại miễn phí ở Whangārei tại những nơi hội đồng cho phép, và danh sách khác nhau cho xe self-contained có chứng nhận, các loại xe khác và lều. Một số điểm còn có quy định mùa hè, nên hãy đọc biển báo ở từng nơi. Hướng dẫn cắm trại tự do ở Whangārei của chúng tôi liệt kê từng điểm, và hướng dẫn <a data-guide=\"camping-without-self-contained-vehicle-new-zealand\">cắm trại khi không có xe self-contained</a> của chúng tôi nói về cách xử lý nếu xe của bạn chưa có chứng nhận.",
+            "Chó không được phép vào ba <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> hoặc trong khu bảo tồn Bream Head. Nếu bạn đi cùng chó, hãy hỏi holiday park trước khi đặt chỗ, và kiểm tra quy định về chó ở bãi biển bạn định đi dạo.",
+            "Bệnh kauri là một nguy cơ thật sự trong rừng của Northland. Hãy chà sạch mọi đất khỏi giày và đồ dùng trước và sau khi đi bộ, và đi đúng đường có đánh dấu. Hướng dẫn về <a data-guide=\"kauri-dieback-camping-travel\">bệnh chết ngọn kauri</a> của chúng tôi giải thích cách làm."
+          ],
+          "tips": [
+            "Chỉ cắm trại miễn phí tại các điểm của hội đồng",
+            "Hỏi park về chó trước",
+            "Làm sạch giày"
+          ]
+        },
+        {
+          "heading": "Việc nên làm gần Whangārei",
+          "body": [
+            "Hãy đi bộ ở Whangārei Heads, nơi Bream Head Scenic Reserve chạy dọc sườn núi Te Whara, với Te Whara cao 476 m và Matariki (Mt Lion) cao 371 m. Hãy đi đúng đường có đánh dấu, vì đường có thể trơn sau mưa, và để mắt đến trẻ em gần các mép dốc đứng.",
+            "Trong thành phố, khu bảo tồn Whangārei Falls ở Tikipunga và Town Basin là những điểm dừng nửa ngày dễ đi. Phía bắc thị trấn, Waro Limestone Scenic Reserve của DOC có các thành tạo đá vôi cạnh vùng mỏ than cũ.",
+            "Về bãi biển, hãy đi đường ven biển từ Ngunguru đến Matapouri để thấy những vịnh nhỏ, hoặc Ruakākā và Uretiti để có bãi cát dài. Khi đi cùng trẻ em, hãy chọn bãi biển có nhân viên cứu hộ và giữ các em tránh xa dòng xoáy."
+          ],
+          "tips": [
+            "Bream Head cho đi bộ đường đồi",
+            "Thác và Town Basin trong thành phố",
+            "Bãi biển có cứu hộ khi đi cùng trẻ"
+          ]
+        },
+        {
+          "heading": "Lên kế hoạch cắm trại ở Whangārei với KiwiCamping",
+          "body": [
+            "KiwiCamping hiển thị holiday park, <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> và trạm xả thải quanh Whangārei, Tutukaka Coast và Bream Bay trên một bản đồ. Hãy lưu những điểm cắm trại bạn thích, thêm chúng vào chuyến đi theo thứ tự, và xem dự báo thời tiết ở từng điểm dừng trước khi chọn giữa các bờ biển.",
+            "Ứng dụng không nhận đặt chỗ DOC và cũng không biết tình trạng còn chỗ hiện tại của park, nên hãy đặt với DOC hoặc park. Đây là ứng dụng iPhone."
+          ],
+          "tips": [
+            "Các điểm cắm trại trên một bản đồ",
+            "Dự báo ở từng điểm dừng",
+            "Đặt với DOC hoặc park"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Nên cắm trại ở đâu gần Whangārei là tốt nhất?",
+          "Nếu muốn bãi biển và lặn, hãy ở Tutukaka Coast, cách thị trấn khoảng nửa giờ lái xe. Nếu muốn bãi cát dài và chỗ đặt trước rẻ nhất, hãy chọn khu cắm trại Uretiti Beach của DOC ở Bream Bay. Nếu cần cửa hàng và một đêm đầu dễ dàng, hãy chọn một holiday park trong thị trấn."
+        ],
+        [
+          "Một chỗ cắm trại ở Whangārei giá bao nhiêu?",
+          "Cho hai người lớn, Uretiti của DOC giá $36 một đêm và Ōtamure Bay giá $40. Các chỗ ở holiday park dao động từ khoảng $38 ở mức rẻ nhất trong thị trấn đến $72 cho chỗ có điện ở Whananaki. Mùa hè và các cuối tuần lễ có thể đắt hơn hoặc yêu cầu số đêm tối thiểu."
+        ],
+        [
+          "Ở Whangārei có cắm trại miễn phí không?",
+          "Có, tại các điểm do Whangārei District Council liệt kê, với danh sách khác nhau cho xe self-contained có chứng nhận, các loại xe khác và lều. Hãy đọc biển báo, vì quy định thay đổi giữa các điểm."
+        ],
+        [
+          "Tôi có thể mang chó đi cắm trại gần Whangārei không?",
+          "Không được ở các khu cắm trại DOC tại Uretiti, Ōtamure Bay hay Puriri Bay, những nơi không cho phép chó. Whangārei Top 10 nhận chó ngoan ở cả chỗ có điện và không có điện nếu thỏa thuận trước."
+        ],
+        [
+          "Whangārei có đáng ghé với lều hoặc campervan không?",
+          "Có, nếu bạn muốn có bãi biển trong vòng một giờ từ một thị trấn đúng nghĩa. Nơi này có siêu thị và dịch vụ, Tutukaka Coast và Whangārei Heads ở gần, và tàu đi Poor Knights xuất phát từ Tutukaka."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: khu cắm trại Uretiti Beach"
+        },
+        {
+          "label": "DOC: khu cắm trại Ōtamure Bay (Whananaki)"
+        },
+        {
+          "label": "DOC: khu cắm trại Puriri Bay (Whangaruru North Head)"
+        },
+        {
+          "label": "DOC: Poor Knights Islands Marine Reserve"
+        },
+        {
+          "label": "DOC: Bream Head Scenic Reserve"
+        },
+        {
+          "label": "DOC: khu vực Whangārei Heads"
+        },
+        {
+          "label": "DOC: khu vực Whangārei"
+        },
+        {
+          "label": "Whangārei Central Holiday Park"
+        },
+        {
+          "label": "Whangārei TOP 10 Holiday Park"
+        },
+        {
+          "label": "Tutukaka Holiday Park"
+        },
+        {
+          "label": "Ruakākā Beach Holiday Park"
+        },
+        {
+          "label": "Camp Waipū Cove: đặt chỗ trực tuyến"
+        },
+        {
+          "label": "Whananaki Holiday Park: đặt chỗ trực tuyến"
         },
         {
           "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 22 tháng 12 năm 2026)"

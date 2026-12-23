@@ -323,7 +323,9 @@
     "camping-in-rotorua": "Shranite svoj mestni park, noč ob jezeru in etapo proti Taupō ali Tauranga kot postanke v <a>aplikaciji KiwiCamping</a>, da vidite vsako vožnjo in napoved za vsako noč.",
     "tekapo-to-queenstown-drive-guide": "Dodajte Tekapo, Twizel, Ōmārama, Cromwell in Queenstown kot postanke v <a>aplikaciji KiwiCamping</a>, da vidite razdaljo in napoved za vsak odsek.",
     "best-beach-campsites-new-zealand": "Za plaže na vaši poti <a>aplikacija KiwiCamping</a> prikazuje na zemljevidu kampe DOC in počitniške parke ob obali z objekti in pristojbinami posameznega kampa, tako da vidite, kateri so na koncu makadamske ceste.",
-    "camping-napier-hawkes-bay": "Za razporeditev nočitev v Napierju <a>aplikacija KiwiCamping</a> prikaže počitniške parke, točke za praznjenje in območja prostega kampiranja v Hawke's Bay z razdaljo od enega postanka do naslednjega."
+    "camping-napier-hawkes-bay": "Za razporeditev nočitev v Napierju <a>aplikacija KiwiCamping</a> prikaže počitniške parke, točke za praznjenje in območja prostega kampiranja v Hawke's Bay z razdaljo od enega postanka do naslednjega.",
+    "camping-in-nelson": "Če želite uskladiti noč ob plaži, v dolini ali ob jezeru okoli Nelsona, <a>aplikacija KiwiCamping</a> na enem zemljevidu prikaže počitniške parke, kampe DOC in točke za praznjenje z razdaljo med vašimi postanki.",
+    "camping-in-whangarei": "Primerjajte kampe na Tutukaka Coast, v Bream Bay in v mestu na enem zemljevidu v <a>aplikaciji KiwiCamping</a>, preden izberete stran Whangārei."
   },
   "pages": {
     "support": {
@@ -45617,6 +45619,564 @@
         },
         {
           "label": "Usmerjanje OSRM na podatkih OpenStreetMap (izračunano 22. decembra 2026)"
+        }
+      ]
+    },
+    "camping-in-nelson": {
+      "title": "Kampiranje v Nelsonu 2027: Tāhuna Beach, Maitai Valley, Brook Valley in več",
+      "description": "Kje kampirati v Nelsonu leta 2027: Tāhuna Beach 4,5 km od mesta, dolini Maitai in Brook, Nelson City TOP 10, Mapua in Nelson Lakes, s cenami, pravili za pse in točkami za praznjenje.",
+      "region": "Nelson Tasman",
+      "imageAlt": "Reka Maitai z nizko vodo teče po svetlem produ skozi središče Nelsona, v ozadju pa so gozdnat hrib, nizke stavbe in modro poletno nebo",
+      "intro": "V Tāhuna Beach Holiday Park kampirajte, če želite pesek pred vrati, v Nelson City TOP 10, če želite peš v mesto, v Maitai Valley ali Brook Valley pa, če želite drevesa in rečno dolino v 10 minutah od središča. Vsi štirje so dovolj blizu, da lahko Nelson uporabite kot oporišče za Abel Tasman, Mapua in Nelson Lakes. Za dva odrasla računajte približno od $40 do $80 na noč, v Maitai Valley pa manj, kjer se cene začnejo pri $20.",
+      "sections": [
+        {
+          "heading": "Kateri kamp v Nelsonu izbrati",
+          "body": [
+            "Izberite glede na to, kaj želite ob sebi. Tāhunanui je za plažo in družine, Vanguard Street za supermarkete in kavarne peš, dolini za mir, Cable Bay ali Mapua pa ustrezata, če raje prenočite ob vodi stran od mesta.",
+            "Cene so za dva odrasla na noč, kot jih je 22. decembra 2026 kazala stran posameznega kampa, najvišje cene in najkrajša bivanja pa lahko spremenijo, koliko plačate. Za oceno vsake poti iz središča mesta Nelson smo ta dan z načrtovalnikom poti OSRM preverili ceste OpenStreetMap in njegov rezultat zaokrožili. Z avtodomom računajte dlje."
+          ],
+          "tips": [
+            "Tāhunanui: plaža in družine",
+            "Vanguard Street: peš v mesto",
+            "Maitai in Brook: mir v dolini"
+          ],
+          "table": {
+            "caption": "Kampi v Nelsonu in okolici. Cene so z lastnih strani kampov, prebrane 22. decembra 2026, časi vožnje pa so iz središča Nelsona.",
+            "head": [
+              "Kamp",
+              "Dva odrasla na noč",
+              "Vožnja od središča",
+              "Psi"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach Holiday Park",
+                "Z elektriko $80, šotor $74 (3. marca 2027)",
+                "Približno 5 km, 8 min",
+                "Od 1. februarja do 19. decembra"
+              ],
+              [
+                "Nelson City TOP 10",
+                "Z elektriko $70, majhno mesto za šotor $55 (februar)",
+                "Približno 2 km, 4 min",
+                "Najprej pokličite"
+              ],
+              [
+                "Maitai Valley Camp",
+                "Od $30 z elektriko, $20 brez elektrike",
+                "Približno 6 km, 10 min",
+                "Dobrodošli"
+              ],
+              [
+                "Brook Valley Holiday Reserve",
+                "Z elektriko $60, brez elektrike $40",
+                "Približno 5 km, 8 min",
+                "Prepovedani"
+              ],
+              [
+                "Cable Bay Holiday Park",
+                "Vprašajte park",
+                "Približno 17 km, 17 min",
+                "Najprej preverite"
+              ],
+              [
+                "Mapua Holiday Park",
+                "Z elektriko $73, šotor $54 (visoka sezona)",
+                "Približno 32 km, 35 min",
+                "Vprašajte park"
+              ],
+              [
+                "DOC Kerr Bay, Nelson Lakes",
+                "Z elektriko $60, brez elektrike $54",
+                "Približno 87 km, 1 h 20 min",
+                "Prepovedani"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tāhuna Beach Holiday Park",
+          "body": [
+            "Tāhuna Beach <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> na 70 Beach Road je veliki park ob plaži, z več kot 500 mesti za kampiranje na 54 akrih ob plaži Tāhunanui Beach, 4,5 km od mesta. Mesta so razdeljena v pet barvnih con, večina z lastno kuhinjo, kopalnico in pralnico, na voljo pa so mesta z elektriko in brez nje, hiške in moteli. Točke za praznjenje so za goste brezplačne.",
+            "Pred prazniki rezervirajte vnaprej. Visoka sezona parka traja od 26. decembra do 9. januarja, takrat in ob vikendih z državnimi prazniki lahko veljajo najkrajša bivanja, bivanje na mestih za kampiranje pa je omejeno na 30 dni, razen če uprava ne soglaša drugače. Prijava je od 14. ure, odjava do 10. ure. Za sredo, 3. marca 2027 je stran za rezervacije kazala $80 za mesto z elektriko in $74 za mesto brez elektrike za dva odrasla. Cene se razlikujejo po sezoni, zato preračunajte svoje datume.",
+            "Pravilo za pse ljudi preseneti. Hišni ljubljenčki so dovoljeni v zeleni coni (samo kampiranje) in v nekaj enotah od 1. februarja do 19. decembra, največ dva psa, od 20. decembra do 31. januarja pa hišnih ljubljenčkov sploh ni dovoljeno imeti. Rezervacije z ljubljenčki je treba opraviti neposredno pri parku."
+          ],
+          "tips": [
+            "Več kot 500 mest ob plaži",
+            "Visoka sezona od 26. decembra do 9. januarja",
+            "Brez ljubljenčkov od 20. decembra do 31. januarja"
+          ]
+        },
+        {
+          "heading": "Nelson City TOP 10 in dolini",
+          "body": [
+            "Nelson City TOP 10 na 230 Vanguard Street je najbližji <a data-guide=\"holiday-parks-new-zealand-guide\">počitniški park</a> mestu, na kratki pešpoti do trgovin, supermarketov in bolnišnice Nelson Hospital. Ima mesta z elektriko in brez nje, hiške in motelske enote, skupno kuhinjo, pralnico, igrišče in točko za praznjenje. Prispete lahko od 14. ure, odhod pa je do 10. ure. Ljubljenčki so po dogovoru, zato pred rezervacijo pokličite. Za dve noči sredi februarja 2027 je mesto z elektriko stalo $70 na noč za dva, majhno mesto za šotor brez parkirnega mesta za avto pa $55.",
+            "Maitai Valley Camp je 6 km od središča v gozdnatem okolju ob reki, z naravnim kopalnim tolmunom in savno, ki jo na lokaciji upravlja drugo podjetje. Sprejema pse in ima <a data-guide=\"camping-wastewater-rubbish-new-zealand\">točko za praznjenje</a>, tuši pa stanejo $2 za 6 minut. Deluje prek sistema Penny, zato rezervirate prek spleta, vrata pa se odprejo z registrsko številko vašega vozila. Njegova stran za rezervacije se začne pri $30 na noč za mesta z elektriko in $20 za mesta brez elektrike.",
+            "Brook Valley Holiday Reserve na 600 Brook Street je približno 5 km in 10 minut od mesta, ob Brook Waimārama Sanctuary, tam pa se ustavlja eBus številka 4. Kampiranje stane $30 na odraslega z elektriko ali $20 brez elektrike, $10 za otroka, starega od 6 do 14 let, tuši pa $2 za 8 minut. Psi niso dovoljeni."
+          ],
+          "tips": [
+            "TOP 10: peš do trgovin",
+            "Maitai: psi, kopalni tolmun",
+            "Brook: Sanctuary zraven"
+          ]
+        },
+        {
+          "heading": "Dlje stran: Cable Bay, Mapua in Nelson Lakes",
+          "body": [
+            "Cable Bay <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> je 17 km severno od Nelsona, z mesti z elektriko in brez nje na zavetrnem kraju, ob avtohtonem gozdu, s polno opremljeno kuhinjo, toplimi tuši in pralnico. Ob klicu vprašajte za trenutne cene, pred prihodom s psom pa se posvetujte z lastniki.",
+            "Mapua Holiday Park, približno 35 minut proti zahodu, je izbira za mesto ob plaži z vasjo v bližini. Cene v visoki sezoni za dva so $75 za mesto z elektriko ob vodi, $73 za druga mesta z elektriko in $54 za mesto za šotor, pri kampiranju pa veljajo najmanj dve noči. Mapua je v Tasman District, zato se tamkajšnja <a data-guide=\"freedom-camping-rules-new-zealand\">pravila za prosto kampiranje</a> razlikujejo od tistih v Nelsonu.",
+            "Za jezero in bukov gozd je tu kamp DOC Kerr Bay Campsite v St Arnaud ob Lake Rotoiti, 500 m od vaške trgovine. Ima 15 mest brez elektrike in 10 z elektriko, sprejema avtodome in je odprt vse leto, rezervacije pa so obvezne vse leto. Od 19. oktobra do 30. aprila odrasli plačajo $27 brez elektrike ali $30 z elektriko, otroci polovico. Brez psov in brez ognja. Ob kuhinjskem zavetju je <a data-guide=\"camping-wastewater-rubbish-new-zealand\">točka za praznjenje</a> odplak."
+          ],
+          "tips": [
+            "Cable Bay: 17 km severno",
+            "Mapua: najmanj 2 noči",
+            "Kerr Bay: rezervacija, brez psov"
+          ]
+        },
+        {
+          "heading": "Prosto kampiranje za samozadostna vozila",
+          "body": [
+            "Nelson City Council dovoljuje <a data-guide=\"self-contained-campervan-green-warrant\">certificiranim samozadostnim</a> vozilom bivanje na označenih parkiriščih: Wakapuaka Reserve (3 mesta), Buxton (20), Montgomery (31, ne v petkovih in sobotnih nočeh), QEII Drive Gardens (samo asfaltirano območje) in Wakatu (19). Buxton ima tudi 10 mest za vozila, ki niso samozadostna. Povsod velja omejitev 2 noči zapored in ne več kot dvakrat v koledarskem mesecu, po načelu prvi pride, prvi je postrežen.",
+            "Kršitev pravil lahko stane $400 kazni. Naš vodnik <a data-guide=\"freedom-camping-nelson\">prosto kampiranje v Nelsonu</a> pojasnjuje, kaj je prepovedano. V sanitarnem bloku parkirišča Montgomery so tudi poceni tuši, omarice in pralnica, kar pride prav, če ste sredi mesta brez mesta za kampiranje."
+          ],
+          "tips": [
+            "2 noči, dvakrat na mesec",
+            "Montgomery: ne v petek in soboto",
+            "Kazen $400"
+          ]
+        },
+        {
+          "heading": "Točke za praznjenje in pot do Nelsona",
+          "body": [
+            "Brezplačna javna <a data-guide=\"camping-wastewater-rubbish-new-zealand\">točka za praznjenje</a> v Nelsonu je na bencinski črpalki NPD na St Vincent Street in sprejema sivo in črno vodo. Pascoe Street Transfer Station brezplačno sprejema material za recikliranje, v Tasman District pa je več brezplačnih točk za praznjenje.",
+            "Od trajekta čez Cook Strait je pot Picton–Nelson z avtom približno 107 km in 1 h 55 min po Queen Charlotte Drive ali 143 km in 2 h 10 min skozi mesto Blenheim, kot navaja naš vodnik za vožnjo Picton–Nelson. Z juga ceste opisuje <a data-guide=\"christchurch-to-nelson-drive-guide\">vodnik za vožnjo Christchurch–Nelson</a>. Zahodno od mesta vas naš vodnik Nelson, Abel Tasman in Golden Bay pelje naprej mimo kraja Motueka do narodnega parka."
+          ],
+          "tips": [
+            "Točka za praznjenje: St Vincent Street",
+            "Recikliranje na Pascoe Street",
+            "Picton je približno 2 uri stran"
+          ]
+        },
+        {
+          "heading": "Kdaj kampirati v Nelsonu",
+          "body": [
+            "Poletje je čas za šotore, januar in februar sta najtoplejša meseca. Povprečja NIWA kažejo dnevne najvišje temperature 22,5 in 22,7 stopinje ter najnižje 13,7. Zimske noči padejo na približno 3 stopinje, zato se mesto z elektriko in grelec takrat splačata. Dež je dokaj enakomerno razporejen čez leto, skupaj približno 980 mm, Nelson pa ima v povprečju okoli 2.500 ur sonca.",
+            "Za božič in novo leto čim prej rezervirajte Tāhuna Beach, Nelson City TOP 10 in Kerr Bay. Zunaj praznikov se pogosto lahko odločite bližje datumu, a za vikende in prireditve imejte pripravljeno drugo izbiro."
+          ],
+          "tips": [
+            "Najtopleje januarja in februarja",
+            "Hladne zimske noči",
+            "Za praznike rezervirajte zgodaj"
+          ],
+          "table": {
+            "caption": "Podnebna povprečja NIWA za Nelson, 1991 do 2020, zaokrožena.",
+            "head": [
+              "Mesec",
+              "Povprečna najvišja",
+              "Povprečna najnižja",
+              "Dež"
+            ],
+            "rows": [
+              [
+                "December",
+                "20,9 °C",
+                "12,5 °C",
+                "93 mm"
+              ],
+              [
+                "Januar",
+                "22,5 °C",
+                "13,7 °C",
+                "73 mm"
+              ],
+              [
+                "Februar",
+                "22,7 °C",
+                "13,7 °C",
+                "63 mm"
+              ],
+              [
+                "Marec",
+                "21,2 °C",
+                "11,7 °C",
+                "71 mm"
+              ],
+              [
+                "Junij",
+                "13,4 °C",
+                "3,5 °C",
+                "100 mm"
+              ],
+              [
+                "Julij",
+                "12,7 °C",
+                "2,6 °C",
+                "79 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Načrtovanje kampiranja v Nelsonu s KiwiCamping",
+          "body": [
+            "KiwiCamping na zemljevidu prikazuje počitniške parke, <a data-guide=\"doc-campsites-new-zealand-guide\">kampe DOC</a> in točke za praznjenje okoli Nelsona in v regiji Tasman. Nočitve v Nelsonu, Mapua in St Arnaud združite v eno potovanje, da primerjate razdalje med njimi in vreme, napovedano za vse tri.",
+            "Aplikacija ne sprejema rezervacij, zato rezervirajte pri parku ali DOC, preden parkirate, pa preberite stran občine. Je aplikacija za iPhone."
+          ],
+          "tips": [
+            "Postanki po vrstnem redu vožnje",
+            "Napoved za vsak postanek",
+            "Rezervirajte pri parku ali DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kje je najboljše mesto za kampiranje v Nelsonu?",
+          "Za plažo Tāhuna Beach Holiday Park, 4,5 km od središča. Za pešpot v mesto Nelson City TOP 10 na Vanguard Street. Za rečno dolino s psom Maitai Valley Camp, 6 km stran. Za gozd in mir brez psa Brook Valley Holiday Reserve."
+        ],
+        [
+          "Ali je v Nelsonu prosto kampiranje?",
+          "Samo na označenih parkiriščih občine, večinoma za certificirana samozadostna vozila, za 2 noči zapored in ne več kot dvakrat v koledarskem mesecu. Na parkirišču Buxton je tudi 10 mest za vozila, ki niso samozadostna. Podrobnosti so v našem vodniku za prosto kampiranje v Nelsonu."
+        ],
+        [
+          "Ali lahko v Nelsonu kampirate s psom?",
+          "Da, v Maitai Valley Camp, ki sprejema pse. Tāhuna Beach sprejema pse v zeleni coni samo od 1. februarja do 19. decembra. Brook Valley in kamp DOC Kerr Bay psov ne sprejemata. Pred rezervacijo vprašajte Nelson City TOP 10 in Cable Bay."
+        ],
+        [
+          "Koliko stane kampiranje v Nelsonu?",
+          "Za dva odrasla približno od $40 do $80 na noč: od $40 do $60 v Brook Valley, od $54 do $75 v Mapua Holiday Park v visoki sezoni, od $54 do $60 v DOC Kerr Bay ter $74 v šotoru ali $80 z elektriko v Tāhuna Beach za noč v začetku marca. Stran za rezervacije Maitai Valley se začne pri $20 brez elektrike in $30 z elektriko."
+        ],
+        [
+          "Koliko dni potrebujete v Nelsonu?",
+          "Dve ali tri noči so dobra osnova: dan v mestu in na Tāhunanui Beach, dan za Abel Tasman in rezerven dan za hribe ali Mapua. Ostanite dlje, če želite videti še Nelson Lakes."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Usmerjanje OSRM na podatkih OpenStreetMap (izračunano 22. decembra 2026)"
+        },
+        {
+          "label": "Nelson City Council: odgovorno prosto kampiranje"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: pogoji poslovanja"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: pravila za hišne ljubljenčke"
+        },
+        {
+          "label": "Nelson City TOP 10 Holiday Park"
+        },
+        {
+          "label": "Maitai Valley Camp"
+        },
+        {
+          "label": "Brook Valley Holiday Reserve: namestitev in cene"
+        },
+        {
+          "label": "Cable Bay Holiday Park"
+        },
+        {
+          "label": "Mapua Holiday Park: cene"
+        },
+        {
+          "label": "DOC: Kerr Bay Campsite"
+        },
+        {
+          "label": "NIWA: podnebni podatki, povprečja za Nelson 1991 do 2020"
+        }
+      ]
+    },
+    "camping-in-whangarei": {
+      "title": "Kampiranje v Whangārei 2027: počitniški parki, kampi DOC in Tutukaka Coast",
+      "description": "Kampiranje v Whangārei in na Tutukaka Coast: koliko stane mesto za dva, kampi DOC od $18 na odraslo osebo, počitniški parki v mestu in ob plaži ter katero izhodišče izbrati.",
+      "region": "Northland",
+      "imageAlt": "Skalnat zelen rt in hiše na hribu nad modrim morjem na Tutukaka Coast, pogled z ladje",
+      "intro": "Kampirajte na Tutukaka Coast, če ste prišli zaradi plaž in potapljanja, v Uretiti ali Waipū Cove, če želite dolgo peščeno plažo na poti proti severu iz Aucklanda, in v samem Whangārei, če potrebujete trgovine in hiter začetek. Vsak od njih je od mesta oddaljen približno 50 minut z avtom. Whangārei je približno 165 km in dve uri in pol severno od Aucklanda, z avtodomom pa računajte dlje. Tukaj so kampi, kaj plačata dva odrasla in pravila, ki ljudi poleti presenetijo.",
+      "sections": [
+        {
+          "heading": "V katerem delu Whangārei kampirati",
+          "body": [
+            "Izberite glede na to, kaj želite početi zjutraj. Tutukaka Coast, severovzhodno od mesta, je za potapljanje, šnorkljanje in majhne zalive. Bream Bay na jugu je ena dolga plaža z največjim kampom. Whangārei Heads, 27 km jugovzhodno od mesta, je za pohode v hribe. Mesto je za nakup zalog, Whananaki na severu pa za daljše bivanje ob morju.",
+            "Za eno noč na poti v Bay of Islands se ustavite v Uretiti ali v mestu. Za tri noči ali več izberite eno obalo in pustite avto parkiran. Naš <a data-guide=\"northland-cape-reinga-camping-route\">vodnik po kamperski poti po Northlandu</a> pokaže, kje je Whangārei na daljšem potovanju do Cape Reinga."
+          ],
+          "tips": [
+            "Tutukaka za potapljanje in zalive",
+            "Uretiti za dolgo plažo",
+            "Mesto za trgovine"
+          ],
+          "table": {
+            "caption": "Iz središča Whangārei z avtom brez postankov, po izračunu OSRM na podatkih OpenStreetMap z dne 22. decembra 2026, zaokroženo. V avtodomu računajte dlje.",
+            "head": [
+              "Območje",
+              "Razdalja",
+              "Čas vožnje"
+            ],
+            "rows": [
+              [
+                "Ngunguru",
+                "Približno 27 km",
+                "Približno 30 min"
+              ],
+              [
+                "Tutukaka",
+                "Približno 30 km",
+                "Približno 30 min"
+              ],
+              [
+                "Matapouri",
+                "Približno 36 km",
+                "Približno 35 min"
+              ],
+              [
+                "Ruakākā",
+                "Približno 31 km",
+                "Približno 30 min"
+              ],
+              [
+                "Uretiti",
+                "Približno 33 km",
+                "Približno 30 min"
+              ],
+              [
+                "Waipū Cove",
+                "Približno 49 km",
+                "Približno 50 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Počitniški parki v Whangārei in kaj plačata dva odrasla",
+          "body": [
+            "Whangārei Central <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> je imel najnižjo ceno za mesto za kampiranje v mestu, od $19 na odraslo osebo za šotor in $22 na odraslo osebo z elektriko, torej približno $38 oziroma $44 za dva. Whangārei Top 10 je za dve noči sredi februarja 2027 znašal $54 na noč za mesto brez elektrike in $56 za mesto z elektriko, na teh mestih pa sprejme pse, če prej vprašate. Njegove ploščadi z elektriko so betonske, za avtodome in prikolice brez senčnikov.",
+            "Zunaj mesta pričakujte približno od $50 do $72 na noč za dva na strani ob plaži. Camp Waipū Cove je zaračunal $64 brez elektrike in $68 z elektriko, mesta v prvi vrsti ob sipinah pa od $78. Ruakākā Beach Holiday Park v Bream Bay je kazal cene od $50 oziroma od $56. Pri vsakem parku vprašajte po najmanjšem številu noči, preden načrtujete eno noč čez novo leto.",
+            "Cene so bile prebrane 22. decembra 2026, nekatere pa veljajo za eno noč konec januarja 2027, zato se bodo ob praznikih in vikendih razlikovale. Dlje proti severu kampirance sprejemata tudi Bland Bay in Whangaruru Beachfront Camp, za ceno pa morate vprašati pri njiju."
+          ],
+          "tips": [
+            "Central je poceni izhodišče v mestu",
+            "Top 10 sprejme pse na mestih po dogovoru",
+            "Vprašajte po najmanjšem številu noči"
+          ],
+          "table": {
+            "caption": "Cene na noč za dva odrasla, po straneh posameznih parkov, prebrane 22. decembra 2026. Camp Waipū Cove, Ruakākā in Whananaki veljajo za noč konec januarja 2027, Whangārei Top 10 pa je cena na noč za dve noči sredi februarja 2027.",
+            "head": [
+              "Park",
+              "Kje",
+              "Brez elektrike",
+              "Z elektriko"
+            ],
+            "rows": [
+              [
+                "Whangārei Central Holiday Park",
+                "Mesto",
+                "Od $38",
+                "Od $44"
+              ],
+              [
+                "Whangārei Top 10 Holiday Park",
+                "Mesto",
+                "$54",
+                "$56"
+              ],
+              [
+                "Tutukaka Holiday Park",
+                "Tutukaka",
+                "$50 poleti",
+                "$10 več poleti"
+              ],
+              [
+                "Whananaki Holiday Park",
+                "Whananaki",
+                "$60, najmanj 4 noči",
+                "$72, najmanj 4 noči"
+              ],
+              [
+                "Ruakākā Beach Holiday Park",
+                "Ruakākā",
+                "Od $50",
+                "Od $56"
+              ],
+              [
+                "Camp Waipū Cove",
+                "Waipū Cove",
+                "$64",
+                "$68"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kampiranje na Tutukaka Coast",
+          "body": [
+            "Tutukaka <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> na Matapouri Road je tu očitno izhodišče. Poletno mesto za šotor stane $25 na odraslo osebo in $10 na otroka, mesta za šotor z elektriko poleti stanejo $10 več, od 20. decembra do 10. februarja pa velja najmanjša cena za dva odrasla na mesto. Ima kuhinjo, tuš blok in zaklenjen prostor za pranje in sušenje neoprenskih oblek.",
+            "Potapljači se tu ustavijo zaradi Poor Knights Islands Marine Reserve, približno 22 km od obale, Tutukaka Marina pa je glavno mesto, od koder odplujejo ladje. V rezervatu sta ribolov in odvzem česar koli, tudi školjk, prepovedana, na otoke pa nihče ne sme stopiti.",
+            "Ngunguru je nekaj minut proti jugu, Matapouri pa nekaj minut proti severu. Občina navaja nekaj krajev za prenočitev na tem koncu okrožja za vozila z lastno sanitarijo, naš vodnik za <a data-guide=\"freedom-camping-new-zealand-guide\">prosto kampiranje</a> v Whangārei pa jih našteva."
+          ],
+          "tips": [
+            "Poleti najmanj dva odrasla",
+            "Ladje za Poor Knights odplujejo iz marine",
+            "V rezervatu ribolov ni dovoljen"
+          ]
+        },
+        {
+          "heading": "Bream Bay: Uretiti, Ruakākā in Waipū Cove",
+          "body": [
+            "Uretiti je <a data-guide=\"doc-campsites-new-zealand-guide\">kamp DOC</a>, ki ga rezervirate za bivanje na plaži južno od mesta. Ima 300 mest za šotore in mest brez elektrike brez določene razporeditve, zato prostor za svojo skupino poiščete ob prihodu. Oskrbniki kampa so na kraju vse leto, topli tuši stanejo $2 v kovancih, 4 km naprej po Tip Road pa je center za recikliranje.",
+            "Od 28. decembra do 1. januarja velja najmanj tri noči, mesta pa se ne zadržujejo za ljudi, ki pridejo brez rezervacije. V Bream Bay so močni tokovi, zato DOC priporoča plavanje na delu plaže z reševalci poleg Ruakākā.",
+            "Waipū Cove je izbira na južnem koncu, če želite <a data-guide=\"holiday-parks-new-zealand-guide\">počitniški park</a> z elektriko in mesti v prvi vrsti ob sipinah. Ruakākā ustreza vsem, ki želijo plavati na plaži z reševalci."
+          ],
+          "tips": [
+            "Uretiti rezervirajte pred odhodom",
+            "Za novo leto najmanj tri noči",
+            "Plavajte med zastavicama"
+          ]
+        },
+        {
+          "heading": "Kampi DOC blizu Whangārei",
+          "body": [
+            "Območje pokrivajo trije <a data-guide=\"doc-campsites-new-zealand-guide\">kampi DOC</a> in vsi trije zahtevajo rezervacijo. Uretiti stane $18 na odraslo osebo in $9 na otroka, Ōtamure Bay pri Whananaki in Puriri Bay pri Whangaruru pa $20 na odraslo osebo in $10 na otroka. Otroci do vključno štiri leta so brezplačni. Noben ne dovoljuje psov, v Ōtamure in Puriri pa so ognji prepovedani.",
+            "Ōtamure ima 130 mest za šotore pod drevesi pōhutukawa, skoraj 30 km severno od Whangārei, svoje mesto pa rezervirate sami. Z State Highway 1 zavijte na Whananaki North Road, za Hikurangi. Za čas od 1. decembra do 28. februarja rezervirajte zgodaj.",
+            "Puriri Bay ima 90 mest ob zavetrnem ustju Whangaruru Harbour, primernem za kopanje in plovbo. Vožnja je daljša: DOC navaja Russell Road, 22 km severno od Whangārei, nato še približno 30 km do Whangaruru North Road."
+          ],
+          "tips": [
+            "Rezervirajte prek spleta pred prihodom",
+            "Pri nobenem od treh ni psov",
+            "V Ōtamure in Puriri ni ognjev"
+          ],
+          "table": {
+            "caption": "Pristojbine DOC na noč, po straneh DOC za kampe, prebrane 22. decembra 2026. Rezervacija kampa, ki jo ob prihodu opravi osebje, lahko vključuje $10 storitvene pristojbine.",
+            "head": [
+              "Kamp",
+              "Odrasli",
+              "Otrok od 5 do 17 let",
+              "Mesta"
+            ],
+            "rows": [
+              [
+                "Uretiti Beach",
+                "$18",
+                "$9",
+                "300"
+              ],
+              [
+                "Ōtamure Bay (Whananaki)",
+                "$20",
+                "$10",
+                "130"
+              ],
+              [
+                "Puriri Bay (Whangaruru)",
+                "$20",
+                "$10",
+                "90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Brezplačno kampiranje, psi in kauri",
+          "body": [
+            "V Whangārei lahko brezplačno kampirate le tam, kjer to dovoli občina, seznam pa se razlikuje za potrjena vozila z lastno sanitarijo, druga vozila in šotore. Nekateri kraji imajo tudi poletna pravila, zato preberite tablo na vsakem. Naš vodnik za prosto kampiranje v Whangārei našteva vse kraje, naš vodnik za <a data-guide=\"camping-without-self-contained-vehicle-new-zealand\">kampiranje brez vozila z lastno sanitarijo</a> pa pove, kaj storiti, če vaše ni potrjeno.",
+            "Psi niso dovoljeni v treh <a data-guide=\"doc-campsites-new-zealand-guide\">kampih DOC</a> ali v rezervatu Bream Head. Če potujete s psom, pred rezervacijo vprašajte počitniški park in preverite pravila za pse na plaži, kjer nameravate na sprehod.",
+            "Bolezen dreves kauri je resno tveganje v gozdovih regije Northland. Pred sprehodom in po njem z obutve in opreme dobro odstranite vso zemljo in ostanite na označeni poti. Naš vodnik o <a data-guide=\"kauri-dieback-camping-travel\">propadanju dreves kauri</a> razloži, kako."
+          ],
+          "tips": [
+            "Prosto kampiranje le na občinskih krajih",
+            "Najprej vprašajte parke glede psov",
+            "Očistite čevlje"
+          ]
+        },
+        {
+          "heading": "Kaj početi blizu Whangārei",
+          "body": [
+            "Sprehodite se po Whangārei Heads, kjer Bream Head Scenic Reserve poteka vzdolž grebena Te Whara, s Te Whara na 476 m in Matariki (Mt Lion) na 371 m. Ostanite na označenih poteh, ki so po dežju lahko spolzke, in pazite na otroke ob prepadih.",
+            "V mestu so rezervat Whangārei Falls v Tikipunga in Town Basin lahka polodnevna postanka. Severno od mesta ima DOC-ov Waro Limestone Scenic Reserve apnenčaste tvorbe ob območju starih premogovnikov.",
+            "Za plaže peljite po obalni cesti od Ngunguru do Matapouri za majhne zalive ali v Ruakākā in Uretiti za dolg pesek. Z otroki izberite plažo z reševalci in jih držite stran od nevarnih tokov."
+          ],
+          "tips": [
+            "Bream Head za pohode v hribe",
+            "Slapovi in Town Basin v mestu",
+            "Plaže z reševalci za otroke"
+          ]
+        },
+        {
+          "heading": "Načrtovanje kampiranja v Whangārei v KiwiCamping",
+          "body": [
+            "KiwiCamping prikazuje počitniške parke, <a data-guide=\"doc-campsites-new-zealand-guide\">kampe DOC</a> in točke za praznjenje okoli Whangārei, Tutukaka Coast in Bream Bay na enem zemljevidu. Shranite kampe, ki so vam všeč, jih po vrsti dodajte potovanju in na vsakem postanku preverite napoved, preden se odločite med obalama.",
+            "Aplikacija ne sprejema rezervacij DOC in ne pozna trenutne razpoložljivosti parka, zato rezervirajte pri DOC ali v parku. Je aplikacija za iPhone."
+          ],
+          "tips": [
+            "Kampi na enem zemljevidu",
+            "Napoved na vsakem postanku",
+            "Rezervirajte pri DOC ali v parku"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kje je najboljše mesto za kampiranje blizu Whangārei?",
+          "Za plaže in potapljanje ostanite na Tutukaka Coast, približno pol ure z avtom od mesta. Za dolgo peščeno plažo in najcenejše rezervirano mesto izberite DOC-ov kamp Uretiti Beach na Bream Bay. Za trgovine in lahko prvo noč izberite počitniški park v mestu."
+        ],
+        [
+          "Koliko stane mesto za kampiranje v Whangārei?",
+          "Za dva odrasla stane Uretiti pri DOC $36 na noč, Ōtamure Bay pa $40. Mesta v počitniških parkih so stala od približno $38 v mestu pri najcenejšem do $72 z elektriko v Whananaki. Poleti in ob praznikih ter vikendih je lahko dražje ali zahteva najmanjše število noči."
+        ],
+        [
+          "Ali je v Whangārei mogoče brezplačno kampirati?",
+          "Da, na krajih, ki jih navaja Whangārei District Council, z različnimi seznami za potrjena vozila z lastno sanitarijo, druga vozila in šotore. Preberite table, saj se pravila med kraji razlikujejo."
+        ],
+        [
+          "Ali lahko na kampiranje blizu Whangārei peljem psa?",
+          "Ne v kampe DOC v Uretiti, Ōtamure Bay ali Puriri Bay, ki psov ne dovoljujejo. Whangārei Top 10 sprejme vzgojene pse na mestih z elektriko in brez nje po predhodnem dogovoru."
+        ],
+        [
+          "Ali se Whangārei splača obiskati s šotorom ali avtodomom?",
+          "Da, če želite plaže v eni uri od pravega mesta. Ima supermarkete in storitve, Tutukaka Coast in Whangārei Heads sta blizu, ladje za Poor Knights pa odplujejo iz Tutukaka."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: kamp Uretiti Beach"
+        },
+        {
+          "label": "DOC: kamp Ōtamure Bay (Whananaki)"
+        },
+        {
+          "label": "DOC: kamp Puriri Bay (Whangaruru North Head)"
+        },
+        {
+          "label": "DOC: Poor Knights Islands Marine Reserve"
+        },
+        {
+          "label": "DOC: Bream Head Scenic Reserve"
+        },
+        {
+          "label": "DOC: območje Whangārei Heads"
+        },
+        {
+          "label": "DOC: območje Whangārei"
+        },
+        {
+          "label": "Whangārei Central Holiday Park"
+        },
+        {
+          "label": "Whangārei TOP 10 Holiday Park"
+        },
+        {
+          "label": "Tutukaka Holiday Park"
+        },
+        {
+          "label": "Ruakākā Beach Holiday Park"
+        },
+        {
+          "label": "Camp Waipū Cove: spletna rezervacija"
+        },
+        {
+          "label": "Whananaki Holiday Park: spletna rezervacija"
+        },
+        {
+          "label": "OSRM routing na podatkih OpenStreetMap (izračunano 22. decembra 2026)"
         }
       ]
     }

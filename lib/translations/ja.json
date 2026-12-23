@@ -318,7 +318,9 @@
     "camping-in-rotorua": "町のパーク、湖での1泊、タウポ（Taupō）かタウランガ方面の区間を<a>KiwiCampingアプリ</a>の立ち寄り先に保存すると、各区間のドライブと毎晩の天気予報を確認できます。",
     "tekapo-to-queenstown-drive-guide": "<a>KiwiCampingアプリ</a>でTekapo、Twizel、Ōmārama、Cromwell、クイーンズタウンを立ち寄り先に追加すると、各区間の距離と天気予報を確認できます。",
     "best-beach-campsites-new-zealand": "ルート上のビーチを調べるなら、<a>KiwiCampingアプリ</a>が海岸沿いのDOCのキャンプ場とホリデーパークを各サイトの設備と料金つきで地図に表示します。砂利道の先にあるのがどこかも確認できます。",
-    "camping-napier-hawkes-bay": "ネイピアの宿泊を組み立てるなら、<a>KiwiCampingアプリ</a>でホークスベイ周辺のホリデーパーク、汚水廃棄場、フリーダムキャンプのエリアと、立ち寄り先どうしの距離を確認できます。"
+    "camping-napier-hawkes-bay": "ネイピアの宿泊を組み立てるなら、<a>KiwiCampingアプリ</a>でホークスベイ周辺のホリデーパーク、汚水廃棄場、フリーダムキャンプのエリアと、立ち寄り先どうしの距離を確認できます。",
+    "camping-in-nelson": "ネルソン周辺で浜辺、谷、湖の夜を組み合わせるなら、<a>KiwiCampingアプリ</a>が便利です。ホリデーパーク、DOCのキャンプ場、汚水廃棄場を1つの地図に表示し、立ち寄り先どうしの距離も確認できます。",
+    "camping-in-whangarei": "Whangāreiのどちら側にするか決める前に、<a>KiwiCampingアプリ</a>でTutukaka Coast、Bream Bay、市内のキャンプ場を1つの地図で比べてみましょう。"
   },
   "pages": {
     "support": {
@@ -45349,6 +45351,564 @@
         },
         {
           "label": "OpenStreetMapのデータに基づくOSRMの経路計算（2026年12月22日算出）"
+        }
+      ]
+    },
+    "camping-in-nelson": {
+      "title": "ネルソンのキャンプ2027：Tāhuna Beach、Maitai Valley、Brook Valleyほか",
+      "description": "2027年のネルソンのキャンプ場ガイド。町から4.5kmのTāhuna Beach、Maitai Valley、Brook Valley、Nelson City TOP 10、Mapua、Nelson Lakesを、料金、犬のルール、汚水廃棄場とあわせて紹介します。",
+      "region": "ネルソン・タスマン",
+      "imageAlt": "ネルソン中心部を流れ、淡い色の砂利の上を浅く走るMaitai River。背後には木々に覆われた丘、低い建物、夏の青空",
+      "intro": "砂浜のすぐそばならTāhuna Beach Holiday Park、歩いて町へ出られるのがよければNelson City TOP 10、中心部から10分圏内で木立と川沿いの谷を楽しむならMaitai ValleyかBrook Valleyが候補です。4か所とも近いので、ネルソンを拠点にエイベル・タスマン、Mapua、Nelson Lakesへ足を延ばせます。大人2人で1泊40NZドル〜80NZドルが目安で、Maitai Valleyは20NZドルからと、さらに安く泊まれます。",
+      "sections": [
+        {
+          "heading": "ネルソンのキャンプ場の選び方",
+          "body": [
+            "そばに何がほしいかで選びましょう。Tāhunanuiは浜辺と家族連れ向け、Vanguard Streetはスーパーやカフェに歩いて行ける場所、2つの谷は静けさが魅力です。町から離れて水辺で眠りたいなら、Cable BayやMapuaが合います。",
+            "料金は、2026年12月22日に各キャンプ場の公式サイトで確認した大人2人1泊の金額です。繁忙期の料金や最低泊数によって、実際の支払いは変わる場合があります。ネルソン市の中心部から各所までの所要時間は、同日にOpenStreetMapの道路データでOSRMのルート検索を使って調べ、結果を概数にしました。キャンピングカーなら、もう少し余裕を見ておきましょう。"
+          ],
+          "tips": [
+            "Tāhunanui：浜辺と家族連れ",
+            "Vanguard Street：歩いて町へ",
+            "MaitaiとBrook：谷の静けさ"
+          ],
+          "table": {
+            "caption": "ネルソンとその周辺のキャンプ場。料金は2026年12月22日に各キャンプ場の公式サイトで確認したもので、所要時間はネルソン中心部からの車での時間です。",
+            "head": [
+              "キャンプ場",
+              "大人2人1泊",
+              "中心部から車で",
+              "犬"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach Holiday Park",
+                "電源付き NZ$80、テント NZ$74（2027年3月3日）",
+                "約5km、8分",
+                "2月1日〜12月19日"
+              ],
+              [
+                "Nelson City TOP 10",
+                "電源付き NZ$70、小さなテントサイト NZ$55（2月）",
+                "約2km、4分",
+                "要問い合わせ"
+              ],
+              [
+                "Maitai Valley Camp",
+                "電源付き NZ$30から、電源なし NZ$20から",
+                "約6km、10分",
+                "歓迎"
+              ],
+              [
+                "Brook Valley Holiday Reserve",
+                "電源付き NZ$60、電源なし NZ$40",
+                "約5km、8分",
+                "不可"
+              ],
+              [
+                "Cable Bay Holiday Park",
+                "パークに要確認",
+                "約17km、17分",
+                "事前に要確認"
+              ],
+              [
+                "Mapua Holiday Park",
+                "電源付き NZ$73、テント NZ$54（ハイシーズン）",
+                "約32km、35分",
+                "パークに要確認"
+              ],
+              [
+                "DOC Kerr Bay、Nelson Lakes",
+                "電源付き NZ$60、電源なし NZ$54",
+                "約87km、1時間20分",
+                "不可"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tāhuna Beach Holiday Park",
+          "body": [
+            "70 Beach Roadにある Tāhuna Beach <a data-guide=\"holiday-parks-new-zealand-guide\">ホリデーパーク</a>は、浜辺沿いの大型パークです。市街地から4.5km、Tāhunanui Beachのそばに、54エーカーの敷地で500以上のキャンプサイトがあります。サイトは5つの色分けゾーンに分かれ、ほとんどのゾーンに専用のキッチン、バスルーム、ランドリーがあります。電源付きと電源なしのサイト、キャビン、モーテルもあり、汚水廃棄場は宿泊者なら無料です。",
+            "休暇シーズンは早めに予約しておきましょう。パークの繁忙期は12月26日から1月9日で、この期間や祝日の週末は最低泊数が設けられる場合があります。キャンプサイトの滞在は、運営側が認めた場合を除き30日までです。チェックインは午後2時から、チェックアウトは午前10時までです。2027年3月3日（水）の予約ページでは、大人2人で電源付きサイトが80NZドル、電源なしサイトが74NZドルでした。料金は季節で変わるので、自分の日程で確認してください。",
+            "犬のルールは見落としやすいので注意が必要です。2月1日から12月19日は、グリーンゾーン（キャンプのみ）と一部のユニットでペットを受け入れており、犬は2頭までです。12月20日から1月31日はペットを一切受け入れていません。ペットの予約は、パークに直接申し込む必要があります。"
+          ],
+          "tips": [
+            "浜辺沿いに500以上のサイト",
+            "繁忙期は12月26日〜1月9日",
+            "12月20日〜1月31日はペット不可"
+          ]
+        },
+        {
+          "heading": "Nelson City TOP 10と2つの谷",
+          "body": [
+            "230 Vanguard StreetにあるNelson City TOP 10は、市街地にいちばん近い<a data-guide=\"holiday-parks-new-zealand-guide\">ホリデーパーク</a>です。店、スーパー、Nelson Hospitalへ歩いて行けます。電源付きと電源なしのサイト、キャビン、モーテルのユニットのほか、共用キッチン、ランドリー、遊び場、汚水廃棄場があります。到着は午後2時から、出発は午前10時までです。ペットは要相談なので、予約前に電話で確認しましょう。2027年2月中旬の2泊では、電源付きサイトが2人で1泊70NZドル、駐車スペースなしの小さなテントサイトが55NZドルでした。",
+            "Maitai Valley Campは中心部から6km、川沿いの森に囲まれた環境にあり、天然の泳げる淵と、別の事業者が敷地内で営業するサウナがあります。犬連れも歓迎で、<a data-guide=\"camping-wastewater-rubbish-new-zealand\">汚水廃棄場</a>もあり、シャワーは6分で2NZドルです。Pennyというシステムで運営されていて、オンラインで予約し、車両のナンバーでゲートが開きます。予約ページの料金は、電源付きサイトが1泊30NZドルから、電源なしサイトが20NZドルからでした。",
+            "600 Brook StreetにあるBrook Valley Holiday Reserveは、町から約5km、車で10分ほどです。Brook Waimārama Sanctuaryの隣にあり、4番のeBusが停まります。キャンプ料金は大人1人あたり、電源付きが30NZドル、電源なしが20NZドルで、6歳から14歳の子どもは10NZドルです。シャワーは8分で2NZドルです。犬は禁止です。"
+          ],
+          "tips": [
+            "TOP 10：歩いて店へ",
+            "Maitai：犬連れ、泳げる淵",
+            "Brook：隣にサンクチュアリ"
+          ]
+        },
+        {
+          "heading": "さらに遠くへ：Cable Bay、Mapua、Nelson Lakes",
+          "body": [
+            "Cable Bay <a data-guide=\"holiday-parks-new-zealand-guide\">ホリデーパーク</a>はネルソンの北17kmにあり、原生林を背にした風の穏やかな場所に、電源付きと電源なしのサイトがあります。フルキッチン、温水シャワー、ランドリーも備えています。現在の料金は電話で尋ね、犬を連れて行く場合は事前にオーナーに確認しましょう。",
+            "西へ約35分のMapua Holiday Parkは、浜辺沿いのサイトと近くの村を楽しみたい人向けです。ハイシーズンの2人料金は、水辺の電源付きサイトが75NZドル、ほかの電源付きサイトが73NZドル、テントサイトが54NZドルで、キャンプは最低2泊です。MapuaはTasman Districtにあるため、<a data-guide=\"freedom-camping-rules-new-zealand\">フリーダムキャンプのルール</a>はネルソンと異なります。",
+            "湖とブナの森なら、St ArnaudにあるDOCのKerr Bay Campsiteが候補です。Lake Rotoiti沿いにあり、村の店まで500mです。電源なしサイトが15、電源付きサイトが10あり、キャンピングカーも利用できます。通年営業ですが、予約は一年を通して必要です。10月19日から4月30日は、大人が電源なし27NZドル、電源付き30NZドルで、子どもは半額です。犬と焚き火は不可です。調理小屋のそばに汚水の<a data-guide=\"camping-wastewater-rubbish-new-zealand\">汚水廃棄場</a>があります。"
+          ],
+          "tips": [
+            "Cable Bay：北へ17km",
+            "Mapua：最低2泊",
+            "Kerr Bay：要予約、犬は不可"
+          ]
+        },
+        {
+          "heading": "セルフコンテインド認証車のフリーダムキャンプ",
+          "body": [
+            "Nelson City Councilは、標識のある駐車場で<a data-guide=\"self-contained-campervan-green-warrant\">セルフコンテインド認証</a>の車両が泊まることを認めています。対象はWakapuaka Reserve（3台分）、Buxton（20台分）、Montgomery（31台分、金曜と土曜の夜は不可）、QEII Drive Gardens（舗装された区画のみ）、Wakatu（19台分）です。Buxtonにはセルフコンテインドでない車両向けの10台分もあります。どこも連続2泊までで、暦月に2回までとされ、先着順です。",
+            "ルールを破ると400NZドルの罰金になる場合があります。立ち入れない場所については、<a data-guide=\"freedom-camping-nelson\">ネルソンのフリーダムキャンプ</a>のガイドで解説しています。Montgomery駐車場のトイレ棟には、安いシャワー、ロッカー、ランドリーもあり、町の中心でサイトがないときに便利です。"
+          ],
+          "tips": [
+            "連続2泊、月2回まで",
+            "Montgomery：金曜と土曜は不可",
+            "罰金400NZドル"
+          ]
+        },
+        {
+          "heading": "汚水廃棄場とアクセス",
+          "body": [
+            "ネルソンの無料の公共<a data-guide=\"camping-wastewater-rubbish-new-zealand\">汚水廃棄場</a>は、St Vincent StreetのNPDガソリンスタンドにあり、生活排水もトイレの汚物も受け付けています。Pascoe Street Transfer Stationはリサイクルごみを無料で引き取り、Tasman Districtにはほかにも無料の汚水廃棄場があります。",
+            "クック海峡フェリーを降りた後、ピクトンからネルソンまでは、Queen CharlotteIve経由で約107km、1時間55分、ブレナム経由で143km、2時間10分です。詳しくは、ピクトンからネルソンへのドライブガイドをご覧ください。南から来る場合は、<a data-guide=\"christchurch-to-nelson-drive-guide\">クライストチャーチからネルソンへのドライブガイド</a>で道路を解説しています。町の西側は、ネルソン、エイベル・タスマン、ゴールデン・ベイのガイドが、Motuekaを過ぎて国立公園まで案内します。"
+          ],
+          "tips": [
+            "汚水廃棄場：St Vincent Street",
+            "リサイクルはPascoe Street",
+            "ピクトンから約2時間"
+          ]
+        },
+        {
+          "heading": "ネルソンでキャンプする時期",
+          "body": [
+            "テントなら夏がおすすめで、1月と2月がいちばん暖かい月です。NIWAの平年値では、日中の最高気温は22.5℃と22.7℃、最低気温は13.7℃です。冬の夜は3℃ほどまで下がるので、電源付きサイトとヒーターが役に立ちます。雨は年間を通じてほぼ均等に降り、合計は約980mmです。日照時間は年に約2,500時間です。",
+            "クリスマスから年末年始は、Tāhuna Beach、Nelson City TOP 10、Kerr Bayをできるだけ早く予約しましょう。休暇シーズン以外は直前に決められることも多いですが、週末やイベントの時期に備えて第2候補も用意しておくと安心です。"
+          ],
+          "tips": [
+            "1月と2月がいちばん暖かい",
+            "冬の夜は冷え込む",
+            "休暇シーズンは早めに予約"
+          ],
+          "table": {
+            "caption": "NIWAによるネルソンの気候平年値、1991〜2020年、概数。",
+            "head": [
+              "月",
+              "平均最高気温",
+              "平均最低気温",
+              "降水量"
+            ],
+            "rows": [
+              [
+                "12月",
+                "20.9℃",
+                "12.5℃",
+                "93mm"
+              ],
+              [
+                "1月",
+                "22.5℃",
+                "13.7℃",
+                "73mm"
+              ],
+              [
+                "2月",
+                "22.7℃",
+                "13.7℃",
+                "63mm"
+              ],
+              [
+                "3月",
+                "21.2℃",
+                "11.7℃",
+                "71mm"
+              ],
+              [
+                "6月",
+                "13.4℃",
+                "3.5℃",
+                "100mm"
+              ],
+              [
+                "7月",
+                "12.7℃",
+                "2.6℃",
+                "79mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "KiwiCampingでネルソンのキャンプを計画",
+          "body": [
+            "KiwiCampingでは、ネルソンとタスマン周辺のホリデーパーク、<a data-guide=\"doc-campsites-new-zealand-guide\">DOCのキャンプ場</a>、汚水廃棄場を地図で確認できます。ネルソン、Mapua、St Arnaudの宿泊を1つの旅行にまとめれば、互いの距離と、3か所それぞれの天気予報を比べられます。",
+            "アプリでは予約を受け付けていないので、パークかDOCに予約しましょう。駐車する前に、自治体のページも確認してください。iPhoneアプリです。"
+          ],
+          "tips": [
+            "走る順に立ち寄り先を整理",
+            "立ち寄り先ごとの天気予報",
+            "予約はパークかDOCへ"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "ネルソンでおすすめのキャンプ場はどこ？",
+          "浜辺ならTāhuna Beach Holiday Parkで、中心部から4.5kmです。歩いて町へ行くならVanguard StreetのNelson City TOP 10がおすすめです。犬連れで川沿いの谷なら、6km離れたMaitai Valley Campです。犬がいなくて、森と静けさを求めるならBrook Valley Holiday Reserveが合います。"
+        ],
+        [
+          "ネルソンに無料のキャンプ場はありますか？",
+          "自治体の標識がある駐車場だけで、主にセルフコンテインド認証の車両が対象です。連続2泊まで、暦月に2回までとされています。Buxton駐車場には、セルフコンテインドでない車両向けの10台分もあります。詳しくは、ネルソンのフリーダムキャンプのガイドをご覧ください。"
+        ],
+        [
+          "犬連れでネルソンのキャンプはできますか？",
+          "はい、Maitai Valley Campは犬連れ歓迎です。Tāhuna Beachは、2月1日から12月19日までのグリーンゾーンに限り、犬を受け入れています。Brook ValleyとDOCのKerr Bayキャンプ場は犬が不可です。Nelson City TOP 10とCable Bayは、予約前に問い合わせましょう。"
+        ],
+        [
+          "ネルソンのキャンプはいくらかかりますか？",
+          "大人2人で1泊40NZドル〜80NZドルほどが目安です。Brook Valleyは40NZドル〜60NZドル、Mapua Holiday Parkのハイシーズンは54NZドル〜75NZドル、DOCのKerr Bayは54NZドル〜60NZドルです。Tāhuna Beachは3月上旬の1泊で、テントが74NZドル、電源付きが80NZドルでした。Maitai Valleyの予約ページは、電源なし20NZドルから、電源付き30NZドルからです。"
+        ],
+        [
+          "ネルソンには何日必要ですか？",
+          "2〜3泊あれば拠点にしやすく、町とTāhunanui Beachで1日、エイベル・タスマンで1日、丘やMapuaのための予備日を1日取れます。Nelson Lakesまで行くなら、もう少し長めに滞在しましょう。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMapのデータを使ったOSRMのルート検索（2026年12月22日に算出）"
+        },
+        {
+          "label": "Nelson City Council：責任あるフリーダムキャンプ"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park：利用規約"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park：ペットのルール"
+        },
+        {
+          "label": "Nelson City TOP 10 Holiday Park"
+        },
+        {
+          "label": "Maitai Valley Camp"
+        },
+        {
+          "label": "Brook Valley Holiday Reserve：宿泊と料金"
+        },
+        {
+          "label": "Cable Bay Holiday Park"
+        },
+        {
+          "label": "Mapua Holiday Park：料金"
+        },
+        {
+          "label": "DOC：Kerr Bay Campsite"
+        },
+        {
+          "label": "NIWA：気候データ、ネルソンの平年値 1991〜2020年"
+        }
+      ]
+    },
+    "camping-in-whangarei": {
+      "title": "Whangāreiのキャンプ2027：ホリデーパーク、DOC、Tutukaka Coast",
+      "description": "WhangāreiとTutukaka Coastのキャンプ情報。2人のサイト料金、大人1人18NZドルからのDOCキャンプ場、市内とビーチのホリデーパーク、拠点の選び方を紹介します。",
+      "region": "ノースランド",
+      "imageAlt": "船から見たTutukaka Coastの岩がちな緑の岬と、青い海を見下ろす丘の上の家々",
+      "intro": "ビーチやダイビングが目当てならTutukaka Coast、オークランドから北上する途中で長い砂浜に泊まるならUretitiかWaipū Cove、買い物と手早い出発を重視するならWhangārei市内でキャンプするのがおすすめです。どこも市内から車で約50分以内です。Whangāreiはオークランドの北約165km、車で2時間半ほどの町で、キャンピングカーならもう少し余裕を見ておきましょう。キャンプ場の情報、大人2人の料金、夏に見落としやすいルールを順に見ていきます。",
+      "sections": [
+        {
+          "heading": "Whangāreiのどのエリアでキャンプするか",
+          "body": [
+            "朝にやりたいことで選ぶのが基本です。市の北東にあるTutukaka Coastは、ダイビング、シュノーケリング、小さな湾が楽しめます。南のBream Bayは長い1本のビーチで、最大のキャンプ場があります。市の南東27kmのWhangārei Headsはハイキング向きです。市内は買い出しに便利で、北のWhananakiは海辺でゆっくり滞在したい人に向いています。",
+            "Bay of Islandsへ向かう途中の1泊なら、Uretitiか市内に泊まります。3泊以上なら海岸を1か所に絞り、車は停めたままにしましょう。Cape Reingaまでの長い旅でWhangāreiをどこに組み込むかは、<a data-guide=\"northland-cape-reinga-camping-route\">ノースランドのキャンプルートガイド</a>で確認できます。"
+          ],
+          "tips": [
+            "ダイビングと湾ならTutukaka",
+            "長いビーチならUretiti",
+            "買い物なら市内"
+          ],
+          "table": {
+            "caption": "Whangārei中心部から途中で止まらず車で走った場合の目安です。OpenStreetMapのデータを使ったOSRMのルート検索で2026年12月22日に算出し、概数にしています。キャンピングカーではもっと時間がかかります。",
+            "head": [
+              "エリア",
+              "距離",
+              "所要時間"
+            ],
+            "rows": [
+              [
+                "Ngunguru",
+                "約27km",
+                "約30分"
+              ],
+              [
+                "Tutukaka",
+                "約30km",
+                "約30分"
+              ],
+              [
+                "Matapouri",
+                "約36km",
+                "約35分"
+              ],
+              [
+                "Ruakākā",
+                "約31km",
+                "約30分"
+              ],
+              [
+                "Uretiti",
+                "約33km",
+                "約30分"
+              ],
+              [
+                "Waipū Cove",
+                "約49km",
+                "約50分"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whangāreiのホリデーパークと大人2人の料金",
+          "body": [
+            "市内で最も安かったのはWhangārei Central <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>で、大人1人あたりテントが19NZドルから、電源付きが22NZドルからです。2人なら約38NZドルと44NZドルになります。Whangārei Top 10は、2027年2月中旬の2泊で計算すると1泊あたり電源なしサイトが54NZドル、電源付きが56NZドルで、先に問い合わせれば、これらのサイトに犬も泊まれます。電源付きの区画はコンクリート敷きで、オーニングを使わないバンやキャンピングトレーラー向きです。",
+            "市外のビーチ側は、2人で1泊50NZドルから72NZドルが目安です。Camp Waipū Coveは電源なしが64NZドル、電源付きが68NZドルで、砂丘沿いのサイトは78NZドルからでした。Bream BayのRuakākā Beach Holiday Parkは、50NZドルと56NZドルからの表示でした。年越しに1泊だけ泊まる予定なら、先に各パークの最低泊数を確認しておきましょう。",
+            "料金は2026年12月22日に確認したもので、一部は2027年1月下旬の1泊分のため、連休の週末は変わる場合があります。さらに北のBland BayとWhangaruru Beachfront Campもキャンパーを受け入れていますが、料金は問い合わせが必要です。"
+          ],
+          "tips": [
+            "市内で安く泊まるならCentral",
+            "Top 10は事前相談で犬もOK",
+            "最低泊数を確認"
+          ],
+          "table": {
+            "caption": "大人2人の1泊料金で、各パークの公式ページで2026年12月22日に確認しました。Camp Waipū Cove、Ruakākā、Whananakiは2027年1月下旬の1泊分、Whangārei Top 10は2027年2月中旬の2泊分の1泊あたりの料金です。",
+            "head": [
+              "パーク",
+              "場所",
+              "電源なし",
+              "電源付き"
+            ],
+            "rows": [
+              [
+                "Whangārei Central Holiday Park",
+                "市内",
+                "38NZドルから",
+                "44NZドルから"
+              ],
+              [
+                "Whangārei Top 10 Holiday Park",
+                "市内",
+                "54NZドル",
+                "56NZドル"
+              ],
+              [
+                "Tutukaka Holiday Park",
+                "Tutukaka",
+                "夏は50NZドル",
+                "夏は10NZドル加算"
+              ],
+              [
+                "Whananaki Holiday Park",
+                "Whananaki",
+                "60NZドル（最低4泊）",
+                "72NZドル（最低4泊）"
+              ],
+              [
+                "Ruakākā Beach Holiday Park",
+                "Ruakākā",
+                "50NZドルから",
+                "56NZドルから"
+              ],
+              [
+                "Camp Waipū Cove",
+                "Waipū Cove",
+                "64NZドル",
+                "68NZドル"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tutukaka Coastのキャンプ",
+          "body": [
+            "Matapouri Roadにある Tutukaka <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>が、このエリアの定番の拠点です。夏のテントサイトは大人1人25NZドル、子ども1人10NZドルで、電源付きのテントサイトは夏に10NZドル加算されます。12月20日から2月10日は、1サイトあたり大人2人分が最低料金です。キッチンとシャワー棟のほか、ウェットスーツを洗って乾かせる鍵付きのエリアもあります。",
+            "ダイバーがここに泊まる理由は、沖合約22kmのPoor Knights Islands Marine Reserveです。船はTutukaka Marinaから出ます。保護区内では釣りも貝類を含めて何かを採ることも禁止で、島に上陸することもできません。",
+            "Ngunguruは南へ数分、Matapouriは北へ数分の距離です。自治体は、この地区のこのあたりでセルフコンテインド認証車が一晩過ごせる場所をいくつか指定しており、Whangāreiの<a data-guide=\"freedom-camping-new-zealand-guide\">フリーダムキャンプ</a>ガイドで紹介しています。"
+          ],
+          "tips": [
+            "夏は大人2人分が最低料金",
+            "Poor Knightsの船はマリーナから出発",
+            "保護区内は釣り禁止"
+          ]
+        },
+        {
+          "heading": "Bream Bay：Uretiti、Ruakākā、Waipū Cove",
+          "body": [
+            "市の南でビーチ滞在をするなら、予約したいのはUretitiの<a data-guide=\"doc-campsites-new-zealand-guide\">DOCのキャンプ場</a>です。テントと電源なしのサイトが300あり、区画は決まっていないため、到着してから自分たちの場所を探します。キャンプホストは1年を通して常駐し、温水シャワーは硬貨で2NZドル、Tip Roadを4km進むとリサイクルセンターがあります。",
+            "12月28日から1月1日は最低3泊で、予約なしで到着した人のための空きは確保されません。Bream Bayは流れや離岸流が強いため、DOCはRuakākāの隣の監視員がいるエリアで泳ぐことを勧めています。",
+            "南端では、電源付きや砂丘沿いのサイトがある<a data-guide=\"holiday-parks-new-zealand-guide\">ホリデーパーク</a>ならWaipū Coveがおすすめです。監視員のいるビーチで泳ぎたい人にはRuakākāが向いています。"
+          ],
+          "tips": [
+            "Uretitiは出発前に予約",
+            "年越しは最低3泊",
+            "旗の間で泳ぐ"
+          ]
+        },
+        {
+          "heading": "Whangārei周辺のDOCキャンプ場",
+          "body": [
+            "エリアには3つの<a data-guide=\"doc-campsites-new-zealand-guide\">DOCのキャンプ場</a>があり、3つとも予約が必要です。Uretitiは大人1人18NZドル、子ども1人9NZドルで、WhananakiのŌtamure BayとWhangaruruのPuriri Bayは大人1人20NZドル、子ども1人10NZドルです。4歳以下は無料です。3か所とも犬は不可で、ŌtamureとPuririでは焚き火も禁止です。",
+            "Ōtamureはポフツカワ（pōhutukawa）の木の下にテントサイトが130あり、Whangāreiの北約30km弱にあります。サイトは自分で指定して予約します。国道1号線のHikurangiを過ぎたところで、Whananaki North Roadに入ります。12月1日から2月28日は早めに予約しましょう。",
+            "Puriri Bayは、Whangaruru Harbourの波が穏やかな河口にサイトが90あり、水泳やボートに向いています。ただ、道のりは長めです。DOCの案内では、Whangāreiの北22kmのRussell Roadから約30kmでWhangaruru North Roadです。"
+          ],
+          "tips": [
+            "到着前にオンラインで予約",
+            "3か所とも犬は不可",
+            "ŌtamureとPuririは焚き火禁止"
+          ],
+          "table": {
+            "caption": "DOCの1泊あたりの料金で、2026年12月22日にDOCのキャンプ場ページで確認しました。到着時にスタッフが受け付ける予約には、10NZドルの手数料がかかる場合があります。",
+            "head": [
+              "キャンプ場",
+              "大人",
+              "5〜17歳の子ども",
+              "サイト数"
+            ],
+            "rows": [
+              [
+                "Uretiti Beach",
+                "18NZドル",
+                "9NZドル",
+                "300"
+              ],
+              [
+                "Ōtamure Bay（Whananaki）",
+                "20NZドル",
+                "10NZドル",
+                "130"
+              ],
+              [
+                "Puriri Bay（Whangaruru）",
+                "20NZドル",
+                "10NZドル",
+                "90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "フリーダムキャンプ、犬、カウリ",
+          "body": [
+            "Whangāreiでフリーダムキャンプができるのは、自治体が認めた場所だけです。リストはセルフコンテインド認証車、それ以外の車、テントで異なります。夏に独自のルールがある場所もあるので、現地の標識を必ず読みましょう。全サイトはWhangāreiのフリーダムキャンプガイドにまとめています。認証のない車の場合の対応は、<a data-guide=\"camping-without-self-contained-vehicle-new-zealand\">セルフコンテインド認証のない車でのキャンプ</a>で解説しています。",
+            "3つの<a data-guide=\"doc-campsites-new-zealand-guide\">DOCのキャンプ場</a>とBream Headの保護区では、犬は入れません。犬連れなら、予約の前にホリデーパークへ確認し、歩く予定のビーチの犬のルールも調べておきましょう。",
+            "ノースランドの森では、カウリ・ダイバック病（カウリの立ち枯れ病）が現実のリスクです。歩く前と後に、靴や装備の土を残らず落とし、整備された道から外れないようにしましょう。対策は<a data-guide=\"kauri-dieback-camping-travel\">カウリ・ダイバック病</a>のガイドで解説しています。"
+          ],
+          "tips": [
+            "フリーダムキャンプは自治体の指定地のみ",
+            "犬はパークに先に確認",
+            "靴の泥を落とす"
+          ]
+        },
+        {
+          "heading": "Whangāreiの周辺で楽しむ",
+          "body": [
+            "Whangārei Headsでは、Bream Head Scenic ReserveがTe Wharaの尾根沿いに広がり、Te Wharaは476m、Matariki（Mt Lion）は371mです。道標のある道を外れないようにしましょう。雨の後は滑りやすいことがあり、子どもは崖の近くで目を離さないようにします。",
+            "市内では、TikipungaのWhangārei Falls reserveとTown Basinが、半日で気軽に立ち寄れるスポットです。町の北には、DOCのWaro Limestone Scenic Reserveがあり、古い炭鉱の跡地の近くで石灰岩の地形が見られます。",
+            "ビーチなら、小さな湾が続くNgunguruからMatapouriへの海岸道路か、長い砂浜のRuakākāとUretitiがおすすめです。子連れなら監視員のいるビーチを選び、離岸流に近づかないようにしましょう。"
+          ],
+          "tips": [
+            "ハイキングはBream Head",
+            "市内ならFallsとTown Basin",
+            "子連れは監視員のいるビーチ"
+          ]
+        },
+        {
+          "heading": "KiwiCampingでWhangāreiのキャンプを計画",
+          "body": [
+            "KiwiCampingでは、Whangārei、Tutukaka Coast、Bream Y周辺のホリデーパーク、<a data-guide=\"doc-campsites-new-zealand-guide\">DOCのキャンプ場</a>、汚水廃棄場（Dump Station）を1つの地図で見られます。気に入ったキャンプ場を保存して順番に旅行へ追加し、立ち寄り先ごとの天気予報も確認してから、どの海岸にするか決めましょう。",
+            "アプリではDOCの予約はできず、パークの最新の空き状況もわかりません。予約はDOCかパークで行ってください。iPhone向けのアプリです。"
+          ],
+          "tips": [
+            "キャンプ場を1つの地図で",
+            "立ち寄り先ごとの天気予報",
+            "予約はDOCかパークで"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Whangārei周辺でおすすめのキャンプ場は？",
+          "ビーチやダイビングなら、市内から車で約30分のTutukaka Coastが向いています。長い砂浜と、予約制でいちばん安いサイトならBream BayにあるDOCのUretiti Beachキャンプ場です。買い物ができて最初の1泊に楽なのは、市内のホリデーパークです。"
+        ],
+        [
+          "Whangāreiのキャンプ場の料金は？",
+          "大人2人で、DOCのUretitiは1泊36NZドル、Ōtamure Bayは40NZドルです。ホリデーパークのサイトは、市内でいちばん安い約38NZドルから、Whananakiの電源付き72NZドルまででした。夏や連休の週末は、料金が上がったり最低泊数が決まっていたりする場合があります。"
+        ],
+        [
+          "Whangāreiでフリーダムキャンプはできますか？",
+          "はい、Whangārei District Councilが指定した場所ならできます。リストはセルフコンテインド認証車、それ以外の車、テントで異なります。ルールは場所ごとに違うので、標識を確認しましょう。"
+        ],
+        [
+          "Whangārei周辺で犬連れのキャンプはできますか？",
+          "いいえ、Uretiti、Ōtamure Bay、Puriri BayのDOCキャンプ場は犬が不可です。Whangārei Top 10は、事前に相談すれば、行儀のよい犬を電源付き・電源なしのサイトで受け入れています。"
+        ],
+        [
+          "Whangāreiはテントやキャンピングカーで訪れる価値がありますか？",
+          "はい、本格的な町から1時間以内にビーチがほしいなら向いています。スーパーなどの施設があり、Tutukaka CoastとWhangārei Headsも近く、Poor Knightsへの船はTutukakaから出ます。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC：Uretiti Beachキャンプ場"
+        },
+        {
+          "label": "DOC：Ōtamure Bay（Whananaki）キャンプ場"
+        },
+        {
+          "label": "DOC：Puriri Bay（Whangaruru North Head）キャンプ場"
+        },
+        {
+          "label": "DOC：Poor Knights Islands Marine Reserve"
+        },
+        {
+          "label": "DOC：Bream Head Scenic Reserve"
+        },
+        {
+          "label": "DOC：Whangārei Headsエリア"
+        },
+        {
+          "label": "DOC：Whangāreiエリア"
+        },
+        {
+          "label": "Whangārei Central Holiday Park"
+        },
+        {
+          "label": "Whangārei TOP 10 Holiday Park"
+        },
+        {
+          "label": "Tutukaka Holiday Park"
+        },
+        {
+          "label": "Ruakākā Beach Holiday Park"
+        },
+        {
+          "label": "Camp Waipū Cove：オンライン予約"
+        },
+        {
+          "label": "Whananaki Holiday Park：オンライン予約"
+        },
+        {
+          "label": "OpenStreetMapのデータを使ったOSRMのルート検索（2026年12月22日算出）"
         }
       ]
     }

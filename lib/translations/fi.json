@@ -323,7 +323,9 @@
     "camping-in-rotorua": "Tallenna kaupungin puisto, järviyö ja Taupōn tai Tauranga-osuus pysäkeiksi <a>KiwiCamping-sovellukseen</a>, niin näet jokaisen ajomatkan ja sääennusteen jokaiselle yölle.",
     "tekapo-to-queenstown-drive-guide": "Lisää Tekapo, Twizel, Ōmārama, Cromwell ja Queenstown pysähdyspaikoiksi <a>KiwiCamping-sovelluksessa</a>, niin näet kunkin osuuden etäisyyden ja sääennusteen.",
     "best-beach-campsites-new-zealand": "Reitin varrella olevia rantoja varten <a>KiwiCamping-sovellus</a> kartoittaa DOC:n leirintäalueet ja lomapuistot rannikolla sekä kunkin paikan palvelut ja maksut, joten näet, mitkä sijaitsevat soratien päässä.",
-    "camping-napier-hawkes-bay": "Napierin öidesi suunnitteluun <a>KiwiCamping-sovellus</a> näyttää Hawke's Bayn lomapuistot, tyhjennyspisteet ja vapaan leiriytymisen alueet sekä etäisyyden pysähdyksestä seuraavaan."
+    "camping-napier-hawkes-bay": "Napierin öidesi suunnitteluun <a>KiwiCamping-sovellus</a> näyttää Hawke's Bayn lomapuistot, tyhjennyspisteet ja vapaan leiriytymisen alueet sekä etäisyyden pysähdyksestä seuraavaan.",
+    "camping-in-nelson": "Jos haluat sovittaa rannan, laakson tai järven yön Nelsonin ympärille, <a>KiwiCamping-sovellus</a> näyttää lomapuistot, DOC:n leirintäalueet ja tyhjennyspisteet yhdellä kartalla ja pysäkkiesi välisen etäisyyden.",
+    "camping-in-whangarei": "Vertaile Tutukaka Coastin, Bream Bayn ja kaupungin leirejä yhdellä kartalla <a>KiwiCamping-sovelluksessa</a>, ennen kuin päätät, mihin Whangāreissa leiriydyt."
   },
   "pages": {
     "support": {
@@ -45614,6 +45616,564 @@
         },
         {
           "label": "DOC: Cape Kidnappers/Te Kauwae-a-Māui Gannet Reserve"
+        },
+        {
+          "label": "OSRM-reititys OpenStreetMapin datalla (laskettu 22. joulukuuta 2026)"
+        }
+      ]
+    },
+    "camping-in-nelson": {
+      "title": "Leirintä Nelsonissa 2027: Tāhuna Beach, Maitai Valley, Brook Valley ja muuta",
+      "description": "Missä leiriytyä Nelsonissa 2027: Tāhuna Beach 4,5 km:n päässä kaupungista, Maitai- ja Brook-laaksot, Nelson City TOP 10, Mapua ja Nelson Lakes, hinnat, koirasäännöt ja tyhjennyspiste.",
+      "region": "Nelson Tasman",
+      "imageAlt": "Maitai-joki virtaa matalana vaalean soran yli Nelsonin keskustan halki, taustalla metsäinen kukkula, matalia rakennuksia ja sininen kesätaivas",
+      "intro": "Leiriydy Tāhuna Beach Holiday Parkiin, jos haluat hiekan oven eteen, Nelson City TOP 10 -puistoon, jos haluat kävellä kaupunkiin, ja Maitai Valleyhin tai Brook Valleyhin, jos haluat puita ja jokilaakson 10 minuutin sisällä keskustasta. Kaikki neljä ovat niin lähellä, että Nelsonista voi tehdä tukikohdan Abel Tasmanille, Mapualle ja Nelson Lakesille. Kahdelle aikuiselle yö maksaa noin 40 $:sta 80 $:aan, ja vähemmän Maitai Valleyssa, jossa hinnat alkavat 20 $:sta.",
+      "sections": [
+        {
+          "heading": "Minkä Nelsonin leirin valitset",
+          "body": [
+            "Valitse sen mukaan, mitä haluat vierellesi. Tāhunanui sopii rannalle ja perheille, Vanguard Street supermarketteihin ja kahviloihin kävellen, kaksi laaksoa rauhaan, ja Cable Bay tai Mapua sopivat, jos haluat mieluummin yöpyä veden äärellä kaupungista kauempana.",
+            "Hinnat ovat kahdelle aikuiselle yöltä sellaisina kuin kunkin leirin oma sivusto näytti ne 22. joulukuuta 2026, ja sesonkihinnat ja vähimmäisoleskelut voivat muuttaa maksettavaa. Arvioidaksemme kunkin matkan Nelsonin kaupungin keskustasta ajoimme OSRM-reittisuunnittelijan OpenStreetMapin teillä sinä päivänä ja pyöristimme tuloksen. Matkailuautolla varaa enemmän aikaa."
+          ],
+          "tips": [
+            "Tāhunanui: ranta ja perheet",
+            "Vanguard Street: kävellen kaupunkiin",
+            "Maitai ja Brook: laakson rauha"
+          ],
+          "table": {
+            "caption": "Leirit Nelsonissa ja sen lähellä. Hinnat ovat kunkin leirin omalta sivustolta, luettu 22. joulukuuta 2026, ja ajoajat ovat Nelsonin keskustasta.",
+            "head": [
+              "Leiri",
+              "Kaksi aikuista yöltä",
+              "Ajomatka keskustasta",
+              "Koirat"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach Holiday Park",
+                "Sähköpaikka 80 $, teltta 74 $ (3. maaliskuuta 2027)",
+                "Noin 5 km, 8 min",
+                "1. helmikuuta alkaen 19. joulukuuta asti"
+              ],
+              [
+                "Nelson City TOP 10",
+                "Sähköpaikka 70 $, pieni telttapaikka 55 $ (helmikuu)",
+                "Noin 2 km, 4 min",
+                "Soita ensin"
+              ],
+              [
+                "Maitai Valley Camp",
+                "Sähköpaikka alkaen 30 $, sähköton paikka 20 $",
+                "Noin 6 km, 10 min",
+                "Tervetulleita"
+              ],
+              [
+                "Brook Valley Holiday Reserve",
+                "Sähköpaikka 60 $, sähköton paikka 40 $",
+                "Noin 5 km, 8 min",
+                "Ei sallittu"
+              ],
+              [
+                "Cable Bay Holiday Park",
+                "Kysy puistosta",
+                "Noin 17 km, 17 min",
+                "Tarkista ensin"
+              ],
+              [
+                "Mapua Holiday Park",
+                "Sähköpaikka 73 $, teltta 54 $ (korkeakausi)",
+                "Noin 32 km, 35 min",
+                "Kysy puistosta"
+              ],
+              [
+                "DOC Kerr Bay, Nelson Lakes",
+                "Sähköpaikka 60 $, sähköton paikka 54 $",
+                "Noin 87 km, 1 h 20 min",
+                "Ei sallittu"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tāhuna Beach Holiday Park",
+          "body": [
+            "Tāhuna Beach <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuisto</a> osoitteessa 70 Beach Road on suuri rantapuisto, jossa on yli 500 leirintäpaikkaa 54 eekkerin alueella Tāhunanui Beachin vieressä, 4,5 km:n päässä kaupungista. Paikat on jaettu viiteen värivyöhykkeeseen, joista useimmilla on oma keittiö, kylpyhuone ja pesula, ja tarjolla on sähköllisiä ja sähköttömiä paikkoja, mökkejä ja motelleja. Tyhjennyspisteet ovat vieraille ilmaisia.",
+            "Varaa etukäteen lomajaksoiksi. Puiston sesonki kestää 26. joulukuuta alkaen 9. tammikuuta asti, silloin ja yleisten vapaapäivien viikonloppuina voi olla vähimmäisoleskeluvaatimus, ja leirintäpaikalla voi olla enintään 30 päivää, ellei johto muuta sovi. Sisäänkirjautuminen on klo 14 alkaen ja uloskirjautuminen klo 10 mennessä. Keskiviikolle 3. maaliskuuta 2027 sen varaussivu näytti sähköpaikalle 80 $ ja sähköttömälle paikalle 74 $ kahdelle aikuiselle. Hinnat vaihtelevat kausittain, joten laske hinta omille päivillesi.",
+            "Koirasääntö yllättää monet. Lemmikit sallitaan Green Zone -vyöhykkeellä (vain leirintä) ja muutamissa majoitusyksiköissä 1. helmikuuta alkaen 19. joulukuuta asti, enintään kaksi koiraa, eikä lemmikkejä sallita lainkaan 20. joulukuuta alkaen 31. tammikuuta asti. Lemmikkivaraukset on tehtävä suoraan puiston kanssa."
+          ],
+          "tips": [
+            "Yli 500 paikkaa rannalla",
+            "Sesonki 26. joulukuuta alkaen 9. tammikuuta asti",
+            "Ei lemmikkejä 20. joulukuuta alkaen 31. tammikuuta asti"
+          ]
+        },
+        {
+          "heading": "Nelson City TOP 10 ja kaksi laaksoa",
+          "body": [
+            "Nelson City TOP 10 osoitteessa 230 Vanguard Street on kaupunkia lähin <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuisto</a>, helpon kävelymatkan päässä kaupoista, supermarketeista ja Nelson Hospitalista. Siellä on sähköllisiä ja sähköttömiä paikkoja, mökkejä ja motelliyksiköitä, yhteiskeittiö, pesula, leikkipaikka ja tyhjennyspiste. Voit saapua klo 14 alkaen, ja lähtö on klo 10 mennessä. Lemmikit sopimuksen mukaan, joten soita ennen varaamista. Kahdeksi yöksi helmikuun puolivälissä 2027 sähköpaikka tuli maksamaan 70 $ yöltä kahdelle ja pieni telttapaikka ilman autopaikkaa 55 $.",
+            "Maitai Valley Camp on 6 km:n päässä keskustasta metsäisessä ympäristössä joen varrella, ja siellä on luonnollinen uimapaikka sekä erillisen yrityksen pyörittämä sauna paikan päällä. Se on koiraystävällinen ja siellä on <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tyhjennyspiste</a>, ja suihkut maksavat 2 $ 6 minuutilta. Se toimii Penny-järjestelmällä, joten varaat verkossa ja ajoneuvosi rekisterinumero avaa portin. Sen varaussivulla hinnat alkoivat 30 $:sta yöltä sähköpaikoilla ja 20 $:sta sähköttömillä paikoilla.",
+            "Brook Valley Holiday Reserve osoitteessa 600 Brook Street on noin 5 km:n ja 10 minuutin päässä kaupungista Brook Waimārama Sanctuaryn vieressä, ja siinä pysähtyy numero 4 eBus. Leirintä maksaa aikuiselta 30 $ sähköpaikalla tai 20 $ sähköttömällä paikalla ja lapselta 10 $ iässä 6 - 14 vuotta, ja suihkut maksavat 2 $ 8 minuutilta. Koirat eivät ole sallittuja."
+          ],
+          "tips": [
+            "TOP 10: kävellen kauppoihin",
+            "Maitai: koirat, uimapaikka",
+            "Brook: suojelualue vieressä"
+          ]
+        },
+        {
+          "heading": "Kauempana: Cable Bay, Mapua ja Nelson Lakes",
+          "body": [
+            "Cable Bay <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuisto</a> on 17 km Nelsonista pohjoiseen, ja siellä on sähköllisiä ja sähköttömiä paikkoja suojaisessa paikassa alkuperäisen luonnonmetsän reunalla, täysi keittiö, kuumat suihkut ja pesula. Kysy nykyiset hinnat soittaessasi ja tarkista omistajilta ennen kuin tuot koiran.",
+            "Mapua Holiday Park, noin 35 minuutin päässä lännessä, on valinta, jos haluat rantapaikan ja lähellä olevan kylän. Sen korkeakauden hinnat kahdelle ovat vesirajan sähköpaikalle 75 $, muille sähköpaikoille 73 $ ja telttapaikalle 54 $, ja leirintään vähimmäisoleskelu on kaksi yötä. Mapua on Tasman Districtissä, joten sen <a data-guide=\"freedom-camping-rules-new-zealand\">vapaan leiriytymisen säännöt</a> poikkeavat Nelsonin säännöistä.",
+            "Jos haluat järven ja pyökkimetsän, DOC:n Kerr Bay Campsite St Arnaudissa sijaitsee Lake Rotoitin rannalla, 500 m:n päässä kylän kaupasta. Siellä on 15 sähkötöntä ja 10 sähköllistä paikkaa, se ottaa matkailuautot vastaan ja on auki ympäri vuoden, mutta varaus vaaditaan ympäri vuoden. 19. lokakuuta alkaen 30. huhtikuuta asti aikuiset maksavat 27 $ sähköttömästä tai 30 $ sähköllisestä paikasta ja lapset puolet. Ei koiria eikä tulia. Ruoanlaittokatoksen vieressä on jätevesien <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tyhjennyspiste</a>."
+          ],
+          "tips": [
+            "Cable Bay: 17 km pohjoiseen",
+            "Mapua: vähintään 2 yötä",
+            "Kerr Bay: varaa, ei koiria"
+          ]
+        },
+        {
+          "heading": "Vapaa leiriytyminen omavaraisille ajoneuvoille",
+          "body": [
+            "Nelson City Council sallii <a data-guide=\"self-contained-campervan-green-warrant\">sertifioitujen omavaraisten</a> ajoneuvojen yöpymisen merkityillä parkkipaikoilla: Wakapuaka Reserve (3 paikkaa), Buxton (20), Montgomery (31, ei perjantai- eikä lauantaiöinä), QEII Drive Gardens (vain päällystetty alue) ja Wakatu (19). Buxtonissa on myös 10 paikkaa ajoneuvoille, jotka eivät ole omavaraisia. Raja kaikkialla on 2 yötä peräkkäin ja enintään kahdesti kalenterikuukaudessa, saapumisjärjestyksessä.",
+            "Sääntöjen rikkominen voi maksaa 400 $:n sakon. <a data-guide=\"freedom-camping-nelson\">Vapaa leiriytyminen Nelsonissa</a> -oppaamme kertoo, mikä on kielletty. Montgomeryn parkkipaikan wc-rakennuksessa on myös edullisia suihkuja, kaappeja ja pesula, mikä on kätevää, jos olet keskellä kaupunkia ilman leirintäpaikkaa."
+          ],
+          "tips": [
+            "2 yötä, kaksi kertaa kuukaudessa",
+            "Montgomery: ei perjantaina eikä lauantaina",
+            "400 $:n sakko"
+          ]
+        },
+        {
+          "heading": "Tyhjennyspisteet ja perille pääsy",
+          "body": [
+            "Nelsonin ilmainen julkinen <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tyhjennyspiste</a> on NPD-huoltoasemalla St Vincent Streetillä, ja se ottaa vastaan harmaan ja mustan jäteveden. Pascoe Street Transfer Station ottaa kierrätyksen vastaan ilmaiseksi, ja Tasman Districtissä on lisää ilmaisia tyhjennyspisteitä.",
+            "Cook Straitin lautalta Pictonista Nelsoniin on autolla noin 107 km ja 1 h 55 min Queen Charlotte Driveä pitkin tai 143 km ja 2 h 10 min Blenheimin kautta, kuten ajo-oppaamme Pictonista Nelsoniin kertoo. Etelästä <a data-guide=\"christchurch-to-nelson-drive-guide\">ajo-opas Christchurchista Nelsoniin</a> käsittelee tiet. Kaupungin länsipuolella oppaamme Nelson, Abel Tasman ja Golden Bay vie sinut Motuekan ohi kansallispuistoon."
+          ],
+          "tips": [
+            "Tyhjennyspiste: St Vincent Street",
+            "Kierrätys Pascoe Streetillä",
+            "Picton on noin 2 tunnin päässä"
+          ]
+        },
+        {
+          "heading": "Milloin leiriytyä Nelsonissa",
+          "body": [
+            "Kesä on telttailun aikaa, ja tammikuu ja helmikuu ovat lämpimimmät kuukaudet. NIWAn keskiarvojen mukaan päivän ylin lämpötila on 22,5 ja 22,7 astetta ja alin 13,7. Talviyöt laskevat noin 3 asteeseen, joten sähköpaikka ja lämmitin ansaitsevat silloin hintansa. Sade jakautuu melko tasaisesti ympäri vuoden, yhteensä noin 980 mm, ja Nelsonissa on keskimäärin noin 2 500 tuntia auringonpaistetta.",
+            "Joulun ja uudenvuoden aikaan varaa Tāhuna Beach, Nelson City TOP 10 ja Kerr Bay mahdollisimman aikaisin. Loma-aikojen ulkopuolella voi usein päättää lähempänä päivää, mutta pidä varavaihtoehto viikonlopuille ja tapahtumille."
+          ],
+          "tips": [
+            "Lämpimintä tammi- ja helmikuussa",
+            "Kylmät talviyöt",
+            "Varaa aikaisin lomakausiksi"
+          ],
+          "table": {
+            "caption": "NIWAn ilmastonormaalit Nelsonille, vuodesta 1991 vuoteen 2020, pyöristettynä.",
+            "head": [
+              "Kuukausi",
+              "Keskimääräinen ylin",
+              "Keskimääräinen alin",
+              "Sade"
+            ],
+            "rows": [
+              [
+                "Joulukuu",
+                "20,9 °C",
+                "12,5 °C",
+                "93 mm"
+              ],
+              [
+                "Tammikuu",
+                "22,5 °C",
+                "13,7 °C",
+                "73 mm"
+              ],
+              [
+                "Helmikuu",
+                "22,7 °C",
+                "13,7 °C",
+                "63 mm"
+              ],
+              [
+                "Maaliskuu",
+                "21,2 °C",
+                "11,7 °C",
+                "71 mm"
+              ],
+              [
+                "Kesäkuu",
+                "13,4 °C",
+                "3,5 °C",
+                "100 mm"
+              ],
+              [
+                "Heinäkuu",
+                "12,7 °C",
+                "2,6 °C",
+                "79 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Nelsonin leirintäretken suunnittelu KiwiCampingissa",
+          "body": [
+            "KiwiCamping kartoittaa lomapuistot, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a> ja tyhjennyspisteet Nelsonin ja Tasmanin ympärillä. Laita Nelsonin, Mapuan ja St Arnaudin yöt yhteen matkaan nähdäksesi, kuinka kaukana ne ovat toisistaan ja mikä sää kaikissa kolmessa on tulossa.",
+            "Sovellus ei ota varauksia vastaan, joten varaa puistolta tai DOC:lta, ja lue kunnan sivu ennen kuin pysäköit. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Pysäkit ajojärjestyksessä",
+            "Sääennuste jokaiselle pysäkille",
+            "Varaa puistolta tai DOC:lta"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Missä on paras paikka leiriytyä Nelsonissa?",
+          "Rannan vuoksi Tāhuna Beach Holiday Park, 4,5 km:n päässä keskustasta. Kävellen kaupunkiin Vanguard Streetillä oleva Nelson City TOP 10. Jokilaaksoon koiran kanssa Maitai Valley Camp, 6 km:n päässä. Metsää ja rauhaa ilman koiraa varten Brook Valley Holiday Reserve."
+        ],
+        [
+          "Onko Nelsonissa ilmaista leiriytymistä?",
+          "Vain kunnan merkityillä parkkipaikoilla, enimmäkseen sertifioiduille omavaraisille ajoneuvoille, 2 yötä peräkkäin ja enintään kahdesti kalenterikuukaudessa. Buxtonin parkkipaikalla on myös 10 paikkaa ajoneuvoille, jotka eivät ole omavaraisia. Oppaassamme vapaasta leiriytymisestä Nelsonissa on tarkemmat tiedot."
+        ],
+        [
+          "Voiko Nelsonissa leiriytyä koiran kanssa?",
+          "Kyllä Maitai Valley Campissa, joka on koiraystävällinen. Tāhuna Beach ottaa koiria Green Zone -vyöhykkeelleen vain 1. helmikuuta alkaen 19. joulukuuta asti. Brook Valley ja DOC:n Kerr Bay -leirintäalue eivät salli koiria. Kysy Nelson City TOP 10:stä ja Cable Baystä ennen varaamista."
+        ],
+        [
+          "Paljonko leirintä Nelsonissa maksaa?",
+          "Kahdelle aikuiselle noin 40 $:sta 80 $:aan yöltä: Brook Valleyssa 40 $:sta 60 $:aan; Mapua Holiday Parkissa korkeakaudella 54 $:sta 75 $:aan; DOC:n Kerr Bayssa 54 $:sta 60 $:aan; ja Tāhuna Beachilla maaliskuun alun yöltä 74 $ teltalla tai 80 $ sähköpaikalla. Maitai Valleyn varaussivulla hinnat alkavat 20 $:sta sähköttömällä paikalla ja 30 $:sta sähköpaikalla."
+        ],
+        [
+          "Kuinka monta päivää Nelsonissa tarvitsee?",
+          "Kaksi tai kolme yötä on hyvä tukikohta: päivä kaupungissa ja Tāhunanui Beachilla, päivä Abel Tasmanille ja yksi vara kukkuloille tai Mapualle. Jää pidemmäksi aikaa, jos haluat nähdä myös Nelson Lakesin."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-datalla (laskettu 22. joulukuuta 2026)"
+        },
+        {
+          "label": "Nelson City Council: vastuullinen vapaa leiriytyminen"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: käyttöehdot"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: lemmikkikäytäntö"
+        },
+        {
+          "label": "Nelson City TOP 10 Holiday Park"
+        },
+        {
+          "label": "Maitai Valley Camp"
+        },
+        {
+          "label": "Brook Valley Holiday Reserve: majoitus ja hinnat"
+        },
+        {
+          "label": "Cable Bay Holiday Park"
+        },
+        {
+          "label": "Mapua Holiday Park: hinnat"
+        },
+        {
+          "label": "DOC: Kerr Bay Campsite"
+        },
+        {
+          "label": "NIWA: ilmastotiedot, Nelsonin normaalit vuodesta 1991 vuoteen 2020"
+        }
+      ]
+    },
+    "camping-in-whangarei": {
+      "title": "Leirintä Whangāreissa 2027: lomapuistot, DOC:n alueet ja Tutukaka Coast",
+      "description": "Leirintä Whangāreissa ja Tutukaka Coastilla: mitä paikka maksaa kahdelta, DOC:n leirintäalueet alkaen 18 $ aikuiselta, lomapuistot kaupungissa ja rannalla sekä mikä tukikohta kannattaa valita.",
+      "region": "Northland",
+      "imageAlt": "Kallioinen vihreä niemi ja talot rinteellä sinisen meren yläpuolella Tutukaka Coastilla, nähtynä veneestä",
+      "intro": "Leiriydy Tutukaka Coastilla, jos tulit rantojen ja sukelluksen vuoksi, Uretitille tai Waipū Coveen, jos haluat pitkän hiekkarannan matkalla Aucklandista pohjoiseen, ja itse Whangāreissa, jos tarvitset kauppoja ja nopean alun. Kaikki ovat noin 50 minuutin ajomatkan päässä kaupungista. Whangārei on noin 165 km ja kaksi ja puoli tuntia Aucklandista pohjoiseen, ja matkailuautolla kannattaa varata enemmän aikaa. Tässä ovat leirit, se mitä kaksi aikuista maksaa ja säännöt, jotka yllättävät kesällä.",
+      "sections": [
+        {
+          "heading": "Missä Whangāreissa leiriytyä",
+          "body": [
+            "Valitse sen mukaan, mitä haluat tehdä aamulla. Tutukaka Coast kaupungista koilliseen sopii sukellukseen, snorklaukseen ja pieniin lahtiin. Bream Bay etelässä on yksi pitkä ranta ja suurin leirintäalue. Whangārei Heads, 27 km kaupungista kaakkoon, sopii vaelluksille. Kaupunki on varusteluun, ja Whananaki pohjoisessa pidemmälle oleskelulle meren äärellä.",
+            "Jos yövyt vain yhden yön matkalla Bay of Islandsiin, pysähdy Uretitiin tai kaupunkiin. Kolmeksi yöksi tai pidemmäksi aikaa valitse yksi rannikko ja jätä auto parkkiin. <a data-guide=\"northland-cape-reinga-camping-route\">Northlandin leirintäreittioppaamme</a> näyttää, mihin Whangārei sopii pidemmällä matkalla Cape Reingalle."
+          ],
+          "tips": [
+            "Tutukaka sukellukseen ja lahtiin",
+            "Uretiti pitkälle rannalle",
+            "Kaupunki kauppoja varten"
+          ],
+          "table": {
+            "caption": "Whangāreissa keskustasta autolla ilman pysähdyksiä, OSRM-reitityksestä OpenStreetMapin datalla laskettuna 22. joulukuuta 2026, pyöristettynä. Matkailuautolla varaa enemmän aikaa.",
+            "head": [
+              "Alue",
+              "Etäisyys",
+              "Ajoaika"
+            ],
+            "rows": [
+              [
+                "Ngunguru",
+                "Noin 27 km",
+                "Noin 30 min"
+              ],
+              [
+                "Tutukaka",
+                "Noin 30 km",
+                "Noin 30 min"
+              ],
+              [
+                "Matapouri",
+                "Noin 36 km",
+                "Noin 35 min"
+              ],
+              [
+                "Ruakākā",
+                "Noin 31 km",
+                "Noin 30 min"
+              ],
+              [
+                "Uretiti",
+                "Noin 33 km",
+                "Noin 30 min"
+              ],
+              [
+                "Waipū Cove",
+                "Noin 49 km",
+                "Noin 50 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whangārein lomapuistot ja mitä kaksi aikuista maksaa",
+          "body": [
+            "Whangārei Central <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> oli kaupungin edullisin: alkaen 19 $ aikuiselta telttapaikasta ja 22 $ aikuiselta sähköpaikasta, eli noin 38 $ ja 44 $ kahdelta. Whangārei Top 10 tuli hintaan 54 $ yöltä sähköttömältä paikalta ja 56 $ sähköpaikalta kahden yön ajalta helmikuun puolivälissä 2027, ja se ottaa koirat näille paikoille, jos kysyt ensin. Sen sähköpaikat ovat betonia, tarkoitettu autoille ja asuntovaunuille ilman markiiseja.",
+            "Kaupungin ulkopuolella rantapuolella kahdelta kannattaa varautua noin 50 $:sta 72 $:aan yöltä. Camp Waipū Cove veloitti 64 $ sähköttömästä ja 68 $ sähköpaikasta, ja dyynin edustan paikat alkoivat 78 $:sta. Ruakākā Beach Holiday Park Bream Bayn rannalla näytti hinnat alkaen 50 $ ja 56 $. Kysy kustakin puistosta vähimmäisoleskelusta, ennen kuin suunnittelet yhtä yötä uudenvuoden ajalle.",
+            "Hinnat luettiin 22. joulukuuta 2026, ja osa niistä on yhdelle yölle tammikuun lopussa 2027, joten juhlaviikonloppujen hinnat voivat poiketa. Pohjoisempana myös Bland Bay ja Whangaruru Beachfront Camp ottavat leiriytyjiä, ja hinnan joudut kysymään heiltä."
+          ],
+          "tips": [
+            "Central on edullinen kaupunkitukikohta",
+            "Top 10 ottaa koirat sopimuksesta",
+            "Kysy vähimmäisoleskelusta"
+          ],
+          "table": {
+            "caption": "Yöhinnat kahdelle aikuiselle kunkin puiston omilta sivuilta, luettu 22. joulukuuta 2026. Camp Waipū Cove, Ruakākā ja Whananaki ovat yhdelle yölle tammikuun lopussa 2027, ja Whangārei Top 10 on yötä kohti kahden yön ajalta helmikuun puolivälissä 2027.",
+            "head": [
+              "Puisto",
+              "Sijainti",
+              "Sähkötön",
+              "Sähköllinen"
+            ],
+            "rows": [
+              [
+                "Whangārei Central Holiday Park",
+                "Kaupunki",
+                "Alkaen 38 $",
+                "Alkaen 44 $"
+              ],
+              [
+                "Whangārei Top 10 Holiday Park",
+                "Kaupunki",
+                "54 $",
+                "56 $"
+              ],
+              [
+                "Tutukaka Holiday Park",
+                "Tutukaka",
+                "50 $ kesällä",
+                "Kesällä 10 $ lisää"
+              ],
+              [
+                "Whananaki Holiday Park",
+                "Whananaki",
+                "Hinta 60 $ yöltä, vähintään neljä yötä",
+                "Hinta 72 $ yöltä, vähintään neljä yötä"
+              ],
+              [
+                "Ruakākā Beach Holiday Park",
+                "Ruakākā",
+                "Alkaen 50 $",
+                "Alkaen 56 $"
+              ],
+              [
+                "Camp Waipū Cove",
+                "Waipū Cove",
+                "64 $",
+                "68 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Leirintä Tutukaka Coastilla",
+          "body": [
+            "Matapouri Roadin Tutukaka <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> on tämän alueen ilmeinen tukikohta. Kesäinen telttapaikka maksaa 25 $ aikuiselta ja 10 $ lapselta, sähköllisillä telttapaikoilla on kesällä 10 $:n lisä, ja 20. joulukuuta alkaen 10. helmikuuta asti veloitetaan vähintään kahden aikuisen hinta paikalta. Siellä on keittiö, suihkutilat ja lukittu tila märkäpukujen pesuun ja kuivaamiseen.",
+            "Sukeltajat yöpyvät täällä Poor Knights Islands Marine Reserve -merensuojelualueen vuoksi, joka on noin 22 km:n päässä rannikosta, ja Tutukaka Marina on pääasiallinen paikka, josta veneet lähtevät. Kalastus ja kaiken ottaminen, myös äyriäisten, on kielletty suojelualueella, eikä saarille saa mennä maihin.",
+            "Ngunguru on muutaman minuutin päässä etelään ja Matapouri muutaman minuutin päässä pohjoiseen. Kunta listaa muutaman yöpymispaikan piirin tässä päässä omavaraisille ajoneuvoille, ja Whangārein <a data-guide=\"freedom-camping-new-zealand-guide\">vapaata leiriytymistä</a> käsittelevässä oppaassamme ne on lueteltu."
+          ],
+          "tips": [
+            "Kesällä vähintään kaksi aikuista",
+            "Poor Knightsin veneet lähtevät satamasta",
+            "Ei kalastusta suojelualueella"
+          ]
+        },
+        {
+          "heading": "Bream Bay: Uretiti, Ruakākā ja Waipū Cove",
+          "body": [
+            "Uretiti on <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalue</a>, jonka varaat rantalomaa varten kaupungin eteläpuolella. Siellä on 300 teltta- ja sähköttömää paikkaa ilman kiinteää asettelua, joten löydät tilan seurueellesi saapuessasi. Leirinvalvojat ovat paikalla ympäri vuoden, kuumat suihkut maksavat 2 $ kolikoina, ja kierrätyspiste on 4 km:n päässä Tip Roadia pitkin.",
+            "28. joulukuuta alkaen 1. tammikuuta asti vähimmäisoleskelu on kolme yötä, eikä paikkoja pidetä ilman varausta saapuville. Bream Bayssa on voimakkaita virtauksia ja repivirtoja, joten DOC suosittelee uimaan rannan vartioidulla osalla Ruakākān vieressä.",
+            "Waipū Cove on valinta eteläpäässä, jos haluat <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuiston</a>, jossa on sähköä ja dyynin edustan paikkoja. Ruakākā sopii kaikille, jotka haluavat uida vartioidulla rannalla."
+          ],
+          "tips": [
+            "Varaa Uretiti ennen lähtöä",
+            "Uudenvuoden aikaan vähintään kolme yötä",
+            "Uimaan lippujen väliin"
+          ]
+        },
+        {
+          "heading": "DOC:n leirintäalueet Whangāreissa ja sen lähellä",
+          "body": [
+            "Kolme <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäaluetta</a> kattaa alueen, ja kaikki kolme vaativat varauksen. Uretiti maksaa 18 $ aikuiselta ja 9 $ lapselta, ja Ōtamure Bay (Whananaki) sekä Puriri Bay (Whangaruru) maksavat 20 $ aikuiselta ja 10 $ lapselta. Neljän ja sitä nuoremmat lapset ovat ilmaisia. Yksikään ei salli koiria, ja tulenteko on kielletty Ōtamurella ja Puririlla.",
+            "Ōtamurella on 130 telttapaikkaa pōhutukawa-puiden alla, lähes 30 km Whangāreista pohjoiseen, ja varaat oman paikkasi. Käänny State Highway 1:ltä Whananaki North Roadille Hikurangin ohitse. Varaa ajoissa ajalle 1. joulukuuta alkaen 28. helmikuuta asti.",
+            "Puri Baylla on 90 paikkaa Whangaruru Harbourin suojaisella suulla, hyvä uintiin ja veneilyyn. Ajomatka on pidempi: DOC ohjaa Russell Roadille, 22 km Whangāreista pohjoiseen, ja sitten noin 30 km Whangaruru North Roadille."
+          ],
+          "tips": [
+            "Varaa verkossa ennen saapumista",
+            "Ei koiria yhdelläkään kolmesta",
+            "Ei tulta Ōtamurella eikä Puririlla"
+          ],
+          "table": {
+            "caption": "DOC:n maksut yöltä, luettu DOC:n leirintäaluesivuilta 22. joulukuuta 2026. Henkilökunnan perillä tekemään leirintäpaikkavaraukseen voi sisältyä 10 $:n palvelumaksu.",
+            "head": [
+              "Leirintäalue",
+              "Aikuinen",
+              "Lapsi 5 - 17 v",
+              "Paikat"
+            ],
+            "rows": [
+              [
+                "Uretiti Beach",
+                "18 $",
+                "9 $",
+                "300"
+              ],
+              [
+                "Ōtamure Bay (Whananaki)",
+                "20 $",
+                "10 $",
+                "130"
+              ],
+              [
+                "Puriri Bay (Whangaruru)",
+                "20 $",
+                "10 $",
+                "90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ilmainen leirintä, koirat ja kauri",
+          "body": [
+            "Whangāreissa voi leiriytyä ilmaiseksi vain siellä, missä kunta sen sallii, ja lista on eri sertifioiduille omavaraisille ajoneuvoille, muille ajoneuvoille ja teltoille. Joissain paikoissa on myös kesäsääntöjä, joten lue kunkin paikan kyltti. Whangāreita koskeva vapaan leiriytymisen oppaamme kertoo kaikki paikat, ja <a data-guide=\"camping-without-self-contained-vehicle-new-zealand\">leirintää ilman omavaraista ajoneuvoa</a> käsittelevä oppaamme kertoo, mitä tehdä, jos omasi ei ole sertifioitu.",
+            "Koirat eivät ole sallittuja kolmella <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueella</a> eikä Bream Headin suojelualueella. Jos matkustat koiran kanssa, kysy lomapuistosta ennen varaamista ja tarkista koirasäännöt rannalta, jolla aiot kävellä.",
+            "Kaurimetsien kuolemantauti on todellinen riski Northlandin metsissä. Harjaa kaikki maa pois kengistäsi ja varusteistasi ennen kävelyä ja sen jälkeen, ja pysy merkityllä polulla. <a data-guide=\"kauri-dieback-camping-travel\">Kaurimetsien kuolemantautia</a> käsittelevä oppaamme selittää, miten."
+          ],
+          "tips": [
+            "Ilmainen leirintä vain kunnan paikoilla",
+            "Kysy koirista ensin puistoilta",
+            "Puhdista kenkäsi"
+          ]
+        },
+        {
+          "heading": "Tekemistä Whangāreissa ja sen lähellä",
+          "body": [
+            "Kävele Whangārei Headsissa, jossa Bream Head Scenic Reserve kulkee Te Wharan harjanteen suuntaisesti, Te Whara 476 m ja Matariki (Mt Lion) 371 m korkeudella. Pysy merkityillä poluilla, jotka voivat olla liukkaita sateen jälkeen, ja pidä lapset silmällä jyrkänteiden lähellä.",
+            "Kaupungissa Tikipungan Whangārei Falls -puisto ja Town Basin ovat helppoja puolen päivän pysähdyksiä. Kaupungin pohjoispuolella DOC:n Waro Limestone Scenic Reserve tarjoaa kalkkikivimuodostelmia vanhan hiilikaivosmaan vieressä.",
+            "Rannoille ota rannikkotie Ngunguruista Matapourille pieniä lahtia varten tai mene Ruakākāan ja Uretitiin pitkän hiekkarannan vuoksi. Lasten kanssa valitse vartioitu ranta ja pidä heidät poissa repivirroista."
+          ],
+          "tips": [
+            "Bream Head vaelluksille",
+            "Putoukset ja Town Basin kaupungissa",
+            "Vartioidut rannat lasten kanssa"
+          ]
+        },
+        {
+          "heading": "Leirinnän suunnittelu Whangāreissa KiwiCamping-sovelluksessa",
+          "body": [
+            "KiwiCamping näyttää lomapuistot, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a> ja tyhjennyspisteet Whangāreissa, Tutukaka Coastilla ja Bream Bayn alueella yhdellä kartalla. Tallenna leirit, joista pidät, lisää ne matkaan järjestyksessä ja tarkista sää jokaisella pysähdyksellä, ennen kuin valitset rannikoiden välillä.",
+            "Sovellus ei ota DOC:n varauksia vastaan eikä tiedä puiston ajankohtaista saatavuutta, joten varaa DOC:n tai puiston kautta. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Leirit yhdellä kartalla",
+            "Sääennuste jokaisella pysähdyksellä",
+            "Varaa DOC:lta tai puistosta"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Missä on paras leiriytymispaikka Whangāreissa tai sen lähellä?",
+          "Rantoja ja sukellusta varten leiriydy Tutukaka Coastilla, noin puolen tunnin ajomatkan päässä kaupungista. Pitkälle hiekkarannalle ja halvimmalle varattavalle paikalle valitse DOC:n Uretiti Beach -leirintäalue Bream Bayn rannalla. Kauppoja ja helppoa ensimmäistä yötä varten valitse lomapuisto kaupungista."
+        ],
+        [
+          "Paljonko leirintäpaikka maksaa Whangāreissa?",
+          "Kahdelta aikuiselta DOC:n Uretiti maksaa 36 $ yöltä ja Ōtamure Bay 40 $. Lomapuistojen paikat maksoivat kaupungin edullisimmasta noin 38 $:sta Whananakin sähköpaikan 72 $:aan. Kesä ja juhlaviikonloput voivat maksaa enemmän tai vaatia vähimmäisoleskelun."
+        ],
+        [
+          "Voiko Whangāreissa leiriytyä ilmaiseksi?",
+          "Kyllä, Whangārei District Councilin listaamilla paikoilla, ja lista on eri sertifioiduille omavaraisille ajoneuvoille, muille ajoneuvoille ja teltoille. Lue kyltit, sillä säännöt vaihtelevat paikoittain."
+        ],
+        [
+          "Voinko ottaa koiran mukaan leirintään Whangāreissa tai sen lähellä?",
+          "Et DOC:n leirintäalueille Uretitissa, Ōtamure Bayssa tai Puriri Bayssa, jotka eivät salli koiria. Whangārei Top 10 ottaa hyväkäytöksisiä koiria sähköllisille ja sähköttömille paikoille etukäteissopimuksella."
+        ],
+        [
+          "Kannattaako Whangāreissa käydä teltan tai matkailuauton kanssa?",
+          "Kyllä, jos haluat rantoja tunnin matkan päähän oikeasta kaupungista. Siellä on supermarketteja ja palveluja, Tutukaka Coast ja Whangārei Heads ovat lähellä, ja Poor Knightsin veneet lähtevät Tutukakasta."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Uretiti Beach -leirintäalue"
+        },
+        {
+          "label": "DOC: Ōtamure Bay (Whananaki) -leirintäalue"
+        },
+        {
+          "label": "DOC: Puriri Bay (Whangaruru North Head) -leirintäalue"
+        },
+        {
+          "label": "DOC: Poor Knights Islands Marine Reserve -merensuojelualue"
+        },
+        {
+          "label": "DOC: Bream Head Scenic Reserve -suojelualue"
+        },
+        {
+          "label": "DOC: Whangārei Headsin alue"
+        },
+        {
+          "label": "DOC: Whangārei-alue"
+        },
+        {
+          "label": "Whangārei Central Holiday Park"
+        },
+        {
+          "label": "Whangārei TOP 10 Holiday Park"
+        },
+        {
+          "label": "Tutukaka Holiday Park"
+        },
+        {
+          "label": "Ruakākā Beach Holiday Park"
+        },
+        {
+          "label": "Camp Waipū Cove: verkkovaraus"
+        },
+        {
+          "label": "Whananaki Holiday Park: verkkovaraus"
         },
         {
           "label": "OSRM-reititys OpenStreetMapin datalla (laskettu 22. joulukuuta 2026)"

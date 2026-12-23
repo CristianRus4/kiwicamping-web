@@ -318,7 +318,9 @@
     "camping-in-rotorua": "把镇上的公园、湖边一晚和去陶波或 Tauranga 的路段存成<a>KiwiCamping App</a>里的站点，就能看到每段车程和每晚的天气预报。",
     "tekapo-to-queenstown-drive-guide": "在 <a>KiwiCamping App</a> 里把 Tekapo、Twizel、Ōmārama、Cromwell 和 Queenstown 按顺序加为停靠点，就能看到每段路程的距离和天气预报。",
     "best-beach-campsites-new-zealand": "沿线的海滩，用 <a>KiwiCamping App</a> 可以在地图上看到沿海的 DOC 营地和假日公园，还有各地的设施和费用，一眼看出哪些在碎石路尽头。",
-    "camping-napier-hawkes-bay": "想把 Napier 的住宿排顺，用 <a>KiwiCamping App</a>，可以看到 Hawke's Bay 一带的假日公园、排污站和自由露营区域，以及每站之间的距离。"
+    "camping-napier-hawkes-bay": "想把 Napier 的住宿排顺，用 <a>KiwiCamping App</a>，可以看到 Hawke's Bay 一带的假日公园、排污站和自由露营区域，以及每站之间的距离。",
+    "camping-in-nelson": "想把 Nelson 一带的海滩、山谷或湖边住宿排进行程，用<a>KiwiCamping App</a>，假日公园、DOC 营地和排污站在同一张地图上，还能看到各站之间的距离。",
+    "camping-in-whangarei": "选 Whangārei 的哪一边之前，先在 <a>KiwiCamping App</a> 里把 Tutukaka Coast、Bream Bay 和市区的营地放在同一张地图上比一比。"
   },
   "pages": {
     "support": {
@@ -45346,6 +45348,564 @@
         },
         {
           "label": "使用 OpenStreetMap 数据，由 OSRM 路线规划计算（2026年12月22日）"
+        }
+      ]
+    },
+    "camping-in-nelson": {
+      "title": "Nelson 露营 2027：Tāhuna Beach、Maitai Valley、Brook Valley 等",
+      "description": "2027年 Nelson 哪里露营：离市区 4.5 公里的 Tāhuna Beach、Maitai 和 Brook 山谷、Nelson City TOP 10、Mapua 和 Nelson Lakes，含价格、带狗规定和排污站。",
+      "region": "Nelson Tasman",
+      "imageAlt": "Maitai River 水位偏低，流过 Nelson 市中心的浅色砾石河床，背后是林木覆盖的山丘、低矮的建筑和夏日蓝天",
+      "intro": "想要沙滩就在门口，就住 Tāhuna Beach Holiday Park；想走路进城，就住 Nelson City TOP 10；想要树林和河谷，又要离市中心 10 分钟内，就选 Maitai Valley 或 Brook Valley。这四处都够近，可以把 Nelson 当大本营，去 Abel Tasman、Mapua 和 Nelson Lakes。两位成人每晚约 $40 至 $80，Maitai Valley 更便宜，价格从 $20 起。",
+      "sections": [
+        {
+          "heading": "Nelson 营地怎么选",
+          "body": [
+            "看你想要什么在身边。Tāhunanui 适合海滩和带孩子的家庭，Vanguard Street 走路就能到超市和咖啡馆，两处山谷适合图清静，想离开市区睡在水边，可以选 Cable Bay 或 Mapua。",
+            "价格是两位成人每晚的价格，来自各营地自己网站在2026年12月22日显示的数字，旺季价格和最少住宿晚数会影响实际花费。每段路程从 Nelson 市中心出发，我们当天用 OSRM 路线规划器在 OpenStreetMap 道路数据上估算，结果做了取整。开房车要多留些时间。"
+          ],
+          "tips": [
+            "Tāhunanui：海滩和家庭",
+            "Vanguard Street：走路进城",
+            "Maitai 和 Brook：山谷清静"
+          ],
+          "table": {
+            "caption": "Nelson 及周边的营地。价格来自各营地自己的网站，2026年12月22日查看，车程从 Nelson 市中心算起。",
+            "head": [
+              "营地",
+              "两位成人每晚",
+              "从市中心开车",
+              "狗"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach Holiday Park",
+                "有电营位 $80，帐篷 $74（2027年3月3日）",
+                "约 5 公里，8 分钟",
+                "2月1日至12月19日"
+              ],
+              [
+                "Nelson City TOP 10",
+                "有电营位 $70，小帐篷营位 $55（2月）",
+                "约 2 公里，4 分钟",
+                "先打电话问"
+              ],
+              [
+                "Maitai Valley Camp",
+                "有电营位 $30 起，无电营位 $20 起",
+                "约 6 公里，10 分钟",
+                "欢迎"
+              ],
+              [
+                "Brook Valley Holiday Reserve",
+                "有电营位 $60，无电营位 $40",
+                "约 5 公里，8 分钟",
+                "不可带狗"
+              ],
+              [
+                "Cable Bay Holiday Park",
+                "向营地询问",
+                "约 17 公里，17 分钟",
+                "先确认"
+              ],
+              [
+                "Mapua Holiday Park",
+                "有电营位 $73，帐篷 $54（旺季）",
+                "约 32 公里，35 分钟",
+                "向营地询问"
+              ],
+              [
+                "DOC Kerr Bay，Nelson Lakes",
+                "有电营位 $60，无电营位 $54",
+                "约 87 公里，1 小时 20 分钟",
+                "不可带狗"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tāhuna Beach Holiday Park",
+          "body": [
+            "70 Beach Road 的 Tāhuna Beach <a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>是海边的大型营地，在 Tāhunanui Beach 旁占地 54 英亩，有 500 多个营位，离市区 4.5 公里。营位分成五个颜色区，多数区有自己的厨房、卫浴和洗衣房，有有电和无电营位，还有小木屋和汽车旅馆。住客可免费使用排污站。",
+            "假期要提前订。营地旺季是12月26日至1月9日，这段时间和公共假日周末可能有最少住宿晚数要求，营位住宿最长 30 天，管理方同意的除外。入住时间下午 2 点起，退房上午 10 点前。2027年3月3日（周三），官网预订页面显示两位成人有电营位 $80，无电营位 $74。价格随季节不同，请按自己的日期查价。",
+            "带狗的规定容易让人踩坑。2月1日至12月19日，Green Zone（仅限露营）和少数房间可带宠物，限两只狗；12月20日至1月31日完全不收宠物。带宠物要直接跟营地预订。"
+          ],
+          "tips": [
+            "海边 500 多个营位",
+            "旺季 12月26日至1月9日",
+            "12月20日至1月31日不收宠物"
+          ]
+        },
+        {
+          "heading": "Nelson City TOP 10 和两处山谷",
+          "body": [
+            "230 Vanguard Street 的 Nelson City TOP 10 是离市区最近的<a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>，走路就能到商店、超市和 Nelson Hospital。有有电和无电营位、小木屋和汽车旅馆房间，有公用厨房、洗衣房、游乐场和排污站。下午 2 点起可入住，上午 10 点前退房。宠物需事先商量，订之前先打电话。2027年2月中旬住两晚，有电营位两人每晚 $70，没有停车位的小帐篷营位 $55。",
+            "Maitai Valley Camp 离市中心 6 公里，在河边，环境像林间，有天然游泳潭，营地内还有一家独立经营的桑拿。可以带狗，有<a data-guide=\"camping-wastewater-rubbish-new-zealand\">排污站</a>，淋浴 6 分钟 $2。营地用 Penny 系统，所以在网上预订，车牌号会打开大门。预订页面显示有电营位每晚 $30 起，无电营位 $20 起。",
+            "600 Brook Street 的 Brook Valley Holiday Reserve 离市区约 5 公里、10 分钟车程，紧邻 Brook Waimārama Sanctuary，4 路 eBus 在门口停靠。露营每位成人有电营位 $30、无电营位 $20；6 至 14 岁儿童每位 $10，淋浴 8 分钟 $2。不可带狗。"
+          ],
+          "tips": [
+            "TOP 10：走路到商店",
+            "Maitai：可带狗，有游泳潭",
+            "Brook：旁边就是保护区"
+          ]
+        },
+        {
+          "heading": "再远一点：Cable Bay、Mapua 和 Nelson Lakes",
+          "body": [
+            "Cable Bay <a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>在 Nelson 以北 17 公里，有有电和无电营位，位置背风，背靠原生灌木林，有设备齐全的厨房、热水淋浴和洗衣房。打电话时问一下当前价格，带狗之前先跟店主确认。",
+            "Mapua Holiday Park 往西约 35 分钟，想要海滨营位、附近又有村子，就选这里。旺季两人价格：海边有电营位 $75，其他有电营位 $73，帐篷营位 $54，露营最少住两晚。Mapua 属于 Tasman District，所以<a data-guide=\"freedom-camping-rules-new-zealand\">自由露营规定</a>和 Nelson 不一样。",
+            "想要湖和山毛榉林，St Arnaud 的 DOC Kerr Bay Campsite 在 Lake Rotoiti 边，离村里的商店 500 米。有 15 个无电营位和 10 个有电营位，可停房车，全年开放，但全年都必须预订。10月19日至4月30日，成人无电营位 $27，有电营位 $30，儿童半价。不可带狗，不可生火。烹饪棚旁有污水<a data-guide=\"camping-wastewater-rubbish-new-zealand\">排污站</a>。"
+          ],
+          "tips": [
+            "Cable Bay：北面 17 公里",
+            "Mapua：最少住 2 晚",
+            "Kerr Bay：要预订，不可带狗"
+          ]
+        },
+        {
+          "heading": "自给自足车辆的自由露营",
+          "body": [
+            "Nelson City Council 允许<a data-guide=\"self-contained-campervan-green-warrant\">持有自给自足认证的</a>车辆停在有标识的停车场过夜：Wakapuaka Reserve（3 个车位）、Buxton（20 个）、Montgomery（31 个，周五和周六晚不可）、QEII Drive Gardens（仅限铺装区域）和 Wakatu（19 个）。Buxton 还有 10 个车位给没有自给自足的车辆。各处都限连续 2 晚，每个日历月不超过两次，先到先得。",
+            "违规可能被罚 $400。我们的<a data-guide=\"freedom-camping-nelson\">Nelson 自由露营</a>指南写明了哪些地方不可以。Montgomery 停车场的厕所楼还有收费不高的淋浴、储物柜和洗衣房，人在市中心又没订营位时很方便。"
+          ],
+          "tips": [
+            "2 晚，每月最多两次",
+            "Montgomery：周五周六不可",
+            "罚款 $400"
+          ]
+        },
+        {
+          "heading": "排污站和交通",
+          "body": [
+            "Nelson 免费的公共<a data-guide=\"camping-wastewater-rubbish-new-zealand\">排污站</a>在 St Vincent Street 的 NPD 加油站，灰水和黑水都收。Pascoe Street Transfer Station 免费收可回收物，Tasman District 还有更多免费排污站。",
+            "从 Cook Strait 渡轮过来，Picton 到 Nelson 走 Queen Charlotte Drive 约 107 公里、1 小时 55 分钟，经 Blenheim 开车约 143 公里、2 小时 10 分钟，我们的 Picton 到 Nelson 自驾指南有详细说明。从南边过来，<a data-guide=\"christchurch-to-nelson-drive-guide\">基督城到 Nelson 自驾指南</a>讲了沿途道路。城西方向，我们的 Nelson、Abel Tasman 和 Golden Bay 指南会带你经过 Motueka，一路到国家公园。"
+          ],
+          "tips": [
+            "排污站：St Vincent Street",
+            "Pascoe Street 回收",
+            "到 Picton 约 2 小时"
+          ]
+        },
+        {
+          "heading": "Nelson 什么时候露营",
+          "body": [
+            "夏天适合搭帐篷，1月和2月最暖。NIWA 的平均值显示日最高气温分别是 22.5°C 和 22.7°C，最低气温是 13.7°C。冬天夜里降到约 3°C，这时有电营位加取暖器就值了。全年降雨比较均匀，共约 980 毫米，Nelson 年均日照约 2,500 小时。",
+            "圣诞和新年期间，Tāhuna Beach、Nelson City TOP 10 和 Kerr Bay 要尽早订。假期之外常常临近日期再定也行，但周末和有活动时留个备选。"
+          ],
+          "tips": [
+            "1月和2月最暖",
+            "冬夜寒冷",
+            "假期要早订"
+          ],
+          "table": {
+            "caption": "Nelson 的 NIWA 气候平年值，1991年至2020年，已取整。",
+            "head": [
+              "月份",
+              "平均最高",
+              "平均最低",
+              "降雨"
+            ],
+            "rows": [
+              [
+                "12月",
+                "20.9 °C",
+                "12.5 °C",
+                "93 mm"
+              ],
+              [
+                "1月",
+                "22.5 °C",
+                "13.7 °C",
+                "73 mm"
+              ],
+              [
+                "2月",
+                "22.7 °C",
+                "13.7 °C",
+                "63 mm"
+              ],
+              [
+                "3月",
+                "21.2 °C",
+                "11.7 °C",
+                "71 mm"
+              ],
+              [
+                "6月",
+                "13.4 °C",
+                "3.5 °C",
+                "100 mm"
+              ],
+              [
+                "7月",
+                "12.7 °C",
+                "2.6 °C",
+                "79 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "在 KiwiCamping 里规划 Nelson 露营",
+          "body": [
+            "KiwiCamping 标出 Nelson 和 Tasman 一带的假日公园、<a data-guide=\"doc-campsites-new-zealand-guide\">DOC 营地</a>和排污站。把 Nelson、Mapua 和 St Arnaud 的住宿放进一个行程，就能比较三地相距多远，也能看三处的天气预报。",
+            "App 不接受预订，要向营地或 DOC 预订，停车前先看地方议会的页面。这是一款 iPhone App。"
+          ],
+          "tips": [
+            "按行车顺序排站",
+            "每站的天气预报",
+            "向营地或 DOC 预订"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Nelson 在哪里露营好？",
+          "想要海滩，选离市中心 4.5 公里的 Tāhuna Beach Holiday Park。想走路进城，选 Vanguard Street 的 Nelson City TOP 10。带狗又想要河谷，选 6 公里外的 Maitai Valley Camp。不带狗、想要林间清静，选 Brook Valley Holiday Reserve。"
+        ],
+        [
+          "Nelson 有免费露营吗？",
+          "只有地方议会有标识的停车场，主要给持有自给自足认证的车辆，连续 2 晚，每个日历月不超过两次。Buxton 停车场还有 10 个车位给没有自给自足的车辆。详情见我们的 Nelson 自由露营指南。"
+        ],
+        [
+          "在 Nelson 可以带狗露营吗？",
+          "可以，Maitai Valley Camp 欢迎带狗。Tāhuna Beach 只在2月1日至12月19日的 Green Zone 收狗。Brook Valley 和 DOC 的 Kerr Bay 营地不可带狗。Nelson City TOP 10 和 Cable Bay 订之前先问一下。"
+        ],
+        [
+          "在 Nelson 露营要花多少钱？",
+          "两位成人每晚约 $40 至 $80：Brook Valley $40 至 $60，Mapua Holiday Park 旺季 $54 至 $75，DOC 的 Kerr Bay $54 至 $60，Tāhuna Beach 3月初一晚帐篷 $74、有电营位 $80。Maitai Valley 的预订页面无电营位 $20 起，有电营位 $30 起。"
+        ],
+        [
+          "在 Nelson 要待几天？",
+          "住两三晚比较合适，当大本营：一天逛市区和 Tāhunanui Beach，一天去 Abel Tasman，再留一天给山区或 Mapua。想再去 Nelson Lakes，就多住几天。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "使用 OpenStreetMap 数据的 OSRM 路线规划（2026年12月22日计算）"
+        },
+        {
+          "label": "Nelson City Council：负责任的自由露营"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park：条款和条件"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park：宠物政策"
+        },
+        {
+          "label": "Nelson City TOP 10 Holiday Park"
+        },
+        {
+          "label": "Maitai Valley Camp"
+        },
+        {
+          "label": "Brook Valley Holiday Reserve：住宿和价格"
+        },
+        {
+          "label": "Cable Bay Holiday Park"
+        },
+        {
+          "label": "Mapua Holiday Park：价格"
+        },
+        {
+          "label": "DOC：Kerr Bay Campsite"
+        },
+        {
+          "label": "NIWA：气候数据，Nelson 1991年至2020年平年值"
+        }
+      ]
+    },
+    "camping-in-whangarei": {
+      "title": "Whangārei 露营 2027：假日公园、DOC 营地和 Tutukaka Coast",
+      "description": "Whangārei 和 Tutukaka Coast 露营：两人一晚营位多少钱，DOC 营地每位成人 $18 起，市区和海边的假日公园，以及住哪一带。",
+      "region": "Northland",
+      "imageAlt": "从船上看 Tutukaka Coast，蓝色海面上方是长满绿植的岩石岬角，山坡上有房屋",
+      "intro": "喜欢海滩和潜水，就住 Tutukaka Coast；想在从奥克兰北上的路上住长沙滩边，就选 Uretiti 或 Waipū Cove；要逛店补给、想快点安顿，就住 Whangārei 市区。这些地方开车离市区都在 50 分钟左右。Whangārei 在奥克兰以北约 165 公里，开车约两个半小时，房车要多留些时间。下面是各个营地、两位成人要付的费用，以及夏天容易踩坑的规定。",
+      "sections": [
+        {
+          "heading": "Whangārei 住哪一带",
+          "body": [
+            "看你早上想做什么。市区东北的 Tutukaka Coast 适合潜水、浮潜和小海湾。南边的 Bream Bay 是一整条长沙滩，有最大的营地。市区东南 27 公里的 Whangārei Heads 适合爬山徒步。市区适合补给，北边的 Whananaki 适合在海边住久一点。",
+            "要去 Bay of Islands 的路上只住一晚，就停在 Uretiti 或市区。住三晚或更久，就选一段海岸，车停着不动。我们的 <a data-guide=\"northland-cape-reinga-camping-route\">Northland 露营路线指南</a>会告诉你，去 Cape Reinga 的长线行程里 Whangārei 排在哪一段。"
+          ],
+          "tips": [
+            "Tutukaka：潜水和海湾",
+            "Uretiti：长沙滩",
+            "市区：逛店补给"
+          ],
+          "table": {
+            "caption": "从 Whangārei 市中心出发、中途不停的开车数据，来自基于 OpenStreetMap 数据的 OSRM 路线计算，计算日期为 2026年12月22日，数字为约数。开房车要多留些时间。",
+            "head": [
+              "地区",
+              "距离",
+              "车程"
+            ],
+            "rows": [
+              [
+                "Ngunguru",
+                "约 27 公里",
+                "约 30 分钟"
+              ],
+              [
+                "Tutukaka",
+                "约 30 公里",
+                "约 30 分钟"
+              ],
+              [
+                "Matapouri",
+                "约 36 公里",
+                "约 35 分钟"
+              ],
+              [
+                "Ruakākā",
+                "约 31 公里",
+                "约 30 分钟"
+              ],
+              [
+                "Uretiti",
+                "约 33 公里",
+                "约 30 分钟"
+              ],
+              [
+                "Waipū Cove",
+                "约 49 公里",
+                "约 50 分钟"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whangārei 的假日公园和两位成人的费用",
+          "body": [
+            "Whangārei Central <a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>是市区营位最便宜的：帐篷每位成人 $19 起，有电每位成人 $22 起，两人约 $38 和 $44。Whangārei Top 10 在 2027年2月中旬住两晚，无电营位每晚 $54，有电营位 $56，这些营位事先问好可以带狗。有电营位是混凝土地面，适合不带遮阳篷的房车和拖挂房车。",
+            "出了市区，海边一侧两人每晚约 $50 至 $72。Camp Waipū Cove 无电营位 $64，有电营位 $68，沙丘前营位 $78 起。Bream Bay 上的 Ruakākā Beach Holiday Park 无电营位 $50 起，有电营位 $56 起。新年期间想只住一晚的话，先问清每家公园的最少住宿晚数。",
+            "价格是 2026年12月22日查到的，有些是 2027年1月下旬一晚的价格，所以假日周末会不一样。再往北，Bland Bay 和 Whangaruru Beachfront Camp 也接待露营者，价格要自己去问。"
+          ],
+          "tips": [
+            "Central 是市区的低价选择",
+            "Top 10 的营位可约定带狗",
+            "问清最少住宿晚数"
+          ],
+          "table": {
+            "caption": "两位成人每晚的价格，来自各公园自己的页面，2026年12月22日查看。Camp Waipū Cove、Ruakākā 和 Whananaki 是 2027年1月下旬一晚的价格，Whangārei Top 10 是 2027年2月中旬住两晚的每晚价格。",
+            "head": [
+              "公园",
+              "位置",
+              "无电营位",
+              "有电营位"
+            ],
+            "rows": [
+              [
+                "Whangārei Central Holiday Park",
+                "市区",
+                "$38 起",
+                "$44 起"
+              ],
+              [
+                "Whangārei Top 10 Holiday Park",
+                "市区",
+                "$54",
+                "$56"
+              ],
+              [
+                "Tutukaka Holiday Park",
+                "Tutukaka",
+                "夏季 $50",
+                "夏季加 $10"
+              ],
+              [
+                "Whananaki Holiday Park",
+                "Whananaki",
+                "$60，最少住 4 晚",
+                "$72，最少住 4 晚"
+              ],
+              [
+                "Ruakākā Beach Holiday Park",
+                "Ruakākā",
+                "$50 起",
+                "$56 起"
+              ],
+              [
+                "Camp Waipū Cove",
+                "Waipū Cove",
+                "$64",
+                "$68"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tutukaka Coast 露营",
+          "body": [
+            "Matapouri Road 上的 Tutukaka <a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>是这一带最明显的落脚点。夏季帐篷营位每位成人 $25，每位儿童 $10，有电帐篷营位夏季加 $10；12月20日至2月10日每个营位至少按两位成人收费。有厨房、卫浴区，还有一个上锁的区域，可以清洗和晾晒潜水服。",
+            "潜水的人住这里，是因为 Poor Knights Islands Marine Reserve，离岸约 22 公里，船主要从 Tutukaka Marina 出发。保护区内禁止钓鱼和采集任何东西，包括贝类，也不准登岛。",
+            "Ngunguru 在南边几分钟车程，Matapouri 在北边几分钟车程。地方议会列出了该区这一端几处供自给自足车辆过夜的地点，我们的 Whangārei <a data-guide=\"freedom-camping-new-zealand-guide\">自由露营</a>指南里都有。"
+          ],
+          "tips": [
+            "夏季至少按两位成人收费",
+            "Poor Knights 的船从码头出发",
+            "保护区内禁止钓鱼"
+          ]
+        },
+        {
+          "heading": "Bream Bay：Uretiti、Ruakākā 和 Waipū Cove",
+          "body": [
+            "想在市区以南住海边，就订 Uretiti 这个 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 营地</a>。有 300 个帐篷和无电营位，没有固定布局，到了自己找位置。营地管理员全年驻守，热水淋浴要投 $2 硬币，沿 Tip Road 往上 4 公里有回收站。",
+            "12月28日至1月1日最少住三晚，没有预订就到的人不留位。Bream Bay 水流急，有离岸流，DOC 建议在 Ruakākā 旁有救生员巡逻的那段海滩游泳。",
+            "想住有电、有沙丘前营位的<a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>，南端选 Waipū Cove。想在有救生员巡逻的海滩游泳，Ruakākā 合适。"
+          ],
+          "tips": [
+            "开车前先订好 Uretiti",
+            "新年期间最少住三晚",
+            "只在两面旗之间游泳"
+          ]
+        },
+        {
+          "heading": "Whangārei 附近的 DOC 营地",
+          "body": [
+            "这一带有三个 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 营地</a>，三个都要预订。Uretiti 成人 $18，儿童 $9；Whananaki 的 Ōtamure Bay 和 Whangaruru 的 Puriri Bay 成人 $20，儿童 $10。四岁及以下儿童免费。三处都不准带狗，Ōtamure 和 Puriri 禁止生火。",
+            "Ōtamure 在 pōhutukawa 树下有 130 个帐篷营位，在 Whangārei 以北近 30 公里，营位要自己选好订。过了 Hikurangi，从 State Highway 1 转进 Whananaki North Road。12月1日至2月28日要早订。",
+            "Puriri Bay 有 90 个营位，在 Whangaruru Harbour 背风的入海口，适合游泳和划船。路更远：DOC 给的路线是先走 Whangārei 以北 22 公里处的 Russell Road，再开约 30 公里到 Whangaruru North Road。"
+          ],
+          "tips": [
+            "到之前先在线预订",
+            "三处都不准带狗",
+            "Ōtamure 和 Puriri 禁止生火"
+          ],
+          "table": {
+            "caption": "DOC 每晚费用，来自 2026年12月22日 DOC 的营地页面。到了营地由工作人员办理预订，可能加收 $10 服务费。",
+            "head": [
+              "营地",
+              "成人",
+              "儿童 5 至 17 岁",
+              "营位"
+            ],
+            "rows": [
+              [
+                "Uretiti Beach",
+                "$18",
+                "$9",
+                "300"
+              ],
+              [
+                "Ōtamure Bay（Whananaki）",
+                "$20",
+                "$10",
+                "130"
+              ],
+              [
+                "Puriri Bay（Whangaruru）",
+                "$20",
+                "$10",
+                "90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "免费露营、带狗和贝壳杉",
+          "body": [
+            "在 Whangārei，只有地方议会允许的地点才能免费露营，自给自足认证车辆、其他车辆和帐篷的可用名单各不相同。有些地点夏季还有额外规定，每处都要看牌子。我们的 Whangārei 自由露营指南列出了所有地点，如果车没有认证，<a data-guide=\"camping-without-self-contained-vehicle-new-zealand\">没有自给自足车辆怎么露营</a>的指南告诉你该怎么办。",
+            "三个 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 营地</a>和 Bream Head 保护区都不准带狗。带狗出行的话，订之前先问假日公园，还要查清打算遛狗的海滩有什么养狗规定。",
+            "贝壳杉病在 Northland 的丛林里是实实在在的风险。走步道前后，要把鞋和装备上的泥土全部刷干净，并且只走有标记的步道。<a data-guide=\"kauri-dieback-camping-travel\">贝壳杉枯梢病</a>指南讲了具体做法。"
+          ],
+          "tips": [
+            "免费露营只限议会指定地点",
+            "带狗先问公园",
+            "清洁鞋底"
+          ]
+        },
+        {
+          "heading": "Whangārei 附近能玩什么",
+          "body": [
+            "去 Whangārei Heads 徒步，Bream Head Scenic Reserve 沿 Te Whara 山脊延伸，Te Whara 海拔 476 米，Matariki（Mt Lion）371 米。只走有标记的步道，下雨后可能湿滑，在陡坡边缘要看好孩子。",
+            "在市区，Tikipunga 的 Whangārei Falls reserve 和 Town Basin 都是轻松的半日行程。镇子北边，DOC 的 Waro Limestone Scenic Reserve 有石灰岩地貌，旁边是旧煤矿区。",
+            "想看海滩，沿海岸路从 Ngunguru 开到 Matapouri 有不少小海湾，Ruakākā 和 Uretiti 则是长沙滩。带孩子的话，选有救生员巡逻的海滩，别让他们靠近离岸流。"
+          ],
+          "tips": [
+            "Bream Head：爬山徒步",
+            "市区有瀑布和 Town Basin",
+            "带孩子选有救生员的海滩"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 规划 Whangārei 露营",
+          "body": [
+            "KiwiCamping 把 Whangārei、Tutukaka Coast 和 Bream Bay 一带的假日公园、<a data-guide=\"doc-campsites-new-zealand-guide\">DOC 营地</a>和排污站放在同一张地图上。把喜欢的营地收藏起来，按顺序加进行程，选海岸之前先看每一站的天气预报。",
+            "App 不办理 DOC 预订，也不知道公园当前有没有空位，所以要到 DOC 或公园那里预订。这是 iPhone App。"
+          ],
+          "tips": [
+            "营地都在一张地图上",
+            "每一站的天气预报",
+            "到 DOC 或公园预订"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Whangārei 附近住哪里最好？",
+          "想要海滩和潜水，住 Tutukaka Coast，开车离市区约半小时。想要长沙滩、又要最便宜的预订营位，选 Bream Bay 上 DOC 的 Uretiti Beach 营地。想逛店补给、第一晚住得省心，就选市区的假日公园。"
+        ],
+        [
+          "Whangārei 露营一晚多少钱？",
+          "两位成人住 DOC 的 Uretiti 每晚 $36，Ōtamure Bay 每晚 $40。假日公园的营位从市区最便宜的约 $38，到 Whananaki 有电营位的 $72。夏季和假日周末可能更贵，或者有最少住宿晚数的要求。"
+        ],
+        [
+          "Whangārei 有免费露营的地方吗？",
+          "有，在 Whangārei District Council 列出的地点可以，自给自足认证车辆、其他车辆和帐篷的名单各不相同。要看牌子，因为各地点的规定不一样。"
+        ],
+        [
+          "Whangārei 附近露营可以带狗吗？",
+          "Uretiti、Ōtamure Bay 和 Puriri Bay 的 DOC 营地不行，这三处不准带狗。Whangārei Top 10 的有电和无电营位，事先约定后可以带听话的狗。"
+        ],
+        [
+          "带帐篷或房车来 Whangārei 值得吗？",
+          "值得，如果你想在一个像样的镇子一小时车程内就有海滩。这里有超市和各种服务，Tutukaka Coast 和 Whangārei Heads 都很近，去 Poor Knights 的船也从 Tutukaka 出发。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC：Uretiti Beach 营地"
+        },
+        {
+          "label": "DOC：Ōtamure Bay（Whananaki）营地"
+        },
+        {
+          "label": "DOC：Puriri Bay（Whangaruru North Head）营地"
+        },
+        {
+          "label": "DOC：Poor Knights Islands Marine Reserve"
+        },
+        {
+          "label": "DOC：Bream Head Scenic Reserve"
+        },
+        {
+          "label": "DOC：Whangārei Heads 地区"
+        },
+        {
+          "label": "DOC：Whangārei 地区"
+        },
+        {
+          "label": "Whangārei Central Holiday Park"
+        },
+        {
+          "label": "Whangārei TOP 10 Holiday Park"
+        },
+        {
+          "label": "Tutukaka Holiday Park"
+        },
+        {
+          "label": "Ruakākā Beach Holiday Park"
+        },
+        {
+          "label": "Camp Waipū Cove：在线预订"
+        },
+        {
+          "label": "Whananaki Holiday Park：在线预订"
+        },
+        {
+          "label": "基于 OpenStreetMap 数据的 OSRM 路线计算（计算日期 2026年12月22日）"
         }
       ]
     }
