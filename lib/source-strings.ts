@@ -351,6 +351,8 @@ export const introCtaStrings = {
   "lord-of-the-rings-locations-campervan-route": "Save the camp nearest each film location in the <a>KiwiCamping app</a> and put them in driving order before you leave Auckland.",
   "new-zealand-and-australia-one-trip": "For the New Zealand half, the <a>KiwiCamping app</a> lines up DOC campsites and holiday parks in driving order, ready around your flights across the Tasman.",
   "travel-new-zealand-without-a-car": "Going by bus or train, the <a>KiwiCamping app</a> helps you pick tent sites close to each stop before you have to walk there with a pack.",
+  "farm-stays-new-zealand": "Before you turn off for a night in the paddocks, the <a>KiwiCamping app</a> shows what else is near the farm gate if the cottage is already taken.",
+  "rooftop-tents-new-zealand": "Since the tent on the roof will not get you a free roadside night, the <a>KiwiCamping app</a> is a quick way to find the next campsite that will take your vehicle.",
   "camping-in-coromandel": "Before you drive the gravel road to Port Jackson or Stony Bay, the <a>KiwiCamping app</a> shows each Coromandel DOC campsite's fee, dog rule and booking needs, beside the holiday parks in Coromandel Town and Whitianga.",
   "hahei-hot-water-beach-camping": "On the Hahei side, the <a>KiwiCamping app</a> puts the holiday parks at Hahei, Hot Water Beach and Cooks Beach on one map with their facilities, so you can see which sits nearest the sand before you book.",
   "queenstown-to-wanaka-drive-guide": "Before you choose the Crown Range or Cromwell, <a>get KiwiCamping for iPhone</a> and put the holiday parks and DOC campsites around Queenstown and Wānaka on one map, with the distance and forecast between each stop on your trip.",
