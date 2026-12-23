@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
+import { fork } from "node:child_process";
+import { once } from "node:events";
 import test, { after } from "node:test";
 import { existsSync, readFileSync } from "node:fs";
 import { readFile, readdir } from "node:fs/promises";
-import { startProdServer } from "vinext/server/prod-server";
 // Run with `node --import tsx --test` (npm test), so the site's own constants are imported, not copied.
 import { APPLE_PROVIDER_TOKEN, APP_STORE_URL, GA_MEASUREMENT_ID } from "../lib/site.ts";
 import { appStoreUrl, ctaPlacements } from "../lib/app-store.ts";
@@ -18,12 +19,11 @@ import { guideIntroCta, splitIntroCta } from "../lib/intro-cta.ts";
 /** Live locales, from lib/locales.json: the only list of languages anywhere in the code. */
 const locales=liveLocales;
 
-const {server,port}=await startProdServer({port:0,host:"127.0.0.1",outDir:"dist",noCompression:true,purpose:"prerender"});
-// Server and client share this process, so a test that reads the export for seconds blocks both keep-alive
-// timers; the server's 5 s timeout then fired first and reset the socket fetch reused (ECONNRESET, "fetch failed").
-// With no server timeout, only the client closes idle connections.
-server.keepAliveTimeout=0;
-after(()=>new Promise((resolve,reject)=>server.close(error=>error?reject(error):resolve())));
+// The built server runs in its own plain node process. These tests run under tsx, which must not load it: it
+// would rewrite the whole 100 MB file and exhaust the heap (scripts/render-server.mjs).
+const renderer=fork(new URL("../scripts/render-server.mjs",import.meta.url),[],{execArgv:[]});
+const [{port}]=await Promise.race([once(renderer,"message"),once(renderer,"exit").then(([code,signal])=>{throw new Error(`The page server stopped before it was ready (${signal??`exit code ${code}`})`)})]);
+after(()=>renderer.disconnect());
 async function fetchPage(path="/"){return fetch(`http://127.0.0.1:${port}${path}`,{headers:{accept:"text/html"}})}
 async function entries(){const directory=new URL("../lib/content/",import.meta.url);const sources=await Promise.all((await readdir(directory)).filter(name=>name.endsWith(".ts")).map(name=>readFile(new URL(name,directory),"utf8")));return sources.flatMap(source=>[...source.matchAll(/slug:\s*"([^"]+)"(?:,\s*legacyPath:\s*"([^"]+)")?/g)].map(match=>({slug:match[1],legacyPath:match[2]})))}
 
