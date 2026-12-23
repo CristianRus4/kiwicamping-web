@@ -527,7 +527,7 @@ export const toolStrings = {
       ["Christchurch to Queenstown via Tekapo", "About 480 km", "About 6 hours"],
       ["Christchurch to Dunedin", "360 km", "About 5 hours"],
       ["Queenstown to Te Anau", "170 km", "About 2 hours"],
-      ["Te Anau to Milford Sound", "120 km", "About 2 hours"],
+      ["Te Anau to Milford Sound", "120 km", "About 2.5 hours"],
     ],
     formula: [
       "Driving minutes = distance (km) ÷ average speed (km/h) × 60",
