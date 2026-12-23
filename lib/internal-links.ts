@@ -59,6 +59,12 @@ const targets: LinkTarget[] = [
   { pattern: /\bQueenstown to W[aā]naka guide\b/i, slug: "queenstown-to-wanaka-drive-guide" },
   { pattern: /\bfreedom camping in Rotorua\b/i, slug: "freedom-camping-rotorua-2026" },
   { pattern: /\bfreedom camping in Raglan\b/i, slug: "freedom-camping-raglan" },
+  { pattern: /\bHalloween and Guy Fawkes guide\b/i, slug: "halloween-guy-fawkes-camping-new-zealand" },
+  { pattern: /\blupins and Southern Lights guide\b/i, slug: "lupins-and-southern-lights-camping-new-zealand" },
+  { pattern: /\bOur guide to New Zealand in January, February and March\b/i, slug: "new-zealand-in-january-february-march-camping" },
+  { pattern: /\bAuckland to Waitomo and Hobbiton road trip\b/i, slug: "auckland-to-waitomo-hobbiton-drive-guide" },
+  { pattern: /\bcamping in Raglan guide\b/i, slug: "camping-in-raglan" },
+  { pattern: /\bour freedom camping in Auckland guide\b/i, slug: "freedom-camping-auckland-2026" },
   { pattern: /\bguide to freedom camping in a tent\b/i, slug: "freedom-camping-tent-new-zealand" },
   { pattern: /\bgravel road guide\b/i, slug: "one-lane-bridges-gravel-roads-new-zealand" },
   { pattern: /\bguide to camping on a farm or private land\b/i, slug: "can-i-camp-on-a-farm-or-private-land-in-nz" },
@@ -196,7 +202,7 @@ const placePattern = (place: string) => place.trim().split(/[\s-]+/).map((word) 
   .replace(/[aā]/gi, "[aā]").replace(/[eē]/gi, "[eē]").replace(/[iī]/gi, "[iī]").replace(/[oō]/gi, "[oō]").replace(/[uū]/gi, "[uū]")).join("[\\s-]+");
 
 /** Gaps drive guides whose title link would change live guides' prose; remove once those guides are retranslated. */
-const noTitleLink = new Set(["te-anau-to-milford-sound-drive-guide", "queenstown-to-te-anau-drive-guide"]);
+const noTitleLink = new Set(["te-anau-to-milford-sound-drive-guide", "queenstown-to-te-anau-drive-guide", "auckland-to-hamilton-drive-guide"]);
 
 /**
  * Links to the guides that had none (SEO audit, 15 Dec 2026): 217 of 283 guides had no link inside another

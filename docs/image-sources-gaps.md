@@ -1,6 +1,6 @@
 # KiwiCamping article image sources, gaps guides, January and February 2027
 
-Real photographs from Wikimedia Commons for the guides published from 9 January to 10 February 2027, centre-cropped to 1600 by 900 pixels with an 800 pixel variant and metadata stripped. See each source page for the full attribution and licence terms.
+Real photographs from Wikimedia Commons for the guides published from 9 January to 12 February 2027, centre-cropped to 1600 by 900 pixels with an 800 pixel variant and metadata stripped. See each source page for the full attribution and licence terms.
 
 | Article | File | Creator | Licence | Source |
 |---|---|---|---|---|
@@ -36,3 +36,5 @@ Real photographs from Wikimedia Commons for the guides published from 9 January 
 | `travel-new-zealand-without-a-car` | KiwiRail DXC 5039 with TranzAlpine Cass - Cora Lynn.jpg | Kabelleger | CC BY 4.0 | [Source](https://commons.wikimedia.org/wiki/File:KiwiRail_DXC_5039_with_TranzAlpine_Cass_-_Cora_Lynn.jpg) |
 | `farm-stays-new-zealand` | Sheep and lamb grazing in Southland.jpg | Phillip Capper | CC BY 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Sheep_and_lamb_grazing_in_Southland.jpg) |
 | `rooftop-tents-new-zealand` | 00 1322 Haast, New Zealand.jpg | W. Bulach | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:00_1322_Haast,_New_Zealand.jpg) |
+| `auckland-to-hamilton-drive-guide` | Waikato River Huntly,New Zealand (12965976254).jpg | GPS 56 from New Zealand | CC BY 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Waikato_River_Huntly,New_Zealand_(12965976254).jpg) |
+| `new-zealand-in-october-november-camping` | Russel lupins Lake Tekapo. (52603471079).jpg | Bernard Spragg. NZ | Public domain | [Source](https://commons.wikimedia.org/wiki/File:Russel_lupins_Lake_Tekapo._(52603471079).jpg) |

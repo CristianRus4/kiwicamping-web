@@ -281,3 +281,5 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-02-08 | travel-new-zealand-without-a-car | scheduled |
 | 2027-02-09 | farm-stays-new-zealand | scheduled |
 | 2027-02-10 | rooftop-tents-new-zealand | scheduled |
+| 2027-02-11 | auckland-to-hamilton-drive-guide | scheduled |
+| 2027-02-12 | new-zealand-in-october-november-camping | scheduled |

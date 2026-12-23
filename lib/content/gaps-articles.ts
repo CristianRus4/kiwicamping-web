@@ -31,6 +31,8 @@ import { article as rotoruaWellington, faq as faqRotoruaWellington } from "@/lib
 import { article as queenstownTeAnau, faq as faqQueenstownTeAnau } from "@/lib/content/gaps-queenstown-to-te-anau-drive-guide";
 import farmStays, { faq as faqFarmStays } from "@/lib/content/gaps-farm-stays-new-zealand";
 import rooftopTents, { faq as faqRooftopTents } from "@/lib/content/gaps-rooftop-tents-new-zealand";
+import { article as aucklandHamilton, faq as faqAucklandHamilton } from "@/lib/content/gaps-auckland-to-hamilton-drive-guide";
+import { article as octoberNovember, faq as faqOctoberNovember } from "@/lib/content/gaps-new-zealand-in-october-november-camping";
 
 const withFaq = (item: Article, faq: Article["faq"]): Article => ({ ...item, faq: item.faq ?? faq });
 
@@ -44,7 +46,8 @@ const withFaq = (item: Article, faq: Article["faq"]): Article => ({ ...item, faq
  * camping in Te Anau (23 Jan), camping in Dunedin (24 Jan), then the drives from Rotorua to Taupō (25 Jan),
  * Te Anau to Milford Sound (26 Jan), Queenstown to Te Anau (27 Jan), Tekapo to Wānaka (28 Jan)
  * and Rotorua to Wellington (29 Jan), then the Queen Charlotte Track (30 Jan), fishing licences (31 Jan), car hire (1 Feb), eSIMs, SIM cards and coverage (2 Feb), holiday park cabins (3 Feb), the Otago Central Rail Trail (4 Feb), the Queenstown to Invercargill drive (5 Feb), Lord of the Rings locations (6 Feb), New Zealand and Australia in one trip (7 Feb) and travel without a car (8 Feb),
- * farm stays (9 Feb) and rooftop tents (10 Feb).
+ * farm stays (9 Feb), rooftop tents (10 Feb),
+ * the Auckland to Hamilton drive (11 Feb) and October and November (12 Feb).
  */
 export const gapsArticles: Article[] = [
   withFaq(janToMarch, faqJanToMarch),
@@ -79,4 +82,6 @@ export const gapsArticles: Article[] = [
   withFaq(carFree, faqCarFree),
   withFaq(farmStays, faqFarmStays),
   withFaq(rooftopTents, faqRooftopTents),
+  withFaq(aucklandHamilton, faqAucklandHamilton),
+  withFaq(octoberNovember, faqOctoberNovember),
 ];

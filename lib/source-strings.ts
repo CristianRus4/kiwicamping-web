@@ -353,6 +353,8 @@ export const introCtaStrings = {
   "travel-new-zealand-without-a-car": "Going by bus or train, the <a>KiwiCamping app</a> helps you pick tent sites close to each stop before you have to walk there with a pack.",
   "farm-stays-new-zealand": "Before you turn off for a night in the paddocks, the <a>KiwiCamping app</a> shows what else is near the farm gate if the cottage is already taken.",
   "rooftop-tents-new-zealand": "Since the tent on the roof will not get you a free roadside night, the <a>KiwiCamping app</a> is a quick way to find the next campsite that will take your vehicle.",
+  "auckland-to-hamilton-drive-guide": "Before you leave the city, save Miranda, a Hamilton campsite and the gardens as stops in the <a>KiwiCamping app</a>, and you can see whether the coast loop still fits your day.",
+  "new-zealand-in-october-november-camping": "Line up your spring nights in the <a>KiwiCamping app</a> and compare the forecast at each stop, so a wet week on one coast is easy to swap for the other.",
   "camping-in-coromandel": "Before you drive the gravel road to Port Jackson or Stony Bay, the <a>KiwiCamping app</a> shows each Coromandel DOC campsite's fee, dog rule and booking needs, beside the holiday parks in Coromandel Town and Whitianga.",
   "hahei-hot-water-beach-camping": "On the Hahei side, the <a>KiwiCamping app</a> puts the holiday parks at Hahei, Hot Water Beach and Cooks Beach on one map with their facilities, so you can see which sits nearest the sand before you book.",
   "queenstown-to-wanaka-drive-guide": "Before you choose the Crown Range or Cromwell, <a>get KiwiCamping for iPhone</a> and put the holiday parks and DOC campsites around Queenstown and Wānaka on one map, with the distance and forecast between each stop on your trip.",
