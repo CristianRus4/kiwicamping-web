@@ -32,3 +32,6 @@
 - Milford Sound Lodge site prices.
 - Water temperature or swimming spots at Lake Te Anau (not stated).
 - Current council public dump station in Te Anau on an official page.
+
+## Milford Road time, read 23 December 2026
+DOC's Milford Road journey tips (https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/places-to-go/milford-sound-piopiotahi-area/milford-road-journey-tips/): Te Anau to Milford Sound about 2.5 hours one way without stops.
