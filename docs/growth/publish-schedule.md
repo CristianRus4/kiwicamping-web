@@ -263,9 +263,3 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-21 | camping-in-whangarei | scheduled |
 | 2027-01-22 | camping-in-twizel | scheduled |
 | 2027-01-23 | camping-in-te-anau | scheduled |
-| 2027-01-24 | camping-in-dunedin | scheduled |
-| 2027-01-25 | rotorua-to-taupo-drive-guide | scheduled |
-| 2027-01-26 | te-anau-to-milford-sound-drive-guide | scheduled |
-| 2027-01-27 | queenstown-to-te-anau-drive-guide | scheduled |
-| 2027-01-28 | tekapo-to-wanaka-drive-guide | scheduled |
-| 2027-01-29 | rotorua-to-wellington-drive-guide | scheduled |
