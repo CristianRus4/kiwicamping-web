@@ -155,7 +155,7 @@ export const driveGuideArticles: Article[] = [
     slug: "queenstown-to-milford-sound-drive-guide",
     publishAt: "2026-11-11",
     title: "Queenstown to Milford Sound Drive 2027: Route, Time, Winter Rules and Stops",
-    description: "Queenstown to Milford Sound by road: 170 km to Te Anau and 120 km up the Milford Road, about 4 hours each way, with the Homer Tunnel, fuel, DOC's winter chain advice and campsites.",
+    description: "Queenstown to Milford Sound by road: 170 km to Te Anau and 120 km up the Milford Road, about 4.5 hours each way, with the Homer Tunnel, fuel, DOC's winter chain advice and campsites.",
     category: "Road trips",
     region: "Fiordland",
     places: ["Queenstown", "Te Anau", "Mirror Lakes", "The Divide", "Homer Tunnel", "The Chasm", "Milford Sound"],
@@ -163,15 +163,15 @@ export const driveGuideArticles: Article[] = [
     related: ["fiordland-camping-road-trip", "freedom-camping-southland-2026", "freedom-camping-queenstown-lakes-2026", "milford-track-2026-27-huts-booking-fees", "routeburn-track-camping-2026-27", "queenstown-glenorchy-camping", "left-side-driving-new-zealand", "winter-driving-new-zealand-campervan"],
     hubs: ["camping/fiordland"],
     intro:
-      "Queenstown to Milford Sound is about 4 hours of driving each way without stops: Visit Fiordland gives 170 km and 2 hours from Queenstown to Te Anau on State Highways 6 and 94, then 120 km and 2 hours up the Milford Road. DOC rates Queenstown to Milford and back at 600 km and 12 to 14 hours, and recommends starting the Milford trip from Te Anau instead. Below are the route, a table of Milford Road distances from DOC, fuel and toilets, winter chains and avalanche closures as DOC and NZTA state them, and where you can camp.",
+      "Queenstown to Milford Sound is about 4.5 hours of driving each way without stops, which is DOC's figure. Visit Fiordland gives 170 km and 2 hours from Queenstown to Te Anau on State Highways 6 and 94, and it is then 120 km up the Milford Road, where DOC says to allow about 2.5 hours. DOC calls it a nine-hour return drive from Queenstown, which you can leave to a professional by taking a coach. Below are the route, a table of Milford Road distances from DOC, fuel and toilets, winter chains and avalanche closures as DOC and NZTA state them, and where you can camp.",
     sections: [
       s("Queenstown to Milford Sound: distance and time", [
-        "Visit Fiordland gives Queenstown to Te Anau as 170 km and Te Anau to Milford Sound as 120 km, each with 2 hours of driving allowed. Added together that is 290 km and about 4 hours one way, which is this page's own arithmetic; DOC's figure for the return trip from Queenstown is 600 km and 12 to 14 hours, a little over the 580 km the same sums give. DOC says Te Anau to Milford and back is 240 km and needs an eight hour day if you want the scenic stops, short walks and a boat cruise.",
-        "The times are for driving only. Visit Fiordland says the Milford Road drive can be done in 2 hours but suggests leaving at least 3 to 4 hours, and that you should allow 30 minutes to park and reach the cruise terminal, with check-in 20 minutes before departure. It adds that if you think you will miss your cruise you can usually be accommodated on a later one, so there is no need to take risks on the road.",
-      ], ["170 km to Te Anau, then 120 km to Milford", "About 4 hours each way, by this page's sums", "DOC advises starting from Te Anau"]),
+        "Visit Fiordland gives Queenstown to Te Anau as 170 km with 2 hours of driving allowed, and Te Anau to Milford Sound as 120 km, which makes 290 km one way. DOC's times without stops are about 4.5 hours from Queenstown to Milford Sound and about 2.5 hours from Te Anau to Milford Sound. DOC also says the journey takes longer than many visitors expect, so allow more time than journey planners advise.",
+        "The times are for driving only. Visit Fiordland says the Milford Road drive can be done in 2 hours but suggests leaving at least 3 to 4 hours. If you are taking a cruise, DOC says to allow one hour for parking and walking to the visitor terminal.",
+      ], ["170 km to Te Anau, then 120 km to Milford", "About 4.5 hours each way without stops", "A coach saves the nine-hour return"]),
       s("The route: Queenstown, Te Anau and the Milford Road", [
         "DOC and Visit Fiordland both give State Highway 6 and State Highway 94 as the way from Queenstown to Te Anau. Visit Fiordland describes it as a scenic journey along Lake Wakatipu and through rural Southland, and calls the Milford Road (State Highway 94) the only road access to Milford Sound. DOC calls Te Anau the nearest town with facilities and says Milford Sound has limited facilities.",
-        "DOC suggests planning the return trip from Te Anau, and a night in town turns the 120 km into an early start rather than the end of a long day. The Fiordland camping road trip guide covers Te Anau and the lakes. Two Great Walks meet the road: DOC points to a half day walk on the Routeburn Track from The Divide to Key Summit, and the Routeburn and Milford Track guides cover those walks' bookings and huts. Visit Fiordland suggests a coach tour if you are at all concerned about the drive, and DOC says to take a bus if you are not confident in winter conditions.",
+        "A night in Te Anau turns the 120 km into an early start rather than the end of a long day. The Fiordland camping road trip guide covers Te Anau and the lakes. Two Great Walks meet the road: DOC points to a half day walk on the Routeburn Track from The Divide to Key Summit, and the Routeburn and Milford Track guides cover those walks' bookings and huts. Visit Fiordland suggests a coach tour if you are at all concerned about the drive, and DOC says to take a bus if you are not confident in winter conditions.",
       ], ["State Highways 6 and 94 from Queenstown", "Te Anau is the last town with facilities", "A coach is an option, per DOC and Visit Fiordland"]),
       s("The Milford Road: stops and distances from Te Anau", [
         "The table lists the distances DOC gives north of Te Anau for the campsites and walks on the road. The Homer Tunnel is between the Cascade Creek and Chasm entries: DOC says it is 1.2 km long, 945 m above sea level, about 3.81 m tall and steeply downhill towards Milford, and that traffic lights over summer peak periods can cause delays of up to 20 minutes. DOC gives no distance from Te Anau for the tunnel.",
@@ -211,7 +211,7 @@ export const driveGuideArticles: Article[] = [
     ],
     sources: [
       { label: "DOC: Milford Road/Milford Sound area", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/places-to-go/milford-road-milford-sound-area/" },
-      { label: "DOC: Milford Road tips for drivers", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/places-to-go/milford-road-milford-sound-area/milford-road-tips-for-drivers/" },
+      { label: "DOC: Milford Road journey tips", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/places-to-go/milford-sound-piopiotahi-area/milford-road-journey-tips/" },
       { label: "DOC: Fiordland National Park, getting there", url: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/getting-there/" },
       { label: "Visit Fiordland: getting to Fiordland", url: "https://www.fiordland.org.nz/plan/getting-to-fiordland/" },
       { label: "Visit Fiordland: the Milford Road", url: "https://www.fiordland.org.nz/visit/milford-road/" },
