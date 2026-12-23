@@ -10,3 +10,5 @@
 | Cruise check-in | https://www.fiordland.org.nz/visit/milford-road/ | No longer mentions 30 minutes to park, check-in 20 minutes before or later cruises |
 
 The old DOC tips for drivers address now redirects to the national park page. Earlier research: docs/growth/walks-drives/queenstown-to-milford-sound-drive-guide-facts.md.
+
+The guide says 2 to 2.5 hours without stops for Te Anau to Milford Sound, because official figures differ: DOC journey tips about 2.5 hours, Visit Fiordland and the DOC area page about 2 hours.
