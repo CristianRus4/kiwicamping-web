@@ -325,7 +325,9 @@
     "best-beach-campsites-new-zealand": "Untuk pantai di laluan anda, <a>aplikasi KiwiCamping</a> memetakan tapak perkhemahan DOC dan taman percutian di sepanjang pantai dengan kemudahan dan yuran setiap tapak, supaya anda dapat melihat yang mana terletak di hujung jalan kerikil.",
     "camping-napier-hawkes-bay": "Untuk menyusun malam anda di Napier, <a>aplikasi KiwiCamping</a> menunjukkan taman percutian, dump station dan kawasan perkhemahan bebas di sekitar Hawke's Bay dengan jarak dari satu perhentian ke perhentian berikutnya.",
     "camping-in-nelson": "Untuk menyusun satu malam di pantai, lembah atau tasik di sekitar Nelson, <a>aplikasi KiwiCamping</a> menunjukkan taman percutian, tapak perkhemahan DOC dan dump station pada satu peta dengan jarak antara perhentian anda.",
-    "camping-in-whangarei": "Bandingkan tapak perkhemahan di Tutukaka Coast, Bream Bay dan di pekan pada satu peta dalam <a>aplikasi KiwiCamping</a> sebelum anda memilih sebelah Whangārei."
+    "camping-in-whangarei": "Bandingkan tapak perkhemahan di Tutukaka Coast, Bream Bay dan di pekan pada satu peta dalam <a>aplikasi KiwiCamping</a> sebelum anda memilih sebelah Whangārei.",
+    "camping-in-te-anau": "Untuk memilih antara taman di pekan, Manapouri dan kem di Milford Road, <a>aplikasi KiwiCamping</a> memetakan kesemuanya dengan jarak pemanduan dari setiap satu ke perhentian Fiordland anda yang seterusnya.",
+    "camping-in-twizel": "Untuk menimbang tapak tasik di Ruataniwha dengan satu malam di White Horse Hill, <a>aplikasi KiwiCamping</a> menunjukkan kedua-duanya pada satu peta bersama jarak pemanduan antara perhentian Twizel anda."
   },
   "pages": {
     "support": {
@@ -46177,6 +46179,647 @@
         },
         {
           "label": "Penghalaan OSRM pada data OpenStreetMap (dikira 22 Disember 2026)"
+        }
+      ]
+    },
+    "camping-in-te-anau": {
+      "title": "Berkhemah di Te Anau 2027: Taman Percutian, Tapak DOC dan Manapouri",
+      "description": "Berkhemah di Te Anau pada 2027: taman percutian di pekan dari $75 berelektrik untuk dua orang pada satu malam Februari, Manapouri dari $58, kem DOC di Milford Road dan di Mavora, serta peraturan anjing.",
+      "region": "Southland",
+      "imageAlt": "Tepi tasik Te Anau, dengan laluan papan kayu dan bangku di sebelah pantai kerikil, sebuah bot kecil berlabuh di luar pantai dan bukit berhutan di bawah awan di seberang tasik",
+      "intro": "Berkhemahlah di Te Anau Top 10 atau Tasman Holiday Parks jika anda mahu berjalan kaki ke pekan, di Te Anau Lakeview jika anda mahu tasik di seberang jalan, dan di Manapouri jika anda mahu tempat yang lebih sunyi dengan harga lebih murah. Untuk dua orang dewasa pada satu malam Februari, tapak di pekan berharga dari $70 tanpa elektrik hingga $95 berelektrik. Tapak perkhemahan DOC bermula kira-kira 20 minit ke atas di Milford Road, dan Te Anau ialah tempat untuk tidur sebelum dan selepas Milford Sound.",
+      "sections": [
+        {
+          "heading": "Memilih tapak perkhemahan di Te Anau",
+          "body": [
+            "Pilih taman di pekan untuk kemudahan, Manapouri untuk harga dan ketenangan, dan DOC untuk hutan dan sungai. Anda tidak boleh berkhemah bebas di Te Anau, jadi tempat letak kereta kosong di tepi tasik bukan pilihan. Panduan <a data-guide=\"freedom-camping-new-zealand-guide\">perkhemahan bebas</a> di Te Anau kami ada peraturannya.",
+            "Harga <a data-guide=\"holiday-parks-new-zealand-guide\">taman percutian</a> ialah harga yang ditunjukkan pada halaman tempahan setiap taman pada 23 Disember 2026 untuk satu malam pada 16 Februari 2027, dan ia berubah mengikut tarikh. Jarak adalah dengan kereta dari pusat Te Anau."
+          ],
+          "tips": [
+            "Pekan: berjalan kaki ke makan malam",
+            "Manapouri: lebih murah dan sunyi",
+            "DOC: tempah sebelum pergi"
+          ],
+          "table": {
+            "caption": "Tapak perkhemahan di dan sekitar Te Anau, harga untuk dua orang dewasa semalam. Fiordland Great Views ialah kadarnya untuk penginapan dua malam dari 16 Februari 2027. Harga DOC ialah bayaran dewasa untuk dua orang.",
+            "head": [
+              "Tapak",
+              "Berelektrik",
+              "Tanpa elektrik",
+              "Pemanduan",
+              "Anjing"
+            ],
+            "rows": [
+              [
+                "Te Anau Top 10",
+                "$92 hingga $95",
+                "$80",
+                "Kurang daripada 500 m",
+                "Mengikut persetujuan"
+              ],
+              [
+                "Tasman Holiday Parks Te Anau",
+                "$80",
+                "$70",
+                "Kurang daripada 500 m",
+                "Dibenarkan di tapak"
+              ],
+              [
+                "Te Anau Lakeview",
+                "$75",
+                "$70",
+                "Kira-kira 2 km",
+                "Tidak pada 20 Disember hingga 14 Januari"
+              ],
+              [
+                "Fiordland Great Views",
+                "$75",
+                "$70",
+                "Kira-kira 3 km",
+                "Tanya pihak taman"
+              ],
+              [
+                "Manapouri Holiday Park",
+                "$58",
+                "$52",
+                "Kira-kira 22 km, 20 min",
+                "E-mel dahulu"
+              ],
+              [
+                "DOC Henry Creek",
+                "Tiada",
+                "$36",
+                "Kira-kira 24 km, 20 min",
+                "Tidak dibenarkan"
+              ],
+              [
+                "DOC Cascade Creek",
+                "Tiada",
+                "$36",
+                "Kira-kira 75 km, 1 j",
+                "Tidak dibenarkan"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "Tiada",
+                "$20",
+                "Kira-kira 62 km, 1 j 40 min",
+                "Dengan tali"
+              ],
+              [
+                "DOC Lake Monowai",
+                "Tiada",
+                "Percuma",
+                "Kira-kira 71 km, 1 j 15 min",
+                "Tidak dibenarkan"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Taman percutian di pekan",
+          "body": [
+            "Te Anau Top 10 di 15 Luxmore Drive hanya sejalan kaki singkat dari restoran, pasar raya dan tepi tasik, dengan tapak berelektrik dan tanpa elektrik, pondok percutian dan unit, tub air panas dan sauna, taman permainan dan <a data-guide=\"camping-wastewater-rubbish-new-zealand\">dump station</a>. Ia meminta anda menghubungi pihak taman sebelum membawa anjing, dan melarang anjing masuk ke dalam bangunan. Tasman Holiday Parks, yang juga dekat dengan tasik, mempunyai tapak berelektrik dan tapak khemah, dump point, daftar masuk dari pukul 2 petang dan daftar keluar selewat-lewatnya pukul 10 pagi.",
+            "Te Anau Lakeview, di 77 Manapouri Te Anau Highway, terletak di tepi tasik, di jalan ke selatan menuju Manapouri. Ia mempunyai tapak berelektrik dan tapak khemah, motel dan pondok percutian, sebuah kedai, taman permainan dan dump station, serta menyewakan peralatan dapur pada harga $5 sebakul. Peraturan anjingnya ketat: anjing mesti berada di kawasan yang ditetapkan, dengan tali dan tidak boleh ditinggalkan sendirian, dan tiada anjing dibenarkan dari 20 Disember hingga 14 Januari.",
+            "Fiordland Great Views terletak di tanah tinggi kira-kira empat minit dengan kereta dari tepi tasik, di sebelah Upukerora River, dengan tapak berelektrik dan tanpa elektrik yang terlindung, pondok percutian, motel taman dan dump station. Ia pilihan yang baik jika anda lebih suka memandang gunung daripada berjalan kaki ke kedai. Pada tarikh yang kami semak harganya, ia memerlukan sekurang-kurangnya dua malam."
+          ],
+          "tips": [
+            "Top 10 dan Tasman: paling dekat dengan pekan",
+            "Lakeview: di tepi tasik",
+            "Great Views: sungai dan gunung"
+          ]
+        },
+        {
+          "heading": "Manapouri: pilihan yang lebih sunyi",
+          "body": [
+            "Manapouri <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> di 86 Cathedral Drive ialah pilihan jika Te Anau terasa sesak atau mahal. Ia ialah taman yang diusahakan oleh keluarga di tepi Lake Manapouri, kira-kira 22 km dan 20 minit ke selatan, dengan tapak berelektrik pada harga $58 dan tapak tanpa elektrik pada harga $52 pada 16 Februari 2027, serta pondok percutian dan kotej. Taman itu menyatakan ia 20 minit berjalan kaki dari Pearl Harbour, tempat pelayaran Doubtful Sound bertolak.",
+            "Kekurangannya ialah pemanduan: Milford Sound 20 minit lebih jauh setiap hala dari sini. Menginaplah di Manapouri untuk Doubtful Sound atau hari yang santai, dan di Te Anau pada malam sebelum Milford."
+          ],
+          "tips": [
+            "Kira-kira 20 minit ke selatan",
+            "Sesuai untuk Doubtful Sound",
+            "Tambah 40 minit pada hari ke Milford"
+          ]
+        },
+        {
+          "heading": "Tapak perkhemahan DOC berhampiran Te Anau",
+          "body": [
+            "Kem DOC yang paling dekat dengan pekan terletak di Milford Road, dan pada musim panas anda perlu menempah untuknya. Henry Creek yang pertama, 23 km ke utara mengikut ukuran DOC, sebuah tapak perkhemahan standard di tepi Lake Te Anau dengan 30 tapak dan ruang untuk van camper. Lebih jauh ke atas ialah Walker Creek (47 km), Totara (50 km, sesuai untuk kenderaan yang lebih besar), Deer Flat (62 km), Kiosk Creek (63 km), Upper Eglinton (68 km, tidak sesuai untuk van besar) dan Cascade Creek (71 km), yang terbesar dengan 140 tapak. Kesemuanya mengenakan bayaran $18 seorang dewasa dan $9 seorang kanak-kanak, tidak menyimpan ruang untuk mereka yang tiba tanpa tempahan dan tidak membenarkan anjing. Henry Creek melarang unggun api, dan Deer Flat pernah mengalami banjir berulang kali.",
+            "Jauh dari Milford Road, Mavora Lakes mempunyai 60 tapak di antara dua tasik, kira-kira satu jam 40 minit perjalanan di atas jalan batu kerikil dari State Highway 94. Kosnya $10 seorang dewasa dan $5 seorang kanak-kanak, ia menerima anjing dengan tali dan memerlukan tempahan, terutamanya dari Disember hingga Februari. Lake Monowai ialah kem asas percuma dengan lima tapak, siapa cepat dia dapat. Brod Bay, di Kepler Track, ialah tapak perkhemahan Great Walk yang dicapai dengan berjalan kaki, $28 seorang dewasa untuk rakyat Selandia Baharu dan $42 untuk pelawat antarabangsa dari 27 Oktober hingga 30 April.",
+            "Untuk bermalam di Milford Sound sendiri, Milford Sound Lodge mempunyai 20 tapak van camper berelektrik dan menyatakan tapak itu biasanya penuh dari Oktober hingga April, jadi tempah berbulan-bulan lebih awal. Panduan memandu <a data-guide=\"queenstown-to-milford-sound-drive-guide\">Queenstown ke Milford Sound</a> kami ada maklumat jalan, bahan api dan perhentian."
+          ],
+          "tips": [
+            "Henry Creek: paling dekat dengan pekan",
+            "Cascade Creek: 140 tapak",
+            "Mavora: anjing dengan tali"
+          ]
+        },
+        {
+          "heading": "Aktiviti di Te Anau dari tapak perkhemahan anda",
+          "body": [
+            "Mulakan di tasik, yang tidak dikenakan bayaran. Te Anau Bird Sanctuary percuma pada waktu siang, di tepi tasik kira-kira 20 minit berjalan kaki dari Fiordland National Park Visitor Centre, dan di situlah anda boleh melihat takahē. Tempat letak kereta Kepler Track di pintu kawalan ialah permulaan laluan sepanjang 5.6 km, 1 jam 30 minit setiap hala di tepi tasik ke Brod Bay, cara mudah untuk mencuba Great Walk. Mulai 14 Disember 2026, tempat letak kereta di sana berharga $2.50 setiap setengah jam, hingga $20 sehari.",
+            "Lawatan gua cacing bercahaya Te Anau oleh RealNZ bertolak dari 85 Lakefront Drive, mengambil masa 2.5 jam termasuk pelayaran di tasik, dan berharga dari $154. Gua itu sejuk, melibatkan membongkok dan menaiki tangga, serta ada satu bahagian yang perlu senyap dan mungkin sukar bagi kanak-kanak kecil. Pada hari hujan, itu dan pusat pelawat ialah pilihan yang selamat. Untuk berenang, semak Can I Swim Here di laman web LAWA terlebih dahulu."
+          ],
+          "tips": [
+            "Santuari burung: percuma",
+            "Berjalan sehari Kepler ke Brod Bay",
+            "Gua cacing bercahaya: 2.5 jam"
+          ]
+        },
+        {
+          "heading": "Milford Sound dan berapa lama untuk menginap",
+          "body": [
+            "Menginaplah dua atau tiga malam: satu hari akan digunakan untuk Milford Sound. Jaraknya kira-kira 120 km dari Te Anau dan kira-kira 2 hingga 2.5 jam setiap hala tanpa berhenti, tanpa bahan api di sepanjang jalan, jadi isi penuh di pekan pada malam sebelumnya. Jika anda meletak kenderaan di Deepwater Basin di Milford, DOC mengenakan $3.50 setiap setengah jam, hingga $35 sehari, mulai 14 Disember 2026. Salji musim sejuk dan risiko runtuhan salji boleh menutup jalan, jadi semak perancang perjalanan NZTA sebelum anda pergi.",
+            "Te Anau kira-kira 170 km dan 2 j 15 min dari Queenstown dengan kereta. Jika anda meneruskan perjalanan, panduan lawatan jalan raya perkhemahan Fiordland kami menghubungkan tasik-tasiknya, dan Southern Scenic Route membawa anda ke selatan hingga Invercargill. Sudah menempah Milford Track? <a data-guide=\"milford-track-2026-27-huts-booking-fees\">Panduan Milford Track</a> kami meliputi pondok trek, dan anda boleh meninggalkan van atau kereta di pekan."
+          ],
+          "tips": [
+            "Isi penuh di Te Anau",
+            "Dua atau tiga malam",
+            "Semak jalan dahulu"
+          ]
+        },
+        {
+          "heading": "Cuaca Te Anau dan bila untuk berkhemah",
+          "body": [
+            "Januari dan Februari ialah bulan paling panas, tetapi jangkakan malam yang sejuk dan hujan pada bila-bila masa. Stesen NIWA di Manapouri mewakili Te Anau di sini, dan Milford Sound ditunjukkan untuk menjelaskan perkara itu: hujannya beberapa kali ganda lebih banyak, jadi bawa baju hujan untuk perjalanan sehari walaupun pekan kering.",
+            "Disember hingga Februari ialah tempoh yang sibuk. Menjelang akhir Disember, Te Anau Lakeview sudah tiada tapak untuk Jumaat 29 Januari, jadi tempah taman di pekan dan kem DOC sebaik sahaja tarikh anda ditetapkan. <a data-guide=\"sandflies-new-zealand-camping\">Lalat pasir</a> memang ada di Fiordland, jadi bawa penghalau serangga."
+          ],
+          "tips": [
+            "Paling panas pada Januari dan Februari",
+            "Milford jauh lebih basah",
+            "Tempah awal untuk musim panas"
+          ],
+          "table": {
+            "caption": "Normal iklim NIWA, 1991 hingga 2020, dibundarkan: purata suhu tertinggi dan terendah harian, dan hujan bulanan.",
+            "head": [
+              "Bulan",
+              "Manapouri tertinggi / terendah",
+              "Hujan Manapouri",
+              "Milford tertinggi / terendah",
+              "Hujan Milford"
+            ],
+            "rows": [
+              [
+                "Disember",
+                "19 / 7 °C",
+                "97 mm",
+                "19 / 10 °C",
+                "585 mm"
+              ],
+              [
+                "Januari",
+                "21 / 9 °C",
+                "89 mm",
+                "20 / 11 °C",
+                "667 mm"
+              ],
+              [
+                "Februari",
+                "21 / 8 °C",
+                "85 mm",
+                "20 / 11 °C",
+                "467 mm"
+              ],
+              [
+                "Mac",
+                "18 / 6 °C",
+                "83 mm",
+                "19 / 9 °C",
+                "571 mm"
+              ],
+              [
+                "April",
+                "15 / 4 °C",
+                "85 mm",
+                "16 / 7 °C",
+                "528 mm"
+              ],
+              [
+                "Julai",
+                "8 / 0 °C",
+                "94 mm",
+                "9 / 2 °C",
+                "468 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Merancang perkhemahan di Te Anau dalam KiwiCamping",
+          "body": [
+            "KiwiCamping memetakan taman percutian, <a data-guide=\"doc-campsites-new-zealand-guide\">tapak perkhemahan DOC</a> dan dump station di sekitar Te Anau, Manapouri dan Milford Road. Tambah malam anda pada perjalanan mengikut urutan dan ia menunjukkan jarak antara setiap pasangan perhentian serta ramalan cuaca untuk setiap perhentian.",
+            "Aplikasi ini tidak menyimpan <a data-guide=\"freedom-camping-rules-new-zealand\">peraturan perkhemahan bebas</a> majlis, jadi semak halaman majlis dan papan tanda sebelum anda meletak kenderaan. Ia ialah aplikasi iPhone."
+          ],
+          "tips": [
+            "Perhentian mengikut urutan pemanduan",
+            "Ramalan di setiap perhentian",
+            "Tempah dengan taman atau DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Di manakah tempat terbaik untuk berkhemah di Te Anau?",
+          "Untuk berjalan kaki ke kedai, pilih Te Anau Top 10 atau Tasman Holiday Parks, kedua-duanya dalam lingkungan 500 m dari pusat pekan. Untuk tasik di seberang jalan dan harga yang lebih rendah, pilih Te Anau Lakeview. Untuk ruang dan pemandangan gunung, pilih Fiordland Great Views. Untuk tasik yang lebih sunyi, pilih Manapouri Holiday Park, kira-kira 20 minit jauhnya."
+        ],
+        [
+          "Berapakah kos berkhemah di Te Anau?",
+          "Untuk dua orang dewasa pada 16 Februari 2027, tapak berelektrik berharga $75 hingga $95 dan tapak tanpa elektrik $70 hingga $80 di pekan. Manapouri Holiday Park berharga $58 untuk tapak berelektrik dan $52 untuk tapak tanpa elektrik, Henry Creek DOC ialah $36 dan Lake Monowai percuma."
+        ],
+        [
+          "Adakah ada perkhemahan percuma di Te Anau?",
+          "Tidak. Pekan dan tanah DOC di sebelahnya ditutup kepada perkhemahan bebas. Tapak DOC percuma yang terdekat dalam jadual kami ialah di Lake Monowai, kira-kira 70 km jauhnya. Panduan perkhemahan bebas di Te Anau kami ada peraturannya."
+        ],
+        [
+          "Bolehkah berkhemah di Te Anau bersama anjing?",
+          "Boleh, tetapi dengan had. Tasman Holiday Parks menerima anjing di tapak, Te Anau Top 10 menerimanya mengikut persetujuan di luar tarikh larangan, dan Te Anau Lakeview mempunyai kawasan anjing tetapi melarang anjing dari 20 Disember hingga 14 Januari. Anjing tidak dibenarkan di tapak perkhemahan Fiordland National Park."
+        ],
+        [
+          "Berapa hari anda perlukan di Te Anau?",
+          "Dua atau tiga malam. Beri satu hari penuh untuk Milford Sound, satu untuk tasik bersama santuari burung, gua cacing bercahaya atau berjalan sehari di Kepler Track, dan hari ketiga jika anda mahu ke Doubtful Sound dari Manapouri."
+        ],
+        [
+          "Patutkah anda menginap di Te Anau atau Queenstown untuk Milford Sound?",
+          "Te Anau. Jaraknya kira-kira 120 km dari Milford Sound, berbanding kira-kira 290 km dari Queenstown, jadi anda memulakan pemanduan lebih awal dan menamatkannya dengan kurang letih."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Te Anau Top 10 Holiday Park"
+        },
+        {
+          "label": "Te Anau Top 10: halaman tempahan"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau: halaman tempahan"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: kemudahan"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: halaman tempahan"
+        },
+        {
+          "label": "Fiordland Great Views Holiday Park"
+        },
+        {
+          "label": "Manapouri Holiday Park"
+        },
+        {
+          "label": "Milford Sound Lodge: taman van camper"
+        },
+        {
+          "label": "DOC: Tapak Perkhemahan Henry Creek"
+        },
+        {
+          "label": "DOC: Tapak Perkhemahan Cascade Creek"
+        },
+        {
+          "label": "DOC: Tapak Perkhemahan Mavora Lakes"
+        },
+        {
+          "label": "DOC: Tapak Perkhemahan Monowai"
+        },
+        {
+          "label": "DOC: Tapak Perkhemahan Brod Bay"
+        },
+        {
+          "label": "DOC: Kepler Track"
+        },
+        {
+          "label": "DOC: Te Anau Bird Sanctuary"
+        },
+        {
+          "label": "DOC: tempat letak kereta berbayar"
+        },
+        {
+          "label": "RealNZ: Te Anau Glowworm Caves"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: data iklim, normal 1991 hingga 2020"
+        },
+        {
+          "label": "Penghalaan OSRM pada OpenStreetMap (dikira pada 23 Disember 2026)"
+        }
+      ]
+    },
+    "camping-in-twizel": {
+      "title": "Berkhemah di Twizel 2027: Taman Percutian, Tapak Perkhemahan DOC dan Mount Cook",
+      "description": "Berkhemah di Twizel pada 2027: tapak berelektrik $55 hingga $60 untuk satu malam akhir Januari, perkhemahan DOC percuma di Lake Poaka dan Temple, Lake Ōhau, serta White Horse Hill di Aoraki Mount Cook.",
+      "region": "Canterbury",
+      "imageAlt": "Lake Ruataniwha berhampiran Twizel pada hari cerah, dengan serumpun pokok willow dan poplar di tepi air dan bukit rumput tussock perang di belakangnya",
+      "intro": "Berkhemahlah di Lake Ruataniwha Holiday Park jika anda mahu tasik di sebelah, di Twizel Holiday Park jika anda mahu berjalan kaki ke kedai, dan di tapak perkhemahan DOC seperti Lake Poaka atau Lake Middleton jika tandas lubang dan pemandangan sudah memadai. Tapak berelektrik di dua taman bandar itu berharga $55 hingga $60 semalam pada 22 Januari 2027, dan dua perkhemahan DOC dalam jarak sejam tidak mengenakan bayaran. Aoraki Mount Cook kira-kira 65 km di hujung jalan, jadi Twizel juga sesuai sebagai pangkalan jika tapak perkhemahan di gunung itu penuh.",
+      "sections": [
+        {
+          "heading": "Memilih tapak perkhemahan di Twizel",
+          "body": [
+            "Pilih mengikut keperluan anda pada waktu malam: elektrik dan pancuran air panas bermakna <a data-guide=\"holiday-parks-new-zealand-guide\">taman percutian</a>, malam yang murah dan tenang bermakna DOC, dan permulaan awal di Laluan Hooker Valley bermakna bermalam di gunung. Jadual ini memuatkan perkhemahan yang terkenal dari tengah pekan hingga Lake Ōhau dan Aoraki.",
+            "Harga untuk dua orang dewasa semalam, disemak pada 23 Disember 2026, dan masa memandu ialah dengan kereta dari pusat Twizel. Beri masa lebih lama dengan van camper, terutamanya di jalan kerikil ke Temple."
+          ],
+          "tips": [
+            "Pekan atau tasik: taman percutian",
+            "Paling murah: DOC",
+            "Berjalan awal: White Horse Hill"
+          ],
+          "table": {
+            "caption": "Perkhemahan di dalam dan sekitar Twizel. Harga taman percutian untuk Twizel dan Lake Ruataniwha adalah untuk malam 22 Januari 2027. Harga Glentanner ialah kadar permulaannya. Harga DOC ialah yuran dewasa 2026-27 untuk dua orang.",
+            "head": [
+              "Perkhemahan",
+              "Dua orang dewasa semalam",
+              "Memandu dari Twizel",
+              "Anjing"
+            ],
+            "rows": [
+              [
+                "Twizel Holiday Park",
+                "Berelektrik $60, tanpa elektrik $50",
+                "Kira-kira 1 km",
+                "Tanya taman"
+              ],
+              [
+                "Lake Ruataniwha Holiday Park",
+                "Berelektrik $55",
+                "Kira-kira 5 km, 10 min",
+                "Dibenarkan"
+              ],
+              [
+                "DOC Lake Poaka",
+                "Percuma",
+                "Kira-kira 11 km, 15 min",
+                "Tidak dibenarkan"
+              ],
+              [
+                "DOC Lake Middleton, Lake Ōhau",
+                "$20",
+                "Kira-kira 30 km, 35 min",
+                "Dengan tali"
+              ],
+              [
+                "DOC Round Bush, Lake Ōhau",
+                "Percuma",
+                "Kira-kira 40 km, 55 min",
+                "Tidak dibenarkan"
+              ],
+              [
+                "DOC Temple",
+                "Percuma",
+                "Kira-kira 53 km, 1 jam 30 minit",
+                "Dengan tali"
+              ],
+              [
+                "Glentanner, Lake Pukaki",
+                "Dari $86 berelektrik, $74 tanpa elektrik",
+                "Kira-kira 43 km, 35 min",
+                "Tanya taman"
+              ],
+              [
+                "DOC White Horse Hill, Aoraki",
+                "$40",
+                "Kira-kira 66 km, 55 min",
+                "Tidak dibenarkan"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dua taman percutian di Twizel",
+          "body": [
+            "Twizel <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> di 122 Mackenzie Drive ialah yang lebih kecil dan lebih tenang, dekat dengan tengah pekan. Ia mempunyai tapak berelektrik dan tanpa elektrik, kabin, unit dan kotej, dapur perkhemahan (bawa periuk dan perkakas sendiri), pancuran air, dobi, sewaan basikal dan dump point yang digunakan tetamu van camper tanpa bayaran tambahan. Halaman tempahannya meletakkan harga tapak berelektrik $60 dan tapak tanpa elektrik $50 bagi 22 Januari 2027, dengan kadar $40 untuk pendaki dan penunggang basikal tanpa kereta. Daftar masuk bermula pukul 2 petang.",
+            "Lake Ruataniwha Holiday Park, di 53 Freda Du Faur Avenue di tepi tasik, menggelar dirinya yang terbesar di Twizel, dengan 50 ekar dikelilingi pokok pain. Terdapat tapak berelektrik dan tapak khemah, kabin, lodge dan motel, dapur, dobi syiling, kedai perkhemahan serta basikal air dan kanu untuk disewa. Tapak berelektrik berharga $55 pada 22 Januari 2027. Tapak khemah tidak diperuntukkan, jadi tiba awal pada minggu yang sibuk. Daftar masuk bermula pukul 3 petang, dan taman itu menyatakan hanya tetamu yang mempunyai tempahan boleh masuk pada tempoh puncak.",
+            "Tempah kedua-duanya jauh lebih awal untuk musim panas. Menjelang 23 Disember, setiap kabin dan unit di Twizel Holiday Park sudah ditempah untuk hujung minggu 22 hingga 24 Januari, manakala tapak masih ada. Kedua-dua taman juga menetapkan syarat pembatalan yang lebih ketat sekitar Krismas, jadi bacalah syarat itu sebelum anda membayar deposit."
+          ],
+          "tips": [
+            "Dump point untuk tetamu di Twizel Holiday Park",
+            "Ruataniwha: anjing dialu-alukan, tidak di dalam bangunan",
+            "Kabin habis dahulu"
+          ]
+        },
+        {
+          "heading": "Tapak perkhemahan DOC percuma dan murah berhampiran Twizel",
+          "body": [
+            "Lake Poaka ialah perkhemahan DOC yang paling dekat: tapak asas percuma untuk 30 khemah dengan tandas lubang, di antara tasik dan terusan Pukaki. Belok dari State Highway 8 ke jalan persendirian di sebelah utara terusan Pukaki dan ikut sejauh 2.5 km, perlahan-lahan, di atas kerikil yang longgar dan beralun. Tempoh penginapan dihadkan kepada empat malam, dan anjing serta api tidak dibenarkan.",
+            "Lake Middleton ialah yang mengenakan bayaran semalam, $10 seorang dewasa dan $5 seorang kanak-kanak dari 1 Oktober hingga Paskah, dan percuma pada sepanjang tahun selebihnya. Ia terletak di tepi tasik kecil bersebelahan Lake Ōhau, 17 km di Lake Ohau Road dari simpang 13 km ke selatan Twizel. Siapa cepat dia dapat, anjing boleh dibawa dengan tali dan api tidak dibenarkan. Lebih jauh di jalan yang sama ialah Round Bush, perkhemahan percuma dengan 20 tapak khemah di dalam hutan beech di tepi tasik (paling lama empat malam, tiada anjing, tiada api), dan Temple, tapak percuma untuk 30 khemah di hujung <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">jalan kerikil</a>, tempat api dibenarkan hanya di dalam tempat api dan hanya apabila tiada larangan api.",
+            "Tiada satu pun daripada keempatnya menerima tempahan, jadi sediakan pilihan kedua untuk hujung minggu yang cerah. DOC mempunyai amaran kawalan wallaby 1080 di sebahagian Ruataniwha Conservation Park, jadi semak makluman DOC sebelum anda membawa anjing berjalan di sana."
+          ],
+          "tips": [
+            "Poaka: percuma, 15 minit",
+            "Middleton: $20 untuk dua orang pada musim panas",
+            "Siapa cepat dia dapat"
+          ]
+        },
+        {
+          "heading": "Berkhemah berhampiran Aoraki Mount Cook",
+          "body": [
+            "Tapak Perkhemahan White Horse Hill milik DOC ialah satu-satunya perkhemahan di dalam taman negara, di permulaan Laluan Hooker Valley, dan anda patut menempahnya sebelum memandu ke atas. Ia mempunyai 72 tapak khemah dan tapak tanpa elektrik pada $20 seorang dewasa dan $10 seorang kanak-kanak, air terawat, pondok memasak dan tandas, tetapi tiada elektrik dan pancuran air. Pancuran air panas dikendalikan kad terletak 2.5 km jauhnya di Aoraki Mount Cook Village. DOC menyatakan ia sering penuh sepanjang tahun, paling sibuk dari Krismas hingga pertengahan Februari, dan tidak menyimpan ruang untuk ketibaan tanpa tempahan. Anjing, dron dan api diharamkan.",
+            "Glentanner Park Centre di tepi Lake Pukaki, 18 km sebelum taman negara itu, ialah tempat untuk elektrik. Kadar permulaannya ialah $43 seorang dewasa untuk tapak berelektrik dan $37 untuk tapak tanpa elektrik, dengan kanak-kanak berumur 2 hingga 14 tahun separuh daripada kadar itu. Ia tiada <a data-guide=\"camping-wastewater-rubbish-new-zealand\">dump station</a>, bahan api atau kedai runcit, jadi lakukan ketiga-tiganya di Twizel dalam perjalanan.",
+            "Tempat letak kereta kini berbayar di permulaan laluan. Tempat letak kereta White Horse Hill ialah $2.50 setengah jam dan $25 sehari selepas 20 minit percuma, dan mulai 14 Disember 2026 tempat letak kereta Tasman Glacier ialah $2.50 setengah jam dan $20 sehari selepas 10 minit percuma. Pekhemah yang telah menempah di White Horse Hill mengelak bayaran itu dengan meletakkan kenderaan di kawasan tapak perkhemahan. Berkhemah semalaman di tempat letak kereta tidak dibenarkan. Panduan <a data-guide=\"camping-base-hooker-valley-aoraki-mount-cook\">pangkalan perkhemahan Hooker Valley</a> kami menerangkan laluan jalan kaki dan tempat tidur untuknya."
+          ],
+          "tips": [
+            "White Horse Hill: tempah dahulu",
+            "Glentanner: elektrik, tiada dump station",
+            "Bayar di tempat letak kereta"
+          ]
+        },
+        {
+          "heading": "Van serba lengkap: tempat majlis membenarkan anda bermalam",
+          "body": [
+            "Mackenzie District membenarkan kenderaan <a data-guide=\"self-contained-campervan-green-warrant\">serba lengkap bersijil</a> di tapak bertanda, termasuk Pines di Lake Pukaki, Lake Wardell dan hujung barat Lake Ruataniwha, dan mengharamkan perkhemahan di tempat lain sekitar pekan. Api terbuka tidak dibenarkan di tapak itu. Sesetengah tapak majlis ditutup semasa Krismas dan hingga Januari, jadi baca papan tanda semasa anda tiba.",
+            "Panduan kami tentang <a data-guide=\"freedom-camping-twizel\">perkhemahan bebas di Twizel</a> memuatkan peraturan, kawasan yang ditutup dan denda. Jika anda berkhemah dalam khemah atau menggunakan van tanpa sijil, bermalamlah di salah satu perkhemahan dalam jadual."
+          ],
+          "tips": [
+            "Hanya serba lengkap bersijil",
+            "Baca papan tanda di setiap tapak",
+            "Tiada api terbuka"
+          ]
+        },
+        {
+          "heading": "Aktiviti di Twizel semasa berkhemah",
+          "body": [
+            "Yang terbaik di Twizel berada di luar pekan. Dari Twizel kira-kira 50 minit dengan kereta ke Laluan Hooker Valley, laluan berjalan kaki pergi balik 10 km selama kira-kira 3 jam yang merentasi jambatan gantung 189 m yang dibuka pada Julai 2026. Laluan Tasman Glacier View ialah pendakian curam pergi balik 30 minit ke pemandangan glasier dan tasiknya. Kedua-duanya tidak membenarkan anjing. DOC menghadkan jambatan Hooker yang pertama kepada 20 orang pada satu masa musim panas ini, jadi jangkakan sedikit menunggu.",
+            "Lebih dekat, Lake Ruataniwha sesuai untuk berkecimpung di air, dan Twizel Community Pool terbuka terletak di Market Place di sebelah pusat acara, jawapan yang baik pada petang yang panas bersama kanak-kanak. Semak Can I Swim Here di laman web LAWA sebelum anda berenang di tasik atau sungai, dan jauhi air selama 2 hingga 3 hari selepas hujan lebat. Kawasan Twizel berada dalam Aoraki Mackenzie International Dark Sky Reserve, jadi bawa pakaian berlapis yang hangat dan dongaklah ke langit selepas lampu perkhemahan dimatikan."
+          ],
+          "tips": [
+            "Hooker Valley: 10 km, kira-kira 3 jam",
+            "Kolam di Market Place",
+            "Melihat bintang pada malam yang cerah"
+          ]
+        },
+        {
+          "heading": "Cuaca Twizel dan waktu terbaik untuk berkhemah",
+          "body": [
+            "Januari dan Februari ialah bulan paling panas, tetapi malam kekal sejuk, jadi bawa beg tidur yang hangat walaupun pada pertengahan musim panas. NIWA tiada stesen di Twizel dalam purata ini, jadi gunakan Lake Tekapo, 58 km ke utara, untuk lembangan dan Mt Cook untuk gunung. Hujan ialah perbezaan besar: Aoraki menerima kira-kira sepuluh kali ganda lebih banyak pada Januari berbanding Tekapo, jadi hari kering di Twizel boleh menjadi hari hujan di White Horse Hill. Malam musim sejuk di lembangan berada di bawah takat beku."
+          ],
+          "tips": [
+            "Siang hangat, malam sejuk",
+            "Jauh lebih basah di gunung",
+            "Semak ramalan MetService"
+          ],
+          "table": {
+            "caption": "Normal iklim NIWA, 1991 hingga 2020, dibundarkan: purata suhu tertinggi dan terendah harian, dan hujan bulanan.",
+            "head": [
+              "Bulan",
+              "Tekapo tertinggi / terendah",
+              "Hujan Tekapo",
+              "Mt Cook tertinggi / terendah",
+              "Hujan Mt Cook"
+            ],
+            "rows": [
+              [
+                "Disember",
+                "20 / 7 °C",
+                "41 mm",
+                "19 / 7 °C",
+                "426 mm"
+              ],
+              [
+                "Januari",
+                "22 / 9 °C",
+                "38 mm",
+                "20 / 9 °C",
+                "419 mm"
+              ],
+              [
+                "Februari",
+                "22 / 8 °C",
+                "42 mm",
+                "21 / 9 °C",
+                "272 mm"
+              ],
+              [
+                "Mac",
+                "20 / 6 °C",
+                "29 mm",
+                "18 / 7 °C",
+                "315 mm"
+              ],
+              [
+                "April",
+                "15 / 4 °C",
+                "51 mm",
+                "15 / 4 °C",
+                "337 mm"
+              ],
+              [
+                "Julai",
+                "7 / -3 °C",
+                "50 mm",
+                "7 / -2 °C",
+                "289 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ke Twizel dan berapa lama untuk menginap",
+          "body": [
+            "Twizel terletak di State Highway 8 kira-kira 285 km dan 3 jam 50 minit dari Christchurch dan 200 km dan 2 jam 40 minit dari Queenstown dengan kereta. Tekapo kira-kira 45 minit ke utara dan Ōmārama kira-kira 25 minit ke selatan. Isi tangki dan beli makanan di Twizel, kerana perjalanan merentasi Lindis Pass mempunyai bahagian kosong yang panjang. <a data-guide=\"tekapo-to-queenstown-drive-guide\">Panduan memandu Tekapo ke Queenstown</a> kami menyenaraikan perhentiannya.",
+            "Dua malam ialah pilihan yang terbaik. Beri satu hari untuk Aoraki Mount Cook dan simpan petangnya untuk tasik, dan tambah malam ketiga jika anda mahu ke Lake Ōhau dan laluan Temple. Jika anda hanya singgah, satu malam di Lake Poaka atau di pekan memecahkan perjalanan dengan baik. Jika datang dari utara, panduan berkhemah di Tekapo kami merangkumi malam sebelumnya."
+          ],
+          "tips": [
+            "Bahan api dan makanan di Twizel",
+            "Dua malam untuk Aoraki",
+            "Tekapo 45 minit ke utara"
+          ]
+        },
+        {
+          "heading": "Merancang perkhemahan Twizel dalam KiwiCamping",
+          "body": [
+            "KiwiCamping memetakan taman percutian, <a data-guide=\"doc-campsites-new-zealand-guide\">tapak perkhemahan DOC</a> dan dump station di sekitar Mackenzie. Susun Tekapo, Twizel dan Aoraki dalam satu perjalanan dan anda boleh membaca setiap peringkat di antaranya, bersama cuaca yang dijangka di ketiga-tiganya.",
+            "Aplikasi ini tidak menyimpan <a data-guide=\"freedom-camping-rules-new-zealand\">peraturan perkhemahan bebas</a> majlis, jadi semak halaman majlis dan papan tanda sebelum anda meletakkan kenderaan. Ia ialah aplikasi iPhone."
+          ],
+          "tips": [
+            "Perhentian mengikut susunan pemanduan",
+            "Ramalan di setiap perhentian",
+            "Tempah dengan taman atau DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Di mana tempat terbaik untuk berkhemah di Twizel?",
+          "Untuk tasik di depan pintu khemah dan seekor anjing, Lake Ruataniwha Holiday Park, kira-kira 5 km dari pekan. Untuk berjalan kaki ke kedai, Twizel Holiday Park di Mackenzie Drive. Untuk satu malam percuma dalam khemah, Tapak Perkhemahan Lake Poaka milik DOC, kira-kira 11 km jauhnya, tanpa anjing dan tanpa api."
+        ],
+        [
+          "Adakah ada perkhemahan percuma berhampiran Twizel?",
+          "Ada. Tapak perkhemahan Lake Poaka, Round Bush dan Temple milik DOC percuma untuk khemah, dan Mackenzie District mempunyai tapak bertanda untuk kenderaan serba lengkap bersijil. Panduan kami tentang perkhemahan bebas di Twizel merangkumi peraturan majlis."
+        ],
+        [
+          "Berapakah kos berkhemah di Twizel?",
+          "Untuk dua orang dewasa, $55 hingga $60 untuk tapak berelektrik di dua taman percutian Twizel pada malam 22 Januari 2027, dan $50 untuk tapak tanpa elektrik di Twizel Holiday Park. Glentanner bermula pada $74 tanpa elektrik dan $86 berelektrik, White Horse Hill ialah $40 dan Lake Middleton ialah $20."
+        ],
+        [
+          "Adakah anjing dibenarkan di tapak perkhemahan Twizel?",
+          "Lake Ruataniwha Holiday Park menerima anjing, tetapi bukan di dalam kabin atau bangunannya. Lake Middleton dan Temple membenarkan anjing dengan tali. Lake Poaka, Round Bush, White Horse Hill dan seluruh Aoraki Mount Cook National Park tidak membenarkannya. Tanya Twizel Holiday Park dan Glentanner semasa anda menempah."
+        ],
+        [
+          "Twizel atau Tekapo, mana yang lebih baik untuk berkhemah?",
+          "Twizel ialah pangkalan yang lebih baik untuk Aoraki Mount Cook, Lake Ōhau dan perkhemahan DOC yang murah atau percuma. Tekapo ialah persinggahan yang lebih baik jika anda datang dari Christchurch dan mahu tidur sebelum sampai ke Twizel. Jaraknya kira-kira 58 km, jadi anda boleh bermalam satu malam di setiap satunya dengan mudah."
+        ],
+        [
+          "Berapa hari yang anda perlukan di Twizel?",
+          "Dua malam ialah rancangan yang baik: satu hari untuk Aoraki Mount Cook, dan satu pagi atau petang di Lake Ruataniwha. Tambah malam ketiga untuk Lake Ōhau dan laluan lembah Temple."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Twizel Holiday Park: halaman tempahan"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Glentanner Park Centre: tapak berelektrik"
+        },
+        {
+          "label": "Glentanner Park Centre: tapak tanpa elektrik"
+        },
+        {
+          "label": "DOC: Tapak Perkhemahan Lake Poaka"
+        },
+        {
+          "label": "DOC: Tapak Perkhemahan Lake Middleton"
+        },
+        {
+          "label": "DOC: Tapak Perkhemahan Round Bush"
+        },
+        {
+          "label": "DOC: Tapak Perkhemahan Temple"
+        },
+        {
+          "label": "DOC: Tapak Perkhemahan White Horse Hill"
+        },
+        {
+          "label": "DOC: tempat letak kereta berbayar"
+        },
+        {
+          "label": "DOC: Laluan Hooker Valley"
+        },
+        {
+          "label": "DOC: Laluan Tasman Glacier View"
+        },
+        {
+          "label": "Mackenzie District Council: perkhemahan"
+        },
+        {
+          "label": "Mackenzie District Council: kolam renang"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: data iklim, normal 1991 hingga 2020"
+        },
+        {
+          "label": "Perancangan laluan OSRM pada OpenStreetMap (dikira 23 Disember 2026)"
         }
       ]
     }

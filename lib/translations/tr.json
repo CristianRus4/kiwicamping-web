@@ -325,7 +325,9 @@
     "best-beach-campsites-new-zealand": "Güzergâhınızdaki plajlar için <a>KiwiCamping uygulaması</a> kıyı boyunca DOC kamp alanlarını ve tatil parklarını her alanın olanakları ve ücretleriyle haritalar; böylece hangilerinin çakıl yolun ucunda olduğunu görebilirsiniz.",
     "camping-napier-hawkes-bay": "Napier gecelerinizi sıralamak için <a>KiwiCamping uygulaması</a>, Hawke's Bay çevresindeki tatil parklarını, atık boşaltma istasyonlarını ve serbest kamp alanlarını, bir duraktan ötekine mesafeyle birlikte gösterir.",
     "camping-in-nelson": "Nelson çevresinde bir plaj, vadi ya da göl gecesini ayarlamak için <a>KiwiCamping uygulaması</a> tatil parklarını, DOC kamp alanlarını ve atık boşaltma istasyonlarını, duraklarınız arasındaki mesafeyle birlikte tek haritada gösterir.",
-    "camping-in-whangarei": "Whangārei'nin hangi tarafını seçeceğinize karar vermeden önce Tutukaka Coast, Bream Bay ve kasabadaki kampları <a>KiwiCamping uygulamasında</a> tek haritada karşılaştırın."
+    "camping-in-whangarei": "Whangārei'nin hangi tarafını seçeceğinize karar vermeden önce Tutukaka Coast, Bream Bay ve kasabadaki kampları <a>KiwiCamping uygulamasında</a> tek haritada karşılaştırın.",
+    "camping-in-te-anau": "Kasaba içindeki bir park, Manapouri ya da Milford Road'daki bir kamp arasında seçim yapmak için <a>KiwiCamping uygulaması</a> hepsini haritada gösterir ve her birinden sonraki Fiordland durağınıza sürüşü verir.",
+    "camping-in-twizel": "Ruataniwha'daki bir göl alanını White Horse Hill'de bir geceyle karşılaştırmak için <a>KiwiCamping uygulaması</a> ikisini de tek haritada ve Twizel durakları arasındaki sürüşle gösterir."
   },
   "pages": {
     "support": {
@@ -46177,6 +46179,647 @@
         },
         {
           "label": "OpenStreetMap verileri üzerinde OSRM rotalama (22 Aralık 2026'da hesaplandı)"
+        }
+      ]
+    },
+    "camping-in-te-anau": {
+      "title": "Te Anau'da Kamp 2027: Tatil Parkları, DOC Kamp Alanları ve Manapouri",
+      "description": "Te Anau'da kamp 2027: şehir içi tatil parkları Şubat gecesi iki kişi için elektrikli alanda $75'ten, Manapouri $58'den, Milford Road ve Mavora'daki DOC kampları ve köpek kuralları.",
+      "region": "Southland",
+      "imageAlt": "Te Anau göl kıyısı: çakıllı bir plajın yanında ahşap bir gezinti yolu ve banklar, açıkta demirlemiş küçük bir tekne ve gölün karşısında bulutların altında ormanlık tepeler",
+      "intro": "Kasabaya yürümek istiyorsanız Te Anau Top 10 ya da Tasman Holiday Parks'ta, gölün yolun hemen karşısında olmasını istiyorsanız Te Anau Lakeview'da, daha sakin ve daha ucuz bir yer istiyorsanız Manapouri'de kamp yapın. Şubat gecesinde iki yetişkin için kasaba içindeki alanlar elektriksiz $70'ten elektrikli $95'e kadar çıkar. DOC kamp alanları Milford Road üzerinde yaklaşık 20 dakika ileride başlar ve Te Anau, Milford Sound'dan önce ve sonra gecelemek için doğru yerdir.",
+      "sections": [
+        {
+          "heading": "Te Anau'da hangi kamp alanı seçilmeli",
+          "body": [
+            "Kolaylık için kasaba içindeki bir parkı, fiyat ve sakinlik için Manapouri'yi, orman ve nehir için DOC'u seçin. Te Anau'da serbest kamp yapamazsınız; bu yüzden göl kıyısındaki boş bir otopark seçenek değildir. Kurallar için Te Anau'da <a data-guide=\"freedom-camping-new-zealand-guide\">serbest kamp</a> rehberimize bakın.",
+            "<a data-guide=\"holiday-parks-new-zealand-guide\">Tatil parkı</a> fiyatları, her parkın rezervasyon sayfasında 23 Aralık 2026'da 16 Şubat 2027 gecesi için görünen fiyatlardır ve tarihe göre değişir. Mesafeler Te Anau merkezinden arabayla verilmiştir."
+          ],
+          "tips": [
+            "Kasaba: akşam yemeğine yürüyüş",
+            "Manapouri: daha ucuz ve daha sakin",
+            "DOC: gitmeden rezerve edin"
+          ],
+          "table": {
+            "caption": "Te Anau'da ve çevresindeki kamplar, iki yetişkin için gecelik fiyatlar. Fiordland Great Views için fiyat, 16 Şubat 2027'den başlayan iki gecelik konaklama içindir. DOC fiyatları iki kişilik yetişkin ücretleridir.",
+            "head": [
+              "Kamp",
+              "Elektrikli",
+              "Elektriksiz",
+              "Sürüş",
+              "Köpekler"
+            ],
+            "rows": [
+              [
+                "Te Anau Top 10",
+                "$92 ile $95 arası",
+                "$80",
+                "500 m'den az",
+                "Önceden anlaşmayla"
+              ],
+              [
+                "Tasman Holiday Parks Te Anau",
+                "$80",
+                "$70",
+                "500 m'den az",
+                "Alanlarda kabul edilir"
+              ],
+              [
+                "Te Anau Lakeview",
+                "$75",
+                "$70",
+                "Yaklaşık 2 km",
+                "20 Aralık ile 14 Ocak arasında kabul edilmez"
+              ],
+              [
+                "Fiordland Great Views",
+                "$75",
+                "$70",
+                "Yaklaşık 3 km",
+                "Parka sorun"
+              ],
+              [
+                "Manapouri Holiday Park",
+                "$58",
+                "$52",
+                "Yaklaşık 22 km, 20 dk",
+                "Önce e-posta atın"
+              ],
+              [
+                "DOC Henry Creek",
+                "Yok",
+                "$36",
+                "Yaklaşık 24 km, 20 dk",
+                "Kabul edilmez"
+              ],
+              [
+                "DOC Cascade Creek",
+                "Yok",
+                "$36",
+                "Yaklaşık 75 km, 1 sa",
+                "Kabul edilmez"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "Yok",
+                "$20",
+                "Yaklaşık 62 km, 1 sa 40 dk",
+                "Tasmalı"
+              ],
+              [
+                "DOC Lake Monowai",
+                "Yok",
+                "Ücretsiz",
+                "Yaklaşık 71 km, 1 sa 15 dk",
+                "Kabul edilmez"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kasabadaki tatil parkları",
+          "body": [
+            "15 Luxmore Drive adresindeki Te Anau Top 10, restoranlara, marketlere ve göl kıyısına kısa bir yürüyüş mesafesindedir; elektrikli ve elektriksiz alanları, bungalovları ve dairelerinin yanı sıra bir jakuzisi ve saunası, bir oyun alanı ve bir <a data-guide=\"camping-wastewater-rubbish-new-zealand\">atık boşaltma istasyonu</a> vardır. Köpek getirmeden önce iletişime geçmenizi ister ve köpekleri binalara sokmaz. Yine göle yakın olan Tasman Holiday Parks'ın elektrikli ve çadır alanları, bir atık boşaltma noktası, 14.00'ten itibaren giriş ve 10.00'a kadar çıkış vardır.",
+            "77 Manapouri Te Anau Highway adresindeki Te Anau Lakeview, gölün kıyısında, Manapouri'ye giden güney yolu üzerindedir. Elektrikli ve çadır alanları, moteller ve bungalovlar, bir dükkân, bir oyun alanı ve atık boşaltma istasyonları vardır; mutfak gereçlerini sepet başına $5'e kiralar. Köpek kuralları sıkıdır: köpekler belirlenen alanda, tasmalı kalır ve asla yalnız bırakılmaz; 20 Aralık ile 14 Ocak arasında ise hiç kabul edilmez.",
+            "Fiordland Great Views, göl kıyısından arabayla yaklaşık dört dakika uzaklıkta, Upukerora River'ın yanında bir yükseltide yer alır; korunaklı elektrikli ve elektriksiz alanları, bungalovları, park motelleri ve bir atık boşaltma istasyonu vardır. Dükkânlara yürümektense dağlara bakmayı tercih ediyorsanız doğru seçimdir. Fiyatladığımız tarihlerde en az iki gece istiyordu."
+          ],
+          "tips": [
+            "Top 10 ve Tasman: kasabaya en yakın",
+            "Lakeview: gölün kıyısında",
+            "Great Views: nehir ve dağlar"
+          ]
+        },
+        {
+          "heading": "Manapouri: daha sakin seçenek",
+          "body": [
+            "86 Cathedral Drive adresindeki Manapouri <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, Te Anau size kalabalık ya da pahalı geliyorsa seçilecek yerdir. Lake Manapouri kıyısında, yaklaşık 22 km ve 20 dakika güneyde, aile işletmesi bir parktır; 16 Şubat 2027'de elektrikli alanlar $58, elektriksiz alanlar $52 olup bungalovları ve küçük tatil evleri de vardır. Park kendini, Doubtful Sound gezilerinin kalktığı Pearl Harbour'a 20 dakikalık yürüme mesafesinde olarak tanıtır.",
+            "Dezavantajı sürüştür: Milford Sound buradan gidişte ve dönüşte 20 dakika daha uzaktır. Doubtful Sound için ya da yavaş bir gün için Manapouri'de, Milford'dan önceki gece ise Te Anau'da kalın."
+          ],
+          "tips": [
+            "Yaklaşık 20 dakika güneyde",
+            "Doubtful Sound için uygun",
+            "Milford gününe 40 dakika ekler"
+          ]
+        },
+        {
+          "heading": "Te Anau yakınındaki DOC kamp alanları",
+          "body": [
+            "Kasabaya en yakın DOC kampları Milford Road üzerindedir ve yazın bunlar için rezervasyon gerekir. Henry Creek, DOC'un ölçüsüne göre 23 km kuzeyde ilk olanıdır: Lake Te Anau kıyısında 30 alanlı ve karavanlara yer olan standart bir kamp alanıdır. Daha ileride Walker Creek (47 km), Totara (50 km, büyük araçlar için uygun), Deer Flat (62 km), Kiosk Creek (63 km), Upper Eglinton (68 km, büyük karavanlar için uygun değil) ve 140 alanıyla en büyüğü olan Cascade Creek (71 km) yer alır. Hepsi yetişkin başına $18 ve çocuk başına $9 alır, rezervasyonsuz gelenler için yer ayırmaz ve köpek kabul etmez. Henry Creek'te ateş yakmak yasaktır ve Deer Flat'i defalarca su bastı.",
+            "Milford Road'un dışında, Mavora Lakes iki gölün arasında 60 alana sahiptir; State Highway 94'ten ayrılan çakıl yolda yaklaşık bir saat 40 dakika uzaklıktadır. Yetişkin başına $10 ve çocuk başına $5 tutar, köpekleri tasmalı kabul eder ve özellikle Aralık'tan Şubat'a kadar rezervasyon gerektirir. Lake Monowai, beş alanlı ücretsiz basit bir kamptır ve ilk gelen yer bulur. Kepler Track üzerindeki Brod Bay, yürüyerek ulaşılan bir Great Walk kamp alanıdır; 27 Ekim ile 30 Nisan arasında Yeni Zelandalılar için yetişkin başına $28, yabancı ziyaretçiler için $42 tutar.",
+            "Milford Sound'un kendisinde bir gece için Milford Sound Lodge'un 20 elektrikli karavan alanı vardır ve bunların Ekim'den Nisan'a kadar genellikle dolu olduğunu söyler; bu yüzden aylar öncesinden rezerve edin. <a data-guide=\"queenstown-to-milford-sound-drive-guide\">Queenstown'dan Milford Sound'a</a> sürüş rehberimizde yol, yakıt ve duraklar yer alır."
+          ],
+          "tips": [
+            "Henry Creek: kasabaya en yakın",
+            "Cascade Creek: 140 alan",
+            "Mavora: köpekler tasmalı"
+          ]
+        },
+        {
+          "heading": "Kamp alanınızdan Te Anau'da yapılacaklar",
+          "body": [
+            "Hiçbir şey ödemeden gölden başlayın. Te Anau Bird Sanctuary gün ışığında ücretsizdir; kıyıda, Fiordland National Park Visitor Centre'dan yaklaşık 20 dakikalık yürüme mesafesindedir ve takahē'yi görebileceğiniz yerdir. Kontrol kapılarındaki Kepler Track otoparkı, kıyı boyunca Brod Bay'e giden, gidişi 5,6 km ve 1 saat 30 dakikalık bir yürüyüşün başlangıcıdır; bir Great Walk'u denemenin kolay yoludur. 14 Aralık 2026'dan itibaren orada park yarım saatte $2,50, günde en çok $20 tutar.",
+            "RealNZ'in Te Anau ışıklı solucan mağaraları gezisi 85 Lakefront Drive'dan kalkar, göl turu dahil 2,5 saat sürer ve $154'ten başlayan fiyatla satılır. Mağara soğuktur, eğilmeyi ve merdivenleri gerektirir ve küçük çocukların zorlanabileceği sessiz bir bölümü vardır. Yağmurlu bir gün için bu gezi ve ziyaretçi merkezi güvenli seçeneklerdir. Yüzmek için önce LAWA web sitesindeki Can I Swim Here'a bakın."
+          ],
+          "tips": [
+            "Kuş koruma alanı: ücretsiz",
+            "Brod Bay'e Kepler günübirlik yürüyüşü",
+            "Işıklı solucan mağaraları: 2,5 saat"
+          ]
+        },
+        {
+          "heading": "Milford Sound ve ne kadar kalınır",
+          "body": [
+            "İki ya da üç gece kalın: günlerden biri Milford Sound'a gider. Te Anau'dan yaklaşık 120 km uzaklıktadır ve duraksız her yönde yaklaşık 2 ile 2,5 saat sürer; yol boyunca yakıt yoktur, bu yüzden bir önceki gece kasabada depoyu doldurun. Milford'daki Deepwater Basin'e park ederseniz DOC, 14 Aralık 2026'dan itibaren yarım saat için $3,50, günde en çok $35 alır. Kışın kar ve çığ riski yolu kapatabilir; bu yüzden yola çıkmadan önce NZTA'nın yolculuk planlayıcısına bakın.",
+            "Te Anau, Queenstown'dan arabayla yaklaşık 170 km ve 2 sa 15 dk uzaklıktadır. Turunuza devam ediyorsanız Fiordland kamp yol gezisi rehberimiz gölleri birbirine bağlar ve Southern Scenic Route sizi güneyde Invercargill'e götürür. Milford Track için rezervasyonunuz var mı? <a data-guide=\"milford-track-2026-27-huts-booking-fees\">Milford Track rehberimiz</a> kulübeleri anlatır ve karavanı ya da arabayı kasabada bırakabilirsiniz."
+          ],
+          "tips": [
+            "Te Anau'da depoyu doldurun",
+            "İki ya da üç gece",
+            "Önce yolu kontrol edin"
+          ]
+        },
+        {
+          "heading": "Te Anau'da hava durumu ve ne zaman kamp yapılır",
+          "body": [
+            "Ocak ve Şubat en sıcak aylardır, ancak her zaman serin geceler ve yağmur bekleyin. Burada Te Anau yerine NIWA'nın Manapouri istasyonu kullanılmıştır; Milford Sound ise farkı göstermek için verilmiştir: birkaç kat daha fazla yağmur alır, bu yüzden kasaba kuru olsa bile günübirlik gezi için bir yağmurluk alın.",
+            "Aralık'tan Şubat'a kadar en yoğun dönemdir. Aralık sonunda Te Anau Lakeview'da Cuma 29 Ocak için artık boş alan kalmamıştı; bu yüzden tarihleriniz belli olur olmaz kasaba parklarını ve DOC kamplarını rezerve edin. <a data-guide=\"sandflies-new-zealand-camping\">Kum sinekleri</a> Fiordland'ın bir parçasıdır, bu yüzden sinek kovucu getirin."
+          ],
+          "tips": [
+            "Ocak ve Şubat'ta en sıcak",
+            "Milford çok daha yağışlı",
+            "Yaz için erken rezervasyon yapın"
+          ],
+          "table": {
+            "caption": "NIWA iklim normalleri, 1991 ile 2020, yuvarlanmış: ortalama günlük en yüksek ve en düşük sıcaklık ve aylık yağış.",
+            "head": [
+              "Ay",
+              "Manapouri en yüksek / en düşük",
+              "Manapouri yağış",
+              "Milford en yüksek / en düşük",
+              "Milford yağış"
+            ],
+            "rows": [
+              [
+                "Aralık",
+                "19 / 7 °C",
+                "97 mm",
+                "19 / 10 °C",
+                "585 mm"
+              ],
+              [
+                "Ocak",
+                "21 / 9 °C",
+                "89 mm",
+                "20 / 11 °C",
+                "667 mm"
+              ],
+              [
+                "Şubat",
+                "21 / 8 °C",
+                "85 mm",
+                "20 / 11 °C",
+                "467 mm"
+              ],
+              [
+                "Mart",
+                "18 / 6 °C",
+                "83 mm",
+                "19 / 9 °C",
+                "571 mm"
+              ],
+              [
+                "Nisan",
+                "15 / 4 °C",
+                "85 mm",
+                "16 / 7 °C",
+                "528 mm"
+              ],
+              [
+                "Temmuz",
+                "8 / 0 °C",
+                "94 mm",
+                "9 / 2 °C",
+                "468 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "KiwiCamping ile Te Anau kampını planlamak",
+          "body": [
+            "KiwiCamping; Te Anau, Manapouri ve Milford Road çevresindeki tatil parklarını, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanlarını</a> ve atık boşaltma istasyonlarını haritada gösterir. Gecelerinizi bir geziye sırayla eklediğinizde her iki durak arasındaki mesafeyi ve her durak için hava tahminini gösterir.",
+            "Uygulamada belediyelerin <a data-guide=\"freedom-camping-rules-new-zealand\">serbest kamp kuralları</a> yoktur; bu yüzden park etmeden önce belediyenin sayfasına ve levhalara bakın. Bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Duraklar sürüş sırasıyla",
+            "Her durakta hava tahmini",
+            "Park ya da DOC üzerinden rezerve edin"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Te Anau'da kamp yapmak için en iyi yer neresi?",
+          "Dükkânlara yürümek için Te Anau Top 10 ya da Tasman Holiday Parks; ikisi de kasaba merkezine 500 m mesafededir. Yolun hemen karşısında göl ve daha düşük fiyat için Te Anau Lakeview. Geniş alan ve dağ manzarası için Fiordland Great Views. Daha sakin bir göl için yaklaşık 20 dakika uzaklıktaki Manapouri Holiday Park."
+        ],
+        [
+          "Te Anau'da kamp yapmak ne kadara mal olur?",
+          "16 Şubat 2027'de iki yetişkin için kasabada elektrikli alanlar $75 ile $95 arası, elektriksiz alanlar $70 ile $80 arası idi. Manapouri Holiday Park elektrikli alanda $58 ve elektriksiz alanda $52 idi, DOC'un Henry Creek'i $36 ve Lake Monowai ücretsizdir."
+        ],
+        [
+          "Te Anau'da ücretsiz kamp var mı?",
+          "Hayır. Kasaba ve yanındaki DOC arazisi serbest kampa kapalıdır. Tablomuzdaki en yakın ücretsiz DOC kamp alanı yaklaşık 70 km uzaklıktaki Lake Monowai'dir. Kurallar için Te Anau'da serbest kamp rehberimize bakın."
+        ],
+        [
+          "Te Anau'da köpekle kamp yapılır mı?",
+          "Evet, ancak sınırlarla. Tasman Holiday Parks köpekleri alanlarda kabul eder, Te Anau Top 10 yasak tarihler dışında önceden anlaşmayla kabul eder ve Te Anau Lakeview'da köpek alanı vardır ancak 20 Aralık ile 14 Ocak arasında köpek kabul etmez. Fiordland National Park kamp alanlarında köpek kabul edilmez."
+        ],
+        [
+          "Te Anau'da kaç güne ihtiyacınız var?",
+          "İki ya da üç gece. Bir tam günü Milford Sound'a, birini göle; kuş koruma alanına, ışıklı solucan mağaralarına ya da bir Kepler Track günübirlik yürüyüşüne ayırın; Manapouri'den Doubtful Sound'u istiyorsanız üçüncü bir gün ekleyin."
+        ],
+        [
+          "Milford Sound için Te Anau'da mı Queenstown'da mı kalınmalı?",
+          "Te Anau. Milford Sound'a yaklaşık 120 km uzaklıktadır; Queenstown'dan ise yaklaşık 290 km vardır. Böylece sürüşe daha erken başlar ve daha az yorgun bitirirsiniz."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Te Anau Top 10 Holiday Park"
+        },
+        {
+          "label": "Te Anau Top 10: rezervasyon sayfası"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau: rezervasyon sayfası"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: olanaklar"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: rezervasyon sayfası"
+        },
+        {
+          "label": "Fiordland Great Views Holiday Park"
+        },
+        {
+          "label": "Manapouri Holiday Park"
+        },
+        {
+          "label": "Milford Sound Lodge: karavan parkı"
+        },
+        {
+          "label": "DOC: Henry Creek Campsite"
+        },
+        {
+          "label": "DOC: Cascade Creek Campsite"
+        },
+        {
+          "label": "DOC: Mavora Lakes Campsite"
+        },
+        {
+          "label": "DOC: Monowai Campsite"
+        },
+        {
+          "label": "DOC: Brod Bay Campsite"
+        },
+        {
+          "label": "DOC: Kepler Track"
+        },
+        {
+          "label": "DOC: Te Anau Bird Sanctuary"
+        },
+        {
+          "label": "DOC: ücretli otoparklar"
+        },
+        {
+          "label": "RealNZ: Te Anau ışıklı solucan mağaraları"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: iklim verileri, 1991 ile 2020 normalleri"
+        },
+        {
+          "label": "OpenStreetMap üzerinde OSRM rotalama (23 Aralık 2026'da hesaplandı)"
+        }
+      ]
+    },
+    "camping-in-twizel": {
+      "title": "Twizel'de Kamp 2027: Tatil Parkları, DOC Kamp Alanları ve Mount Cook",
+      "description": "Twizel'de 2027'de kamp: Ocak sonu bir gece için elektrikli alan $55 ile $60 arası, Lake Poaka ve Temple'da ücretsiz DOC kampları, Lake Ōhau ve Aoraki Mount Cook'taki White Horse Hill.",
+      "region": "Canterbury",
+      "imageAlt": "Açık bir günde Twizel yakınındaki Lake Ruataniwha: suda bir söğüt ve kavak kümesi, arkada kahverengi tussock otlu tepeler",
+      "intro": "Göl yanınızda olsun istiyorsanız Lake Ruataniwha Holiday Park'ta, dükkânlara yürümek istiyorsanız Twizel Holiday Park'ta, çukur tuvalet ve manzara yeterliyse Lake Poaka ya da Lake Middleton gibi bir DOC kamp alanında kamp yapın. Kasabadaki iki parkta elektrikli alan 22 Ocak 2027 için gecelik $55 ile $60 arasındaydı ve bir saat içindeki iki DOC kampı hiç ücret almaz. Aoraki Mount Cook yol boyunca yaklaşık 65 km ileridedir; bu yüzden dağdaki kamp alanı doluysa Twizel de üs olarak işe yarar.",
+      "sections": [
+        {
+          "heading": "Twizel'de hangi kamp alanı seçilmeli",
+          "body": [
+            "Geceleme ihtiyacınıza göre seçin: elektrik ve sıcak duş için <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parkı</a>, ucuz ve sakin bir gece için DOC, Hooker Valley patikasında erken başlangıç için dağda uyumak. Tablo, kasabanın ortasından Lake Ōhau'ya ve Aoraki'ye kadar bilinen kampları içerir.",
+            "Fiyatlar gecelik iki yetişkin içindir ve 23 Aralık 2026'da kontrol edildi; sürüş süreleri Twizel merkezinden arabayladır. Karavanda, özellikle Temple'a giden çakıllı yolda, daha uzun süre ayırın."
+          ],
+          "tips": [
+            "Kasaba ya da göl: tatil parkı",
+            "En ucuz: DOC",
+            "Erken yürüyüş: White Horse Hill"
+          ],
+          "table": {
+            "caption": "Twizel ve çevresindeki kamplar. Twizel ve Lake Ruataniwha tatil parklarının fiyatları 22 Ocak 2027 gecesi içindir. Glentanner'ınkiler başlangıç fiyatlarıdır. DOC fiyatları iki kişi için 2026-27 yetişkin ücretleridir.",
+            "head": [
+              "Kamp",
+              "Gecelik iki yetişkin",
+              "Twizel'den sürüş",
+              "Köpekler"
+            ],
+            "rows": [
+              [
+                "Twizel Holiday Park",
+                "Elektrikli $60, elektriksiz $50",
+                "Yaklaşık 1 km",
+                "Parka sorun"
+              ],
+              [
+                "Lake Ruataniwha Holiday Park",
+                "Elektrikli $55",
+                "Yaklaşık 5 km, 10 dk",
+                "İzinli"
+              ],
+              [
+                "DOC Lake Poaka",
+                "Ücretsiz",
+                "Yaklaşık 11 km, 15 dk",
+                "İzin verilmez"
+              ],
+              [
+                "DOC Lake Middleton, Lake Ōhau",
+                "$20",
+                "Yaklaşık 30 km, 35 dk",
+                "Tasmalı"
+              ],
+              [
+                "DOC Round Bush, Lake Ōhau",
+                "Ücretsiz",
+                "Yaklaşık 40 km, 55 dk",
+                "İzin verilmez"
+              ],
+              [
+                "DOC Temple",
+                "Ücretsiz",
+                "Yaklaşık 53 km, 1 sa 30 dk",
+                "Tasmalı"
+              ],
+              [
+                "Glentanner, Lake Pukaki",
+                "Elektrikli $86'dan, elektriksiz $74'ten başlar",
+                "Yaklaşık 43 km, 35 dk",
+                "Parka sorun"
+              ],
+              [
+                "DOC White Horse Hill, Aoraki",
+                "$40",
+                "Yaklaşık 66 km, 55 dk",
+                "İzin verilmez"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Twizel'in iki tatil parkı",
+          "body": [
+            "122 Mackenzie Drive'daki Twizel <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> daha küçük ve sakin olanıdır, kasabanın ortasına yakındır. Elektrikli ve elektriksiz alanları, bungalovları, daireleri ve küçük tatil evleri, bir kamp mutfağı (kendi tencere ve mutfak gereçlerinizi getirin), duşları, bir çamaşırhanesi, bisiklet kiralama hizmeti ve karavan konuklarının ek ücret ödemeden kullandığı bir atık boşaltma noktası vardır. Rezervasyon sayfası 22 Ocak 2027 için elektrikli alanı $60 ve elektriksiz alanı $50 olarak fiyatlandırıyordu; arabasız yürüyüşçüler ve bisikletliler için ise $40'lık bir tarife vardır. Giriş saat 14.00'ten itibarendir.",
+            "53 Freda Du Faur Avenue'daki göl kıyısındaki Lake Ruataniwha Holiday Park, çamlarla çevrili 50 acre ile kendini Twizel'in en büyüğü olarak tanımlar. Elektrikli alanlar ve çadır alanları, bungalovlar, lodge'lar ve moteller, mutfaklar, jetonlu bir çamaşırhane, bir kamp dükkânı ve kiralık su bisikletleri ile kanolar vardır. 22 Ocak 2027 için elektrikli alan $55 idi. Çadır alanları önceden ayrılmaz, bu yüzden yoğun bir haftada erken gelin. Giriş saat 15.00'ten itibarendir ve park, yoğun dönemlerde yalnızca rezervasyonu olan konukların girebildiğini belirtir.",
+            "Yaz için ikisini de çok önceden rezerve edin. 23 Aralık itibarıyla Twizel Holiday Park'ta 22 ile 24 Ocak hafta sonu için tüm bungalovlar ve daireler zaten doluydu, alanlar ise hâlâ boştu. İki park da Noel çevresinde daha sıkı iptal koşulları uygular; bu yüzden depozito ödemeden önce okuyun."
+          ],
+          "tips": [
+            "Twizel Holiday Park konukları için atık boşaltma noktası",
+            "Ruataniwha: köpekler kabul edilir, içeride değil",
+            "Bungalovlar ilk tükenir"
+          ]
+        },
+        {
+          "heading": "Twizel yakınında ücretsiz ve ucuz DOC kamp alanları",
+          "body": [
+            "Lake Poaka en yakın DOC kampıdır: 30 çadırlık, çukur tuvaletli, ücretsiz ve basit bir alan; göl ile Pukaki kanalı arasındadır. State Highway 8'den Pukaki kanalının kuzey yanındaki özel yola sapın ve gevşek, oluklu çakıl üzerinde yavaşça 2,5 km gidin. Konaklama dört geceyle sınırlıdır; köpek ve ateş yasaktır.",
+            "Lake Middleton gecelik ücreti olan kamptır: 1 Ekim'den Paskalya'ya kadar yetişkin başına $10 ve çocuk başına $5, yılın geri kalanında ücretsiz. Lake Ōhau'nun yanındaki küçük bir gölün kıyısındadır; Twizel'in 13 km güneyindeki ayrımdan Lake Ohau Road üzerinde 17 km içeridedir. Gelen ilk alır, köpekler tasmalı gelebilir ve ateş yakmak yasaktır. Aynı yolun ilerisinde Round Bush (göl kıyısındaki kayın ormanında 20 çadır alanlı ücretsiz bir kamp; en fazla dört gece, köpek ve ateş yok) ve bir <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">çakıllı yolun</a> sonunda 30 çadırlık ücretsiz bir alan olan Temple vardır; Temple'da ateş yalnızca şöminelerde ve yalnızca ateş yasağı yokken yakılabilir.",
+            "Dördü de rezervasyon almaz, bu yüzden güzel bir hafta sonu için ikinci bir seçeneğiniz olsun. DOC'un Ruataniwha Conservation Park'ın bir bölümü için 1080 wallaby kontrolü uyarısı vardır; bu yüzden orada köpekle yürümeden önce uyarılarına bakın."
+          ],
+          "tips": [
+            "Poaka: ücretsiz, 15 dakika",
+            "Middleton: yazın iki kişi için $20",
+            "Gelen ilk alır"
+          ]
+        },
+        {
+          "heading": "Aoraki Mount Cook yakınında kamp",
+          "body": [
+            "DOC'un White Horse Hill kamp alanı millî parkın içindeki tek kamptır, Hooker Valley patikasının başlangıcındadır ve yukarı çıkmadan önce rezerve etmelisiniz. 72 çadır ve elektriksiz alanı vardır; yetişkin başına $20 ve çocuk başına $10 ücret alır; arıtılmış su, bir yemek sığınağı ve tuvaletler sunar, ancak elektrik ve duş yoktur. Kartla çalışan sıcak duşlar 2,5 km uzaklıktaki Aoraki Mount Cook Village'dadır. DOC, kampın yılın her zamanı sık sık dolu olduğunu, en yoğun dönemin Noel'den Şubat ortasına kadar sürdüğünü ve rezervasyonsuz gelenler için yer ayırmadığını söyler. Köpek, drone ve ateş yasaktır.",
+            "Lake Pukaki kıyısındaki Glentanner Park Centre, millî parka 18 km kala, elektrik için doğru yerdir. Başlangıç fiyatları elektrikli alanda yetişkin başına $43 ve elektriksiz alanda $37'dir; 2 ile 14 yaş arası çocuklar bunun yarısını öder. <a data-guide=\"camping-wastewater-rubbish-new-zealand\">Atık boşaltma istasyonu</a>, akaryakıt ya da market yoktur; bu yüzden üçünü de yolda Twizel'de halledin.",
+            "Patika başlangıçlarında otopark artık ücretli. White Horse Hill otoparkı ilk 20 dakika ücretsiz olmak üzere yarım saat $2,50 ve günlük $25'tır; 14 Aralık 2026'dan itibaren Tasman Glacier otoparkı ilk 10 dakika ücretsiz olmak üzere yarım saat $2,50 ve günlük $20'dir. White Horse Hill'de rezervasyonu olan kampçılar kamp alanına park ederek ücretten kaçınır. Otoparklarda gece kamp yapmak yasaktır. <a data-guide=\"camping-base-hooker-valley-aoraki-mount-cook\">Hooker Valley kamp üssü</a> rehberimiz yürüyüşleri ve bunlar için nerede uyunacağını anlatır."
+          ],
+          "tips": [
+            "White Horse Hill: önce rezerve edin",
+            "Glentanner: elektrik var, atık boşaltma istasyonu yok",
+            "Otoparklarda ödeme yapın"
+          ]
+        },
+        {
+          "heading": "Kendine yeten karavanlar: belediyenin kalmanıza izin verdiği yerler",
+          "body": [
+            "Mackenzie District, tabelalı alanlarda <a data-guide=\"self-contained-campervan-green-warrant\">sertifikalı kendine yeten</a> araçlara izin verir; bunlar arasında Lake Pukaki'deki Pines, Lake Wardell ve Lake Ruataniwha'nın batı ucu vardır; kasabanın çevresindeki diğer yerlerde kampı yasaklar. Bu alanlarda açık ateş yakılamaz. Bazı belediye alanları Noel boyunca ve Ocak'a kadar kapanır, bu yüzden varırken tabelayı okuyun.",
+            "<a data-guide=\"freedom-camping-twizel\">Twizel'de serbest kamp</a> rehberimizde kurallar, kapalı alanlar ve cezalar yer alır. Çadırla ya da sertifikasız bir karavanla geldiyseniz, bunun yerine tablodaki kamplardan birinde kalın."
+          ],
+          "tips": [
+            "Yalnızca sertifikalı kendine yeten araçlar",
+            "Her alandaki tabelayı okuyun",
+            "Açık ateş yasak"
+          ]
+        },
+        {
+          "heading": "Twizel'de kamp yaparken yapılacaklar",
+          "body": [
+            "Twizel'in en iyisi kasabanın dışındadır. Twizel'den Hooker Valley patikasına arabayla yaklaşık 50 dakikadır; gidiş dönüş 10 km ve yaklaşık 3 saatlik bu yürüyüş, Temmuz 2026'da açılan 189 m'lik bir asma köprüden geçer. Tasman Glacier View patikası, buzulun ve gölünün manzarasına çıkan gidiş dönüş 30 dakikalık dik bir tırmanıştır. İkisinde de köpeklere izin verilmez. DOC bu yaz ilk Hooker köprüsünü aynı anda 20 kişiyle sınırlar, bu yüzden kısa bir bekleme bekleyin.",
+            "Daha yakında, Lake Ruataniwha suda ayak ıslatmak için uygun yerdir; açık hava Twizel Community Pool ise etkinlik merkezinin yanında Market Place'tedir ve sıcak bir öğleden sonra çocuklarla iyi bir çözümdür. Bir gölde ya da nehirde yüzmeden önce LAWA web sitesinde Can I Swim Here sayfasına bakın ve ağır yağmurdan sonra 2 ile 3 gün suya girmeyin. Twizel bölgesi Aoraki Mackenzie International Dark Sky Reserve'in içindedir, bu yüzden sıcak katmanlar alın ve kamp ışıkları söndüğünde gökyüzüne bakın."
+          ],
+          "tips": [
+            "Hooker Valley: 10 km, yaklaşık 3 saat",
+            "Market Place'te havuz",
+            "Açık bir gecede yıldız gözlemi"
+          ]
+        },
+        {
+          "heading": "Twizel'de hava ve kamp için en iyi zaman",
+          "body": [
+            "Ocak ve Şubat en sıcak aylardır, ancak geceler serin kalır; bu yüzden yaz ortasında bile sıcak bir uyku tulumu alın. NIWA'nın bu ortalamalarda Twizel'de istasyonu yoktur; bu yüzden havza için 58 km kuzeydeki Lake Tekapo'yu, dağ için Mt Cook'u kullanın. Asıl fark yağmurdadır: Aoraki'ye Ocak'ta Tekapo'ya düşenin yaklaşık on katı yağmur yağar, bu yüzden Twizel'de kuru bir gün White Horse Hill'de yağışlı olabilir. Havzada kış geceleri donma noktasının altındadır."
+          ],
+          "tips": [
+            "Sıcak günler, serin geceler",
+            "Dağda çok daha yağışlı",
+            "MetService tahminine bakın"
+          ],
+          "table": {
+            "caption": "NIWA iklim normalleri, 1991 ile 2020, yaklaşık değerler: ortalama günlük en yüksek ve en düşük sıcaklık ile aylık yağış.",
+            "head": [
+              "Ay",
+              "Tekapo en yüksek / en düşük",
+              "Tekapo yağış",
+              "Mt Cook en yüksek / en düşük",
+              "Mt Cook yağış"
+            ],
+            "rows": [
+              [
+                "Aralık",
+                "20 / 7 °C",
+                "41 mm",
+                "19 / 7 °C",
+                "426 mm"
+              ],
+              [
+                "Ocak",
+                "22 / 9 °C",
+                "38 mm",
+                "20 / 9 °C",
+                "419 mm"
+              ],
+              [
+                "Şubat",
+                "22 / 8 °C",
+                "42 mm",
+                "21 / 9 °C",
+                "272 mm"
+              ],
+              [
+                "Mart",
+                "20 / 6 °C",
+                "29 mm",
+                "18 / 7 °C",
+                "315 mm"
+              ],
+              [
+                "Nisan",
+                "15 / 4 °C",
+                "51 mm",
+                "15 / 4 °C",
+                "337 mm"
+              ],
+              [
+                "Temmuz",
+                "7 / -3 °C",
+                "50 mm",
+                "7 / -2 °C",
+                "289 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Twizel'e ulaşım ve ne kadar kalınır",
+          "body": [
+            "Twizel, State Highway 8 üzerindedir; Christchurch'ten arabayla yaklaşık 285 km ve 3 sa 50 dk, Queenstown'dan 200 km ve 2 sa 40 dk uzaklıktadır. Tekapo yaklaşık 45 dakika kuzeyde, Ōmārama yaklaşık 25 dakika güneydedir. Depoyu doldurun ve yiyeceği Twizel'de alın, çünkü Lindis Pass üzerindeki yolda uzun boş kesimler vardır. <a data-guide=\"tekapo-to-queenstown-drive-guide\">Tekapo'dan Queenstown'a sürüş rehberimiz</a> durakları sıralar.",
+            "İki gece en iyisidir. Bir günü Aoraki Mount Cook'a ayırın ve akşamı göle saklayın; Lake Ōhau ve Temple patikalarını istiyorsanız üçüncü bir gece ekleyin. Yalnızca geçiyorsanız, Lake Poaka'da ya da kasabada tek bir gece yolu güzel böler. Kuzeyden geliyorsanız, Tekapo'da kamp rehberimiz bir önceki geceyi kapsar."
+          ],
+          "tips": [
+            "Twizel'de yakıt ve yiyecek",
+            "Aoraki için iki gece",
+            "Tekapo 45 dakika kuzeyde"
+          ]
+        },
+        {
+          "heading": "KiwiCamping'de Twizel kampını planlamak",
+          "body": [
+            "KiwiCamping, Mackenzie çevresindeki tatil parklarını, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanlarını</a> ve atık boşaltma istasyonlarını haritalar. Tekapo, Twizel ve Aoraki'yi tek bir gezide sıralarsanız aralarındaki etapları okuyabilir, üçünde de beklenen havayı görebilirsiniz.",
+            "Uygulama belediyelerin <a data-guide=\"freedom-camping-rules-new-zealand\">serbest kamp kurallarını</a> içermez; bu yüzden park etmeden önce belediyenin sayfasına ve tabelaya bakın. Bu bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Duraklar sürüş sırasıyla",
+            "Her durakta hava tahmini",
+            "Parktan ya da DOC'tan rezerve edin"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Twizel'de kamp yapmak için en iyi yer neresi?",
+          "Çadır kapısında göl ve bir köpek için kasabaya yaklaşık 5 km uzaklıktaki Lake Ruataniwha Holiday Park. Dükkânlara yürümek için Mackenzie Drive'daki Twizel Holiday Park. Çadırda ücretsiz bir gece için yaklaşık 11 km uzaklıktaki DOC'un Lake Poaka kamp alanı; köpek ve ateş yasaktır."
+        ],
+        [
+          "Twizel yakınında ücretsiz kamp var mı?",
+          "Evet. DOC'un Lake Poaka, Round Bush ve Temple kamp alanları çadırlar için ücretsizdir ve Mackenzie District, sertifikalı kendine yeten araçlar için tabelalı alanlar sunar. Twizel'de serbest kamp rehberimiz belediye kurallarını anlatır."
+        ],
+        [
+          "Twizel'de kampın maliyeti nedir?",
+          "İki yetişkin için 22 Ocak 2027 gecesi Twizel'deki iki tatil parkında elektrikli alan $55 ile $60 arasındadır ve Twizel Holiday Park'ta elektriksiz alan $50'dir. Glentanner elektriksiz $74'ten ve elektrikli $86'dan başlar; White Horse Hill $40 ve Lake Middleton $20'dir."
+        ],
+        [
+          "Twizel kamplarında köpeklere izin var mı?",
+          "Lake Ruataniwha Holiday Park köpek kabul eder, ancak bungalovlarının ya da binalarının içine almaz. Lake Middleton ve Temple köpeklere tasmalı olarak izin verir. Lake Poaka, Round Bush, White Horse Hill ve Aoraki Mount Cook National Park'ın tamamı köpeklere izin vermez. Twizel Holiday Park'a ve Glentanner'a rezervasyon yaparken sorun."
+        ],
+        [
+          "Kamp için Twizel mi Tekapo mu daha iyi?",
+          "Twizel; Aoraki Mount Cook, Lake Ōhau ve ucuz ya da ücretsiz DOC kampları için daha iyi bir merkezdir. Tekapo, Christchurch'ten geliyorsanız ve Twizel'den önce uyumak istiyorsanız daha iyi duraktır. Aralarında yaklaşık 58 km var, bu yüzden her birinde bir gece rahatça geçirebilirsiniz."
+        ],
+        [
+          "Twizel'de kaç güne ihtiyacınız var?",
+          "İki gece iyi bir plandır: bir gün Aoraki Mount Cook, bir sabah ya da akşam Lake Ruataniwha için. Lake Ōhau ve Temple vadisi patikaları için üçüncü bir gece ekleyin."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Twizel Holiday Park: rezervasyon sayfası"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Glentanner Park Centre: elektrikli alanlar"
+        },
+        {
+          "label": "Glentanner Park Centre: elektriksiz alanlar"
+        },
+        {
+          "label": "DOC: Lake Poaka kamp alanı"
+        },
+        {
+          "label": "DOC: Lake Middleton kamp alanı"
+        },
+        {
+          "label": "DOC: Round Bush kamp alanı"
+        },
+        {
+          "label": "DOC: Temple kamp alanı"
+        },
+        {
+          "label": "DOC: White Horse Hill kamp alanı"
+        },
+        {
+          "label": "DOC: ücretli otoparklar"
+        },
+        {
+          "label": "DOC: Hooker Valley patikası"
+        },
+        {
+          "label": "DOC: Tasman Glacier View patikası"
+        },
+        {
+          "label": "Mackenzie District Council: kamp"
+        },
+        {
+          "label": "Mackenzie District Council: yüzme havuzları"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: iklim verileri, 1991 ile 2020 normalleri"
+        },
+        {
+          "label": "OpenStreetMap üzerinde OSRM rotalama (23 Aralık 2026'da hesaplandı)"
         }
       ]
     }

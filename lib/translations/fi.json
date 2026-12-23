@@ -325,7 +325,9 @@
     "best-beach-campsites-new-zealand": "Reitin varrella olevia rantoja varten <a>KiwiCamping-sovellus</a> kartoittaa DOC:n leirintäalueet ja lomapuistot rannikolla sekä kunkin paikan palvelut ja maksut, joten näet, mitkä sijaitsevat soratien päässä.",
     "camping-napier-hawkes-bay": "Napierin öidesi suunnitteluun <a>KiwiCamping-sovellus</a> näyttää Hawke's Bayn lomapuistot, tyhjennyspisteet ja vapaan leiriytymisen alueet sekä etäisyyden pysähdyksestä seuraavaan.",
     "camping-in-nelson": "Jos haluat sovittaa rannan, laakson tai järven yön Nelsonin ympärille, <a>KiwiCamping-sovellus</a> näyttää lomapuistot, DOC:n leirintäalueet ja tyhjennyspisteet yhdellä kartalla ja pysäkkiesi välisen etäisyyden.",
-    "camping-in-whangarei": "Vertaile Tutukaka Coastin, Bream Bayn ja kaupungin leirejä yhdellä kartalla <a>KiwiCamping-sovelluksessa</a>, ennen kuin päätät, mihin Whangāreissa leiriydyt."
+    "camping-in-whangarei": "Vertaile Tutukaka Coastin, Bream Bayn ja kaupungin leirejä yhdellä kartalla <a>KiwiCamping-sovelluksessa</a>, ennen kuin päätät, mihin Whangāreissa leiriydyt.",
+    "camping-in-te-anau": "Jos haluat valita kaupungin puiston, Manapourin ja Milford Roadin leirin väliltä, <a>KiwiCamping-sovellus</a> näyttää ne kaikki kartalla sekä ajomatkan kustakin seuraavalle Fiordlandin pysähdyspaikallesi.",
+    "camping-in-twizel": "Jos haluat verrata Ruataniwhan järvipaikkaa yöhön White Horse Hillillä, <a>KiwiCamping-sovellus</a> näyttää molemmat samalla kartalla ja Twizelin pysäkkiesi välisen ajomatkan."
   },
   "pages": {
     "support": {
@@ -46177,6 +46179,647 @@
         },
         {
           "label": "OSRM-reititys OpenStreetMapin datalla (laskettu 22. joulukuuta 2026)"
+        }
+      ]
+    },
+    "camping-in-te-anau": {
+      "title": "Leirintä Te Anaussa 2027: lomapuistot, DOC:n leirintäalueet ja Manapouri",
+      "description": "Leirintä Te Anaussa 2027: kaupungin lomapuistot alkaen 75 $ sähköllisestä paikasta kahdelle helmikuun yönä, Manapouri alkaen 58 $, DOC:n leirit Milford Roadilla ja Mavora Lakesilla sekä koirasäännöt.",
+      "region": "Southland",
+      "imageAlt": "Te Anaun järvenranta: puinen rantakatu ja penkkejä sorarannan vieressä, pieni vene ankkurissa rannan edustalla ja pilvien alla metsäisiä kukkuloita järven toisella puolella",
+      "intro": "Leiriydy Te Anau Top 10:een tai Tasman Holiday Parksiin, jos haluat kävellä keskustaan, Te Anau Lakeviewiin, jos haluat järven heti tien toiselle puolelle, ja Manapouriin, jos haluat rauhallisemman paikan halvemmalla. Kahdelle aikuiselle helmikuun yönä kaupungin paikat maksavat 70 $:sta sähköttömästä paikasta 95 $:aan sähköllisestä paikasta. DOC:n leirintäalueet alkavat noin 20 minuutin päässä Milford Roadilla, ja Te Anau on paikka, jossa yövytään ennen Milford Soundia ja sen jälkeen.",
+      "sections": [
+        {
+          "heading": "Mikä Te Anaun leirintäalue kannattaa valita",
+          "body": [
+            "Valitse kaupungin puisto, jos haluat helppoutta, Manapouri, jos haluat edullisen hinnan ja rauhan, ja DOC, jos haluat luontoa ja joen. Te Anaussa ei voi leiriytyä vapaasti, joten tyhjä järvenrannan parkkipaikka ei käy. Oppaassamme <a data-guide=\"freedom-camping-new-zealand-guide\">vapaasta leiriytymisestä</a> Te Anaussa on säännöt.",
+            "<a data-guide=\"holiday-parks-new-zealand-guide\">Lomapuistojen</a> hinnat ovat ne, jotka kunkin puiston varaussivu näytti 23. joulukuuta 2026 yhdelle yölle 16. helmikuuta 2027, ja ne muuttuvat päivämäärän mukaan. Etäisyydet ovat ajomatkaa Te Anaun keskustasta."
+          ],
+          "tips": [
+            "Kaupunki: kävelymatka illalliselle",
+            "Manapouri: halvempi ja rauhallisempi",
+            "DOC: varaa ennen lähtöä"
+          ],
+          "table": {
+            "caption": "Leirit Te Anaussa ja sen ympäristössä, hinnat kahdelle aikuiselle yöltä. Fiordland Great Viewsin hinta on kahden yön oleskelulle, joka alkaa 16. helmikuuta 2027. DOC:n hinnat ovat kahden aikuisen maksut.",
+            "head": [
+              "Leiri",
+              "Sähköllinen",
+              "Sähkötön",
+              "Ajomatka",
+              "Koirat"
+            ],
+            "rows": [
+              [
+                "Te Anau Top 10",
+                "92 $–95 $",
+                "80 $",
+                "Alle 500 m",
+                "Sopimuksen mukaan"
+              ],
+              [
+                "Tasman Holiday Parks Te Anau",
+                "80 $",
+                "70 $",
+                "Alle 500 m",
+                "Sallittu paikoilla"
+              ],
+              [
+                "Te Anau Lakeview",
+                "75 $",
+                "70 $",
+                "Noin 2 km",
+                "Ei 20. joulukuuta ja 14. tammikuuta välisenä aikana"
+              ],
+              [
+                "Fiordland Great Views",
+                "75 $",
+                "70 $",
+                "Noin 3 km",
+                "Kysy puistosta"
+              ],
+              [
+                "Manapouri Holiday Park",
+                "58 $",
+                "52 $",
+                "Noin 22 km, 20 min",
+                "Lähetä ensin sähköpostia"
+              ],
+              [
+                "DOC Henry Creek",
+                "Ei",
+                "36 $",
+                "Noin 24 km, 20 min",
+                "Ei sallittu"
+              ],
+              [
+                "DOC Cascade Creek",
+                "Ei",
+                "36 $",
+                "Noin 75 km, 1 h",
+                "Ei sallittu"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "Ei",
+                "20 $",
+                "Noin 62 km, 1 h 40 min",
+                "Hihnassa"
+              ],
+              [
+                "DOC Lake Monowai",
+                "Ei",
+                "Ilmainen",
+                "Noin 71 km, 1 h 15 min",
+                "Ei sallittu"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kaupungin lomapuistot",
+          "body": [
+            "Te Anau Top 10, osoitteessa 15 Luxmore Drive, on lyhyen kävelymatkan päässä ravintoloista, supermarketeista ja järven rannasta. Siellä on sähköllisiä ja sähköttömiä paikkoja, mökkejä ja huoneistoja, poreallas ja sauna, leikkipaikka ja <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tyhjennyspiste</a>. Siellä pyydetään ottamaan yhteyttä ennen koiran tuomista, ja koirat pidetään poissa rakennuksista. Tasman Holiday Parks, sekin lähellä järveä, tarjoaa sähköllisiä paikkoja ja telttapaikkoja, tyhjennyspisteen, sisäänkirjautumisen klo 14 alkaen ja uloskirjautumisen klo 10 mennessä.",
+            "Te Anau Lakeview, osoitteessa 77 Manapouri Te Anau Highway, sijaitsee järven reunalla Manapouria kohti etelään johtavan tien varrella. Siellä on sähköllisiä paikkoja ja telttapaikkoja, motelleja ja mökkejä, kauppa, leikkipaikka ja tyhjennyspisteitä, ja keittiövälineitä voi vuokrata 5 $ korilta. Koirasäännöt ovat tiukat: koirat pysyvät niille osoitetulla alueella, ovat kytkettyinä eikä niitä jätetä yksin, eikä koiria sallita lainkaan 20. joulukuuta ja 14. tammikuuta välisenä aikana.",
+            "Fiordland Great Views sijaitsee kumpareella noin neljän minuutin ajomatkan päässä järven rannasta, Upukerora River -joen varrella. Siellä on suojaisia sähköllisiä ja sähköttömiä paikkoja, mökkejä, puistomotelleja ja tyhjennyspiste. Se on hyvä valinta, jos haluat mieluummin katsella vuoria kuin kävellä kauppoihin. Hinnoittelemiemme päivämäärien kohdalla se vaati vähintään kaksi yötä."
+          ],
+          "tips": [
+            "Top 10 ja Tasman: lähimpänä kaupunkia",
+            "Lakeview: järven rannalla",
+            "Great Views: joki ja vuoret"
+          ]
+        },
+        {
+          "heading": "Manapouri: rauhallisempi vaihtoehto",
+          "body": [
+            "Manapouri <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> osoitteessa 86 Cathedral Drive on se valinta, jos Te Anau tuntuu vilkkaalta tai kalliilta. Se on perheyrittäjien pitämä puisto Lake Manapourin rannalla, noin 22 km ja 20 minuuttia etelään, ja siellä sähköllisillä paikoilla on hinta 58 $ ja sähköttömillä 52 $ 16. helmikuuta 2027, lisäksi on mökkejä ja pieniä lomataloja. Puisto ilmoittaa sijaitsevansa 20 minuutin kävelymatkan päässä Pearl Harbourista, josta Doubtful Soundin retket lähtevät.",
+            "Haittapuoli on ajomatka: Milford Soundiin on täältä kumpaankin suuntaan 20 minuuttia enemmän. Yövy Manapourissa Doubtful Soundia tai rauhallista päivää varten ja Te Anaussa Milfordia edeltävänä yönä."
+          ],
+          "tips": [
+            "Noin 20 minuuttia etelään",
+            "Kätevä Doubtful Soundille",
+            "Lisää 40 minuuttia Milford-päivään"
+          ]
+        },
+        {
+          "heading": "DOC:n leirintäalueet Te Anaun lähellä",
+          "body": [
+            "Kaupunkia lähimmät DOC:n leirit ovat Milford Roadilla, ja kesällä niille tarvitaan varaus. Henry Creek on ensimmäinen, DOC:n mittauksen mukaan 23 km pohjoiseen, tavallinen leirintäalue Lake Te Anaun rannalla, 30 paikkaa ja tilaa matkailuautoille. Kauempana ovat Walker Creek (47 km), Totara (50 km, sopii isommille ajoneuvoille), Deer Flat (62 km), Kiosk Creek (63 km), Upper Eglinton (68 km, ei isoille matkailuautoille) ja Cascade Creek (71 km), iso alue, jossa on 140 paikkaa. Kaikissa maksu on 18 $ aikuiselta ja 9 $ lapselta, ilman varausta saapuville ei pidetä paikkoja eikä koiria sallita. Henry Creekillä nuotiot ovat kiellettyjä, ja Deer Flatissa on ollut toistuvia tulvia.",
+            "Milford Roadin ulkopuolella Mavora Lakesilla on 60 paikkaa kahden järven välissä, noin tunnin ja 40 minuutin ajomatkan päässä State Highway 94:ltä lähtevää soratietä pitkin. Maksu on 10 $ aikuiselta ja 5 $ lapselta, koirat sallitaan hihnassa ja varaus tarvitaan, erityisesti joulukuusta helmikuuhun. Lake Monowai on ilmainen yksinkertainen leirintäalue, jossa on viisi paikkaa ja ensin tullut palvellaan ensin. Brod Bay Kepler Track -reitin varrella on kävellen saavutettava Great Walk -leirintäalue, 28 $ aikuiselta uusiseelantilaisilta ja 42 $ ulkomaisilta kävijöiltä 27. lokakuuta ja 30. huhtikuuta välisenä aikana.",
+            "Yöpymiseen itse Milford Soundissa Milford Sound Lodgella on 20 sähköllistä matkailuautopaikkaa, ja se kertoo niiden olevan tyypillisesti täynnä lokakuusta huhtikuuhun, joten varaa kuukausia etukäteen. Oppaassamme <a data-guide=\"queenstown-to-milford-sound-drive-guide\">Queenstownista Milford Soundiin</a> ajettavasta reitistä on tie, polttoaine ja pysähdykset."
+          ],
+          "tips": [
+            "Henry Creek: lähimpänä kaupunkia",
+            "Cascade Creek: 140 paikkaa",
+            "Mavora: koirat hihnassa"
+          ]
+        },
+        {
+          "heading": "Tekemistä Te Anaussa leirintäpaikaltasi",
+          "body": [
+            "Aloita järveltä, joka ei maksa mitään. Te Anau Bird Sanctuary on ilmainen päiväsaikaan, rannalla noin 20 minuutin kävelymatkan päässä Fiordland National Parkin vierailukeskuksesta, ja siellä voi nähdä takahēja. Kepler Trackin parkkipaikka säätöporttien luona on 5,6 km pitkän, yhteen suuntaan 1 h 30 min kestävän kävelyn alku rantaa pitkin Brod Baylle, helppo tapa kokeilla Great Walkia. 14. joulukuuta 2026 alkaen pysäköinti siellä maksaa 2,50 $ puolelta tunnilta, enintään 20 $ päivässä.",
+            "RealNZin Te Anau Glowworm Caves -retki lähtee osoitteesta 85 Lakefront Drive, kestää 2,5 tuntia järviristeily mukaan lukien ja maksaa alkaen 154 $. Luola on kylmä, siellä joutuu kumartumaan ja kulkemaan portaita, ja siinä on hiljainen osuus, joka voi olla pienille lapsille vaikea. Sadepäivänä se ja vierailukeskus ovat varmat valinnat. Jos haluat uida, tarkista ensin LAWA-sivustolta Can I Swim Here."
+          ],
+          "tips": [
+            "Lintusuojelualue: ilmainen",
+            "Kepler-päiväkävely Brod Baylle",
+            "Hehkumatoluolat: 2,5 tuntia"
+          ]
+        },
+        {
+          "heading": "Milford Sound ja kuinka kauan viipyä",
+          "body": [
+            "Viivy kaksi tai kolme yötä: yksi päivistä menee Milford Soundiin. Sinne on Te Anausta noin 120 km ja ilman pysähdyksiä noin 2–2,5 tuntia suuntaansa, eikä matkalla ole polttoainetta, joten tankkaa kaupungissa edellisenä iltana. Jos pysäköit Milfordin Deepwater Basinille, DOC veloittaa 3,50 $ puolelta tunnilta, enintään 35 $ päivässä, 14. joulukuuta 2026 alkaen. Talvella lumi ja lumivyöryvaara voivat sulkea tien, joten tarkista NZTA:n matkasuunnittelija ennen lähtöä.",
+            "Te Anau on noin 170 km ja 2 h 15 min päässä Queenstownista autolla. Jos jatkat kiertomatkaa, Fiordlandin leirintäautomatkaa käsittelevä oppaamme yhdistää järvet, ja Southern Scenic Route vie etelään Invercargilliin. Onko sinulla varaus Milford Trackille? <a data-guide=\"milford-track-2026-27-huts-booking-fees\">Milford Track -oppaassamme</a> käsitellään majat, ja auton tai matkailuauton voi jättää kaupunkiin."
+          ],
+          "tips": [
+            "Tankkaa Te Anaussa",
+            "Kaksi tai kolme yötä",
+            "Tarkista tie ensin"
+          ]
+        },
+        {
+          "heading": "Te Anaun sää ja milloin leiriytyä",
+          "body": [
+            "Tammikuu ja helmikuu ovat lämpimimmät kuukaudet, mutta varaudu viileisiin öihin ja sateeseen milloin tahansa. NIWAn Manapourin asema edustaa tässä Te Anauta, ja Milford Sound on mukana havainnollistamassa asiaa: siellä sataa moninkertaisesti enemmän, joten pakkaa sadetakki päiväretkelle, vaikka kaupungissa olisi kuiva.",
+            "Joulukuusta helmikuuhun on vilkkain jakso. Jo joulukuun lopussa Te Anau Lakeviewillä ei ollut enää paikkoja perjantaille 29. tammikuuta, joten varaa kaupungin puistot ja DOC:n leirit heti, kun päivämääräsi ovat selvillä. <a data-guide=\"sandflies-new-zealand-camping\">Hiekkakärpäset</a> kuuluvat Fiordlandiin, joten ota karkote mukaan."
+          ],
+          "tips": [
+            "Lämpimintä tammi- ja helmikuussa",
+            "Milfordissa sataa paljon enemmän",
+            "Varaa kesä ajoissa"
+          ],
+          "table": {
+            "caption": "NIWAn ilmastonormaalit 1991–2020, pyöristettyinä: päivittäinen keskimääräinen ylin ja alin lämpötila sekä kuukausisade.",
+            "head": [
+              "Kuukausi",
+              "Manapouri ylin / alin",
+              "Manapouri sade",
+              "Milford ylin / alin",
+              "Milford sade"
+            ],
+            "rows": [
+              [
+                "Joulukuu",
+                "19 / 7 °C",
+                "97 mm",
+                "19 / 10 °C",
+                "585 mm"
+              ],
+              [
+                "Tammikuu",
+                "21 / 9 °C",
+                "89 mm",
+                "20 / 11 °C",
+                "667 mm"
+              ],
+              [
+                "Helmikuu",
+                "21 / 8 °C",
+                "85 mm",
+                "20 / 11 °C",
+                "467 mm"
+              ],
+              [
+                "Maaliskuu",
+                "18 / 6 °C",
+                "83 mm",
+                "19 / 9 °C",
+                "571 mm"
+              ],
+              [
+                "Huhtikuu",
+                "15 / 4 °C",
+                "85 mm",
+                "16 / 7 °C",
+                "528 mm"
+              ],
+              [
+                "Heinäkuu",
+                "8 / 0 °C",
+                "94 mm",
+                "9 / 2 °C",
+                "468 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Te Anaun leirintäretken suunnittelu KiwiCampingilla",
+          "body": [
+            "KiwiCamping näyttää kartalla lomapuistot, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a> ja tyhjennyspisteet Te Anaun, Manapourin ja Milford Roadin ympärillä. Lisää yösi matkaan järjestyksessä, niin se näyttää kunkin parin välisen etäisyyden ja sääennusteen jokaiselle pysähdyspaikalle.",
+            "Sovellus ei sisällä kunnan <a data-guide=\"freedom-camping-rules-new-zealand\">vapaata leiriytymistä koskevia sääntöjä</a>, joten tarkista kunnan sivu ja kyltit ennen pysäköintiä. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Pysähdykset ajojärjestyksessä",
+            "Ennuste jokaiselle pysähdykselle",
+            "Varaa puistosta tai DOC:lta"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Missä on paras paikka leiriytyä Te Anaussa?",
+          "Jos haluat kävellä kauppoihin, Te Anau Top 10 tai Tasman Holiday Parks, molemmat alle 500 m:n päässä keskustasta. Jos haluat järven heti tien toiselle puolelle ja alemman hinnan, Te Anau Lakeview. Tilaa ja vuorinäkymiä varten Fiordland Great Views. Rauhallisempaa järveä varten Manapouri Holiday Park, noin 20 minuutin päässä."
+        ],
+        [
+          "Paljonko leirintä Te Anaussa maksaa?",
+          "Kahdelle aikuiselle 16. helmikuuta 2027 sähköllisten paikkojen hinta kaupungissa oli 75 $–95 $ ja sähköttömien paikkojen 70 $–80 $. Manapouri Holiday Parkissa sähköllinen paikka maksoi 58 $ ja sähkötön paikka 52 $, DOC:n Henry Creek maksaa 36 $ ja Lake Monowai on ilmainen."
+        ],
+        [
+          "Onko Te Anaussa ilmaista leirintää?",
+          "Ei. Kaupungissa ja sen vieressä olevalla DOC:n maalla vapaa leiriytyminen on kielletty. Taulukkomme lähin ilmainen DOC:n leirintäalue on Lake Monowai, noin 70 km päässä. Oppaassamme vapaasta leiriytymisestä Te Anaussa on säännöt."
+        ],
+        [
+          "Voiko Te Anaussa leiriytyä koiran kanssa?",
+          "Kyllä, rajoituksin. Tasman Holiday Parks sallii koirat paikoilla, Te Anau Top 10 ottaa ne sopimuksen mukaan estopäivien ulkopuolella, ja Te Anau Lakeviewillä on koira-alue, mutta koirat kielletään 20. joulukuuta ja 14. tammikuuta välisenä aikana. Fiordland National Parkin leirintäalueilla koirat eivät ole sallittuja."
+        ],
+        [
+          "Montako päivää Te Anaussa tarvitsee?",
+          "Kaksi tai kolme yötä. Anna yksi kokonainen päivä Milford Soundille, yksi järvelle ja lintusuojelualueelle, hehkumatoluolille tai Kepler Track -reitin päiväkävelylle, ja kolmas, jos haluat Doubtful Soundille Manapourista."
+        ],
+        [
+          "Kannattaako Milford Soundia varten yöpyä Te Anaussa vai Queenstownissa?",
+          "Te Anaussa. Sieltä on Milford Soundiin noin 120 km, kun Queenstownista matkaa on noin 290 km, joten pääset aloittamaan ajon aikaisemmin ja lopetat sen vähemmän väsyneenä."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Te Anau Top 10 Holiday Park"
+        },
+        {
+          "label": "Te Anau Top 10: varaussivu"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau: varaussivu"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: tilat ja palvelut"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: varaussivu"
+        },
+        {
+          "label": "Fiordland Great Views Holiday Park"
+        },
+        {
+          "label": "Manapouri Holiday Park"
+        },
+        {
+          "label": "Milford Sound Lodge: matkailuautopuisto"
+        },
+        {
+          "label": "DOC: Henry Creek -leirintäalue"
+        },
+        {
+          "label": "DOC: Cascade Creek -leirintäalue"
+        },
+        {
+          "label": "DOC: Mavora Lakes -leirintäalue"
+        },
+        {
+          "label": "DOC: Monowai-leirintäalue"
+        },
+        {
+          "label": "DOC: Brod Bay -leirintäalue"
+        },
+        {
+          "label": "DOC: Kepler Track -reitti"
+        },
+        {
+          "label": "DOC: Te Anau Bird Sanctuary"
+        },
+        {
+          "label": "DOC: maksulliset parkkipaikat"
+        },
+        {
+          "label": "RealNZ: Te Anau Glowworm Caves"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: ilmastonormaalit 1991–2020"
+        },
+        {
+          "label": "OSRM-reititys OpenStreetMapissa (laskettu 23. joulukuuta 2026)"
+        }
+      ]
+    },
+    "camping-in-twizel": {
+      "title": "Leirintä Twizelissä 2027: lomapuistot, DOC:n leirintäalueet ja Mount Cook",
+      "description": "Leirintä Twizelissä 2027: sähköpaikat 55 $:n ja 60 $:n välillä tammikuun lopun yöltä, ilmaiset DOC:n leirit Lake Poaka ja Temple, Lake Ōhau sekä White Horse Hill Aoraki Mount Cookilla.",
+      "region": "Canterbury",
+      "imageAlt": "Lake Ruataniwha lähellä Twizeliä kirkkaana päivänä: vedessä on pajuja ja poppeleita ja taustalla ruskeita tuppoheinää kasvavia kukkuloita",
+      "intro": "Leiriydy Lake Ruataniwha Holiday Parkiin, jos haluat järven viereesi, Twizel Holiday Parkiin, jos haluat kävellä kauppoihin, ja DOC:n leirintäalueelle, kuten Lake Poakalle tai Lake Middletonille, jos kuivakäymälä ja näkymä riittävät. Sähköpaikka kummassakin kaupungin puistossa maksoi 22. tammikuuta 2027 yöltä 55 $:n ja 60 $:n välillä, ja kaksi tunnin ajomatkan sisällä olevaa DOC:n leiriä ei peri mitään. Aoraki Mount Cook on noin 65 km:n päässä tietä pitkin, joten Twizel käy myös tukikohdaksi, jos vuoren leirintäalue on täynnä.",
+      "sections": [
+        {
+          "heading": "Minkä leirintäalueen valitset Twizelissä",
+          "body": [
+            "Valitse sen mukaan, mitä tarvitset yöksi: sähkö ja kuumat suihkut tarkoittavat <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuistoa</a>, edullinen ja rauhallinen yö tarkoittaa DOC:ta, ja aikainen lähtö Hooker Valley -polulle tarkoittaa yöpymistä vuoren juurella. Taulukossa on tunnetut leirit kaupungin keskustasta Lake Ōhaulle ja Aorakille.",
+            "Hinnat ovat kahdelle aikuiselle yöltä, tarkistettu 23. joulukuuta 2026, ja ajoajat ovat autolla Twizelin keskustasta. Varaa matkailuautolla enemmän aikaa, etenkin Templeen vievällä soratiellä."
+          ],
+          "tips": [
+            "Kaupunki tai järvi: lomapuisto",
+            "Halvin: DOC",
+            "Aikainen kävely: White Horse Hill"
+          ],
+          "table": {
+            "caption": "Leirit Twizelissä ja sen ympäristössä. Twizelin ja Lake Ruataniwhan lomapuistojen hinnat ovat yölle 22. tammikuuta 2027. Glentannerin hinnat ovat alkuhintoja. DOC:n hinnat ovat kahden aikuisen maksut vuodelle 2026-27.",
+            "head": [
+              "Leiri",
+              "Kaksi aikuista yöltä",
+              "Ajomatka Twizelistä",
+              "Koirat"
+            ],
+            "rows": [
+              [
+                "Twizel Holiday Park",
+                "Sähköpaikka 60 $, sähkötön 50 $",
+                "Noin 1 km",
+                "Kysy puistosta"
+              ],
+              [
+                "Lake Ruataniwha Holiday Park",
+                "Sähköpaikka 55 $",
+                "Noin 5 km, 10 min",
+                "Sallittu"
+              ],
+              [
+                "DOC Lake Poaka",
+                "Ilmainen",
+                "Noin 11 km, 15 min",
+                "Ei sallittu"
+              ],
+              [
+                "DOC Lake Middleton, Lake Ōhau",
+                "20 $",
+                "Noin 30 km, 35 min",
+                "Hihnassa"
+              ],
+              [
+                "DOC Round Bush, Lake Ōhau",
+                "Ilmainen",
+                "Noin 40 km, 55 min",
+                "Ei sallittu"
+              ],
+              [
+                "DOC Temple",
+                "Ilmainen",
+                "Noin 53 km, 1 t 30 min",
+                "Hihnassa"
+              ],
+              [
+                "Glentanner, Lake Pukaki",
+                "Sähköpaikka alk. 86 $, sähkötön alk. 74 $",
+                "Noin 43 km, 35 min",
+                "Kysy puistosta"
+              ],
+              [
+                "DOC White Horse Hill, Aoraki",
+                "40 $",
+                "Noin 66 km, 55 min",
+                "Ei sallittu"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Twizelin kaksi lomapuistoa",
+          "body": [
+            "Twizel <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> osoitteessa 122 Mackenzie Drive on pienempi ja rauhallisempi puisto lähellä kaupungin keskustaa. Siellä on sähköllisiä ja sähköttömiä paikkoja, mökkejä, majoitusyksiköitä ja pieniä lomataloja, leirikeittiö (tuo omat padat ja astiat), suihkut, pesutupa, pyörävuokraamo ja tyhjennyspiste, jota matkailuautovieraat käyttävät ilman lisämaksua. Sen varaussivulla sähköpaikka maksoi 60 $ ja sähkötön paikka 50 $ yöltä 22. tammikuuta 2027, ja ilman autoa kulkeville vaeltajille ja pyöräilijöille oli 40 $:n hinta. Sisäänkirjautuminen on klo 14 alkaen.",
+            "Lake Ruataniwha Holiday Park osoitteessa 53 Freda Du Faur Avenue järven rannalla kutsuu itseään Twizelin suurimmaksi: 50 eekkeriä mäntyjen ympäröimänä. Siellä on sähköpaikkoja ja telttapaikkoja, mökkejä, lodgeja ja motelleja, keittiöitä, kolikkopesutupa, leirikauppa sekä vuokrattavia vesipyöriä ja kanootteja. Sähköpaikka maksoi 55 $ yöltä 22. tammikuuta 2027. Telttapaikkoja ei määrätä etukäteen, joten tule ajoissa vilkkaana viikkona. Sisäänkirjautuminen on klo 15 alkaen, ja puiston mukaan ruuhka-aikoina sisään pääsevät vain varauksen tehneet vieraat.",
+            "Varaa molemmat hyvissä ajoin kesäksi. Joulukuun 23. päivään mennessä kaikki Twizel Holiday Parkin mökit ja majoitusyksiköt oli jo varattu viikonlopuksi, joka alkaa 22. tammikuuta ja päättyy 24. tammikuuta, mutta leirintäpaikkoja oli vielä vapaana. Molemmat puistot asettavat myös tiukemmat peruutusehdot joulun ympärille, joten lue ne ennen kuin maksat ennakkomaksun."
+          ],
+          "tips": [
+            "Tyhjennyspiste Twizel Holiday Parkin vieraille",
+            "Ruataniwha: koirat tervetulleita, ei sisätiloihin",
+            "Mökit menevät ensin"
+          ]
+        },
+        {
+          "heading": "Ilmaiset ja edulliset DOC:n leirintäalueet Twizelin lähellä",
+          "body": [
+            "Lake Poaka on lähin DOC:n leiri: ilmainen, yksinkertainen paikka 30 teltalle kuivakäymälällä, järven ja Pukaki-kanavan välissä. Käänny valtatieltä State Highway 8 Pukaki-kanavan pohjoispuolella olevalle yksityistielle ja aja sitä 2,5 km hitaasti, irtonaisella ja kuoppaisella sorapinnalla. Oleskelu on rajoitettu neljään yöhön, eikä koiria tai nuotioita sallita.",
+            "Lake Middletonilla on yöhinta: 10 $ aikuiselta ja 5 $ lapselta 1. lokakuuta pääsiäiseen asti, ja muuna aikana se on ilmainen. Se sijaitsee pienen järven rannalla Lake Ōhaun vieressä, 17 km Lake Ohau Roadia pitkin risteyksestä, joka on 13 km Twizelistä etelään. Paikat täytetään saapumisjärjestyksessä, koirat saavat tulla hihnassa eikä nuotioita sallita. Samaa tietä pidemmällä ovat Round Bush, ilmainen leiri 20 telttapaikalla pyökkimetsässä järven rannalla (enintään neljä yötä, ei koiria, ei nuotioita), ja Temple, ilmainen paikka 30 teltalle <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">soratien</a> päässä, jossa nuotiot sallitaan vain tulisijoissa ja vain silloin, kun tulenteko ei ole kielletty.",
+            "Yksikään näistä neljästä ei ota varauksia, joten mieti toinen vaihtoehto poutaiselle viikonlopulle. DOC:lla on wallabien 1080-torjuntaa koskeva varoitus osassa Ruataniwha Conservation Parkia, joten tarkista sen ilmoitukset ennen kuin viet koiran kävelylle sinne."
+          ],
+          "tips": [
+            "Poaka: ilmainen, 15 minuuttia",
+            "Middleton: 20 $ kahdelta kesällä",
+            "Saapumisjärjestyksessä"
+          ]
+        },
+        {
+          "heading": "Leirintä Aoraki Mount Cookin lähellä",
+          "body": [
+            "DOC:n White Horse Hill Campsite on kansallispuiston ainoa leiri, Hooker Valley -polun alussa, ja se kannattaa varata ennen kuin ajat sinne. Siellä on 72 telttapaikkaa ja sähköttömiä paikkoja hintaan 20 $ aikuiselta ja 10 $ lapselta, käsiteltyä vettä, ruoanlaittokatos ja käymälät, mutta ei sähköä eikä suihkuja. Korttikäyttöiset kuumat suihkut ovat 2,5 km:n päässä Aoraki Mount Cook Villagessa. DOC:n mukaan leiri on usein täynnä ympäri vuoden, vilkkaimmillaan joulusta helmikuun puoliväliin, eikä se pidä paikkoja ilman varausta saapuville. Koirat, droonit ja nuotiot on kielletty.",
+            "Glentanner Park Centre Lake Pukakin rannalla, 18 km ennen puistoa, on paikka sähkölle. Alkuhinnat ovat 43 $ aikuiselta sähköpaikasta ja 37 $ sähköttömästä paikasta, ja lapset 2 vuodesta 14 vuoteen maksavat puolet siitä. Siellä ei ole <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tyhjennyspistettä</a>, polttoainetta eikä ruokakauppaa, joten hoida kaikki kolme Twizelissä matkan varrella.",
+            "Pysäköinti maksaa nyt polkujen alkupisteissä. White Horse Hillin parkkipaikka maksaa 2,50 $ puolelta tunnilta ja 25 $ päivältä 20 ilmaisen minuutin jälkeen, ja 14. joulukuuta 2026 alkaen Tasman Glacierin parkkipaikka maksaa 2,50 $ puolelta tunnilta ja 20 $ päivältä 10 ilmaisen minuutin jälkeen. White Horse Hillille varauksen tehneet leiriytyjät välttävät maksun pysäköimällä leirialueelle. Yöleirintä parkkipaikoilla ei ole sallittua. Meidän oppaamme <a data-guide=\"camping-base-hooker-valley-aoraki-mount-cook\">Hooker Valleyn leirintätukikohdasta</a> käy läpi kävelyreitit ja paikat, joissa niiden luona yövytään."
+          ],
+          "tips": [
+            "White Horse Hill: varaa ensin",
+            "Glentanner: sähköä, ei tyhjennyspistettä",
+            "Maksu parkkipaikoilla"
+          ]
+        },
+        {
+          "heading": "Omavaraiset autot: missä kunta sallii leiriytymisen",
+          "body": [
+            "Mackenzie District sallii <a data-guide=\"self-contained-campervan-green-warrant\">sertifioidut omavaraiset</a> ajoneuvot merkityillä paikoilla, muun muassa Pines-paikalla Lake Pukakilla, Lake Wardellilla ja Lake Ruataniwhan länsipäässä, ja kieltää leiriytymisen muualla kaupungin ympäristössä. Avotulta ei sallita näillä paikoilla. Jotkin kunnan paikat suljetaan joulun ajaksi ja tammikuun puolelle, joten lue kyltti saapuessasi.",
+            "Oppaassamme <a data-guide=\"freedom-camping-twizel\">vapaasta leiriytymisestä Twizelissä</a> ovat säännöt, suljetut alueet ja sakot. Jos olet teltassa tai sertifioimattomassa autossa, yövy sen sijaan jollakin taulukon leireistä."
+          ],
+          "tips": [
+            "Vain sertifioidut omavaraiset",
+            "Lue kyltti jokaisella paikalla",
+            "Ei avotulta"
+          ]
+        },
+        {
+          "heading": "Mitä tehdä Twizelissä leiriytyessäsi",
+          "body": [
+            "Twizelin paras anti on kaupungin ulkopuolella. Twizelistä on noin 50 minuutin ajomatka Hooker Valley -polulle, 10 km:n edestakaiselle noin 3 tunnin kävelylle, joka ylittää heinäkuussa 2026 avatun 189 m:n riippusillan. Tasman Glacier View -polku on jyrkkä 30 minuutin edestakainen nousu näkymään jäätikölle ja sen järvelle. Kumpaankaan ei saa viedä koiria. DOC rajoittaa ensimmäisen Hookerin sillan 20 henkeen kerrallaan tänä kesänä, joten varaudu lyhyeen odotukseen.",
+            "Lähempänä Lake Ruataniwha sopii melontaan, ja ulkona oleva Twizel Community Pool on Market Placella tapahtumakeskuksen vieressä, hyvä ratkaisu kuumana iltapäivänä lasten kanssa. Tarkista Can I Swim Here LAWAn verkkosivulta ennen kuin uit järvessä tai joessa, ja pysy poissa vedestä 2 tai 3 päivää kovan sateen jälkeen. Twizelin alue kuuluu Aoraki Mackenzie International Dark Sky Reserveen, joten ota lämpimiä kerroksia ja katso ylös, kun leirin valot on sammutettu."
+          ],
+          "tips": [
+            "Hooker Valley: 10 km, noin 3 tuntia",
+            "Uima-allas Market Placella",
+            "Tähtitaivaan katselu kirkkaana yönä"
+          ]
+        },
+        {
+          "heading": "Twizelin sää ja paras aika leiriytyä",
+          "body": [
+            "Tammi- ja helmikuu ovat lämpimimmät kuukaudet, mutta yöt pysyvät viileinä, joten pakkaa lämmin makuupussi keskikesälläkin. NIWA:lla ei ole asemaa Twizelissä näissä keskiarvoissa, joten käytä Lake Tekapoa, 58 km pohjoiseen, altaan alueelle ja Mt Cookia vuorelle. Sade on suuri ero: Aorakilla sataa tammikuussa noin kymmenkertaisesti Tekapoon verrattuna, joten kuiva päivä Twizelissä voi olla märkä White Horse Hillillä. Talviyöt altaan alueella ovat pakkasella."
+          ],
+          "tips": [
+            "Lämpimiä päiviä, viileitä öitä",
+            "Vuorella paljon sateisempaa",
+            "Tarkista MetServicen ennuste"
+          ],
+          "table": {
+            "caption": "NIWAn ilmastonormaalit vuodesta 1991 vuoteen 2020, pyöristettyinä: päivän keskimääräinen ylin ja alin lämpötila sekä kuukausisade.",
+            "head": [
+              "Kuukausi",
+              "Tekapo ylin / alin",
+              "Tekapon sade",
+              "Mt Cook ylin / alin",
+              "Mt Cookin sade"
+            ],
+            "rows": [
+              [
+                "Joulukuu",
+                "20 / 7 °C",
+                "41 mm",
+                "19 / 7 °C",
+                "426 mm"
+              ],
+              [
+                "Tammikuu",
+                "22 / 9 °C",
+                "38 mm",
+                "20 / 9 °C",
+                "419 mm"
+              ],
+              [
+                "Helmikuu",
+                "22 / 8 °C",
+                "42 mm",
+                "21 / 9 °C",
+                "272 mm"
+              ],
+              [
+                "Maaliskuu",
+                "20 / 6 °C",
+                "29 mm",
+                "18 / 7 °C",
+                "315 mm"
+              ],
+              [
+                "Huhtikuu",
+                "15 / 4 °C",
+                "51 mm",
+                "15 / 4 °C",
+                "337 mm"
+              ],
+              [
+                "Heinäkuu",
+                "7 / -3 °C",
+                "50 mm",
+                "7 / -2 °C",
+                "289 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Matka Twizeliin ja kuinka kauan jäädä",
+          "body": [
+            "Twizel on valtatien State Highway 8 varrella noin 285 km ja 3 h 50 min Christchurchista sekä 200 km ja 2 h 40 min Queenstownista autolla. Tekapoon on noin 45 minuuttia pohjoiseen ja Ōmāramaan noin 25 minuuttia etelään. Tankkaa ja osta ruokaa Twizelissä, sillä ajomatkalla Lindis Passin yli on pitkiä tyhjiä pätkiä. Meidän <a data-guide=\"tekapo-to-queenstown-drive-guide\">ajo-oppaamme Tekapolta Queenstowniin</a> esittelee pysähdyspaikat.",
+            "Kaksi yötä on sopivin. Käytä yksi päivä Aoraki Mount Cookiin ja jätä ilta järvelle, ja lisää kolmas yö, jos haluat nähdä Lake Ōhaun ja Templen polut. Jos vain ohitat paikan, yksi yö Lake Poakalla tai kaupungissa katkaisee ajomatkan hyvin. Pohjoisesta tullessa oppaamme leirintä Tekapossa käsittelee edellisen yön."
+          ],
+          "tips": [
+            "Polttoainetta ja ruokaa Twizelissä",
+            "Kaksi yötä Aorakille",
+            "Tekapo on 45 minuuttia pohjoiseen"
+          ]
+        },
+        {
+          "heading": "Twizelin leirintämatkan suunnittelu KiwiCampingissa",
+          "body": [
+            "KiwiCamping näyttää kartalla lomapuistot, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a> ja tyhjennyspisteet Mackenzien alueella. Kun laitat Tekapon, Twizelin ja Aorakin samalle matkalle, näet niiden väliset osuudet ja kaikkien kolmen paikan odotetun sään.",
+            "Sovellus ei sisällä kunnan <a data-guide=\"freedom-camping-rules-new-zealand\">vapaan leiriytymisen sääntöjä</a>, joten tarkista kunnan sivu ja kyltti ennen pysäköintiä. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Pysäkit ajojärjestyksessä",
+            "Ennuste kullakin pysäkillä",
+            "Varaa puistosta tai DOC:lta"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Missä on paras paikka leiriytyä Twizelissä?",
+          "Jos haluat järven telttasi ovelle ja koiran mukaan, Lake Ruataniwha Holiday Park, noin 5 km kaupungista. Jos haluat kävellä kauppoihin, Twizel Holiday Park Mackenzie Drivella. Jos haluat ilmaisen yön teltassa, DOC:n Lake Poaka Campsite, noin 11 km:n päässä, ilman koiria ja nuotioita."
+        ],
+        [
+          "Onko Twizelin lähellä ilmaista leirintää?",
+          "On. DOC:n Lake Poaka-, Round Bush- ja Temple-leirintäalueet ovat ilmaisia teltoille, ja Mackenzie Districtillä on merkittyjä paikkoja sertifioiduille omavaraisille ajoneuvoille. Oppaamme vapaasta leiriytymisestä Twizelissä käsittelee kunnan säännöt."
+        ],
+        [
+          "Paljonko leirintä Twizelissä maksaa?",
+          "Kahdelle aikuiselle sähköpaikka maksaa Twizelin kahdessa lomapuistossa 22. tammikuuta 2027 yöltä 55 $:n ja 60 $:n välillä, ja sähkötön paikka Twizel Holiday Parkissa 50 $. Glentannerissa hinnat alkavat 74 $:sta sähköttömältä ja 86 $:sta sähköpaikalta, White Horse Hill maksaa 40 $ ja Lake Middleton 20 $."
+        ],
+        [
+          "Sallitaanko koirat Twizelin leirintäalueilla?",
+          "Lake Ruataniwha Holiday Park ottaa koiria, mutta ei mökkeihinsä tai rakennuksiinsa. Lake Middleton ja Temple sallivat koirat hihnassa. Lake Poaka, Round Bush, White Horse Hill ja koko Aoraki Mount Cook National Park eivät salli niitä. Kysy Twizel Holiday Parkista ja Glentannerista varatessasi."
+        ],
+        [
+          "Onko Twizel vai Tekapo parempi leirintään?",
+          "Twizel on parempi tukikohta Aoraki Mount Cookille, Lake Ōhaulle ja edullisille tai ilmaisille DOC:n leireille. Tekapo on parempi pysähdyspaikka, jos tulet Christchurchista ja haluat nukkua ennen Twizeliä. Niiden välillä on noin 58 km, joten voit helposti yöpyä kummassakin yhden yön."
+        ],
+        [
+          "Montako päivää Twizelissä tarvitaan?",
+          "Kaksi yötä on hyvä suunnitelma: yksi päivä Aoraki Mount Cookille ja aamu tai ilta Lake Ruataniwhalla. Lisää kolmas yö Lake Ōhaulle ja Temple-laakson poluille."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Twizel Holiday Park: varaussivu"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Glentanner Park Centre: sähköpaikat"
+        },
+        {
+          "label": "Glentanner Park Centre: sähköttömät paikat"
+        },
+        {
+          "label": "DOC: Lake Poaka Campsite"
+        },
+        {
+          "label": "DOC: Lake Middleton Campsite"
+        },
+        {
+          "label": "DOC: Round Bush Campsite"
+        },
+        {
+          "label": "DOC: Temple Campsite"
+        },
+        {
+          "label": "DOC: White Horse Hill Campsite"
+        },
+        {
+          "label": "DOC: maksulliset parkkipaikat"
+        },
+        {
+          "label": "DOC: Hooker Valley -polku"
+        },
+        {
+          "label": "DOC: Tasman Glacier View -polku"
+        },
+        {
+          "label": "Mackenzie District Council: leiriytyminen"
+        },
+        {
+          "label": "Mackenzie District Council: uima-altaat"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: ilmastotiedot, normaalit vuodesta 1991 vuoteen 2020"
+        },
+        {
+          "label": "OSRM-reititys OpenStreetMapilla (laskettu 23. joulukuuta 2026)"
         }
       ]
     }

@@ -320,7 +320,9 @@
     "best-beach-campsites-new-zealand": "ルート上のビーチを調べるなら、<a>KiwiCampingアプリ</a>が海岸沿いのDOCのキャンプ場とホリデーパークを各サイトの設備と料金つきで地図に表示します。砂利道の先にあるのがどこかも確認できます。",
     "camping-napier-hawkes-bay": "ネイピアの宿泊を組み立てるなら、<a>KiwiCampingアプリ</a>でホークスベイ周辺のホリデーパーク、汚水廃棄場、フリーダムキャンプのエリアと、立ち寄り先どうしの距離を確認できます。",
     "camping-in-nelson": "ネルソン周辺で浜辺、谷、湖の夜を組み合わせるなら、<a>KiwiCampingアプリ</a>が便利です。ホリデーパーク、DOCのキャンプ場、汚水廃棄場を1つの地図に表示し、立ち寄り先どうしの距離も確認できます。",
-    "camping-in-whangarei": "Whangāreiのどちら側にするか決める前に、<a>KiwiCampingアプリ</a>でTutukaka Coast、Bream Bay、市内のキャンプ場を1つの地図で比べてみましょう。"
+    "camping-in-whangarei": "Whangāreiのどちら側にするか決める前に、<a>KiwiCampingアプリ</a>でTutukaka Coast、Bream Bay、市内のキャンプ場を1つの地図で比べてみましょう。",
+    "camping-in-te-anau": "町のパーク、マナポウリ、ミルフォード・ロード沿いのキャンプ場から選ぶなら、<a>KiwiCampingアプリ</a>ですべて地図に表示し、各地から次のフィヨルドランドの立ち寄り先までの運転距離も確認できます。",
+    "camping-in-twizel": "Ruataniwhaの湖畔サイトとWhite Horse Hillでの1泊を比べるなら、<a>KiwiCampingアプリ</a>で両方を1枚の地図に表示でき、Twizelでの立ち寄り先の間の移動も確認できます。"
   },
   "pages": {
     "support": {
@@ -45909,6 +45911,647 @@
         },
         {
           "label": "OpenStreetMapのデータを使ったOSRMのルート検索（2026年12月22日算出）"
+        }
+      ]
+    },
+    "camping-in-te-anau": {
+      "title": "テ・アナウのキャンプ2027：ホリデーパーク、DOC、マナポウリ",
+      "description": "2027年のテ・アナウのキャンプ。2月の1泊で町のホリデーパークは電源付き2人75NZドルから、マナポウリは58NZドルから。ミルフォード・ロードとMavoraのDOCキャンプ場、犬のルールも紹介します。",
+      "region": "サウスランド",
+      "imageAlt": "テ・アナウの湖畔。砂利の浜辺沿いに木製の遊歩道とベンチが並び、沖に小さなボートが停まり、湖の対岸には雲の下に森の丘が広がる",
+      "intro": "町まで歩いて行くならTe Anau Top 10かTasman Holiday Parks、道路の向かいに湖がほしければTe Anau Lakeview、より静かで安い場所ならマナポウリ（Manapouri）がおすすめです。大人2人の2月の1泊で、町なかのサイトは電源なしの70NZドルから電源付きの95NZドルまでです。DOCのキャンプ場はミルフォード・ロードを約20分走った先から始まり、ミルフォード・サウンドの前後に泊まるならテ・アナウが拠点になります。",
+      "sections": [
+        {
+          "heading": "テ・アナウのキャンプ場の選び方",
+          "body": [
+            "便利さなら町のパーク、料金と静けさならマナポウリ、森と川ならDOCです。テ・アナウではフリーダムキャンプはできないため、空いている湖畔の駐車場に泊まることはできません。ルールはテ・アナウの<a data-guide=\"freedom-camping-new-zealand-guide\">フリーダムキャンプ</a>のガイドにまとめています。",
+            "<a data-guide=\"holiday-parks-new-zealand-guide\">ホリデーパーク</a>の料金は、2026年12月23日に各パークの予約ページで確認した、2027年2月16日1泊の金額です。日付によって変わります。距離はテ・アナウ中心部から車で測った数字です。"
+          ],
+          "tips": [
+            "町なか：歩いて夕食へ",
+            "マナポウリ：安くて静か",
+            "DOC：出発前に予約"
+          ],
+          "table": {
+            "caption": "テ・アナウとその周辺のキャンプ場。大人2人の1泊料金です。Fiordland Great Viewsは2027年2月16日からの2泊で適用される料金です。DOCの料金は大人2人分です。",
+            "head": [
+              "キャンプ場",
+              "電源付き",
+              "電源なし",
+              "車で",
+              "犬"
+            ],
+            "rows": [
+              [
+                "Te Anau Top 10",
+                "92NZドル〜95NZドル",
+                "80NZドル",
+                "500m未満",
+                "要相談"
+              ],
+              [
+                "Tasman Holiday Parks Te Anau",
+                "80NZドル",
+                "70NZドル",
+                "500m未満",
+                "サイト内で可"
+              ],
+              [
+                "Te Anau Lakeview",
+                "75NZドル",
+                "70NZドル",
+                "約2km",
+                "12月20日〜1月14日は不可"
+              ],
+              [
+                "Fiordland Great Views",
+                "75NZドル",
+                "70NZドル",
+                "約3km",
+                "パークに確認"
+              ],
+              [
+                "Manapouri Holiday Park",
+                "58NZドル",
+                "52NZドル",
+                "約22km、20分",
+                "先にメールで連絡"
+              ],
+              [
+                "DOC Henry Creek",
+                "なし",
+                "36NZドル",
+                "約24km、20分",
+                "不可"
+              ],
+              [
+                "DOC Cascade Creek",
+                "なし",
+                "36NZドル",
+                "約75km、1時間",
+                "不可"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "なし",
+                "20NZドル",
+                "約62km、1時間40分",
+                "リードにつなげば可"
+              ],
+              [
+                "DOC Lake Monowai",
+                "なし",
+                "無料",
+                "約71km、1時間15分",
+                "不可"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "町のホリデーパーク",
+          "body": [
+            "15 Luxmore DriveのTe Anau Top 10は、レストランやスーパー、湖畔まで歩ける距離にあり、電源付き・電源なしのサイト、キャビンやユニット、ホットタブとサウナ、遊び場、<a data-guide=\"camping-wastewater-rubbish-new-zealand\">汚水廃棄場</a>があります。犬を連れて行く前に連絡が必要で、犬は建物内に入れません。湖の近くにあるTasman Holiday Parksには、電源付きサイトとテントサイト、汚水廃棄場があり、チェックインは午後2時から、チェックアウトは午前10時までです。",
+            "Te Anau Lakeviewは77 Manapouri Te Anau Highwayにあり、マナポウリへ南下する道沿いの湖畔に位置します。電源付きサイトとテントサイト、モーテルとキャビン、売店、遊び場、汚水廃棄場があり、調理器具は1かご5NZドルで借りられます。犬のルールは厳しく、犬は指定エリアでリードにつなぎ、1頭だけにはしないこと、12月20日から1月14日までは一切不可です。",
+            "Fiordland Great Viewsは、湖畔から車で約4分の小高い場所でUpukerora Riverのそばにあり、風から守られた電源付き・電源なしのサイト、キャビン、パークモーテル、汚水廃棄場があります。買い物へ歩くより山を眺めたい人に向いています。料金を調べた日程では、最低2泊が条件でした。"
+          ],
+          "tips": [
+            "Top 10とTasman：町にいちばん近い",
+            "Lakeview：湖のそば",
+            "Great Views：川と山"
+          ]
+        },
+        {
+          "heading": "マナポウリ：静かな選択肢",
+          "body": [
+            "86 Cathedral DriveのManapouri <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>は、テ・アナウが混んでいる、または高いと感じたときに選びたい場所です。Lake Manapouriのほとりにある家族経営のパークで、南へ約22km、車で20分です。2027年2月16日の料金は電源付きサイトが58NZドル、電源なしサイトが52NZドルで、キャビンやコテージもあります。パークによると、ダウトフル・サウンド（Doubtful Sound）行きのツアーが出るPearl Harbourまで徒歩20分です。",
+            "ネックは移動です。ここからミルフォード・サウンドまでは片道さらに20分かかります。ダウトフル・サウンドやのんびり過ごす日ならマナポウリに、ミルフォードの前夜ならテ・アナウに泊まりましょう。"
+          ],
+          "tips": [
+            "南へ約20分",
+            "ダウトフル・サウンドに便利",
+            "ミルフォードの日は40分プラス"
+          ]
+        },
+        {
+          "heading": "テ・アナウ近くのDOCキャンプ場",
+          "body": [
+            "町にいちばん近いDOCのキャンプ場はミルフォード・ロード沿いにあり、夏は予約が必要です。最初にあるのがHenry Creekで、DOCの計測では北へ23km、Lake Te Anauのそばにある標準キャンプ場で、30サイトあり、キャンピングカーも入れます。さらに先にはWalker Creek（47km）、Totara（50km、大型車向き）、Deer Flat（62km）、Kiosk Creek（63km）、Upper Eglinton（68km、大型バンには不向き）、Cascade Creek（71km）があり、Cascade Creekは140サイトの大型キャンプ場です。料金はいずれも大人が18NZドル、子どもが9NZドルで、予約なしで着いた人のための空きは確保されておらず、犬は不可です。Henry Creekは焚き火禁止で、Deer Flatは洪水が繰り返し起きています。",
+            "ミルフォード・ロードを離れると、Mavora Lakesは2つの湖の間に60サイトあり、国道94号線から入る砂利道を走って約1時間40分です。料金は大人10NZドル、子ども5NZドルで、犬はリードにつなげば可、特に12月から2月は予約が必要です。Lake Monowaiは5サイトの無料の基本キャンプ場で、先着順です。Kepler TrackにあるBrod Bayは徒歩でしか行けないグレートウォークのキャンプ場で、10月27日から4月30日の料金は、大人がニュージーランド居住者28NZドル、海外からの旅行者42NZドルです。",
+            "ミルフォード・サウンドで1泊するなら、Milford Sound Lodgeにキャンピングカー用の電源付きサイトが20あり、10月から4月はたいてい満席とのことなので、数か月前に予約しましょう。道路、燃料、立ち寄り先は<a data-guide=\"queenstown-to-milford-sound-drive-guide\">クイーンズタウンからミルフォード・サウンド</a>のドライブガイドで紹介しています。"
+          ],
+          "tips": [
+            "Henry Creek：町にいちばん近い",
+            "Cascade Creek：140サイト",
+            "Mavora：犬はリードにつなげば可"
+          ]
+        },
+        {
+          "heading": "キャンプ場から楽しむテ・アナウの遊び方",
+          "body": [
+            "まずは無料で楽しめる湖から。Te Anau Bird Sanctuaryは日中なら無料で、Fiordland National Park Visitor Centreから湖岸を歩いて約20分、タカヘが見られます。Kepler Trackの駐車場（コントロールゲート）は、湖岸をBrod Bayまで片道5.6km、1時間30分歩くコースの起点で、グレートウォークを手軽に試せます。2026年12月14日からは駐車料金が30分2.50NZドルで、1日最大20NZドルです。",
+            "RealNZのテ・アナウのツチボタル洞窟ツアーは85 Lakefront Driveから出発し、湖のクルーズを含めて2.5時間、料金は154NZドルからです。洞窟は寒く、かがむ場所や階段があり、静かにしなければならない区間は小さな子どもには難しいかもしれません。雨の日は、このツアーかビジターセンターが確実です。泳ぐ前にはLAWAのサイトでCan I Swim Hereを確認しましょう。"
+          ],
+          "tips": [
+            "鳥の保護区：無料",
+            "Kepler Trackの日帰りウォークでBrod Bayへ",
+            "ツチボタル洞窟：2.5時間"
+          ]
+        },
+        {
+          "heading": "ミルフォード・サウンドと滞在日数",
+          "body": [
+            "2〜3泊が目安で、うち1日はミルフォード・サウンドに使います。テ・アナウから約120kmあり、立ち寄りなしで片道約2〜2.5時間、途中に給油所はないため、前夜に町で満タンにしておきましょう。ミルフォードのDeepwater Basinに駐車する場合、DOCの料金は2026年12月14日から30分3.50NZドルで、1日最大35NZドルです。冬は雪や雪崩の危険で道路が閉鎖されることがあるため、出発前にNZTA（NZ交通局）のジャーニープランナーを確認してください。",
+            "テ・アナウはクイーンズタウンから車で約170km、2時間15分です。さらに旅を続けるなら、フィヨルドランドのキャンプのロードトリップガイドで湖をめぐるルートを紹介していて、Southern Scenic Routeを南へ進むとインバーカーギルに着きます。Milford Trackを予約している場合は、<a data-guide=\"milford-track-2026-27-huts-booking-fees\">Milford Trackのガイド</a>で山小屋を解説しており、車は町に置いておけます。"
+          ],
+          "tips": [
+            "テ・アナウで給油",
+            "2〜3泊",
+            "先に道路状況を確認"
+          ]
+        },
+        {
+          "heading": "テ・アナウの天気とキャンプの時期",
+          "body": [
+            "1月と2月がいちばん暖かい時期ですが、夜は冷え込み、雨はいつでも降りえます。ここではテ・アナウの代わりにNIWA（国立水・大気研究所）のマナポウリ観測所のデータを使い、比較のためミルフォード・サウンドも載せています。降水量は数倍あるため、町が晴れていても日帰りにはレインコートを持っていきましょう。",
+            "12月から2月は混み合う時期です。12月下旬の時点で、Te Anau Lakeviewは1月29日金曜の空きがすでにありませんでした。日程が決まったらすぐ、町のパークとDOCのキャンプ場を予約しましょう。<a data-guide=\"sandflies-new-zealand-camping\">サンドフライ</a>（刺す小さな虫）はフィヨルドランドにつきものなので、虫よけが必要です。"
+          ],
+          "tips": [
+            "1月と2月がいちばん暖かい",
+            "ミルフォードははるかに雨が多い",
+            "夏は早めに予約"
+          ],
+          "table": {
+            "caption": "NIWAの平年値（1991〜2020年）、概数：1日の平均最高・最低気温と月降水量。",
+            "head": [
+              "月",
+              "マナポウリの最高／最低",
+              "マナポウリの降水量",
+              "ミルフォードの最高／最低",
+              "ミルフォードの降水量"
+            ],
+            "rows": [
+              [
+                "12月",
+                "19 / 7℃",
+                "97mm",
+                "19 / 10℃",
+                "585mm"
+              ],
+              [
+                "1月",
+                "21 / 9℃",
+                "89mm",
+                "20 / 11℃",
+                "667mm"
+              ],
+              [
+                "2月",
+                "21 / 8℃",
+                "85mm",
+                "20 / 11℃",
+                "467mm"
+              ],
+              [
+                "3月",
+                "18 / 6℃",
+                "83mm",
+                "19 / 9℃",
+                "571mm"
+              ],
+              [
+                "4月",
+                "15 / 4℃",
+                "85mm",
+                "16 / 7℃",
+                "528mm"
+              ],
+              [
+                "7月",
+                "8 / 0℃",
+                "94mm",
+                "9 / 2℃",
+                "468mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "KiwiCampingでテ・アナウのキャンプを計画",
+          "body": [
+            "KiwiCampingは、テ・アナウ、マナポウリ、ミルフォード・ロード周辺のホリデーパーク、<a data-guide=\"doc-campsites-new-zealand-guide\">DOCのキャンプ場</a>、汚水廃棄場を地図に表示します。旅行に泊数を順番に追加すると、立ち寄り先どうしの距離と各地の天気予報が表示されます。",
+            "アプリには自治体の<a data-guide=\"freedom-camping-rules-new-zealand\">フリーダムキャンプのルール</a>は収録されていません。駐車する前に自治体のページと現地の標識を確認しましょう。iPhone向けのアプリです。"
+          ],
+          "tips": [
+            "立ち寄り先を走る順に",
+            "各地の天気予報",
+            "予約はパークかDOCで"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "テ・アナウでおすすめのキャンプ場は？",
+          "町まで歩いて買い物に行くなら、町の中心から500m以内のTe Anau Top 10かTasman Holiday Parksです。道路の向かいが湖で料金も抑えたいならTe Anau Lakeview、広さと山の眺めならFiordland Great Viewsです。より静かな湖なら、約20分のManapouri Holiday Parkが向いています。"
+        ],
+        [
+          "テ・アナウのキャンプはいくら？",
+          "2027年2月16日、大人2人で町なかの電源付きサイトは75NZドル〜95NZドル、電源なしサイトは70NZドル〜80NZドルでした。Manapouri Holiday Parkは電源付き58NZドル、電源なし52NZドル、DOCのHenry Creekは36NZドル、Lake Monowaiは無料です。"
+        ],
+        [
+          "テ・アナウでフリーダムキャンプはできますか？",
+          "いいえ、できません。町とその隣のDOCの土地はフリーダムキャンプが禁止です。表にあるDOCの無料キャンプ場でいちばん近いのは約70km先のLake Monowaiです。ルールはテ・アナウのフリーダムキャンプのガイドにまとめています。"
+        ],
+        [
+          "テ・アナウで犬連れでキャンプできますか？",
+          "はい、ただし条件があります。Tasman Holiday Parksはサイトで犬を受け入れ、Te Anau Top 10は受け入れ不可の日を除き事前の取り決めで可、Te Anau Lakeviewには犬用エリアがありますが12月20日から1月14日は不可です。フィヨルドランド国立公園のキャンプ場では犬は不可です。"
+        ],
+        [
+          "テ・アナウには何日必要ですか？",
+          "2〜3泊です。1日はミルフォード・サウンド、1日は湖、鳥の保護区、ツチボタル洞窟、Kepler Trackの日帰りウォークのいずれかにあてましょう。マナポウリからダウトフル・サウンドへ行くなら3日目も必要です。"
+        ],
+        [
+          "ミルフォード・サウンドへはテ・アナウとクイーンズタウンのどちらに泊まる？",
+          "テ・アナウです。ミルフォード・サウンドまで約120kmで、クイーンズタウンからの約290kmより近く、運転を早く始められ、疲れも少なくて済みます。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Te Anau Top 10 Holiday Park"
+        },
+        {
+          "label": "Te Anau Top 10：予約ページ"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau：予約ページ"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park：施設"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park：予約ページ"
+        },
+        {
+          "label": "Fiordland Great Views Holiday Park"
+        },
+        {
+          "label": "Manapouri Holiday Park"
+        },
+        {
+          "label": "Milford Sound Lodge：キャンピングカーパーク"
+        },
+        {
+          "label": "DOC：Henry Creek Campsite"
+        },
+        {
+          "label": "DOC：Cascade Creek Campsite"
+        },
+        {
+          "label": "DOC：Mavora Lakes Campsite"
+        },
+        {
+          "label": "DOC：Monowai Campsite"
+        },
+        {
+          "label": "DOC：Brod Bay Campsite"
+        },
+        {
+          "label": "DOC：Kepler Track"
+        },
+        {
+          "label": "DOC：Te Anau Bird Sanctuary"
+        },
+        {
+          "label": "DOC：有料駐車場"
+        },
+        {
+          "label": "RealNZ：テ・アナウのツチボタル洞窟"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa：Can I Swim Here?"
+        },
+        {
+          "label": "NIWA：気候データ、平年値1991〜2020年"
+        },
+        {
+          "label": "OpenStreetMapのOSRM経路検索（2026年12月23日に算出）"
+        }
+      ]
+    },
+    "camping-in-twizel": {
+      "title": "Twizelのキャンプ2027：ホリデーパーク、DOCキャンプ場、Mount Cook",
+      "description": "Twizelのキャンプ2027年版。1月下旬の電源付きサイトは1泊55NZドル〜60NZドル。Lake PoakaとTemple、Lake Ōhau、Aoraki Mount CookのWhite Horse Hillの無料DOCキャンプ場も紹介します。",
+      "region": "カンタベリー",
+      "imageAlt": "晴れた日のTwizel近くのLake Ruataniwha。水辺にヤナギとポプラの木立があり、背後に茶色のタソック草の丘が広がる",
+      "intro": "湖のそばで過ごしたいならLake Ruataniwha Holiday Park、店まで歩きたいならTwizel Holiday Park、汲み取り式トイレと景色で十分なら環境保全省（DOC）のLake PoakaやLake Middletonなどのキャンプ場が合います。2027年1月22日の夜は、町の2つのパークで電源付きサイトが1泊55NZドル〜60NZドルでした。1時間圏内のDOCキャンプ場2か所は無料です。Aoraki Mount Cookは道なりに約65km、山麓のキャンプ場が満員のときもTwizelが拠点になります。",
+      "sections": [
+        {
+          "heading": "Twizelのキャンプ場の選び方",
+          "body": [
+            "夜に何が必要かで選びましょう。電源と温水シャワーなら<a data-guide=\"holiday-parks-new-zealand-guide\">ホリデーパーク</a>、安く静かに過ごすならDOC、Hooker Valleyの遊歩道を早朝から歩くなら山麓での宿泊です。表には、町の中心からLake ŌhauとAorakiまでの代表的なキャンプ場をまとめました。",
+            "料金は大人2人の1泊分で、2026年12月23日に確認しました。所要時間はTwizel中心部から車で走った場合です。キャンピングカーではもう少し余裕を見ておきましょう。特にTempleへの砂利道は時間がかかります。"
+          ],
+          "tips": [
+            "町か湖畔か：ホリデーパーク",
+            "いちばん安い：DOC",
+            "早朝に歩く：White Horse Hill"
+          ],
+          "table": {
+            "caption": "Twizel周辺のキャンプ場。Twizel HolidayとLake Ruataniwhaのホリデーパークの料金は2027年1月22日の夜のものです。Glentannerは最低料金です。DOCの料金は2026〜27年の大人2人分です。",
+            "head": [
+              "キャンプ場",
+              "大人2人1泊",
+              "Twizelから車で",
+              "犬"
+            ],
+            "rows": [
+              [
+                "Twizel Holiday Park",
+                "電源付き60NZドル、電源なし50NZドル",
+                "約1km",
+                "パークに確認"
+              ],
+              [
+                "Lake Ruataniwha Holiday Park",
+                "電源付き55NZドル",
+                "約5km、10分",
+                "可"
+              ],
+              [
+                "DOC Lake Poaka",
+                "無料",
+                "約11km、15分",
+                "不可"
+              ],
+              [
+                "DOC Lake Middleton、Lake Ōhau",
+                "20NZドル",
+                "約30km、35分",
+                "リード着用で可"
+              ],
+              [
+                "DOC Round Bush、Lake Ōhau",
+                "無料",
+                "約40km、55分",
+                "不可"
+              ],
+              [
+                "DOC Temple",
+                "無料",
+                "約53km、1時間30分",
+                "リード着用で可"
+              ],
+              [
+                "Glentanner、Lake Pukaki",
+                "電源付き86NZドルから、電源なし74NZドルから",
+                "約43km、35分",
+                "パークに確認"
+              ],
+              [
+                "DOC White Horse Hill、Aoraki",
+                "40NZドル",
+                "約66km、55分",
+                "不可"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Twizelの2つのホリデーパーク",
+          "body": [
+            "Mackenzie Drive 122番地にあるTwizel <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>は、町の中心に近い小さめで静かなパークです。電源付き・電源なしのサイト、キャビン、ユニット、コテージのほか、キャンプキッチン（鍋や調理器具は持参）、シャワー、ランドリー、レンタサイクルがあり、キャンピングカーの利用者は追加料金なしで汚水廃棄場を使えます。予約ページでは、2027年1月22日の料金が電源付きサイト60NZドル、電源なしサイト50NZドルで、車を使わないハイカーとサイクリスト向けに40NZドルの料金もありました。チェックインは午後2時からです。",
+            "湖畔のFreda Du Faur Avenue 53番地にあるLake Ruataniwha Holiday Parkは、松林に囲まれた50エーカーの敷地で、Twizel最大を名乗っています。電源付きサイトとテントサイト、キャビン、ロッジ、モーテル、キッチン、コインランドリー、売店があり、水上自転車とカヌーも借りられます。2027年1月22日の電源付きサイトは55NZドルでした。テントサイトは場所の指定がないため、混み合う週は早めに着きましょう。チェックインは午後3時からで、繁忙期は予約のある宿泊客だけが入れるとパークは案内しています。",
+            "夏は両方のパークとも早めに予約しましょう。12月23日の時点で、Twizel Holiday Parkは1月22〜24日の週末のキャビンとユニットがすべて埋まっていましたが、サイトにはまだ空きがありました。どちらのパークもクリスマス前後はキャンセル規定が厳しくなるので、予約金を払う前に読んでおきましょう。"
+          ],
+          "tips": [
+            "Twizel Holiday Parkの宿泊者は汚水廃棄場を利用可",
+            "Ruataniwha：犬は歓迎、建物内は不可",
+            "キャビンから埋まる"
+          ]
+        },
+        {
+          "heading": "Twizel近くの無料・低料金のDOCキャンプ場",
+          "body": [
+            "Lake PoakaはいちばんTwizelに近いDOCキャンプ場です。Lake Poakaと Pukaki運河のあいだにある無料の基本キャンプ場で、テント30張まで泊まれ、汲み取り式トイレがあります。国道8号線からPukaki運河の北側の私道に入り、緩い砂利と波状路を2.5kmゆっくり進みます。滞在は最大4泊で、犬も焚き火も禁止です。",
+            "Lake Middletonは1泊ごとに料金がかかる唯一のキャンプ場で、10月1日からイースターまでは大人1人10NZドル、子ども1人5NZドル、それ以外の期間は無料です。Lake Ōhauの隣の小さな湖のほとりにあり、Twizelの13km南の分岐からLake Ohau Roadを17km進んだ先です。先着順で、犬はリード着用で可、焚き火は禁止です。同じ道をさらに進むと、湖岸のブナ林にテントサイト20か所の無料キャンプ場Round Bush（最大4泊、犬も焚き火も不可）と、<a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">砂利道</a>の終点にあるテント30張分の無料キャンプ場Templeがあります。Templeの焚き火は、火気禁止令が出ていないときに限り、備え付けのかまどの中だけで認められています。",
+            "4か所とも予約はできません。天気のよい週末に備えて、第2候補を用意しておきましょう。Ruataniwha Conservation Parkの一部では、DOCが1080によるワラビー駆除の警告を出しています。犬を連れて歩く前に、DOCの警報・お知らせを確認してください。"
+          ],
+          "tips": [
+            "Poaka：無料、15分",
+            "Middleton：夏は2人で20NZドル",
+            "先着順"
+          ]
+        },
+        {
+          "heading": "Aoraki Mount Cook周辺のキャンプ",
+          "body": [
+            "DOCのWhite Horse Hillキャンプ場は、国立公園内で唯一のキャンプ場で、Hooker Valleyの遊歩道の入口にあります。車で上がる前に予約しておきましょう。テントと電源なしのサイトが72あり、料金は大人1人20NZドル、子ども1人10NZドルです。処理済みの水、調理用シェルター、トイレはありますが、電源とシャワーはありません。カード式の温水シャワーは、2.5km先のAoraki Mount Cook Villageにあります。DOCによると、通年で満員のことが多く、クリスマスから2月中旬がいちばん混み合い、予約なしで着いた人の枠は確保していません。犬、ドローン、焚き火は禁止です。",
+            "電源がほしいなら、国立公園の18km手前、Lake Pukakiの湖岸にあるGlentanner Park Centreです。最低料金は大人1人、電源付き43NZドル、電源なし37NZドルで、2〜14歳の子どもは半額です。<a data-guide=\"camping-wastewater-rubbish-new-zealand\">汚水廃棄場</a>、燃料、食料品店はないため、3つとも途中のTwizelで済ませましょう。",
+            "登山口の駐車場は有料になりました。White Horse Hillの駐車場は、最初の20分が無料で、その後は30分2.50NZドルで、1日25NZドルです。Tasman Glacierの駐車場は、2026年12月14日から、最初の10分が無料で、その後は30分2.50NZドルで、1日20NZドルになります。White Horse Hillを予約したキャンパーは、キャンプ場のエリアに停めれば料金はかかりません。駐車場での車中泊は禁止です。歩くコースと、その拠点になる宿泊場所は、<a data-guide=\"camping-base-hooker-valley-aoraki-mount-cook\">Hooker Valleyのキャンプ拠点</a>のガイドで紹介しています。"
+          ],
+          "tips": [
+            "White Horse Hill：まず予約",
+            "Glentanner：電源あり、汚水廃棄場なし",
+            "駐車場で支払い"
+          ]
+        },
+        {
+          "heading": "セルフコンテインドの車：自治体が泊まりを認める場所",
+          "body": [
+            "Mackenzie Districtでは、標識のあるサイトで<a data-guide=\"self-contained-campervan-green-warrant\">セルフコンテインド認証</a>の車両が認められています。Lake PukakiのThe Pines、Lake Wardell、Lake Ruataniwhaの西端などで、町の周辺のほかの場所でのキャンプは禁止です。これらのサイトでは焚き火はできません。自治体のサイトの一部はクリスマスから1月にかけて閉鎖されるので、着いたら標識を読みましょう。",
+            "ルール、閉鎖エリア、罰金については、<a data-guide=\"freedom-camping-twizel\">Twizelのフリーダムキャンプ</a>のガイドをご覧ください。テントやセルフコンテインド認証のない車なら、表のキャンプ場に泊まりましょう。"
+          ],
+          "tips": [
+            "セルフコンテインド認証車のみ",
+            "各サイトで標識を確認",
+            "焚き火は禁止"
+          ]
+        },
+        {
+          "heading": "キャンプ中に楽しむTwizelの過ごし方",
+          "body": [
+            "Twizelのいちばんの見どころは町の外にあります。Twizelから車で約50分のHooker Valleyの遊歩道は往復10kmで、所要約3時間。2026年7月に開通した長さ189mの吊り橋を渡ります。Tasman Glacier Viewの遊歩道は急な坂を往復30分登り、氷河と氷河湖を望みます。どちらも犬は禁止です。この夏、DOCはHookerの最初の吊り橋を一度に20人までに制限しているため、短い待ち時間は覚悟しておきましょう。",
+            "町に近い場所では、Lake Ruataniwhaが水遊びに向いています。野外のTwizel Community Poolはイベントセンターの隣のMarket Placeにあり、暑い午後に子ども連れで過ごすのにちょうどよい場所です。湖や川で泳ぐ前に、LAWAのウェブサイトの「Can I Swim Here」を確認し、大雨のあとは2〜3日は水に入らないようにしましょう。Twizel周辺はAoraki Mackenzie International Dark Sky Reserveの中にあるので、暖かい上着を持ち、キャンプ場の明かりが消えたら夜空を見上げましょう。"
+          ],
+          "tips": [
+            "Hooker Valley：往復10km、約3時間",
+            "プールはMarket Place",
+            "晴れた夜は星空観察"
+          ]
+        },
+        {
+          "heading": "Twizelの天気とキャンプのベストシーズン",
+          "body": [
+            "1月と2月がいちばん暖かい時期ですが、夜は冷えるので、真夏でも暖かい寝袋を持っていきましょう。今回の平年値にはTwizelの観測所がないため、盆地は北に58kmのLake Tekapo、山はMt Cookの値を見てください。大きく違うのは雨で、Aorakiの1月の雨量はTekapoの約10倍です。Twizelが晴れていても、White Horse Hillでは雨ということがあります。盆地の冬の夜は氷点下になります。"
+          ],
+          "tips": [
+            "日中は暖かく、夜は涼しい",
+            "山のほうがずっと雨が多い",
+            "MetServiceの予報を確認"
+          ],
+          "table": {
+            "caption": "NIWAの平年値（1991〜2020年）、概数：1日の平均最高気温と最低気温、月間雨量。",
+            "head": [
+              "月",
+              "Tekapo 最高／最低",
+              "Tekapo 雨量",
+              "Mt Cook 最高／最低",
+              "Mt Cook 雨量"
+            ],
+            "rows": [
+              [
+                "12月",
+                "20 / 7℃",
+                "41mm",
+                "19 / 7℃",
+                "426mm"
+              ],
+              [
+                "1月",
+                "22 / 9℃",
+                "38mm",
+                "20 / 9℃",
+                "419mm"
+              ],
+              [
+                "2月",
+                "22 / 8℃",
+                "42mm",
+                "21 / 9℃",
+                "272mm"
+              ],
+              [
+                "3月",
+                "20 / 6℃",
+                "29mm",
+                "18 / 7℃",
+                "315mm"
+              ],
+              [
+                "4月",
+                "15 / 4℃",
+                "51mm",
+                "15 / 4℃",
+                "337mm"
+              ],
+              [
+                "7月",
+                "7 / -3℃",
+                "50mm",
+                "7 / -2℃",
+                "289mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Twizelへの行き方と滞在日数",
+          "body": [
+            "Twizelは国道8号線沿いにあり、クライストチャーチから車で約285km、3時間50分、クイーンズタウンから200km、2時間40分です。北へ約45分でTekapo、南へ約25分でŌmārama。Lindis Passを越える道は何もない区間が長いので、燃料と食料はTwizelで補給しておきましょう。立ち寄り先は、<a data-guide=\"tekapo-to-queenstown-drive-guide\">TekapoからQueenstownまでのドライブガイド</a>にまとめています。",
+            "おすすめは2泊です。1日をAoraki Mount Cookに、夕方を湖のそばに充てましょう。Lake ŌhauとTempleの遊歩道まで足を延ばすなら3泊目を足します。通り抜けるだけなら、Lake Poakaか町で1泊すると、ドライブの区切りになります。北から来る場合は、前夜の宿泊をTekapoのキャンプのガイドで紹介しています。"
+          ],
+          "tips": [
+            "燃料と食料はTwizelで",
+            "Aorakiに2泊",
+            "Tekapoは北へ45分"
+          ]
+        },
+        {
+          "heading": "KiwiCampingでTwizelのキャンプを計画",
+          "body": [
+            "KiwiCampingでは、Mackenzie周辺のホリデーパーク、<a data-guide=\"doc-campsites-new-zealand-guide\">DOCキャンプ場</a>、汚水廃棄場を地図で確認できます。Tekapo、Twizel、Aorakiを1つの旅行に並べれば、それぞれの区間と、3か所の天気予報も見られます。",
+            "アプリには自治体の<a data-guide=\"freedom-camping-rules-new-zealand\">フリーダムキャンプのルール</a>は収録されていません。車を停める前に、自治体のページと標識を確認してください。iPhone向けのアプリです。"
+          ],
+          "tips": [
+            "立ち寄り先を走る順に表示",
+            "立ち寄り先ごとの天気予報",
+            "予約はパークかDOCで"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Twizelでキャンプするならどこがおすすめ？",
+          "テントのすぐ近くに湖があり、犬も連れていくなら、町から約5kmのLake Ruataniwha Holiday Parkです。店まで歩きたいなら、Mackenzie DriveのTwizel Holiday Park。テントで無料で泊まるなら、約11km離れたDOCのLake Poaka Campsiteで、犬も焚き火も不可です。"
+        ],
+        [
+          "Twizel周辺に無料のキャンプ場はありますか？",
+          "はい、DOCのLake Poaka、Round Bush、Templeの各キャンプ場は、テントなら無料です。Mackenzie Districtには、セルフコンテインド認証の車両向けに標識のあるサイトもあります。自治体のルールは、Twizelのフリーダムキャンプのガイドで紹介しています。"
+        ],
+        [
+          "Twizelのキャンプはいくらかかりますか？",
+          "大人2人で、Twizelの2つのホリデーパークの電源付きサイトは、2027年1月22日の夜で55NZドル〜60NZドルです。Twizel Holiday Parkの電源なしサイトは50NZドルでした。Glentannerは電源なし74NZドルから、電源付き86NZドルから。White Horse Hillは40NZドル、Lake Middletonは20NZドルです。"
+        ],
+        [
+          "Twizelのキャンプ場に犬は連れていけますか？",
+          "Lake Ruataniwha Holiday Parkは犬を受け入れていますが、キャビンや建物の中は不可です。Lake MiddletonとTempleは、リードをつければ犬も可。Lake Poaka、Round Bush、White Horse Hill、そしてAoraki Mount Cook National Park全域は不可です。Twizel Holiday ParkとGlentannerは、予約のときに確認しましょう。"
+        ],
+        [
+          "キャンプはTwizelとTekapoのどちらがよいですか？",
+          "Aoraki Mount Cook、Lake Ōhau、安いか無料のDOCキャンプ場に行くなら、Twizelが拠点に向いています。クライストチャーチから来てTwizelの手前で休むなら、Tekapoがよい立ち寄り先です。2つは約58km離れているので、1泊ずつ泊まるのも簡単です。"
+        ],
+        [
+          "Twizelには何日必要ですか？",
+          "2泊がちょうどよい目安です。1日をAoraki Mount Cookに充て、朝か夕方にLake Ruataniwhaで過ごします。Lake ŌhauとTemple谷の遊歩道へ行くなら、3泊目を足しましょう。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Twizel Holiday Park：予約ページ"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Glentanner Park Centre：電源付きサイト"
+        },
+        {
+          "label": "Glentanner Park Centre：電源なしサイト"
+        },
+        {
+          "label": "DOC：Lake Poaka Campsite"
+        },
+        {
+          "label": "DOC：Lake Middleton Campsite"
+        },
+        {
+          "label": "DOC：Round Bush Campsite"
+        },
+        {
+          "label": "DOC：Temple Campsite"
+        },
+        {
+          "label": "DOC：White Horse Hill Campsite"
+        },
+        {
+          "label": "DOC：有料駐車場"
+        },
+        {
+          "label": "DOC：Hooker Valley Track"
+        },
+        {
+          "label": "DOC：Tasman Glacier View Track"
+        },
+        {
+          "label": "Mackenzie District Council：キャンプ"
+        },
+        {
+          "label": "Mackenzie District Council：プール"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa：Can I Swim Here?"
+        },
+        {
+          "label": "NIWA：気候データ、平年値1991〜2020年"
+        },
+        {
+          "label": "OpenStreetMapのOSRMによる経路（2026年12月23日に算出）"
         }
       ]
     }

@@ -325,7 +325,9 @@
     "best-beach-campsites-new-zealand": "Az útvonaladon lévő strandokhoz a <a>KiwiCamping alkalmazás</a> térképre teszi a part menti DOC kempingeket és nyaralóparkokat, mindegyik helyszín felszereltségével és díjaival, így látod, melyik van kavicsút végén.",
     "camping-napier-hawkes-bay": "Napieri éjszakáid összeállításához a <a>KiwiCamping alkalmazás</a> megmutatja a nyaralóparkokat, ürítőállomásokat és szabad kempingezési területeket Hawke's Bayben, az egyik megállótól a következőig mért távolsággal.",
     "camping-in-nelson": "Ha strandos, völgyi vagy tavi éjszakát szeretnél beilleszteni Nelson körül, a <a>KiwiCamping app</a> egy térképen mutatja a nyaralóparkokat, a DOC-kempingeket és az ürítőállomásokat, a megállóid közötti távolsággal.",
-    "camping-in-whangarei": "Hasonlítsd össze a Tutukaka Coast, a Bream Bay és a város kempingjeit egy térképen a <a>KiwiCamping appban</a>, mielőtt kiválasztod, Whangārei melyik oldalát választod."
+    "camping-in-whangarei": "Hasonlítsd össze a Tutukaka Coast, a Bream Bay és a város kempingjeit egy térképen a <a>KiwiCamping appban</a>, mielőtt kiválasztod, Whangārei melyik oldalát választod.",
+    "camping-in-te-anau": "Ha városi park, Manapouri és Milford Road menti kemping között választanál, a <a>KiwiCamping alkalmazás</a> mindet feltérképezi, és megmutatja az utat mindegyiktől a következő Fiordland-megállódig.",
+    "camping-in-twizel": "Ha a Ruataniwha melletti tóparti helyet egy White Horse Hill-i éjszakával akarod összevetni, a <a>KiwiCamping alkalmazás</a> mindkettőt egy térképen mutatja, a twizeli megállóid közötti úttal."
   },
   "pages": {
     "support": {
@@ -46177,6 +46179,647 @@
         },
         {
           "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (számolva 2026. december 22-én)"
+        }
+      ]
+    },
+    "camping-in-te-anau": {
+      "title": "Kempingezés Te Anauban 2027: nyaralóparkok, DOC-kempingek, Manapouri",
+      "description": "Kempingezés Te Anauban 2027-ben: városi nyaralóparkok februári éjszakára kettőnek áramos hellyel $75-tól, Manapouri $58-tól, DOC-kempingek a Milford Roadon és Mavoránál, kutyaszabályok.",
+      "region": "Southland",
+      "imageAlt": "A Te Anau tópartja fa sétánnyal és padokkal egy kavicsos part mellett, a parttól kicsit távolabb egy kis csónak horgonyoz, a tó túloldalán felhő alatti erdős dombok",
+      "intro": "Te Anau Top 10-en vagy a Tasman Holiday Parksnál kempingezz, ha be akarsz sétálni a városba, a Te Anau Lakeview-ban, ha az út túloldalán akarod a tavat, Manapouriban pedig, ha csendesebb és olcsóbb helyet keresel. Két felnőttnek egy februári éjszakára a városi helyek az áram nélküli $70-tól az áramos $95-ig terjednek. A DOC-kempingek nagyjából 20 percre kezdődnek a Milford Roadon felfelé, Te Anau pedig az a hely, ahol a Milford Sound előtt és után érdemes aludni.",
+      "sections": [
+        {
+          "heading": "Melyik kempinget válaszd Te Anauban",
+          "body": [
+            "Válassz városi parkot a kényelemért, Manapourit az árért és a nyugalomért, a DOC-ot pedig a természetért és a folyóért. Te Anauban nem kempingezhetsz szabadon, így egy üres tópart menti parkoló nem opció. A Te Anauban <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezésről</a> szóló útmutatónkban ott vannak a szabályok.",
+            "A <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralópark</a> árak azt mutatják, amit az egyes parkok foglalási oldala 2026. december 23-án egy 2027. február 16-i éjszakára mutatott, és a dátummal változnak. A távolságok autóval értendők Te Anau központjától."
+          ],
+          "tips": [
+            "Város: gyalog a vacsorához",
+            "Manapouri: olcsóbb és csendesebb",
+            "DOC: foglalj indulás előtt"
+          ],
+          "table": {
+            "caption": "Kempingek Te Anauban és környékén, árak két felnőttnek éjszakánként. A Fiordland Great Views ára a 2027. február 16-tól induló kétéjszakás tartózkodásra vonatkozik. A DOC árai a két felnőtt díjai.",
+            "head": [
+              "Kemping",
+              "Áramos",
+              "Áram nélkül",
+              "Út",
+              "Kutya"
+            ],
+            "rows": [
+              [
+                "Te Anau Top 10",
+                "$92 és $95 között",
+                "$80",
+                "500 m alatt",
+                "Egyeztetéssel"
+              ],
+              [
+                "Tasman Holiday Parks Te Anau",
+                "$80",
+                "$70",
+                "500 m alatt",
+                "A helyeken megengedett"
+              ],
+              [
+                "Te Anau Lakeview",
+                "$75",
+                "$70",
+                "Nagyjából 2 km",
+                "December 20. és január 14. között nem"
+              ],
+              [
+                "Fiordland Great Views",
+                "$75",
+                "$70",
+                "Nagyjából 3 km",
+                "Kérdezd a parkot"
+              ],
+              [
+                "Manapouri Holiday Park",
+                "$58",
+                "$52",
+                "Nagyjából 22 km, 20 perc",
+                "Előbb írj e-mailt"
+              ],
+              [
+                "DOC Henry Creek",
+                "Nincs",
+                "$36",
+                "Nagyjából 24 km, 20 perc",
+                "Nem engedélyezett"
+              ],
+              [
+                "DOC Cascade Creek",
+                "Nincs",
+                "$36",
+                "Nagyjából 75 km, 1 óra",
+                "Nem engedélyezett"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "Nincs",
+                "$20",
+                "Nagyjából 62 km, 1 óra 40 perc",
+                "Pórázon"
+              ],
+              [
+                "DOC Lake Monowai",
+                "Nincs",
+                "Ingyenes",
+                "Nagyjából 71 km, 1 óra 15 perc",
+                "Nem engedélyezett"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A városi nyaralóparkok",
+          "body": [
+            "A Luxmore Drive 15. szám alatti Te Anau Top 10 rövid sétára van az éttermektől, a szupermarketektől és a tópartól. Van áramos és áram nélküli hely, faház és apartman, pezsgőfürdő és szauna, játszótér és <a data-guide=\"camping-wastewater-rubbish-new-zealand\">ürítőállomás</a>. Kutya hozatala előtt kéri, hogy vedd fel velük a kapcsolatot, és az épületekbe nem engedi be a kutyákat. A szintén a tó közelében lévő Tasman Holiday Parks áramos és sátorhelyekkel, ürítőponttal rendelkezik, bejelentkezés 14 órától, kijelentkezés 10 óráig.",
+            "A Te Anau Lakeview a Manapouri Te Anau Highway 77. szám alatt a tó szélén áll, a Manapouri felé vezető déli út mentén. Van áramos és sátorhely, motel és faház, bolt, játszótér és ürítőállomás, a konyhai eszközöket pedig kosaranként $5-ért bérelheted. A kutyaszabályai szigorúak: a kutyák a kijelölt területen maradnak, pórázon, és soha nem hagyhatók egyedül, december 20. és január 14. között pedig egyáltalán nem jöhetnek.",
+            "A Fiordland Great Views egy kiemelkedésen áll, autóval nagyjából négy percre a tópartól, az Upukerora River mellett, védett áramos és áram nélküli helyekkel, faházakkal, parkmotelekkel és ürítőállomással. Ez a jó választás, ha inkább a hegyeket nézed, mint hogy a boltokhoz sétálj. Az általunk árazott dátumokra legalább két éjszakát kért."
+          ],
+          "tips": [
+            "Top 10 és Tasman: legközelebb a városhoz",
+            "Lakeview: a tó mellett",
+            "Great Views: folyó és hegyek"
+          ]
+        },
+        {
+          "heading": "Manapouri: a csendesebb választás",
+          "body": [
+            "A Cathedral Drive 86. szám alatti Manapouri <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> a jó választás, ha Te Anau zsúfoltnak vagy drágának tűnik. Családi üzemeltetésű park a Lake Manapouri mellett, nagyjából 22 km-re és 20 percre délre. Az áramos helyei 2027. február 16-án $58-ba, az áram nélküliek $52-be kerültek, emellett faházak és nyaralóházak is vannak. A park saját bevallása szerint 20 perc sétára van a Pearl Harbourtól, ahonnan a Doubtful Soundra tartó túrák indulnak.",
+            "A bökkenő az autózás: innen a Milford Sound irányonként további 20 perccel van messzebb. Manapouriban a Doubtful Soundért vagy egy lassú napért szállj meg, Te Anauban pedig a Milford előtti éjszakára."
+          ],
+          "tips": [
+            "Nagyjából 20 percre délre",
+            "Kényelmes a Doubtful Soundhoz",
+            "Milfordi napra 40 perccel több"
+          ]
+        },
+        {
+          "heading": "DOC-kempingek Te Anau közelében",
+          "body": [
+            "A városhoz legközelebbi DOC-kempingek a Milford Roadon vannak, és nyáron foglalni kell rájuk. A Henry Creek az első, a DOC mérése szerint 23 km-re északra: standard kemping a Lake Te Anau mellett 30 hellyel, lakóautóknak is van hely. Följebb következik a Walker Creek (47 km), a Totara (50 km, nagyobb járműveknek jó), a Deer Flat (62 km), a Kiosk Creek (63 km), az Upper Eglinton (68 km, nagy lakóautóknak nem való) és a Cascade Creek (71 km), a nagy, 140 hellyel. Mindegyik felnőttenként $18-ba és gyerekenként $9-ba kerül, nem tart fenn helyet foglalás nélkül érkezőknek, és kutyát nem enged be. A Henry Creeken tilos a tűzrakás, a Deer Flatet pedig többször érte árvíz.",
+            "A Milford Roadtól távolabb a Mavora Lakes két tó között 60 hellyel várja a kempingezőket, nagyjából egy óra 40 percre, a State Highway 94-ről lehajtva murvás úton. Felnőtteknek $10, gyerekeknek $5 az ára, a kutyát pórázon engedi, és foglalni kell, különösen decembertől februárig. A Lake Monowai ingyenes, egyszerű kemping öt hellyel, érkezési sorrendben. A Brod Bay a Kepler Tracken gyalog megközelíthető Great Walk kemping: felnőttenként $28 az új-zélandiaknak és $42 a külföldi látogatóknak október 27. és április 30. között.",
+            "A Milford Soundon töltött éjszakához a Milford Sound Lodge-ban 20 áramos lakóautós hely van, és szerintük októbertől áprilisig jellemzően megtelnek, ezért foglalj hónapokkal előre. A <a data-guide=\"queenstown-to-milford-sound-drive-guide\">Queenstown és Milford Sound közötti</a> autóútról szóló útmutatónkban megtalálod az utat, az üzemanyagot és a megállókat."
+          ],
+          "tips": [
+            "Henry Creek: legközelebb a városhoz",
+            "Cascade Creek: 140 hely",
+            "Mavora: kutya pórázon"
+          ]
+        },
+        {
+          "heading": "Programok Te Anauban a kempingedből",
+          "body": [
+            "Kezdd a tónál, ami nem kerül semmibe. A Te Anau Bird Sanctuary nappal ingyenes, a parton van nagyjából 20 perc sétára a Fiordland National Park Visitor Centre-től, és itt láthatsz takahēt. A Kepler Track parkolója az ellenőrző kapuknál egy 5,6 km-es, irányonként 1 óra 30 perces séta kiindulópontja a parton Brod Bayig, könnyű módja egy Great Walk kipróbálásának. 2026. december 14-től az ottani parkolás félóránként $2,50, naponta legfeljebb $20.",
+            "A RealNZ Te Anau szentjánosbogár-barlangok túrája a Lakefront Drive 85. szám alól indul, a tavi hajóúttal együtt 2,5 óra, és ára $154-tól. A barlang hideg, hajolgatni és lépcsőzni kell, és van benne egy csendes szakasz, ami a kisgyerekeknek nehéz lehet. Esős napra ez és a látogatóközpont a biztos választás. Fürdéshez előbb nézd meg a Can I Swim Here oldalt a LAWA weboldalán."
+          ],
+          "tips": [
+            "Madárrezervátum: ingyenes",
+            "Kepler egynapos séta Brod Bayig",
+            "Szentjánosbogár-barlangok: 2,5 óra"
+          ]
+        },
+        {
+          "heading": "Milford Sound és mennyi ideig maradj",
+          "body": [
+            "Maradj két vagy három éjszakát: az egyik nap a Milford Soundra megy el. Te Anautól nagyjából 120 km, megállók nélkül irányonként nagyjából 2 és 2,5 óra között, útközben nincs üzemanyag, ezért az előző este tankolj meg a városban. Ha a milfordi Deepwater Basinban parkolsz, a DOC 2026. december 14-től félóránként $3,50-t, naponta legfeljebb $35-t kér. A téli hó és a lavinaveszély lezárhatja az utat, ezért indulás előtt nézd meg az NZTA útvonaltervezőjét.",
+            "Te Anau Queenstowntól autóval nagyjából 170 km és 2 óra 15 perc. Ha továbbutazol, a Fiordland kempinges road trip útmutatónk összeköti a tavakat, a Southern Scenic Route pedig délre, Invercargillbe visz. Megvan a foglalásod a Milford Trackre? A <a data-guide=\"milford-track-2026-27-huts-booking-fees\">Milford Track útmutatónk</a> a menedékházakat mutatja be, a lakóautót vagy az autót pedig a városban hagyhatod."
+          ],
+          "tips": [
+            "Tankolj Te Anauban",
+            "Két vagy három éjszaka",
+            "Előbb nézd meg az utat"
+          ]
+        },
+        {
+          "heading": "Te Anau időjárása és mikor kempingezz",
+          "body": [
+            "Január és február a legmelegebb hónap, de hűvös éjszakákra és bármikor esőre számíts. A NIWA manapouri állomása helyettesíti itt Te Anaut, a Milford Sound pedig a különbség érzékeltetésére szerepel: sokszorosan több eső esik, ezért a napi kirándulásra csomagolj esőkabátot akkor is, ha a városban száraz.",
+            "Decembertől februárig tart a csúcsidőszak. December végére a Te Anau Lakeview-ban már nem maradt hely január 29-re, péntekre, ezért a városi parkokat és a DOC-kempingeket foglald le, amint megvannak a dátumaid. A <a data-guide=\"sandflies-new-zealand-camping\">homoklegyek</a> Fiordland tartozékai, ezért vigyél riasztószert."
+          ],
+          "tips": [
+            "Januárban és februárban a legmelegebb",
+            "Milfordban sokkal több eső esik",
+            "Nyárra foglalj korán"
+          ],
+          "table": {
+            "caption": "NIWA éghajlati normálértékek, 1991 és 2020 között, kerekítve: átlagos napi maximum és minimum, valamint havi csapadék.",
+            "head": [
+              "Hónap",
+              "Manapouri max. / min.",
+              "Manapouri csapadék",
+              "Milford max. / min.",
+              "Milford csapadék"
+            ],
+            "rows": [
+              [
+                "December",
+                "19 / 7 °C",
+                "97 mm",
+                "19 / 10 °C",
+                "585 mm"
+              ],
+              [
+                "Január",
+                "21 / 9 °C",
+                "89 mm",
+                "20 / 11 °C",
+                "667 mm"
+              ],
+              [
+                "Február",
+                "21 / 8 °C",
+                "85 mm",
+                "20 / 11 °C",
+                "467 mm"
+              ],
+              [
+                "Március",
+                "18 / 6 °C",
+                "83 mm",
+                "19 / 9 °C",
+                "571 mm"
+              ],
+              [
+                "Április",
+                "15 / 4 °C",
+                "85 mm",
+                "16 / 7 °C",
+                "528 mm"
+              ],
+              [
+                "Július",
+                "8 / 0 °C",
+                "94 mm",
+                "9 / 2 °C",
+                "468 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Te Anau kempingezés tervezése a KiwiCampingben",
+          "body": [
+            "A KiwiCamping feltérképezi a nyaralóparkokat, a <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kempingeket</a> és az ürítőállomásokat Te Anau, Manapouri és a Milford Road környékén. Add hozzá az éjszakáidat sorrendben egy úthoz, és megmutatja az egyes párok közötti távolságot és az előrejelzést minden megállóra.",
+            "Az alkalmazás nem tartalmazza az önkormányzatok <a data-guide=\"freedom-camping-rules-new-zealand\">szabad kempingezési szabályait</a>, ezért parkolás előtt nézd meg az önkormányzat oldalát és a táblákat. iPhone-alkalmazás."
+          ],
+          "tips": [
+            "Megállók autózási sorrendben",
+            "Előrejelzés minden megállóhoz",
+            "Foglalj a parknál vagy a DOC-nál"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hol a legjobb kempingezni Te Anauban?",
+          "Ha sétálva akarsz boltokba jutni: Te Anau Top 10 vagy Tasman Holiday Parks, mindkettő 500 m-en belül van a városközponttól. Ha az út túloldalán akarod a tavat, és kisebb árat szeretnél: Te Anau Lakeview. Térért és hegyi kilátásért: Fiordland Great Views. Csendesebb tóért: Manapouri Holiday Park, nagyjából 20 percre."
+        ],
+        [
+          "Mennyibe kerül a kempingezés Te Anauban?",
+          "Két felnőttnek 2027. február 16-án a városban az áramos helyek $75 és $95 között, az áram nélküliek $70 és $80 között voltak. A Manapouri Holiday Parkban az áramos hely $58, az áram nélküli $52 volt, a DOC Henry Creek $36, a Lake Monowai pedig ingyenes."
+        ],
+        [
+          "Van ingyenes kempingezés Te Anauban?",
+          "Nem. A város és a mellette lévő DOC-terület zárva van a szabad kempingezés elől. A táblázatunkban a legközelebbi ingyenes DOC-kemping a Lake Monowai, nagyjából 70 km-re. A Te Anauban szabad kempingezésről szóló útmutatónkban ott vannak a szabályok."
+        ],
+        [
+          "Kempingezhetsz kutyával Te Anauban?",
+          "Igen, korlátozásokkal. A Tasman Holiday Parks a helyeken engedi a kutyát, a Te Anau Top 10 egyeztetéssel fogadja őket a kizárt időpontokon kívül, a Te Anau Lakeview-ban van kutyaterület, de december 20. és január 14. között tiltja a kutyákat. A Fiordland National Park kempingjeiben a kutya nem megengedett."
+        ],
+        [
+          "Hány napra van szükséged Te Anauban?",
+          "Két vagy három éjszakára. Egy teljes napot adj a Milford Soundra, egyet a tónak a madárrezervátummal, a szentjánosbogár-barlangokkal vagy egy Kepler Track egynapos sétával, a harmadikat pedig akkor, ha Manapouriból a Doubtful Soundot is látnád."
+        ],
+        [
+          "Te Anauban vagy Queenstownban szállj meg a Milford Soundhoz?",
+          "Te Anauban. Nagyjából 120 km-re van a Milford Soundtól, szemben a Queenstown nagyjából 290 km-ével, így korábban kezded az utat, és kevésbé fáradtan fejezed be."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Te Anau Top 10 Holiday Park"
+        },
+        {
+          "label": "Te Anau Top 10: foglalási oldal"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau: foglalási oldal"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: szolgáltatások"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: foglalási oldal"
+        },
+        {
+          "label": "Fiordland Great Views Holiday Park"
+        },
+        {
+          "label": "Manapouri Holiday Park"
+        },
+        {
+          "label": "Milford Sound Lodge: lakóautós park"
+        },
+        {
+          "label": "DOC: Henry Creek kemping"
+        },
+        {
+          "label": "DOC: Cascade Creek kemping"
+        },
+        {
+          "label": "DOC: Mavora Lakes kemping"
+        },
+        {
+          "label": "DOC: Monowai kemping"
+        },
+        {
+          "label": "DOC: Brod Bay kemping"
+        },
+        {
+          "label": "DOC: Kepler Track"
+        },
+        {
+          "label": "DOC: Te Anau Bird Sanctuary"
+        },
+        {
+          "label": "DOC: fizetős parkolók"
+        },
+        {
+          "label": "RealNZ: Te Anau szentjánosbogár-barlangok"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: éghajlati adatok, normálértékek 1991 és 2020 között"
+        },
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMapen (számítva 2026. december 23-án)"
+        }
+      ]
+    },
+    "camping-in-twizel": {
+      "title": "Kemping Twizelben 2027: nyaralóparkok, DOC-kempingek és Mount Cook",
+      "description": "Kemping Twizelben 2027-ben: áramos helyek $55 és $60 között január végi éjszakára, ingyenes DOC-kempingek a Lake Poakánál és Temple-nél, a Lake Ōhaunál, valamint a White Horse Hillnél az Aoraki Mount Cooknál.",
+      "region": "Canterbury",
+      "imageAlt": "A Lake Ruataniwha Twizel közelében tiszta időben: a vízen fűz- és nyárfaliget, mögötte barna, csomós füves dombok",
+      "intro": "Kempingezz a Lake Ruataniwha Holiday Parkban, ha a tó mellett akarsz lenni, a Twizel Holiday Parkban, ha gyalog akarsz boltokba járni, és DOC-kempingben, például a Lake Poakánál vagy a Lake Middletonnál, ha elég egy száraz vécé és a kilátás. Áramos hely a két városi parkban 2027. január 22-én $55 és $60 között volt éjszakánként, és két DOC-kemping egy órán belül semmibe sem kerül. Az Aoraki Mount Cook nagyjából 65 km-re van az úton, így Twizel akkor is jó bázis, ha a hegynél a kemping megtelt.",
+      "sections": [
+        {
+          "heading": "Melyik twizeli kempinget válaszd",
+          "body": [
+            "Válassz aszerint, mi kell éjszakára: áram és meleg zuhany esetén <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralópark</a>, olcsó, csendes éjszakához DOC, a Hooker Valley ösvény korai indulásához pedig a hegynél érdemes aludni. A táblázat a jól ismert kempingeket mutatja a város közepétől a Lake Ōhauig és az Aorakiig.",
+            "Az árak két felnőttre szólnak éjszakánként, 2026. december 23-án ellenőrizve, az autóútidők Twizel központjától értendők. Lakóautóval számolj hosszabb idővel, főleg a Temple-hez vezető murván."
+          ],
+          "tips": [
+            "Város vagy tó: nyaralópark",
+            "Legolcsóbb: DOC",
+            "Korai séta: White Horse Hill"
+          ],
+          "table": {
+            "caption": "Kempingek Twizelben és környékén. A Twizel és a Lake Ruataniwha nyaralóparkjainak árai 2027. január 22. éjszakájára szólnak. A Glentanner árai a kezdő díjak. A DOC árai a 2026-27-es felnőtt díjak két főre.",
+            "head": [
+              "Kemping",
+              "Két felnőtt éjszakánként",
+              "Autóút Twizelből",
+              "Kutya"
+            ],
+            "rows": [
+              [
+                "Twizel Holiday Park",
+                "Áramos $60, áram nélküli $50",
+                "Kb. 1 km",
+                "Kérdezd a parkot"
+              ],
+              [
+                "Lake Ruataniwha Holiday Park",
+                "Áramos $55",
+                "Kb. 5 km, 10 perc",
+                "Jöhet"
+              ],
+              [
+                "DOC Lake Poaka",
+                "Ingyenes",
+                "Kb. 11 km, 15 perc",
+                "Nem jöhet"
+              ],
+              [
+                "DOC Lake Middleton, Lake Ōhau",
+                "$20",
+                "Kb. 30 km, 35 perc",
+                "Pórázon"
+              ],
+              [
+                "DOC Round Bush, Lake Ōhau",
+                "Ingyenes",
+                "Kb. 40 km, 55 perc",
+                "Nem jöhet"
+              ],
+              [
+                "DOC Temple",
+                "Ingyenes",
+                "Kb. 53 km, 1 óra 30 perc",
+                "Pórázon"
+              ],
+              [
+                "Glentanner, Lake Pukaki",
+                "Áramos hely $86-tól, áram nélküli $74-től",
+                "Kb. 43 km, 35 perc",
+                "Kérdezd a parkot"
+              ],
+              [
+                "DOC White Horse Hill, Aoraki",
+                "$40",
+                "Kb. 66 km, 55 perc",
+                "Nem jöhet"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Twizel két nyaralóparkja",
+          "body": [
+            "A 122 Mackenzie Drive címen található Twizel <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> a kisebb, csendesebb, a város közepéhez közel. Van áramos és áram nélküli hely, faház, apartman és nyaralóház, kempingkonyha (hozd a saját edényeidet és evőeszközeidet), zuhany, mosoda, kerékpárkölcsönzés és ürítőpont, amelyet a lakóautós vendégek felár nélkül használhatnak. A foglalási oldala 2027. január 22-re az áramos helyet $60-ra, az áram nélkülit $50-ra árazta, az autó nélküli túrázóknak és kerékpárosoknak pedig $40 a díj. A bejelentkezés 14 órától lehetséges.",
+            "A Lake Ruataniwha Holiday Park az 53 Freda Du Faur Avenue címen, a tó partján, magát Twizel legnagyobbjának nevezi, 50 acre területtel, amelyet fenyők öveznek. Van áramos hely és sátorhely, faház, vendégház és motel, konyha, érmés mosoda, kempingbolt, valamint bérelhető vízibicikli és kenu. Az áramos hely 2027. január 22-re $55 volt. A sátorhelyeket nem jelölik ki előre, ezért forgalmas héten érkezz korán. A bejelentkezés 15 órától lehetséges, és a park szerint csúcsidőszakban csak a foglalással rendelkező vendégek léphetnek be.",
+            "Nyárra mindkettőt foglald le jóval előre. December 23-ra a Twizel Holiday Parkban már minden faház és apartman foglalt volt a január 22. és 24. közötti hétvégére, a helyek viszont még szabadok voltak. Mindkét park szigorúbb lemondási feltételeket is alkalmaz karácsony körül, ezért olvasd el őket, mielőtt előleget fizetsz."
+          ],
+          "tips": [
+            "Ürítőpont a Twizel Holiday Park vendégeinek",
+            "Ruataniwha: kutya jöhet, de beltérbe nem",
+            "A faházak fogynak el először"
+          ]
+        },
+        {
+          "heading": "Ingyenes és olcsó DOC-kempingek Twizel közelében",
+          "body": [
+            "A Lake Poaka a legközelebbi DOC-kemping: ingyenes, egyszerű hely 30 sátornak, száraz vécével, a tó és a Pukaki-csatorna között. Told le a State Highway 8-ról a Pukaki-csatorna északi oldalán lévő magánútra, és kövesd 2,5 km-en át, lassan, laza, hullámos murván. Legfeljebb négy éjszakát lehet maradni, kutya és tűz nem engedélyezett.",
+            "A Lake Middletonnál van éjszakánkénti díj: $10 felnőttenként és $5 gyerekenként október 1-jétől húsvétig, az év többi részében ingyenes. Egy kis tó mellett fekszik, a Lake Ōhau szomszédságában, a Lake Ohau Roadon 17 km-re a Twizeltől 13 km-re délre lévő elágazástól. Érkezési sorrendben foglalják el, a kutya pórázon jöhet, tűz nem megengedett. Ugyanazon az úton tovább található a Round Bush, egy ingyenes kemping 20 sátorhellyel bükkerdőben, a tó partján (legfeljebb négy éjszaka, kutya és tűz nem), és a Temple, ingyenes hely 30 sátornak egy <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">murvás út</a> végén, ahol tüzet csak a tűzrakóhelyeken szabad gyújtani, és csak akkor, ha nincs tűzgyújtási tilalom.",
+            "A négy közül egyik sem fogad foglalást, ezért szép hétvégére legyen egy második választásod. A Ruataniwha Conservation Park egy részén a DOC 1080-as wallabyirtási figyelmeztetést adott ki, ezért mielőtt kutyával sétálnál ott, nézd meg a riasztásait."
+          ],
+          "tips": [
+            "Poaka: ingyenes, 15 perc",
+            "Middleton: $20 két főre nyáron",
+            "Érkezési sorrendben"
+          ]
+        },
+        {
+          "heading": "Kempingezés az Aoraki Mount Cook közelében",
+          "body": [
+            "A DOC White Horse Hill kempingje az egyetlen kemping a nemzeti parkon belül, a Hooker Valley ösvény kezdeténél, és érdemes lefoglalni, mielőtt felautózol. 72 sátor- és áram nélküli hely van, felnőttenként $20, gyerekenként $10 díjjal, kezelt víz, fedett főzőhely és vécék, de áram és zuhany nincs. Kártyával működő meleg zuhany 2,5 km-re van az Aoraki Mount Cook Village-ben. A DOC szerint egész évben gyakran megtelik, karácsonytól február közepéig a legforgalmasabb, és foglalás nélküli érkezőknek nem tart fenn helyet. Kutya, drón és tűz tilos.",
+            "A Lake Pukaki partján lévő Glentanner Park Centre, a nemzeti parktól 18 km-re, az áram helye. Kezdő díjai felnőttenként $43 áramos és $37 áram nélküli helyre, a 2 és 14 év közötti gyerekek ennek a felét fizetik. Nincs <a data-guide=\"camping-wastewater-rubbish-new-zealand\">ürítőállomás</a>, üzemanyag vagy élelmiszerbolt, ezért mindhármat Twizelben intézd el útközben.",
+            "A kiindulópontoknál a parkolás már pénzbe kerül. A White Horse Hill parkoló egy ingyenes 20 perc után félóránként $2,50 és naponta $25, a Tasman Glacier parkoló pedig 2026. december 14-től 10 ingyenes perc után félóránként $2,50 és naponta $20. A White Horse Hillre foglalt kempingezők a kemping területén parkolva elkerülik a díjat. A parkolókban éjszakai kempingezés nem engedélyezett. A <a data-guide=\"camping-base-hooker-valley-aoraki-mount-cook\">Hooker Valley kempingbázisról</a> szóló útmutatónk végigveszi a sétákat és azt, hol aludj hozzájuk."
+          ],
+          "tips": [
+            "White Horse Hill: előbb foglalj",
+            "Glentanner: áram, ürítőállomás nincs",
+            "A parkolóknál fizess"
+          ]
+        },
+        {
+          "heading": "Önellátó járművek: hol szállhatsz meg az önkormányzat engedélyével",
+          "body": [
+            "A Mackenzie District engedélyezi a <a data-guide=\"self-contained-campervan-green-warrant\">tanúsított önellátó</a> járműveket kiírt helyeken, köztük a Lake Pukaki melletti Pines-nál, a Lake Wardellnél és a Lake Ruataniwha nyugati végén, a város körül más helyeken pedig tiltja a kempingezést. Ezeken nyílt tűz nem megengedett. Néhány önkormányzati hely karácsonykor és januárba nyúlóan zárva van, ezért érkezéskor olvasd el a táblát.",
+            "A <a data-guide=\"freedom-camping-twizel\">twizeli szabad kempingezésről</a> szóló útmutatónk tartalmazza a szabályokat, a tiltott területeket és a bírságokat. Ha sátorban vagy tanúsítvány nélküli járműben vagy, inkább a táblázat egyik kempingjét válaszd."
+          ],
+          "tips": [
+            "Csak tanúsított önellátó",
+            "Minden helyen olvasd el a táblát",
+            "Nyílt tűz tilos"
+          ]
+        },
+        {
+          "heading": "Látnivalók Twizelben kempingezés közben",
+          "body": [
+            "Twizel legjava a városon kívül van. Twizelből nagyjából 50 perc autóval a Hooker Valley ösvény, egy 10 km-es, oda-vissza nagyjából 3 órás séta, amely egy 2026 júliusában megnyílt, 189 m-es függőhídon kel át. A Tasman Glacier View ösvény meredek, oda-vissza 30 perces kaptató a gleccserre és tavára nyíló kilátásig. Egyiken sem engedélyezett a kutya. A DOC idén nyáron az első Hooker-hidat egyszerre 20 főre korlátozza, ezért számolj rövid várakozással.",
+            "Közelebb a Lake Ruataniwha jó hely az evezésre, a szabadtéri Twizel Community Pool pedig a Market Place-en van az eseményközpont mellett, forró délutánon gyerekekkel jó megoldás. Mielőtt tóban vagy folyóban úsznál, nézd meg a Can I Swim Here oldalt a LAWA weboldalán, és erős eső után 2-3 napig ne fürödj. Twizel környéke az Aoraki Mackenzie International Dark Sky Reserve területén van, ezért vigyél meleg rétegeket, és nézz fel, amint a kemping lámpái kialszanak."
+          ],
+          "tips": [
+            "Hooker Valley: 10 km, kb. 3 óra",
+            "Medence a Market Place-en",
+            "Csillagnézés tiszta éjszakán"
+          ]
+        },
+        {
+          "heading": "Twizeli időjárás és a legjobb időszak a kempingezéshez",
+          "body": [
+            "A január és a február a legmelegebb hónap, de az éjszakák hűvösek maradnak, ezért nyár közepén is meleg hálózsákot vigyél. A NIWA ezekben az átlagokban nem rendelkezik twizeli állomással, ezért a medenceterülethez az 58 km-re északra lévő Lake Tekapót, a hegyhez a Mt Cookot használd. Az eső a nagy különbség: az Aoraki januárban nagyjából tízszer annyit kap, mint Tekapo, így egy száraz twizeli nap a White Horse Hillnél esős lehet. A medenceterületen a téli éjszakák fagypont alattiak."
+          ],
+          "tips": [
+            "Meleg nappalok, hűvös éjszakák",
+            "A hegynél jóval esősebb",
+            "Nézd meg a MetService előrejelzését"
+          ],
+          "table": {
+            "caption": "NIWA éghajlati normálértékek, 1991 és 2020 között, kerekítve: átlagos napi maximum és minimum, valamint havi csapadék.",
+            "head": [
+              "Hónap",
+              "Tekapo max. / min.",
+              "Tekapo csapadék",
+              "Mt Cook max. / min.",
+              "Mt Cook csapadék"
+            ],
+            "rows": [
+              [
+                "December",
+                "20 / 7 °C",
+                "41 mm",
+                "19 / 7 °C",
+                "426 mm"
+              ],
+              [
+                "Január",
+                "22 / 9 °C",
+                "38 mm",
+                "20 / 9 °C",
+                "419 mm"
+              ],
+              [
+                "Február",
+                "22 / 8 °C",
+                "42 mm",
+                "21 / 9 °C",
+                "272 mm"
+              ],
+              [
+                "Március",
+                "20 / 6 °C",
+                "29 mm",
+                "18 / 7 °C",
+                "315 mm"
+              ],
+              [
+                "Április",
+                "15 / 4 °C",
+                "51 mm",
+                "15 / 4 °C",
+                "337 mm"
+              ],
+              [
+                "Július",
+                "7 / -3 °C",
+                "50 mm",
+                "7 / -2 °C",
+                "289 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hogyan jutsz el Twizelbe, és meddig érdemes maradni",
+          "body": [
+            "Twizel a State Highway 8 mentén fekszik, autóval nagyjából 285 km-re és 3 óra 50 percre Christchurchtől, 200 km-re és 2 óra 40 percre Queenstowntól. Tekapo nagyjából 45 percre északra, Ōmārama nagyjából 25 percre délre van. Tankolj és vásárolj élelmet Twizelben, mert a Lindis Pass feletti úton hosszú üres szakaszok vannak. A <a data-guide=\"tekapo-to-queenstown-drive-guide\">Tekapótól Queenstownig vezető útvonalról szóló útmutatónk</a> felsorolja a megállókat.",
+            "Két éjszaka az ideális. Egy napot szánj az Aoraki Mount Cookra, az estét hagyd a tónak, és ha a Lake Ōhaut és a Temple ösvényeit is látnád, tegyél hozzá egy harmadik éjszakát. Ha csak átutazol, egyetlen éjszaka a Lake Poakánál vagy a városban jól megtöri az utat. Északról érkezve a Tekapóról szóló kempingútmutatónk az előző éjszakát tárgyalja."
+          ],
+          "tips": [
+            "Üzemanyag és élelmiszer Twizelben",
+            "Két éjszaka az Aorakira",
+            "Tekapo 45 percre északra van"
+          ]
+        },
+        {
+          "heading": "Twizeli kempingezés tervezése a KiwiCampingben",
+          "body": [
+            "A KiwiCamping a Mackenzie környékén térképen mutatja a nyaralóparkokat, a <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kempingeket</a> és az ürítőállomásokat. Ha Tekapót, Twizelt és az Aorakit egyetlen útra fűzöd fel, leolvashatod a köztük lévő szakaszokat, mindhárom helyen várható időjárással.",
+            "Az alkalmazás nem tartalmazza az önkormányzati <a data-guide=\"freedom-camping-rules-new-zealand\">szabad kempingezési szabályokat</a>, ezért parkolás előtt nézd meg az önkormányzat oldalát és a táblát. iPhone-alkalmazás."
+          ],
+          "tips": [
+            "Megállók haladási sorrendben",
+            "Előrejelzés minden megállóhoz",
+            "Foglalj a parkban vagy a DOC-nál"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hol a legjobb kempingezni Twizelben?",
+          "Ha tavat akarsz a sátorajtód előtt, és kutyával jössz, a várostól kb. 5 km-re lévő Lake Ruataniwha Holiday Park a jó választás. Ha gyalog akarsz boltba menni, a Mackenzie Drive-on lévő Twizel Holiday Park. Ingyenes sátras éjszakához a DOC Lake Poaka kempingje, kb. 11 km-re, kutya és tűz nélkül."
+        ],
+        [
+          "Van ingyenes kempingezés Twizel közelében?",
+          "Igen. A DOC Lake Poaka, Round Bush és Temple kempingjei ingyenesek sátrakkal, a Mackenzie District pedig kiírt helyeket biztosít a tanúsított önellátó járműveknek. A twizeli szabad kempingezésről szóló útmutatónk az önkormányzati szabályokat tárgyalja."
+        ],
+        [
+          "Mennyibe kerül a kempingezés Twizelben?",
+          "Két felnőttnek $55 és $60 között van az áramos hely a két twizeli nyaralóparkban 2027. január 22. éjszakájára, a Twizel Holiday Parkban az áram nélküli hely $50. A Glentanner áram nélkül $74-tól, árammal $86-tól indul, a White Horse Hill $40, a Lake Middleton pedig $20."
+        ],
+        [
+          "Engedélyezett a kutya a twizeli kempingekben?",
+          "A Lake Ruataniwha Holiday Park fogad kutyát, de faházaiba és épületeibe nem. A Lake Middletonnál és a Temple-nél a kutya pórázon jöhet. A Lake Poakán, a Round Bushon, a White Horse Hillen és az Aoraki Mount Cook Nemzeti Park egész területén nem engedélyezett. Foglaláskor kérdezd meg a Twizel Holiday Parkot és a Glentannert."
+        ],
+        [
+          "Twizel vagy Tekapo a jobb kempingezésre?",
+          "Twizel a jobb bázis az Aoraki Mount Cookhoz, a Lake Ōhauhoz, valamint az olcsó vagy ingyenes DOC-kempingekhez. Tekapo a jobb megálló, ha Christchurchből jössz, és Twizel előtt akarsz aludni. Nagyjából 58 km választja el őket, így könnyen tölthetsz egy-egy éjszakát mindkettőben."
+        ],
+        [
+          "Hány napra van szükséged Twizelben?",
+          "Két éjszaka jó terv: egy nap az Aoraki Mount Cooknak, egy délelőtt vagy este pedig a Lake Ruataniwhánál. Tegyél hozzá egy harmadik éjszakát a Lake Ōhauhoz és a Temple-völgy ösvényeihez."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Twizel Holiday Park: foglalási oldal"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Glentanner Park Centre: áramos helyek"
+        },
+        {
+          "label": "Glentanner Park Centre: áram nélküli helyek"
+        },
+        {
+          "label": "DOC: Lake Poaka kemping"
+        },
+        {
+          "label": "DOC: Lake Middleton kemping"
+        },
+        {
+          "label": "DOC: Round Bush kemping"
+        },
+        {
+          "label": "DOC: Temple kemping"
+        },
+        {
+          "label": "DOC: White Horse Hill kemping"
+        },
+        {
+          "label": "DOC: fizetős parkolók"
+        },
+        {
+          "label": "DOC: Hooker Valley ösvény"
+        },
+        {
+          "label": "DOC: Tasman Glacier View ösvény"
+        },
+        {
+          "label": "Mackenzie District Council: kempingezés"
+        },
+        {
+          "label": "Mackenzie District Council: úszómedencék"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: éghajlati adatok, normálértékek 1991 és 2020 között"
+        },
+        {
+          "label": "OSRM útvonaltervezés az OpenStreetMapen (számítva 2026. december 23-án)"
         }
       ]
     }

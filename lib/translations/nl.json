@@ -349,7 +349,9 @@
     "best-beach-campsites-new-zealand": "Voor de stranden op je route toont de <a>KiwiCamping-app</a> de DOC-campings en holiday parks langs de kust met de voorzieningen en tarieven van elke plek, zodat je ziet welke aan het eind van een gravelweg liggen.",
     "camping-napier-hawkes-bay": "Om je nachten in Napier op een rij te zetten, toont de <a>KiwiCamping-app</a> de holiday parks, lozingspunten en gebieden voor freedom camping rond Hawke's Bay, met de afstand van de ene stop naar de volgende.",
     "camping-in-nelson": "Wil je een nacht aan het strand, in een dal of aan een meer rond Nelson inplannen, dan toont de <a>KiwiCamping-app</a> holiday parks, DOC-campings en lozingspunten op één kaart, met de afstand tussen je stops.",
-    "camping-in-whangarei": "Vergelijk de kampeerplekken aan de Tutukaka Coast, Bream Bay en in de stad op één kaart in de <a>KiwiCamping-app</a> voordat je een kant van Whangārei kiest."
+    "camping-in-whangarei": "Vergelijk de kampeerplekken aan de Tutukaka Coast, Bream Bay en in de stad op één kaart in de <a>KiwiCamping-app</a> voordat je een kant van Whangārei kiest.",
+    "camping-in-te-anau": "Wil je kiezen tussen een park in het stadje, Manapouri en een camping aan de Milford Road? De <a>KiwiCamping-app</a> toont ze allemaal, met de rit van elk naar je volgende stop in Fiordland.",
+    "camping-in-twizel": "Wil je een meerplek bij Ruataniwha afwegen tegen een nacht bij White Horse Hill, dan toont de <a>KiwiCamping-app</a> beide op één kaart, met de rit tussen je stops in Twizel."
   },
   "pages": {
     "support": {
@@ -45938,6 +45940,647 @@
         },
         {
           "label": "OSRM-routeberekening op OpenStreetMap-gegevens (berekend op 22 december 2026)"
+        }
+      ]
+    },
+    "camping-in-te-anau": {
+      "title": "Kamperen in Te Anau 2027: holiday parks, DOC-campings en Manapouri",
+      "description": "Kamperen in Te Anau in 2027: holiday parks in het stadje vanaf NZ$ 75 met stroom voor twee personen op een februarinacht, Manapouri vanaf NZ$ 58, DOC-campings langs de Milford Road en bij Mavora, en regels voor honden.",
+      "region": "Southland",
+      "imageAlt": "De oever van het meer bij Te Anau, met een houten promenade en banken naast een kiezelstrand, een kleine boot voor anker voor de kust en beboste heuvels onder de wolken aan de overkant van het meer",
+      "intro": "Kampeer bij Te Anau Top 10 of Tasman Holiday Parks als je het stadje in wilt lopen, bij Te Anau Lakeview als je het meer aan de overkant van de weg wilt, en in Manapouri als je het rustiger en goedkoper wilt. Voor twee volwassenen kosten plekken in het stadje op een februarinacht van NZ$ 70 zonder stroom tot NZ$ 95 met stroom. De DOC-campings (DOC is het Department of Conservation, de Nieuw-Zeelandse natuurbeheerder) beginnen ongeveer 20 minuten rijden over de Milford Road, en Te Anau is de plek om te slapen voor en na Milford Sound.",
+      "sections": [
+        {
+          "heading": "Welke camping in Te Anau kies je?",
+          "body": [
+            "Kies een park in het stadje voor het gemak, Manapouri voor de prijs en de rust, en DOC voor natuur en een rivier. Je mag in Te Anau niet aan freedom camping doen (vrij kamperen buiten een camping), dus een lege parkeerplaats aan het meer valt af. In onze gids over <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> in Te Anau staan de regels.",
+            "De prijzen van de <a data-guide=\"holiday-parks-new-zealand-guide\">holiday parks</a> (uitgebreide campings met huisjes en faciliteiten) zijn wat de reserveringspagina van elk park op 23 december 2026 toonde voor één nacht op 16 februari 2027, en ze veranderen met de datum. Afstanden zijn per auto vanaf het centrum van Te Anau."
+          ],
+          "tips": [
+            "Het stadje: lopend uit eten",
+            "Manapouri: goedkoper en rustiger",
+            "DOC: reserveer voor je vertrekt"
+          ],
+          "table": {
+            "caption": "Campings bij en rond Te Anau, prijzen per nacht voor twee volwassenen. Bij Fiordland Great Views is dit het tarief voor een verblijf van twee nachten vanaf 16 februari 2027. De DOC-prijzen zijn de tarieven voor twee volwassenen.",
+            "head": [
+              "Camping",
+              "Met stroom",
+              "Zonder stroom",
+              "Rijafstand",
+              "Honden"
+            ],
+            "rows": [
+              [
+                "Te Anau Top 10",
+                "NZ$ 92 tot NZ$ 95",
+                "NZ$ 80",
+                "Minder dan 500 m",
+                "In overleg"
+              ],
+              [
+                "Tasman Holiday Parks Te Anau",
+                "NZ$ 80",
+                "NZ$ 70",
+                "Minder dan 500 m",
+                "Toegestaan op de plekken"
+              ],
+              [
+                "Te Anau Lakeview",
+                "NZ$ 75",
+                "NZ$ 70",
+                "Ongeveer 2 km",
+                "Niet van 20 december tot 14 januari"
+              ],
+              [
+                "Fiordland Great Views",
+                "NZ$ 75",
+                "NZ$ 70",
+                "Ongeveer 3 km",
+                "Vraag het aan het park"
+              ],
+              [
+                "Manapouri Holiday Park",
+                "NZ$ 58",
+                "NZ$ 52",
+                "Ongeveer 22 km, 20 min",
+                "Mail eerst"
+              ],
+              [
+                "DOC Henry Creek",
+                "Geen",
+                "NZ$ 36",
+                "Ongeveer 24 km, 20 min",
+                "Niet toegestaan"
+              ],
+              [
+                "DOC Cascade Creek",
+                "Geen",
+                "NZ$ 36",
+                "Ongeveer 75 km, 1 uur",
+                "Niet toegestaan"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "Geen",
+                "NZ$ 20",
+                "Ongeveer 62 km, 1 uur 40",
+                "Aan de lijn"
+              ],
+              [
+                "DOC Lake Monowai",
+                "Geen",
+                "Gratis",
+                "Ongeveer 71 km, 1 uur 15",
+                "Niet toegestaan"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "De holiday parks in het stadje",
+          "body": [
+            "Te Anau Top 10 aan 15 Luxmore Drive ligt op korte loopafstand van de restaurants, supermarkten en de oever van het meer, met plekken met en zonder stroom, huisjes en units, een hottub en sauna, een speeltuin en een <a data-guide=\"camping-wastewater-rubbish-new-zealand\">lozingspunt</a> (dump station). Neem contact op voordat je een hond meebrengt: honden mogen niet in de gebouwen. Tasman Holiday Parks, ook dicht bij het meer, heeft plekken met stroom en tentplekken, een lozingspunt, inchecken vanaf 14.00 uur en uitchecken voor 10.00 uur.",
+            "Te Anau Lakeview, aan 77 Manapouri Te Anau Highway, ligt aan de rand van het meer, aan de weg naar het zuiden richting Manapouri. Er zijn plekken met stroom en tentplekken, motels en huisjes, een winkel, een speeltuin en lozingspunten, en je kunt keukengerei huren voor NZ$ 5 per mand. De regels voor honden zijn streng: honden blijven in het aangewezen gebied, aan de lijn en nooit alleen, en van 20 december tot 14 januari zijn ze niet toegestaan.",
+            "Fiordland Great Views ligt op een heuveltje, ongeveer vier minuten rijden van de oever van het meer, naast de Upukerora River, met beschutte plekken met en zonder stroom, huisjes, parkmotels en een lozingspunt. Kies dit park als je liever naar de bergen kijkt dan naar de winkels loopt. Op de data waarvoor we de prijs opvroegen, gold een minimum van twee nachten."
+          ],
+          "tips": [
+            "Top 10 en Tasman: het dichtst bij het stadje",
+            "Lakeview: aan het meer",
+            "Great Views: rivier en bergen"
+          ]
+        },
+        {
+          "heading": "Manapouri: de rustigere optie",
+          "body": [
+            "Manapouri <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> aan 86 Cathedral Drive kies je als Te Anau druk of duur voelt. Het is een familiepark aan Lake Manapouri, ongeveer 22 km en 20 minuten naar het zuiden, met plekken met stroom voor NZ$ 58 en zonder stroom voor NZ$ 52 op 16 februari 2027, plus huisjes en kleine vakantiehuizen. Het park zegt zelf dat Pearl Harbour, waar de tochten naar Doubtful Sound vertrekken, op 20 minuten lopen ligt.",
+            "De keerzijde is de rit: vanaf hier is Milford Sound heen en terug elk 20 minuten verder. Overnacht in Manapouri voor Doubtful Sound of een rustige dag, en in Te Anau de nacht voor Milford."
+          ],
+          "tips": [
+            "Ongeveer 20 minuten naar het zuiden",
+            "Handig voor Doubtful Sound",
+            "Reken 40 minuten extra voor een dag Milford"
+          ]
+        },
+        {
+          "heading": "DOC-campings bij Te Anau",
+          "body": [
+            "De DOC-campings het dichtst bij het stadje liggen aan de Milford Road, en in de zomer moet je er reserveren. Henry Creek is de eerste, 23 km naar het noorden volgens de meting van DOC, een standaardcamping aan Lake Te Anau met 30 plekken en ruimte voor campers. Verderop liggen Walker Creek (47 km), Totara (50 km, goed voor grotere voertuigen), Deer Flat (62 km), Kiosk Creek (63 km), Upper Eglinton (68 km, niet voor grote campers) en Cascade Creek (71 km), de grote met 140 plekken. Overal betaal je NZ$ 18 per volwassene en NZ$ 9 per kind, er blijven geen plekken vrij voor wie zonder reservering komt en honden zijn niet toegestaan. Op Henry Creek zijn vuren verboden, en Deer Flat heeft herhaaldelijk onder water gestaan.",
+            "Buiten de Milford Road heeft Mavora Lakes 60 plekken tussen twee meren, ongeveer 1 uur 40 rijden over gravelweg vanaf State Highway 94. Het kost NZ$ 10 per volwassene en NZ$ 5 per kind, honden mogen aan de lijn mee en je moet reserveren, vooral van december tot februari. Lake Monowai is een gratis eenvoudige camping met vijf plekken, wie het eerst komt, het eerst maalt. Brod Bay, aan de Kepler Track, is een kampeerplek van een van de Great Walks (de meerdaagse topwandelingen van DOC) die je alleen te voet bereikt: NZ$ 28 per volwassene voor Nieuw-Zeelanders en NZ$ 42 voor internationale bezoekers van 27 oktober tot 30 april.",
+            "Wil je overnachten in Milford Sound zelf, dan heeft Milford Sound Lodge 20 campersplekken met stroom, die volgens het park meestal vol zitten van oktober tot april, dus reserveer maanden vooruit. In onze rijgids <a data-guide=\"queenstown-to-milford-sound-drive-guide\">Queenstown naar Milford Sound</a> staan de weg, brandstof en stops."
+          ],
+          "tips": [
+            "Henry Creek: het dichtst bij het stadje",
+            "Cascade Creek: 140 plekken",
+            "Mavora: honden aan de lijn"
+          ]
+        },
+        {
+          "heading": "Wat te doen in Te Anau vanaf je kampeerplek",
+          "body": [
+            "Begin bij het meer, dat niets kost. Te Anau Bird Sanctuary is overdag gratis, aan de oever ongeveer 20 minuten lopen van het Fiordland National Park Visitor Centre, en daar zie je takahē. De parkeerplaats van de Kepler Track bij de sluisdeuren is het begin van een wandeling van 5,6 km langs de oever naar Brod Bay, per richting 1 uur 30, een makkelijke manier om een Great Walk te proberen. Vanaf 14 december 2026 kost parkeren daar NZ$ 2,50 per half uur, met een maximum van NZ$ 20 per dag.",
+            "De tocht naar de glimwormengrotten van Te Anau van RealNZ vertrekt vanaf 85 Lakefront Drive, duurt 2,5 uur inclusief de boottocht over het meer en kost vanaf NZ$ 154. De grot is koud, je moet bukken en trappen nemen, en er is een stil stuk dat kleine kinderen moeilijk kunnen vinden. Voor een regenachtige dag zijn dat en het bezoekerscentrum de veilige keuzes. Check voor een zwempartij eerst Can I Swim Here op de website van LAWA."
+          ],
+          "tips": [
+            "Vogelreservaat: gratis",
+            "Dagwandeling op de Kepler Track naar Brod Bay",
+            "Glimwormengrotten: 2,5 uur"
+          ]
+        },
+        {
+          "heading": "Milford Sound en hoe lang je blijft",
+          "body": [
+            "Blijf twee of drie nachten: een van de dagen gaat naar Milford Sound. Het is ongeveer 120 km vanaf Te Anau en zonder stops ongeveer 2 tot 2,5 uur rijden per richting, zonder tankstation onderweg, dus tank de avond ervoor vol in het stadje. Parkeer je bij Milford's Deepwater Basin, dan rekent DOC vanaf 14 december 2026 NZ$ 3,50 per half uur, met een maximum van NZ$ 35 per dag. Sneeuw in de winter en lawinegevaar kunnen de weg afsluiten, dus check de routeplanner van NZTA voordat je gaat.",
+            "Te Anau ligt ongeveer 170 km en 2 uur 15 rijden van Queenstown. Reis je verder, dan koppelt onze roadtripgids voor kamperen in Fiordland de meren aan elkaar, en de Southern Scenic Route brengt je naar het zuiden tot Invercargill. Heb je een reservering voor de Milford Track? In onze <a data-guide=\"milford-track-2026-27-huts-booking-fees\">gids over de Milford Track</a> staan de huts, en je kunt de camper of auto in het stadje laten staan."
+          ],
+          "tips": [
+            "Tank vol in Te Anau",
+            "Twee of drie nachten",
+            "Check eerst de weg"
+          ]
+        },
+        {
+          "heading": "Weer in Te Anau en wanneer je kunt kamperen",
+          "body": [
+            "Januari en februari zijn de warmste maanden, maar reken op koele nachten en regen op elk moment. Het NIWA-station in Manapouri vertegenwoordigt hier Te Anau, en Milford Sound staat erbij om iets duidelijk te maken: daar valt een paar keer zoveel regen, dus neem een regenjas mee voor de dagtocht, ook als het in het stadje droog is.",
+            "December tot februari is de drukke periode. Eind december had Te Anau Lakeview al geen plekken meer voor vrijdag 29 januari, dus reserveer de parks in het stadje en de DOC-campings zodra je data vaststaan. <a data-guide=\"sandflies-new-zealand-camping\">Sandflies</a> (zandvliegjes) horen bij Fiordland, dus neem anti-insectenmiddel mee."
+          ],
+          "tips": [
+            "Het warmst in januari en februari",
+            "Milford is veel natter",
+            "Reserveer vroeg voor de zomer"
+          ],
+          "table": {
+            "caption": "Klimaatnormalen van NIWA, 1991 tot 2020, afgerond: gemiddeld dagelijks maximum en minimum, en regen per maand.",
+            "head": [
+              "Maand",
+              "Manapouri max. / min.",
+              "Manapouri regen",
+              "Milford max. / min.",
+              "Milford regen"
+            ],
+            "rows": [
+              [
+                "december",
+                "19 / 7 °C",
+                "97 mm",
+                "19 / 10 °C",
+                "585 mm"
+              ],
+              [
+                "januari",
+                "21 / 9 °C",
+                "89 mm",
+                "20 / 11 °C",
+                "667 mm"
+              ],
+              [
+                "februari",
+                "21 / 8 °C",
+                "85 mm",
+                "20 / 11 °C",
+                "467 mm"
+              ],
+              [
+                "maart",
+                "18 / 6 °C",
+                "83 mm",
+                "19 / 9 °C",
+                "571 mm"
+              ],
+              [
+                "april",
+                "15 / 4 °C",
+                "85 mm",
+                "16 / 7 °C",
+                "528 mm"
+              ],
+              [
+                "juli",
+                "8 / 0 °C",
+                "94 mm",
+                "9 / 2 °C",
+                "468 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kamperen in Te Anau plannen in KiwiCamping",
+          "body": [
+            "KiwiCamping toont holiday parks, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campings</a> en dumpstations rond Te Anau, Manapouri en de Milford Road. Zet je nachten op volgorde in een reis en de app laat de afstand tussen elk paar zien en een weersverwachting voor elke stop.",
+            "De app bevat de <a data-guide=\"freedom-camping-rules-new-zealand\">regels voor freedom camping</a> van gemeenten niet, dus check de pagina van de gemeente en de borden voordat je parkeert. Het is een iPhone-app."
+          ],
+          "tips": [
+            "Stops in rijvolgorde",
+            "Weersverwachting bij elke stop",
+            "Reserveer bij het park of DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Waar kun je het best kamperen in Te Anau?",
+          "Om naar de winkels te lopen: Te Anau Top 10 of Tasman Holiday Parks, allebei binnen 500 m van het centrum. Voor het meer aan de overkant van de weg en een lagere prijs: Te Anau Lakeview. Voor ruimte en uitzicht op de bergen: Fiordland Great Views. Voor een rustiger meer: Manapouri Holiday Park, ongeveer 20 minuten rijden."
+        ],
+        [
+          "Wat kost kamperen in Te Anau?",
+          "Voor twee volwassenen op 16 februari 2027 kostten plekken met stroom in het stadje NZ$ 75 tot NZ$ 95 en plekken zonder stroom NZ$ 70 tot NZ$ 80. Manapouri Holiday Park kostte NZ$ 58 met stroom en NZ$ 52 zonder stroom, Henry Creek van DOC kost NZ$ 36 en Lake Monowai is gratis."
+        ],
+        [
+          "Is er gratis kamperen in Te Anau?",
+          "Nee. Het stadje en het DOC-land ernaast zijn verboden terrein voor freedom camping. De dichtstbijzijnde gratis DOC-camping in onze tabel ligt bij Lake Monowai, ongeveer 70 km verderop. In onze gids over freedom camping in Te Anau staan de regels."
+        ],
+        [
+          "Kun je in Te Anau kamperen met een hond?",
+          "Ja, met beperkingen. Tasman Holiday Parks staat honden toe op de plekken, Te Anau Top 10 neemt ze in overleg mee buiten de uitsluitingsdata, en Te Anau Lakeview heeft een hondengebied maar weert honden van 20 december tot 14 januari. Op de DOC-campings in Fiordland National Park zijn honden niet toegestaan."
+        ],
+        [
+          "Hoeveel dagen heb je nodig in Te Anau?",
+          "Twee of drie nachten. Besteed één hele dag aan Milford Sound, één aan het meer met het vogelreservaat, de glimwormengrotten of een dagwandeling op de Kepler Track, en een derde als je Doubtful Sound vanuit Manapouri wilt."
+        ],
+        [
+          "Overnachten in Te Anau of Queenstown voor Milford Sound?",
+          "Te Anau. Het ligt ongeveer 120 km van Milford Sound, tegenover ongeveer 290 km vanaf Queenstown, dus je begint de rit eerder en komt minder moe aan."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Te Anau Top 10 Holiday Park"
+        },
+        {
+          "label": "Te Anau Top 10: reserveringspagina"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau: reserveringspagina"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: faciliteiten"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: reserveringspagina"
+        },
+        {
+          "label": "Fiordland Great Views Holiday Park"
+        },
+        {
+          "label": "Manapouri Holiday Park"
+        },
+        {
+          "label": "Milford Sound Lodge: camperpark"
+        },
+        {
+          "label": "DOC: camping Henry Creek"
+        },
+        {
+          "label": "DOC: camping Cascade Creek"
+        },
+        {
+          "label": "DOC: camping Mavora Lakes"
+        },
+        {
+          "label": "DOC: camping Monowai"
+        },
+        {
+          "label": "DOC: camping Brod Bay"
+        },
+        {
+          "label": "DOC: Kepler Track"
+        },
+        {
+          "label": "DOC: Te Anau Bird Sanctuary"
+        },
+        {
+          "label": "DOC: betaald parkeren"
+        },
+        {
+          "label": "RealNZ: glimwormengrotten van Te Anau"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: klimaatgegevens, normalen 1991 tot 2020"
+        },
+        {
+          "label": "OSRM-routeberekening op OpenStreetMap (berekend op 23 december 2026)"
+        }
+      ]
+    },
+    "camping-in-twizel": {
+      "title": "Kamperen in Twizel 2027: holiday parks, DOC-campings en Mount Cook",
+      "description": "Kamperen in Twizel in 2027: plekken met stroom NZ$ 55 tot NZ$ 60 voor een nacht eind januari, gratis DOC-camps bij Lake Poaka en Temple, Lake Ōhau, en White Horse Hill bij Aoraki Mount Cook.",
+      "region": "Canterbury",
+      "imageAlt": "Lake Ruataniwha bij Twizel op een heldere dag, met een groepje wilgen en populieren aan het water en bruine tussock-heuvels erachter",
+      "intro": "Kampeer bij Lake Ruataniwha Holiday Park als je het meer naast je wilt hebben, bij Twizel Holiday Park als je naar de winkels wilt lopen, en op een DOC-camping (DOC is het Department of Conservation, de Nieuw-Zeelandse natuurbeheerder) zoals Lake Poaka of Lake Middleton als een long drop (droogtoilet) en een mooi uitzicht genoeg zijn. Een plek met stroom kostte op 22 januari 2027 bij de twee parks in het dorp NZ$ 55 tot NZ$ 60 per nacht, en twee DOC-camps binnen een uur rijden kosten niets. Aoraki Mount Cook ligt ongeveer 65 km verderop, dus Twizel werkt ook als uitvalsbasis als de camping bij de berg vol is.",
+      "sections": [
+        {
+          "heading": "Welke camping in Twizel kies je?",
+          "body": [
+            "Kies op wat je ’s nachts nodig hebt: stroom en warme douches betekenen een <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a>, een goedkope rustige nacht betekent DOC, en een vroege start op de Hooker Valley Track betekent slapen bij de berg. In de tabel staan de bekende camps, van het centrum van het dorp tot Lake Ōhau en Aoraki.",
+            "De prijzen gelden voor twee volwassenen per nacht en zijn gecheckt op 23 december 2026. De rijtijden gelden met de auto vanaf het centrum van Twizel. Reken met een camper op meer tijd, vooral op het gravel naar Temple."
+          ],
+          "tips": [
+            "Dorp of meer: holiday park",
+            "Goedkoopst: DOC",
+            "Vroege wandeling: White Horse Hill"
+          ],
+          "table": {
+            "caption": "Camps in en rond Twizel. De prijzen van de holiday parks in Twizel en bij Lake Ruataniwha gelden voor de nacht van 22 januari 2027. Die van Glentanner zijn de instaptarieven. De DOC-prijzen zijn de tarieven voor volwassenen in 2026-27, voor twee personen.",
+            "head": [
+              "Camp",
+              "Twee volwassenen per nacht",
+              "Rijden vanaf Twizel",
+              "Honden"
+            ],
+            "rows": [
+              [
+                "Twizel Holiday Park",
+                "Met stroom NZ$ 60, zonder stroom NZ$ 50",
+                "Ongeveer 1 km",
+                "Vraag het aan het park"
+              ],
+              [
+                "Lake Ruataniwha Holiday Park",
+                "Met stroom NZ$ 55",
+                "Ongeveer 5 km, 10 min",
+                "Toegestaan"
+              ],
+              [
+                "DOC Lake Poaka",
+                "Gratis",
+                "Ongeveer 11 km, 15 min",
+                "Niet toegestaan"
+              ],
+              [
+                "DOC Lake Middleton, Lake Ōhau",
+                "NZ$ 20",
+                "Ongeveer 30 km, 35 min",
+                "Aan de lijn"
+              ],
+              [
+                "DOC Round Bush, Lake Ōhau",
+                "Gratis",
+                "Ongeveer 40 km, 55 min",
+                "Niet toegestaan"
+              ],
+              [
+                "DOC Temple",
+                "Gratis",
+                "Ongeveer 53 km, 1 uur 30",
+                "Aan de lijn"
+              ],
+              [
+                "Glentanner, Lake Pukaki",
+                "Vanaf NZ$ 86 met stroom, NZ$ 74 zonder stroom",
+                "Ongeveer 43 km, 35 min",
+                "Vraag het aan het park"
+              ],
+              [
+                "DOC White Horse Hill, Aoraki",
+                "NZ$ 40",
+                "Ongeveer 66 km, 55 min",
+                "Niet toegestaan"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "De twee holiday parks van Twizel",
+          "body": [
+            "Twizel <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> aan 122 Mackenzie Drive is het kleinere, rustigere park, dicht bij het centrum van het dorp. Er zijn plekken met en zonder stroom, huisjes, units en vakantiehuisjes, een kampkeuken (neem je eigen pannen en bestek mee), douches, een wasserette, fietsverhuur en een lozingspunt dat gasten met een camper zonder extra kosten gebruiken. Op de reserveringspagina stond een plek met stroom voor 22 januari 2027 op NZ$ 60 en een plek zonder stroom op NZ$ 50, met een tarief van NZ$ 40 voor wandelaars en fietsers zonder auto. Inchecken kan vanaf 14.00 uur.",
+            "Lake Ruataniwha Holiday Park aan 53 Freda Du Faur Avenue, aan het meer, noemt zichzelf het grootste park van Twizel, met 50 acres omringd door dennen. Er zijn plekken met stroom en tentplekken, huisjes, lodges en motels, keukens, een muntwasserette, een campingwinkel en waterfietsen en kano’s te huur. Een plek met stroom kostte NZ$ 55 voor 22 januari 2027. Tentplekken worden niet toegewezen, dus kom in een drukke week vroeg. Inchecken kan vanaf 15.00 uur, en volgens het park komen in de drukste periodes alleen gasten met een reservering binnen.",
+            "Reserveer voor de zomer bij beide parks ruim van tevoren. Op 23 december waren alle huisjes en units van Twizel Holiday Park voor het weekend van 22 tot 24 januari al bezet, terwijl er nog wel kampeerplekken vrij waren. Beide parks hanteren rond kerst ook strengere annuleringsvoorwaarden, dus lees die voordat je een aanbetaling doet."
+          ],
+          "tips": [
+            "Lozingspunt voor gasten van Twizel Holiday Park",
+            "Ruataniwha: honden welkom, niet binnen",
+            "Huisjes zijn het eerst weg"
+          ]
+        },
+        {
+          "heading": "Gratis en goedkope DOC-campings bij Twizel",
+          "body": [
+            "Lake Poaka is de dichtstbijzijnde DOC-camp: een gratis, eenvoudige plek voor 30 tenten met een long drop, tussen het meer en het Pukaki-kanaal. Sla bij State Highway 8 af naar de privéweg aan de noordkant van het Pukaki-kanaal en volg die 2,5 km, langzaam, over los en hobbelig gravel. Je mag maximaal vier nachten blijven, en honden en vuur zijn niet toegestaan.",
+            "Bij Lake Middleton betaal je per nacht: NZ$ 10 per volwassene en NZ$ 5 per kind van 1 oktober tot Pasen, en de rest van het jaar is het gratis. De camp ligt aan een klein meer naast Lake Ōhau, 17 km over Lake Ohau Road vanaf de afslag 13 km ten zuiden van Twizel. Wie het eerst komt, het eerst maalt, honden mogen mee aan de lijn en vuur is niet toegestaan. Verderop aan dezelfde weg liggen Round Bush, een gratis camp met 20 tentplekken in beukenbos aan de rand van het meer (maximaal vier nachten, geen honden, geen vuur), en Temple, een gratis plek voor 30 tenten aan het eind van een <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">gravelweg</a>, waar je alleen in de vuurplaatsen vuur mag maken en alleen als er geen stookverbod geldt.",
+            "Geen van de vier neemt reserveringen aan, dus heb een tweede keuze achter de hand voor een mooi weekend. DOC meldt de bestrijding van wallaby’s met 1080 in een deel van Ruataniwha Conservation Park, dus check de meldingen van DOC voordat je daar met een hond gaat wandelen."
+          ],
+          "tips": [
+            "Poaka: gratis, 15 minuten",
+            "Middleton: NZ$ 20 voor twee in de zomer",
+            "Wie het eerst komt, het eerst maalt"
+          ]
+        },
+        {
+          "heading": "Kamperen bij Aoraki Mount Cook",
+          "body": [
+            "White Horse Hill Campsite van DOC is de enige camp binnen het nationaal park, bij het begin van de Hooker Valley Track, en die reserveer je voordat je naar boven rijdt. Er zijn 72 plekken voor tenten en zonder stroom voor NZ$ 20 per volwassene en NZ$ 10 per kind, behandeld water, een overdekte kookruimte en toiletten, maar geen stroom en geen douches. Warme douches die met een kaart werken vind je 2,5 km verderop in Aoraki Mount Cook Village. Volgens DOC zit de camp het hele jaar vaak vol, het drukst van kerst tot half februari, en houdt DOC geen plekken vrij voor wie zonder reservering aankomt. Honden, drones en vuur zijn verboden.",
+            "Glentanner Park Centre aan de oever van Lake Pukaki, 18 km voor het park, is de plek voor stroom. De instaptarieven zijn NZ$ 43 per volwassene met stroom en NZ$ 37 zonder stroom, en voor kinderen van 2 tot 14 jaar de helft daarvan. Er is geen <a data-guide=\"camping-wastewater-rubbish-new-zealand\">lozingspunt</a>, geen brandstof en geen boodschappenwinkel, dus regel alle drie in Twizel onderweg.",
+            "Parkeren kost nu geld bij de startpunten van de wandelingen. De parkeerplaats bij White Horse Hill kost NZ$ 2,50 per half uur en NZ$ 25 per dag na 20 gratis minuten, en vanaf 14 december 2026 kost de parkeerplaats bij de Tasman Glacier NZ$ 2,50 per half uur en NZ$ 20 per dag na 10 gratis minuten. Kampeerders met een reservering bij White Horse Hill ontlopen de kosten door op het kampeerterrein te parkeren. Overnachten op de parkeerplaatsen is niet toegestaan. In onze gids over de <a data-guide=\"camping-base-hooker-valley-aoraki-mount-cook\">kampeerbasis voor de Hooker Valley</a> lees je de wandelingen en waar je daarvoor slaapt."
+          ],
+          "tips": [
+            "White Horse Hill: eerst reserveren",
+            "Glentanner: stroom, geen lozingspunt",
+            "Betaal bij de parkeerplaatsen"
+          ]
+        },
+        {
+          "heading": "Self-contained campers: waar de gemeente je laat staan",
+          "body": [
+            "Het Mackenzie District staat <a data-guide=\"self-contained-campervan-green-warrant\">gecertificeerde self-contained</a> voertuigen (met eigen toilet, watertanks en afvalwatertank) toe op plekken met een bord, waaronder the Pines bij Lake Pukaki, Lake Wardell en het westelijke uiteinde van Lake Ruataniwha, en verbiedt kamperen op andere plekken rond het dorp. Open vuur is er niet toegestaan. Sommige plekken van de gemeente zijn rond kerst en tot in januari dicht, dus lees het bord bij aankomst.",
+            "In onze gids over <a data-guide=\"freedom-camping-twizel\">freedom camping in Twizel</a> staan de regels, de gesloten gebieden en de boetes. Heb je een tent of een camper zonder certificaat, overnacht dan op een van de camps in de tabel."
+          ],
+          "tips": [
+            "Alleen gecertificeerd self-contained",
+            "Lees het bord bij elke plek",
+            "Geen open vuur"
+          ]
+        },
+        {
+          "heading": "Doen in Twizel terwijl je kampeert",
+          "body": [
+            "Het mooiste van Twizel ligt buiten het dorp. Vanuit Twizel is het ongeveer 50 minuten rijden naar de Hooker Valley Track, een wandeling van 10 km heen en terug, in ongeveer 3 uur, over een hangbrug van 189 m die in juli 2026 openging. De Tasman Glacier View Track is een steile klim van 30 minuten heen en terug naar een uitzicht op de gletsjer en het gletsjermeer. Honden zijn op beide paden niet toegestaan. DOC laat deze zomer op de eerste Hooker-brug maximaal 20 mensen tegelijk toe, dus reken op een korte wachttijd.",
+            "Dichterbij is Lake Ruataniwha de plek om te pootjebaden, en het openluchtzwembad Twizel Community Pool ligt aan Market Place naast het evenementencentrum, een goede oplossing op een hete middag met kinderen. Check Can I Swim Here op de website van LAWA voordat je in een meer of rivier zwemt, en blijf er na zware regen 2 tot 3 dagen uit. Het gebied rond Twizel ligt in het Aoraki Mackenzie International Dark Sky Reserve, dus neem warme lagen mee en kijk omhoog zodra de lampen van de camp uit zijn."
+          ],
+          "tips": [
+            "Hooker Valley: 10 km, ongeveer 3 uur",
+            "Zwembad aan Market Place",
+            "Sterren kijken op een heldere nacht"
+          ]
+        },
+        {
+          "heading": "Weer in Twizel en de beste tijd om te kamperen",
+          "body": [
+            "Januari en februari zijn de warmste maanden, maar de nachten blijven koel, dus neem ook midden in de zomer een warme slaapzak mee. NIWA heeft in deze gemiddelden geen station in Twizel, dus gebruik Lake Tekapo, 58 km noordelijker, voor het bekken en Mt Cook voor de berg. Regen maakt het grote verschil: bij Aoraki valt in januari ongeveer tien keer zoveel als bij Tekapo, dus een droge dag in Twizel kan bij White Horse Hill een natte zijn. Winternachten in het bekken liggen onder het vriespunt."
+          ],
+          "tips": [
+            "Warme dagen, koele nachten",
+            "Veel natter bij de berg",
+            "Check de weersverwachting van MetService"
+          ],
+          "table": {
+            "caption": "Klimaatgemiddelden van NIWA, 1991 tot 2020, afgerond: gemiddeld dagelijks maximum en minimum, en regen per maand.",
+            "head": [
+              "Maand",
+              "Tekapo max. / min.",
+              "Tekapo regen",
+              "Mt Cook max. / min.",
+              "Mt Cook regen"
+            ],
+            "rows": [
+              [
+                "December",
+                "20 / 7 °C",
+                "41 mm",
+                "19 / 7 °C",
+                "426 mm"
+              ],
+              [
+                "Januari",
+                "22 / 9 °C",
+                "38 mm",
+                "20 / 9 °C",
+                "419 mm"
+              ],
+              [
+                "Februari",
+                "22 / 8 °C",
+                "42 mm",
+                "21 / 9 °C",
+                "272 mm"
+              ],
+              [
+                "Maart",
+                "20 / 6 °C",
+                "29 mm",
+                "18 / 7 °C",
+                "315 mm"
+              ],
+              [
+                "April",
+                "15 / 4 °C",
+                "51 mm",
+                "15 / 4 °C",
+                "337 mm"
+              ],
+              [
+                "Juli",
+                "7 / -3 °C",
+                "50 mm",
+                "7 / -2 °C",
+                "289 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Naar Twizel en hoe lang blijven",
+          "body": [
+            "Twizel ligt aan State Highway 8, ongeveer 285 km en 3 uur 50 rijden van Christchurch en 200 km en 2 uur 40 van Queenstown. Tekapo ligt ongeveer 45 minuten noordelijker en Ōmārama ongeveer 25 minuten zuidelijker. Tank vol en doe boodschappen in Twizel, want de rit over de Lindis Pass heeft lange lege stukken. In onze <a data-guide=\"tekapo-to-queenstown-drive-guide\">gids voor de rit van Tekapo naar Queenstown</a> staan de stops.",
+            "Twee nachten is ideaal. Besteed één dag aan Aoraki Mount Cook en bewaar de avond voor het meer, en voeg een derde nacht toe als je Lake Ōhau en de paden bij Temple wilt doen. Rij je alleen door, dan breekt één nacht bij Lake Poaka of in het dorp de rit goed. Kom je uit het noorden, dan staat de nacht ervoor in onze gids over kamperen in Tekapo."
+          ],
+          "tips": [
+            "Brandstof en eten in Twizel",
+            "Twee nachten voor Aoraki",
+            "Tekapo ligt 45 minuten noordelijker"
+          ]
+        },
+        {
+          "heading": "Kamperen in Twizel plannen in KiwiCamping",
+          "body": [
+            "KiwiCamping toont holiday parks, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campings</a> en lozingspunten (dump stations) rond de Mackenzie. Zet Tekapo, Twizel en Aoraki in één reis en je ziet de etappes ertussen, met het verwachte weer op alle drie.",
+            "De app bevat de <a data-guide=\"freedom-camping-rules-new-zealand\">regels voor freedom camping</a> van gemeenten niet, dus check de pagina van de gemeente en het bord voordat je parkeert. Het is een iPhone-app."
+          ],
+          "tips": [
+            "Stops in rijvolgorde",
+            "Weersverwachting bij elke stop",
+            "Reserveer bij het park of DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Waar kun je het best kamperen in Twizel?",
+          "Voor een meer voor je tentdeur en een hond: Lake Ruataniwha Holiday Park, ongeveer 5 km van het dorp. Om naar de winkels te lopen: Twizel Holiday Park aan Mackenzie Drive. Voor een gratis nacht in een tent: Lake Poaka Campsite van DOC, ongeveer 11 km verderop, zonder honden en zonder vuur."
+        ],
+        [
+          "Kun je gratis kamperen bij Twizel?",
+          "Ja. De campings Lake Poaka, Round Bush en Temple van DOC zijn gratis voor tenten, en het Mackenzie District heeft plekken met een bord voor gecertificeerde self-contained voertuigen. In onze gids over freedom camping in Twizel staan de regels van de gemeente."
+        ],
+        [
+          "Wat kost kamperen in Twizel?",
+          "Voor twee volwassenen kost een plek met stroom NZ$ 55 tot NZ$ 60 bij de twee holiday parks in Twizel in de nacht van 22 januari 2027, en een plek zonder stroom NZ$ 50 bij Twizel Holiday Park. Glentanner begint bij NZ$ 74 zonder stroom en NZ$ 86 met stroom, White Horse Hill kost NZ$ 40 en Lake Middleton NZ$ 20."
+        ],
+        [
+          "Mogen honden mee op de campings bij Twizel?",
+          "Lake Ruataniwha Holiday Park neemt honden aan, maar niet in de huisjes of gebouwen. Op Lake Middleton en Temple mogen honden mee aan de lijn. Op Lake Poaka, Round Bush, White Horse Hill en in heel Aoraki Mount Cook National Park zijn ze niet toegestaan. Vraag het bij Twizel Holiday Park en Glentanner als je reserveert."
+        ],
+        [
+          "Is Twizel of Tekapo beter om te kamperen?",
+          "Twizel is de beste uitvalsbasis voor Aoraki Mount Cook, Lake Ōhau en goedkope of gratis DOC-camps. Tekapo is de betere stop als je uit Christchurch komt en wilt slapen voor Twizel. Ze liggen ongeveer 58 km uit elkaar, dus je kunt makkelijk één nacht op elk van beide plekken doen."
+        ],
+        [
+          "Hoeveel dagen heb je nodig in Twizel?",
+          "Twee nachten is een goed plan: één dag voor Aoraki Mount Cook en een ochtend of avond bij Lake Ruataniwha. Voeg een derde nacht toe voor Lake Ōhau en de wandelpaden in de Temple-vallei."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Twizel Holiday Park: reserveringspagina"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Glentanner Park Centre: plekken met stroom"
+        },
+        {
+          "label": "Glentanner Park Centre: plekken zonder stroom"
+        },
+        {
+          "label": "DOC: Lake Poaka Campsite"
+        },
+        {
+          "label": "DOC: Lake Middleton Campsite"
+        },
+        {
+          "label": "DOC: Round Bush Campsite"
+        },
+        {
+          "label": "DOC: Temple Campsite"
+        },
+        {
+          "label": "DOC: White Horse Hill Campsite"
+        },
+        {
+          "label": "DOC: betaalde parkeerplaatsen"
+        },
+        {
+          "label": "DOC: Hooker Valley Track"
+        },
+        {
+          "label": "DOC: Tasman Glacier View Track"
+        },
+        {
+          "label": "Mackenzie District Council: kamperen"
+        },
+        {
+          "label": "Mackenzie District Council: zwembaden"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: klimaatgegevens, gemiddelden 1991 tot 2020"
+        },
+        {
+          "label": "OSRM-routeberekening op OpenStreetMap (berekend op 23 december 2026)"
         }
       ]
     }

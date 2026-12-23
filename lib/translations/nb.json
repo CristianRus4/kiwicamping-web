@@ -320,7 +320,9 @@
     "best-beach-campsites-new-zealand": "For strendene på ruten din viser <a>appen KiwiCamping</a> DOC-campingplasser og ferieparker langs kysten på kartet, med fasiliteter og avgifter for hver plass, slik at du ser hvilke som ligger i enden av en grusvei.",
     "camping-napier-hawkes-bay": "Skal du planlegge nettene i Napier, viser <a>KiwiCamping-appen</a> ferieparkene, tømmestasjonene og freedom camping-områdene rundt Hawke's Bay med avstanden fra ett stopp til det neste.",
     "camping-in-nelson": "Vil du legge en natt ved stranden, i dalen eller ved innsjøen rundt Nelson, viser <a>appen KiwiCamping</a> ferieparker, DOC-campingplasser og tømmestasjoner på ett kart med avstanden mellom stoppene dine.",
-    "camping-in-whangarei": "Sammenlign campene på Tutukaka Coast, i Bream Bay og i byen på ett kart i <a>appen KiwiCamping</a> før du velger side av Whangārei."
+    "camping-in-whangarei": "Sammenlign campene på Tutukaka Coast, i Bream Bay og i byen på ett kart i <a>appen KiwiCamping</a> før du velger side av Whangārei.",
+    "camping-in-te-anau": "Når du skal velge mellom en feriepark i byen, Manapouri og en plass langs Milford Road, viser <a>KiwiCamping-appen</a> dem alle på kartet, med kjøreturen fra hver til neste stopp i Fiordland.",
+    "camping-in-twizel": "Vil du veie en plass ved innsjøen på Ruataniwha mot en natt ved White Horse Hill, viser <a>KiwiCamping-appen</a> begge på ett kart, med kjøreturen mellom stoppene dine i Twizel."
   },
   "pages": {
     "support": {
@@ -45909,6 +45911,647 @@
         },
         {
           "label": "OSRM-ruteberegning på OpenStreetMap-data (beregnet 22. desember 2026)"
+        }
+      ]
+    },
+    "camping-in-te-anau": {
+      "title": "Camping i Te Anau 2027: ferieparker, DOC-campingplasser og Manapouri",
+      "description": "Camping i Te Anau i 2027: ferieparker i byen fra 75 NZD med strøm for to en februarnatt, Manapouri fra 58 NZD, DOC-plasser langs Milford Road og ved Mavora, og regler for hund.",
+      "region": "Southland",
+      "imageAlt": "Vannkanten i Te Anau, med en tregangvei og benker ved en grusstrand, en liten båt fortøyd utenfor land og skogkledde åser under skyer på andre siden av innsjøen",
+      "intro": "Camp ved Te Anau Top 10 eller Tasman Holiday Parks hvis du vil gå inn til byen, ved Te Anau Lakeview hvis du vil ha innsjøen like over veien, og ved Manapouri hvis du vil ha et roligere sted til lavere pris. For to voksne en februarnatt koster plassene i byen fra 70 NZD uten strøm til 95 NZD med strøm. DOC-campingplassene begynner omtrent 20 minutter oppover Milford Road, og Te Anau er stedet å overnatte før og etter Milford Sound.",
+      "sections": [
+        {
+          "heading": "Hvilken campingplass i Te Anau du bør velge",
+          "body": [
+            "Velg en feriepark i byen for det praktiske, Manapouri for pris og ro, og DOC for natur og en elv. Du kan ikke drive freedom camping i Te Anau, så en tom parkeringsplass ved vannkanten er ikke et alternativ. Guiden vår om <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> i Te Anau har reglene.",
+            "Prisene for <a data-guide=\"holiday-parks-new-zealand-guide\">ferieparker</a> er det hver parks bestillingsside viste 23. desember 2026 for én natt 16. februar 2027, og de endrer seg med datoen. Avstandene gjelder med bil fra sentrum av Te Anau."
+          ],
+          "tips": [
+            "I byen: gå til middag",
+            "Manapouri: billigere og roligere",
+            "DOC: bestill før du reiser"
+          ],
+          "table": {
+            "caption": "Campingplasser i og rundt Te Anau, priser for to voksne per natt. Fiordland Great Views viser prisen for opphold på to netter fra 16. februar 2027. DOC-prisene er avgiften for to voksne.",
+            "head": [
+              "Campingplass",
+              "Med strøm",
+              "Uten strøm",
+              "Kjøring",
+              "Hunder"
+            ],
+            "rows": [
+              [
+                "Te Anau Top 10",
+                "92 NZD–95 NZD",
+                "80 NZD",
+                "Under 500 m",
+                "Etter avtale"
+              ],
+              [
+                "Tasman Holiday Parks Te Anau",
+                "80 NZD",
+                "70 NZD",
+                "Under 500 m",
+                "Tillatt på plassene"
+              ],
+              [
+                "Te Anau Lakeview",
+                "75 NZD",
+                "70 NZD",
+                "Omtrent 2 km",
+                "Ikke 20. desember til 14. januar"
+              ],
+              [
+                "Fiordland Great Views",
+                "75 NZD",
+                "70 NZD",
+                "Omtrent 3 km",
+                "Spør parken"
+              ],
+              [
+                "Manapouri Holiday Park",
+                "58 NZD",
+                "52 NZD",
+                "Omtrent 22 km, 20 min",
+                "Send e-post først"
+              ],
+              [
+                "DOC Henry Creek",
+                "Ingen",
+                "36 NZD",
+                "Omtrent 24 km, 20 min",
+                "Ikke tillatt"
+              ],
+              [
+                "DOC Cascade Creek",
+                "Ingen",
+                "36 NZD",
+                "Omtrent 75 km, 1 t",
+                "Ikke tillatt"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "Ingen",
+                "20 NZD",
+                "Omtrent 62 km, 1 t 40",
+                "I bånd"
+              ],
+              [
+                "DOC Lake Monowai",
+                "Ingen",
+                "Gratis",
+                "Omtrent 71 km, 1 t 15",
+                "Ikke tillatt"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ferieparkene i byen",
+          "body": [
+            "Te Anau Top 10 på 15 Luxmore Drive ligger kort gange fra restauranter, supermarkeder og vannkanten, med plasser med og uten strøm, hytter og enheter, badestamp og badstue, lekeplass og <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tømmestasjon</a>. Den ber deg ta kontakt før du tar med hund, og hunder får ikke komme inn i bygningene. Tasman Holiday Parks, også nær innsjøen, har plasser med strøm og teltplasser, tømmestasjon, innsjekking fra kl. 14 og utsjekking innen kl. 10.",
+            "Te Anau Lakeview, på 77 Manapouri Te Anau Highway, ligger ved innsjøkanten, på veien sørover mot Manapouri. Den har plasser med strøm og teltplasser, moteller og hytter, butikk, lekeplass og tømmestasjoner, og leier ut kjøkkenutstyr for 5 NZD per kurv. Reglene for hund er strenge: hunder må holde seg i det avsatte området, i bånd og aldri alene, og ingen er tillatt fra 20. desember til 14. januar.",
+            "Fiordland Great Views ligger på en høyde omtrent fire minutter med bil fra vannkanten, ved Upukerora River, med skjermede plasser med og uten strøm, hytter, parkmoteller og tømmestasjon. Den passer hvis du heller vil se på fjellene enn å gå til butikkene. På datoene vi priset, krevde den minst to netter."
+          ],
+          "tips": [
+            "Top 10 og Tasman: nærmest byen",
+            "Lakeview: ved innsjøen",
+            "Great Views: elv og fjell"
+          ]
+        },
+        {
+          "heading": "Manapouri: det roligere alternativet",
+          "body": [
+            "Manapouri <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> på 86 Cathedral Drive er valget hvis Te Anau føles travelt eller dyrt. Det er en familiedrevet park ved Lake Manapouri, omtrent 22 km og 20 minutter sørover, med plasser med strøm til 58 NZD og uten strøm til 52 NZD 16. februar 2027, pluss hytter og små feriehus. Parken oppgir 20 minutters gange til Pearl Harbour, hvor turene til Doubtful Sound starter.",
+            "Haken er kjøreturen: Milford Sound ligger 20 minutter lenger unna hver vei herfra. Bo i Manapouri for Doubtful Sound eller en rolig dag, og i Te Anau natten før Milford."
+          ],
+          "tips": [
+            "Omtrent 20 minutter sørover",
+            "Praktisk for Doubtful Sound",
+            "Legg til 40 minutter på en Milford-dag"
+          ]
+        },
+        {
+          "heading": "DOC-campingplasser nær Te Anau",
+          "body": [
+            "DOC-campingplassene nærmest byen ligger langs Milford Road, og om sommeren må du bestille plass. Henry Creek er den første, 23 km nordover etter DOCs måling, en standard campingplass ved Lake Te Anau med 30 plasser og plass til bobiler. Lenger oppover ligger Walker Creek (47 km), Totara (50 km, bra for større kjøretøy), Deer Flat (62 km), Kiosk Creek (63 km), Upper Eglinton (68 km, ikke for store bobiler) og Cascade Creek (71 km), den store med 140 plasser. Alle tar 18 NZD per voksen og 9 NZD per barn, holder ingen plasser av til dem som kommer uten bestilling, og tillater ikke hund. Henry Creek forbyr bål, og Deer Flat har hatt gjentatte flommer.",
+            "Bort fra Milford Road har Mavora Lakes 60 plasser mellom to innsjøer, omtrent én time og 40 minutter unna på grusvei fra State Highway 94. Det koster 10 NZD per voksen og 5 NZD per barn, tillater hund i bånd og krever bestilling, særlig fra desember til februar. Lake Monowai er en gratis, enkel campingplass med fem plasser, først til mølla. Brod Bay, på Kepler Track, er en Great Walk-campingplass som du må gå til, med 28 NZD per voksen for newzealendere og 42 NZD for utenlandske besøkende fra 27. oktober til 30. april.",
+            "For en natt ved selve Milford Sound har Milford Sound Lodge 20 plasser med strøm for bobiler og sier at de vanligvis er fulle fra oktober til april, så bestill måneder i forveien. Kjøreguiden vår om <a data-guide=\"queenstown-to-milford-sound-drive-guide\">Queenstown til Milford Sound</a> har veien, drivstoff og stopp."
+          ],
+          "tips": [
+            "Henry Creek: nærmest byen",
+            "Cascade Creek: 140 plasser",
+            "Mavora: hund i bånd"
+          ]
+        },
+        {
+          "heading": "Dette kan du gjøre i Te Anau fra campingplassen",
+          "body": [
+            "Begynn ved innsjøen, som er gratis. Te Anau Bird Sanctuary er gratis i dagslys, ligger ved bredden omtrent 20 minutters gange fra Fiordland National Park Visitor Centre, og der kan du se takahē. Parkeringsplassen for Kepler Track ved kontrollportene er starten på en 5,6 km lang tur på 1 time og 30 minutter hver vei langs bredden til Brod Bay, en enkel måte å prøve en Great Walk på. Fra 14. desember 2026 koster parkering der 2,50 NZD per halvtime, opptil 20 NZD per dag.",
+            "RealNZs tur til Te Anau Glowworm Caves starter fra 85 Lakefront Drive, tar 2,5 timer inkludert innsjøcruiset, og koster fra 154 NZD. Grotta er kald, med bøying og trapper, og har en stille strekning som små barn kan synes er vanskelig. På en regnværsdag er den og besøkssenteret de sikre valgene. Skal du bade, sjekk Can I Swim Here på nettsiden til LAWA først."
+          ],
+          "tips": [
+            "Fuglereservat: gratis",
+            "Dagstur på Kepler til Brod Bay",
+            "Glødeormgrotter: 2,5 timer"
+          ]
+        },
+        {
+          "heading": "Milford Sound og hvor lenge du bør bli",
+          "body": [
+            "Bli to eller tre netter: én av dagene går til Milford Sound. Det er omtrent 120 km fra Te Anau og omtrent 2 til 2,5 timer hver vei uten stopp, uten drivstoff underveis, så fyll opp i byen kvelden før. Parkerer du ved Deepwater Basin i Milford, tar DOC 3,50 NZD per halvtime, opptil 35 NZD per dag, fra 14. desember 2026. Vintersnø og skredfare kan stenge veien, så sjekk NZTAs reiseplanlegger før du kjører.",
+            "Te Anau ligger omtrent 170 km og 2 t 15 fra Queenstown med bil. Skal du videre, knytter guiden vår om en roadtrip med camping i Fiordland sammen innsjøene, og Southern Scenic Route tar deg sørover til Invercargill. Har du bestilt Milford Track? <a data-guide=\"milford-track-2026-27-huts-booking-fees\">Guiden om Milford Track</a> tar for seg hyttene, og du kan la bobilen eller bilen stå i byen."
+          ],
+          "tips": [
+            "Fyll opp i Te Anau",
+            "To eller tre netter",
+            "Sjekk veien først"
+          ]
+        },
+        {
+          "heading": "Været i Te Anau og når du bør campe",
+          "body": [
+            "Januar og februar er de varmeste månedene, men du må regne med kjølige netter og regn når som helst. NIWAs stasjon i Manapouri står i for Te Anau her, og Milford Sound er tatt med for å vise forskjellen: der regner det flere ganger så mye, så ha med regnjakke på dagsturen selv når det er tørt i byen.",
+            "Desember til februar er den travleste tiden. Allerede i slutten av desember hadde Te Anau Lakeview ingen ledige plasser fredag 29. januar, så bestill ferieparkene i byen og DOC-plassene så snart datoene er bestemt. <a data-guide=\"sandflies-new-zealand-camping\">Sandfluer</a> hører med til Fiordland, så ha med insektmiddel."
+          ],
+          "tips": [
+            "Varmest i januar og februar",
+            "Milford er mye våtere",
+            "Bestill tidlig til sommeren"
+          ],
+          "table": {
+            "caption": "NIWAs klimanormaler, 1991 til 2020, avrundet: gjennomsnittlig daglig maks og min, og regn per måned.",
+            "head": [
+              "Måned",
+              "Manapouri maks / min",
+              "Manapouri regn",
+              "Milford maks / min",
+              "Milford regn"
+            ],
+            "rows": [
+              [
+                "Desember",
+                "19 / 7 °C",
+                "97 mm",
+                "19 / 10 °C",
+                "585 mm"
+              ],
+              [
+                "Januar",
+                "21 / 9 °C",
+                "89 mm",
+                "20 / 11 °C",
+                "667 mm"
+              ],
+              [
+                "Februar",
+                "21 / 8 °C",
+                "85 mm",
+                "20 / 11 °C",
+                "467 mm"
+              ],
+              [
+                "Mars",
+                "18 / 6 °C",
+                "83 mm",
+                "19 / 9 °C",
+                "571 mm"
+              ],
+              [
+                "April",
+                "15 / 4 °C",
+                "85 mm",
+                "16 / 7 °C",
+                "528 mm"
+              ],
+              [
+                "Juli",
+                "8 / 0 °C",
+                "94 mm",
+                "9 / 2 °C",
+                "468 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Planlegg camping i Te Anau i KiwiCamping",
+          "body": [
+            "KiwiCamping viser ferieparker, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingplasser</a> og tømmestasjoner på kartet rundt Te Anau, Manapouri og Milford Road. Legg nettene dine inn i en tur i rekkefølge, så viser appen avstanden mellom hvert par og en værmelding for hvert stopp.",
+            "Appen har ikke kommunens <a data-guide=\"freedom-camping-rules-new-zealand\">regler for freedom camping</a>, så sjekk kommunens side og skiltene før du parkerer. Det er en iPhone-app."
+          ],
+          "tips": [
+            "Stopp i kjørerekkefølge",
+            "Værmelding for hvert stopp",
+            "Bestill hos parken eller DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hvor er det best å campe i Te Anau?",
+          "For å gå til butikkene: Te Anau Top 10 eller Tasman Holiday Parks, begge innen 500 m fra sentrum. For innsjøen like over veien og lavere pris: Te Anau Lakeview. For plass og utsikt til fjellene: Fiordland Great Views. For en roligere innsjø: Manapouri Holiday Park, omtrent 20 minutter unna."
+        ],
+        [
+          "Hva koster det å campe i Te Anau?",
+          "For to voksne 16. februar 2027 kostet plasser med strøm fra 75 NZD til 95 NZD og plasser uten strøm fra 70 NZD til 80 NZD i byen. Manapouri Holiday Park kostet 58 NZD med strøm og 52 NZD uten, DOCs Henry Creek koster 36 NZD, og Lake Monowai er gratis."
+        ],
+        [
+          "Finnes det gratis camping i Te Anau?",
+          "Nei. Byen og DOC-området ved siden av er stengt for freedom camping. Den nærmeste gratis DOC-campingplassen i tabellen vår er ved Lake Monowai, omtrent 70 km unna. Guiden vår om freedom camping i Te Anau har reglene."
+        ],
+        [
+          "Kan du campe i Te Anau med hund?",
+          "Ja, med begrensninger. Tasman Holiday Parks tillater hund på plassene, Te Anau Top 10 tar dem etter avtale utenom sperredatoene, og Te Anau Lakeview har et hundeområde, men forbyr hunder fra 20. desember til 14. januar. Hunder er ikke tillatt på campingplassene i Fiordland National Park."
+        ],
+        [
+          "Hvor mange dager trenger du i Te Anau?",
+          "To eller tre netter. Gi én hel dag til Milford Sound, én til innsjøen med fuglereservatet, glødeormgrottene eller en dagstur på Kepler Track, og en tredje hvis du vil til Doubtful Sound fra Manapouri."
+        ],
+        [
+          "Bør du bo i Te Anau eller Queenstown for å besøke Milford Sound?",
+          "Te Anau. Det er omtrent 120 km til Milford Sound, mot omtrent 290 km fra Queenstown, så du begynner kjøreturen tidligere og er mindre sliten når du er fremme."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Te Anau Top 10 Holiday Park"
+        },
+        {
+          "label": "Te Anau Top 10: bestillingsside"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau: bestillingsside"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: fasiliteter"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: bestillingsside"
+        },
+        {
+          "label": "Fiordland Great Views Holiday Park"
+        },
+        {
+          "label": "Manapouri Holiday Park"
+        },
+        {
+          "label": "Milford Sound Lodge: bobilpark"
+        },
+        {
+          "label": "DOC: Henry Creek Campsite"
+        },
+        {
+          "label": "DOC: Cascade Creek Campsite"
+        },
+        {
+          "label": "DOC: Mavora Lakes Campsite"
+        },
+        {
+          "label": "DOC: Monowai Campsite"
+        },
+        {
+          "label": "DOC: Brod Bay Campsite"
+        },
+        {
+          "label": "DOC: Kepler Track"
+        },
+        {
+          "label": "DOC: Te Anau Bird Sanctuary"
+        },
+        {
+          "label": "DOC: betalte parkeringsplasser"
+        },
+        {
+          "label": "RealNZ: Te Anau Glowworm Caves"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: klimadata, normaler 1991 til 2020"
+        },
+        {
+          "label": "OSRM-ruteberegning på OpenStreetMap (beregnet 23. desember 2026)"
+        }
+      ]
+    },
+    "camping-in-twizel": {
+      "title": "Camping i Twizel 2027: ferieparker, DOC-campingplasser og Mount Cook",
+      "description": "Camping i Twizel i 2027: plass med strøm for 55 NZD til 60 NZD en natt sent i januar, gratis DOC-campingplasser ved Lake Poaka og Temple, Lake Ōhau og White Horse Hill ved Aoraki Mount Cook.",
+      "region": "Canterbury",
+      "imageAlt": "Lake Ruataniwha nær Twizel en klar dag, med en rekke piler og popler ved vannet og brune åser med tussockgress bak",
+      "intro": "Camp ved Lake Ruataniwha Holiday Park hvis du vil ha innsjøen ved siden av, ved Twizel Holiday Park hvis du vil gå til butikkene, og på en DOC-campingplass som Lake Poaka eller Lake Middleton hvis utedo og utsikt holder. En plass med strøm i de to ferieparkene i byen kostet 55 NZD til 60 NZD for en natt 22. januar 2027, og to DOC-plasser innen en time koster ingenting. Aoraki Mount Cook ligger omtrent 65 km lenger opp langs veien, så Twizel fungerer også som base hvis campingplassen ved fjellet er full.",
+      "sections": [
+        {
+          "heading": "Hvilken campingplass i Twizel bør du velge?",
+          "body": [
+            "Velg etter hva du trenger om natten: strøm og varme dusjer betyr en <a data-guide=\"holiday-parks-new-zealand-guide\">feriepark</a>, en billig og rolig natt betyr DOC, og en tidlig start på Hooker Valley Track betyr å sove ved fjellet. Tabellen har de kjente campingplassene fra sentrum av byen og ut til Lake Ōhau og Aoraki.",
+            "Prisene gjelder for to voksne per natt, sjekket 23. desember 2026, og kjøretidene er med bil fra sentrum av Twizel. Regn med lengre tid i bobil, særlig på grusveien til Temple."
+          ],
+          "tips": [
+            "By eller innsjø: feriepark",
+            "Billigst: DOC",
+            "Tidlig tur: White Horse Hill"
+          ],
+          "table": {
+            "caption": "Campingplasser i og rundt Twizel. Prisene for ferieparkene i Twizel og ved Lake Ruataniwha gjelder natten til 22. januar 2027. Prisene for Glentanner er startprisene. DOC-prisene er avgiftene for to voksne i 2026–27.",
+            "head": [
+              "Campingplass",
+              "To voksne per natt",
+              "Kjøring fra Twizel",
+              "Hunder"
+            ],
+            "rows": [
+              [
+                "Twizel Holiday Park",
+                "Med strøm 60 NZD, uten strøm 50 NZD",
+                "Omtrent 1 km",
+                "Spør parken"
+              ],
+              [
+                "Lake Ruataniwha Holiday Park",
+                "Med strøm 55 NZD",
+                "Omtrent 5 km, 10 min",
+                "Tillatt"
+              ],
+              [
+                "DOC Lake Poaka",
+                "Gratis",
+                "Omtrent 11 km, 15 min",
+                "Ikke tillatt"
+              ],
+              [
+                "DOC Lake Middleton, Lake Ōhau",
+                "20 NZD",
+                "Omtrent 30 km, 35 min",
+                "I bånd"
+              ],
+              [
+                "DOC Round Bush, Lake Ōhau",
+                "Gratis",
+                "Omtrent 40 km, 55 min",
+                "Ikke tillatt"
+              ],
+              [
+                "DOC Temple",
+                "Gratis",
+                "Omtrent 53 km, 1 t 30 min",
+                "I bånd"
+              ],
+              [
+                "Glentanner, Lake Pukaki",
+                "Fra 86 NZD med strøm og 74 NZD uten strøm",
+                "Omtrent 43 km, 35 min",
+                "Spør parken"
+              ],
+              [
+                "DOC White Horse Hill, Aoraki",
+                "40 NZD",
+                "Omtrent 66 km, 55 min",
+                "Ikke tillatt"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Twizels to ferieparker",
+          "body": [
+            "Twizel <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> i 122 Mackenzie Drive er den minste og roligste, nær sentrum av byen. Den har plasser med og uten strøm, hytter, enheter og små feriehus, felleskjøkken (ta med egne gryter og kjøkkenutstyr), dusjer, vaskeri, sykkelutleie og en tømmestasjon som gjester med bobil kan bruke uten ekstra kostnad. På bestillingssiden var en plass med strøm priset til 60 NZD og en uten strøm til 50 NZD for 22. januar 2027, med en pris på 40 NZD for turgåere og syklister uten bil. Innsjekking er fra kl. 14.",
+            "Lake Ruataniwha Holiday Park i 53 Freda Du Faur Avenue ved innsjøen kaller seg Twizels største, med 50 acres omkranset av furutrær. Det finnes plasser med strøm og teltplasser, hytter, lodger og moteller, kjøkken, myntvaskeri, campingbutikk og vannsykler og kanoer til leie. En plass med strøm kostet 55 NZD for 22. januar 2027. Teltplassene tildeles ikke på forhånd, så kom tidlig i en travel uke. Innsjekking er fra kl. 15, og parken sier at bare gjester med bestilling slipper inn i høysesongen.",
+            "Bestill begge godt i forveien for sommeren. Innen 23. desember var alle hytter og enheter på Twizel Holiday Park allerede opptatt for helgen 22. til 24. januar, mens det fortsatt var ledige plasser. Begge parkene har også strengere avbestillingsvilkår rundt jul, så les dem før du betaler depositum."
+          ],
+          "tips": [
+            "Tømmestasjon for gjester på Twizel Holiday Park",
+            "Ruataniwha: hunder er velkomne, men ikke inne",
+            "Hyttene går først"
+          ]
+        },
+        {
+          "heading": "Gratis og rimelige DOC-campingplasser nær Twizel",
+          "body": [
+            "Lake Poaka er den nærmeste DOC-plassen: en gratis, enkel plass for 30 telt med utedo, mellom innsjøen og Pukaki-kanalen. Ta av State Highway 8 inn på den private veien på nordsiden av Pukaki-kanalen og følg den i 2,5 km, sakte, på løs grus med vaskebrett. Oppholdet er begrenset til fire netter, og hunder og bål er ikke tillatt.",
+            "Lake Middleton er den med natteavgift, 10 NZD per voksen og 5 NZD per barn fra 1. oktober til påske, og gratis resten av året. Den ligger ved en liten innsjø ved siden av Lake Ōhau, 17 km oppover Lake Ohau Road fra avkjørselen 13 km sør for Twizel. Førstemann til mølla gjelder, hunder er tillatt i bånd og bål er ikke tillatt. Lenger bort langs samme vei ligger Round Bush, en gratis plass med 20 teltplasser i bøkeskog ved innsjøkanten (høyst fire netter, ingen hunder, ingen bål), og Temple, en gratis plass for 30 telt for enden av en <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">grusvei</a>, der bål bare er tillatt i ildstedene og bare når det ikke er bålforbud.",
+            "Ingen av de fire tar imot bestillinger, så ha et reservealternativ for en fin helg. DOC har en advarsel om bekjempelse av wallabyer med 1080 i en del av Ruataniwha Conservation Park, så sjekk varslene før du tar med hund på tur der."
+          ],
+          "tips": [
+            "Poaka: gratis, 15 minutter",
+            "Middleton: 20 NZD for to om sommeren",
+            "Førstemann til mølla"
+          ]
+        },
+        {
+          "heading": "Camping nær Aoraki Mount Cook",
+          "body": [
+            "DOCs White Horse Hill Campsite er den eneste campingplassen inne i nasjonalparken, ved starten av Hooker Valley Track, og du bør bestille plass før du kjører opp. Den har 72 plasser for telt og uten strøm til 20 NZD per voksen og 10 NZD per barn, behandlet vann, kjøkkenly og toaletter, men ingen strøm og ingen dusjer. Varme dusjer med kortbetaling finnes 2,5 km unna i Aoraki Mount Cook Village. DOC sier at plassen ofte er full hele året, travlest fra jul til midten av februar, og at den ikke holder av plasser til dem som kommer uten bestilling. Hunder, droner og bål er forbudt.",
+            "Glentanner Park Centre ved bredden av Lake Pukaki, 18 km før parken, er stedet for strøm. Startprisene er 43 NZD per voksen med strøm og 37 NZD uten strøm, og barn fra 2 til 14 år betaler halv pris. Der er det ingen <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tømmestasjon</a>, ingen drivstoff og ingen dagligvarebutikk, så ordne alle tre i Twizel på veien.",
+            "Det koster nå penger å parkere ved stistartene. Parkeringsplassen ved White Horse Hill koster 2,50 NZD per halvtime og 25 NZD per dag etter 20 gratis minutter, og fra 14. desember 2026 koster parkeringsplassen ved Tasman Glacier 2,50 NZD per halvtime og 20 NZD per dag etter 10 gratis minutter. Campere med bestilling på White Horse Hill slipper avgiften ved å parkere i campingområdet. Det er ikke tillatt å campe over natten på parkeringsplassene. Guiden vår om <a data-guide=\"camping-base-hooker-valley-aoraki-mount-cook\">Hooker Valley som campingbase</a> går gjennom turene og hvor du kan sove for dem."
+          ],
+          "tips": [
+            "White Horse Hill: bestill først",
+            "Glentanner: strøm, ingen tømmestasjon",
+            "Betal ved parkeringsplassene"
+          ]
+        },
+        {
+          "heading": "Selvforsynte bobiler: hvor kommunen lar deg overnatte",
+          "body": [
+            "Mackenzie District tillater <a data-guide=\"self-contained-campervan-green-warrant\">sertifiserte selvforsynte</a> kjøretøy på skiltede plasser, blant andre the Pines ved Lake Pukaki, Lake Wardell og vestenden av Lake Ruataniwha, og forbyr camping andre steder rundt byen. Åpen ild er ikke tillatt på dem. Noen kommunale plasser stenger over jul og inn i januar, så les skiltet når du kommer.",
+            "Guiden vår om <a data-guide=\"freedom-camping-twizel\">freedom camping i Twizel</a> har reglene, de stengte områdene og bøtene. Er du i telt eller i en bobil uten sertifisering, bør du heller bo på en av campingplassene i tabellen."
+          ],
+          "tips": [
+            "Kun sertifisert selvforsynt",
+            "Les skiltet på hver plass",
+            "Ingen åpen ild"
+          ]
+        },
+        {
+          "heading": "Hva du kan gjøre i Twizel mens du camper",
+          "body": [
+            "Det beste ved Twizel ligger utenfor byen. Fra Twizel er det omtrent 50 minutter med bil til Hooker Valley Track, en tur på 10 km tur-retur på omtrent 3 timer som krysser en hengebru på 189 m åpnet i juli 2026. Tasman Glacier View Track er en bratt stigning på 30 minutter tur-retur til utsikt over breen og innsjøen. Ingen av dem tillater hunder. DOC begrenser den første Hooker-brua til 20 personer om gangen i sommer, så regn med litt ventetid.",
+            "Nærmere byen er Lake Ruataniwha stedet for å vasse i det grunne, og det utendørs Twizel Community Pool ligger ved Market Place ved siden av arrangementssenteret, et godt svar på en varm ettermiddag med barn. Sjekk Can I Swim Here på nettstedet til LAWA før du bader i en innsjø eller elv, og hold deg ute av vannet i 2 til 3 dager etter kraftig regn. Området rundt Twizel ligger i Aoraki Mackenzie International Dark Sky Reserve, så ta med varme klær og se opp når lysene på campingplassen er slukket."
+          ],
+          "tips": [
+            "Hooker Valley: 10 km, omtrent 3 timer",
+            "Basseng ved Market Place",
+            "Stjernekikking en klar natt"
+          ]
+        },
+        {
+          "heading": "Været i Twizel og beste tid for camping",
+          "body": [
+            "Januar og februar er de varmeste månedene, men nettene holder seg kjølige, så ha med en varm sovepose selv midt på sommeren. NIWA har ingen stasjon i Twizel i disse gjennomsnittene, så bruk Lake Tekapo, 58 km mot nord, for bassenget og Mt Cook for fjellet. Regn er den store forskjellen: Aoraki får omtrent ti ganger så mye i januar som Tekapo, så en tørr dag i Twizel kan være en våt dag ved White Horse Hill. Vinternettene i bassenget er under frysepunktet."
+          ],
+          "tips": [
+            "Varme dager, kjølige netter",
+            "Mye våtere ved fjellet",
+            "Sjekk værmeldingen fra MetService"
+          ],
+          "table": {
+            "caption": "NIWAs klimanormaler 1991 til 2020, avrundet: gjennomsnittlig daglig høyeste og laveste temperatur og månedlig regn.",
+            "head": [
+              "Måned",
+              "Tekapo høy / lav",
+              "Tekapo regn",
+              "Mt Cook høy / lav",
+              "Mt Cook regn"
+            ],
+            "rows": [
+              [
+                "Desember",
+                "20 / 7 °C",
+                "41 mm",
+                "19 / 7 °C",
+                "426 mm"
+              ],
+              [
+                "Januar",
+                "22 / 9 °C",
+                "38 mm",
+                "20 / 9 °C",
+                "419 mm"
+              ],
+              [
+                "Februar",
+                "22 / 8 °C",
+                "42 mm",
+                "21 / 9 °C",
+                "272 mm"
+              ],
+              [
+                "Mars",
+                "20 / 6 °C",
+                "29 mm",
+                "18 / 7 °C",
+                "315 mm"
+              ],
+              [
+                "April",
+                "15 / 4 °C",
+                "51 mm",
+                "15 / 4 °C",
+                "337 mm"
+              ],
+              [
+                "Juli",
+                "7 / -3 °C",
+                "50 mm",
+                "7 / -2 °C",
+                "289 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Slik kommer du til Twizel og hvor lenge du bør bli",
+          "body": [
+            "Twizel ligger ved State Highway 8, omtrent 285 km og 3 t 50 min fra Christchurch og 200 km og 2 t 40 min fra Queenstown med bil. Tekapo ligger omtrent 45 minutter mot nord og Ōmārama omtrent 25 minutter mot sør. Fyll tanken og kjøp mat i Twizel, for kjøreturen over Lindis Pass har lange strekninger uten noe. Kjøreguiden vår <a data-guide=\"tekapo-to-queenstown-drive-guide\">fra Tekapo til Queenstown</a> viser stoppene.",
+            "To netter er passe. Sett av én dag til Aoraki Mount Cook og ta kvelden ved innsjøen, og legg til en tredje natt hvis du vil til Lake Ōhau og stiene ved Temple. Er du bare på gjennomreise, bryter en enkelt natt ved Lake Poaka eller i byen opp kjøreturen godt. Kommer du fra nord, tar guiden vår om camping i Tekapo for seg natten før."
+          ],
+          "tips": [
+            "Drivstoff og mat i Twizel",
+            "To netter for Aoraki",
+            "Tekapo ligger 45 minutter mot nord"
+          ]
+        },
+        {
+          "heading": "Planlegg camping i Twizel i KiwiCamping",
+          "body": [
+            "KiwiCamping viser ferieparker, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingplasser</a> og tømmestasjoner rundt Mackenzie. Legg Tekapo, Twizel og Aoraki inn i én tur, så ser du etappene mellom dem, med været som ventes på alle tre.",
+            "Appen har ikke kommunenes <a data-guide=\"freedom-camping-rules-new-zealand\">regler for freedom camping</a>, så sjekk kommunens side og skiltet før du parkerer. Det er en iPhone-app."
+          ],
+          "tips": [
+            "Stopp i kjørerekkefølge",
+            "Værmelding for hvert stopp",
+            "Bestill hos parken eller DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hvor er det best å campe i Twizel?",
+          "Vil du ha innsjøen rett utenfor teltdøra og ta med hund, er det Lake Ruataniwha Holiday Park, omtrent 5 km fra byen. Vil du gå til butikkene, er det Twizel Holiday Park i Mackenzie Drive. For en gratis natt i telt er det DOCs Lake Poaka Campsite, omtrent 11 km unna, uten hunder og uten bål."
+        ],
+        [
+          "Finnes det gratis camping nær Twizel?",
+          "Ja. DOCs campingplasser Lake Poaka, Round Bush og Temple er gratis for telt, og Mackenzie District har skiltede plasser for sertifiserte selvforsynte kjøretøy. Guiden vår om freedom camping i Twizel tar for seg reglene i kommunen."
+        ],
+        [
+          "Hva koster camping i Twizel?",
+          "For to voksne: 55 NZD til 60 NZD for en plass med strøm i de to ferieparkene i Twizel natten til 22. januar 2027, og 50 NZD uten strøm på Twizel Holiday Park. Glentanner starter på 74 NZD uten strøm og 86 NZD med strøm, White Horse Hill koster 40 NZD og Lake Middleton 20 NZD."
+        ],
+        [
+          "Er hunder tillatt på campingplassene i Twizel?",
+          "Lake Ruataniwha Holiday Park tar imot hunder, men ikke inne i hyttene eller bygningene. Lake Middleton og Temple tillater hunder i bånd. Lake Poaka, Round Bush, White Horse Hill og hele Aoraki Mount Cook National Park tillater dem ikke. Spør Twizel Holiday Park og Glentanner når du bestiller."
+        ],
+        [
+          "Er Twizel eller Tekapo best for camping?",
+          "Twizel er den beste basen for Aoraki Mount Cook, Lake Ōhau og billige eller gratis DOC-campingplasser. Tekapo er det beste stoppet hvis du kommer fra Christchurch og vil sove før Twizel. De ligger omtrent 58 km fra hverandre, så du kan lett ta én natt på hvert sted."
+        ],
+        [
+          "Hvor mange dager trenger du i Twizel?",
+          "To netter er en god plan: én dag til Aoraki Mount Cook og en formiddag eller kveld ved Lake Ruataniwha. Legg til en tredje natt for Lake Ōhau og stiene i Temple-dalen."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Twizel Holiday Park: bestillingsside"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Glentanner Park Centre: plasser med strøm"
+        },
+        {
+          "label": "Glentanner Park Centre: plasser uten strøm"
+        },
+        {
+          "label": "DOC: Lake Poaka Campsite"
+        },
+        {
+          "label": "DOC: Lake Middleton Campsite"
+        },
+        {
+          "label": "DOC: Round Bush Campsite"
+        },
+        {
+          "label": "DOC: Temple Campsite"
+        },
+        {
+          "label": "DOC: White Horse Hill Campsite"
+        },
+        {
+          "label": "DOC: betalte parkeringsplasser"
+        },
+        {
+          "label": "DOC: Hooker Valley Track"
+        },
+        {
+          "label": "DOC: Tasman Glacier View Track"
+        },
+        {
+          "label": "Mackenzie District Council: camping"
+        },
+        {
+          "label": "Mackenzie District Council: svømmebasseng"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: klimadata, normaler 1991 til 2020"
+        },
+        {
+          "label": "OSRM-ruteberegning på OpenStreetMap (beregnet 23. desember 2026)"
         }
       ]
     }

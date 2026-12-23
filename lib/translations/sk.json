@@ -325,7 +325,9 @@
     "best-beach-campsites-new-zealand": "Pri plážach na vašej trase <a>aplikácia KiwiCamping</a> zobrazuje na mape kempy DOC a prázdninové parky pozdĺž pobrežia s vybavením a poplatkami každého miesta, takže vidíte, ktoré ležia na konci štrkovej cesty.",
     "camping-napier-hawkes-bay": "Ak si chcete usporiadať noci v Napier, <a>aplikácia KiwiCamping</a> zobrazuje prázdninové parky, vypúšťacie stanice a oblasti voľného kempovania okolo Hawke's Bay so vzdialenosťou medzi jednotlivými zastávkami.",
     "camping-in-nelson": "Ak si chcete naplánovať noc pri pláži, v doline či pri jazere okolo Nelsonu, <a>aplikácia KiwiCamping</a> zobrazuje prázdninové parky, kempy DOC a vypúšťacie stanice na jednej mape so vzdialenosťou medzi vašimi zastávkami.",
-    "camping-in-whangarei": "Porovnajte kempy na Tutukaka Coast, Bream Bay a v meste na jednej mape v <a>aplikácii KiwiCamping</a>, kým si vyberiete stranu Whangārei."
+    "camping-in-whangarei": "Porovnajte kempy na Tutukaka Coast, Bream Bay a v meste na jednej mape v <a>aplikácii KiwiCamping</a>, kým si vyberiete stranu Whangārei.",
+    "camping-in-te-anau": "Ak si chcete vybrať medzi mestským parkom, Manapouri a kempom na Milford Road, <a>aplikácia KiwiCamping</a> ich zobrazí všetky na mape spolu s cestou z každého z nich do vašej ďalšej zastávky vo Fiordland.",
+    "camping-in-twizel": "Ak chcete porovnať miesto pri Lake Ruataniwha s nocou na White Horse Hill, <a>aplikácia KiwiCamping</a> zobrazí obe na jednej mape spolu s jazdou medzi vašimi zastávkami v Twizel."
   },
   "pages": {
     "support": {
@@ -46177,6 +46179,647 @@
         },
         {
           "label": "Smerovanie OSRM na dátach OpenStreetMap (vypočítané 22. decembra 2026)"
+        }
+      ]
+    },
+    "camping-in-te-anau": {
+      "title": "Kempovanie v Te Anau 2027: prázdninové parky, kempy DOC a Manapouri",
+      "description": "Kempovanie v Te Anau v roku 2027: mestské prázdninové parky od 75 $ s elektrinou pre dvoch na februárovú noc, Manapouri od 58 $, kempy DOC na Milford Road a pri Mavora a pravidlá pre psov.",
+      "region": "Southland",
+      "imageAlt": "Nábrežie jazera v Te Anau s drevenou promenádou a lavičkami popri štrkovej pláži, malou loďou zakotvenou pri brehu a zalesnenými kopcami pod oblakmi na druhej strane jazera",
+      "intro": "Kempujte v Te Anau Top 10 alebo Tasman Holiday Parks, ak chcete chodiť do mesta pešo, v Te Anau Lakeview, ak chcete jazero hneď cez cestu, a v Manapouri, ak chcete pokojnejšie miesto za nižšiu cenu. Pre dvoch dospelých na februárovú noc stoja miesta v meste od 70 $ bez elektriny do 95 $ s elektrinou. Kempy DOC začínajú asi 20 minút jazdy po Milford Road a Te Anau je miesto, kde sa spí pred Milford Sound a po ňom.",
+      "sections": [
+        {
+          "heading": "Ktorý kemp v Te Anau si vybrať",
+          "body": [
+            "Mestský park vyberte pre pohodlie, Manapouri pre cenu a pokoj a DOC pre prírodu a rieku. V Te Anau nemôžete kempovať voľne, takže prázdne parkovisko pri jazere nepripadá do úvahy. Pravidlá nájdete v našom sprievodcovi <a data-guide=\"freedom-camping-new-zealand-guide\">voľným kempovaním</a> v Te Anau.",
+            "Ceny v <a data-guide=\"holiday-parks-new-zealand-guide\">prázdninových parkoch</a> zodpovedajú tomu, čo ukazovala rezervačná stránka každého parku 23. decembra 2026 pre jednu noc 16. februára 2027, a menia sa podľa dátumu. Vzdialenosti sú autom od centra Te Anau."
+          ],
+          "tips": [
+            "Mesto: na večeru pešo",
+            "Manapouri: lacnejšie a tichšie",
+            "DOC: rezervujte pred odchodom"
+          ],
+          "table": {
+            "caption": "Kempy v Te Anau a okolí, ceny za noc pre dvoch dospelých. Fiordland Great Views je jeho sadzba za pobyt na dve noci od 16. februára 2027. Ceny DOC sú poplatky pre dvoch dospelých.",
+            "head": [
+              "Kemp",
+              "S elektrinou",
+              "Bez elektriny",
+              "Cesta autom",
+              "Psy"
+            ],
+            "rows": [
+              [
+                "Te Anau Top 10",
+                "92 $ až 95 $",
+                "80 $",
+                "Menej ako 500 m",
+                "Po dohode"
+              ],
+              [
+                "Tasman Holiday Parks Te Anau",
+                "80 $",
+                "70 $",
+                "Menej ako 500 m",
+                "Povolené na miestach"
+              ],
+              [
+                "Te Anau Lakeview",
+                "75 $",
+                "70 $",
+                "Asi 2 km",
+                "Nie od 20. decembra do 14. januára"
+              ],
+              [
+                "Fiordland Great Views",
+                "75 $",
+                "70 $",
+                "Asi 3 km",
+                "Spýtajte sa v parku"
+              ],
+              [
+                "Manapouri Holiday Park",
+                "58 $",
+                "52 $",
+                "Asi 22 km, 20 min",
+                "Najprv napíšte e-mail"
+              ],
+              [
+                "DOC Henry Creek",
+                "Žiadne",
+                "36 $",
+                "Asi 24 km, 20 min",
+                "Zakázané"
+              ],
+              [
+                "DOC Cascade Creek",
+                "Žiadne",
+                "36 $",
+                "Asi 75 km, 1 h",
+                "Zakázané"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "Žiadne",
+                "20 $",
+                "Asi 62 km, 1 h 40",
+                "Na vodítku"
+              ],
+              [
+                "DOC Lake Monowai",
+                "Žiadne",
+                "Zadarmo",
+                "Asi 71 km, 1 h 15",
+                "Zakázané"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Prázdninové parky v meste",
+          "body": [
+            "Te Anau Top 10 na 15 Luxmore Drive je kúsok pešo od reštaurácií, supermarketov a nábrežia jazera, s miestami s elektrinou aj bez nej, chatkami a ubytovacími jednotkami, vírivkou a saunou, ihriskom a <a data-guide=\"camping-wastewater-rubbish-new-zealand\">vypúšťacou stanicou</a>. Pred privedením psa žiada, aby ste sa ozvali, a psov nepúšťa do budov. Tasman Holiday Parks, tiež blízko jazera, má miesta s elektrinou a miesta pre stany, vypúšťacie miesto, príchod od 14:00 a odchod do 10:00.",
+            "Te Anau Lakeview na 77 Manapouri Te Anau Highway leží na brehu jazera, pri ceste na juh smerom k Manapouri. Má miesta s elektrinou a miesta pre stany, motely a chatky, obchod, ihrisko a vypúšťacie stanice a požičiava kuchynské náčinie za 5 $ za kôš. Pravidlá pre psov sú prísne: psy musia zostať vo vyhradenom priestore, na vodítku a nikdy bez dozoru, a od 20. decembra do 14. januára nie sú povolené vôbec.",
+            "Fiordland Great Views stojí na vyvýšenine asi štyri minúty autom od nábrežia jazera, pri Upukerora River, s chránenými miestami s elektrinou aj bez nej, chatkami, parkovými motelmi a vypúšťacou stanicou. Je to voľba pre tých, ktorí sa radšej pozerajú na hory, než by chodili pešo do obchodov. V dňoch, pre ktoré sme zisťovali cenu, vyžadoval aspoň dve noci."
+          ],
+          "tips": [
+            "Top 10 a Tasman: najbližšie k mestu",
+            "Lakeview: pri jazere",
+            "Great Views: rieka a hory"
+          ]
+        },
+        {
+          "heading": "Manapouri: pokojnejšia voľba",
+          "body": [
+            "Manapouri <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> na 86 Cathedral Drive je správna voľba, ak sa vám Te Anau zdá rušné alebo drahé. Je to rodinný park pri Lake Manapouri, asi 22 km a 20 minút na juh, s miestami s elektrinou za 58 $ a bez elektriny za 52 $ k 16. februáru 2027, a tiež s chatkami a domčekmi. Park sa uvádza 20 minút pešo od Pearl Harbour, odkiaľ odchádzajú plavby do Doubtful Sound.",
+            "Háčik je v jazde: do Milford Sound je odtiaľto každým smerom o ďalších 20 minút viac. Zostaňte v Manapouri kvôli Doubtful Sound alebo pokojnému dňu a v Te Anau noc pred Milford Sound."
+          ],
+          "tips": [
+            "Asi 20 minút na juh",
+            "Vhodné pre Doubtful Sound",
+            "K dňu v Milford Sound pridajte 40 minút"
+          ]
+        },
+        {
+          "heading": "Kempy DOC pri Te Anau",
+          "body": [
+            "Kempy DOC najbližšie k mestu sú na Milford Road a v lete si na ne treba urobiť rezerváciu. Henry Creek je prvý, 23 km na sever podľa merania DOC, štandardný kemp pri Lake Te Anau s 30 miestami a priestorom pre kempervany. Ďalej po ceste sú Walker Creek (47 km), Totara (50 km, vhodný pre väčšie vozidlá), Deer Flat (62 km), Kiosk Creek (63 km), Upper Eglinton (68 km, nie pre veľké kempervany) a Cascade Creek (71 km), ten veľký so 140 miestami. Všade platíte 18 $ za dospelého a 9 $ za dieťa, nevyhradzujú miesta pre prichádzajúcich bez rezervácie a psy nepovoľujú. V Henry Creek sú zakázané ohne a Deer Flat opakovane zaplavila voda.",
+            "Mimo Milford Road má Mavora Lakes 60 miest medzi dvoma jazerami, asi hodinu a 40 minút jazdy po štrkovej ceste z State Highway 94. Stojí 10 $ za dospelého a 5 $ za dieťa, psy prijíma na vodítku a vyžaduje rezerváciu, najmä od decembra do februára. Lake Monowai je bezplatný jednoduchý kemp s piatimi miestami, kto príde prvý, ten dostane miesto. Brod Bay na Kepler Track je kemp pre Great Walk dostupný len pešo, 28 $ za dospelého pre Novozélanďanov a 42 $ pre zahraničných návštevníkov od 27. októbra do 30. apríla.",
+            "Na noc priamo v Milford Sound má Milford Sound Lodge 20 miest s elektrinou pre kempervany a uvádza, že od októbra do apríla sú zvyčajne plné, takže rezervujte mesiace vopred. Náš sprievodca jazdou <a data-guide=\"queenstown-to-milford-sound-drive-guide\">z Queenstown do Milford Sound</a> obsahuje cestu, palivo a zastávky."
+          ],
+          "tips": [
+            "Henry Creek: najbližšie k mestu",
+            "Cascade Creek: 140 miest",
+            "Mavora: psy na vodítku"
+          ]
+        },
+        {
+          "heading": "Čo robiť v Te Anau z vášho kempu",
+          "body": [
+            "Začnite pri jazere, čo nestojí nič. Te Anau Bird Sanctuary je zadarmo počas denného svetla, na brehu asi 20 minút pešo od Fiordland National Park Visitor Centre, a práve tam uvidíte takahē. Parkovisko Kepler Track pri kontrolných bránach je začiatkom 5,6 km dlhej, 1 hodinu 30 minút trvajúcej túry v každom smere pozdĺž brehu do Brod Bay, ľahkého spôsobu, ako vyskúšať Great Walk. Od 14. decembra 2026 stojí parkovanie tam 2,50 $ za pol hodiny, najviac 20 $ za deň.",
+            "Výlet RealNZ do jaskýň so svetluškami v Te Anau odchádza z 85 Lakefront Drive, trvá 2,5 hodiny vrátane plavby po jazere a stojí od 154 $. Jaskyňa je chladná, vyžaduje zohýbanie a schody a má tichý úsek, ktorý môže byť pre malé deti náročný. Na daždivý deň je istou voľbou tento výlet a návštevnícke centrum. Na kúpanie si najprv pozrite Can I Swim Here na webe LAWA."
+          ],
+          "tips": [
+            "Vtáčia rezervácia: zadarmo",
+            "Denná túra Kepler do Brod Bay",
+            "Jaskyne so svetluškami: 2,5 hodiny"
+          ]
+        },
+        {
+          "heading": "Milford Sound a ako dlho zostať",
+          "body": [
+            "Zostaňte dve alebo tri noci: jeden z dní padne na Milford Sound. Je to asi 120 km od Te Anau a približne 2 až 2,5 hodiny jazdy každým smerom bez zastávok, po ceste nie je žiadna čerpacia stanica, takže natankujte v meste večer predtým. Ak zaparkujete v Deepwater Basin v Milford Sound, DOC si od 14. decembra 2026 účtuje 3,50 $ za pol hodiny, najviac 35 $ za deň. Zimný sneh a riziko lavín môžu cestu uzavrieť, preto si pred odchodom pozrite plánovač ciest NZTA.",
+            "Te Anau je od Queenstown autom asi 170 km a 2 h 15. Ak pokračujete ďalej, náš sprievodca kempovaním vo Fiordland spája jazerá a Southern Scenic Route vás zavedie na juh do Invercargill. Máte rezerváciu na Milford Track? Náš <a data-guide=\"milford-track-2026-27-huts-booking-fees\">sprievodca Milford Track</a> pokrýva chaty a auto či kempervan môžete nechať v meste."
+          ],
+          "tips": [
+            "Natankujte v Te Anau",
+            "Dve alebo tri noci",
+            "Najprv skontrolujte cestu"
+          ]
+        },
+        {
+          "heading": "Počasie v Te Anau a kedy kempovať",
+          "body": [
+            "Január a február sú najteplejšie mesiace, no počítajte s chladnými nocami a dažďom kedykoľvek. Stanica NIWA v Manapouri tu zastupuje Te Anau a uvádza sa aj Milford Sound, aby bol rozdiel jasný: tam spadne niekoľkonásobne viac dažďa, takže si na výlet zbaľte pršiplášť, aj keď je v meste sucho.",
+            "Od decembra do februára je najrušnejšie obdobie. Koncom decembra už Te Anau Lakeview nemal voľné miesta na piatok 29. januára, takže mestské parky a kempy DOC rezervujte hneď, ako budete mať istý termín. <a data-guide=\"sandflies-new-zealand-camping\">Piesočné muchy</a> patria k Fiordland, preto si vezmite repelent."
+          ],
+          "tips": [
+            "Najteplejšie v januári a februári",
+            "V Milford Sound prší oveľa viac",
+            "V lete rezervujte včas"
+          ],
+          "table": {
+            "caption": "Klimatické normály NIWA 1991 až 2020, zaokrúhlené: priemerné denné maximum a minimum a mesačné zrážky.",
+            "head": [
+              "Mesiac",
+              "Manapouri max. / min.",
+              "Manapouri zrážky",
+              "Milford max. / min.",
+              "Milford zrážky"
+            ],
+            "rows": [
+              [
+                "December",
+                "19 / 7 °C",
+                "97 mm",
+                "19 / 10 °C",
+                "585 mm"
+              ],
+              [
+                "Január",
+                "21 / 9 °C",
+                "89 mm",
+                "20 / 11 °C",
+                "667 mm"
+              ],
+              [
+                "Február",
+                "21 / 8 °C",
+                "85 mm",
+                "20 / 11 °C",
+                "467 mm"
+              ],
+              [
+                "Marec",
+                "18 / 6 °C",
+                "83 mm",
+                "19 / 9 °C",
+                "571 mm"
+              ],
+              [
+                "Apríl",
+                "15 / 4 °C",
+                "85 mm",
+                "16 / 7 °C",
+                "528 mm"
+              ],
+              [
+                "Júl",
+                "8 / 0 °C",
+                "94 mm",
+                "9 / 2 °C",
+                "468 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Plánovanie kempovania v Te Anau v KiwiCamping",
+          "body": [
+            "KiwiCamping zobrazuje na mape prázdninové parky, <a data-guide=\"doc-campsites-new-zealand-guide\">kempy DOC</a> a vypúšťacie stanice okolo Te Anau, Manapouri a Milford Road. Pridajte svoje noci do trasy v poradí a aplikácia ukáže vzdialenosť medzi každou dvojicou zastávok a predpoveď pre každú zastávku.",
+            "Aplikácia neobsahuje <a data-guide=\"freedom-camping-rules-new-zealand\">pravidlá voľného kempovania</a> miestnych samospráv, preto si pred zaparkovaním pozrite stránku samosprávy a značky. Je to aplikácia pre iPhone."
+          ],
+          "tips": [
+            "Zastávky v poradí jazdy",
+            "Predpoveď pri každej zastávke",
+            "Rezervujte v parku alebo cez DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kde je najlepšie kempovať v Te Anau?",
+          "Ak chcete chodiť do obchodov pešo, Te Anau Top 10 alebo Tasman Holiday Parks, oba do 500 m od centra mesta. Pre jazero hneď cez cestu a nižšiu cenu Te Anau Lakeview. Pre priestor a výhľad na hory Fiordland Great Views. Pre pokojnejšie jazero Manapouri Holiday Park, asi 20 minút odtiaľ."
+        ],
+        [
+          "Koľko stojí kempovanie v Te Anau?",
+          "Pre dvoch dospelých 16. februára 2027 stáli miesta s elektrinou v meste od 75 $ do 95 $ a bez elektriny od 70 $ do 80 $. Manapouri Holiday Park stál 58 $ s elektrinou a 52 $ bez elektriny, Henry Creek od DOC stojí 36 $ a Lake Monowai je zadarmo."
+        ],
+        [
+          "Dá sa v Te Anau kempovať zadarmo?",
+          "Nie. Mesto a pozemky DOC pri ňom sú pre voľné kempovanie uzavreté. Najbližší bezplatný kemp DOC v našej tabuľke je pri Lake Monowai, asi 70 km odtiaľ. Pravidlá nájdete v našom sprievodcovi voľným kempovaním v Te Anau."
+        ],
+        [
+          "Dá sa v Te Anau kempovať so psom?",
+          "Áno, s obmedzeniami. Tasman Holiday Parks prijíma psy na miestach, Te Anau Top 10 po dohode mimo vylúčených dátumov a Te Anau Lakeview má priestor pre psov, ale od 20. decembra do 14. januára psy zakazuje. V kempoch v Fiordland National Park psy povolené nie sú."
+        ],
+        [
+          "Koľko dní potrebujete v Te Anau?",
+          "Dve alebo tri noci. Jeden celý deň venujte Milford Sound, jeden jazeru s vtáčou rezerváciou, jaskyniam so svetluškami alebo dennej túre po Kepler Track a tretí, ak chcete Doubtful Sound z Manapouri."
+        ],
+        [
+          "Zostať kvôli Milford Sound v Te Anau alebo v Queenstown?",
+          "V Te Anau. Od Milford Sound je to asi 120 km, oproti približne 290 km z Queenstown, takže jazdu začnete skôr a skončíte menej unavení."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Te Anau Top 10 Holiday Park"
+        },
+        {
+          "label": "Te Anau Top 10: rezervačná stránka"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau: rezervačná stránka"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: zariadenia"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park: rezervačná stránka"
+        },
+        {
+          "label": "Fiordland Great Views Holiday Park"
+        },
+        {
+          "label": "Manapouri Holiday Park"
+        },
+        {
+          "label": "Milford Sound Lodge: park pre kempervany"
+        },
+        {
+          "label": "DOC: kemp Henry Creek"
+        },
+        {
+          "label": "DOC: kemp Cascade Creek"
+        },
+        {
+          "label": "DOC: kemp Mavora Lakes"
+        },
+        {
+          "label": "DOC: kemp Monowai"
+        },
+        {
+          "label": "DOC: kemp Brod Bay"
+        },
+        {
+          "label": "DOC: Kepler Track"
+        },
+        {
+          "label": "DOC: Te Anau Bird Sanctuary"
+        },
+        {
+          "label": "DOC: platené parkoviská"
+        },
+        {
+          "label": "RealNZ: Te Anau Glowworm Caves"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: klimatické údaje, normály 1991 až 2020"
+        },
+        {
+          "label": "Plánovanie trás OSRM na OpenStreetMap (vypočítané 23. decembra 2026)"
+        }
+      ]
+    },
+    "camping-in-twizel": {
+      "title": "Kempovanie v Twizel 2027: prázdninové parky, kempy DOC a Mount Cook",
+      "description": "Kempovanie v Twizel v roku 2027: miesta s elektrinou za 55 $ až 60 $ za noc koncom januára, bezplatné kempy DOC pri Lake Poaka a Temple, Lake Ōhau a White Horse Hill pri Aoraki Mount Cook.",
+      "region": "Canterbury",
+      "imageAlt": "Lake Ruataniwha pri Twizel za jasného dňa, s radom vŕb a topoľov na brehu a hnedými kopcami porastenými tussock trávou v pozadí",
+      "intro": "Kempujte v Lake Ruataniwha Holiday Park, ak chcete mať jazero hneď vedľa, v Twizel Holiday Park, ak chcete chodiť pešo do obchodov, a v kempe DOC, napríklad pri Lake Poaka alebo Lake Middleton, ak vám stačí latrína a výhľad. Miesto s elektrinou v dvoch mestských parkoch stálo 22. januára 2027 za noc 55 $ až 60 $ a dva kempy DOC do hodiny jazdy sú zadarmo. Aoraki Mount Cook je asi 65 km po ceste, takže Twizel poslúži aj ako základňa, ak je kemp pri hore plný.",
+      "sections": [
+        {
+          "heading": "Ktorý kemp v Twizel vybrať",
+          "body": [
+            "Vyberte podľa toho, čo potrebujete cez noc: elektrina a teplé sprchy znamenajú <a data-guide=\"holiday-parks-new-zealand-guide\">prázdninový park</a>, lacná pokojná noc znamená DOC a skorý štart na chodníku Hooker Valley znamená spať pri hore. Tabuľka obsahuje známe kempy od centra mesta až po Lake Ōhau a Aoraki.",
+            "Ceny platia pre dvoch dospelých na noc, overené 23. decembra 2026, a časy jazdy sú autom z centra Twizel. V kempervane počítajte s dlhším časom, najmä na štrkovej ceste do Temple."
+          ],
+          "tips": [
+            "Mesto alebo jazero: prázdninový park",
+            "Najlacnejšie: DOC",
+            "Skorá túra: White Horse Hill"
+          ],
+          "table": {
+            "caption": "Kempy v Twizel a okolí. Ceny prázdninových parkov v Twizel a pri Lake Ruataniwha platia pre noc 22. januára 2027. V Glentanner ide o základné sadzby. Ceny DOC sú poplatky pre dvoch dospelých na rok 2026-27.",
+            "head": [
+              "Kemp",
+              "Dvaja dospelí na noc",
+              "Jazda z Twizel",
+              "Psy"
+            ],
+            "rows": [
+              [
+                "Twizel Holiday Park",
+                "S elektrinou 60 $, bez elektriny 50 $",
+                "Asi 1 km",
+                "Opýtajte sa v parku"
+              ],
+              [
+                "Lake Ruataniwha Holiday Park",
+                "S elektrinou 55 $",
+                "Asi 5 km, 10 min",
+                "Povolené"
+              ],
+              [
+                "DOC Lake Poaka",
+                "Zadarmo",
+                "Asi 11 km, 15 min",
+                "Zakázané"
+              ],
+              [
+                "DOC Lake Middleton, Lake Ōhau",
+                "20 $",
+                "Asi 30 km, 35 min",
+                "Na vodítku"
+              ],
+              [
+                "DOC Round Bush, Lake Ōhau",
+                "Zadarmo",
+                "Asi 40 km, 55 min",
+                "Zakázané"
+              ],
+              [
+                "DOC Temple",
+                "Zadarmo",
+                "Asi 53 km, 1 h 30",
+                "Na vodítku"
+              ],
+              [
+                "Glentanner, Lake Pukaki",
+                "Od 86 $ s elektrinou, 74 $ bez elektriny",
+                "Asi 43 km, 35 min",
+                "Opýtajte sa v parku"
+              ],
+              [
+                "DOC White Horse Hill, Aoraki",
+                "40 $",
+                "Asi 66 km, 55 min",
+                "Zakázané"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dva prázdninové parky v Twizel",
+          "body": [
+            "Twizel <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> na 122 Mackenzie Drive je menší a tichší, blízko centra mesta. Má miesta s elektrinou aj bez nej, chatky, ubytovacie jednotky a domčeky, kempingovú kuchyňu (vlastný riad a náčinie si prineste), sprchy, práčovňu, požičovňu bicyklov a vypúšťacie miesto, ktoré hostia s kempervanom používajú bez príplatku. Na jeho rezervačnej stránke stálo miesto s elektrinou 60 $ a bez elektriny 50 $ na 22. januára 2027, so sadzbou 40 $ pre peších turistov a cyklistov bez auta. Príchod je od 14:00.",
+            "Lake Ruataniwha Holiday Park na 53 Freda Du Faur Avenue pri jazere sa hlási ako najväčší v Twizel, s 50 akrami obkolesenými borovicami. Sú tu miesta s elektrinou aj pre stany, chatky, väčšie chaty a motely, kuchyne, práčovňa na mince, obchod v kempe a požičovňa vodných bicyklov a kanoe. Na 22. januára 2027 stálo miesto s elektrinou 55 $. Miesta pre stany sa nepridelujú, preto v rušnom týždni príďte skoro. Príchod je od 15:00 a park uvádza, že v hlavných obdobiach vstúpia len hostia s rezerváciou.",
+            "Na leto rezervujte oba parky s dostatočným predstihom. K 23. decembru boli všetky chatky a ubytovacie jednotky v Twizel Holiday Park na víkend 22. až 24. januára už obsadené, zatiaľ čo miesta boli ešte voľné. Oba parky tiež okolo Vianoc uplatňujú prísnejšie storno podmienky, preto si ich prečítajte skôr, než zaplatíte zálohu."
+          ],
+          "tips": [
+            "Vypúšťacie miesto pre hostí v Twizel Holiday Park",
+            "Ruataniwha: psy vítané, nie vo vnútri",
+            "Chatky idú ako prvé"
+          ]
+        },
+        {
+          "heading": "Bezplatné a lacné kempy DOC pri Twizel",
+          "body": [
+            "Lake Poaka je najbližší kemp DOC: bezplatné jednoduché miesto pre 30 stanov s latrínou, medzi jazerom a kanálom Pukaki. Zo State Highway 8 odbočte na súkromnú cestu na severnej strane kanála Pukaki a choďte po nej 2,5 km pomaly po sypkom a zvlnenom štrku. Pobyt je obmedzený na štyri noci, psy a ohne sú zakázané.",
+            "Lake Middleton je ten s poplatkom za noc, 10 $ za dospelého a 5 $ za dieťa od 1. októbra do Veľkej noci, a po zvyšok roka zadarmo. Leží pri malom jazere vedľa Lake Ōhau, 17 km po Lake Ohau Road od odbočky 13 km južne od Twizel. Platí poradie príchodu, psy môžu byť na vodítku a ohne sú zakázané. Ďalej po tej istej ceste sú Round Bush, bezplatný kemp s 20 miestami pre stany v bukovom lese pri jazere (najviac štyri noci, bez psov, bez ohňov), a Temple, bezplatné miesto pre 30 stanov na konci <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">štrkovej cesty</a>, kde sú ohne povolené len v ohniskách a len vtedy, keď neplatí zákaz ohňa.",
+            "Ani jeden zo štyroch kempov neprijíma rezervácie, preto si na pekný víkend nachystajte druhú voľbu. DOC má upozornenie na reguláciu wallaby (1080) na časti Ruataniwha Conservation Park, takže pred prechádzkou so psom tam skontrolujte jeho upozornenia."
+          ],
+          "tips": [
+            "Poaka: zadarmo, 15 minút",
+            "Middleton: 20 $ pre dvoch v lete",
+            "Platí poradie príchodu"
+          ]
+        },
+        {
+          "heading": "Kempovanie pri Aoraki Mount Cook",
+          "body": [
+            "Kemp White Horse Hill od DOC je jediný kemp v národnom parku, na začiatku chodníka Hooker Valley, a rezervujte si ho skôr, než pôjdete hore. Má 72 miest pre stany a miest bez elektriny po 20 $ za dospelého a 10 $ za dieťa, upravenú vodu, kuchynský prístrešok a toalety, ale nemá elektrinu ani sprchy. Teplé sprchy na kartu sú 2,5 km ďalej v Aoraki Mount Cook Village. DOC uvádza, že je často plný celý rok, najviac od Vianoc do polovice februára, a nedrží miesta pre tých, čo prídu bez rezervácie. Psy, drony a ohne sú zakázané.",
+            "Glentanner Park Centre na brehu Lake Pukaki, 18 km pred parkom, je miesto pre elektrinu. Základné sadzby sú 43 $ za dospelého s elektrinou a 37 $ bez elektriny, deti vo veku 2 až 14 rokov platia polovicu. Nemá <a data-guide=\"camping-wastewater-rubbish-new-zealand\">vypúšťaciu stanicu</a>, čerpaciu stanicu ani obchod s potravinami, takže všetko to vybavte cestou v Twizel.",
+            "Parkovanie na začiatkoch chodníkov je teraz spoplatnené. Parkovisko White Horse Hill stojí 2,50 $ za pol hodiny a 25 $ za deň po 20 minútach zadarmo. Od 14. decembra 2026 stojí parkovisko Tasman Glacier 2,50 $ za pol hodiny a 20 $ za deň po 10 minútach zadarmo. Kempujúci s rezerváciou na White Horse Hill sa poplatku vyhnú, ak zaparkujú v priestore kempu. Prenocovanie na parkoviskách nie je povolené. Náš sprievodca o <a data-guide=\"camping-base-hooker-valley-aoraki-mount-cook\">kempovaní pri Hooker Valley</a> prechádza túry a miesta na spanie pri nich."
+          ],
+          "tips": [
+            "White Horse Hill: najprv rezervujte",
+            "Glentanner: elektrina, bez vypúšťacej stanice",
+            "Platí sa na parkoviskách"
+          ]
+        },
+        {
+          "heading": "Sebestačné kempervany: kde vás samospráva nechá prenocovať",
+          "body": [
+            "Mackenzie District povoľuje <a data-guide=\"self-contained-campervan-green-warrant\">certifikované sebestačné</a> vozidlá na označených miestach, vrátane Pines pri Lake Pukaki, Lake Wardell a západného konca Lake Ruataniwha, a zakazuje kempovanie na iných miestach okolo mesta. Otvorený oheň na nich nie je povolený. Niektoré miesta samosprávy sú cez Vianoce a do januára zatvorené, preto si pri príchode prečítajte tabuľu.",
+            "Náš sprievodca <a data-guide=\"freedom-camping-twizel\">voľným kempovaním v Twizel</a> obsahuje pravidlá, uzavreté oblasti a pokuty. Ak máte stan alebo necertifikované vozidlo, ostaňte radšej v jednom z kempov v tabuľke."
+          ],
+          "tips": [
+            "Len certifikované sebestačné",
+            "Prečítajte si tabuľu na každom mieste",
+            "Bez otvoreného ohňa"
+          ]
+        },
+        {
+          "heading": "Čo robiť v Twizel počas kempovania",
+          "body": [
+            "Najlepšie z Twizel je mimo mesta. Z Twizel je to autom asi 50 minút na chodník Hooker Valley, 10 km tam a späť, asi 3 hodiny, ktorý prechádza cez 189 m dlhý visutý most otvorený v júli 2026. Chodník Tasman Glacier View je strmé stúpanie na 30 minút tam a späť s výhľadom na ľadovec a jeho jazero. Ani jeden nepovoľuje psy. DOC tohto leta obmedzuje prvý most na Hooker na 20 ľudí naraz, takže počítajte s krátkym čakaním.",
+            "Bližšie je Lake Ruataniwha miestom na brodenie v plytkej vode a vonkajší bazén Twizel Community Pool je na Market Place vedľa eventového centra, dobrá odpoveď na horúce popoludnie s deťmi. Pred kúpaním v jazere alebo rieke si pozrite Can I Swim Here na webe LAWA a po silnom daždi sa 2 až 3 dni nekúpte. Oblasť Twizel leží v Aoraki Mackenzie International Dark Sky Reserve, preto si vezmite teplé vrstvy a keď v kempe zhasnú svetlá, pozrite sa nahor."
+          ],
+          "tips": [
+            "Hooker Valley: 10 km tam a späť, asi 3 hodiny",
+            "Bazén na Market Place",
+            "Pozorovanie hviezd za jasnej noci"
+          ]
+        },
+        {
+          "heading": "Počasie v Twizel a najlepší čas na kempovanie",
+          "body": [
+            "Január a február sú najteplejšie mesiace, ale noci ostávajú chladné, preto si aj v lete zbaľte teplý spací vak. NIWA nemá v týchto priemeroch stanicu v Twizel, preto použite Lake Tekapo, 58 km na sever, pre kotlinu a Mt Cook pre hory. Veľký rozdiel je v daždi: Aoraki má v januári asi desaťkrát viac zrážok ako Tekapo, takže suchý deň v Twizel môže byť pri White Horse Hill daždivý. Zimné noci v kotline sú pod bodom mrazu."
+          ],
+          "tips": [
+            "Teplé dni, chladné noci",
+            "Pri hore oveľa daždivejšie",
+            "Pozrite si predpoveď MetService"
+          ],
+          "table": {
+            "caption": "Klimatické normály NIWA, 1991 až 2020, zaokrúhlené: priemerná denná maximálna a minimálna teplota a mesačné zrážky.",
+            "head": [
+              "Mesiac",
+              "Tekapo max. / min.",
+              "Tekapo zrážky",
+              "Mt Cook max. / min.",
+              "Mt Cook zrážky"
+            ],
+            "rows": [
+              [
+                "December",
+                "20 / 7 °C",
+                "41 mm",
+                "19 / 7 °C",
+                "426 mm"
+              ],
+              [
+                "Január",
+                "22 / 9 °C",
+                "38 mm",
+                "20 / 9 °C",
+                "419 mm"
+              ],
+              [
+                "Február",
+                "22 / 8 °C",
+                "42 mm",
+                "21 / 9 °C",
+                "272 mm"
+              ],
+              [
+                "Marec",
+                "20 / 6 °C",
+                "29 mm",
+                "18 / 7 °C",
+                "315 mm"
+              ],
+              [
+                "Apríl",
+                "15 / 4 °C",
+                "51 mm",
+                "15 / 4 °C",
+                "337 mm"
+              ],
+              [
+                "Júl",
+                "7 / -3 °C",
+                "50 mm",
+                "7 / -2 °C",
+                "289 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ako sa dostať do Twizel a ako dlho zostať",
+          "body": [
+            "Twizel leží na State Highway 8 asi 285 km a 3 h 50 min autom od Christchurch a 200 km a 2 h 40 min od Queenstown. Tekapo je asi 45 minút na sever a Ōmārama asi 25 minút na juh. Natankujte a nakúpte jedlo v Twizel, pretože cesta cez Lindis Pass má dlhé prázdne úseky. Náš <a data-guide=\"tekapo-to-queenstown-drive-guide\">sprievodca cestou z Tekapo do Queenstown</a> uvádza zastávky.",
+            "Dve noci sú ideálne. Jeden deň venujte Aoraki Mount Cook a večer nechajte pre jazero, a pridajte tretiu noc, ak chcete Lake Ōhau a chodníky v Temple. Ak len prechádzate, jedna noc pri Lake Poaka alebo v meste cestu dobre rozdelí. Ak prichádzate zo severu, náš sprievodca kempovaním v Tekapo pokrýva noc predtým."
+          ],
+          "tips": [
+            "Palivo a jedlo v Twizel",
+            "Dve noci pre Aoraki",
+            "Tekapo je 45 minút na sever"
+          ]
+        },
+        {
+          "heading": "Plánovanie kempovania v Twizel v KiwiCamping",
+          "body": [
+            "KiwiCamping zobrazuje na mape prázdninové parky, <a data-guide=\"doc-campsites-new-zealand-guide\">kempy DOC</a> a vypúšťacie stanice okolo Mackenzie. Keď si zostavíte Tekapo, Twizel a Aoraki do jednej cesty, uvidíte úseky medzi nimi spolu s očakávaným počasím na všetkých troch.",
+            "Aplikácia neobsahuje pravidlá <a data-guide=\"freedom-camping-rules-new-zealand\">voľného kempovania</a> samospráv, preto si pred zaparkovaním pozrite stránku samosprávy a tabuľu. Je to aplikácia pre iPhone."
+          ],
+          "tips": [
+            "Zastávky v poradí jazdy",
+            "Predpoveď pri každej zastávke",
+            "Rezervujte v parku alebo cez DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kde je najlepšie kempovať v Twizel?",
+          "Ak chcete jazero pred stanom a máte psa, Lake Ruataniwha Holiday Park, asi 5 km od mesta. Ak chcete chodiť pešo do obchodov, Twizel Holiday Park na Mackenzie Drive. Na bezplatnú noc v stane kemp Lake Poaka od DOC, asi 11 km odtiaľ, bez psov a bez ohňov."
+        ],
+        [
+          "Dá sa pri Twizel kempovať zadarmo?",
+          "Áno. Kempy DOC Lake Poaka, Round Bush a Temple sú pre stany bezplatné a Mackenzie District má označené miesta pre certifikované sebestačné vozidlá. Náš sprievodca voľným kempovaním v Twizel opisuje pravidlá samosprávy."
+        ],
+        [
+          "Koľko stojí kempovanie v Twizel?",
+          "Pre dvoch dospelých 55 $ až 60 $ za miesto s elektrinou v dvoch prázdninových parkoch v Twizel na noc 22. januára 2027 a 50 $ bez elektriny v Twizel Holiday Park. Glentanner začína na 74 $ bez elektriny a 86 $ s elektrinou, White Horse Hill stojí 40 $ a Lake Middleton 20 $."
+        ],
+        [
+          "Sú psy v kempoch pri Twizel povolené?",
+          "Lake Ruataniwha Holiday Park psy prijíma, ale nie v chatkách ani budovách. Lake Middleton a Temple povoľujú psy na vodítku. Lake Poaka, Round Bush, White Horse Hill a celý národný park Aoraki Mount Cook ich nepovoľujú. Opýtajte sa v Twizel Holiday Park a v Glentanner pri rezervácii."
+        ],
+        [
+          "Je na kempovanie lepšie Twizel alebo Tekapo?",
+          "Twizel je lepšia základňa pre Aoraki Mount Cook, Lake Ōhau a lacné alebo bezplatné kempy DOC. Tekapo je lepšia zastávka, ak prichádzate z Christchurch a chcete prespať pred Twizel. Sú od seba asi 58 km, takže môžete ľahko stráviť po jednej noci v každom."
+        ],
+        [
+          "Koľko dní potrebujete v Twizel?",
+          "Dve noci sú dobrý plán: jeden deň pre Aoraki Mount Cook a ráno alebo večer pri Lake Ruataniwha. Pridajte tretiu noc pre Lake Ōhau a chodníky v doline Temple."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Twizel Holiday Park: rezervačná stránka"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Glentanner Park Centre: miesta s elektrinou"
+        },
+        {
+          "label": "Glentanner Park Centre: miesta bez elektriny"
+        },
+        {
+          "label": "DOC: kemp Lake Poaka"
+        },
+        {
+          "label": "DOC: kemp Lake Middleton"
+        },
+        {
+          "label": "DOC: kemp Round Bush"
+        },
+        {
+          "label": "DOC: kemp Temple"
+        },
+        {
+          "label": "DOC: kemp White Horse Hill"
+        },
+        {
+          "label": "DOC: spoplatnené parkoviská"
+        },
+        {
+          "label": "DOC: chodník Hooker Valley"
+        },
+        {
+          "label": "DOC: chodník Tasman Glacier View"
+        },
+        {
+          "label": "Mackenzie District Council: kempovanie"
+        },
+        {
+          "label": "Mackenzie District Council: bazény"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa: Can I Swim Here?"
+        },
+        {
+          "label": "NIWA: klimatické údaje, normály 1991 až 2020"
+        },
+        {
+          "label": "OSRM, plánovanie trás na OpenStreetMap (vypočítané 23. decembra 2026)"
         }
       ]
     }

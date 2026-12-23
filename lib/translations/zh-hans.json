@@ -320,7 +320,9 @@
     "best-beach-campsites-new-zealand": "沿线的海滩，用 <a>KiwiCamping App</a> 可以在地图上看到沿海的 DOC 营地和假日公园，还有各地的设施和费用，一眼看出哪些在碎石路尽头。",
     "camping-napier-hawkes-bay": "想把 Napier 的住宿排顺，用 <a>KiwiCamping App</a>，可以看到 Hawke's Bay 一带的假日公园、排污站和自由露营区域，以及每站之间的距离。",
     "camping-in-nelson": "想把 Nelson 一带的海滩、山谷或湖边住宿排进行程，用<a>KiwiCamping App</a>，假日公园、DOC 营地和排污站在同一张地图上，还能看到各站之间的距离。",
-    "camping-in-whangarei": "选 Whangārei 的哪一边之前，先在 <a>KiwiCamping App</a> 里把 Tutukaka Coast、Bream Bay 和市区的营地放在同一张地图上比一比。"
+    "camping-in-whangarei": "选 Whangārei 的哪一边之前，先在 <a>KiwiCamping App</a> 里把 Tutukaka Coast、Bream Bay 和市区的营地放在同一张地图上比一比。",
+    "camping-in-te-anau": "想在镇上的假日公园、Manapouri 和 Milford Road 营地之间做选择，<a>KiwiCamping App</a> 把它们都标在地图上，还显示从每一处到下一个 Fiordland 站点的车程。",
+    "camping-in-twizel": "想比较 Ruataniwha 湖边营地和 White Horse Hill 的一晚，<a>KiwiCamping App</a> 能把两处放在同一张地图上，并显示 Twizel 各站之间的车程。"
   },
   "pages": {
     "support": {
@@ -45906,6 +45908,647 @@
         },
         {
           "label": "基于 OpenStreetMap 数据的 OSRM 路线计算（计算日期 2026年12月22日）"
+        }
+      ]
+    },
+    "camping-in-te-anau": {
+      "title": "Te Anau 露营 2027：假日公园、DOC 营地和 Manapouri",
+      "description": "2027年 Te Anau 露营：镇上假日公园2月某晚两人有电营位 $75 起，Manapouri $58 起，另有 Milford Road 和 Mavora 的 DOC 营地，以及带狗规定。",
+      "region": "Southland",
+      "imageAlt": "Te Anau 湖滨，木栈道和长椅沿着砾石滩，近岸停着一条小船，湖对岸是云下的森林山丘",
+      "intro": "想走路进镇，就住 Te Anau Top 10 或 Tasman Holiday Parks；想让湖就在马路对面，选 Te Anau Lakeview；想要更安静也更便宜，就去 Manapouri。2月某个晚上两位成人入住，镇上营位从无电 $70 到有电 $95。DOC 营地从 Milford Road 上约 20 分钟车程处开始，去 Milford Sound 前后各住一晚，Te Anau 是合适的落脚点。",
+      "sections": [
+        {
+          "heading": "Te Anau 营地怎么选",
+          "body": [
+            "图方便选镇上的假日公园，图便宜和安静选 Manapouri，想要野外环境和河边选 DOC。Te Anau 不能自由露营，所以湖边空着的停车场不能过夜。规则见我们的 Te Anau <a data-guide=\"freedom-camping-new-zealand-guide\">自由露营</a>指南。",
+            "<a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>的价格，来自各假日公园预订页面在2026年12月23日显示的2027年2月16日一晚的价格，会随日期变动。距离是从 Te Anau 市中心开车的距离。"
+          ],
+          "tips": [
+            "镇上：走路去吃饭",
+            "Manapouri：更便宜，更安静",
+            "DOC：出发前先订"
+          ],
+          "table": {
+            "caption": "Te Anau 及周边营地，两位成人每晚的价格。Fiordland Great Views 的价格是2027年2月16日起住两晚的价格。DOC 的价格是两位成人的费用。",
+            "head": [
+              "营地",
+              "有电",
+              "无电",
+              "车程",
+              "狗"
+            ],
+            "rows": [
+              [
+                "Te Anau Top 10",
+                "$92 至 $95",
+                "$80",
+                "500 米以内",
+                "需事先商量"
+              ],
+              [
+                "Tasman Holiday Parks Te Anau",
+                "$80",
+                "$70",
+                "500 米以内",
+                "营位上可带狗"
+              ],
+              [
+                "Te Anau Lakeview",
+                "$75",
+                "$70",
+                "约 2 公里",
+                "12月20日至1月14日不可"
+              ],
+              [
+                "Fiordland Great Views",
+                "$75",
+                "$70",
+                "约 3 公里",
+                "需问假日公园"
+              ],
+              [
+                "Manapouri Holiday Park",
+                "$58",
+                "$52",
+                "约 22 公里，20 分钟",
+                "先发邮件"
+              ],
+              [
+                "DOC Henry Creek",
+                "无",
+                "$36",
+                "约 24 公里，20 分钟",
+                "不可"
+              ],
+              [
+                "DOC Cascade Creek",
+                "无",
+                "$36",
+                "约 75 公里，1 小时",
+                "不可"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "无",
+                "$20",
+                "约 62 公里，1 小时 40 分钟",
+                "需拴绳"
+              ],
+              [
+                "DOC Lake Monowai",
+                "无",
+                "免费",
+                "约 71 公里，1 小时 15 分钟",
+                "不可"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "镇上的假日公园",
+          "body": [
+            "15 Luxmore Drive 的 Te Anau Top 10 离餐厅、超市和湖滨都只有几步路，有有电和无电营位、小木屋和套房、热水浴缸和桑拿、儿童游乐场，还有<a data-guide=\"camping-wastewater-rubbish-new-zealand\">排污站</a>。带狗之前要先联系假日公园，狗不能进建筑。Tasman Holiday Parks 同样离湖很近，有有电营位和帐篷营位，有排污站，下午 2 点起可入住，上午 10 点前退房。",
+            "Te Anau Lakeview 在 77 Manapouri Te Anau Highway，就在湖边，位于往南去 Manapouri 的路上。有有电营位和帐篷营位、汽车旅馆和小木屋、商店、儿童游乐场和排污站，厨具可以租，每篮 $5。带狗的规定很严：狗只能待在指定区域，要拴绳，不能单独留下，12月20日至1月14日一律不收狗。",
+            "Fiordland Great Views 在一处高坡上，离湖滨开车约四分钟，紧邻 Upukerora River，有背风的有电和无电营位、小木屋、公园汽车旅馆和排污站。想看山、不想走路去商店，就选这一家。我们查价的那几个日期，至少要住两晚。"
+          ],
+          "tips": [
+            "Top 10 和 Tasman：离镇最近",
+            "Lakeview：就在湖边",
+            "Great Views：河和山景"
+          ]
+        },
+        {
+          "heading": "Manapouri：更安静的选择",
+          "body": [
+            "86 Cathedral Drive 的 Manapouri <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>，适合觉得 Te Anau 太热闹或太贵的人。这是 Lake Manapouri 边一家家庭经营的假日公园，往南约 22 公里，开车 20 分钟，2027年2月16日有电营位 $58，无电营位 $52，另有小木屋和度假小屋。假日公园自称离 Pearl Harbour 步行 20 分钟，去 Doubtful Sound 的游船从那里出发。",
+            "问题在车程：从这里去 Milford Sound，每一程要多开 20 分钟。想去 Doubtful Sound 或想慢悠悠过一天，就住 Manapouri；去 Milford 的前一晚，住 Te Anau。"
+          ],
+          "tips": [
+            "往南约 20 分钟",
+            "去 Doubtful Sound 方便",
+            "去 Milford 的一天多 40 分钟车程"
+          ]
+        },
+        {
+          "heading": "Te Anau 附近的 DOC 营地",
+          "body": [
+            "离镇最近的 DOC 营地在 Milford Road 上，夏天要提前预订。最先到的是 Henry Creek，按 DOC 的量法在北边 23 公里，是 Lake Te Anau 边的标准营地，有 30 个营位，房车也能停。再往前依次是 Walker Creek（47 公里）、Totara（50 公里，适合较大的车）、Deer Flat（62 公里）、Kiosk Creek（63 公里）、Upper Eglinton（68 公里，不适合大型房车）和 Cascade Creek（71 公里），后者最大，有 140 个营位。这些营地都是每位成人 $18，每名儿童 $9，不给没订位的人留营位，也不准带狗。Henry Creek 禁止生火，Deer Flat 已经反复被水淹过。",
+            "离开 Milford Road，Mavora Lakes 在两个湖之间有 60 个营位，从 State Highway 94 拐下去走碎石路，约 1 小时 40 分钟。每位成人 $10，每名儿童 $5，狗要拴绳，需要预订，12月至2月尤其如此。Lake Monowai 是免费的简易营地，有 5 个营位，先到先得。Kepler Track 上的 Brod Bay 是要步行才能到的 Great Walks 经典步道营地，每位成人新西兰居民 $28，国际游客 $42，适用于10月27日至4月30日。",
+            "想在 Milford Sound 本地住一晚，Milford Sound Lodge 有 20 个有电房车营位，据称10月至4月通常都订满，所以要提前几个月订。我们的<a data-guide=\"queenstown-to-milford-sound-drive-guide\">皇后镇到米尔福德峡湾</a>自驾指南写了路况、加油和沿途停靠点。"
+          ],
+          "tips": [
+            "Henry Creek：离镇最近",
+            "Cascade Creek：140 个营位",
+            "Mavora：狗要拴绳"
+          ]
+        },
+        {
+          "heading": "住 Te Anau 营地，可以玩什么",
+          "body": [
+            "先从湖边开始，不用花钱。Te Anau Bird Sanctuary 白天免费开放，在湖岸边，离 Fiordland National Park 游客信息中心步行约 20 分钟，能看到 takahē。Kepler Track 控制闸门旁的停车场是起点，沿湖岸走到 Brod Bay，单程 5.6 公里，约 1 小时 30 分钟，是体验 Great Walks 经典步道的轻松选择。从2026年12月14日起，那里停车每半小时 $2.50，一天最多收 $20。",
+            "RealNZ 的 Te Anau Glowworm Caves 行程从 85 Lakefront Drive 出发，含湖上游船共 2.5 小时，价格 $154 起。洞里很冷，要弯腰，有台阶，还有一段要保持安静，小孩子可能受不了。下雨天的话，这个行程和游客信息中心是稳妥的选择。想游泳，先查 LAWA 网站上的 Can I Swim Here。"
+          ],
+          "tips": [
+            "鸟类保护区：免费",
+            "Kepler 日间步道到 Brod Bay",
+            "萤火虫洞：2.5 小时"
+          ]
+        },
+        {
+          "heading": "Milford Sound 和停留几天",
+          "body": [
+            "住两三晚：其中一天要留给 Milford Sound。从 Te Anau 过去约 120 公里，不停的话单程约 2 至 2.5 小时，沿途没有加油站，所以前一晚在镇上加满油。如果停在 Milford 的 Deepwater Basin，从2026年12月14日起，DOC 每半小时收 $3.50，一天最多收 $35。冬天的积雪和雪崩风险可能封路，出发前查一下新西兰交通局（NZTA）的出行规划。",
+            "Te Anau 离皇后镇开车约 170 公里，2 小时 15 分钟。接着往下走的话，我们的 Fiordland 露营自驾指南把几个湖串了起来，Southern Scenic Route 则一路往南到 Invercargill。订了 Milford Track？我们的 <a data-guide=\"milford-track-2026-27-huts-booking-fees\">Milford Track 指南</a>讲了小屋，车可以留在镇上。"
+          ],
+          "tips": [
+            "在 Te Anau 加满油",
+            "住两三晚",
+            "先查路况"
+          ]
+        },
+        {
+          "heading": "Te Anau 的天气和露营时间",
+          "body": [
+            "1月和2月最暖，但夜里会凉，随时可能下雨。这里用 NIWA 的 Manapouri 站代表 Te Anau，也列出 Milford Sound 作对比：那里的雨量是数倍之多，所以即使镇上没下雨，一日游也要带雨衣。",
+            "12月至2月是旺季。12月下旬时，Te Anau Lakeview 在1月29日星期五已经没有营位了，所以日期一定下来，就把镇上的假日公园和 DOC 营地订好。<a data-guide=\"sandflies-new-zealand-camping\">沙蝇</a>是 Fiordland 的一部分，记得带驱虫液。"
+          ],
+          "tips": [
+            "1月和2月最暖",
+            "Milford 雨多得多",
+            "夏天早点订"
+          ],
+          "table": {
+            "caption": "NIWA 1991 至 2020 年气候平年值，取整：日平均最高和最低气温，以及月降雨量。",
+            "head": [
+              "月份",
+              "Manapouri 最高 / 最低",
+              "Manapouri 降雨",
+              "Milford 最高 / 最低",
+              "Milford 降雨"
+            ],
+            "rows": [
+              [
+                "12月",
+                "19 / 7 °C",
+                "97 mm",
+                "19 / 10 °C",
+                "585 mm"
+              ],
+              [
+                "1月",
+                "21 / 9 °C",
+                "89 mm",
+                "20 / 11 °C",
+                "667 mm"
+              ],
+              [
+                "2月",
+                "21 / 8 °C",
+                "85 mm",
+                "20 / 11 °C",
+                "467 mm"
+              ],
+              [
+                "3月",
+                "18 / 6 °C",
+                "83 mm",
+                "19 / 9 °C",
+                "571 mm"
+              ],
+              [
+                "4月",
+                "15 / 4 °C",
+                "85 mm",
+                "16 / 7 °C",
+                "528 mm"
+              ],
+              [
+                "7月",
+                "8 / 0 °C",
+                "94 mm",
+                "9 / 2 °C",
+                "468 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "在 KiwiCamping 里规划 Te Anau 露营",
+          "body": [
+            "KiwiCamping 的地图上标有 Te Anau、Manapouri 和 Milford Road 一带的假日公园、<a data-guide=\"doc-campsites-new-zealand-guide\">DOC 营地</a>和排污站。把住宿的晚数按顺序加进行程，就会显示每两站之间的距离和每一站的天气预报。",
+            "App 里没有各地方议会的<a data-guide=\"freedom-camping-rules-new-zealand\">自由露营规则</a>，停车前先看地方议会的页面和现场标牌。这是一款 iPhone App。"
+          ],
+          "tips": [
+            "按行车顺序排站",
+            "每一站的天气预报",
+            "到假日公园或 DOC 预订"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Te Anau 哪里露营最好？",
+          "想走路去商店，选 Te Anau Top 10 或 Tasman Holiday Parks，两家离镇中心都在 500 米以内。想要湖就在马路对面、价格也低一些，选 Te Anau Lakeview。想要空间和山景，选 Fiordland Great Views。想要更安静的湖，选约 20 分钟车程外的 Manapouri Holiday Park。"
+        ],
+        [
+          "在 Te Anau 露营要多少钱？",
+          "2027年2月16日两位成人入住，镇上有电营位 $75 至 $95，无电营位 $70 至 $80。Manapouri Holiday Park 有电 $58，无电 $52，DOC 的 Henry Creek 是 $36，Lake Monowai 免费。"
+        ],
+        [
+          "Te Anau 有免费露营吗？",
+          "没有。镇上和紧邻的 DOC 土地都不能自由露营。我们表里最近的免费 DOC 营地在 Lake Monowai，约 70 公里外。规则见我们的 Te Anau 自由露营指南。"
+        ],
+        [
+          "带狗能在 Te Anau 露营吗？",
+          "可以，但有限制。Tasman Holiday Parks 营位上可以带狗，Te Anau Top 10 在禁止日期之外可以事先商量带狗，Te Anau Lakeview 有狗专用区，但12月20日至1月14日不收狗。Fiordland National Park 的营地不准带狗。"
+        ],
+        [
+          "Te Anau 要待几天？",
+          "住两三晚。一整天留给 Milford Sound，一天留给湖边，去鸟类保护区、萤火虫洞或走 Kepler Track 日间步道，想从 Manapouri 去 Doubtful Sound 的话，再加第三天。"
+        ],
+        [
+          "去 Milford Sound，住 Te Anau 还是皇后镇？",
+          "住 Te Anau。它离 Milford Sound 约 120 公里，皇后镇约 290 公里，所以开车出发更早，到达时也没那么累。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Te Anau Top 10 Holiday Park"
+        },
+        {
+          "label": "Te Anau Top 10：预订页面"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau"
+        },
+        {
+          "label": "Tasman Holiday Parks Te Anau：预订页面"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park：设施"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park：预订页面"
+        },
+        {
+          "label": "Fiordland Great Views Holiday Park"
+        },
+        {
+          "label": "Manapouri Holiday Park"
+        },
+        {
+          "label": "Milford Sound Lodge：房车营地"
+        },
+        {
+          "label": "DOC：Henry Creek Campsite"
+        },
+        {
+          "label": "DOC：Cascade Creek Campsite"
+        },
+        {
+          "label": "DOC：Mavora Lakes Campsite"
+        },
+        {
+          "label": "DOC：Monowai Campsite"
+        },
+        {
+          "label": "DOC：Brod Bay Campsite"
+        },
+        {
+          "label": "DOC：Kepler Track"
+        },
+        {
+          "label": "DOC：Te Anau Bird Sanctuary"
+        },
+        {
+          "label": "DOC：收费停车场"
+        },
+        {
+          "label": "RealNZ：Te Anau Glowworm Caves"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa：Can I Swim Here?"
+        },
+        {
+          "label": "NIWA：气候数据，1991 至 2020 年平年值"
+        },
+        {
+          "label": "OpenStreetMap 上的 OSRM 路线计算（2026年12月23日计算）"
+        }
+      ]
+    },
+    "camping-in-twizel": {
+      "title": "Twizel 露营 2027：假日公园、DOC 营地和 Mount Cook",
+      "description": "2027年 Twizel 露营：1月下旬一晚有电营位 $55 至 $60，Lake Poaka 和 Temple 有免费 DOC 营地，还有 Lake Ōhau 和 Aoraki Mount Cook 的 White Horse Hill。",
+      "region": "Canterbury",
+      "imageAlt": "晴天的 Twizel 附近 Lake Ruataniwha，水边有一片柳树和杨树，身后是棕色丛生草的山丘",
+      "intro": "想让湖就在身边，就住 Lake Ruataniwha Holiday Park；想走路去商店，就住 Twizel Holiday Park；有旱厕和风景就够了的话，就住 Lake Poaka 或 Lake Middleton 这样的 DOC 营地。2027年1月22日，两家镇上假日公园的有电营位每晚 $55 至 $60，一小时车程内还有两个 DOC 营地不收费。沿公路往上约 65 公里就是 Aoraki Mount Cook，山脚的营地要是满了，Twizel 也可以当大本营。",
+      "sections": [
+        {
+          "heading": "Twizel 露营地怎么选",
+          "body": [
+            "按过夜需要来选：要电和热水淋浴，就选<a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>；想便宜安静地住一晚，选 DOC；想一早走 Hooker Valley Track，就睡在山脚。下表列出从镇中心到 Lake Ōhau 和 Aoraki 一路上的知名营地。",
+            "价格按两位成人每晚计，2026年12月23日查询，车程是从 Twizel 市中心自驾。开房车要多留些时间，去 Temple 的碎石路尤其如此。"
+          ],
+          "tips": [
+            "镇上或湖边：假日公园",
+            "最便宜：DOC",
+            "早起徒步：White Horse Hill"
+          ],
+          "table": {
+            "caption": "Twizel 及周边的营地。Twizel 和 Lake Ruataniwha 假日公园的价格为2027年1月22日当晚。Glentanner 为起步价。DOC 价格为2026-27年度两位成人的收费。",
+            "head": [
+              "营地",
+              "两位成人每晚",
+              "从 Twizel 出发的车程",
+              "狗"
+            ],
+            "rows": [
+              [
+                "Twizel Holiday Park",
+                "有电 $60，无电 $50",
+                "约 1 公里",
+                "请咨询假日公园"
+              ],
+              [
+                "Lake Ruataniwha Holiday Park",
+                "有电 $55",
+                "约 5 公里，10 分钟",
+                "可以带"
+              ],
+              [
+                "DOC Lake Poaka",
+                "免费",
+                "约 11 公里，15 分钟",
+                "不可以带"
+              ],
+              [
+                "DOC Lake Middleton，Lake Ōhau",
+                "$20",
+                "约 30 公里，35 分钟",
+                "需拴绳"
+              ],
+              [
+                "DOC Round Bush，Lake Ōhau",
+                "免费",
+                "约 40 公里，55 分钟",
+                "不可以带"
+              ],
+              [
+                "DOC Temple",
+                "免费",
+                "约 53 公里，1 小时 30 分钟",
+                "需拴绳"
+              ],
+              [
+                "Glentanner，Lake Pukaki",
+                "有电 $86 起，无电 $74 起",
+                "约 43 公里，35 分钟",
+                "请咨询假日公园"
+              ],
+              [
+                "DOC White Horse Hill，Aoraki",
+                "$40",
+                "约 66 公里，55 分钟",
+                "不可以带"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Twizel 的两家假日公园",
+          "body": [
+            "位于 122 Mackenzie Drive 的 Twizel <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> 规模小一些，也更安静，离镇中心近。有有电和无电营位、小木屋、单元房和度假小屋，还有营地厨房（锅具和餐具自备）、淋浴、洗衣房、自行车租赁，以及房车住客免费使用的排污站。预订页面上，2027年1月22日有电营位 $60，无电营位 $50，没有车的徒步和骑行者 $40。下午 2 点起可入住。",
+            "位于湖边 53 Freda Du Faur Avenue 的 Lake Ruataniwha Holiday Park，自称是 Twizel 最大的一家，占地 50 英亩，四周松林环绕。有有电营位和帐篷营位、小木屋、木屋和汽车旅馆，还有厨房、投币洗衣房、营地商店，可租水上自行车和独木舟。2027年1月22日有电营位 $55。帐篷营位不指定位置，旺季那周要早到。下午 3 点起可入住，假日公园说旺季只有已预订的住客才能进。",
+            "夏天两家都要提早订。到12月23日，Twizel Holiday Park 在1月22日至24日那个周末的小木屋和单元房已经全部订出，营位还有空。圣诞前后两家的取消条款也更严，付定金前先看清楚。"
+          ],
+          "tips": [
+            "Twizel Holiday Park 的排污站，住客可用",
+            "Ruataniwha：可以带狗，但不能进室内",
+            "小木屋先订完"
+          ]
+        },
+        {
+          "heading": "Twizel 附近免费和便宜的 DOC 营地",
+          "body": [
+            "Lake Poaka 是最近的 DOC 营地：免费的简易营地，可搭 30 顶帐篷，有旱厕，在湖和 Pukaki 运河之间。从 State Highway 8 拐上 Pukaki 运河北侧的私人道路，沿路开 2.5 公里，路面是松散、起伏不平的碎石，要慢点开。最多住四晚，不能带狗，不能生火。",
+            "Lake Middleton 是唯一按晚收费的：10月1日至复活节期间，成人每晚 $10，儿童每晚 $5，其余时间免费。营地在 Lake Ōhau 旁边的一个小湖边，从 Twizel 以南 13 公里的岔路口，沿 Lake Ohau Road 往上 17 公里。先到先得，狗要拴绳，不能生火。同一条路再往前，有 Round Bush，在湖边山毛榉林里，免费，20 个帐篷营位（最多四晚，不能带狗，不能生火），还有 Temple，免费，可搭 30 顶帐篷，在<a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">碎石路</a>尽头，只有在没有禁火令时，才可以在指定的火炉里生火。",
+            "这四个营地都不接受预订，所以好天气的周末要备一个第二选择。DOC 在 Ruataniwha Conservation Park 的部分区域发布了 1080 沙袋鼠防治警告，带狗去那里走之前，先查 DOC 的通知。"
+          ],
+          "tips": [
+            "Poaka：免费，15 分钟",
+            "Middleton：夏季两人 $20",
+            "先到先得"
+          ]
+        },
+        {
+          "heading": "Aoraki Mount Cook 附近露营",
+          "body": [
+            "DOC 的 White Horse Hill Campsite 是国家公园内唯一的营地，在 Hooker Valley Track 起点，上山前要先订。共有 72 个帐篷营位和无电营位，成人每晚 $20，儿童每晚 $10，有处理过的饮用水、做饭棚和厕所，没有电，也没有淋浴。刷卡的热水淋浴在 2.5 公里外的 Aoraki Mount Cook Village。DOC 说这里全年常满，12月圣诞前后到2月中旬最忙，没有预订的人不留位。不准带狗和无人机，不准生火。",
+            "Pukaki 湖畔的 Glentanner Park Centre 在国家公园前 18 公里，想用电就选这里。起步价是有电营位成人每晚 $43，无电营位 $37；2 至 14 岁的儿童半价。这里没有<a data-guide=\"camping-wastewater-rubbish-new-zealand\">排污站</a>、加油站和食品杂货店，这三件事路过 Twizel 时先办好。",
+            "步道起点的停车场现在要收费。White Horse Hill 停车场免费 20 分钟，之后每半小时 $2.50，每天 $25；从2026年12月14日起，Tasman Glacier 停车场免费 10 分钟，之后每半小时 $2.50，每天 $20。在 White Horse Hill 订了营位的露营者，把车停在营地区域就不用付费。不准在停车场过夜露营。我们的 <a data-guide=\"camping-base-hooker-valley-aoraki-mount-cook\">Hooker Valley 露营大本营</a>指南介绍了这些步道，以及在哪里睡。"
+          ],
+          "tips": [
+            "White Horse Hill：先订",
+            "Glentanner：有电，没有排污站",
+            "在停车场付费"
+          ]
+        },
+        {
+          "heading": "自给自足的房车：地方议会允许住哪里",
+          "body": [
+            "Mackenzie District 允许<a data-guide=\"self-contained-campervan-green-warrant\">持有认证的自给自足</a>车辆在有标牌的地点露营，包括 Pukaki 湖边的 Pines、Lake Wardell 和 Lake Ruataniwha 西端，镇子周边其他地方禁止露营。这些地点不准生火。部分议会管理的地点在圣诞期间到1月会关闭，到了之后看清标牌。",
+            "我们的 <a data-guide=\"freedom-camping-twizel\">Twizel 自由露营</a>指南有规则、封闭区域和罚款。如果搭帐篷，或者车辆没有认证，就住表里的营地。"
+          ],
+          "tips": [
+            "仅限持证自给自足车辆",
+            "每个地点都要看标牌",
+            "不准明火"
+          ]
+        },
+        {
+          "heading": "露营期间在 Twizel 玩什么",
+          "body": [
+            "Twizel 最好的去处在镇外。从 Twizel 开车约 50 分钟到 Hooker Valley Track，往返 10 公里，约 3 小时，会过一座2026年7月启用、长 189 米的吊桥。Tasman Glacier View Track 是陡坡，往返 30 分钟，能看到冰川和冰川湖。两条步道都不准带狗。今年夏天 DOC 限制第一座 Hooker 桥同时只能上 20 人，要有等一会儿的准备。",
+            "近一点的话，Lake Ruataniwha 适合下水玩水；户外的 Twizel Community Pool 在 Market Place，活动中心旁边，天热的下午带孩子来正合适。在湖里或河里游泳前，先看 LAWA 网站上的 Can I Swim Here，大雨后 2 至 3 天别下水。Twizel 一带在 Aoraki Mackenzie International Dark Sky Reserve 内，带上保暖衣物，营地灯熄了以后抬头看看星空。"
+          ],
+          "tips": [
+            "Hooker Valley：往返 10 公里，约 3 小时",
+            "Market Place 的泳池",
+            "晴夜看星星"
+          ]
+        },
+        {
+          "heading": "Twizel 天气和最合适的露营时间",
+          "body": [
+            "1月和2月最暖，但夜里仍然凉，仲夏也要带保暖的睡袋。这些平均数据里，NIWA 在 Twizel 没有观测站，所以盆地用北边 58 公里的 Lake Tekapo，山区用 Mt Cook。差别最大的是雨：Aoraki 1月的降雨量约是 Tekapo 的十倍，所以 Twizel 晴天，White Horse Hill 可能在下雨。盆地冬天夜里温度在零度以下。"
+          ],
+          "tips": [
+            "白天暖，夜里凉",
+            "山区雨多得多",
+            "查看 MetService 的天气预报"
+          ],
+          "table": {
+            "caption": "NIWA 气候平均值，1991 至 2020 年，取整数：日平均最高和最低气温，以及月降雨量。",
+            "head": [
+              "月份",
+              "Tekapo 最高 / 最低",
+              "Tekapo 降雨",
+              "Mt Cook 最高 / 最低",
+              "Mt Cook 降雨"
+            ],
+            "rows": [
+              [
+                "12月",
+                "20 / 7 °C",
+                "41 mm",
+                "19 / 7 °C",
+                "426 mm"
+              ],
+              [
+                "1月",
+                "22 / 9 °C",
+                "38 mm",
+                "20 / 9 °C",
+                "419 mm"
+              ],
+              [
+                "2月",
+                "22 / 8 °C",
+                "42 mm",
+                "21 / 9 °C",
+                "272 mm"
+              ],
+              [
+                "3月",
+                "20 / 6 °C",
+                "29 mm",
+                "18 / 7 °C",
+                "315 mm"
+              ],
+              [
+                "4月",
+                "15 / 4 °C",
+                "51 mm",
+                "15 / 4 °C",
+                "337 mm"
+              ],
+              [
+                "7月",
+                "7 / -3 °C",
+                "50 mm",
+                "7 / -2 °C",
+                "289 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "怎么去 Twizel，住几晚",
+          "body": [
+            "Twizel 在 State Highway 8 上，自驾离基督城约 285 公里，开车 3 小时 50 分钟；离皇后镇 200 公里，开车 2 小时 40 分钟。Tekapo 在北边约 45 分钟，Ōmārama 在南边约 25 分钟。在 Twizel 加满油、买好吃的，因为翻越 Lindis Pass 的路上有很长的无人路段。我们的 <a data-guide=\"tekapo-to-queenstown-drive-guide\">Tekapo 到皇后镇自驾指南</a>列出了沿途的停靠点。",
+            "住两晚正合适。一天去 Aoraki Mount Cook，傍晚留给湖边；想去 Lake Ōhau 和 Temple 山谷步道，就再加一晚。只是路过的话，在 Lake Poaka 或镇上住一晚，正好把路程断开。从北边过来的话，我们的 Tekapo 露营指南讲了前一晚怎么住。"
+          ],
+          "tips": [
+            "Twizel 加油和买菜",
+            "Aoraki 住两晚",
+            "Tekapo 在北边 45 分钟"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 规划 Twizel 露营",
+          "body": [
+            "KiwiCamping 标出了 Mackenzie 一带的假日公园、<a data-guide=\"doc-campsites-new-zealand-guide\">DOC 营地</a>和排污站。把 Tekapo、Twizel 和 Aoraki 排进同一次行程，就能看到各站之间的每段路程，以及三处预计的天气。",
+            "App 里没有地方议会的<a data-guide=\"freedom-camping-rules-new-zealand\">自由露营规则</a>，停车前先看议会的网页和现场标牌。这是 iPhone App。"
+          ],
+          "tips": [
+            "按行车顺序排站",
+            "每一站的天气预报",
+            "向假日公园或 DOC 预订"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "在 Twizel 最适合在哪里露营？",
+          "想让湖就在帐篷门口，还要带狗，选离镇约 5 公里的 Lake Ruataniwha Holiday Park。想走路去商店，选 Mackenzie Drive 上的 Twizel Holiday Park。想搭帐篷免费住一晚，选约 11 公里外的 DOC Lake Poaka Campsite，不能带狗，不能生火。"
+        ],
+        [
+          "Twizel 附近有免费露营吗？",
+          "有。DOC 的 Lake Poaka、Round Bush 和 Temple 营地对帐篷免费，Mackenzie District 也有给持证自给自足车辆用的标牌地点。我们的 Twizel 自由露营指南讲了地方议会的规则。"
+        ],
+        [
+          "在 Twizel 露营要花多少钱？",
+          "两位成人，2027年1月22日当晚，Twizel 两家假日公园的有电营位 $55 至 $60，Twizel Holiday Park 的无电营位 $50。Glentanner 无电营位 $74 起，有电营位 $86 起，White Horse Hill 是 $40，Lake Middleton 是 $20。"
+        ],
+        [
+          "Twizel 的营地可以带狗吗？",
+          "Lake Ruataniwha Holiday Park 可以带狗，但不能进小木屋和楼内。Lake Middleton 和 Temple 可以带狗，但要拴绳。Lake Poaka、Round Bush、White Horse Hill 和整个 Aoraki Mount Cook National Park 都不允许带狗。Twizel Holiday Park 和 Glentanner 预订时问一下。"
+        ],
+        [
+          "露营选 Twizel 还是 Tekapo？",
+          "去 Aoraki Mount Cook、Lake Ōhau，或者想住便宜、免费的 DOC 营地，Twizel 更适合当大本营。从基督城过来、想在到 Twizel 之前先睡一晚，Tekapo 更合适。两地相距约 58 公里，各住一晚很方便。"
+        ],
+        [
+          "在 Twizel 要待几天？",
+          "住两晚比较合适：一天去 Aoraki Mount Cook，另外在 Lake Ruataniwha 待一个上午或傍晚。想去 Lake Ōhau 和 Temple 山谷步道，再加一晚。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Twizel Holiday Park：预订页面"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Glentanner Park Centre：有电营位"
+        },
+        {
+          "label": "Glentanner Park Centre：无电营位"
+        },
+        {
+          "label": "DOC：Lake Poaka Campsite"
+        },
+        {
+          "label": "DOC：Lake Middleton Campsite"
+        },
+        {
+          "label": "DOC：Round Bush Campsite"
+        },
+        {
+          "label": "DOC：Temple Campsite"
+        },
+        {
+          "label": "DOC：White Horse Hill Campsite"
+        },
+        {
+          "label": "DOC：收费停车场"
+        },
+        {
+          "label": "DOC：Hooker Valley Track"
+        },
+        {
+          "label": "DOC：Tasman Glacier View Track"
+        },
+        {
+          "label": "Mackenzie District Council：露营"
+        },
+        {
+          "label": "Mackenzie District Council：游泳池"
+        },
+        {
+          "label": "Land, Air, Water Aotearoa：Can I Swim Here?"
+        },
+        {
+          "label": "NIWA：气候数据，1991 至 2020 年平均值"
+        },
+        {
+          "label": "OpenStreetMap 上的 OSRM 路线计算（2026年12月23日计算）"
         }
       ]
     }
