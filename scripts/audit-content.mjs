@@ -58,7 +58,7 @@ assert.doesNotMatch(content, /this (section|page|guide|article) (explains|descri
  * underneath their translations.
  */
 const { localeCodes, locales, liveLocales } = await import("../lib/locales.ts");
-const { fullyTranslatedSlugs, isArticleTranslated, isStaticPageTranslated, isTranslated, requiredUiKeys, translationProgress } = await import("../lib/localized.ts");
+const { fullyTranslatedSlugs, isStaticPageTranslated, isTranslated, requiredUiKeys, translationProgress } = await import("../lib/localized.ts");
 const { staleFiles } = await import("./sync-locales.mjs");
 const { leaves, staleSummary } = await import("./translations-stamp.mjs");
 
@@ -158,12 +158,13 @@ for (const locale of localeCodes) {
     assert.ok(isTranslated(locale), `${locale} is live in lib/locales.json but its interface is incomplete: ${missing.slice(0, 12).join(", ")}${missing.length > 12 ? ` and ${missing.length - 12} more` : ""}`);
   }
 
+  // Scheduled guides count too: a slip found only on the publish day would block that day's deploy.
   const rendered = leaves({
     ui: translated.ui ?? {},
     consent: translated.consent ?? {},
     introCta: translated.introCta ?? {},
     pages: Object.fromEntries(["support", "privacy", "terms"].filter((kind) => isStaticPageTranslated(locale, kind)).map((kind) => [kind, translated.pages[kind]])),
-    articles: Object.fromEntries(Object.keys(translated.articles ?? {}).filter((slug) => isArticleTranslated(locale, slug)).map((slug) => [slug, translated.articles[slug]])),
+    articles: Object.fromEntries(Object.keys(translated.articles ?? {}).filter((slug) => complete.has(slug)).map((slug) => [slug, translated.articles[slug]])),
   });
   for (const [key, { value }] of rendered) {
     const english = source.get(key)?.value;
