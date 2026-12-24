@@ -326,7 +326,9 @@
     "camping-in-dunedin": "해변, 반도, 시 외곽 중 어디서 하룻밤 머물지 고르기가 <a>KiwiCamping 앱</a>으로 더 쉬워져요. 더니든 지도 한 장에 각 캠핑장이 모두 보여요.",
     "rotorua-to-taupo-drive-guide": "지열 경유지와 타우포 숙박을 <a>KiwiCamping 앱</a>에서 순서대로 놓으면 각 구간과 도착지의 날씨 예보를 볼 수 있어요.",
     "queenstown-to-te-anau-drive-guide": "Kingston, Mavora, 테아나우 중 하룻밤을 퀸스타운을 떠나기 전에 정하세요. <a>KiwiCamping 앱</a>이 각 장소에서 다음 장소까지의 거리를 보여 줘요.",
-    "te-anau-to-milford-sound-drive-guide": "계곡으로 들어가 신호가 끊기기 전에 <a>KiwiCamping 앱</a>으로 테아나우에서 보낼 하룻밤과 Milford Road 캠핑장을 운전 순서대로 정리해 두세요."
+    "te-anau-to-milford-sound-drive-guide": "계곡으로 들어가 신호가 끊기기 전에 <a>KiwiCamping 앱</a>으로 테아나우에서 보낼 하룻밤과 Milford Road 캠핑장을 운전 순서대로 정리해 두세요.",
+    "tekapo-to-wanaka-drive-guide": "Tekapo, Ōmārama의 Clay Cliffs 갈림길, Wānaka에서 머물 캠핑장을 <a>KiwiCamping 앱</a>에 넣고 출발 전에 구간별로 확인하세요.",
+    "rotorua-to-wellington-drive-guide": "<a>KiwiCamping 앱</a>에 로토루아, 중간 숙박지, 웰링턴을 순서대로 넣어 하루 일정이 실제로 얼마나 걸리는지 확인하세요."
   },
   "pages": {
     "support": {
@@ -47584,6 +47586,561 @@
         },
         {
           "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "tekapo-to-wanaka-drive-guide": {
+      "title": "Tekapo에서 Wānaka까지 드라이브 2027: 201 km, Lindis Pass, 들를 곳, 캠핑",
+      "description": "Tekapo에서 Wānaka까지는 Lindis Pass를 넘어 차로 약 201 km, 2시간 35분이에요. 들를 곳, 하루 일정, 무료 캠핑장, 2명이 사이트에 내는 요금을 담았어요.",
+      "region": "Canterbury와 Otago",
+      "imageAlt": "Lindis Pass의 메마른 계곡 바닥을 따라 구불구불 이어진 포장도로, 둥그스름한 갈색 터석 언덕과 길게 늘어선 구름이 그 위에 걸려 있어요",
+      "intro": "Tekapo에서 Wānaka까지는 차로 약 201 km, 2시간 35분이에요. Twizel과 Ōmārama를 지나 남쪽으로 내려가 Lindis Pass를 넘고 Tarras를 거쳐 들어가요. 캠퍼밴은 더 걸려요. 좋은 곳 두 군데에 들를 여유가 있는 편한 하루예요. Twizel 근처 연어 농장에서 점심을 먹고 Clay Cliffs에서 1시간을 보내 보세요. 긴 우회로로 생각해 볼 만한 곳은 Aoraki Mount Cook 하나인데, 그곳만으로도 하루 대부분이 걸려요.",
+      "sections": [
+        {
+          "heading": "거리, 운전 시간, 경로",
+          "body": [
+            "Tekapo에서 Tarras까지는 State Highway 8을 타고, 이어서 State Highway 8A와 State Highway 6으로 Wānaka에 들어가요. 더 짧은 포장도로는 없어요. 많은 사람이 떠올리는 다른 길은 Cromwell까지 내려갔다가 다시 올라오는 길인데, 약 50 km에 40분이 더 걸려요.",
+            "Twizel은 기름을 채우고 먹을거리를 사기에 알맞은 곳이에요. Ōmārama를 지나면 길이 언덕으로 올라가고, 반대편에 닿을 때까지 살 만한 곳이 거의 없어요. 여기 시간은 쉬지 않고 달리는 승용차 기준이에요."
+          ],
+          "tips": [
+            "SH8, 이어서 8A와 6",
+            "총 약 201 km",
+            "Twizel에서 주유"
+          ],
+          "table": {
+            "caption": "Tekapo 중심에서 Wānaka 중심까지 승용차로 가는 기준이에요. OpenStreetMap 데이터 기반 OSRM 경로로 2026년 12월 23일에 계산했고, 반올림한 대략값이에요. 캠퍼밴은 더 걸려요.",
+            "head": [
+              "구간",
+              "거리",
+              "운전 시간"
+            ],
+            "rows": [
+              [
+                "Tekapo에서 Twizel까지, Pūkaki 호수 옆을 지나요",
+                "약 58 km",
+                "약 45분"
+              ],
+              [
+                "Twizel에서 Ōmārama까지",
+                "약 31 km",
+                "약 25분"
+              ],
+              [
+                "Ōmārama에서 Tarras까지, Lindis Pass 넘기",
+                "약 78 km",
+                "약 1시간"
+              ],
+              [
+                "Tarras에서 Wānaka까지",
+                "약 36 km",
+                "약 30분"
+              ],
+              [
+                "Tekapo에서 Wānaka까지",
+                "약 201 km",
+                "약 2시간 35분"
+              ],
+              [
+                "Cromwell을 거쳐 Tekapo에서 Wānaka까지",
+                "약 250 km",
+                "약 3시간 15분"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "무리 없는 하루 일정",
+          "body": [
+            "오전 9시까지 Tekapo를 출발하면 제대로 들르면서도 오후 중반에는 Wānaka에 닿을 수 있어요. 산이 올려다보이는 Pūkaki 호수에서 잠깐 쉬고, Twizel 근처에서 이른 점심을 먹어요. 그다음 Ōmārama에서 Clay Cliffs로 돌아 들어갔다가, Lindis Pass는 한 번에 넘으며 꼭대기 근처에서 사진을 찍어요.",
+            "한 곳만 들른다면 맑은 날은 Clay Cliffs, 비 오는 날은 연어 농장이에요. 두 도시에 나눠 쓸 2박이 있다면 Tekapo에서 1박, Wānaka에서 1박을 하고 그 사이는 그냥 달리세요. Aoraki에 가려는 게 아니라면 중간에 숙박할 필요는 없어요. 출발 전날 밤은 Tekapo 캠핑 가이드에서 다뤄요."
+          ],
+          "tips": [
+            "오전 9시까지 출발",
+            "두 곳이면 충분",
+            "가는 길에 숙박 불필요"
+          ]
+        },
+        {
+          "heading": "Twizel과 Ōmārama 사이에서 들를 곳",
+          "body": [
+            "State Highway 8의 Twizel 남쪽 3 km에 있는 High Country Salmon은 가볍게 들르기 좋은 식사 장소예요. 연어에게 먹이를 주거나, 생선 가게에서 사거나, 수상 레스토랑에서 먹을 수 있고 레스토랑은 매일 오전 9시부터 오후 8시까지 열어요. 생선 가게와 방문객 체험은 오후 7시에 닫고, 크리스마스에는 모두 쉬어요.",
+            "Ōmārama Clay Cliffs는 도로 가까이에서 걷기 좋은 짧은 코스예요. 높이 솟은 실트 봉우리와 좁은 협곡이 이어지고, 마을에서 Quailburn Road를 지나 비포장 Henburn Road로 들어가 차로 약 15분이에요. 사유지라서 입구 무인 요금함에 차 1대당 $5를 내야 하니 현금을 챙기세요. 길은 짧지만 느슨한 돌무더기와 자갈 위를 꾸준히 올라가야 해서, 거동이 불편한 사람에게는 맞지 않아요. 렌트한 밴으로 <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">자갈길</a>에 들어서기 전에 렌트 계약서를 확인하세요.",
+            "State Highway 8변 29 Omarama Avenue에 있는 Hot Tubs Ōmārama는 늦은 오전부터 저녁까지 장작불로 데우는 개인 욕조를 운영해요. 90분 이용료는 성인 1명은 $100이고 2명은 $120이에요. 15세 미만 어린이는 1명당 $25이고 수건은 포함돼요. 지나가는 길에 들르기보다는 하룻밤 머무는 날 저녁에 이용하는 편이 더 잘 맞아요."
+          ],
+          "tips": [
+            "연어 농장: Twizel 남쪽 3 km",
+            "Clay Cliffs: 차 1대당 $5, 현금",
+            "온수 욕조: 2명 $120"
+          ]
+        },
+        {
+          "heading": "Lindis Pass 넘기",
+          "body": [
+            "Lindis Pass는 이 드라이브의 가장 높은 지점이에요. Ahuriri 계곡과 Lindis 계곡 사이에 있는 해발 971 m의 고개 마루로, 많은 사람이 이 길을 고르는 이유이기도 해요. 양쪽 언덕은 스노 터석으로 덮여 있고 도로 옆 보호구역의 일부예요. 대부분 잠깐 서서 경치를 보고 사진을 찍은 뒤 다시 출발해요. 정식 갓길 공간을 이용하고, 커브의 갓길에는 세우지 마세요.",
+            "추운 계절에는 언제든 눈이 올 수 있고, 도로변까지 쌓이는 일도 많아요. 당일 아침 NZTA의 Journey Planner를 확인하고, 겨울에는 체인을 챙기세요. 체인을 달아 본 적이 없다면 <a data-guide=\"winter-driving-new-zealand-campervan\">겨울 운전</a> 가이드를 읽어 보세요. 1월에는 얼음보다 더위와 눈부심이 문제일 가능성이 커요. 탁 트인 비탈에는 그늘이 없어요.",
+            "고개 반대편에서는 길이 Lindis River를 따라 Tarras까지 내려가요. Tarras에서 State Highway 8은 Cromwell로 계속 이어지고, State Highway 8A는 Wānaka 쪽으로 갈라져요. Wānaka 방향으로 꺾으세요. Queenstown으로 가는 차는 Cromwell 방면으로 계속 가고, 그 구간은 <a data-guide=\"tekapo-to-queenstown-drive-guide\">Tekapo에서 Queenstown까지 드라이브 가이드</a>에서 다뤄요."
+          ],
+          "tips": [
+            "고개 마루는 해발 971 m",
+            "겨울에는 NZTA 확인",
+            "Tarras에서 Wānaka 방향으로"
+          ]
+        },
+        {
+          "heading": "가는 길의 캠핑장과 요금",
+          "body": [
+            "무료로 하룻밤 머물려면 State Highway 8 바로 옆, Ōmārama 북쪽 3 km에 있는 DOC의 Ahuriri Bridge 캠핑장을 이용하세요. 버드나무 아래 전기 없는 사이트가 30곳 있고, 최대 4박까지 가능해요. 반려견과 모닥불은 안 되고, 자갈 진입로는 홍수로 끊길 수 있어요. DOC의 Lindis Pass Historic Hotel 캠핑장도 무료이고 강가에 사이트가 16곳 있어요. 하지만 Old Faithful Road의 좁고 가파른 자갈길로 6 km를 들어가야 해서 큰 캠퍼밴에는 맞지 않아요.",
+            "Land Information New Zealand의 Pines Camp는 Pūkaki 호수 근처에 있고, 셀프 컨테인드(자체 화장실과 물탱크를 갖춘 인증) 차량만 받아요. 화장실이 있지만 텐트와 모닥불은 안 되고, 한 달에 최대 3박까지예요. Twizel 일대의 지자체 규정은 <a data-guide=\"camping-in-twizel\">Twizel 프리덤 캠핑 가이드</a>에 정리했어요. 중간에서 전기와 온수 샤워가 필요하면 Ōmārama Top 10이 가장 무난한 파크예요. 파크와 DOC 캠핑장 비교는 Twizel 캠핑 가이드에서 볼 수 있어요."
+          ],
+          "tips": [
+            "Ahuriri Bridge: 무료, 텐트 가능",
+            "Lindis 호텔 캠핑장: 큰 밴 불가",
+            "Pines Camp: 셀프 컨테인드 전용"
+          ],
+          "table": {
+            "caption": "성인 2명이 1박 하는 기준 요금이에요. 금액이 적힌 홀리데이 파크 요금은 2027년 2월 2일 기준이거나 파크가 공개한 요금을 2026년 12월 23일에 확인한 값이에요. 다른 날짜는 요금이 달라요.",
+            "head": [
+              "캠핑장",
+              "위치",
+              "전기 없는 사이트",
+              "전기 사이트"
+            ],
+            "rows": [
+              [
+                "Pines Camp (LINZ)",
+                "Pūkaki 호수",
+                "무료, 차량만 가능",
+                "전기 없음"
+              ],
+              [
+                "Ahuriri Bridge (DOC)",
+                "Ōmārama 북쪽 3 km",
+                "무료",
+                "전기 없음"
+              ],
+              [
+                "Ōmārama Top 10",
+                "Ōmārama",
+                "$59",
+                "$68"
+              ],
+              [
+                "Lindis Pass Historic Hotel (DOC)",
+                "SH8에서 6 km 안쪽",
+                "무료",
+                "전기 없음"
+              ],
+              [
+                "Albert Town 캠핑장",
+                "Wānaka에서 약 6 km",
+                "입구에서 결제",
+                "전기 없음"
+              ],
+              [
+                "Hampshire Holiday Parks, Wānaka",
+                "시내",
+                "파크에 문의",
+                "$80"
+              ],
+              [
+                "Outlet Camp",
+                "Wānaka에서 약 6 km",
+                "$44",
+                "$50"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wānaka에 도착하면 어디서 머물까",
+          "body": [
+            "걸어서 저녁을 먹으러 가고 싶다면 시내 홀리데이 파크, 호수 물이 빠져나가는 곳 근처에서 더 조용하고 저렴하게 머물고 싶다면 Outlet Camp, 물을 직접 챙겨 오고 강가가 좋다면 Albert Town을 고르세요. Albert Town은 예약을 받지 않아요. 입구에서 EFTPOS로 결제하고 자리를 직접 고르며, 전기와 샤워는 없어요. 반려견은 목줄을 하면 괜찮아요.",
+            "1월 말과 Waitangi 연휴에는 홀리데이 파크를 미리 예약하세요. Wānaka 캠핑 가이드에서는 파크, Glendhu Bay, Hāwea 호수, DOC 캠핑장을 반려견 규정과 함께 비교해요. 셀프 컨테인드 차량으로 다닌다면 하룻밤 세우기 전에 <a data-guide=\"freedom-camping-wanaka\">Wānaka 프리덤 캠핑</a> 가이드를 읽어 보세요.",
+            "도착하고 나서 몇 시간이 비면 호숫가를 걷거나 아이들과 Puzzling World에 가 보세요. 미로와 착시 방을 함께 보는 입장료는 성인이 $32.50이고 5세부터 15세까지 어린이는 $23.50이에요. 성인 2명과 어린이 2명 가족은 $99예요."
+          ],
+          "tips": [
+            "시내 파크: 저녁은 걸어서",
+            "Albert Town: 예약 불가",
+            "Waitangi 연휴는 미리 예약"
+          ]
+        },
+        {
+          "heading": "Aoraki Mount Cook 우회, 그리고 반대 방향",
+          "body": [
+            "Aoraki를 넣으면 짧은 하루가 긴 하루가 돼요. Aoraki Mount Cook Village를 거쳐 Tekapo에서 Wānaka까지 가면 승용차로 약 312 km, 운전 4시간이에요. 들어가는 길은 Pūkaki 호수를 따라가고, 나올 때도 같은 길로 돌아와요. Hooker Valley까지 걸으려면 일찍 출발하거나 산 근처에서 자고 다음 날 Wānaka로 가세요. 이 일대는 Christchurch에서 Tekapo와 Aoraki까지 가이드에서 다뤄요.",
+            "Wānaka에서 Tekapo로 갈 때도 시간은 거의 같아요. Wānaka에서 북쪽으로 Makarora와 West Coast까지 이어지는 길은 Wānaka와 Haast Pass 가이드에서, 남쪽 Queenstown 방면은 <a data-guide=\"queenstown-to-wanaka-drive-guide\">Queenstown에서 Wānaka까지 가이드</a>에서 다뤄요."
+          ],
+          "tips": [
+            "Aoraki 우회: 312 km, 4시간",
+            "오가는 길은 같음",
+            "Wānaka에서 Haast와 Queenstown으로"
+          ]
+        },
+        {
+          "heading": "KiwiCamping으로 Tekapo에서 Wānaka까지 계획하기",
+          "body": [
+            "Tekapo에서 Wānaka까지 가는 길의 KiwiCamping 지도에는 <a data-guide=\"holiday-parks-new-zealand-guide\">홀리데이 파크</a>든 DOC 캠핑장이든 잘 곳과 탱크를 비우는 곳이 표시돼 있어요. Tekapo, Twizel, Ōmārama, Wānaka를 순서대로 경유지로 넣으면 인접한 경유지 사이의 거리와 경유지별 일기예보가 나와요. Clay Cliffs에 맞는 날을 고르는 데 도움이 돼요.",
+            "예약을 받거나 도로 통제 정보를 알려 주지는 않아요. 각 파크에 직접 예약하고 출발 전에 NZTA를 확인하세요. iPhone 앱이에요."
+          ],
+          "tips": [
+            "경유지를 운전 순서대로",
+            "경유지별 일기예보",
+            "통제 정보는 NZTA에서 확인"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Tekapo에서 Wānaka까지 운전하면 얼마나 걸리나요?",
+          "쉬지 않고 차로 가면 약 2시간 35분이에요. Twizel, Ōmārama, Lindis Pass, Tarras를 지나는 State Highway 8과 8A로 약 201 km예요. 캠퍼밴은 더 걸리고, Clay Cliffs와 점심까지 들르면 하루 대부분이 걸려요."
+        ],
+        [
+          "Tekapo에서 Wānaka까지 운전하기 어렵나요?",
+          "건조한 여름 날씨에는 어렵지 않아요. 포장된 간선도로이고 가장 높은 지점은 해발 971 m의 Lindis Pass 하나예요. 그곳은 1년 중 상당 기간 눈이 도로변까지 올 수 있으니, 겨울에 운전하기 전에 NZTA의 Journey Planner를 확인하세요."
+        ],
+        [
+          "Tekapo에서 Wānaka로 가는 버스가 있나요?",
+          "날짜에 맞는 시간은 InterCity 예약 페이지에서 확인하고, 도중에 갈아타는지도 살펴보세요. Tekapo 정류장은 1 Motuariki Lane의 Dark Sky Project 건물 앞이고, Wānaka에서는 100 Ardmore Street의 호숫가에 서요."
+        ],
+        [
+          "Tekapo와 Wānaka 사이에서 무료로 캠핑할 수 있나요?",
+          "네. DOC의 Ahuriri Bridge 캠핑장과 Lindis Pass Historic Hotel 캠핑장은 무료이고 텐트도 가능해요. Pūkaki 호수 근처 Pines Camp는 셀프 컨테인드 차량에 한해 무료예요. 세 곳 모두 예약은 받지 않아요."
+        ],
+        [
+          "Mount Cook를 거쳐 Wānaka로 가야 하나요?",
+          "하룻밤 여유가 있거나 일찍 출발할 수 있을 때만 권해요. 먼저 Aoraki Mount Cook Village에 들르면 걷기 전부터 승용차로 약 312 km, 운전 4시간이 돼요."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap 데이터 기반 OSRM 경로 (2026년 12월 23일 계산)"
+        },
+        {
+          "label": "High Country Salmon"
+        },
+        {
+          "label": "Waitaki 관광: Ōmārama Clay Cliffs"
+        },
+        {
+          "label": "Hot Tubs Ōmārama: 요금"
+        },
+        {
+          "label": "Tourism New Zealand: Lindis Pass"
+        },
+        {
+          "label": "DOC: Ahuriri Bridge 캠핑장"
+        },
+        {
+          "label": "DOC: Lindis Pass Historic Hotel 캠핑장"
+        },
+        {
+          "label": "LINZ: Central Otago와 South Canterbury의 캠핑 구역"
+        },
+        {
+          "label": "Ōmārama TOP 10 Holiday Park: 온라인 예약"
+        },
+        {
+          "label": "Hampshire Holiday Parks: Albert Town 캠핑장"
+        },
+        {
+          "label": "Hampshire Holiday Parks, Wānaka: 온라인 예약"
+        },
+        {
+          "label": "Outlet Camp Wānaka"
+        },
+        {
+          "label": "Puzzling World: 요금"
+        },
+        {
+          "label": "InterCity: Tekapo에서 Queenstown행 버스 (Tekapo 정류장)"
+        },
+        {
+          "label": "InterCity: Wānaka에서 Queenstown행 버스 (Wānaka 정류장)"
+        }
+      ]
+    },
+    "rotorua-to-wellington-drive-guide": {
+      "title": "로토루아에서 웰링턴 드라이브 2027: 타우포(Taupō) 경유 455 km, 경유지, 캠핑",
+      "description": "로토루아에서 웰링턴까지는 타우포(Taupō)와 Desert Road를 지나 차로 약 455 km, 6시간 20분이에요. 경유지, 중간 숙박, 캠핑 요금, 버스, 타우포에서 웰링턴 구간을 담았어요.",
+      "region": "북섬",
+      "imageAlt": "가파른 초록빛과 황갈색 구릉 지대 아래로 굽이치는 푸른 Rangitīkei 강, 지평선에 길게 이어진 산맥",
+      "intro": "로토루아에서 웰링턴까지는 쉬지 않고 달리면 차로 약 455 km, 6시간 20분이에요. State Highway 5로 타우포(Taupō)까지 간 다음 State Highway 1로 Desert Road를 넘어요. 일찍 출발하면 하루에도 갈 수 있지만, 캠퍼밴이거나 아이와 함께라면 가는 길에 하룻밤 묵는 일정으로 짜세요. Rangitīkei 구릉 지대의 Mangaweka가 거의 중간쯤이에요.",
+      "sections": [
+        {
+          "heading": "거리, 운전 시간, 경로",
+          "body": [
+            "타우포(Taupō)를 지나가요. 로토루아에서 State Highway 5를 타고, 이어서 웰링턴까지 State Highway 1을 쭉 달려요. 타우포에서만 출발하면 차로 약 370 km, 5시간이에요. 표의 시간은 도로가 한산하고 쉬지 않는다는 전제라서, 캠퍼밴이나 연휴 교통, 도로 공사가 있다면 시간을 더 잡으세요.",
+            "Napier를 지나가는 길은 다른 여행이 돼요. 로토루아에서 차로 약 540 km, 7시간 30분이라서 Hawke's Bay에서 하룻밤 머물 때만 갈 만해요. 그쪽 경로는 <a data-guide=\"wellington-to-napier-drive-guide\">웰링턴에서 Napier까지</a> 드라이브 가이드에서 다뤄요."
+          ],
+          "tips": [
+            "SH5로 타우포(Taupō), 이어서 SH1",
+            "약 455 km",
+            "타우포(Taupō)에서 웰링턴까지: 370 km"
+          ],
+          "table": {
+            "caption": "자동차 기준이며, 2026년 12월 23일에 OpenStreetMap 데이터 기반 OSRM 경로 탐색으로 계산하고 반올림한 값이에요. 구간별로 반올림해서 구간 합계가 전체보다 조금 커요.",
+            "head": [
+              "구간",
+              "거리",
+              "운전 시간"
+            ],
+            "rows": [
+              [
+                "로토루아에서 타우포(Taupō)까지",
+                "약 83 km",
+                "약 1시간 10분"
+              ],
+              [
+                "타우포(Taupō)에서 Tūrangi까지",
+                "약 50 km",
+                "약 50분"
+              ],
+              [
+                "Tūrangi에서 Waiouru까지(Desert Road)",
+                "약 63 km",
+                "약 50분"
+              ],
+              [
+                "Waiouru에서 Taihape까지",
+                "약 30 km",
+                "약 25분"
+              ],
+              [
+                "Taihape에서 Bulls까지",
+                "약 81 km",
+                "약 1시간 5분"
+              ],
+              [
+                "Bulls에서 Levin까지",
+                "약 56 km",
+                "약 45분"
+              ],
+              [
+                "Levin에서 웰링턴까지",
+                "약 94 km",
+                "약 1시간 15분"
+              ],
+              [
+                "로토루아에서 웰링턴까지",
+                "약 455 km",
+                "약 6시간 20분"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "하루 또는 이틀",
+          "body": [
+            "승용차이고 운전자가 두 명이며 오전 8시까지 출발할 수 있다면 하루에 가도 돼요. 점심 식사와 짧은 관광 한 곳을 넣으면 늦은 오후에 도착해요. 캠퍼밴으로는 같은 하루가 8시간 이상 걸릴 수 있어서, 한국과 반대로 좌측 통행인 길을 처음 운전하기에는 너무 길어요.",
+            "이틀이라면 첫날 오전은 로토루아와 타우포(Taupō) 사이에서 보내고, 로토루아에서 운전 3시간 25분쯤 걸리는 Mangaweka에서 하룻밤 묵은 뒤 점심때쯤 웰링턴에 들어가요. 타야 할 페리가 있다면 당일 아침에 내려가지 말고 전날 밤 Kāpiti나 Hutt Valley에서 묵으세요."
+          ],
+          "tips": [
+            "하루: 오전 8시까지 출발",
+            "이틀: Mangaweka에서 숙박",
+            "페리: 전날 밤 가까운 곳에서 숙박"
+          ]
+        },
+        {
+          "heading": "로토루아에서 Tūrangi까지: 들를 만한 곳",
+          "body": [
+            "이틀째가 없다면 첫 구간은 짧게 잡으세요. 로토루아와 타우포(Taupō) 사이의 지열 관광지는 하루를 통째로 쓸 수도 있어요. Wai-O-Tapu, Waikite Valley, Huka Falls 등과 요금은 <a data-guide=\"rotorua-to-taupo-drive-guide\">로토루아에서 타우포(Taupō)까지 드라이브 가이드</a>에 있어요.",
+            "타우포(Taupō)를 지나면 도로가 호수를 따라 이어져서 커피 한 잔 하며 쉬기 좋아요. Tūrangi 바로 남쪽 257 State Highway 1의 Tongariro National Trout Centre에는 Tongariro River 옆으로 송어 부화장, 수중 관찰실, 민물 수족관이 있어요. 매일 오전 10시부터 오후 3시까지 열고 겨울에는 월요일에 쉬어요. 입장료는 성인 $22, 어린이 $12예요. 고원 지대로 올라가기 전에 Tūrangi에서 기름을 채우세요."
+          ],
+          "tips": [
+            "다 보려고 하지 않기",
+            "송어 센터: 성인 $22",
+            "Tūrangi에서 주유하기"
+          ]
+        },
+        {
+          "heading": "Desert Road와 Waiouru",
+          "body": [
+            "Desert Road는 Tūrangi에서 Waiouru까지 63 km 구간으로, 탁 트인 억새 평원이 이어지고 맑은 날에는 서쪽으로 Ruapehu가 보여요. 공식 전망대는 없지만 차를 세울 수 있는 공간과 피크닉 장소가 있으니, 갓길 대신 그곳을 이용하세요.",
+            "지대가 높고 바람을 막아 주는 곳이 없어서 겨울에는 눈과 얼음 때문에 통제될 수 있어요. 도로 공사로도 통제돼요. 여름 정비로 2025년 1월부터 약 두 달 동안 막힌 적이 있어요. 운전하는 날 아침에 NZTA의 Journey Planner를 확인하세요. 통제 중이면 표지판이 안내하는 우회로를 따라가세요. Ohakune를 지나 산맥 서쪽으로 돌아가면 차로 약 60 km, 45분이 더 걸려요. 체인과 빙판길은 <a data-guide=\"winter-driving-new-zealand-campervan\">겨울 운전</a> 가이드에서 다뤄요.",
+            "Waiouru에서는 비 오는 날 이 드라이브 중 가장 들르기 좋은 한 곳이 National Army Museum Te Mata Toa예요. 크리스마스 당일을 빼고 매일 오전 9시부터 오후 4시 30분까지 열고, 카페는 오전 8시부터 오후 4시까지 해요. 자율 관람 입장료는 성인 $15, 어린이 $5, 가족 $35예요."
+          ],
+          "tips": [
+            "공식 전망대 없음",
+            "Journey Planner 확인하기",
+            "육군 박물관: 성인 $15"
+          ]
+        },
+        {
+          "heading": "Taihape에서 웰링턴까지",
+          "body": [
+            "Waiouru 남쪽에서는 도로가 Rangitīkei로 내려가고, 점심 먹기 좋은 마을 Taihape와 Mangaweka를 지나 Bulls로 이어져요. Bulls부터 State Highway 1은 Sanson과 Horowhenua를 거쳐 Levin까지 가요. Palmerston North는 동쪽으로 벗어나 있는데, 시간이 있다면 그쪽으로 가 보라고 <a data-guide=\"manawatu-road-trip-camping\">Manawatū 로드트립 가이드</a>에서 권해요.",
+            "Levin과 Ōtaki 사이는 더딜 수 있어요. NZTA가 이 구간에 24 km 길이의 새 고속도로를 짓고 있고 2029년 말 완공 예정이며, 기존 도로에는 교통 통제와 속도 제한이 있어요. 웰링턴으로 들어가거나 나오는 금요일 오후와 연휴 주말은 피하세요.",
+            "Kāpiti의 Paraparaumu에 있는 Southward Car Museum에는 차량과 전시품이 400점 넘게 있어요. 성금요일과 크리스마스 당일을 빼고 오전 9시부터 오후 4시 30분까지 열어요. 입장료는 성인 $23이고, 5세부터 15세까지 어린이는 $6이에요. 성인 2명과 어린이 최대 3명인 가족은 $52예요. Paekākāriki에서 시내까지는 약 50 km, 40분이에요."
+          ],
+          "tips": [
+            "Taihape에서 점심",
+            "Ōtaki에서 Levin 구간 도로 공사",
+            "Southward Car Museum: $23"
+          ]
+        },
+        {
+          "heading": "타우포(Taupō)와 웰링턴 사이에서 캠핑할 곳",
+          "body": [
+            "중간 숙박지로는 State Highway 1에서 1 km쯤 떨어진 Rangitīkei River변의 Mangaweka가 좋아요. Awastone은 시설이 더 갖춰진 곳으로 전기 사이트, 샤워실, 주방, 여름 카페가 있고 반려동물은 받지 않아요. 같은 운영사의 Mangaweka Campground는 요금이 저렴하고 선착순이며, 반려동물이 가능하고 샤워는 유료예요.",
+            "무료로 머물 곳은 뉴질랜드 자연보호부(DOC)의 Kaimanawa Road 캠핑장이에요. Tūrangi에서 State Highway 1을 따라 남쪽으로 15 km 간 뒤, 자갈길로 3.5 km 더 들어가며 두 번 꺾어요. 텐트 사이트가 10곳이고 물이 없으니 직접 챙기세요. 타우포(Taupō) 지역의 프리덤 캠핑(캠핑장이 아닌 공공장소에서 하룻밤 머무는 것)에는 별도 규칙이 있고, <a data-guide=\"freedom-camping-taupo\">타우포(Taupō) 프리덤 캠핑 가이드</a>에 정리했어요. 웰링턴 쪽은 웰링턴 캠핑 가이드에서 Hutt Valley, Porirua, Kāpiti의 파크를 비교해요."
+          ],
+          "tips": [
+            "중간 지점: Mangaweka",
+            "무료: Kaimanawa Road, 물 없음",
+            "1월 말에는 미리 예약하기"
+          ],
+          "table": {
+            "caption": "성인 2명이 1박 할 때의 요금이며 2026년 12월 23일에 확인했어요. Tongariro Junction은 2027년 2월 16일 화요일, Paekākāriki는 2027년 2월 2일 화요일 기준이에요. Mangaweka 요금은 공시된 요금이에요. 다른 날짜에는 달라질 수 있어요.",
+            "head": [
+              "캠핑장",
+              "위치",
+              "전기 없는 사이트",
+              "전기 사이트"
+            ],
+            "rows": [
+              [
+                "Motutere Bay TOP 10",
+                "타우포 호수(Lake Taupō), SH1 변",
+                "파크에 문의",
+                "파크에 문의"
+              ],
+              [
+                "Kaimanawa Road (DOC)",
+                "Tūrangi 남쪽",
+                "무료",
+                "전기 없음"
+              ],
+              [
+                "Tongariro Junction",
+                "Tūrangi",
+                "$46",
+                "$60"
+              ],
+              [
+                "Awastone",
+                "Mangaweka",
+                "$55",
+                "$68"
+              ],
+              [
+                "Mangaweka Campground",
+                "Mangaweka",
+                "$30",
+                "$35"
+              ],
+              [
+                "Levin TOP 10",
+                "Levin",
+                "파크에 문의",
+                "파크에 문의"
+              ],
+              [
+                "Paekākāriki Holiday Park",
+                "Kāpiti Coast",
+                "$50",
+                "$50"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "차 없이 버스, 기차, 비행기로",
+          "body": [
+            "차가 없다면 버스가 가장 간단해요. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a>가 로토루아에서 웰링턴까지 야간편을 포함해 매일 운행하고, 직행은 약 7시간 걸려요. i-SITE 앞 1167 Fenton Street에서 출발해 웰링턴 기차역 10번 승강장에 도착해요. 타우포(Taupō)에서는 30 Tongariro Street의 방문자 센터에서 출발해요.",
+            "기차는 로토루아와 타우포(Taupō)까지 가지 않아요. <a data-guide=\"auckland-to-wellington-drive-guide\">오클랜드에서 웰링턴까지</a> 가는 Northern Explorer는 월·목·토요일에 Waimarino National Park에 오후 1시 10분, Ohakune에 오후 1시 40분에 서고, 이른 저녁에 웰링턴에 도착해요. 2026년 12월 25일부터 2027년 1월 11일까지는 운행하지 않아요. Air New Zealand는 로토루아와 웰링턴 사이를 운항하는데, 드라이브가 여행의 일부가 아니라면 가장 빠른 방법이에요."
+          ],
+          "tips": [
+            "버스: 약 7시간",
+            "기차: Ohakune에서 탑승",
+            "로토루아발 항공편"
+          ]
+        },
+        {
+          "heading": "KiwiCamping으로 로토루아에서 웰링턴까지 계획하기",
+          "body": [
+            "KiwiCamping은 State Highway 1을 따라 있는 홀리데이 파크, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 캠핑장</a>, 덤프 스테이션(오수 처리장)을 지도에 보여 줘요. 로토루아, 타우포(Taupō), Mangaweka, 웰링턴을 순서대로 경유지로 넣으면 경유지 사이의 거리와 곳곳의 일기예보를 볼 수 있어서, 고원 날씨가 불안할 때 도움이 돼요.",
+            "도로 통제 정보는 보여 주지 않고 예약도 받지 않아요. NZTA를 확인하고 파크에 직접 예약하세요. iPhone 앱이에요."
+          ],
+          "tips": [
+            "운전 순서대로 경유지",
+            "경유지별 일기예보",
+            "통제는 NZTA에서 확인"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "로토루아에서 웰링턴까지 차로 얼마나 걸려요?",
+          "쉬지 않고 차로 약 6시간 20분이에요. 타우포(Taupō)와 Desert Road를 지나 약 455 km예요. 주유, 점심, 박물관까지 더하면 긴 하루라서 캠퍼밴이라면 이틀로 나누는 편이 나아요."
+        ],
+        [
+          "타우포(Taupō)에서 웰링턴까지 차로 얼마나 걸려요?",
+          "쉬지 않고 차로 약 370 km, 5시간이에요. Tūrangi, Waiouru, Taihape, Levin, Kāpiti를 지나는 State Highway 1을 달려요. 캠퍼밴이라면 시간을 더 잡으세요."
+        ],
+        [
+          "로토루아와 웰링턴 사이에서 하룻밤은 어디서 묵는 게 좋을까요?",
+          "Mangaweka가 거의 중간이에요. 로토루아에서 3시간 25분, 웰링턴까지 2시간 50분이고 강변 캠핑장이 두 곳 있어요. 늦게 출발한다면 Tūrangi, 이른 페리를 탄다면 Kāpiti가 잘 맞아요."
+        ],
+        [
+          "로토루아에서 웰링턴까지 가는 버스가 있나요?",
+          "네. InterCity가 야간편을 포함해 매일 운행하고, 직행 버스는 로토루아 1167 Fenton Street에서 웰링턴 기차역까지 약 7시간 걸려요."
+        ],
+        [
+          "로토루아에서 웰링턴까지 가는 기차가 있나요?",
+          "로토루아나 타우포(Taupō)에서 출발하는 기차는 없어요. 오클랜드발 Northern Explorer는 월·목·토요일에 Waimarino National Park이나 Ohakune에서 탈 수 있어요."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap 데이터 기반 OSRM 경로 탐색(2026년 12월 23일 계산)"
+        },
+        {
+          "label": "Love Taupō: Tongariro National Trout Centre"
+        },
+        {
+          "label": "DOC: Tongariro National Trout Centre"
+        },
+        {
+          "label": "Love Taupō: Desert Road"
+        },
+        {
+          "label": "NZTA: Desert Road 통제, 2025년 1월"
+        },
+        {
+          "label": "National Army Museum Te Mata Toa"
+        },
+        {
+          "label": "NZTA: Ōtaki에서 Levin 북쪽까지"
+        },
+        {
+          "label": "Southward Car Museum"
+        },
+        {
+          "label": "DOC: Kaimanawa Road 캠핑장"
+        },
+        {
+          "label": "Tongariro Junction: 온라인 예약"
+        },
+        {
+          "label": "Awastone·Mangaweka 캠핑장"
+        },
+        {
+          "label": "Tourism New Zealand: Mangaweka Campground"
+        },
+        {
+          "label": "Paekākāriki Holiday Park: 온라인 예약"
+        },
+        {
+          "label": "InterCity: 로토루아발 웰링턴행 버스"
+        },
+        {
+          "label": "InterCity: 타우포(Taupō)발 웰링턴행 버스"
+        },
+        {
+          "label": "Great Journeys: Northern Explorer 시간표"
+        },
+        {
+          "label": "Tourism New Zealand: Rotorua Airport"
         }
       ]
     }

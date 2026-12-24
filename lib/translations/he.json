@@ -331,7 +331,9 @@
     "camping-in-dunedin": "הבחירה בין לילה ליד החוף, בחצי האי או מחוץ לעיר נעשית קלה יותר כש<a>אפליקציית KiwiCamping</a> מציגה כל חניון על מפה אחת של Dunedin.",
     "rotorua-to-taupo-drive-guide": "סדרו את העצירה הגיאותרמית ואת הלילה ב-Taupō ב<a>אפליקציית KiwiCamping</a> כדי לראות כל קטע ואת התחזית בקצה השני.",
     "queenstown-to-te-anau-drive-guide": "בחרו לילה ב-Kingston, ב-Mavora או ב-Te Anau לפני שאתם יוצאים מ-Queenstown, כש<a>אפליקציית KiwiCamping</a> מציגה את המרחק מכל אחד לבא אחריו.",
-    "te-anau-to-milford-sound-drive-guide": "סדרו את הלילה שלכם ב-Te Anau ואת אתר הקמפינג ב-Milford Road לפי סדר הנסיעה עם <a>אפליקציית KiwiCamping</a> לפני שתאבדו קליטה במעלה העמק."
+    "te-anau-to-milford-sound-drive-guide": "סדרו את הלילה שלכם ב-Te Anau ואת אתר הקמפינג ב-Milford Road לפי סדר הנסיעה עם <a>אפליקציית KiwiCamping</a> לפני שתאבדו קליטה במעלה העמק.",
+    "tekapo-to-wanaka-drive-guide": "הציבו את Tekapo, את הפנייה ל-Clay Cliffs ב-Ōmārama ואת אתר הקמפינג שלכם ב-Wānaka ב<a>אפליקציית KiwiCamping</a> כדי לראות כל קטע לפני היציאה.",
+    "rotorua-to-wellington-drive-guide": "סדרו את Rotorua, את הלילה באמצע הדרך ואת Wellington ב<a>אפליקציית KiwiCamping</a> כדי לראות כמה זמן באמת נמשך כל יום."
   },
   "pages": {
     "support": {
@@ -47906,6 +47908,561 @@
         },
         {
           "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "tekapo-to-wanaka-drive-guide": {
+      "title": "נסיעה מ-Tekapo ל-Wānaka 2027: 201 ק\"מ, Lindis Pass, עצירות וקמפינג",
+      "description": "הנסיעה מ-Tekapo ל-Wānaka היא כ-201 ק\"מ וכשעתיים ו-35 דקות ברכב דרך Lindis Pass. על מה לעצור, תוכנית ליום אחד, אתרי הקמפינג החינמיים וכמה משלמים שני אנשים על אתר.",
+      "region": "Canterbury ו-Otago",
+      "imageAlt": "כביש סלול מתפתל לאורך קרקעית עמק יבש ב-Lindis Pass, מתחת לגבעות חומות מעוגלות מכוסות בעשב טוסוק ופסי ענן ארוכים",
+      "intro": "הנסיעה מ-Tekapo ל-Wānaka היא כ-201 ק\"מ וכשעתיים ו-35 דקות ברכב, דרומה דרך Twizel ו-Ōmārama, מעל Lindis Pass ופנימה דרך Tarras, וקמפרוואן צריך יותר זמן. זה יום קל עם מקום לשתי עצירות טובות: ארוחת צהריים בחוות הסלמון ליד Twizel ושעה ב-Clay Cliffs. העקיפה הארוכה האחת ששווה מחשבה היא Aoraki Mount Cook, והיא דורשת רוב יום בפני עצמה.",
+      "sections": [
+        {
+          "heading": "מרחק, זמן נסיעה והמסלול",
+          "body": [
+            "המשיכו על State Highway 8 מ-Tekapo עד Tarras, ואז קחו את State Highway 8A ואת State Highway 6 אל Wānaka. אין חלופה סלולה קצרה יותר ששווה לקחת: הדרך האחרת ששוקלים רוב האנשים היא דרך Cromwell ובחזרה צפונה, והיא מוסיפה כ-50 ק\"מ ו-40 דקות.",
+            "Twizel הוא המקום ההגיוני לתדלק ולקנות אוכל. אחרי Ōmārama הכביש מטפס אל הגבעות ויש מעט מה לקנות עד הצד השני. הזמנים כאן הם לרכב פרטי בלי עצירות."
+          ],
+          "tips": [
+            "SH8, ואז 8A ו-6",
+            "כ-201 ק\"מ בסך הכול",
+            "תדלקו ב-Twizel"
+          ],
+          "table": {
+            "caption": "ברכב מ-Tekapo המרכזית ל-Wānaka המרכזית, לפי חישוב נתיבים של OSRM על נתוני OpenStreetMap מ-23 בדצמבר 2026, במספרים מעוגלים. הקצו יותר זמן בקמפרוואן.",
+            "head": [
+              "קטע",
+              "מרחק",
+              "זמן נסיעה"
+            ],
+            "rows": [
+              [
+                "Tekapo ל-Twizel, ליד Lake Pūkaki",
+                "כ-58 ק\"מ",
+                "כ-45 דקות"
+              ],
+              [
+                "Twizel ל-Ōmārama",
+                "כ-31 ק\"מ",
+                "כ-25 דקות"
+              ],
+              [
+                "Ōmārama ל-Tarras, מעל Lindis Pass",
+                "כ-78 ק\"מ",
+                "כשעה"
+              ],
+              [
+                "Tarras ל-Wānaka",
+                "כ-36 ק\"מ",
+                "כ-30 דקות"
+              ],
+              [
+                "Tekapo ל-Wānaka",
+                "כ-201 ק\"מ",
+                "כשעתיים ו-35 דקות"
+              ],
+              [
+                "Tekapo ל-Wānaka דרך Cromwell",
+                "כ-250 ק\"מ",
+                "כ-3 שעות ו-15 דקות"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "תוכנית ליום אחד שעובדת",
+          "body": [
+            "צאו מ-Tekapo עד 9:00 ותוכלו לעצור כמו שצריך ועדיין להגיע ל-Wānaka באמצע אחר הצהריים. עצרו ב-Lake Pūkaki לנוף אל ההר, אכלו ארוחת צהריים מוקדמת ליד Twizel, סטו אל Clay Cliffs מ-Ōmārama, ואז חצו את Lindis Pass ברצף אחד עם עצירת צילום ליד הפסגה.",
+            "אם רוצים עצירה אחת בלבד, שתהיה Clay Cliffs ביום בהיר וחוות הסלמון ביום גשום. עם שני לילות לחלק בין העיירות, לינו לילה ב-Tekapo ולילה ב-Wānaka ונסעו ישר: אין צורך בלילה באמצע אלא אם רוצים את Aoraki. המדריך שלנו לקמפינג ב-Tekapo מכסה את הלילה שלפני היציאה."
+          ],
+          "tips": [
+            "צאו עד 9:00",
+            "שתי עצירות מספיקות",
+            "אין צורך בלילה בדרך"
+          ]
+        },
+        {
+          "heading": "על מה לעצור בין Twizel ל-Ōmārama",
+          "body": [
+            "High Country Salmon, 3 ק\"מ דרומית ל-Twizel על State Highway 8, היא עצירת האוכל הקלה. אפשר להאכיל את הסלמון, לקנות בחנות הדגים או לאכול במסעדה הצפה שלה, הפתוחה מ-9:00 עד 20:00 בכל יום. חנות הדגים ופעילויות המבקרים נסגרות ב-19:00, והכול סגור ביום חג המולד.",
+            "Ōmārama Clay Cliffs הם ההליכה הקצרה הטובה ביותר ליד הכביש: צריחי סחף גבוהים ואפיקים צרים, כ-15 דקות נסיעה מהיישוב לאורך Quailburn Road ואז Henburn Road הלא סלולה. הם על קרקע פרטית, והאגרה היא $5 לרכב בקופסת אמון בשער, ולכן הביאו מזומן. השביל קצר אך עולה בהתמדה, על חצץ ושברי סלע רופפים, ואינו מתאים למי שיש לו מוגבלות בניידות. בדקו את הסכם השכירות לפני שאתם לוקחים קמפרוואן שכור ל<a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">דרך חצץ</a>.",
+            "Hot Tubs Ōmārama, על State Highway 8 ב-29 Omarama Avenue, מציעה אמבטיות פרטיות מחוממות בעצים מסוף הבוקר ועד הערב. מפגש של 90 דקות עולה $100 למבוגר אחד ו-$120 לשניים, עם $25 לכל ילד מתחת לגיל 15 ומגבות כלולות. זה מתאים יותר כערב אם לנים שם מאשר כעצירה בדרך."
+          ],
+          "tips": [
+            "חוות סלמון: 3 ק\"מ דרומית ל-Twizel",
+            "Clay Cliffs: $5 לרכב, מזומן",
+            "אמבטיות חמות: $120 לשניים"
+          ]
+        },
+        {
+          "heading": "חציית Lindis Pass",
+          "body": [
+            "Lindis Pass היא הנקודה הגבוהה של הנסיעה, אוכף בגובה 971 מטר בין עמקי Ahuriri ו-Lindis, והסיבה שרבים בוחרים בכביש הזה. הגבעות משני הצדדים מכוסות בעשב טוסוק שלג, חלק מאזור שימור לצד הכביש, ורוב האנשים עוצרים להסתכל ולצלם לפני שממשיכים. השתמשו במפרצון עצירה מסודר ואל תעצרו בשולי הכביש בעיקול.",
+            "צפו לשלג בכל זמן בחודשים הקרים, לא פעם עד שולי הכביש. בדקו את Journey Planner של NZTA בבוקר, שאו שרשראות בחורף וקראו את המדריך שלנו על <a data-guide=\"winter-driving-new-zealand-campervan\">נהיגה בחורף</a> אם מעולם לא התקנתם אותן. בינואר סביר יותר שהבעיה תהיה חום וסנוור ולא קרח, בלי צל על המדרונות הפתוחים.",
+            "בצד הרחוק הכביש עוקב אחרי נהר Lindis מטה אל Tarras, שם State Highway 8 ממשיך אל Cromwell ו-State Highway 8A פונה אל Wānaka. פנו לכיוון Wānaka. נהגים ל-Queenstown ממשיכים ישר ל-Cromwell, וה<a data-guide=\"tekapo-to-queenstown-drive-guide\">מדריך הנסיעה מ-Tekapo ל-Queenstown</a> שלנו מכסה את החצי הזה."
+          ],
+          "tips": [
+            "971 מטר באוכף",
+            "בחורף בדקו את NZTA",
+            "ב-Tarras פונים ל-Wānaka"
+          ]
+        },
+        {
+          "heading": "אתרי קמפינג בדרך ומה הם עולים",
+          "body": [
+            "ללילה חינם, השתמשו באתר הקמפינג Ahuriri Bridge של DOC, 3 ק\"מ צפונית ל-Ōmārama לצד State Highway 8. יש בו 30 אתרים ללא חשמל מתחת לערבות, הגבלה של ארבעה לילות, אסור להביא כלבים ואסור להבעיר מדורות, והגישה בחצץ עלולה להיחתך בגלל שיטפונות. אתר הקמפינג Lindis Pass Historic Hotel של DOC הוא גם חינם, עם 16 אתרים ליד הנהר, אבל הוא 6 ק\"מ בחצץ צר ותלול ב-Old Faithful Road ואינו מתאים לקמפרוואנים גדולים.",
+            "Pines Camp של Land Information New Zealand ליד Lake Pūkaki מקבל רכבים עצמאיים בלבד, עם שירותים, בלי אוהלים, בלי מדורות ולא יותר משלושה לילות בחודש קלנדרי. כללי המועצה באזור Twizel מפורטים במדריך שלנו ל<a data-guide=\"camping-in-twizel\">קמפינג חופשי ב-Twizel</a>. לחשמל ולמקלחות חמות באמצע הדרך, Ōmārama Top 10 הוא החניון המתבקש, והמדריך שלנו לקמפינג ב-Twizel משווה את החניונים ואת אתרי DOC שקודם לכן בדרך."
+          ],
+          "tips": [
+            "Ahuriri Bridge: חינם, אוהלים מותרים",
+            "אתר המלון Lindis: לא לקמפרוואנים גדולים",
+            "Pines Camp: רכבים עצמאיים בלבד"
+          ],
+          "table": {
+            "caption": "מחיר לשני מבוגרים ללילה אחד. מחירי חניוני הנופש עם מספר הם ל-2 בפברואר 2027, או לתעריף שפורסם על ידי החניון, נבדקו ב-23 בדצמבר 2026. בתאריכים אחרים המחירים שונים.",
+            "head": [
+              "אתר קמפינג",
+              "היכן",
+              "ללא חשמל",
+              "עם חשמל"
+            ],
+            "rows": [
+              [
+                "Pines Camp (LINZ)",
+                "Lake Pūkaki",
+                "חינם, רכבים בלבד",
+                "אין חשמל"
+              ],
+              [
+                "Ahuriri Bridge (DOC)",
+                "3 ק\"מ צפונית ל-Ōmārama",
+                "חינם",
+                "אין חשמל"
+              ],
+              [
+                "Ōmārama Top 10",
+                "Ōmārama",
+                "$59",
+                "$68"
+              ],
+              [
+                "Lindis Pass Historic Hotel (DOC)",
+                "6 ק\"מ מ-SH8",
+                "חינם",
+                "אין חשמל"
+              ],
+              [
+                "אתר הקמפינג Albert Town",
+                "כ-6 ק\"מ מ-Wānaka",
+                "משלמים בכניסה",
+                "אין חשמל"
+              ],
+              [
+                "Hampshire Holiday Parks, Wānaka",
+                "בעיר",
+                "שאלו את החניון",
+                "$80"
+              ],
+              [
+                "Outlet Camp",
+                "כ-6 ק\"מ מ-Wānaka",
+                "$44",
+                "$50"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "איפה ללון כשמגיעים ל-Wānaka",
+          "body": [
+            "בחרו בחניון בעיר אם רוצים ללכת ברגל לארוחת ערב, ב-Outlet Camp ללילה שקט וזול יותר ליד מוצא האגם, וב-Albert Town אם נושאים מים משלכם ורוצים את הנהר. ב-Albert Town אין הזמנות: משלמים ב-EFTPOS בכניסה ובוחרים מקום, ואין חשמל או מקלחת. כלבים מתקבלים ברצועה.",
+            "הזמינו את חניוני הנופש מראש לסוף ינואר ולסוף השבוע של Waitangi. המדריך שלנו לקמפינג ב-Wānaka משווה את החניונים, את Glendhu Bay, את Lake Hāwea ואת אתרי הקמפינג של DOC, עם כללי הכלבים שלהם. מטיילים ברכב עצמאי צריכים לקרוא את המדריך שלנו ל<a data-guide=\"freedom-camping-wanaka\">קמפינג חופשי ב-Wānaka</a> לפני שחונים ללילה.",
+            "אם יש כמה שעות לשרוף עם ההגעה, טיילו לאורך חזית האגם, או קחו ילדים ל-Puzzling World, שם המבוך וחדרי האשליות יחד עולים $32.50 למבוגר, $23.50 לילד בגילאי 5 עד 15 ו-$99 למשפחה של שני מבוגרים ושני ילדים."
+          ],
+          "tips": [
+            "חניון בעיר לארוחת ערב ברגל",
+            "Albert Town: בלי הזמנות",
+            "הזמינו מראש לסוף השבוע של Waitangi"
+          ]
+        },
+        {
+          "heading": "העקיפה ל-Aoraki Mount Cook, והנסיעה בכיוון ההפוך",
+          "body": [
+            "הוספת Aoraki הופכת יום קצר לארוך: Tekapo ל-Wānaka דרך Aoraki Mount Cook Village הם כ-312 ק\"מ ו-4 שעות נסיעה ברכב. הכביש פנימה עובר לאורך Lake Pūkaki וחוזר החוצה באותה דרך. כדי ללכת גם ב-Hooker Valley, צאו מוקדם או לינו ליד ההר ונסעו ל-Wānaka למחרת. המדריך שלנו מ-Christchurch ל-Tekapo ול-Aoraki מכסה את האזור.",
+            "בנסיעה מ-Wānaka ל-Tekapo הזמנים כמעט זהים בכיוון ההפוך. מ-Wānaka הכביש ממשיך גם צפונה אל Makarora וה-West Coast, שאחריהם עוקב המדריך שלנו ל-Wānaka ול-Haast Pass, או דרומה אל Queenstown, ב<a data-guide=\"queenstown-to-wanaka-drive-guide\">מדריך Queenstown ל-Wānaka</a> שלנו."
+          ],
+          "tips": [
+            "העקיפה ל-Aoraki: 312 ק\"מ, 4 שעות",
+            "אותו כביש לשני הכיוונים",
+            "Haast ו-Queenstown מ-Wānaka"
+          ]
+        },
+        {
+          "heading": "תכנון הנסיעה מ-Tekapo ל-Wānaka ב-KiwiCamping",
+          "body": [
+            "מ-Tekapo ועד Wānaka, המפה של KiwiCamping מסמנת היכן ללון, בין אם ב<a data-guide=\"holiday-parks-new-zealand-guide\">חניון נופש</a> ובין אם באתר של DOC, והיכן לרוקן מיכל. הוסיפו את Tekapo, Twizel, Ōmārama ו-Wānaka כעצירות לפי הסדר והטיול יציג את המרחק בין כל זוג ותחזית לכל אחת, שמראה איזה יום לשמור ל-Clay Cliffs.",
+            "האפליקציה לא מקבלת הזמנות ולא מדווחת על סגירות כבישים, ולכן הזמינו אצל כל חניון ובדקו את NZTA לפני היציאה. זו אפליקציה ל-iPhone."
+          ],
+          "tips": [
+            "עצירות לפי סדר הנסיעה",
+            "תחזית בכל עצירה",
+            "בדקו את NZTA לסגירות"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "כמה זמן לוקחת הנסיעה מ-Tekapo ל-Wānaka?",
+          "כשעתיים ו-35 דקות ברכב בלי עצירות, לכ-201 ק\"מ על State Highways 8 ו-8A דרך Twizel, Ōmārama, Lindis Pass ו-Tarras. הקצו יותר זמן בקמפרוואן, ורוב יום אם עוצרים ל-Clay Cliffs ולארוחת צהריים."
+        ],
+        [
+          "האם הנסיעה מ-Tekapo ל-Wānaka קשה?",
+          "לא במזג אוויר יבש בקיץ. זה כביש מהיר סלול עם נקודה גבוהה אחת, Lindis Pass בגובה 971 מטר. שלג יכול להגיע שם עד שולי הכביש בחלק גדול מהשנה, ולכן בדקו את Journey Planner של NZTA לפני נסיעה בחורף."
+        ],
+        [
+          "יש אוטובוס מ-Tekapo ל-Wānaka?",
+          "בדקו את דף ההזמנות של InterCity לתאריך שלכם וראו אם מחליפים בדרך. התחנה שלו ב-Tekapo נמצאת מחוץ לבניין Dark Sky Project ב-1 Motuariki Lane, וב-Wānaka הוא עוצר על חזית האגם ב-100 Ardmore Street."
+        ],
+        [
+          "אפשר לעשות קמפינג בחינם בין Tekapo ל-Wānaka?",
+          "כן. אתרי הקמפינג Ahuriri Bridge ו-Lindis Pass Historic Hotel של DOC הם חינם ומקבלים אוהלים, ו-Pines Camp ליד Lake Pūkaki הוא חינם לרכבים עצמאיים. אף אחד משלושתם לא מקבל הזמנות."
+        ],
+        [
+          "כדאי לנסוע ל-Wānaka דרך Mount Cook?",
+          "רק עם לילה פנוי או התחלה מוקדמת. נסיעה קודם ל-Aoraki Mount Cook Village הופכת את היום לכ-312 ק\"מ ו-4 שעות נסיעה ברכב, עוד לפני כל הליכה."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "חישוב נתיבים של OSRM על נתוני OpenStreetMap (חושב ב-23 בדצמבר 2026)"
+        },
+        {
+          "label": "High Country Salmon"
+        },
+        {
+          "label": "תיירות Waitaki: Ōmārama Clay Cliffs"
+        },
+        {
+          "label": "Hot Tubs Ōmārama: מחירים"
+        },
+        {
+          "label": "Tourism New Zealand: Lindis Pass"
+        },
+        {
+          "label": "DOC: אתר הקמפינג Ahuriri Bridge"
+        },
+        {
+          "label": "DOC: אתר הקמפינג Lindis Pass Historic Hotel"
+        },
+        {
+          "label": "LINZ: אזורי קמפינג ב-Central Otago וב-South Canterbury"
+        },
+        {
+          "label": "Ōmārama TOP 10 Holiday Park: הזמנה אונליין"
+        },
+        {
+          "label": "Hampshire Holiday Parks: אתר הקמפינג Albert Town"
+        },
+        {
+          "label": "Hampshire Holiday Parks, Wānaka: הזמנה אונליין"
+        },
+        {
+          "label": "Outlet Camp Wānaka"
+        },
+        {
+          "label": "Puzzling World: מחירים"
+        },
+        {
+          "label": "InterCity: אוטובוס מ-Tekapo ל-Queenstown (תחנת Tekapo)"
+        },
+        {
+          "label": "InterCity: אוטובוס מ-Wānaka ל-Queenstown (תחנת Wānaka)"
+        }
+      ]
+    },
+    "rotorua-to-wellington-drive-guide": {
+      "title": "נסיעה מ-Rotorua ל-Wellington 2027: 455 ק\"מ דרך Taupō, עצירות וקמפינג",
+      "description": "מ-Rotorua ל-Wellington כ-455 ק\"מ ו-6 שעות ו-20 דקות ברכב דרך Taupō ו-Desert Road. עצירות, לילה באמצע הדרך, מחירי קמפינג, האוטובוס, ומ-Taupō ל-Wellington.",
+      "region": "האי הצפוני",
+      "imageAlt": "נהר Rangitīkei הכחול מתעקל מתחת לגבעות תלולות בצבע ירוק וחום-זהוב, עם רכס הרים ארוך באופק",
+      "intro": "מ-Rotorua ל-Wellington כ-455 ק\"מ ו-6 שעות ו-20 דקות ברכב בלי עצירות, בכביש State Highway 5 עד Taupō ואז ב-State Highway 1 דרך Desert Road. אפשר לעשות את זה ביום אחד אם יוצאים מוקדם, אבל בקמפרוואן או עם ילדים כדאי לתכנן לילה בדרך. Mangaweka, באזור הגבעות של Rangitīkei, נמצאת בערך באמצע הדרך.",
+      "sections": [
+        {
+          "heading": "מרחק, זמן נסיעה והמסלול",
+          "body": [
+            "נוסעים דרך Taupō: State Highway 5 מ-Rotorua, ואז State Highway 1 כל הדרך ל-Wellington. מ-Taupō בלבד זה כ-370 ק\"מ וכ-5 שעות ברכב. הזמנים בטבלה מניחים כביש פנוי ובלי עצירות, ולכן הוסיפו זמן לקמפרוואן, לתנועת חגים ולעבודות כביש.",
+            "נסיעה דרך Napier במקום זאת היא טיול אחר, כ-540 ק\"מ וכ-7 שעות ו-30 דקות ברכב מ-Rotorua, והיא כדאית רק עם לילה ב-Hawke's Bay. המדריך שלנו לנסיעה <a data-guide=\"wellington-to-napier-drive-guide\">מ-Wellington ל-Napier</a> עוסק בצד הזה."
+          ],
+          "tips": [
+            "SH5 ל-Taupō ואז SH1",
+            "כ-455 ק\"מ",
+            "מ-Taupō ל-Wellington: 370 ק\"מ"
+          ],
+          "table": {
+            "caption": "ברכב, לפי ניתוב OSRM על נתוני OpenStreetMap שחושב ב-23 בדצמבר 2026, במספרים מעוגלים. סכום הקטעים גבוה מעט מהסך הכול כי כל קטע מעוגל.",
+            "head": [
+              "קטע",
+              "מרחק",
+              "זמן נסיעה"
+            ],
+            "rows": [
+              [
+                "Rotorua ל-Taupō",
+                "כ-83 ק\"מ",
+                "כשעה ו-10 דקות"
+              ],
+              [
+                "Taupō ל-Tūrangi",
+                "כ-50 ק\"מ",
+                "כ-50 דקות"
+              ],
+              [
+                "Tūrangi ל-Waiouru (Desert Road)",
+                "כ-63 ק\"מ",
+                "כ-50 דקות"
+              ],
+              [
+                "Waiouru ל-Taihape",
+                "כ-30 ק\"מ",
+                "כ-25 דקות"
+              ],
+              [
+                "Taihape ל-Bulls",
+                "כ-81 ק\"מ",
+                "כשעה ו-5 דקות"
+              ],
+              [
+                "Bulls ל-Levin",
+                "כ-56 ק\"מ",
+                "כ-45 דקות"
+              ],
+              [
+                "Levin ל-Wellington",
+                "כ-94 ק\"מ",
+                "כשעה ו-15 דקות"
+              ],
+              [
+                "Rotorua ל-Wellington",
+                "כ-455 ק\"מ",
+                "כ-6 שעות ו-20 דקות"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "יום אחד או יומיים",
+          "body": [
+            "נסעו ביום אחד אם אתם ברכב, יש לכם שני נהגים ואתם יכולים לצאת עד 8:00. צפו להגיע בשעות אחר הצהריים המאוחרות, עם עצירה לארוחת צהריים וביקור קצר אחד. בקמפרוואן אותו יום יכול להימשך שמונה שעות ויותר, וזה ארוך מדי לנהיגה ראשונה בצד שמאל.",
+            "עם יומיים, העבירו את הבוקר הראשון בין Rotorua ל-Taupō, לינו ב-Mangaweka, כ-3 שעות ו-25 דקות נסיעה מ-Rotorua, והגיעו ל-Wellington בערך בשעת צהריים. אם יש לכם מעבורת לתפוס, לינו ב-Kāpiti או ב-Hutt Valley בלילה שלפני, במקום לנסוע דרומה באותו בוקר."
+          ],
+          "tips": [
+            "יום אחד: יוצאים עד 8:00",
+            "יומיים: לינה ב-Mangaweka",
+            "מעבורת: לינה קרוב בלילה שלפני"
+          ]
+        },
+        {
+          "heading": "מ-Rotorua ל-Tūrangi: על מה לעצור",
+          "body": [
+            "שמרו על הקטע הראשון קצר אלא אם יש לכם יום שני, כי הפארקים הגיאותרמיים בין Rotorua ל-Taupō יכולים לקחת יום שלם. <a data-guide=\"rotorua-to-taupo-drive-guide\">המדריך שלנו לנסיעה מ-Rotorua ל-Taupō</a> כולל את Wai-O-Tapu, Waikite Valley, Huka Falls ועוד, עם מחירים.",
+            "אחרי Taupō הכביש עוקב אחר האגם, מקום טוב לשבת עם קפה. מעט דרומית ל-Tūrangi, ב-Tongariro National Trout Centre שב-257 State Highway 1 יש מדגרת פורלים, תא צפייה מתחת למים ואקווריום מים מתוקים לצד נהר Tongariro. הוא פתוח מ-10:00 עד 15:00 מדי יום, וסגור בימי שני בחורף, ב-$22 למבוגר וב-$12 לילד. תדלקו ב-Tūrangi לפני שממשיכים אל הרמה."
+          ],
+          "tips": [
+            "אל תנסו לראות הכול",
+            "Trout Centre: $22 למבוגר",
+            "תדלקו ב-Tūrangi"
+          ]
+        },
+        {
+          "heading": "Desert Road ו-Waiouru",
+          "body": [
+            "Desert Road הוא קטע של 63 ק\"מ מ-Tūrangi ל-Waiouru, שטח פתוח של עשב טוסוק עם Ruapehu ממערב ביום בהיר. אין תצפיות רשמיות, אבל יש מפרצי עצירה ומקומות לפיקניק, ולכן השתמשו בהם ולא בשולי הכביש.",
+            "הכביש גבוה וחשוף, ושלג וקרח יכולים לסגור אותו בחורף. הוא נסגר גם בגלל עבודות כביש: תחזוקת קיץ סגרה אותו לכחודשיים החל מינואר 2025. בדקו את Journey Planner של NZTA בבוקר הנסיעה. אם הכביש סגור, עקבו אחר שלטי העקיפה. נסיעה סביב הצד המערבי של ההרים דרך Ohakune מוסיפה כ-60 ק\"מ וכ-45 דקות ברכב. המדריך שלנו ל<a data-guide=\"winter-driving-new-zealand-campervan\">נהיגה בחורף</a> עוסק בשרשראות ובקרח.",
+            "ב-Waiouru, National Army Museum Te Mata Toa הוא העצירה הטובה ביותר בדרך ליום גשום. הוא פתוח מ-9:00 עד 16:30 בכל יום מלבד חג המולד, בית הקפה שלו מ-8:00 עד 16:00, וכניסה עצמאית עולה $15 למבוגר, $5 לילד ו-$35 למשפחה."
+          ],
+          "tips": [
+            "אין תצפיות רשמיות",
+            "בדקו את Journey Planner",
+            "מוזיאון הצבא: $15 למבוגר"
+          ]
+        },
+        {
+          "heading": "מ-Taihape ל-Wellington",
+          "body": [
+            "דרומית ל-Waiouru הכביש יורד אל Rangitīkei, חולף על פני Taihape, עיירה טובה לארוחת צהריים, ועל פני Mangaweka, ואז ממשיך ל-Bulls. מ-Bulls, State Highway 1 עובר דרך Sanson ו-Horowhenua עד Levin. Palmerston North נמצאת מזרחה, וה<a data-guide=\"manawatu-road-trip-camping\">מדריך שלנו לטיול כביש ב-Manawatū</a> מציע לנסוע בדרך הזו כשיש לכם זמן.",
+            "צפו לנסיעה איטית בין Levin ל-Ōtaki. NZTA בונה שם כביש מהיר חדש לאורך 24 ק\"מ, שאמור להסתיים בסוף 2029, עם ניהול תנועה והגבלות מהירות בכביש הקיים. אחר הצהריים של ימי שישי וסופי שבוע של חגים בכיוון Wellington או ממנה הם הזמנים להימנע מהם.",
+            "ב-Kāpiti, ב-Southward Car Museum ב-Paraparaumu יש יותר מ-400 כלי רכב ופריטי תצוגה. הוא פתוח מ-9:00 עד 16:30, מלבד Good Friday וחג המולד, ב-$23 למבוגר, $6 לילד בגילאי 5 עד 15 ו-$52 למשפחה של שני מבוגרים ועד שלושה ילדים. מ-Paekākāriki זה כ-50 ק\"מ וכ-40 דקות אל תוך העיר."
+          ],
+          "tips": [
+            "ארוחת צהריים ב-Taihape",
+            "עבודות כביש בין Ōtaki ל-Levin",
+            "Southward Car Museum: $23"
+          ]
+        },
+        {
+          "heading": "איפה לעשות קמפינג בין Taupō ל-Wellington",
+          "body": [
+            "ללילה באמצע הדרך, לכו אל Mangaweka, כקילומטר מ-State Highway 1 על נהר Rangitīkei. Awastone היא האפשרות המלאה יותר, עם אתרים עם חשמל, מקלחות, מטבח ובית קפה בקיץ, ואינה מקבלת חיות מחמד. Mangaweka Campground של אותו מפעיל זול, כל הקודם זוכה, מקבל חיות מחמד והמקלחות בו בתשלום.",
+            "אתר הקמפינג Kaimanawa Road של DOC הוא האפשרות החינמית, 15 ק\"מ דרומית ל-Tūrangi מ-State Highway 1 ואז 3.5 ק\"מ ושתי פניות בדרך חצץ. יש בו 10 אתרים לאוהלים ואין בו מים, ולכן הביאו מים משלכם. לקמפינג חופשי במחוז Taupō יש כללים משלו, המפורטים ב<a data-guide=\"freedom-camping-taupo\">מדריך שלנו לקמפינג חופשי ב-Taupō</a>. בצד של Wellington, המדריך שלנו לקמפינג ב-Wellington משווה בין החניונים של Hutt Valley, Porirua ו-Kāpiti."
+          ],
+          "tips": [
+            "באמצע הדרך: Mangaweka",
+            "חינם: Kaimanawa Road, בלי מים",
+            "הזמינו מראש לסוף ינואר"
+          ],
+          "table": {
+            "caption": "מחיר לשני מבוגרים ללילה אחד, נבדק ב-23 בדצמבר 2026. המחיר של Tongariro Junction הוא ליום שלישי 16 בפברואר 2027 ושל Paekākāriki ליום שלישי 2 בפברואר 2027; המחירים של Mangaweka הם תעריפים שפורסמו. בתאריכים אחרים המחירים שונים.",
+            "head": [
+              "אתר קמפינג",
+              "מיקום",
+              "ללא חשמל",
+              "עם חשמל"
+            ],
+            "rows": [
+              [
+                "Motutere Bay TOP 10",
+                "Lake Taupō, על SH1",
+                "יש לשאול את החניון",
+                "יש לשאול את החניון"
+              ],
+              [
+                "Kaimanawa Road (DOC)",
+                "דרומית ל-Tūrangi",
+                "חינם",
+                "ללא חשמל"
+              ],
+              [
+                "Tongariro Junction",
+                "Tūrangi",
+                "$46",
+                "$60"
+              ],
+              [
+                "Awastone",
+                "Mangaweka",
+                "$55",
+                "$68"
+              ],
+              [
+                "Mangaweka Campground",
+                "Mangaweka",
+                "$30",
+                "$35"
+              ],
+              [
+                "Levin TOP 10",
+                "Levin",
+                "יש לשאול את החניון",
+                "יש לשאול את החניון"
+              ],
+              [
+                "Paekākāriki Holiday Park",
+                "Kāpiti Coast",
+                "$50",
+                "$50"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "אוטובוס, רכבת או מטוס במקום",
+          "body": [
+            "האוטובוס הוא הדרך הפשוטה ביותר בלי רכב. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> נוסעת מדי יום מ-Rotorua ל-Wellington, כולל נסיעת לילה, והנסיעה הישירה אורכת כשבע שעות. היא יוצאת מ-1167 Fenton Street מול ה-i-SITE ומגיעה לרציף 10 של Wellington Railway Station. מ-Taupō האוטובוסים שלה יוצאים ממרכז המבקרים ב-30 Tongariro Street.",
+            "הרכבת אינה מגיעה ל-Rotorua או ל-Taupō. הרכבת Northern Explorer <a data-guide=\"auckland-to-wellington-drive-guide\">מ-Auckland ל-Wellington</a> עוצרת ב-Waimarino National Park ב-13:10 וב-Ohakune ב-13:40 בימי שני, חמישי ושבת, ומגיעה ל-Wellington בתחילת הערב. היא אינה פועלת מ-25 בדצמבר 2026 עד 11 בינואר 2027. Air New Zealand טסה בין Rotorua ל-Wellington, הבחירה המהירה ביותר אם הנסיעה בכביש אינה חלק מהחופשה."
+          ],
+          "tips": [
+            "אוטובוס: כ-7 שעות",
+            "רכבת: עולים ב-Ohakune",
+            "טיסות מ-Rotorua"
+          ]
+        },
+        {
+          "heading": "תכנון הדרך מ-Rotorua ל-Wellington ב-KiwiCamping",
+          "body": [
+            "KiwiCamping מציגה על המפה את חניוני הנופש, <a data-guide=\"doc-campsites-new-zealand-guide\">אתרי הקמפינג של DOC</a> ותחנות הריקון לאורך State Highway 1. הוסיפו את Rotorua, Taupō, Mangaweka ו-Wellington לטיול כעצירות לפי סדר ותראו את המרחק בין כל עצירה לעצירה ואת התחזית לכל אחת, וזה שימושי כשהרמה נראית מפוקפקת.",
+            "היא אינה עוקבת אחר סגירות כבישים ואינה מקבלת הזמנות, ולכן בדקו ב-NZTA והזמינו ישירות אצל החניון. זו אפליקציית iPhone."
+          ],
+          "tips": [
+            "עצירות לפי סדר הנסיעה",
+            "תחזית בכל עצירה",
+            "בדקו ב-NZTA סגירות"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "כמה זמן לוקחת הנסיעה מ-Rotorua ל-Wellington?",
+          "כ-6 שעות ו-20 דקות ברכב בלי עצירות, בכ-455 ק\"מ דרך Taupō ו-Desert Road. עם תדלוק, ארוחת צהריים ומוזיאון זה יום ארוך, ובקמפרוואן עדיף לפצל לשני ימים."
+        ],
+        [
+          "כמה זמן לוקחת הנסיעה מ-Taupō ל-Wellington?",
+          "כ-370 ק\"מ וכ-5 שעות ברכב בלי עצירות, ב-State Highway 1 דרך Tūrangi, Waiouru, Taihape, Levin ו-Kāpiti. הקצו יותר זמן בקמפרוואן."
+        ],
+        [
+          "איפה כדאי ללון בדרך בין Rotorua ל-Wellington?",
+          "Mangaweka נמצאת קרוב לאמצע, כ-3 שעות ו-25 דקות מ-Rotorua ו-2 שעות ו-50 דקות מ-Wellington, עם שני אתרי קמפינג על הנהר. Tūrangi מתאימה ליציאה מאוחרת ו-Kāpiti למעבורת מוקדמת."
+        ],
+        [
+          "יש אוטובוס מ-Rotorua ל-Wellington?",
+          "כן. InterCity מפעילה קווים מדי יום, כולל קו לילה, ואוטובוס ישיר נוסע כשבע שעות מ-1167 Fenton Street ב-Rotorua אל Wellington Railway Station."
+        ],
+        [
+          "יש רכבת מ-Rotorua ל-Wellington?",
+          "אין רכבת שיוצאת מ-Rotorua או מ-Taupō. אפשר להצטרף לרכבת Northern Explorer מ-Auckland ב-Waimarino National Park או ב-Ohakune, בימי שני, חמישי ושבת."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "ניתוב OSRM על נתוני OpenStreetMap (חושב ב-23 בדצמבר 2026)"
+        },
+        {
+          "label": "Love Taupō: Tongariro National Trout Centre"
+        },
+        {
+          "label": "DOC: Tongariro National Trout Centre"
+        },
+        {
+          "label": "Love Taupō: Desert Road"
+        },
+        {
+          "label": "NZTA: סגירת Desert Road, ינואר 2025"
+        },
+        {
+          "label": "National Army Museum Te Mata Toa"
+        },
+        {
+          "label": "NZTA: מ-Ōtaki עד צפון Levin"
+        },
+        {
+          "label": "Southward Car Museum"
+        },
+        {
+          "label": "DOC: אתר הקמפינג Kaimanawa Road"
+        },
+        {
+          "label": "Tongariro Junction: הזמנה אונליין"
+        },
+        {
+          "label": "אתרי הקמפינג Awastone ו-Mangaweka"
+        },
+        {
+          "label": "Tourism New Zealand: Mangaweka Campground"
+        },
+        {
+          "label": "Paekākāriki Holiday Park: הזמנה אונליין"
+        },
+        {
+          "label": "InterCity: אוטובוס מ-Rotorua ל-Wellington"
+        },
+        {
+          "label": "InterCity: אוטובוס מ-Taupō ל-Wellington"
+        },
+        {
+          "label": "Great Journeys: לוח הזמנים של Northern Explorer"
+        },
+        {
+          "label": "Tourism New Zealand: שדה התעופה של Rotorua"
         }
       ]
     }

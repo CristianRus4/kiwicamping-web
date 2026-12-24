@@ -326,7 +326,9 @@
     "camping-in-dunedin": "要在海灘、半島或城外之間挑一晚，用 <a>KiwiCamping App</a> 把每個營地標在同一張但尼丁地圖上，會輕鬆許多。",
     "rotorua-to-taupo-drive-guide": "在 <a>KiwiCamping App</a> 裡排好你的地熱停靠點和陶波住宿，就能看到每段路程，以及終點的天氣預報。",
     "queenstown-to-te-anau-drive-guide": "離開皇后鎮前，先選好 Kingston、Mavora 或蒂阿瑙的其中一晚，用 <a>KiwiCamping App</a> 看每一站到下一站的距離。",
-    "te-anau-to-milford-sound-drive-guide": "進山谷收不到訊號之前，先用 <a>KiwiCamping App</a> 把 Te Anau 的住宿和 Milford Road 的營地依行車順序排好。"
+    "te-anau-to-milford-sound-drive-guide": "進山谷收不到訊號之前，先用 <a>KiwiCamping App</a> 把 Te Anau 的住宿和 Milford Road 的營地依行車順序排好。",
+    "tekapo-to-wanaka-drive-guide": "在 <a>KiwiCamping App</a> 排好 Tekapo、Ōmārama 的 Clay Cliffs 岔路口和 Wānaka 的營地，出發前就能看到每一段路。",
+    "rotorua-to-wellington-drive-guide": "在 <a>KiwiCamping App</a> 裡依序排好 Rotorua、中途過夜的地點和 Wellington，就能看出每天實際要開多久。"
   },
   "pages": {
     "support": {
@@ -47638,6 +47640,561 @@
         },
         {
           "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "tekapo-to-wanaka-drive-guide": {
+      "title": "Tekapo 到 Wānaka 自駕 2027：201 公里、Lindis Pass、景點與露營",
+      "description": "Tekapo 到 Wānaka 開車約 201 公里、2 小時 35 分，途經 Lindis Pass。沿途停靠點、一日行程、免費營地，以及兩個人住一個營位要付多少。",
+      "region": "Canterbury 與 Otago",
+      "imageAlt": "一條鋪好的柏油路沿著 Lindis Pass 乾燥的谷底蜿蜒，兩側是圓潤的褐色簇草山丘，天空拖著長長的雲帶",
+      "intro": "Tekapo 到 Wānaka 開車約 201 公里、2 小時 35 分，一路往南經過 Twizel 和 Ōmārama，翻過 Lindis Pass，再由 Tarras 進入 Wānaka，開露營車要抓更久。這是輕鬆的一天，可以排兩個好停靠點：在 Twizel 旁的鮭魚場吃午餐，以及在 Clay Cliffs 待一小時。唯一值得考慮的長繞路是 Aoraki Mount Cook，光是這一段就要花掉大半天。",
+      "sections": [
+        {
+          "heading": "距離、車程與路線",
+          "body": [
+            "從 Tekapo 沿 State Highway 8 開到 Tarras，再接 State Highway 8A 和 State Highway 6 進 Wānaka。沒有更短又值得走的鋪裝路：大多數人會考慮的另一條路是先往下開到 Cromwell 再折回北上，會多出約 50 公里、40 分鐘。",
+            "Twizel 是加油和買食物的好地方。過了 Ōmārama，路就爬進山區，到另一頭之前幾乎沒什麼地方可買東西。這裡的時間是不停留的小客車車程。"
+          ],
+          "tips": [
+            "SH8，再接 8A 和 6",
+            "全程約 201 公里",
+            "在 Twizel 加滿油"
+          ],
+          "table": {
+            "caption": "小客車從 Tekapo 市中心到 Wānaka 市中心，資料來自 OSRM 路線規劃與 OpenStreetMap 資料，2026 年 12 月 23 日計算，數字為約略值。開露營車要抓更久。",
+            "head": [
+              "路段",
+              "距離",
+              "車程"
+            ],
+            "rows": [
+              [
+                "Tekapo 到 Twizel，經過 Lake Pūkaki",
+                "約 58 公里",
+                "約 45 分鐘"
+              ],
+              [
+                "Twizel 到 Ōmārama",
+                "約 31 公里",
+                "約 25 分鐘"
+              ],
+              [
+                "Ōmārama 到 Tarras，翻過 Lindis Pass",
+                "約 78 公里",
+                "約 1 小時"
+              ],
+              [
+                "Tarras 到 Wānaka",
+                "約 36 公里",
+                "約 30 分鐘"
+              ],
+              [
+                "Tekapo 到 Wānaka",
+                "約 201 公里",
+                "約 2 小時 35 分"
+              ],
+              [
+                "Tekapo 經 Cromwell 到 Wānaka",
+                "約 250 公里",
+                "約 3 小時 15 分"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "行得通的一日行程",
+          "body": [
+            "早上 9 點前從 Tekapo 出發，就能好好停靠，下午過半前還能抵達 Wānaka。先在 Lake Pūkaki 停一下，看遠方的山；在 Twizel 附近早點吃午餐；從 Ōmārama 繞去 Clay Cliffs；再一口氣翻過 Lindis Pass，接近山頂時停下來拍照。",
+            "如果只想停一個點，天氣晴就選 Clay Cliffs，下雨就選鮭魚場。如果兩個鎮之間有兩晚可分配，就在 Tekapo 住一晚、Wānaka 住一晚，中間直接開過去：除非想去 Aoraki，否則中途不用過夜。出發前一晚的住宿，可以看我們的 Tekapo 露營指南。"
+          ],
+          "tips": [
+            "9 點前出發",
+            "停兩個點就夠",
+            "途中不用過夜"
+          ]
+        },
+        {
+          "heading": "Twizel 到 Ōmārama 之間的停靠點",
+          "body": [
+            "Twizel 以南 3 公里、State Highway 8 旁的 High Country Salmon 是最方便的用餐點。你可以餵鮭魚、到魚店買魚，或在水上餐廳用餐，每天上午 9 點到晚上 8 點營業。魚店和遊客體驗項目晚上 7 點結束，聖誕節全天休息。",
+            "Ōmārama Clay Cliffs 是路邊最值得走的短步道：高聳的粉砂岩尖塔和狹窄溝谷，從鎮上沿 Quailburn Road 再接未鋪柏油的 Henburn Road，開車約 15 分鐘。這裡是私人土地，費用每輛車 $5 紐幣，投進大門口的誠實箱，所以要帶現金。步道不長但一路都是上坡，路面是鬆散碎石，行動不便的人不適合。把租來的露營車開上<a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">碎石路</a>之前，先確認租車合約。",
+            "Hot Tubs Ōmārama 在 State Highway 8 旁的 29 Omarama Avenue，從接近中午到晚上都有私人燒柴泡湯池。90 分鐘一場，一位成人 $100 紐幣，雙人 $120 紐幣，小孩（15 歲以下）每人 $25 紐幣，含毛巾。如果在這裡過夜，晚上來泡比較合適，不太適合當路過的停靠點。"
+          ],
+          "tips": [
+            "鮭魚場：Twizel 以南 3 公里",
+            "Clay Cliffs：每輛車 $5 紐幣，付現",
+            "泡湯池：雙人 $120 紐幣"
+          ]
+        },
+        {
+          "heading": "翻越 Lindis Pass",
+          "body": [
+            "Lindis Pass 是這趟車程的最高點，是 Ahuriri 與 Lindis 兩個山谷之間海拔 971 公尺的鞍部，也是許多人選這條路的原因。兩側山丘長滿雪簇草，屬於公路旁一處保育區的一部分，多數人會停下來看看、拍張照再上路。請使用正式的路邊停車彎，不要停在彎道的路肩。",
+            "寒冷月份隨時可能下雪，積雪常常到路邊。當天早上先查紐西蘭交通局（NZTA）的 Journey Planner，冬天要帶雪鏈，沒裝過的話請看我們的<a data-guide=\"winter-driving-new-zealand-campervan\">冬季駕駛</a>指南。1 月的問題比較可能是高溫和刺眼陽光，而不是結冰，開闊的山坡上沒有遮蔭。",
+            "過了山口，路沿著 Lindis River 往下到 Tarras，State Highway 8 在這裡繼續通往 Cromwell，State Highway 8A 則岔往 Wānaka。請轉往 Wānaka。要去 Queenstown 的駕駛繼續開往 Cromwell，那一半路程請看我們的<a data-guide=\"tekapo-to-queenstown-drive-guide\">Tekapo 到 Queenstown 自駕指南</a>。"
+          ],
+          "tips": [
+            "鞍部海拔 971 公尺",
+            "冬天要查 NZTA",
+            "在 Tarras 轉往 Wānaka"
+          ]
+        },
+        {
+          "heading": "沿途營地與費用",
+          "body": [
+            "想住免費的，可以選紐西蘭保育部（DOC）的 Ahuriri Bridge 營地，在 Ōmārama 以北 3 公里、State Highway 8 旁。柳樹下有 30 個無電營位，最多住四晚，不能帶狗，不能生火，碎石進場道路可能被洪水沖斷。DOC 的 Lindis Pass Historic Hotel 營地也免費，河邊有 16 個營位，但要從 Old Faithful Road 走 6 公里又窄又陡的碎石路進去，大型露營車不適合。",
+            "Land Information New Zealand（紐西蘭土地資訊局）管理的 Pines Camp 在 Lake Pūkaki 附近，只收自給自足的車輛，有廁所，不能搭帳篷，不能生火，每個日曆月最多住三晚。Twizel 一帶的地方議會規定，整理在我們的<a data-guide=\"camping-in-twizel\">Twizel 自由露營指南</a>。想在中途有電、有熱水淋浴，Ōmārama Top 10 是明顯的選擇，我們的 Twizel 露營指南也比較了更前面的度假營地和 DOC 營地。"
+          ],
+          "tips": [
+            "Ahuriri Bridge：免費，可搭帳篷",
+            "Lindis Pass Historic Hotel 營地：大型車不適合",
+            "Pines Camp：僅限自給自足車輛"
+          ],
+          "table": {
+            "caption": "兩位成人住一晚的價格。有標價的度假營地價格是 2027 年 2 月 2 日的價格，或營地公布的費率，2026 年 12 月 23 日查詢。其他日期會不同。",
+            "head": [
+              "營地",
+              "位置",
+              "無電",
+              "有電"
+            ],
+            "rows": [
+              [
+                "Pines Camp（LINZ）",
+                "Lake Pūkaki",
+                "免費，限車輛",
+                "無電"
+              ],
+              [
+                "Ahuriri Bridge（DOC）",
+                "Ōmārama 以北 3 公里",
+                "免費",
+                "無電"
+              ],
+              [
+                "Ōmārama Top 10",
+                "Ōmārama",
+                "$59 紐幣",
+                "$68 紐幣"
+              ],
+              [
+                "Lindis Pass Historic Hotel（DOC）",
+                "離 SH8 6 公里",
+                "免費",
+                "無電"
+              ],
+              [
+                "Albert Town 營地",
+                "離 Wānaka 約 6 公里",
+                "入口處付款",
+                "無電"
+              ],
+              [
+                "Hampshire Holiday Parks, Wānaka",
+                "鎮上",
+                "向營地詢問",
+                "$80 紐幣"
+              ],
+              [
+                "Outlet Camp",
+                "離 Wānaka 約 6 公里",
+                "$44 紐幣",
+                "$50 紐幣"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "抵達 Wānaka 後住哪裡",
+          "body": [
+            "想走路去吃晚餐，就選鎮上的度假營地；想要更安靜、更便宜，又靠近湖的出水口，選 Outlet Camp；自己帶水又想住河邊，選 Albert Town。Albert Town 不接受預訂：入口處用 EFTPOS 付款，自己挑位子，沒有電也沒有淋浴。狗可以進，要繫繩。",
+            "1 月下旬和 Waitangi 週末前，要先向度假營地訂位。我們的 Wānaka 露營指南比較了各度假營地、Glendhu Bay、Lake Hāwea 和 DOC 營地，也列出狗的規定。自給自足的旅人在停車過夜前，請先看我們的<a data-guide=\"freedom-camping-wanaka\">Wānaka 自由露營</a>指南。",
+            "到了還有幾個小時要打發，可以沿湖邊走走，或帶小孩去 Puzzling World，迷宮和錯覺屋合購成人 $32.50 紐幣，小孩（5 至 15 歲）$23.50 紐幣，另有家庭票（兩位成人加兩位小孩）$99 紐幣。"
+          ],
+          "tips": [
+            "選鎮上度假營地，走路吃晚餐",
+            "Albert Town：不接受預訂",
+            "Waitangi 週末要提早訂"
+          ]
+        },
+        {
+          "heading": "繞去 Aoraki Mount Cook，以及反方向開",
+          "body": [
+            "加上 Aoraki，輕鬆的一天就變成長途：Tekapo 經 Aoraki Mount Cook Village 到 Wānaka，小客車約 312 公里、4 小時車程。進去的路沿著 Lake Pūkaki，出來還是走同一條。想連 Hooker Valley 也走，就要早出發，或是睡在山腳附近，隔天再開去 Wānaka。我們的 Christchurch 到 Tekapo 與 Aoraki 指南有介紹這一帶。",
+            "從 Wānaka 開往 Tekapo，反方向時間大致相同。從 Wānaka 也可以繼續往北到 Makarora 和西岸，我們的 Wānaka 與 Haast Pass 指南有介紹，或往南到 Queenstown，請看我們的<a data-guide=\"queenstown-to-wanaka-drive-guide\">Queenstown 到 Wānaka 指南</a>。"
+          ],
+          "tips": [
+            "Aoraki 繞路：312 公里、4 小時",
+            "來回走同一條路",
+            "從 Wānaka 往 Haast 和 Queenstown"
+          ]
+        },
+        {
+          "heading": "在 KiwiCamping 規劃 Tekapo 到 Wānaka",
+          "body": [
+            "從 Tekapo 開到 Wānaka，KiwiCamping 的地圖會標出住哪裡，不論是<a data-guide=\"holiday-parks-new-zealand-guide\">度假營地</a>或 DOC 營地，也標出哪裡有排污站。依序把 Tekapo、Twizel、Ōmārama 和 Wānaka 加成停靠點，行程就會顯示每兩站之間的距離和各站天氣預報，方便你決定哪一天留給 Clay Cliffs。",
+            "不接受預訂，也不通報封路，所以請向各度假營地訂位，出發前先查紐西蘭交通局（NZTA）。這是 iPhone App。"
+          ],
+          "tips": [
+            "依行車順序排站",
+            "各站天氣預報",
+            "封路請查 NZTA"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Tekapo 開車到 Wānaka 要多久？",
+          "不停留的話，小客車約 2 小時 35 分，走 State Highway 8 和 8A，經過 Twizel、Ōmārama、Lindis Pass 和 Tarras，全程約 201 公里。開露營車要抓更久，如果要停 Clay Cliffs 和吃午餐，就要花掉大半天。"
+        ],
+        [
+          "Tekapo 到 Wānaka 這段路難開嗎？",
+          "夏天天氣乾燥時不難。全程都是鋪裝公路，只有一個高點，就是海拔 971 公尺的 Lindis Pass。那裡一年中有很長一段時間積雪可能到路邊，所以冬天開車前先查 NZTA 的 Journey Planner。"
+        ],
+        [
+          "Tekapo 到 Wānaka 有巴士嗎？",
+          "請到 InterCity 的訂票網頁查你要的日期，看看中途要不要轉車。Tekapo 上車點在 1 Motuariki Lane 的 Dark Sky Project 大樓外，Wānaka 的站牌在湖濱的 100 Ardmore Street。"
+        ],
+        [
+          "Tekapo 和 Wānaka 之間可以免費露營嗎？",
+          "可以。DOC 的 Ahuriri Bridge 和 Lindis Pass Historic Hotel 營地免費，可搭帳篷；Lake Pūkaki 附近的 Pines Camp 對自給自足的車輛免費。這三處都不接受預訂。"
+        ],
+        [
+          "要不要經 Mount Cook 去 Wānaka？",
+          "只有多一晚或早出發才適合。先去 Aoraki Mount Cook Village 的話，一天的小客車車程變成約 312 公里、4 小時，還沒算健行。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM 路線規劃，使用 OpenStreetMap 資料（2026 年 12 月 23 日計算）"
+        },
+        {
+          "label": "High Country Salmon"
+        },
+        {
+          "label": "Waitaki tourism：Ōmārama Clay Cliffs"
+        },
+        {
+          "label": "Hot Tubs Ōmārama：價格"
+        },
+        {
+          "label": "Tourism New Zealand：Lindis Pass"
+        },
+        {
+          "label": "DOC：Ahuriri Bridge 營地"
+        },
+        {
+          "label": "DOC：Lindis Pass Historic Hotel 營地"
+        },
+        {
+          "label": "LINZ：Central Otago 與 South Canterbury 的露營區"
+        },
+        {
+          "label": "Ōmārama TOP 10 Holiday Park：線上預訂"
+        },
+        {
+          "label": "Hampshire Holiday Parks：Albert Town 營地"
+        },
+        {
+          "label": "Hampshire Holiday Parks, Wānaka：線上預訂"
+        },
+        {
+          "label": "Outlet Camp Wānaka"
+        },
+        {
+          "label": "Puzzling World：票價"
+        },
+        {
+          "label": "InterCity：Tekapo 到 Queenstown 的巴士（Tekapo 上車點）"
+        },
+        {
+          "label": "InterCity：Wānaka 到 Queenstown 的巴士（Wānaka 上車點）"
+        }
+      ]
+    },
+    "rotorua-to-wellington-drive-guide": {
+      "title": "Rotorua 到 Wellington 自駕 2027：經 Taupō 455 公里、停靠點與露營",
+      "description": "Rotorua 到 Wellington 經 Taupō 和 Desert Road，開車約 455 公里、6 小時 20 分。含停靠點、中途過夜、營地價格、巴士，以及 Taupō 到 Wellington。",
+      "region": "北島",
+      "imageAlt": "藍色的 Rangitīkei River 在陡峭的綠色與黃褐色丘陵地下方蜿蜒，地平線上是一道綿長的山脈",
+      "intro": "Rotorua 到 Wellington 不停車開約 455 公里、6 小時 20 分，先走 State Highway 5 到 Taupō，再接 State Highway 1 越過 Desert Road。早點出發可以一天開完，但開露營車或帶小孩，建議中途住一晚。Rangitīkei 丘陵地帶的 Mangaweka 大約在中間。",
+      "sections": [
+        {
+          "heading": "距離、車程與路線",
+          "body": [
+            "走 Taupō 這條：從 Rotorua 接 State Highway 5，再一路走 State Highway 1 到 Wellington。單算 Taupō 到 Wellington，開車約 370 公里、5 小時。表格裡的時間是以路況順暢、不停車計算，開露營車、遇到假日車潮或道路施工，都要再加時間。",
+            "改走 Napier 是另一趟行程，從 Rotorua 開車約 540 公里、7 小時 30 分，除非在 Hawke's Bay 住一晚，否則不太值得。那一側的路線請看我們的 <a data-guide=\"wellington-to-napier-drive-guide\">Wellington 到 Napier</a> 自駕指南。"
+          ],
+          "tips": [
+            "SH5 到 Taupō，再接 SH1",
+            "約 455 公里",
+            "Taupō 到 Wellington：370 公里"
+          ],
+          "table": {
+            "caption": "開車路線，資料來自 OSRM 依 OpenStreetMap 資料於 2026 年 12 月 23 日計算，數字為約略值。各路段加起來會比總數多一點，因為每一段都是四捨五入。",
+            "head": [
+              "路段",
+              "距離",
+              "車程"
+            ],
+            "rows": [
+              [
+                "Rotorua 到 Taupō",
+                "約 83 公里",
+                "約 1 小時 10 分"
+              ],
+              [
+                "Taupō 到 Tūrangi",
+                "約 50 公里",
+                "約 50 分鐘"
+              ],
+              [
+                "Tūrangi 到 Waiouru（Desert Road）",
+                "約 63 公里",
+                "約 50 分鐘"
+              ],
+              [
+                "Waiouru 到 Taihape",
+                "約 30 公里",
+                "約 25 分鐘"
+              ],
+              [
+                "Taihape 到 Bulls",
+                "約 81 公里",
+                "約 1 小時 5 分"
+              ],
+              [
+                "Bulls 到 Levin",
+                "約 56 公里",
+                "約 45 分鐘"
+              ],
+              [
+                "Levin 到 Wellington",
+                "約 94 公里",
+                "約 1 小時 15 分"
+              ],
+              [
+                "Rotorua 到 Wellington",
+                "約 455 公里",
+                "約 6 小時 20 分"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "一天或兩天",
+          "body": [
+            "開一般轎車、有兩位駕駛，又能在早上 8 點前出發，一天開完沒問題。午餐停一下、再順道逛一個景點，傍晚前後抵達。開露營車的話，同樣的行程可能要開 8 小時以上，對第一次靠左行駛的人來說太長。",
+            "如果有兩天，第一天早上先在 Rotorua 和 Taupō 之間玩，晚上住 Mangaweka，從 Rotorua 開過去約 3 小時 25 分，隔天中午前後就能到 Wellington。要趕渡輪的話，前一晚改住 Kāpiti 或 Hutt Valley，不要當天早上才從遠處開下來。"
+          ],
+          "tips": [
+            "一天：8 點前出發",
+            "兩天：住 Mangaweka",
+            "渡輪：前一晚住近一點"
+          ]
+        },
+        {
+          "heading": "Rotorua 到 Tūrangi：值得停的地方",
+          "body": [
+            "第一段不要排太滿，除非你有第二天，因為 Rotorua 和 Taupō 之間的地熱公園一個就能玩掉一整天。我們的 <a data-guide=\"rotorua-to-taupo-drive-guide\">Rotorua 到 Taupō 自駕指南</a>有 Wai-O-Tapu、Waikite Valley、Huka Falls 等景點和價格。",
+            "過了 Taupō，公路沿著湖邊走，很適合停下來喝杯咖啡。Tūrangi 南邊一點，位於 257 State Highway 1 的 Tongariro National Trout Centre，在 Tongariro River 旁有鱒魚孵化場、水下觀景室和淡水水族箱。每天上午 10 點到下午 3 點開放，冬季週一休館，成人 $22 紐幣，兒童 $12 紐幣。上高原前，記得先在 Tūrangi 加滿油。"
+          ],
+          "tips": [
+            "不要想一次全看完",
+            "Trout Centre：成人 $22 紐幣",
+            "在 Tūrangi 加滿油"
+          ]
+        },
+        {
+          "heading": "Desert Road 與 Waiouru",
+          "body": [
+            "Desert Road 是 Tūrangi 到 Waiouru 這 63 公里，一片開闊的草原地帶，天氣好時西邊可以看到 Ruapehu。沒有正式的觀景台，但有路旁停車灣和野餐點，要停車就停那些地方，不要停在路肩。",
+            "這段路地勢高又空曠，冬天的雪和結冰可能會封路，施工也會封路：2025 年 1 月起，夏季維修就封了大約兩個月。開車當天早上，先查紐西蘭交通局（NZTA）的 Journey Planner。如果封路，就照指標走繞行路線。從西側繞過山區、經 Ohakune，開車會多約 60 公里、45 分鐘。鏈條和結冰的資訊請看我們的<a data-guide=\"winter-driving-new-zealand-campervan\">冬季駕駛</a>指南。",
+            "到了 Waiouru，下雨天這趟路上最值得停的一站就是 National Army Museum Te Mata Toa。除聖誕節外每天上午 9 點到下午 4 點 30 分開放，咖啡館上午 8 點到下午 4 點營業，自行參觀的門票成人 $15 紐幣、兒童 $5 紐幣、家庭票 $35 紐幣。"
+          ],
+          "tips": [
+            "沒有正式觀景台",
+            "先查 Journey Planner",
+            "Army Museum：成人 $15 紐幣"
+          ]
+        },
+        {
+          "heading": "Taihape 到 Wellington",
+          "body": [
+            "過了 Waiouru，公路下降進入 Rangitīkei，經過適合吃午餐的小鎮 Taihape 和 Mangaweka，再到 Bulls。從 Bulls 起，State Highway 1 穿過 Sanson 和 Horowhenua，一路到 Levin。Palmerston North 在東邊，時間夠的話，我們的 <a data-guide=\"manawatu-road-trip-camping\">Manawatū 自駕指南</a>建議繞去走走。",
+            "Levin 到 Ōtaki 之間會開得很慢。NZTA 正在那裡興建一條長 24 公里的新快速道路，預計 2029 年底完工，現有道路有交通管制和速度限制。要避開的是週五下午，以及進出 Wellington 的假日週末。",
+            "在 Kāpiti，Paraparaumu 的 Southward Car Museum 有超過 400 輛車和展品。除耶穌受難日和聖誕節外，上午 9 點到下午 4 點 30 分開放，成人 $23 紐幣；5 至 15 歲兒童 $6 紐幣，兩位成人加最多三位兒童的家庭票 $52 紐幣。從 Paekākāriki 到市區，約 50 公里、開車 40 分鐘。"
+          ],
+          "tips": [
+            "在 Taihape 吃午餐",
+            "Ōtaki 到 Levin 道路施工",
+            "Southward Car Museum：$23 紐幣"
+          ]
+        },
+        {
+          "heading": "Taupō 到 Wellington 之間哪裡露營",
+          "body": [
+            "中途過夜，就去 Mangaweka，離 State Highway 1 約 1 公里，在 Rangitīkei River 旁。Awastone 設施比較齊全，有有電營位、淋浴、廚房和夏季咖啡館，不收寵物。同一位經營者的 Mangaweka Campground 價格便宜、先到先得、可帶寵物，淋浴另外收費。",
+            "免費的選擇是 DOC 的 Kaimanawa Road 營地，在 Tūrangi 南邊 15 公里，從 State Highway 1 下來後，再走碎石路 3.5 公里、轉兩個彎。有 10 個帳篷營位，沒有水，要自己帶。Taupō 地區的自由露營有自己的規定，請看我們的 <a data-guide=\"freedom-camping-taupo\">Taupō 自由露營指南</a>。到了 Wellington 這一頭，我們的 Wellington 露營指南比較了 Hutt Valley、Porirua 和 Kāpiti 的度假營地。"
+          ],
+          "tips": [
+            "中途：Mangaweka",
+            "免費：Kaimanawa Road，沒有水",
+            "1 月下旬要提早訂位"
+          ],
+          "table": {
+            "caption": "兩位成人住一晚的價格，2026 年 12 月 23 日查詢。Tongariro Junction 的價格是 2027 年 2 月 16 日週二，Paekākāriki 是 2027 年 2 月 2 日週二，Mangaweka 的價格是公布的費率。其他日期價格會不同。",
+            "head": [
+              "營地",
+              "位置",
+              "無電營位",
+              "有電營位"
+            ],
+            "rows": [
+              [
+                "Motutere Bay TOP 10",
+                "Lake Taupō，在 SH1 旁",
+                "請洽營地",
+                "請洽營地"
+              ],
+              [
+                "Kaimanawa Road（DOC）",
+                "Tūrangi 南邊",
+                "免費",
+                "無電"
+              ],
+              [
+                "Tongariro Junction",
+                "Tūrangi",
+                "$46 紐幣",
+                "$60 紐幣"
+              ],
+              [
+                "Awastone",
+                "Mangaweka",
+                "$55 紐幣",
+                "$68 紐幣"
+              ],
+              [
+                "Mangaweka Campground",
+                "Mangaweka",
+                "$30 紐幣",
+                "$35 紐幣"
+              ],
+              [
+                "Levin TOP 10",
+                "Levin",
+                "請洽營地",
+                "請洽營地"
+              ],
+              [
+                "Paekākāriki Holiday Park",
+                "Kāpiti Coast",
+                "$50 紐幣",
+                "$50 紐幣"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "改搭巴士、火車或飛機",
+          "body": [
+            "沒有車的話，巴士最簡單。<a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> 每天都有 Rotorua 到 Wellington 的班次，包括夜間班次，直達約 7 小時，從 i-SITE 外面的 1167 Fenton Street 發車，抵達 Wellington Railway Station 的 10 號月台。從 Taupō 出發的巴士，則在 30 Tongariro Street 的遊客中心上車。",
+            "火車不到 Rotorua 或 Taupō。從 <a data-guide=\"auckland-to-wellington-drive-guide\">Auckland 到 Wellington</a> 的 Northern Explorer，週一、週四和週六下午 1 點 10 分停靠 Waimarino National Park，下午 1 點 40 分停靠 Ohakune，傍晚前後抵達 Wellington。2026 年 12 月 25 日至 2027 年 1 月 11 日停駛。Air New Zealand 有飛 Rotorua 和 Wellington，如果開車不是旅程的一部分，這是最快的選擇。"
+          ],
+          "tips": [
+            "巴士：約 7 小時",
+            "火車：在 Ohakune 上車",
+            "從 Rotorua 起飛的班機"
+          ]
+        },
+        {
+          "heading": "在 KiwiCamping 規劃 Rotorua 到 Wellington",
+          "body": [
+            "KiwiCamping 標出 State Highway 1 沿線的度假營地、<a data-guide=\"doc-campsites-new-zealand-guide\">DOC 營地</a>和排污站。把 Rotorua、Taupō、Mangaweka 和 Wellington 依序加進行程，就能看到每一站之間的距離和各站天氣預報，高原天氣不穩時很有用。",
+            "App 不會追蹤封路狀況，也不能訂位，所以封路請查 NZTA，訂位要向營地訂。這是 iPhone App。"
+          ],
+          "tips": [
+            "依行車順序排列停靠點",
+            "每一站的天氣預報",
+            "封路狀況請查 NZTA"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Rotorua 開車到 Wellington 要多久？",
+          "不停車約 6 小時 20 分，經 Taupō 和 Desert Road，全程約 455 公里。加上加油、午餐和逛博物館，會是很長的一天，開露營車的話，分兩天比較好。"
+        ],
+        [
+          "Taupō 開車到 Wellington 要多久？",
+          "不停車約 370 公里、5 小時，走 State Highway 1，經過 Tūrangi、Waiouru、Taihape、Levin 和 Kāpiti。開露營車要抓更久。"
+        ],
+        [
+          "Rotorua 到 Wellington 之間，晚上要在哪裡過夜？",
+          "Mangaweka 大約在中間，離 Rotorua 約 3 小時 25 分，離 Wellington 約 2 小時 50 分，有兩個河邊營地。晚出發適合住 Tūrangi，趕早班渡輪適合住 Kāpiti。"
+        ],
+        [
+          "Rotorua 到 Wellington 有巴士嗎？",
+          "有。InterCity 每天都有班次，包括一班夜間班次，直達巴士從 Rotorua 的 1167 Fenton Street 到 Wellington Railway Station，約 7 小時。"
+        ],
+        [
+          "Rotorua 到 Wellington 有火車嗎？",
+          "沒有，Rotorua 和 Taupō 都沒有火車出發。從 Auckland 出發的 Northern Explorer，可以在週一、週四和週六於 Waimarino National Park 或 Ohakune 上車。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM 路線規劃，使用 OpenStreetMap 資料（2026 年 12 月 23 日計算）"
+        },
+        {
+          "label": "Love Taupō：Tongariro National Trout Centre"
+        },
+        {
+          "label": "DOC：Tongariro National Trout Centre"
+        },
+        {
+          "label": "Love Taupō：Desert Road"
+        },
+        {
+          "label": "NZTA：2025 年 1 月 Desert Road 封閉"
+        },
+        {
+          "label": "National Army Museum Te Mata Toa"
+        },
+        {
+          "label": "NZTA：Ōtaki 到 Levin 北邊"
+        },
+        {
+          "label": "Southward Car Museum"
+        },
+        {
+          "label": "DOC：Kaimanawa Road Campsite"
+        },
+        {
+          "label": "Tongariro Junction：線上預訂"
+        },
+        {
+          "label": "Awastone 與 Mangaweka 營地"
+        },
+        {
+          "label": "Tourism New Zealand：Mangaweka Campground"
+        },
+        {
+          "label": "Paekākāriki Holiday Park：線上預訂"
+        },
+        {
+          "label": "InterCity：Rotorua 到 Wellington 的巴士"
+        },
+        {
+          "label": "InterCity：Taupō 到 Wellington 的巴士"
+        },
+        {
+          "label": "Great Journeys：Northern Explorer 時刻表"
+        },
+        {
+          "label": "Tourism New Zealand：Rotorua Airport"
         }
       ]
     }

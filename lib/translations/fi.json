@@ -331,7 +331,9 @@
     "camping-in-dunedin": "Rannan, niemimaan tai kaupungin ulkopuolisen yön valinta helpottuu, kun <a>KiwiCamping-sovellus</a> näyttää jokaisen leirintäpaikan yhdellä Dunedinin kartalla.",
     "rotorua-to-taupo-drive-guide": "Järjestä geoterminen pysähdyksesi ja Taupōn yösi <a>KiwiCamping-sovelluksessa</a>, niin näet jokaisen osuuden ja sääennusteen päätepisteessä.",
     "queenstown-to-te-anau-drive-guide": "Valitse yö Kingstonissa, Mavora Lakesilla tai Te Anaussa ennen kuin lähdet Queenstownista, ja katso <a>KiwiCamping-sovelluksesta</a> etäisyys kustakin seuraavaan.",
-    "te-anau-to-milford-sound-drive-guide": "Järjestä yösi Te Anaussa ja Milford Roadin leirintäalue ajojärjestykseen <a>KiwiCamping-sovelluksella</a>, ennen kuin kuuluvuus katoaa laaksossa."
+    "te-anau-to-milford-sound-drive-guide": "Järjestä yösi Te Anaussa ja Milford Roadin leirintäalue ajojärjestykseen <a>KiwiCamping-sovelluksella</a>, ennen kuin kuuluvuus katoaa laaksossa.",
+    "tekapo-to-wanaka-drive-guide": "Lisää Tekapo, Clay Cliffsin tienhaara Ōmāramassa ja Wānakan leirisi <a>KiwiCamping-sovellukseen</a>, niin näet jokaisen osuuden ennen lähtöä.",
+    "rotorua-to-wellington-drive-guide": "Aseta Rotorua, puolimatkan yö ja Wellington järjestykseen <a>KiwiCamping-sovelluksessa</a>, niin näet, kuinka pitkä kukin päivä todella on."
   },
   "pages": {
     "support": {
@@ -47906,6 +47908,561 @@
         },
         {
           "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "tekapo-to-wanaka-drive-guide": {
+      "title": "Ajo Tekaposta Wānakaan 2027: 201 km, Lindis Pass, pysähdykset ja leirintä",
+      "description": "Tekapon ja Wānakan välillä on noin 201 km ja 2 h 35 min autolla Lindis Passin kautta. Mihin pysähtyä, yhden päivän suunnitelma, ilmaiset leirit ja paljonko kaksi henkilöä maksaa leiripaikasta.",
+      "region": "Canterbury ja Otago",
+      "imageAlt": "Päällystetty tie kiemurtelee kuivan laakson pohjaa Lindis Passilla pyöreiden ruskeiden tuppoheinäkukkuloiden ja pitkien pilviraitojen alla",
+      "intro": "Tekaposta Wānakaan on noin 201 km ja 2 h 35 min autolla, etelään Twizelin ja Ōmāraman kautta, Lindis Passin yli ja Tarrasin kautta perille, ja matkailuauto tarvitsee pidempään. Se on helppo päivä, johon mahtuu kaksi hyvää pysähdystä: lounas lohitilalla Twizelin lähellä ja tunti Clay Cliffsillä. Ainoa pitkä sivureitti, jota kannattaa harkita, on Aoraki Mount Cook, ja se vie yksinään suurimman osan päivästä.",
+      "sections": [
+        {
+          "heading": "Matka, ajoaika ja reitti",
+          "body": [
+            "Aja State Highway 8:a pitkin Tekaposta Tarrasiin ja jatka State Highway 8A:ta ja State Highway 6:ta pitkin Wānakaan. Lyhyempää päällystettyä vaihtoehtoa ei kannata etsiä: toinen yleisesti harkittu reitti menee alas Cromwelliin ja takaisin ylös, mikä lisää matkaan noin 50 km ja 40 minuuttia.",
+            "Twizel on järkevä paikka tankata ja ostaa ruokaa. Ōmāraman jälkeen tie nousee kukkuloille, ja ostettavaa on vähän vasta toisella puolella. Tässä esitetyt ajat ovat autolle ilman pysähdyksiä."
+          ],
+          "tips": [
+            "SH8, sitten 8A ja 6",
+            "Yhteensä noin 201 km",
+            "Tankkaa Twizelissä"
+          ],
+          "table": {
+            "caption": "Autolla Tekapon keskustasta Wānakan keskustaan, OSRM-reititys OpenStreetMapin datalla laskettu 23. joulukuuta 2026, pyöristetyt arvot. Matkailuautolla varaa enemmän aikaa.",
+            "head": [
+              "Osuus",
+              "Matka",
+              "Ajoaika"
+            ],
+            "rows": [
+              [
+                "Tekaposta Twizeliin, Lake Pūkakin ohi",
+                "Noin 58 km",
+                "Noin 45 min"
+              ],
+              [
+                "Twizelistä Ōmāramaan",
+                "Noin 31 km",
+                "Noin 25 min"
+              ],
+              [
+                "Ōmāramasta Tarrasiin, Lindis Passin yli",
+                "Noin 78 km",
+                "Noin 1 h"
+              ],
+              [
+                "Tarrasista Wānakaan",
+                "Noin 36 km",
+                "Noin 30 min"
+              ],
+              [
+                "Tekaposta Wānakaan",
+                "Noin 201 km",
+                "Noin 2 h 35"
+              ],
+              [
+                "Tekaposta Wānakaan Cromwellin kautta",
+                "Noin 250 km",
+                "Noin 3 h 15"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Yhden päivän suunnitelma, joka toimii",
+          "body": [
+            "Lähde Tekaposta klo 9 mennessä, niin ehdit pysähtyä kunnolla ja olla silti Wānakassa iltapäivän puolivälissä. Pysähdy Lake Pūkakilla ihailemaan näkymää vuorelle, syö varhainen lounas Twizelin lähellä, tee sivuretki Clay Cliffsille Ōmāramasta ja aja sitten Lindis Passin yli yhteen menoon niin, että pysähdyt kuvaamaan lähellä huippua.",
+            "Jos haluat vain yhden pysähdyksen, valitse selkeänä päivänä Clay Cliffs ja sateisena lohitila. Jos kaupunkien välillä on kaksi yötä jaettavana, nuku yksi yö Tekapossa ja yksi Wānakassa ja aja välin läpi: välille ei tarvita yötä, ellet halua nähdä Aorakia. Tekapon leirintäoppaamme kattaa yön ennen lähtöä."
+          ],
+          "tips": [
+            "Lähde klo 9 mennessä",
+            "Kaksi pysähdystä riittää",
+            "Yötä ei tarvita matkalla"
+          ]
+        },
+        {
+          "heading": "Mihin pysähtyä Twizelin ja Ōmāraman välillä",
+          "body": [
+            "High Country Salmon, 3 km Twizelistä etelään State Highway 8:n varrella, on helppo ruokapysähdys. Voit ruokkia lohia, ostaa kalakaupasta tai syödä kelluvassa ravintolassa, joka on auki päivittäin klo 9 alkaen klo 20 asti. Kalakauppa ja kävijöiden aktiviteetit sulkeutuvat klo 19, ja joulupäivänä kaikki on kiinni.",
+            "Ōmārama Clay Cliffs on paras lyhyt kävelykohde tien lähellä: korkeita silttitorneja ja kapeita rotkoja, noin 15 minuutin ajomatkan päässä taajamasta Quailburn Roadia ja sitten päällystämätöntä Henburn Roadia pitkin. Ne ovat yksityismaalla, ja maksu on 5 $ autolta portilla olevaan rehellisyyslaatikkoon, joten ota mukaan käteistä. Polku on lyhyt mutta jatkuvasti nouseva, irtonaisella rinnesorralla ja soralla, eikä se sovi liikuntarajoitteisille. Tarkista vuokrasopimus, ennen kuin ajat vuokramatkailuautolla <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">sorapäällysteiselle tielle</a>.",
+            "Hot Tubs Ōmārama, State Highway 8:n varrella osoitteessa 29 Omarama Avenue, tarjoaa yksityisiä puulämmitteisiä porealtaita myöhäisaamusta iltaan. 90 minuutin vuoro maksaa 100 $ yhdeltä aikuiselta ja 120 $ kahdelta, ja jokaisesta alle 15-vuotiaasta lapsesta lisämaksu on 25 $, pyyhkeet sisältyvät hintaan. Se sopii paremmin illaksi, jos yövyt paikkakunnalla, kuin pysähdykseksi matkan varrella."
+          ],
+          "tips": [
+            "Lohitila: 3 km Twizelistä etelään",
+            "Clay Cliffs: 5 $ autolta, käteisellä",
+            "Porealtaat: 120 $ kahdelle"
+          ]
+        },
+        {
+          "heading": "Lindis Passin ylitys",
+          "body": [
+            "Lindis Pass on ajomatkan korkein kohta, 971 m korkea satula Ahuriri- ja Lindis-laaksojen välissä, ja syy, miksi monet valitsevat tämän tien. Kukkulat molemmin puolin ovat lumituppoheinän peitossa, ja ne kuuluvat valtatien vieressä olevaan suojelualueeseen. Useimmat pysähtyvät katsomaan ja ottamaan kuvan ennen jatkamista. Käytä kunnollista levennystä äläkä pysähdy mutkan piennarlle.",
+            "Lunta voi tulla milloin tahansa kylmempinä kuukausina, usein aivan tien reunaan asti. Tarkista NZTA:n Journey Planner samana aamuna, pidä talvella mukana lumiketjuja ja lue <a data-guide=\"winter-driving-new-zealand-campervan\">talviajoa</a> käsittelevä oppaamme, jos et ole koskaan asentanut niitä. Tammikuussa ongelma on todennäköisemmin helle ja häikäisy kuin jää, sillä avoimilla rinteillä ei ole varjoa.",
+            "Toisella puolella tie seuraa Lindis River -jokea alas Tarrasiin, jossa State Highway 8 jatkaa Cromwelliin ja State Highway 8A erkanee Wānakaan. Käänny Wānakaan. Queenstowniin menevät jatkavat Cromwelliin, ja sen puoliskon kattaa <a data-guide=\"tekapo-to-queenstown-drive-guide\">ajo-opas Tekaposta Queenstowniin</a>."
+          ],
+          "tips": [
+            "971 m satulassa",
+            "Tarkista NZTA talvella",
+            "Käänny Wānakaan Tarrasissa"
+          ]
+        },
+        {
+          "heading": "Leirit matkan varrella ja niiden hinnat",
+          "body": [
+            "Ilmaista yötä varten käytä DOC:n Ahuriri Bridge -leirintäaluetta, 3 km Ōmāramasta pohjoiseen State Highway 8:n vieressä. Siellä on 30 sähköttömää paikkaa pajujen alla, enintään neljä yötä, ei koiria eikä tulia, ja sorapäällysteinen pääsytie voi katketa tulvan vuoksi. DOC:n Lindis Pass Historic Hotel -leirintäalue on myös ilmainen, 16 paikkaa joen varrella, mutta sinne on 6 km kapeaa jyrkkää soratietä Old Faithful Roadilla, eikä se sovi isoille matkailuautoille.",
+            "Land Information New Zealandin Pines Camp Lake Pūkakin lähellä ottaa vain omavaraisia ajoneuvoja, joissa on vessat, ei telttoja, ei tulia eikä yli kolmea yötä kalenterikuukaudessa. Kunnan säännöt Twizelin ympäristössä on kuvattu <a data-guide=\"camping-in-twizel\">vapaan leiriytymisen oppaassamme Twizelissä</a>. Sähköä ja kuumia suihkuja puolimatkassa tarjoaa Ōmārama Top 10, ilmeinen valinta, ja Twizelin leirintäoppaamme vertailee puistoja ja aiemmin reitillä olevia DOC:n leirejä."
+          ],
+          "tips": [
+            "Ahuriri Bridge: ilmainen, teltat sallittu",
+            "Lindis-hotellin alue: ei isoille autoille",
+            "Pines Camp: vain itsenäisille ajoneuvoille"
+          ],
+          "table": {
+            "caption": "Hinta kahdelle aikuiselle yhdeltä yöltä. Lomapuistojen hinnat, joissa on summa, ovat 2. helmikuuta 2027 tai puiston julkaistu hinta, tarkistettu 23. joulukuuta 2026. Muut päivät poikkeavat.",
+            "head": [
+              "Leiri",
+              "Sijainti",
+              "Ilman sähköä",
+              "Sähköpaikka"
+            ],
+            "rows": [
+              [
+                "Pines Camp (LINZ)",
+                "Lake Pūkaki",
+                "Ilmainen, vain ajoneuvoille",
+                "Ei sähköä"
+              ],
+              [
+                "Ahuriri Bridge (DOC)",
+                "3 km Ōmāramasta pohjoiseen",
+                "Ilmainen",
+                "Ei sähköä"
+              ],
+              [
+                "Ōmārama Top 10",
+                "Ōmārama",
+                "59 $",
+                "68 $"
+              ],
+              [
+                "Lindis Pass Historic Hotel (DOC)",
+                "6 km SH8:lta",
+                "Ilmainen",
+                "Ei sähköä"
+              ],
+              [
+                "Albert Town -leirintäalue",
+                "Noin 6 km Wānakasta",
+                "Maksu sisäänkäynnillä",
+                "Ei sähköä"
+              ],
+              [
+                "Hampshire Holiday Parks, Wānaka",
+                "Kaupungissa",
+                "Kysy leirintäalueelta",
+                "80 $"
+              ],
+              [
+                "Outlet Camp",
+                "Noin 6 km Wānakasta",
+                "44 $",
+                "50 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Missä yöpyä Wānakaan saavuttuasi",
+          "body": [
+            "Valitse kaupungin lomapuisto, jos haluat kävellä illalliselle, Outlet Camp rauhallisempaan ja edullisempaan yöhön järven laskukohdan lähellä, ja Albert Town, jos otat oman veden mukaan ja haluat joen. Albert Townissa ei oteta varauksia: maksat EFTPOS-kortilla sisäänkäynnillä ja valitset paikan, eikä siellä ole sähköä eikä suihkua. Koirat ovat tervetulleita talutushihnassa.",
+            "Varaa lomapuistot etukäteen tammikuun loppua ja Waitangi-viikonloppua varten. Wānakan leirintäoppaamme vertailee puistoja, Glendhu Baytä, Lake Hāweaa ja DOC:n leirintäalueita koirasääntöineen. Itsenäisesti varustautuneiden matkailijoiden kannattaa lukea <a data-guide=\"freedom-camping-wanaka\">vapaan leiriytymisen opas Wānakassa</a> ennen yöpymispaikalle pysäköintiä.",
+            "Jos saapuessa on muutama tunti aikaa, kävele järven rantaa tai vie lapset Puzzling Worldiin, jossa sokkelo ja illuusiohuoneet maksavat yhteensä 32,50 $ aikuiselta, 23,50 $ lapselta 5 vuodesta 15 vuoteen ja 99 $ perheeltä, johon kuuluu kaksi aikuista ja kaksi lasta."
+          ],
+          "tips": [
+            "Kaupungin lomapuisto: illallinen kävellen",
+            "Albert Town: ei varauksia",
+            "Varaa etukäteen Waitangi-viikonlopuksi"
+          ]
+        },
+        {
+          "heading": "Aoraki Mount Cookin sivuretki ja matka toiseen suuntaan",
+          "body": [
+            "Aorakin lisääminen muuttaa lyhyen päivän pitkäksi: Tekaposta Wānakaan Aoraki Mount Cook Villagen kautta on noin 312 km ja 4 h ajoa autolla. Sisäänmenotie kulkee Lake Pūkakin vartta ja tulee takaisin samaa reittiä. Jos haluat kävellä myös Hooker Valleyn, lähde aikaisin tai yövy vuoren lähellä ja aja Wānakaan seuraavana päivänä. Oppaamme Christchurchista Tekapoon ja Aorakille kattaa alueen.",
+            "Wānakasta Tekapoon ajettaessa ajat ovat suunnilleen samat toiseen suuntaan. Wānakasta tie jatkuu myös pohjoiseen Makaroraan ja West Coastille, mitä seuraa Wānakan ja Haast Passin oppaamme, tai etelään Queenstowniin, mistä kerrotaan <a data-guide=\"queenstown-to-wanaka-drive-guide\">oppaassamme Queenstownista Wānakaan</a>."
+          ],
+          "tips": [
+            "Aoraki-sivuretki: 312 km, 4 h",
+            "Sama tie molempiin suuntiin",
+            "Haast ja Queenstown Wānakasta"
+          ]
+        },
+        {
+          "heading": "Tekaposta Wānakaan -matkan suunnittelu KiwiCampingissa",
+          "body": [
+            "Tekaposta Wānakaan KiwiCamping-kartta merkitsee, missä nukkua, olipa kyse <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuistosta</a> tai DOC:n kohteesta, ja missä tyhjentää säiliö. Lisää Tekapo, Twizel, Ōmārama ja Wānaka pysähdyksiksi järjestyksessä, niin matka näyttää jokaisen parin välisen etäisyyden ja ennusteen kullekin, mistä näet, minkä päivän kannattaa säästää Clay Cliffsille.",
+            "Se ei ota varauksia eikä ilmoita tiesulkuja, joten tee varaus kunkin puiston kautta ja tarkista NZTA ennen lähtöä. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Pysähdykset ajojärjestyksessä",
+            "Ennuste jokaiselle pysähdykselle",
+            "Tarkista tiesulut NZTA:sta"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kuinka kauan ajo Tekaposta Wānakaan kestää?",
+          "Noin 2 h 35 autolla ilman pysähdyksiä, noin 201 km State Highway 8:aa ja 8A:ta pitkin Twizelin, Ōmāraman, Lindis Passin ja Tarrasin kautta. Matkailuautolla varaa enemmän aikaa, ja suurin osa päivästä, jos pysähdyt Clay Cliffsillä ja lounaalle."
+        ],
+        [
+          "Onko ajo Tekaposta Wānakaan vaikea?",
+          "Ei kuivalla kesäsäällä. Tie on päällystetty valtatie, jossa on yksi korkea kohta, Lindis Pass 971 m. Lunta voi olla tien reunassa siellä suuren osan vuotta, joten tarkista NZTA:n Journey Planner ennen talviajoa."
+        ],
+        [
+          "Onko Tekaposta Wānakaan bussia?",
+          "Tarkista InterCityn varaussivulta oma päiväsi ja katso, vaihdatko matkalla. Tekapon pysäkki on Dark Sky Project -rakennuksen edessä osoitteessa 1 Motuariki Lane, ja Wānakassa bussi pysähtyy järven rannassa osoitteessa 100 Ardmore Street."
+        ],
+        [
+          "Voiko Tekapon ja Wānakan välillä leiriytyä ilmaiseksi?",
+          "Kyllä. DOC:n Ahuriri Bridge- ja Lindis Pass Historic Hotel -leirintäalueet ovat ilmaisia ja ottavat teltat, ja Pines Camp Lake Pūkakin lähellä on ilmainen itsenäisille ajoneuvoille. Yhdessäkään näistä kolmesta ei oteta varauksia."
+        ],
+        [
+          "Pitäisikö ajaa Wānakaan Mount Cookin kautta?",
+          "Vain, jos sinulla on yö varaa tai lähdet aikaisin. Aoraki Mount Cook Villageen menemällä päivästä tulee noin 312 km ja 4 tuntia ajoa autolla ennen mitään kävelyä."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMapin datalla (laskettu 23. joulukuuta 2026)"
+        },
+        {
+          "label": "High Country Salmon"
+        },
+        {
+          "label": "Waitaki tourism: Ōmārama Clay Cliffs"
+        },
+        {
+          "label": "Hot Tubs Ōmārama: hinnasto"
+        },
+        {
+          "label": "Tourism New Zealand: Lindis Pass"
+        },
+        {
+          "label": "DOC: Ahuriri Bridge -leirintäalue"
+        },
+        {
+          "label": "DOC: Lindis Pass Historic Hotel -leirintäalue"
+        },
+        {
+          "label": "LINZ: leirintäalueet Central Otagossa ja South Canterburyssa"
+        },
+        {
+          "label": "Ōmārama TOP 10 Holiday Park: verkkovaraus"
+        },
+        {
+          "label": "Hampshire Holiday Parks: Albert Town -leirintäalue"
+        },
+        {
+          "label": "Hampshire Holiday Parks, Wānaka: verkkovaraus"
+        },
+        {
+          "label": "Outlet Camp Wānaka"
+        },
+        {
+          "label": "Puzzling World: hinnat"
+        },
+        {
+          "label": "InterCity: bussi Tekaposta Queenstowniin (Tekapon pysäkki)"
+        },
+        {
+          "label": "InterCity: bussi Wānakasta Queenstowniin (Wānakan pysäkki)"
+        }
+      ]
+    },
+    "rotorua-to-wellington-drive-guide": {
+      "title": "Rotorualta Wellingtoniin 2027: 455 km Taupōn kautta, tauot ja leirintä",
+      "description": "Rotorualta Wellingtoniin on noin 455 km ja 6 h 20 min autolla Taupōn ja Desert Roadin kautta. Pysähdykset, puolimatkan yö, leirintähinnat, bussi ja Taupōsta Wellingtoniin.",
+      "region": "Pohjoissaari",
+      "imageAlt": "Sininen Rangitīkei-joki mutkittelee jyrkkien vihreiden ja kullanruskeiden kukkuloiden alla, horisontissa pitkä vuorijono",
+      "intro": "Rotorualta Wellingtoniin on noin 455 km ja 6 h 20 min autolla ilman pysähdyksiä: State Highway 5 Taupōon ja sieltä State Highway 1 Desert Roadin yli. Matkan voi ajaa yhdessä päivässä, jos lähtee ajoissa, mutta matkailuautolla tai lasten kanssa kannattaa suunnitella yö matkan varrelle. Rangitīkein kukkulaseudulla sijaitseva Mangaweka on melko lähellä puoliväliä.",
+      "sections": [
+        {
+          "heading": "Matka, ajoaika ja reitti",
+          "body": [
+            "Aja Taupōn kautta: State Highway 5 Rotorualta ja sitten State Highway 1 aina Wellingtoniin asti. Pelkästään Taupōsta matkaa on noin 370 km ja 5 tuntia autolla. Taulukon ajat olettavat vapaan tien ja ilman pysähdyksiä, joten lisää aikaa matkailuautolle, loma-ajan liikenteelle ja tietöille.",
+            "Napierin kautta kulkeva reitti on aivan eri matka: Rotorualta noin 540 km ja 7 h 30 min autolla, ja se kannattaa vain, jos yöpyy Hawke's Bayssä. Sitä puolta käsittelee <a data-guide=\"wellington-to-napier-drive-guide\">Wellingtonista Napieriin</a> -ajo-oppaamme."
+          ],
+          "tips": [
+            "SH5 Taupōon, sitten SH1",
+            "Noin 455 km",
+            "Taupōsta Wellingtoniin: 370 km"
+          ],
+          "table": {
+            "caption": "Autolla, OSRM-reititys OpenStreetMap-datasta laskettuna 23. joulukuuta 2026, pyöristetty. Osuudet summautuvat hieman kokonaismatkaa suuremmiksi, koska jokainen on pyöristetty.",
+            "head": [
+              "Osuus",
+              "Matka",
+              "Ajoaika"
+            ],
+            "rows": [
+              [
+                "Rotorualta Taupōon",
+                "Noin 83 km",
+                "Noin 1 h 10 min"
+              ],
+              [
+                "Taupōsta Tūrangiin",
+                "Noin 50 km",
+                "Noin 50 min"
+              ],
+              [
+                "Tūrangista Waiouruun (Desert Road)",
+                "Noin 63 km",
+                "Noin 50 min"
+              ],
+              [
+                "Waiourusta Taihapeen",
+                "Noin 30 km",
+                "Noin 25 min"
+              ],
+              [
+                "Taihapesta Bullsiin",
+                "Noin 81 km",
+                "Noin 1 h 5 min"
+              ],
+              [
+                "Bullsista Leviniin",
+                "Noin 56 km",
+                "Noin 45 min"
+              ],
+              [
+                "Levinistä Wellingtoniin",
+                "Noin 94 km",
+                "Noin 1 h 15 min"
+              ],
+              [
+                "Rotorualta Wellingtoniin",
+                "Noin 455 km",
+                "Noin 6 h 20 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Yksi päivä vai kaksi",
+          "body": [
+            "Aja matka yhdessä päivässä, jos olet autolla, kuljettajia on kaksi ja pääset lähtemään klo 8 mennessä. Perillä olet myöhään iltapäivällä, kun pidät lounastauon ja yhden lyhyen pysähdyksen. Matkailuautolla sama päivä voi venyä kahdeksaan tuntiin tai pidemmäksi, mikä on liian pitkä ensimmäiseksi ajokerraksi vasemmanpuoleisessa liikenteessä.",
+            "Kahden päivän matkalla vietä ensimmäinen aamu Rotorualta Taupōon johtavalla osuudella, yöpy Mangawekassa, noin 3 h 25 min ajomatkan päässä Rotorualta, ja saavu Wellingtoniin lounasaikaan. Jos sinun on ehdittävä lautalle, yöpy edellisenä yönä Kāpitin alueella tai Hutt Valleyssä sen sijaan, että ajaisit alas samana aamuna."
+          ],
+          "tips": [
+            "Yksi päivä: lähde klo 8 mennessä",
+            "Kaksi päivää: yöpy Mangawekassa",
+            "Lautta: yöpy lähellä edellisenä yönä"
+          ]
+        },
+        {
+          "heading": "Rotorualta Tūrangiin: mihin pysähtyä",
+          "body": [
+            "Pidä ensimmäinen osuus lyhyenä, ellei sinulla ole toista päivää, sillä Rotorua ja Taupō välisillä geotermisillä alueilla voi kulua kokonainen päivä. <a data-guide=\"rotorua-to-taupo-drive-guide\">Rotorualta Taupōon -ajo-oppaassamme</a> on Wai-O-Tapu, Waikite Valley, Huka Falls ja muut kohteet hintoineen.",
+            "Taupōn jälkeen tie seuraa järveä, ja se on hyvä paikka istahtaa kahville. Aivan Tūrangin eteläpuolella osoitteessa 257 State Highway 1 sijaitsevassa Tongariro National Trout Centressä on kalanviljelylaitos, vedenalainen katselukammio ja makean veden akvaario Tongariro-joen vieressä. Se on auki joka päivä klo 10 - 15, talvella maanantaisin suljettu, ja pääsylippu maksaa aikuiselta 22 $ ja lapselta 12 $. Täytä tankki Tūrangissa ennen kuin jatkat ylängölle."
+          ],
+          "tips": [
+            "Älä yritä nähdä kaikkea",
+            "Trout Centre: aikuinen 22 $",
+            "Tankkaa Tūrangissa"
+          ]
+        },
+        {
+          "heading": "Desert Road ja Waiouru",
+          "body": [
+            "Desert Road on 63 km pitkä osuus Tūrangista Waiouruun, avointa tupasruohotasankoa, ja selkeänä päivänä lännessä näkyy Ruapehu. Virallisia näköalapaikkoja ei ole, mutta tien varressa on levähdyslahtia ja piknikpaikkoja, joten käytä niitä tienpientareen sijaan.",
+            "Tie on korkealla ja alttiina, ja lumi ja jää voivat sulkea sen talvella. Se suljetaan myös tietöiden vuoksi: kesän kunnossapito piti sen kiinni noin kaksi kuukautta tammikuusta 2025 alkaen. Tarkista NZTA:n Journey Planner ajopäivän aamuna. Jos tie on suljettu, seuraa opastettua kiertotietä. Vuorten länsipuolen kautta Ohakunen kautta kiertäminen lisää matkaa noin 60 km ja noin 45 minuuttia autolla. <a data-guide=\"winter-driving-new-zealand-campervan\">Talviajo-oppaamme</a> käsittelee ketjuja ja jäätä.",
+            "Waiourussa National Army Museum Te Mata Toa on ajomatkan paras yksittäinen pysähdyspaikka sadepäivänä. Se on auki joka päivä klo 9 - 16.30 joulupäivää lukuun ottamatta, sen kahvila klo 8 - 16, ja omatoiminen sisäänpääsy maksaa aikuiselta 15 $, lapselta 5 $ ja perheeltä 35 $."
+          ],
+          "tips": [
+            "Ei virallisia näköalapaikkoja",
+            "Tarkista Journey Planner",
+            "Armeijamuseo: aikuinen 15 $"
+          ]
+        },
+        {
+          "heading": "Taihapesta Wellingtoniin",
+          "body": [
+            "Waiourun eteläpuolella tie laskeutuu Rangitīkein seudulle, Taihapen, hyvän lounaskaupungin, ja Mangawekan ohi ja edelleen Bullsiin. Bullsista State Highway 1 kulkee Sansonin ja Horowhenuan kautta Leviniin. Palmerston North jää itään, ja <a data-guide=\"manawatu-road-trip-camping\">Manawatūn automatkaoppaamme</a> perustelee, miksi sinne kannattaa poiketa, kun aikaa on.",
+            "Levinin ja Ōtakin välillä ajo on hidasta. NZTA rakentaa siellä uutta pikatietä 24 km:n matkalle, valmistuminen on määrä loppuvuonna 2029, ja nykyisellä tiellä on liikenteenohjausta ja nopeusrajoituksia. Vältä perjantai-iltapäiviä ja loma-viikonloppuja, kun ajat Wellingtoniin tai sieltä pois.",
+            "Kāpitilla Paraparaumun Southward Car Museumissa on yli 400 ajoneuvoa ja esinettä. Se on auki klo 9 - 16.30 pitkäperjantaita ja joulupäivää lukuun ottamatta, ja pääsylippu maksaa aikuiselta 23 $, lapselta 6 $ (ikä 5 - 15 vuotta) ja perheeltä 52 $ (kaksi aikuista ja enintään kolme lasta). Paekākārikista on kaupunkiin noin 50 km ja 40 minuuttia."
+          ],
+          "tips": [
+            "Lounas Taihapessa",
+            "Tietyöt Ōtakin ja Levinin välillä",
+            "Southward Car Museum: 23 $"
+          ]
+        },
+        {
+          "heading": "Missä leiriytyä Taupōn ja Wellingtonin välillä",
+          "body": [
+            "Puolimatkan yöksi mene Mangawekaan, noin 1 km State Highway 1:ltä Rangitīkei-joen varrella. Awastone on täydempi vaihtoehto: siellä on sähköpaikkoja, suihkut, keittiö ja kesäkahvila, eikä lemmikkejä oteta. Saman ylläpitäjän Mangaweka Campground on edullinen, paikat annetaan saapumisjärjestyksessä, lemmikit ovat tervetulleita ja suihkuista peritään maksu.",
+            "DOC:n Kaimanawa Road -leirintäalue on ilmainen vaihtoehto, 15 km Tūrangista etelään State Highway 1:ltä ja sitten 3,5 km ja kaksi käännöstä sorateitä pitkin. Siellä on 10 telttapaikkaa eikä vettä, joten ota omaa mukaan. Vapaalla leiriytymisellä Taupōn alueella on omat sääntönsä, jotka käydään läpi <a data-guide=\"freedom-camping-taupo\">Taupōn vapaata leiriytymistä käsittelevässä oppaassamme</a>. Wellingtonin päässä Wellingtonin leirintäoppaamme vertailee Hutt Valleyn, Poriruan ja Kāpitin lomapuistoja."
+          ],
+          "tips": [
+            "Puolimatka: Mangaweka",
+            "Ilmainen: Kaimanawa Road, ei vettä",
+            "Varaa etukäteen tammikuun lopulle"
+          ],
+          "table": {
+            "caption": "Hinta kahdelle aikuiselle yhdeltä yöltä, tarkistettu 23. joulukuuta 2026. Tongariro Junctionin hinta on tiistaille 16. helmikuuta 2027 ja Paekākārikin tiistaille 2. helmikuuta 2027; Mangawekan hinnat ovat julkaistuja hintoja. Muina päivinä hinnat poikkeavat.",
+            "head": [
+              "Leirintäpaikka",
+              "Sijainti",
+              "Sähköton paikka",
+              "Sähköpaikka"
+            ],
+            "rows": [
+              [
+                "Motutere Bay TOP 10",
+                "Lake Taupō, SH1:n varrella",
+                "Kysy leirintäalueelta",
+                "Kysy leirintäalueelta"
+              ],
+              [
+                "Kaimanawa Road (DOC)",
+                "Tūrangista etelään",
+                "Ilmainen",
+                "Ei sähköä"
+              ],
+              [
+                "Tongariro Junction",
+                "Tūrangi",
+                "46 $",
+                "60 $"
+              ],
+              [
+                "Awastone",
+                "Mangaweka",
+                "55 $",
+                "68 $"
+              ],
+              [
+                "Mangaweka Campground",
+                "Mangaweka",
+                "30 $",
+                "35 $"
+              ],
+              [
+                "Levin TOP 10",
+                "Levin",
+                "Kysy leirintäalueelta",
+                "Kysy leirintäalueelta"
+              ],
+              [
+                "Paekākāriki Holiday Park",
+                "Kāpiti Coast",
+                "50 $",
+                "50 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Bussilla, junalla tai lentäen",
+          "body": [
+            "Bussi on yksinkertaisin tapa ilman autoa. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> ajaa päivittäin Rotorualta Wellingtoniin, myös yöllä, ja suora matka kestää noin seitsemän tuntia; bussi lähtee osoitteesta 1167 Fenton Street i-SITEn edestä ja saapuu Wellington Railway Stationin laiturille 10. Taupōsta sen bussit lähtevät kävijäkeskuksesta osoitteessa 30 Tongariro Street.",
+            "Juna ei yllä Rotorualle eikä Taupōon. <a data-guide=\"auckland-to-wellington-drive-guide\">Aucklandista Wellingtoniin</a> kulkeva Northern Explorer pysähtyy Waimarino National Parkissa klo 13.10 ja Ohakunessa klo 13.40 maanantaisin, torstaisin ja lauantaisin ja saapuu Wellingtoniin varhain illalla. Se ei kulje ajanjaksolla, joka alkaa 25. joulukuuta 2026 ja päättyy 11. tammikuuta 2027. Air New Zealand lentää Rotorualta Wellingtoniin, mikä on nopein vaihtoehto, jos ajomatka ei kuulu lomaan."
+          ],
+          "tips": [
+            "Bussi: noin 7 tuntia",
+            "Juna: nouse kyytiin Ohakunessa",
+            "Lennot Rotorualta"
+          ]
+        },
+        {
+          "heading": "Rotorualta Wellingtoniin: matkan suunnittelu KiwiCampingissa",
+          "body": [
+            "KiwiCamping näyttää kartalla lomapuistot, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a> ja tyhjennyspisteet State Highway 1:n varrella. Kun lisäät matkaan Rotoruan, Taupōn, Mangawekan ja Wellingtonin järjestettyinä pysähdyksinä, näet kunkin välisen matkan ja kunkin pysähdyksen sääennusteen, mikä on hyödyllistä, kun ylänkö näyttää epävarmalta.",
+            "Se ei seuraa tiesulkuja eikä ota varauksia, joten tarkista tilanne NZTA:lta ja varaa paikka puistosta. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Pysähdykset ajojärjestyksessä",
+            "Sääennuste kullekin pysähdykselle",
+            "Tarkista sulut NZTA:lta"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kuinka kauan ajo Rotorualta Wellingtoniin kestää?",
+          "Noin 6 h 20 min autolla ilman pysähdyksiä, noin 455 km Taupōn ja Desert Roadin kautta. Tankkauksen, lounaan ja museon kanssa päivästä tulee pitkä, ja matkailuautolla matka kannattaa jakaa kahdelle päivälle."
+        ],
+        [
+          "Kuinka pitkä ajomatka Taupōsta Wellingtoniin on?",
+          "Noin 370 km ja 5 tuntia autolla ilman pysähdyksiä, State Highway 1:tä pitkin Tūrangin, Waiourun, Taihapen, Levinin ja Kāpitin kautta. Varaa matkailuautolla enemmän aikaa."
+        ],
+        [
+          "Missä kannattaa yöpyä Rotoruan ja Wellingtonin välillä?",
+          "Mangaweka on lähellä puoliväliä, noin 3 h 25 min Rotorualta ja 2 h 50 min Wellingtonista, ja siellä on kaksi joenvarren leirintäaluetta. Tūrangi sopii myöhäiseen lähtöön ja Kāpiti aikaiseen lauttaan."
+        ],
+        [
+          "Kulkeeko Rotorualta Wellingtoniin bussi?",
+          "Kyllä. InterCity ajaa päivittäin, myös yöllä, ja suora bussi kestää noin seitsemän tuntia osoitteesta 1167 Fenton Street Rotorualla Wellington Railway Stationille."
+        ],
+        [
+          "Kulkeeko Rotorualta Wellingtoniin juna?",
+          "Rotorualta tai Taupōsta ei lähde junaa. Aucklandista kulkevaan Northern Exploreriin voi nousta Waimarino National Parkissa tai Ohakunessa maanantaisin, torstaisin ja lauantaisin."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-datasta (laskettu 23. joulukuuta 2026)"
+        },
+        {
+          "label": "Love Taupō: Tongariro National Trout Centre"
+        },
+        {
+          "label": "DOC: Tongariro National Trout Centre"
+        },
+        {
+          "label": "Love Taupō: Desert Road"
+        },
+        {
+          "label": "NZTA: Desert Roadin sulku tammikuussa 2025"
+        },
+        {
+          "label": "National Army Museum Te Mata Toa"
+        },
+        {
+          "label": "NZTA: Ōtakista Levinin pohjoispuolelle"
+        },
+        {
+          "label": "Southward Car Museum"
+        },
+        {
+          "label": "DOC: Kaimanawa Road -leirintäalue"
+        },
+        {
+          "label": "Tongariro Junction: verkkovaraus"
+        },
+        {
+          "label": "Awastone ja Mangaweka: leirintäalueet"
+        },
+        {
+          "label": "Tourism New Zealand: Mangaweka Campground"
+        },
+        {
+          "label": "Paekākāriki Holiday Park: verkkovaraus"
+        },
+        {
+          "label": "InterCity: bussi Rotorualta Wellingtoniin"
+        },
+        {
+          "label": "InterCity: bussi Taupōsta Wellingtoniin"
+        },
+        {
+          "label": "Great Journeys: Northern Explorerin aikataulu"
+        },
+        {
+          "label": "Tourism New Zealand: Rotorua Airport"
         }
       ]
     }
