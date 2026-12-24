@@ -328,7 +328,9 @@
     "queenstown-to-te-anau-drive-guide": "離開皇后鎮前，先選好 Kingston、Mavora 或蒂阿瑙的其中一晚，用 <a>KiwiCamping App</a> 看每一站到下一站的距離。",
     "te-anau-to-milford-sound-drive-guide": "進山谷收不到訊號之前，先用 <a>KiwiCamping App</a> 把 Te Anau 的住宿和 Milford Road 的營地依行車順序排好。",
     "tekapo-to-wanaka-drive-guide": "在 <a>KiwiCamping App</a> 排好 Tekapo、Ōmārama 的 Clay Cliffs 岔路口和 Wānaka 的營地，出發前就能看到每一段路。",
-    "rotorua-to-wellington-drive-guide": "在 <a>KiwiCamping App</a> 裡依序排好 Rotorua、中途過夜的地點和 Wellington，就能看出每天實際要開多久。"
+    "rotorua-to-wellington-drive-guide": "在 <a>KiwiCamping App</a> 裡依序排好 Rotorua、中途過夜的地點和 Wellington，就能看出每天實際要開多久。",
+    "queen-charlotte-track-camping": "從 Picton 上船前，先在 <a>KiwiCamping App</a> 裡把下船地點和每個營地存成停靠點，並在備註寫上訂位編號。",
+    "fishing-licence-camping-new-zealand": "在 <a>KiwiCamping App</a> 的地圖上找鱒魚水域或海浪海灘旁的營地，再存起來，並把執照日期寫在備註裡。"
   },
   "pages": {
     "support": {
@@ -48295,6 +48297,595 @@
         },
         {
           "label": "Tourism New Zealand：Rotorua Airport"
+        }
+      ]
+    },
+    "queen-charlotte-track-camping": {
+      "title": "Queen Charlotte 步道露營 2027：DOC 營地、通行證與船費",
+      "description": "Queen Charlotte 步道沿線有六個 DOC 營地，每位成人每晚 $10 紐幣至 $15 紐幣，全部都要事先預訂。怎麼選營地、土地通行證、船班，以及兩個人住四晚的花費。",
+      "region": "馬爾堡",
+      "imageAlt": "從 Queen Charlotte 步道高處俯瞰 Marlborough Sounds 的碧綠海灣，前景是樹蕨，後方是林木覆蓋的山脊",
+      "intro": "Queen Charlotte 步道全程都可以露營，位在 Marlborough Sounds：DOC 沿著 73.5 公里的步道設有六個營地，每位成人每晚 $10 紐幣至 $15 紐幣，每一個都必須預訂。從 Picton 搭船到起點 Meretoto/Ship Cove，再一路往鎮上方向走到 Anakiwa。",
+      "sections": [
+        {
+          "heading": "Queen Charlotte 步道營地",
+          "body": [
+            "Bay of Many Coves 和 Black Rock 要早訂，因為各只有約 10 個帳篷營位。DOC 的六個營地都有廁所和供水，但都沒有烹飪設施，也不會替沒訂位就直接來的人保留位子。Meretoto/Ship Cove 本身不能露營。",
+            "5 至 17 歲的孩童在 $10 紐幣的營地每晚 $5 紐幣，未滿 5 歲免費。Cowshed Bay 成人每晚 $15 紐幣，孩童 $5 紐幣，有冷水淋浴。DOC Campsite Pass（營地通行證）六個營地都適用。請在線上預訂，因為用電話或到遊客中心訂位要加收 $10 紐幣手續費。",
+            "Bay of Many Coves 和 Black Rock 位在山脊上。水是從遮蔽棚屋頂收集的雨水，未經處理，夏天乾燥時可能不夠用甚至用完，所以抵達時要自己帶水。",
+            "Mistletoe Bay Eco Village 是比較舒適的選擇。有超過 40 個無電營位、營地廚房，熱水淋浴 4 分鐘 $2 紐幣。成人每晚 $24 紐幣、孩童（5 至 15 歲）$12 紐幣；12 月 15 日至 2 月 15 日和假日期間，每個營位最低收費 $48 紐幣，單人走步道者除外。營地沒有電，也不收狗。"
+          ],
+          "tips": [
+            "每一晚 DOC 營地都要預訂",
+            "Ship Cove 不能露營",
+            "山脊營地要自備飲水"
+          ],
+          "table": {
+            "caption": "沿步道由北到南的營地。成人每晚費用，2026 年 12 月 23 日查詢；帳篷數量為 DOC 的概略數字。船運行李指 Beachcomber 的船可以把行李送到該營地。",
+            "head": [
+              "營地",
+              "成人每晚",
+              "帳篷營位",
+              "烹飪棚",
+              "船運行李"
+            ],
+            "rows": [
+              [
+                "Schoolhouse Bay（DOC）",
+                "$10 紐幣",
+                "約 15 個",
+                "沒有",
+                "沒有"
+              ],
+              [
+                "Camp Bay（DOC）",
+                "$10 紐幣",
+                "約 20 個",
+                "有",
+                "有"
+              ],
+              [
+                "Bay of Many Coves（DOC）",
+                "$10 紐幣",
+                "約 10 個",
+                "有",
+                "沒有"
+              ],
+              [
+                "Black Rock（DOC）",
+                "$10 紐幣",
+                "約 10 個",
+                "有",
+                "沒有"
+              ],
+              [
+                "Cowshed Bay（DOC）",
+                "$15 紐幣",
+                "約 30 個",
+                "有",
+                "有，在 Torea 碼頭"
+              ],
+              [
+                "Davies Bay（DOC）",
+                "$10 紐幣",
+                "約 25 個",
+                "有",
+                "沒有"
+              ],
+              [
+                "Mistletoe Bay（私人）",
+                "$24 紐幣",
+                "超過 40 個",
+                "營地廚房",
+                "有"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "四晚健行行程",
+          "body": [
+            "想睡帳篷又不想有太累的一天，就由北往南走五天，所有東西自己背。第一天刻意排得短：要留時間給船班、Ship Cove 的瀑布步道，以及翻到 Resolution Bay 的山路。",
+            "第四天可以改變主意。Cowshed Bay 在 Torea Saddle 下方 700 公尺的步道盡頭，隔天早上還得爬回來，所以直接走到 Mistletoe Bay 可以省掉這段繞路，還有熱水澡。如果你想住 DOC 營地收尾，Davies Bay 離 Anakiwa 約一小時路程，有可以安全游泳的海灘。"
+          ],
+          "tips": [
+            "最長的一天約 22 公里",
+            "第一天走得短",
+            "裝備自己背"
+          ],
+          "table": {
+            "caption": "距離與時間取自 DOC 的步道網頁，第四天是把各路段加總得出。DOC 表示時間是以走得慢的人為準。",
+            "head": [
+              "天",
+              "路段",
+              "時間",
+              "住宿"
+            ],
+            "rows": [
+              [
+                "1",
+                "Ship Cove 到 Resolution Bay，4.5 公里",
+                "約 2 小時",
+                "Schoolhouse Bay"
+              ],
+              [
+                "2",
+                "Resolution Bay 到 Camp Bay，22 公里",
+                "約 7 小時",
+                "Camp Bay"
+              ],
+              [
+                "3",
+                "Camp Bay 沿山脊到 Black Rock",
+                "約 6 小時",
+                "Black Rock"
+              ],
+              [
+                "4",
+                "Black Rock 翻過 Torea Saddle 到 Mistletoe Bay",
+                "約 6 小時",
+                "Mistletoe Bay"
+              ],
+              [
+                "5",
+                "Mistletoe Bay 到 Anakiwa，12.5 公里",
+                "約 4 小時",
+                "回家或回 Picton"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "改背日用小背包健行",
+          "body": [
+            "可以請船把帳篷運過去，但只送到部分營地，而且這樣每天會走得更長。Beachcomber 的行李運送點有 Camp Bay、經 Torea 碼頭的 Cowshed Bay，以及 Mistletoe Bay，Schoolhouse Bay、Bay of Many Coves、Black Rock 和 Davies Bay 則不送。",
+            "三晚版本是 Camp Bay，接著 Cowshed Bay，再來 Mistletoe Bay。問題在第一天，從 Ship Cove 出發約 26.5 公里、9 小時，之後沿山脊再走約 24.5 公里、8 小時。適合體力好又搭第一班船出發的人。覺得太硬，就自己背背包，照上面的行程走。",
+            "Beachcomber 的步道通行證附帶每人一件未滿 20 公斤的行李，只由北往南運送，並表示冬季縮減班次時可能不提供這項服務。"
+          ],
+          "tips": [
+            "Camp Bay、Cowshed Bay、Mistletoe Bay",
+            "每人一件，未滿 20 公斤",
+            "行李只由北往南運"
+          ]
+        },
+        {
+          "heading": "水上計程船：到 Ship Cove 和回程",
+          "body": [
+            "早上從 Picton 搭船到 Ship Cove，約一個半小時，同時預訂 Anakiwa 的接送。Ship Cove 沒有公路可到，想走完整條步道，船是唯一不能省的一段。",
+            "Beachcomber 的 Great Track and Pack Pass 成人 $150 紐幣起，兒童（5 至 14 歲）$83 紐幣，含來回交通和上述行李運送。10 月 1 日至 4 月 30 日早上 8 點從 Picton 出發，全年也有早上 9 點的班次，列出的接送船下午 3 點 30 分從 Anakiwa 出發。Cougar Line 的 Round Trip Track Pass 成人 $155 紐幣，兒童（2 至 15 歲）$77.50 紐幣，含每日行李運送，單車單程加收 $15 紐幣。",
+            "Anakiwa 也有公路可到，從 Picton 開車約 30 分鐘，兩地之間有定時班次和隨叫巴士。如果你第五天從 Mistletoe Bay 出發，要趕下午 3 點 30 分的船，最晚上午中段就要動身，免得慢慢爬坡而錯過船。"
+          ],
+          "tips": [
+            "Ship Cove 沒有公路",
+            "兩端一起預訂",
+            "最後一天留 4 小時"
+          ]
+        },
+        {
+          "heading": "Queen Charlotte 步道通行證",
+          "body": [
+            "到達 Kenepuru Saddle 之前，要先買 Queen Charlotte Track Land Cooperative 的通行證，因為從那裡到 Torea Saddle、Te Mahia Saddle 和 Anakiwa 之間，步道會穿過私有土地。一天 $25 紐幣，連續最多 5 天 $50 紐幣，整季 $75 紐幣，在學兒童免費。",
+            "走全程的話，買 $50 紐幣的多日通行證就對了。通行證付的是通行和步道維護費，不含露營，船票也不包含。可在線上或合作社的 App 購買，也可在 Picton i-SITE 遊客中心、Cougar Line 和步道沿線部分地點購買。",
+            "北段從 Ship Cove 到 Kenepuru Saddle 不需要通行證，所以從 Ship Cove 走到 Endeavour Inlet 的單日健行，只要付船費。"
+          ],
+          "tips": [
+            "$50 紐幣可用最多 5 天",
+            "在學兒童免費",
+            "船票不含"
+          ]
+        },
+        {
+          "heading": "兩個人露營要花多少",
+          "body": [
+            "四晚行程兩位成人約 $508 紐幣，餐費另計。其中露營 $108 紐幣（三晚 DOC 營地每晚兩人 $20 紐幣，另外 Mistletoe Bay 一晚 $48 紐幣），兩張多日土地通行證 $100 紐幣，兩張 Beachcomber 步道通行證 $300 紐幣。",
+            "含行李運送的三晚方案約 $498 紐幣：露營 $98 紐幣，土地通行證同樣 $100 紐幣，船費 $300 紐幣。選這個省不了多少錢，所以看你一天想走多遠來決定。如果搭 Cougar Line，兩種總額都要多 $10 紐幣。",
+            "住旅館是比較貴的走法。Furneaux Lodge、Punga Cove、Ngahere Hou 和 Portage Resort 都是步道沿線有床位的地方，價格各自訂定，請依你的日期逐一確認。"
+          ],
+          "tips": [
+            "兩人四晚約 $508 紐幣",
+            "露營只是小頭",
+            "船費才是大頭"
+          ]
+        },
+        {
+          "heading": "難易度、出發時間與要帶什麼",
+          "body": [
+            "步道是長而不陡，體能中等、把天數留足就可以走。最高點低於 500 公尺，但有崎嶇、多石又陡的下坡路段，下雨後黏土路面會變滑。",
+            "全年開放。夏天溫暖、人多、適合游泳，秋天溫暖又比較安靜。DOC 表示 12 月 1 日至 2 月 28 日和國定假日連假要提早很久預訂。夏末和秋天山毛櫸上常有黃蜂，被螫會出問題的人要帶抗組織胺。",
+            "所有水都要處理，包括 DOC 營地水龍頭的水，DOC 表示那不能直接喝：要過濾、消毒或煮沸 3 分鐘。不可生營火，要自備攜帶式爐具，火災危險極高時部分路段可能封閉。步道上完全沒有垃圾桶。",
+            "登山車騎士要 2 至 3 天。步道自己的網站說全年開放單車，但 DOC 的印刷手冊顯示 Ship Cove 到 Kenepuru Saddle 這段在 12 月 1 日至 2 月 28 日禁止單車，所以夏天要騎這一端前，先問 DOC 或 Picton i-SITE 遊客中心。"
+          ],
+          "tips": [
+            "DOC 營地的水要先處理",
+            "只能用爐具，不可生火",
+            "垃圾要自己帶走"
+          ]
+        },
+        {
+          "heading": "單日健行與露營車停哪裡",
+          "body": [
+            "如果五天太長，可以走 Anakiwa 到 Davies Bay，來回共約兩小時、走起來輕鬆，走的是舊騎馬小徑，不用船也不用通行證。想走久一點，可搭船到 Ship Cove，再走到 Endeavour Inlet 頂端，步行約 5 個半小時；或從 Torea Bay 走到 Mistletoe Bay，約 3 小時，這段需要通行證。",
+            "開露營車的話，上船前先安排好。Smiths Farm <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> 在 Queen Charlotte Drive 上、靠近 Anakiwa 這端，無電營位每晚 $25 紐幣起，有電營位每晚 $28 紐幣起，事先詢問的話可以安排從 Anakiwa 碼頭接送。DOC 的 Whatamango Bay 營地離渡輪碼頭 15 分鐘，成人 $15 紐幣。",
+            "不要打算睡在 Picton 的停車場，我們的<a data-guide=\"freedom-camping-picton\">Picton 自由露營</a>指南有說明。如果剛下渡輪，請看庫克海峽渡輪指南；之後要往西走的話，Picton 到 Nelson 的車程指南比較了兩條路。"
+          ],
+          "tips": [
+            "Davies Bay：輕鬆又不用通行證",
+            "Smiths Farm 靠近 Anakiwa",
+            "Picton 停車場不能過夜"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 規劃步道",
+          "body": [
+            "KiwiCamping 把 Picton 和 Sounds 一帶的 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 營地</a>和度假營地放在同一張地圖上，每晚落在哪裡一目了然。可以存成行程的停靠點，加上日期和備註，例如船班時間和訂位編號，出發前也能查看各地的天氣預報。",
+            "App 不提供訂位，也不通報步道封閉，所以營地要向 DOC 預訂，前一天再到 DOC 的步道網頁查看坍方和警示。這是 iPhone App。"
+          ],
+          "tips": [
+            "營地在同一張地圖上",
+            "每一站的日期與備註",
+            "DOC 營地向 DOC 預訂"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Queen Charlotte 步道可以露營嗎？",
+          "可以。DOC 在步道上設有六個營地，分別是 Schoolhouse Bay、Camp Bay、Bay of Many Coves、Black Rock、Cowshed Bay 和 Davies Bay，全年任何時候都必須預訂。Mistletoe Bay Eco Village 另有私營營地。"
+        ],
+        [
+          "Queen Charlotte 步道要花多少錢？",
+          "步道本身不收預訂費，但兩位成人要付私有土地通行證、露營和船費。走四晚的話，用 DOC 營地、Mistletoe Bay 和每位成人 $150 紐幣的船票，兩人約 $508 紐幣，餐費另計。"
+        ],
+        [
+          "走 Queen Charlotte 步道需要通行證嗎？",
+          "需要。Kenepuru Saddle 到 Anakiwa 之間穿過私有土地，要買 Queen Charlotte Track Land Cooperative 的通行證。一天 $25 紐幣，連續最多 5 天 $50 紐幣，整季 $75 紐幣，在學兒童免費。"
+        ],
+        [
+          "走完 Queen Charlotte 步道要多久？",
+          "多數人用 3 至 5 天走完從 Meretoto/Ship Cove 到 Anakiwa 的 73.5 公里。住 DOC 營地的話，五天四晚可以讓每天都在約 7 小時以內。"
+        ],
+        [
+          "Queen Charlotte 步道可以帶狗嗎？",
+          "只有 Anakiwa 到 Davies Bay 之間可以，要繫繩，並持有 Nelson Visitor Centre 核發的 DOC 許可證。步道其他路段不准帶狗。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC：Queen Charlotte 步道"
+        },
+        {
+          "label": "DOC：Queen Charlotte 步道手冊"
+        },
+        {
+          "label": "DOC：Schoolhouse Bay 營地"
+        },
+        {
+          "label": "DOC：Camp Bay 營地"
+        },
+        {
+          "label": "DOC：Bay of Many Coves 營地"
+        },
+        {
+          "label": "DOC：Black Rock 營地"
+        },
+        {
+          "label": "DOC：Cowshed Bay 營地"
+        },
+        {
+          "label": "DOC：Davies Bay 營地"
+        },
+        {
+          "label": "DOC：Whatamango Bay 營地"
+        },
+        {
+          "label": "Queen Charlotte Track Land Cooperative：購買通行證"
+        },
+        {
+          "label": "Queen Charlotte 步道：須知"
+        },
+        {
+          "label": "Beachcomber Cruises：Great Track and Pack Pass"
+        },
+        {
+          "label": "Cougar Line：Round Trip Track Pass"
+        },
+        {
+          "label": "Mistletoe Bay Eco Village：露營"
+        },
+        {
+          "label": "Smiths Farm Holiday Park"
+        }
+      ]
+    },
+    "fishing-licence-camping-new-zealand": {
+      "title": "紐西蘭釣魚執照 2027：誰需要、費用與哪裡露營",
+      "description": "紐西蘭海釣不需要執照。釣鱒魚和鮭魚，居民一天 $25 紐幣，訪客 $39 紐幣，Taupō 另有專屬執照。附規定與水邊營地。",
+      "region": "紐西蘭",
+      "imageAlt": "從後方看兩位釣客，在 Waiuku 附近 Parkinsons Lake 的小木碼頭上釣魚，後方是紐西蘭朱蕉和綠色山丘",
+      "intro": "在紐西蘭海釣不需要執照，但在湖泊和河川釣鱒魚、鮭魚和其他遊釣魚類就要有。居民成人一天 $25 紐幣，訪客 $39 紐幣；Taupō 釣魚區有自己的執照，由紐西蘭保育部（DOC）發售。",
+      "sections": [
+        {
+          "heading": "在紐西蘭釣魚需要執照嗎？",
+          "body": [
+            "要看釣哪裡的水。海釣不需要執照，但捕撈數量上限、體長下限和禁漁規定照樣適用。在湖泊和河川釣遊釣魚類，不分年齡人人都要有執照，可以是自己的，也可以是家庭執照，但主要持有人要在場。",
+            "Fish & Game 在全國大部分地區發售執照。Lake Taupō 一帶由 DOC 管理，Fish & Game 的執照在那裡不能用。拿錯執照釣魚，視同沒有執照。",
+            "釣魚或攜帶已組裝好的釣具時，執照都要隨身帶著，管理員要求時就出示。手機裡的 PDF 可以，但要另外帶有照片的身分證件。執照不代表可以穿越私人土地，穿過農場去河邊前，先問地主。"
+          ],
+          "tips": [
+            "海釣：不需執照",
+            "湖泊與河川：需要執照",
+            "Taupō：DOC 執照"
+          ]
+        },
+        {
+          "heading": "2026/27 釣魚執照費用",
+          "body": [
+            "整季執照居民成人 $158 紐幣，訪客 $273 紐幣，效期到 2027 年 9 月 30 日。訪客（非居民）只能選一天或整季，居民還有三天、九天、家庭和單一區域的選項。",
+            "居民指紐西蘭公民，或持居留、學生或工作簽證的人，買執照前 12 個月內至少住滿六個月，而且主要住所在這裡。年齡以 10 月 1 日為準，所以 11 月滿 12 歲的孩子，這一季仍算 11 歲。"
+          ],
+          "tips": [
+            "季節到 2027 年 9 月 30 日結束",
+            "訪客：一天或整季",
+            "年齡以 10 月 1 日計"
+          ],
+          "table": {
+            "caption": "Fish & Game 2026/27 季執照，2026 年 12 月 23 日查閱。青少年指 12 至 17 歲，兒童指 11 歲以下。",
+            "head": [
+              "執照",
+              "居民",
+              "訪客（非居民）"
+            ],
+            "rows": [
+              [
+                "成人，一天",
+                "$25 紐幣",
+                "$39 紐幣"
+              ],
+              [
+                "成人，三天",
+                "$57 紐幣",
+                "不販售"
+              ],
+              [
+                "成人，九天",
+                "$111 紐幣",
+                "不販售"
+              ],
+              [
+                "成人，整季",
+                "$158 紐幣",
+                "$273 紐幣"
+              ],
+              [
+                "成人，單一區域，整季",
+                "$127 紐幣",
+                "不販售"
+              ],
+              [
+                "家庭，整季",
+                "$207 紐幣",
+                "不販售"
+              ],
+              [
+                "青少年，一天",
+                "$6 紐幣",
+                "$24 紐幣"
+              ],
+              [
+                "青少年，整季",
+                "$31 紐幣",
+                "$52 紐幣"
+              ],
+              [
+                "兒童，整季",
+                "免費",
+                "$52 紐幣"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "露營旅行該買哪種執照",
+          "body": [
+            "算釣魚的天數，不是露營的晚數。連假的居民該買 $57 紐幣的三天執照，因為三個單日要 $75 紐幣；連續六到九天，就買 $111 紐幣的九天執照。兩位成人連假合計要付 $114 紐幣。",
+            "訪客釣到大約一週前都買單日票就好，因為七天每天 $39 紐幣，合計 $273 紐幣，等於整季票價。兩位訪客成人釣三天，單日執照共 $234 紐幣。",
+            "居民夫妻帶一到四名 18 歲以下的子女或孫子女，可買 $207 紐幣的家庭執照。$127 紐幣的單一區域執照適合只在住家附近釣魚的居民，跨出區域界線就不能用。執照不能退費。"
+          ],
+          "tips": [
+            "連假：三天執照",
+            "訪客：約一週內買單日票",
+            "不能退費"
+          ]
+        },
+        {
+          "heading": "Lake Taupō 的釣魚執照",
+          "body": [
+            "在 Lake Taupō 和流入湖的河川釣魚，要買 DOC 的 Taupō 執照，包含 Tongariro。此區還涵蓋到 Huka Falls 為止的 Waikato River、Lake Kuratau、Moawhango 和 Otamangakau。",
+            "24 小時執照成人 $23 紐幣，兒童 $5 紐幣。一週 $49 紐幣，非居民 $89 紐幣；整季 $105 紐幣，非居民 $169 紐幣，年長者 $90 紐幣，兒童 $13.50 紐幣，最多四名兒童的家庭 $159 紐幣。季節從 7 月 1 日到 6 月 30 日，這裡的兒童指 7 月 1 日當天未滿 18 歲。",
+            "執照透過 DOC 的線上商店販售，所以開到沒訊號的地方前先買好。Lake Rotoaira 有自己的執照。我們的 Taupō 露營指南介紹住哪裡，Taupō 的<a data-guide=\"freedom-camping-new-zealand-guide\">自由露營</a>則介紹免費和便宜的地點。"
+          ],
+          "tips": [
+            "包含 Tongariro River",
+            "出發前先上網購買",
+            "Rotoaira 另有執照"
+          ]
+        },
+        {
+          "heading": "指定水域與入海鮭魚",
+          "body": [
+            "少數河川和入海鮭魚漁場，除了整季執照，還要再買一張。指定水域是一小批釣客壓力大、多半位於偏遠山區的河川，分布在 Wellington、Nelson/Marlborough、West Coast、North Canterbury、Otago 和 Southland 地區。",
+            "居民買一個地區的指定水域季節執照 $5 紐幣。訪客在那些河川每釣一天 $40 紐幣，每個地區最多五天，而且要先有整季執照。",
+            "在 North Canterbury 和 Central South Island，釣入海鮭魚的人還要買 $5 紐幣的入海鮭魚執照。2026/27 年整季只能留一尾入海鮭魚，留下之後就不能再釣鮭魚。"
+          ],
+          "tips": [
+            "需要整季執照",
+            "訪客：每天 $40 紐幣",
+            "每季一尾入海鮭魚"
+          ]
+        },
+        {
+          "heading": "海釣：不需執照，但有規定",
+          "body": [
+            "每次都要查所在地區的規定，因為各處海岸不同，而且常常更新。紐西蘭初級產業部（MPI）的 NZ Fishing Rules app（iPhone 和 Android 都有）和地區網頁，列有每日捕撈上限、最小體長和禁漁規定。",
+            "禁漁規定常讓露營的人吃虧。Marlborough Sounds 的藍鱈每年 9 月 1 日至隔年 1 月 10 日不可捕撈，Karikari Peninsula 的 Maitai Bay 則實施 rāhui（傳統禁採令），不能釣魚也不能採集海鮮，儘管 DOC 在海灘上設有營地。採貝類前，先查 MPI 列出的不安全地點，也要記得販售或交換捕獲物是違法的。"
+          ],
+          "tips": [
+            "每趟都查當地捕撈上限",
+            "Maitai Bay 禁止釣魚",
+            "捕獲物絕不能賣"
+          ]
+        },
+        {
+          "heading": "可釣魚的營地",
+          "body": [
+            "想在帳篷附近釣湖，選 Rotorua 附近的 Lake Ōkāreka 或 Lake Rerewhakaaitu；想在 Nelson Lakes 用船，選 Lake Rotoiti；想釣海浪，選 Uretiti 或 Waikawau Bay，那裡不需要執照。DOC 的費用按成人人數計，兩個人要付雙倍。",
+            "Lake Ōkāreka 離 Rotorua 15 分鐘，需要 Fish & Game Eastern 執照，長度超過 6 公尺的車輛放不下。Rerewhakaaitu 釣況不錯，但飲用水要自備。Lake Rotoiti 的 West Bay 從 11 月下旬開放到 4 月底，St Arnaud 旁的 Kerr Bay 全年開放，有電營位夏季每位成人 $30 紐幣。",
+            "夏天的 DOC 營地要早訂。下列營地 5 至 17 歲的孩子付成人價的一半，Rotorua 湖區的營地不能帶狗。我們的南島湖畔露營指南和<a data-guide=\"best-beach-campsites-new-zealand\">海灘營地指南</a>有更多資訊。"
+          ],
+          "tips": [
+            "Ōkāreka：車長上限 6 公尺",
+            "夏天要先訂",
+            "海浪營地不需執照"
+          ],
+          "table": {
+            "caption": "釣魚水域旁的 DOC 營地，成人每晚費用，2026 年 12 月 23 日查閱。夏季可能適用旺季價。",
+            "head": [
+              "營地",
+              "水域",
+              "成人每晚"
+            ],
+            "rows": [
+              [
+                "Rerewhakaaitu, Brett Road",
+                "Lake Rerewhakaaitu，鱒魚執照",
+                "$15 紐幣"
+              ],
+              [
+                "Lake Ōkāreka",
+                "Lake Ōkāreka，鱒魚執照",
+                "$18 紐幣"
+              ],
+              [
+                "West Bay",
+                "Lake Rotoiti，有船隻下水坡道",
+                "$20 紐幣"
+              ],
+              [
+                "Kerr Bay",
+                "Lake Rotoiti，有船隻下水坡道",
+                "夏季 $27 紐幣，有電營位 $30 紐幣"
+              ],
+              [
+                "Uretiti Beach",
+                "海浪海灘，Northland",
+                "$18 紐幣"
+              ],
+              [
+                "Waikawau Bay",
+                "海灘與河口灣，科羅曼德",
+                "$18 紐幣（12 月 26 日至 2 月 8 日為 $20 紐幣）"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "白飯魚與釣具清潔",
+          "body": [
+            "白飯魚是原生幼魚，不是遊釣魚類，所以重點是 DOC 的漁期，而不是 Fish & Game 的執照。漁期從 9 月 1 日到 10 月 30 日，其他時間捕撈白飯魚一律禁止。",
+            "在湖泊和河川之間移動時，每次都要對碰過水的所有東西做 Check, Clean, Dry（檢查、清潔、晾乾），才不會把水草和藻類從一個營地帶到下一個。清潔後讓釣具內外摸起來都乾，再多放 48 小時才能再用。船和獨木舟也一樣，包括會積水的地方。"
+          ],
+          "tips": [
+            "白飯魚：9 月 1 日至 10 月 30 日",
+            "換水域要檢查、清潔、晾乾",
+            "晾乾 48 小時"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 找釣魚營地",
+          "body": [
+            "KiwiCamping 在地圖上顯示 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 營地</a>和度假營地，決定去哪裡釣魚前，可以先找出湖邊或海灘旁的營地。把營地存成行程的停靠點，執照日期寫在備註，再查每一站的天氣預報。",
+            "App 不販售執照，也沒有列出釣魚規定，所以執照要向 Fish & Game 或 DOC 購買，海釣規定則查 MPI。這是一款 iPhone App。"
+          ],
+          "tips": [
+            "水邊營地一張地圖看完",
+            "執照日期寫在備註",
+            "執照向官方購買"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "在紐西蘭釣魚需要執照嗎？",
+          "海釣不用。釣鱒魚、鮭魚等淡水遊釣魚類就要，向 Fish & Game 購買；Taupō 釣魚區則向 DOC 購買。"
+        ],
+        [
+          "遊客在紐西蘭釣魚執照要多少錢？",
+          "Fish & Game 的非居民成人執照，一天 $39 紐幣，整季（2026/27）$273 紐幣。在 Taupō 區，DOC 對訪客收一週 $89 紐幣或整季 $169 紐幣，成人 24 小時執照則是 $23 紐幣。"
+        ],
+        [
+          "小孩需要釣魚執照嗎？",
+          "釣鱒魚和鮭魚需要。11 歲以下的居民兒童可領免費的 Fish & Game 執照，但仍須持有；12 至 17 歲的居民整季 $31 紐幣或一天 $6 紐幣；訪客兒童整季 $52 紐幣或一天 $24 紐幣。"
+        ],
+        [
+          "可以在網路上買釣魚執照嗎？",
+          "可以。Fish & Game 在線上、各地區辦公室，以及釣具店和戶外用品店等代理處販售執照，DOC 的 Taupō 執照則在自己的線上商店販售。"
+        ],
+        [
+          "一張執照可以全國通用嗎？",
+          "Local Area 以外的 Fish & Game 執照涵蓋 Taupō 區以外的所有地區，Taupō 區要用 DOC 的執照。部分河川，以及 North Canterbury 和 Central South Island 的入海鮭魚，還要另外加買一張。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Fish & Game：一般釣魚執照資訊"
+        },
+        {
+          "label": "Fish & Game：購買 2026/27 釣魚執照"
+        },
+        {
+          "label": "Fish & Game：指定水域執照"
+        },
+        {
+          "label": "Fish & Game：2026/27 入海鮭魚漁期"
+        },
+        {
+          "label": "Fish & Game：入海鮭魚常見問題"
+        },
+        {
+          "label": "Fish & Game：Check Clean Dry"
+        },
+        {
+          "label": "DOC：Taupō 釣魚執照與費用"
+        },
+        {
+          "label": "DOC：捕撈白飯魚"
+        },
+        {
+          "label": "MPI：釣魚規定"
+        },
+        {
+          "label": "MPI：Challenger 地區釣魚規定"
+        },
+        {
+          "label": "DOC：Maitai Bay 營地"
+        },
+        {
+          "label": "DOC：Lake Ōkāreka 營地"
+        },
+        {
+          "label": "DOC：Rerewhakaaitu, Brett Road 營地"
+        },
+        {
+          "label": "DOC：West Bay 營地"
+        },
+        {
+          "label": "DOC：Kerr Bay 營地"
+        },
+        {
+          "label": "DOC：Uretiti Beach 營地"
+        },
+        {
+          "label": "DOC：Waikawau Bay 營地"
         }
       ]
     }

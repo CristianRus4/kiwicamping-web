@@ -328,7 +328,9 @@
     "queenstown-to-te-anau-drive-guide": "Kingston, Mavora, 테아나우 중 하룻밤을 퀸스타운을 떠나기 전에 정하세요. <a>KiwiCamping 앱</a>이 각 장소에서 다음 장소까지의 거리를 보여 줘요.",
     "te-anau-to-milford-sound-drive-guide": "계곡으로 들어가 신호가 끊기기 전에 <a>KiwiCamping 앱</a>으로 테아나우에서 보낼 하룻밤과 Milford Road 캠핑장을 운전 순서대로 정리해 두세요.",
     "tekapo-to-wanaka-drive-guide": "Tekapo, Ōmārama의 Clay Cliffs 갈림길, Wānaka에서 머물 캠핑장을 <a>KiwiCamping 앱</a>에 넣고 출발 전에 구간별로 확인하세요.",
-    "rotorua-to-wellington-drive-guide": "<a>KiwiCamping 앱</a>에 로토루아, 중간 숙박지, 웰링턴을 순서대로 넣어 하루 일정이 실제로 얼마나 걸리는지 확인하세요."
+    "rotorua-to-wellington-drive-guide": "<a>KiwiCamping 앱</a>에 로토루아, 중간 숙박지, 웰링턴을 순서대로 넣어 하루 일정이 실제로 얼마나 걸리는지 확인하세요.",
+    "queen-charlotte-track-camping": "Picton에서 출항하기 전에 보트 하차 지점과 각 캠핑장을 <a>KiwiCamping 앱</a>의 경유지로 표시하고, 메모에 예약 번호를 적어 두세요.",
+    "fishing-licence-camping-new-zealand": "<a>KiwiCamping 앱</a>의 지도에서 송어 낚시터나 파도 낚시 해변 옆 캠핑장을 찾아, 메모에 면허 날짜를 적어 저장하세요."
   },
   "pages": {
     "support": {
@@ -48241,6 +48243,595 @@
         },
         {
           "label": "Tourism New Zealand: Rotorua Airport"
+        }
+      ]
+    },
+    "queen-charlotte-track-camping": {
+      "title": "Queen Charlotte 트랙 캠핑 2027: DOC 캠핑장, 패스, 보트 요금",
+      "description": "Queen Charlotte 트랙에는 성인 1박 $10에서 $15인 DOC 캠핑장이 6곳 있고, 모두 미리 예약해야 해요. 어디서 묵을지, 랜드 패스, 보트, 2인 4박 비용을 담았어요.",
+      "region": "Marlborough",
+      "imageAlt": "Queen Charlotte 트랙 높은 곳에서 내려다본 Marlborough Sounds의 청록빛 만, 앞쪽의 나무고사리와 뒤쪽의 숲 능선",
+      "intro": "Marlborough Sounds의 Queen Charlotte 트랙은 전 구간을 캠핑하며 걸을 수 있어요. DOC 캠핑장 6곳이 73.5 km 구간에 있고 성인 1박 $10에서 $15이며, 모두 예약해야 해요. 보트로 Picton에서 시작점인 Meretoto/Ship Cove까지 이동한 뒤, 마을 방향으로 걸어 Anakiwa까지 가요.",
+      "sections": [
+        {
+          "heading": "Queen Charlotte 트랙 캠핑장",
+          "body": [
+            "Bay of Many Coves와 Black Rock은 텐트 자리가 각각 약 10개뿐이니 일찍 예약하세요. DOC 캠핑장 6곳 모두 화장실과 물 공급 시설이 있고, 조리 시설은 없어요. 예약 없이 찾아오는 사람을 위한 자리는 남겨 두지 않아요. Meretoto/Ship Cove 자체에서는 캠핑할 수 없어요.",
+            "$10 캠핑장에서 5세에서 17세 어린이는 1박 $5이고, 5세 미만은 무료예요. Cowshed Bay는 성인 $15, 어린이 $5이고 찬물 샤워가 있어요. DOC Campsite Pass는 6곳 모두에서 쓸 수 있어요. 온라인으로 예약하세요. 전화나 방문자 센터에서 예약하면 수수료 $10이 붙어요.",
+            "Bay of Many Coves와 Black Rock은 능선 위에 있어요. 물은 쉼터 지붕에서 받은 빗물이라 정수되지 않았고, 건조한 여름에는 모자라거나 끊길 수 있으니 물을 직접 가져가세요.",
+            "Mistletoe Bay Eco Village는 편하게 지내기 좋은 곳이에요. 전기 없는 사이트가 40곳 넘게 있고, 캠프 키친이 있으며 온수 샤워는 4분에 $2예요. 성인은 $24이고 5세에서 15세 어린이는 $12예요. 12월 15일부터 2월 15일까지와 공휴일에는 사이트당 최소 $48이고, 트랙을 혼자 걷는 사람은 예외예요. 전기는 없고 반려견은 받지 않아요."
+          ],
+          "tips": [
+            "DOC 숙박은 모두 예약하기",
+            "Ship Cove에서는 캠핑 불가",
+            "능선 캠핑장에는 물 챙겨 가기"
+          ],
+          "table": {
+            "caption": "트랙을 따라 북쪽에서 남쪽 순서로 정리한 캠핑장이에요. 요금은 성인 1박 기준이고 2026년 12월 23일에 확인했어요. 텐트 수는 DOC가 밝힌 대략적인 수치예요. ‘보트 짐 운송’은 Beachcomber 보트가 그곳까지 짐을 내려 줄 수 있다는 뜻이에요.",
+            "head": [
+              "캠핑장",
+              "성인 1박",
+              "텐트 자리",
+              "조리 쉼터",
+              "보트 짐 운송"
+            ],
+            "rows": [
+              [
+                "Schoolhouse Bay(DOC)",
+                "$10",
+                "약 15",
+                "없음",
+                "불가"
+              ],
+              [
+                "Camp Bay(DOC)",
+                "$10",
+                "약 20",
+                "있음",
+                "가능"
+              ],
+              [
+                "Bay of Many Coves(DOC)",
+                "$10",
+                "약 10",
+                "있음",
+                "불가"
+              ],
+              [
+                "Black Rock(DOC)",
+                "$10",
+                "약 10",
+                "있음",
+                "불가"
+              ],
+              [
+                "Cowshed Bay(DOC)",
+                "$15",
+                "약 30",
+                "있음",
+                "가능, Torea 선착장"
+              ],
+              [
+                "Davies Bay(DOC)",
+                "$10",
+                "약 25",
+                "있음",
+                "불가"
+              ],
+              [
+                "Mistletoe Bay(민영)",
+                "$24",
+                "40곳 초과",
+                "캠프 키친",
+                "가능"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "4박 도보 일정",
+          "body": [
+            "텐트에서 자면서 하루 일정이 너무 길지 않게 걷고 싶다면, 짐을 모두 지고 북쪽에서 남쪽으로 5일에 걸쳐 걸어요. 첫날은 일부러 짧게 잡았어요. 보트 시간, Ship Cove 폭포 산책, Resolution Bay로 넘어가는 오르막을 위한 여유예요.",
+            "넷째 날에는 계획을 바꿀 수 있어요. Cowshed Bay는 Torea Saddle에서 700 m 내려가는 길이고 아침에 다시 올라와야 해요. 그래서 Mistletoe Bay까지 계속 가면 돌아가는 수고를 덜고 온수 샤워도 할 수 있어요. DOC 캠핑장에서 마무리하고 싶다면 Davies Bay가 Anakiwa에서 약 1시간 전이고, 안전하게 수영할 수 있는 해변이 있어요."
+          ],
+          "tips": [
+            "하루 최장 약 22 km",
+            "짧은 첫날",
+            "장비는 직접 짊어지기"
+          ],
+          "table": {
+            "caption": "거리와 시간은 DOC 트랙 페이지를 따랐고, 넷째 날은 구간별 수치를 더했어요. DOC는 표기 시간이 느리게 걷는 사람 기준에 가깝다고 해요.",
+            "head": [
+              "일차",
+              "구간",
+              "시간",
+              "숙박"
+            ],
+            "rows": [
+              [
+                "1",
+                "Ship Cove에서 Resolution Bay까지, 4.5 km",
+                "약 2시간",
+                "Schoolhouse Bay"
+              ],
+              [
+                "2",
+                "Resolution Bay에서 Camp Bay까지, 22 km",
+                "약 7시간",
+                "Camp Bay"
+              ],
+              [
+                "3",
+                "Camp Bay에서 능선을 따라 Black Rock까지",
+                "약 6시간",
+                "Black Rock"
+              ],
+              [
+                "4",
+                "Black Rock에서 Torea Saddle을 넘어 Mistletoe Bay까지",
+                "약 6시간",
+                "Mistletoe Bay"
+              ],
+              [
+                "5",
+                "Mistletoe Bay에서 Anakiwa까지, 12.5 km",
+                "약 4시간",
+                "귀가 또는 Picton"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "데이팩만 메고 걷기",
+          "body": [
+            "보트가 텐트를 대신 옮겨 줄 수도 있지만 일부 캠핑장만 가능하고, 그만큼 하루 거리가 길어져요. Beachcomber는 Camp Bay, Torea 선착장을 거쳐 Cowshed Bay, Mistletoe Bay로 짐을 옮겨 주고, Schoolhouse Bay, Bay of Many Coves, Black Rock, Davies Bay로는 옮기지 않아요.",
+            "3박 버전은 Camp Bay, Cowshed Bay, Mistletoe Bay 순서예요. 문제는 첫날로, Ship Cove에서 약 26.5 km, 9시간을 걸어요. 다음 날은 능선을 따라 약 24.5 km, 8시간이에요. 첫 보트로 출발하는 체력 좋은 도보 여행자에게 맞는 일정이에요. 부담스럽다면 짐을 지고 위의 일정으로 가세요.",
+            "Beachcomber는 트랙 패스에 1인당 20 kg 미만 가방 1개를 포함하고, 짐은 북쪽에서 남쪽으로만 옮겨요. 겨울 감축 운항 시간표에서는 이 서비스가 운행하지 않을 수 있다고 안내해요."
+          ],
+          "tips": [
+            "Camp Bay, Cowshed Bay, Mistletoe Bay",
+            "1인당 가방 1개, 20 kg 미만",
+            "짐은 북쪽에서 남쪽으로만"
+          ]
+        },
+        {
+          "heading": "수상 택시: Ship Cove로 가고 돌아오기",
+          "body": [
+            "아침 보트를 타고 Picton에서 Ship Cove까지 약 1시간 30분 가요. Anakiwa에서 돌아오는 픽업도 함께 예약하세요. Ship Cove로 가는 도로는 없어서, 전 구간을 걷고 싶다면 보트는 건너뛸 수 없는 부분이에요.",
+            "Beachcomber의 Great Track and Pack Pass는 성인 $150부터이고 5세에서 14세 어린이는 $83부터예요. 왕복 교통과 위의 짐 운송이 포함돼요. Picton 출발은 10월 1일부터 4월 30일까지는 오전 8시, 연중 운행은 오전 9시이고, 안내된 픽업은 Anakiwa에서 오후 3시 30분에 떠나요. Cougar Line의 Round Trip Track Pass는 성인 $155이고 2세에서 15세 어린이는 $77.50이에요. 매일 짐 운송이 포함되며 자전거는 편도 $15가 추가돼요.",
+            "Anakiwa는 도로로도 갈 수 있어요. Picton에서 차로 약 30분이고, 정기 버스와 예약형 버스가 두 곳 사이를 다녀요. Mistletoe Bay에서 출발하는 5일째에 오후 3시 30분 보트를 탄다면, 느린 오르막 때문에 놓치지 않도록 오전 중반까지는 출발하세요."
+          ],
+          "tips": [
+            "Ship Cove로 가는 도로 없음",
+            "양쪽 구간을 함께 예약하기",
+            "마지막 날은 4시간 잡기"
+          ]
+        },
+        {
+          "heading": "Queen Charlotte 트랙 패스",
+          "body": [
+            "Kenepuru Saddle에 닿기 전에 Queen Charlotte Track Land Cooperative 패스를 사세요. 그곳과 Torea Saddle, Te Mahia Saddle, Anakiwa 사이에서 트랙이 사유지를 지나기 때문이에요. 요금은 1일권 $25, 연속 5일권 $50, 시즌권 $75이고, 학교 다니는 어린이는 무료예요.",
+            "전 구간을 걷는다면 $50짜리 다일 패스가 맞아요. 이 패스는 캠핑이 아니라 통행과 트랙 관리 비용이고, 보트 요금에는 포함되지 않아요. 온라인이나 협동조합 앱, Picton i-SITE, Cougar Line, 트랙 일부 장소에서 살 수 있어요.",
+            "북쪽 구간인 Ship Cove에서 Kenepuru Saddle까지는 패스가 필요 없어요. 그래서 Ship Cove에서 Endeavour Inlet까지 당일 도보는 보트 요금만 들어요."
+          ],
+          "tips": [
+            "$50로 최대 5일",
+            "학교 다니는 어린이 무료",
+            "보트 요금에 미포함"
+          ]
+        },
+        {
+          "heading": "2인 캠핑 비용",
+          "body": [
+            "4박 일정 기준으로 성인 2명이면 식비를 빼고 약 $508을 잡으세요. 캠핑이 $108(DOC 3박은 2인 1박 $20씩, Mistletoe Bay는 $48), 2인 다일 랜드 패스가 $100, Beachcomber 트랙 패스 2인이 $300이에요.",
+            "짐 운송을 쓰는 3박 일정은 약 $498이에요. 캠핑 $98, 같은 랜드 패스 $100, 보트 $300이에요. 이 일정을 골라도 아끼는 돈은 얼마 안 되니, 하루에 얼마나 걸을지로 고르세요. Cougar Line 요금을 쓰면 어느 쪽이든 합계가 $10 높아요.",
+            "롯지는 더 비싼 방법이에요. Furneaux Lodge, Punga Cove, Ngahere Hou, Portage Resort 등 트랙 곳곳에 침대가 있는 숙소가 있고 요금은 각자 정하니, 날짜별로 확인하세요."
+          ],
+          "tips": [
+            "2인 4박 약 $508",
+            "캠핑은 작은 비중",
+            "큰 비용은 보트"
+          ]
+        },
+        {
+          "heading": "난이도, 시기, 준비물",
+          "body": [
+            "트랙은 가파르기보다 길어서, 일정을 넉넉히 잡으면 보통 체력으로 충분해요. 가장 높은 곳도 500 m 미만이지만 거칠고 바위투성이거나 가파른 내리막이 있고, 비가 오면 점토질 길이 미끄러워요.",
+            "연중 열려 있어요. 여름은 따뜻하고 붐비며 수영하기 좋고, 가을은 따뜻하고 더 한적해요. DOC는 12월 1일부터 2월 28일까지와 공휴일 연휴 주말에는 훨씬 일찍 예약하라고 안내해요. 늦여름과 가을에는 너도밤나무에 말벌이 많으니, 벌에 쏘이면 문제가 되는 사람은 항히스타민제를 챙기세요.",
+            "DOC 캠핑장 수도꼭지 물을 포함해 모든 물은 처리하세요. DOC는 그대로 마시면 안전하지 않다고 하니, 여과하거나 정수하거나 3분간 끓이세요. 모닥불은 금지라 휴대용 조리기를 가져와야 하고, 산불 위험이 극심하면 일부 구간이 닫힐 수 있어요. 트랙 어디에도 쓰레기통이 없어요.",
+            "산악자전거는 2일에서 3일 걸려요. 트랙 공식 웹사이트는 연중 자전거 통행이 가능하다고 하지만, DOC 인쇄 안내서에는 Ship Cove에서 Kenepuru Saddle 구간이 12월 1일부터 2월 28일까지 자전거 통행 금지로 나와 있어요. 여름에 그 구간을 타기 전에 DOC나 Picton i-SITE에 물어보세요."
+          ],
+          "tips": [
+            "DOC 캠핑장 수돗물은 처리하기",
+            "조리기만 사용, 모닥불 금지",
+            "쓰레기는 가져 나오기"
+          ]
+        },
+        {
+          "heading": "당일 도보와 캠퍼밴 주차",
+          "body": [
+            "5일이 길다면 Anakiwa에서 Davies Bay까지 걸어 보세요. 옛 승마길이라 보트도 패스도 필요 없고 왕복 2시간이면 돼요. 더 긴 하루를 원하면 보트로 Ship Cove에 가서 Endeavour Inlet 끝까지 걸어요. 도보로 약 5시간 30분이에요. 아니면 Torea Bay에서 Mistletoe Bay까지 약 3시간 걷는데, 이 경우에는 패스가 필요해요.",
+            "캠퍼밴이라면 출항 전에 정리해 두세요. Smiths Farm <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>는 Anakiwa 쪽에 가까운 Queen Charlotte Drive에 있고, 전기 없는 사이트는 1박 $25부터, 전기 사이트는 1박 $28부터예요. 미리 부탁하면 Anakiwa 선착장에서 태워 줄 수도 있어요. DOC의 Whatamango Bay 캠핑장은 페리 터미널에서 15분 거리이고 성인 $15예요.",
+            "Picton 주차장에서 자는 건 계획하지 마세요. <a data-guide=\"freedom-camping-picton\">Picton 프리덤 캠핑</a> 가이드에 설명이 있어요. 페리에서 막 내렸다면 Cook Strait 페리 가이드를 읽어 보세요. 이후 서쪽으로 간다면 Picton에서 Nelson까지의 드라이브 글이 두 도로를 비교해 줘요."
+          ],
+          "tips": [
+            "Davies Bay: 쉽고 패스 불필요",
+            "Smiths Farm은 Anakiwa 근처",
+            "Picton 주차장에서 숙박 금지"
+          ]
+        },
+        {
+          "heading": "KiwiCamping으로 트랙 계획하기",
+          "body": [
+            "KiwiCamping은 Picton과 Marlborough Sounds 일대의 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 캠핑장</a>과 홀리데이 파크를 지도 한 장에 보여 줘서, 밤마다 어디서 묵는지 볼 수 있어요. 보트 시간과 예약 번호 같은 메모와 날짜를 넣어 여행의 경유지로 저장하고, 출발 전에 장소별 일기예보를 확인하세요.",
+            "예약을 받거나 트랙 폐쇄를 알려 주지는 않아요. 캠핑장은 DOC에서 예약하고, 하루 전에 DOC 트랙 페이지에서 산사태와 공지를 확인하세요. iPhone 앱이에요."
+          ],
+          "tips": [
+            "한 지도에 캠핑장 모아 보기",
+            "경유지마다 날짜와 메모",
+            "DOC 사이트는 DOC에서 예약"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Queen Charlotte 트랙에서 캠핑할 수 있나요?",
+          "네. DOC가 트랙에서 Schoolhouse Bay, Camp Bay, Bay of Many Coves, Black Rock, Cowshed Bay, Davies Bay 캠핑장 6곳을 운영하고, 연중 언제든 모두 예약해야 해요. Mistletoe Bay Eco Village에는 민영 캠핑장도 있어요."
+        ],
+        [
+          "Queen Charlotte 트랙 비용은 얼마인가요?",
+          "트랙 자체에 예약 수수료는 없지만, 성인 2명은 민간 랜드 패스, 캠핑, 보트 요금을 내요. DOC 캠핑장, Mistletoe Bay, 성인 $150짜리 보트로 4박을 걸으면 식비 제외 2인 약 $508이에요."
+        ],
+        [
+          "Queen Charlotte 트랙에 패스가 필요한가요?",
+          "Kenepuru Saddle과 Anakiwa 사이 사유지를 지나려면 Queen Charlotte Track Land Cooperative 패스가 필요해요. 1일권 $25, 연속 5일권 $50, 시즌권 $75이고, 학교 다니는 어린이는 무료예요."
+        ],
+        [
+          "Queen Charlotte 트랙을 걷는 데 얼마나 걸리나요?",
+          "Meretoto/Ship Cove에서 Anakiwa까지 73.5 km를 대부분 3일에서 5일에 걸어요. DOC 캠핑장을 이용하면 5일 4박으로 하루 약 7시간 이하로 끝나요."
+        ],
+        [
+          "Queen Charlotte 트랙에 반려견을 데려가도 되나요?",
+          "Anakiwa와 Davies Bay 사이에서만 가능해요. 목줄을 하고 Nelson Visitor Centre에서 받은 DOC 허가증이 있어야 해요. 트랙의 나머지 구간에는 반려견을 데려갈 수 없어요."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Queen Charlotte 트랙"
+        },
+        {
+          "label": "DOC: Queen Charlotte 트랙 안내서"
+        },
+        {
+          "label": "DOC: Schoolhouse Bay 캠핑장"
+        },
+        {
+          "label": "DOC: Camp Bay 캠핑장"
+        },
+        {
+          "label": "DOC: Bay of Many Coves 캠핑장"
+        },
+        {
+          "label": "DOC: Black Rock 캠핑장"
+        },
+        {
+          "label": "DOC: Cowshed Bay 캠핑장"
+        },
+        {
+          "label": "DOC: Davies Bay 캠핑장"
+        },
+        {
+          "label": "DOC: Whatamango Bay 캠핑장"
+        },
+        {
+          "label": "Queen Charlotte Track Land Cooperative: 패스 구매"
+        },
+        {
+          "label": "Queen Charlotte 트랙: 알아 둘 점"
+        },
+        {
+          "label": "Beachcomber Cruises: Great Track and Pack Pass"
+        },
+        {
+          "label": "Cougar Line: Round Trip Track Pass"
+        },
+        {
+          "label": "Mistletoe Bay Eco Village: 캠핑"
+        },
+        {
+          "label": "Smiths Farm Holiday Park"
+        }
+      ]
+    },
+    "fishing-licence-camping-new-zealand": {
+      "title": "뉴질랜드 낚시 면허 2027: 필요한 사람, 요금, 캠핑할 곳",
+      "description": "뉴질랜드에서 바다낚시는 면허가 필요 없어요. 송어와 연어는 1일권이 거주자 $25, 방문객 $39이고 타우포는 면허가 따로 있어요. 규정과 물가 캠핑장까지 담았어요.",
+      "region": "뉴질랜드",
+      "imageAlt": "Waiuku 근처 Parkinsons Lake의 작은 나무 부두에서 낚시하는 낚시꾼 두 명의 뒷모습, 뒤로 양배추나무와 푸른 언덕이 보여요",
+      "intro": "뉴질랜드에서 바다낚시는 면허가 필요 없지만, 호수와 강에서 송어, 연어 등 스포츠 피시를 낚으려면 면허가 있어야 해요. 성인 1일권은 거주자 $25, 방문객 $39예요. 타우포(Taupō) 낚시 구역은 뉴질랜드 자연보호부(DOC)가 면허를 따로 발급해요.",
+      "sections": [
+        {
+          "heading": "뉴질랜드에서 낚시 면허가 필요한가요?",
+          "body": [
+            "낚시하는 물에 따라 달라요. 바다낚시는 면허가 필요 없지만 하루 허용량, 최소 크기, 금지 구역 규정은 그대로 적용돼요. 호수와 강에서 스포츠 피시를 낚으려면 나이와 상관없이 누구나 본인 면허나, 대표 소지자가 함께 있는 가족 면허가 있어야 해요.",
+            "대부분 지역의 면허는 Fish & Game에서 팔아요. 타우포 호수 구역은 DOC가 관리하고 Fish & Game 면허는 통하지 않아요. 잘못된 면허로 낚시하면 면허 없이 낚시한 것과 똑같이 취급돼요.",
+            "낚시할 때나 조립한 장비를 들고 있을 때는 늘 면허를 지니고, 레인저가 요청하면 보여 주세요. 사진이 있는 신분증을 함께 지니면 휴대폰 속 PDF도 괜찮아요. 면허가 있어도 사유지를 지나갈 수 있는 건 아니니, 농장을 지나 강으로 가기 전에 주인에게 먼저 물어보세요."
+          ],
+          "tips": [
+            "바다: 면허 불필요",
+            "호수와 강: 면허 필요",
+            "타우포: DOC 면허"
+          ]
+        },
+        {
+          "heading": "2026/27 낚시 면허 요금",
+          "body": [
+            "시즌 전체 면허는 거주 성인 $158, 방문객 $273이고 2027년 9월 30일까지 유효해요. 방문객(비거주자)은 1일권이나 시즌권만 고를 수 있어요. 거주자는 3일권, 9일권, 가족권, 1개 지역권도 선택할 수 있어요.",
+            "거주자는 뉴질랜드 시민권자, 또는 거주, 학생, 취업 비자로 구매 전 12개월 중 6개월 이상 뉴질랜드에 살았고 주된 거주지가 이곳인 사람이에요. 나이는 10월 1일을 기준으로 해요. 그래서 11월에 12세가 되는 아이도 그 시즌에는 11세로 쳐요."
+          ],
+          "tips": [
+            "시즌은 2027년 9월 30일에 끝나요",
+            "방문객: 1일권 또는 시즌권",
+            "나이는 10월 1일 기준"
+          ],
+          "table": {
+            "caption": "2026/27 시즌 Fish & Game 면허예요. 2026년 12월 23일에 확인했어요. 주니어는 12세부터 17세까지, 어린이는 11세 이하예요.",
+            "head": [
+              "면허",
+              "거주자",
+              "방문객(비거주자)"
+            ],
+            "rows": [
+              [
+                "성인 1일",
+                "$25",
+                "$39"
+              ],
+              [
+                "성인 3일",
+                "$57",
+                "판매 안 함"
+              ],
+              [
+                "성인 9일",
+                "$111",
+                "판매 안 함"
+              ],
+              [
+                "성인 시즌 전체",
+                "$158",
+                "$273"
+              ],
+              [
+                "성인 1개 지역 시즌 전체",
+                "$127",
+                "판매 안 함"
+              ],
+              [
+                "가족 시즌 전체",
+                "$207",
+                "판매 안 함"
+              ],
+              [
+                "주니어 1일",
+                "$6",
+                "$24"
+              ],
+              [
+                "주니어 시즌 전체",
+                "$31",
+                "$52"
+              ],
+              [
+                "어린이 시즌 전체",
+                "무료",
+                "$52"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "캠핑 여행에 맞는 면허",
+          "body": [
+            "캠핑 박수가 아니라 낚시하는 날수를 세세요. 연휴에 낚시하는 거주자는 $57짜리 3일권이 알맞아요. 1일권 3장은 $75예요. 6일에서 9일 연속이면 $111짜리 9일권이 맞아요. 성인 두 명이 연휴에 낚시하면 둘이 합쳐 $114예요.",
+            "방문객은 낚시 일수가 1주일 정도 될 때까지는 1일권을 사세요. 하루 $39씩 7일이면 $273으로 시즌권 가격과 같아요. 성인 방문객 두 명이 3일 낚시하면 1일권으로 $234예요.",
+            "18세 미만 자녀나 손주가 1명에서 4명인 거주자 부부는 $207짜리 가족 면허를 사면 돼요. $127짜리 1개 지역 면허는 집 근처에서만 낚시하는 거주자에게 맞고, 지역 경계를 넘으면 쓸 수 없어요. 면허는 환불이 안 돼요."
+          ],
+          "tips": [
+            "연휴: 3일권",
+            "방문객: 1주일 안팎까지는 1일권",
+            "환불 불가"
+          ]
+        },
+        {
+          "heading": "타우포 호수 낚시 면허",
+          "body": [
+            "타우포 호수와 호수로 흘러드는 강에서는 DOC 타우포 면허를 사세요. Tongariro 강도 여기에 들어가요. 이 구역에는 Huka Falls까지 이어지는 Waikato River, Kuratau 호수, Moawhango, Otamangakau도 포함돼요.",
+            "24시간권은 성인 $23, 어린이 $5예요. 1주일권은 $49이고 비거주자는 $89예요. 시즌권은 $105이고, 비거주자는 $169, 시니어는 $90, 어린이는 $13.50, 자녀 4명까지 포함하는 가족권은 $159예요. 시즌은 7월 1일부터 6월 30일까지이고, 여기서 어린이는 7월 1일 기준 18세 미만이에요.",
+            "면허는 DOC 온라인 스토어에서 팔아요. 전파가 안 잡히는 곳으로 운전해 가기 전에 미리 사세요. Rotoaira 호수는 면허가 따로 있어요. 머물 곳은 타우포 캠핑 가이드에서, 무료나 저렴한 곳은 타우포 <a data-guide=\"freedom-camping-new-zealand-guide\">프리덤 캠핑</a> 가이드에서 볼 수 있어요."
+          ],
+          "tips": [
+            "Tongariro River 포함",
+            "출발 전에 온라인으로 구매",
+            "Rotoaira는 별도"
+          ]
+        },
+        {
+          "heading": "지정 수역과 바다 회유 연어",
+          "body": [
+            "일부 강과 바다 회유 연어 낚시터는 시즌 전체 면허에 더해 두 번째 면허가 필요해요. 지정 수역은 Wellington, Nelson/Marlborough, West Coast, North Canterbury, Otago와 Southland 지역에 있는, 낚시꾼이 몰리는 오지 위주의 소수 강이에요.",
+            "거주자는 지역별 지정 수역 시즌 면허를 $5에 사요. 방문객은 해당 강에서 하루 $40이고 지역당 최대 5일까지예요. 먼저 시즌 면허가 있어야 해요.",
+            "North Canterbury와 Central South Island에서 바다 회유 연어를 낚으려면 $5짜리 바다 회유 연어 면허도 필요해요. 2026/27 시즌에는 시즌 전체에 바다 회유 연어를 1마리만 가져갈 수 있고, 가져간 뒤에는 연어 낚시를 멈춰야 해요."
+          ],
+          "tips": [
+            "시즌 전체 면허 필요",
+            "방문객: 하루 $40",
+            "시즌당 바다 회유 연어 1마리"
+          ]
+        },
+        {
+          "heading": "바다낚시: 면허는 없지만 규정은 있어요",
+          "body": [
+            "머무는 지역의 규정을 매번 확인하세요. 해안마다 다르고 자주 바뀌어요. MPI가 낸 NZ Fishing Rules 앱(iPhone, Android용)과 지역별 페이지에서 하루 허용량, 최소 크기, 금지 구역을 볼 수 있어요.",
+            "금지 구역 때문에 곤란해지는 캠퍼가 많아요. Marlborough Sounds의 블루 코드는 매년 9월 1일부터 1월 10일까지 잡을 수 없어요. Karikari Peninsula의 Maitai Bay는 라후이(rāhui)가 걸려 있어서, 해변에 DOC 캠핑장이 있어도 낚시와 해산물 채취가 안 돼요. 조개를 채취하기 전에 안전하지 않은 장소를 정리한 MPI 목록을 확인하세요. 잡은 물고기를 팔거나 물물교환하는 것은 불법이에요."
+          ],
+          "tips": [
+            "여행마다 지역 허용량 확인",
+            "Maitai Bay는 낚시 금지",
+            "잡은 물고기는 팔지 않기"
+          ]
+        },
+        {
+          "heading": "낚시하기 좋은 캠핑장",
+          "body": [
+            "텐트 가까이에서 호수 낚시를 하려면 로토루아 근처의 Ōkāreka 호수나 Rerewhakaaitu 호수, Nelson Lakes에서 보트를 타려면 Rotoiti 호수, 파도 낚시는 면허가 필요 없는 Uretiti나 Waikawau Bay를 고르세요. DOC 요금은 성인 1인 기준이라 2명이면 두 배예요.",
+            "Ōkāreka 호수는 로토루아에서 15분 거리이고 Fish & Game Eastern 면허가 필요해요. 6 m가 넘는 차량이 들어갈 자리는 없어요. Rerewhakaaitu는 낚시가 좋지만 식수는 직접 가져가세요. Rotoiti 호수의 West Bay는 11월 말부터 4월 말까지 열고, St Arnaud 옆 Kerr Bay는 연중 열어요. Kerr Bay의 전기 사이트는 여름에 성인 1인 $30예요.",
+            "여름에는 DOC 캠핑장을 일찍 예약하세요. 아래 캠핑장에서 5세부터 17세까지 어린이는 성인 요금의 절반이에요. 로토루아 호수 캠핑장은 반려견이 안 돼요. 남섬 호숫가 캠핑과 <a data-guide=\"best-beach-campsites-new-zealand\">해변 캠핑장 가이드</a>에서 더 볼 수 있어요."
+          ],
+          "tips": [
+            "Ōkāreka: 6 m 차량 제한",
+            "여름에는 예약",
+            "파도 낚시 캠핑장은 면허 불필요"
+          ],
+          "table": {
+            "caption": "낚시터 옆 DOC 캠핑장의 성인 1박 요금이에요. 2026년 12월 23일에 확인했어요. 여름에는 성수기 요금이 적용될 수 있어요.",
+            "head": [
+              "캠핑장",
+              "낚시 수역",
+              "성인 1박"
+            ],
+            "rows": [
+              [
+                "Rerewhakaaitu, Brett Road",
+                "Rerewhakaaitu 호수, 송어 면허",
+                "$15"
+              ],
+              [
+                "Ōkāreka 호수",
+                "Ōkāreka 호수, 송어 면허",
+                "$18"
+              ],
+              [
+                "West Bay",
+                "Rotoiti 호수, 보트 램프",
+                "$20"
+              ],
+              [
+                "Kerr Bay",
+                "Rotoiti 호수, 보트 램프",
+                "여름 $27, 전기 사이트 $30"
+              ],
+              [
+                "Uretiti Beach",
+                "파도가 치는 해변, Northland",
+                "$18"
+              ],
+              [
+                "Waikawau Bay",
+                "해변과 하구, 코로만델",
+                "$18이고 12월 26일부터 2월 8일까지는 $20"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "화이트베이트와 장비 세척",
+          "body": [
+            "화이트베이트는 토종 치어이고 스포츠 피시가 아니에요. 그래서 Fish & Game 면허가 아니라 DOC가 정한 시기가 중요해요. 시기는 9월 1일부터 10월 30일까지이고, 그 밖의 때에 화이트베이트를 잡는 것은 금지예요.",
+            "호수와 강을 옮겨 다닐 때마다 물에 닿은 모든 장비를 Check, Clean, Dry(확인, 세척, 건조) 하세요. 수초와 조류가 한 캠핑장에서 다음 캠핑장으로 옮겨 가지 않게 하려는 거예요. 깨끗이 씻고 장비 안팎이 만져서 마를 때까지 말린 다음, 다시 쓰기 전에 48시간 더 두세요. 보트와 카약도 물이 고이는 곳까지 똑같이 해야 해요."
+          ],
+          "tips": [
+            "화이트베이트: 9월 1일부터 10월 30일까지",
+            "수역을 옮길 때 Check, Clean, Dry",
+            "48시간 건조"
+          ]
+        },
+        {
+          "heading": "KiwiCamping으로 낚시 캠핑장 찾기",
+          "body": [
+            "KiwiCamping은 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 캠핑장</a>과 홀리데이 파크를 지도에 보여 줘요. 낚시할 곳을 정하기 전에 호수나 해변 옆 캠핑장을 찾을 수 있어요. 여행에 경유지로 저장하고, 메모에 면허 날짜를 적어 두고, 곳곳의 일기예보를 확인하세요.",
+            "면허를 팔거나 낚시 규정을 싣지는 않아요. 면허는 Fish & Game이나 DOC에서 사고, 바다 규정은 MPI에서 확인하세요. iPhone 앱이에요."
+          ],
+          "tips": [
+            "물가 캠핑장을 한 지도에서",
+            "메모에 면허 날짜",
+            "면허는 발급처에서 구매"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "뉴질랜드에서 낚시 면허가 필요한가요?",
+          "바다낚시는 필요 없어요. 송어, 연어 같은 민물 스포츠 피시는 면허가 필요해요. Fish & Game에서 사고, 타우포 낚시 구역에서는 DOC에서 사요."
+        ],
+        [
+          "관광객은 뉴질랜드 낚시 면허가 얼마인가요?",
+          "Fish & Game 비거주자 성인 면허는 1일권이 $39이고, 2026/27 시즌권은 $273이에요. 타우포(Taupō) 지역에서는 DOC가 방문객에게 1주일권 $89, 시즌권 $169를 받고, 성인 24시간권은 $23이에요."
+        ],
+        [
+          "어린이도 낚시 면허가 필요한가요?",
+          "송어와 연어를 낚으려면 필요해요. 11세 이하 거주 어린이는 Fish & Game 면허가 무료지만 면허를 꼭 지니고 있어야 해요. 12세부터 17세까지 거주자는 시즌 $31 또는 1일 $6이고, 방문 어린이는 시즌 $52 또는 1일 $24예요."
+        ],
+        [
+          "낚시 면허를 온라인으로 살 수 있나요?",
+          "네. Fish & Game은 온라인, 지역 사무소, 낚시용품점과 아웃도어 매장 같은 대리점에서 면허를 팔아요. 타우포 면허는 DOC가 자체 온라인 스토어에서 팔아요."
+        ],
+        [
+          "면허 하나로 전국에서 낚시할 수 있나요?",
+          "Local Area 면허를 뺀 Fish & Game 면허는 타우포 구역을 제외한 모든 지역에서 쓸 수 있어요. 타우포 구역은 DOC 면허가 필요해요. 일부 강과 North Canterbury, Central South Island의 바다 회유 연어는 면허가 하나 더 있어야 해요."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Fish & Game: 낚시 면허 일반 정보"
+        },
+        {
+          "label": "Fish & Game: 2026/27 낚시 면허 구매"
+        },
+        {
+          "label": "Fish & Game: 지정 수역 면허"
+        },
+        {
+          "label": "Fish & Game: 2026/27 바다 회유 연어 시즌"
+        },
+        {
+          "label": "Fish & Game: 바다 회유 연어 질문"
+        },
+        {
+          "label": "Fish & Game: Check Clean Dry"
+        },
+        {
+          "label": "DOC: 타우포 낚시 면허와 요금"
+        },
+        {
+          "label": "DOC: 화이트베이트 잡기"
+        },
+        {
+          "label": "MPI: 낚시 규정"
+        },
+        {
+          "label": "MPI: Challenger 지역 낚시 규정"
+        },
+        {
+          "label": "DOC: Maitai Bay 캠핑장"
+        },
+        {
+          "label": "DOC: Ōkāreka 호수 캠핑장"
+        },
+        {
+          "label": "DOC: Rerewhakaaitu, Brett Road 캠핑장"
+        },
+        {
+          "label": "DOC: West Bay 캠핑장"
+        },
+        {
+          "label": "DOC: Kerr Bay 캠핑장"
+        },
+        {
+          "label": "DOC: Uretiti Beach 캠핑장"
+        },
+        {
+          "label": "DOC: Waikawau Bay 캠핑장"
         }
       ]
     }

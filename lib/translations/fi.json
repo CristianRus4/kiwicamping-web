@@ -333,7 +333,9 @@
     "queenstown-to-te-anau-drive-guide": "Valitse yö Kingstonissa, Mavora Lakesilla tai Te Anaussa ennen kuin lähdet Queenstownista, ja katso <a>KiwiCamping-sovelluksesta</a> etäisyys kustakin seuraavaan.",
     "te-anau-to-milford-sound-drive-guide": "Järjestä yösi Te Anaussa ja Milford Roadin leirintäalue ajojärjestykseen <a>KiwiCamping-sovelluksella</a>, ennen kuin kuuluvuus katoaa laaksossa.",
     "tekapo-to-wanaka-drive-guide": "Lisää Tekapo, Clay Cliffsin tienhaara Ōmāramassa ja Wānakan leirisi <a>KiwiCamping-sovellukseen</a>, niin näet jokaisen osuuden ennen lähtöä.",
-    "rotorua-to-wellington-drive-guide": "Aseta Rotorua, puolimatkan yö ja Wellington järjestykseen <a>KiwiCamping-sovelluksessa</a>, niin näet, kuinka pitkä kukin päivä todella on."
+    "rotorua-to-wellington-drive-guide": "Aseta Rotorua, puolimatkan yö ja Wellington järjestykseen <a>KiwiCamping-sovelluksessa</a>, niin näet, kuinka pitkä kukin päivä todella on.",
+    "queen-charlotte-track-camping": "Merkitse veneen jättöpiste ja jokainen leirintäalue pysäkeiksi <a>KiwiCamping-sovelluksessa</a>, ja kirjoita varausnumerosi muistiinpanoihin, ennen kuin lähdet Pictonista veneellä.",
+    "fishing-licence-camping-new-zealand": "Löydä taimenvetesi tai surffirantasi vierestä leirintäalue kartalta <a>KiwiCamping-sovelluksesta</a> ja tallenna se muistiinpanoihin lupien päivämäärien kanssa."
   },
   "pages": {
     "support": {
@@ -48563,6 +48565,595 @@
         },
         {
           "label": "Tourism New Zealand: Rotorua Airport"
+        }
+      ]
+    },
+    "queen-charlotte-track-camping": {
+      "title": "Queen Charlotte -polun leirintä 2027: DOC-alueet, kulkulupa ja veneet",
+      "description": "Queen Charlotte -polulla on kuusi DOC:n leirintäaluetta hintaan 10 $–15 $ aikuiselta, ja kaikki varataan etukäteen. Missä yöpyä, maakulkulupa, veneet ja mitä neljä yötä maksaa kahdelta.",
+      "region": "Marlborough",
+      "imageAlt": "Turkoosi lahti Marlborough Soundsissa nähtynä korkealta Queen Charlotte -polulta: etualalla puumaisia saniaisia ja taustalla metsäisiä harjanteita",
+      "intro": "Koko Queen Charlotte -polun voi kulkea leiriytyen Marlborough Soundsissa: DOC:lla on polun 73,5 km:n matkalla kuusi leirintäaluetta, hinta on 10 $–15 $ aikuiselta yöltä, ja jokainen on varattava. Vene vie Pictonista lähtöpisteeseen Meretoto/Ship Covelle, ja kävelet takaisin kohti kaupunkia Anakiwaan.",
+      "sections": [
+        {
+          "heading": "Queen Charlotte -polun leirintäalueet",
+          "body": [
+            "Varaa Bay of Many Coves ja Black Rock ajoissa, sillä kummassakin on vain noin 10 telttapaikkaa. DOC:n kuudella leirintäalueella kaikilla on vessat ja vesipiste, missään ei ole ruoanlaittotiloja, eikä ilman varausta saapuville pidetä paikkoja. Meretoto/Ship Covella itsellään leiriytyminen ei ole sallittua.",
+            "5–17-vuotiaat lapset maksavat 5 $ yöltä 10 $:n leirintäalueilla, ja alle 5-vuotiaat ovat ilmaisia. Cowshed Bayllä aikuiset maksavat 15 $ ja lapset 5 $, ja siellä on kylmä suihku. DOC Campsite Pass käy kaikilla kuudella. Varaa verkossa, sillä puhelimitse tai vierailukeskuksessa tehty varaus lisää 10 $:n maksun.",
+            "Bay of Many Coves ja Black Rock sijaitsevat harjanteella. Niiden vesi kerätään katoksen katolta, se on käsittelemätöntä ja voi käydä vähiin tai loppua kuivana kesänä, joten saavu paikalle oma vesi mukanasi.",
+            "Mistletoe Bay Eco Village on mukavin vaihtoehto. Siellä on yli 40 sähköttömää paikkaa, leirikeittiö ja kuumat suihkut (2 $ 4 minuutilta). Hinta on 24 $ aikuiselta ja 12 $ 5–15-vuotiaalta lapselta, ja paikan vähimmäishinta on 48 $ 15. joulukuuta alkaen 15. helmikuuta asti sekä pyhäpäivinä, ellet ole yksin polkua kulkeva vaeltaja. Sähköä ei ole, eikä koiria sallita."
+          ],
+          "tips": [
+            "Varaa jokainen DOC:n yö",
+            "Ship Covella ei saa leiriytyä",
+            "Kanna vesi harjanteen leirintäalueille"
+          ],
+          "table": {
+            "caption": "Polun varrella olevat leirintäalueet pohjoisesta etelään. Aikuisen maksu yöltä, luettu 23. joulukuuta 2026; telttapaikkojen määrät ovat DOC:n likimääräisiä lukuja. Laukut veneellä tarkoittaa, että Beachcomberin vene voi jättää matkatavarasi sinne.",
+            "head": [
+              "Leirintäalue",
+              "Aikuinen yöltä",
+              "Telttapaikat",
+              "Ruoanlaittokatos",
+              "Laukut veneellä"
+            ],
+            "rows": [
+              [
+                "Schoolhouse Bay (DOC)",
+                "10 $",
+                "Noin 15",
+                "Ei",
+                "Ei"
+              ],
+              [
+                "Camp Bay (DOC)",
+                "10 $",
+                "Noin 20",
+                "Kyllä",
+                "Kyllä"
+              ],
+              [
+                "Bay of Many Coves (DOC)",
+                "10 $",
+                "Noin 10",
+                "Kyllä",
+                "Ei"
+              ],
+              [
+                "Black Rock (DOC)",
+                "10 $",
+                "Noin 10",
+                "Kyllä",
+                "Ei"
+              ],
+              [
+                "Cowshed Bay (DOC)",
+                "15 $",
+                "Noin 30",
+                "Kyllä",
+                "Kyllä, Torean laiturin kautta"
+              ],
+              [
+                "Davies Bay (DOC)",
+                "10 $",
+                "Noin 25",
+                "Kyllä",
+                "Ei"
+              ],
+              [
+                "Mistletoe Bay (yksityinen)",
+                "24 $",
+                "Yli 40",
+                "Leirikeittiö",
+                "Kyllä"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Neljän yön vaellusohjelma",
+          "body": [
+            "Kävele pohjoisesta etelään viidessä päivässä ja kanna kaikki mukanasi, jos haluat nukkua teltassa ilman valtavia päiviä. Ensimmäinen päivä on tarkoituksella lyhyt: siihen jää aikaa veneelle, Ship Coven vesiputousreitille ja nousulle harjanteen yli Resolution Baylle.",
+            "Neljäs päivä on se, jolloin voit muuttaa mielesi. Cowshed Bay on 700 m:n polun päässä Torea Saddlelta alaspäin, ja nouset takaisin ylös aamulla, joten jatkaminen Mistletoe Baylle säästää kierron ja tuo sinulle kuuman suihkun. Jos haluat mieluummin päättää vaelluksen DOC:n leirintäalueelle, Davies Bay on noin tunnin kävelyn päässä Anakiwasta ja siellä on turvallinen uimaranta."
+          ],
+          "tips": [
+            "Pisin päivä on noin 22 km",
+            "Lyhyt ensimmäinen päivä",
+            "Kannat omat varusteesi"
+          ],
+          "table": {
+            "caption": "Matkat ja ajat ovat DOC:n polkusivulta, ja neljäs päivä on laskettu yhteen sen osuuksista. DOC kertoo, että sen ajat on mitoitettu pikemminkin hitaalle kulkijalle.",
+            "head": [
+              "Päivä",
+              "Reitti",
+              "Aika",
+              "Yöpaikka"
+            ],
+            "rows": [
+              [
+                "1",
+                "Ship Covelta Resolution Baylle, 4,5 km",
+                "Noin 2 h",
+                "Schoolhouse Bay"
+              ],
+              [
+                "2",
+                "Resolution Bayltä Camp Baylle, 22 km",
+                "Noin 7 h",
+                "Camp Bay"
+              ],
+              [
+                "3",
+                "Camp Bayltä harjannetta pitkin Black Rockille",
+                "Noin 6 h",
+                "Black Rock"
+              ],
+              [
+                "4",
+                "Black Rockilta Torea Saddlen yli Mistletoe Baylle",
+                "Noin 6 h",
+                "Mistletoe Bay"
+              ],
+              [
+                "5",
+                "Mistletoe Bayltä Anakiwaan, 12,5 km",
+                "Noin 4 h",
+                "Koti tai Picton"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kävely päiväreppu selässä",
+          "body": [
+            "Voit antaa veneen kuljettaa telttasi, mutta vain joillekin leirintäalueille, ja se tekee päivistä pidempiä. Beachcomber kuljettaa laukut Camp Baylle, Cowshed Baylle Torean laiturin kautta ja Mistletoe Baylle, mutta ei leirintäalueille Schoolhouse Bay, Bay of Many Coves, Black Rock eikä Davies Bay.",
+            "Kolmen yön versiossa yöpaikat ovat järjestyksessä Camp Bay, Cowshed Bay ja Mistletoe Bay. Hankalinta on ensimmäinen päivä: noin 26,5 km ja 9 tuntia Ship Covelta, ja sitä seuraa noin 24,5 km ja 8 tuntia harjannetta pitkin. Se sopii hyväkuntoisille kävelijöille, jotka lähtevät ensimmäisellä veneellä. Jos tämä kuulostaa liialta, kanna reppuasi ja noudata yllä olevaa suunnitelmaa.",
+            "Beachcomberin polkupassiin sisältyy yksi alle 20 kg:n laukku henkeä kohti, se siirtää laukkuja vain pohjoisesta etelään ja kertoo, ettei palvelu välttämättä kulje supistetulla talviaikataulullaan."
+          ],
+          "tips": [
+            "Camp Bay, Cowshed Bay, Mistletoe Bay",
+            "Yksi laukku henkeä kohti, alle 20 kg",
+            "Laukut kulkevat pohjoisesta etelään"
+          ]
+        },
+        {
+          "heading": "Vesitaksit: matka Ship Covelle ja kotiin",
+          "body": [
+            "Ota aamuvene Pictonista Ship Covelle, matka kestää noin puolitoista tuntia, ja varaa nouto Anakiwasta samalla kertaa. Ship Covelle ei ole tietä, joten vene on ainoa osuus, jota et voi ohittaa, jos haluat kulkea koko polun.",
+            "Beachcomberin Great Track and Pack Pass maksaa alkaen 150 $ aikuiselta ja 83 $ 5–14-vuotiaalta lapselta, ja siihen kuuluu kuljetus molempiin suuntiin sekä edellä mainitut laukkujen jättöpaikat. Vene lähtee Pictonista klo 8 ajalla 1. lokakuuta alkaen 30. huhtikuuta asti tai klo 9 ympäri vuoden, ja listattu nouto lähtee Anakiwasta klo 15.30. Cougar Linen Round Trip Track Pass maksaa 155 $ aikuiselta ja 77,50 $ 2–15-vuotiaalta lapselta, sisältää päivittäiset laukkusiirrot, ja pyörästä veloitetaan 15 $ suuntaansa.",
+            "Anakiwaan pääsee myös tietä pitkin, noin 30 minuutin ajomatkan päässä Pictonista, ja niiden välillä kulkee säännöllisiä ja tilauksesta kulkevia busseja. Jos olet viidennellä päivällä matkalla Mistletoe Bayltä ja veneesi lähtee klo 15.30, lähde viimeistään aamupäivän puolivälissä, jotta hidas nousu ei maksa sinulle kyytiä."
+          ],
+          "tips": [
+            "Ship Covelle ei ole tietä",
+            "Varaa molemmat päät yhdessä",
+            "Varaa viimeiselle päivälle 4 tuntia"
+          ]
+        },
+        {
+          "heading": "Queen Charlotte -polun kulkulupa",
+          "body": [
+            "Osta Queen Charlotte Track Land Cooperative -kulkulupa ennen Kenepuru Saddlea, sillä polku ylittää yksityismaata kyseisen paikan, Torea Saddlen, Te Mahia Saddlen ja Anakiwan välillä. Se maksaa 25 $ yhdeltä päivältä, 50 $ enintään 5 peräkkäiseltä päivältä ja 75 $ kaudelta, ja koululaiset kulkevat ilmaiseksi.",
+            "Koko polulle sopii 50 $:n monipäiväkulkulupa. Lupa maksaa pääsystä ja polun kunnossapidosta, ei leiriytymisestä, eikä venelippuihin sisälly sitä. Sen voi ostaa verkossa tai osuuskunnan sovelluksessa, Picton i-SITEssä, Cougar Linelta ja joistakin paikoista polun varrella.",
+            "Pohjoinen osuus Ship Covelta Kenepuru Saddlelle ei vaadi lupaa, joten päiväretki Ship Covelta Endeavour Inletille maksaa vain veneen."
+          ],
+          "tips": [
+            "50 $ kattaa enintään 5 päivää",
+            "Koululaisille ilmainen",
+            "Ei sisälly venelippuihin"
+          ]
+        },
+        {
+          "heading": "Mitä leiriytyminen maksaa kahdelle",
+          "body": [
+            "Laske neljän yön suunnitelmaan noin 508 $ kahdelle aikuiselle ennen ruokaa. Siitä leiriytymistä on 108 $ (kolme DOC:n yötä hintaan 20 $ kahdelta ja 48 $ Mistletoe Bayllä), 100 $ kahdesta monipäiväkulkuluvasta ja 300 $ kahdesta Beachcomberin polkupassista.",
+            "Kolmen yön suunnitelma laukkujen kanssa tulee noin 498 $:iin: 98 $ leiriytymisestä, samat 100 $ kulkuluvista ja 300 $ veneestä. Sen valitseminen säästää vain vähän rahaa, joten valitse sen mukaan, kuinka pitkän matkan haluat kulkea päivässä. Cougar Linen hinnalla kumpikin kokonaissumma on 10 $ korkeampi.",
+            "Lodgeissa yöpyminen on kalliimpi tapa. Furneaux Lodge, Punga Cove, Ngahere Hou ja Portage Resort kuuluvat polun varrella oleviin paikkoihin, joissa on vuoteita, ja ne määrittävät hintansa itse, joten tarkista kunkin hinta omille päivämäärillesi."
+          ],
+          "tips": [
+            "Noin 508 $ kahdelle, neljä yötä",
+            "Leiriytyminen on pieni osa",
+            "Veneet ovat suuri kulu"
+          ]
+        },
+        {
+          "heading": "Kuinka vaativa polku on, milloin lähteä ja mitä kantaa mukana",
+          "body": [
+            "Polku on pikemminkin pitkä kuin jyrkkä, ja kohtalainen kunto riittää, jos annat sille päivät. Se nousee korkeimmillaan alle 500 m:n korkeuteen, mutta mukana on epätasaisia, kivikkoisia ja jyrkkiä alamäkiosuuksia, ja savi muuttuu liukkaaksi sateen jälkeen.",
+            "Polku on auki ympäri vuoden. Kesä on lämmin, vilkas ja hyvä uimiseen, ja syksy on lämmin ja rauhallisempi. DOC kehottaa varaamaan hyvissä ajoin ajalle 1. joulukuuta alkaen 28. helmikuuta asti sekä pyhäpäivien viikonlopuille. Ampiaisia on yleisesti pyökkipuilla loppukesällä ja syksyllä, joten ota mukaan antihistamiineja, jos pistot ovat sinulle ongelma.",
+            "Käsittele kaikki vesi, myös DOC:n leirintäalueiden hanavesi, joka DOC:n mukaan ei ole juomakelpoista sellaisenaan: suodata se, käsittele se tai keitä sitä 3 minuuttia. Avotulet ovat kiellettyjä, joten ota mukaan kannettava keitin, ja osuuksia voidaan sulkea äärimmäisen tulipalovaaran aikana. Polulla ei ole missään roskakoreja.",
+            "Maastopyöräilijät käyttävät 2–3 päivää. Polun oma verkkosivusto kertoo sen olevan auki pyörille ympäri vuoden, kun taas DOC:n painetussa esitteessä Ship Covelta Kenepuru Saddlelle johtava osuus on merkitty suljetuksi pyöriltä 1. joulukuuta alkaen 28. helmikuuta asti, joten kysy DOC:lta tai Picton i-SITEltä, ennen kuin ajat sen pään kesällä."
+          ],
+          "tips": [
+            "Käsittele hanavesi DOC:n leirintäalueilla",
+            "Vain keitin, ei tulia",
+            "Vie roskasi mukanasi"
+          ]
+        },
+        {
+          "heading": "Päiväretket ja minne pysäköidä matkailuauto",
+          "body": [
+            "Jos viisi päivää on liikaa, kävele Anakiwasta Davies Baylle: helppo kahden tunnin edestakainen retki vanhaa ratsupolkua pitkin, johon ei tarvita venettä eikä lupaa. Isompaa päivää varten mene veneellä Ship Covelle ja kävele Endeavour Inletin perukkaan, noin 5,5 tuntia jalan, tai kävele Torea Bayltä Mistletoe Baylle, noin 3 tuntia, johon tarvitset kulkuluvan.",
+            "Jos sinulla on matkailuauto, järjestä se kuntoon ennen kuin lähdet veneellä. Smiths Farm <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> sijaitsee Queen Charlotte Drivella lähellä Anakiwan päätä, sen sivuilla sähköttömät paikat alkavat hinnasta 25 $ ja sähköpaikat hinnasta 28 $ yöltä, ja se voi järjestää kyydin Anakiwan laiturilta, jos kysyt etukäteen. DOC:n Whatamango Bayn leirintäalue, 15 minuutin päässä lauttaterminaalista, maksaa 15 $ aikuiselta.",
+            "Älä suunnittele nukkuvasi Pictonin pysäköintialueella, kuten <a data-guide=\"freedom-camping-picton\">vapaata leiriytymistä Pictonissa käsittelevä</a> oppaamme kertoo. Jos tulet lautalta, lue Cook Straitin lauttaopas, ja jos jatkat sen jälkeen länteen, Pictonista Nelsoniin ajamista käsittelevä opas vertailee kahta tietä."
+          ],
+          "tips": [
+            "Davies Bay: helppo ja ilman lupaa",
+            "Smiths Farm on lähellä Anakiwaa",
+            "Ei yöpymistä Pictonin pysäköintialueilla"
+          ]
+        },
+        {
+          "heading": "Polun suunnittelu KiwiCampingin avulla",
+          "body": [
+            "KiwiCamping näyttää <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a> ja Pictonin sekä Soundsin ympäristön lomapuistot yhdellä kartalla, joten näet, mihin kukin yö osuu. Tallenna ne pysähdyspaikoiksi matkaan päivämäärien ja muistiinpanojen kanssa, kuten veneesi lähtöaika ja varausnumerot, ja tarkista sääennuste kullekin paikalle ennen lähtöä.",
+            "Sovelluksella ei voi tehdä varauksia eikä se ilmoita polun sulkemisista, joten varaa leirintäalueet DOC:lta ja tarkista DOC:n polkusivulta maanvyörymät ja ilmoitukset edellisenä päivänä. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Leirintäalueet yhdellä kartalla",
+            "Päivämäärät ja muistiinpanot jokaiselle pysäkille",
+            "Varaa DOC:n paikat DOC:lta"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Voiko Queen Charlotte -polulla leiriytyä?",
+          "Kyllä. DOC ylläpitää polulla kuutta leirintäaluetta: Schoolhouse Bay, Camp Bay, Bay of Many Coves, Black Rock, Cowshed Bay ja Davies Bay, ja kaikki on varattava mihin aikaan vuodesta tahansa. Mistletoe Bay Eco Villagella on lisäksi yksityinen leirintäalue."
+        ],
+        [
+          "Paljonko Queen Charlotte -polku maksaa?",
+          "Polulla ei ole omaa varausmaksua, mutta kaksi aikuista maksavat yksityisen maakulkuluvan, leiriytymisen ja veneet. Polun kulkeminen neljän yön aikana maksaa noin 508 $ kahdelta ennen ruokaa, kun käytetään DOC:n leirintäalueita, Mistletoe Bayn leirintäaluetta ja venettä hintaan 150 $ aikuiselta."
+        ],
+        [
+          "Tarvitsenko Queen Charlotte -polulle kulkuluvan?",
+          "Tarvitset Queen Charlotte Track Land Cooperative -kulkuluvan Kenepuru Saddlen ja Anakiwan väliselle yksityismaalle. Se maksaa 25 $ päivältä, 50 $ enintään 5 peräkkäiseltä päivältä tai 75 $ kaudelta, ja koululaiset kulkevat ilmaiseksi."
+        ],
+        [
+          "Kuinka kauan Queen Charlotte -polun kävely kestää?",
+          "Useimmat kulkijat käyttävät 73,5 km:n matkaan Meretoto/Ship Covelta Anakiwaan 3–5 päivää. DOC:n leirintäalueita käyttäen viisi päivää ja neljä yötä pitää jokaisen päivän enintään noin 7 tunnin mittaisena."
+        ],
+        [
+          "Voinko ottaa koirani Queen Charlotte -polulle?",
+          "Vain Anakiwan ja Davies Bayn välillä, hihnassa ja DOC:n luvalla Nelson Visitor Centrestä. Muulla osalla polkua koirat eivät ole sallittuja."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Queen Charlotte -polku"
+        },
+        {
+          "label": "DOC: Queen Charlotte -polun esite"
+        },
+        {
+          "label": "DOC: Schoolhouse Bayn leirintäalue"
+        },
+        {
+          "label": "DOC: Camp Bayn leirintäalue"
+        },
+        {
+          "label": "DOC: Bay of Many Covesin leirintäalue"
+        },
+        {
+          "label": "DOC: Black Rockin leirintäalue"
+        },
+        {
+          "label": "DOC: Cowshed Bayn leirintäalue"
+        },
+        {
+          "label": "DOC: Davies Bayn leirintäalue"
+        },
+        {
+          "label": "DOC: Whatamango Bayn leirintäalue"
+        },
+        {
+          "label": "Queen Charlotte Track Land Cooperative: osta kulkuluvat"
+        },
+        {
+          "label": "Queen Charlotte -polku: tärkeää tietää"
+        },
+        {
+          "label": "Beachcomber Cruises: Great Track and Pack Pass"
+        },
+        {
+          "label": "Cougar Line: Round Trip Track Pass"
+        },
+        {
+          "label": "Mistletoe Bay Eco Village: leiriytyminen"
+        },
+        {
+          "label": "Smiths Farm Holiday Park"
+        }
+      ]
+    },
+    "fishing-licence-camping-new-zealand": {
+      "title": "Kalastuslupa Uudessa-Seelannissa 2027: kuka tarvitsee, hinnat ja leirit",
+      "description": "Merikalastukseen ei tarvita lupaa Uudessa-Seelannissa. Taimenelle ja lohelle lupa maksaa 25 $ päivältä asukkaille ja 39 $ vierailijoille, ja Taupōlla on oma lupansa. Säännöt ja leirit veden äärellä.",
+      "region": "Uusi-Seelanti",
+      "imageAlt": "Kaksi onkijaa selin kuvattuna kalastamassa pieneltä puiselta laiturilta Parkinsons Lakella Waiukun lähellä, taustalla kaalipalmuja ja vihreitä kukkuloita",
+      "intro": "Merikalastukseen ei tarvita lupaa Uudessa-Seelannissa, mutta taimenelle, lohelle ja muille urheilukaloille järvissä ja joissa lupa tarvitaan. Päivä maksaa 25 $ aikuiselta asukkaalta ja 39 $ vierailijalta, ja Taupōn kalastusalueella on oma lupansa DOC:lta.",
+      "sections": [
+        {
+          "heading": "Tarvitaanko Uudessa-Seelannissa kalastuslupa?",
+          "body": [
+            "Se riippuu vesistöstä. Merikalastukseen ei tarvita lupaa, mutta saaliskiintiöt, kokorajat ja kalastuskiellot koskevat silti. Urheilukalojen kalastukseen järvissä ja joissa tarvitaan lupa kaikille iästä riippumatta: joko oma lupa tai perhelupa, jolloin pääluvan haltijan on oltava paikalla.",
+            "Fish & Game myy luvan suurimpaan osaan maata. Lake Taupōn aluetta hallinnoi DOC, eikä Fish & Gamen lupa päde siellä. Kalastus väärällä luvalla on sama asia kuin kalastus ilman lupaa.",
+            "Pidä lupa mukana aina, kun kalastat tai kannat koottuja välineitä, ja näytä se, jos vartija pyytää. Puhelimessa oleva PDF kelpaa, jos mukana on myös kuvallinen henkilöllisyystodistus. Lupa ei anna oikeutta ylittää yksityismaata, joten kysy omistajalta lupa ennen kuin kuljet tilan läpi joelle."
+          ],
+          "tips": [
+            "Meri: ei lupaa",
+            "Järvet ja joet: lupa",
+            "Taupō: DOC:n lupa"
+          ]
+        },
+        {
+          "heading": "Kalastusluvan hinta kaudella 2026/27",
+          "body": [
+            "Koko kausi maksaa aikuiselta asukkaalta 158 $ ja vierailijalta 273 $, ja se on voimassa 30. syyskuuta 2027 asti. Vierailija eli ei-asukas voi valita vain päivän tai koko kauden, kun taas asukkaat saavat myös kolmen päivän, yhdeksän päivän, perhe- ja yhden alueen vaihtoehdot.",
+            "Asukas tarkoittaa Uuden-Seelannin kansalaista tai asumis-, opiskelija- tai työviisumilla olevaa, joka on asunut täällä vähintään kuusi ostoa edeltävästä 12 kuukaudesta ja jonka kotipaikka on täällä. Ikä lasketaan 1. lokakuuta, joten lapsi, joka täyttää 12 vuotta marraskuussa, lasketaan kaudella vielä 11-vuotiaaksi."
+          ],
+          "tips": [
+            "Kausi päättyy 30. syyskuuta 2027",
+            "Vierailijat: päivä tai kausi",
+            "Ikä lasketaan 1. lokakuuta"
+          ],
+          "table": {
+            "caption": "Fish & Gamen luvat kaudelle 2026/27, luettu 23. joulukuuta 2026. Nuoret ovat iältään 12 - 17 vuotta ja lapset 11 vuotta tai nuorempia.",
+            "head": [
+              "Lupa",
+              "Asukas",
+              "Vierailija (ei-asukas)"
+            ],
+            "rows": [
+              [
+                "Aikuinen, yksi päivä",
+                "25 $",
+                "39 $"
+              ],
+              [
+                "Aikuinen, kolme päivää",
+                "57 $",
+                "Ei myynnissä"
+              ],
+              [
+                "Aikuinen, yhdeksän päivää",
+                "111 $",
+                "Ei myynnissä"
+              ],
+              [
+                "Aikuinen, koko kausi",
+                "158 $",
+                "273 $"
+              ],
+              [
+                "Aikuinen, yksi alue, koko kausi",
+                "127 $",
+                "Ei myynnissä"
+              ],
+              [
+                "Perhe, koko kausi",
+                "207 $",
+                "Ei myynnissä"
+              ],
+              [
+                "Nuori, yksi päivä",
+                "6 $",
+                "24 $"
+              ],
+              [
+                "Nuori, koko kausi",
+                "31 $",
+                "52 $"
+              ],
+              [
+                "Lapsi, koko kausi",
+                "Ilmainen",
+                "52 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mikä lupa kannattaa ostaa leirimatkalle",
+          "body": [
+            "Laske kalastuspäivät, ei leiriytymisöitä. Pitkän viikonlopun viettävän asukkaan kannattaa ostaa kolmen päivän lupa hintaan 57 $, koska kolme yksittäistä päivää maksaisi 75 $, ja kuudesta yhdeksään peräkkäiseen päivään sopii yhdeksän päivän lupa hintaan 111 $. Kaksi aikuista maksaa pitkältä viikonlopulta yhteensä 114 $.",
+            "Vierailijan kannattaa ostaa yksittäisiä päiviä noin viikon kalastukseen asti, koska seitsemän päivää hintaan 39 $ tekee 273 $, eli kauden hinnan. Kaksi vierailevaa aikuista, jotka kalastavat kolme päivää, maksavat päiväluvista 234 $.",
+            "Asukaspariskunta, jolla on yhdestä neljään alle 18-vuotiasta lasta tai lapsenlasta, saa perheluvan hintaan 207 $. Yhden alueen lupa hintaan 127 $ sopii asukkaalle, joka kalastaa vain kotinsa lähellä, eikä siitä ole hyötyä, kun ylität alueen rajan. Lupien hintaa ei palauteta."
+          ],
+          "tips": [
+            "Pitkä viikonloppu: kolmen päivän lupa",
+            "Vierailija: päiviä noin viikkoon asti",
+            "Ei hyvityksiä"
+          ]
+        },
+        {
+          "heading": "Kalastuslupa Lake Taupōlle",
+          "body": [
+            "Osta DOC:n Taupō-lupa Lake Taupōlle ja siihen laskeviin jokiin, joihin kuuluu Tongariro. Alueeseen kuuluvat myös Waikato River Huka Fallsille asti, Lake Kuratau, Moawhango ja Otamangakau.",
+            "24 tunnin lupa maksaa aikuiselta 23 $ ja lapselta 5 $. Viikko maksaa 49 $ tai ei-asukkaalta 89 $, ja kausi maksaa 105 $, ei-asukkaalta 169 $, seniorilta 90 $, lapselta 13,50 $ ja perheeltä 159 $, kun mukana on enintään neljä lasta. Kausi alkaa 1. heinäkuuta ja päättyy 30. kesäkuuta, ja lapsi tarkoittaa tässä alle 18-vuotiasta 1. heinäkuuta.",
+            "Luvat myydään DOC:n verkkokaupassa, joten osta ne ennen kuin ajat paikkaan, jossa ei ole kenttää. Lake Rotoairalla on oma lupansa. Taupōn leirintäoppaamme kertoo, missä yöpyä, ja <a data-guide=\"freedom-camping-new-zealand-guide\">vapaata leiriytymistä</a> Taupōssa käsittelevä opas kertoo ilmaisista ja edullisista paikoista."
+          ],
+          "tips": [
+            "Sisältää Tongariro Riverin",
+            "Osta verkosta ennen lähtöä",
+            "Rotoaira on erillinen"
+          ]
+        },
+        {
+          "heading": "Nimetyt vedet ja merestä nouseva lohi",
+          "body": [
+            "Muutama joki ja merestä nousevan lohen kalastusalueet vaativat toisen luvan koko kauden luvan lisäksi. Nimetyt vedet ovat pieni joukko kovan kalastuspaineen alla olevia, enimmäkseen erämaajokia Wellington-, Nelson/Marlborough-, West Coast-, North Canterbury-, Otago- ja Southland-alueilla.",
+            "Asukas maksaa kauden nimettyjen vesien luvasta 5 $ yhdeltä alueelta. Vierailija maksaa 40 $ jokaiselta päivältä jollakin näistä joista, enintään viideltä päivältä aluetta kohden, ja tarvitsee ensin kauden luvan.",
+            "North Canterburyssa ja Central South Islandin alueella jokainen, joka kalastaa merestä nousevaa lohta, tarvitsee myös 5 $ maksavan luvan merestä nousevalle lohelle. Kaudella 2026/27 saat pitää yhden merestä nousevan lohen koko kauden aikana, ja kun olet pitänyt sen, lopetat lohen kalastuksen."
+          ],
+          "tips": [
+            "Vaatii koko kauden luvan",
+            "Vierailijat: 40 $ päivältä",
+            "Yksi merestä nouseva lohi kaudessa"
+          ]
+        },
+        {
+          "heading": "Merikalastus: ei lupaa, mutta säännöt",
+          "body": [
+            "Tarkista aina kyseisen alueen säännöt, koska ne vaihtelevat rannikon eri osissa ja muuttuvat usein. MPI:n NZ Fishing Rules -sovellus iPhonelle ja Androidille sekä sen aluesivut kertovat päivittäiset saaliskiintiöt, vähimmäiskoot ja kalastuskiellot.",
+            "Kalastuskiellot yllättävät leiriytyjät. Blue cod -kalaa ei saa pyytää Marlborough Soundsissa joka vuosi 1. syyskuuta alkaen 10. tammikuuta asti, ja Karikari Peninsulalla sijaitseva Maitai Bay on rāhuin alla, joten siellä ei saa kalastaa eikä kerätä mereneläviä, vaikka DOC:lla on leirintäalue rannalla. Ennen kuin keräät simpukoita, tarkista MPI:n luettelo paikoista, joissa se on vaarallista, ja muista, että saaliin myyminen tai vaihtaminen on laitonta."
+          ],
+          "tips": [
+            "Tarkista alueen rajoitukset jokaisella matkalla",
+            "Ei kalastusta Maitai Bayllä",
+            "Älä koskaan myy saalistasi"
+          ]
+        },
+        {
+          "heading": "Leirintäalueet, joilta voi kalastaa",
+          "body": [
+            "Valitse Lake Ōkāreka tai Lake Rerewhakaaitu Rotoruan lähellä järvikalastukseen teltan vieressä, Lake Rotoiti veneilyyn Nelson Lakesissa ja Uretiti tai Waikawau Bay lainekalastukseen, jossa lupaa ei tarvita. DOC:n maksut peritään aikuista kohden, joten kaksi henkeä maksaa kaksinkertaisen hinnan.",
+            "Lake Ōkāreka on 15 minuutin päässä Rotoruasta, vaatii Fish & Game Easternin luvan, eikä siellä ole tilaa yli 6 m:n ajoneuvoille. Rerewhakaaitulla on hyvä kalastus, mutta ota oma juomavesi mukaan. Lake Rotoitilla West Bay on auki marraskuun lopusta huhtikuun loppuun, ja St Arnaudin vieressä oleva Kerr Bay on auki ympäri vuoden, ja siellä on sähköpaikkoja hintaan 30 $ aikuiselta kesällä.",
+            "Varaa DOC:n leirit ajoissa kesäksi. 5 - 17-vuotiaat lapset maksavat alla olevilla leireillä puolet aikuisen hinnasta, eikä koiria sallita Rotoruan järvien leireillä. Lisää löytyy oppaistamme järvenrantaleiriytymisestä South Islandilla ja <a data-guide=\"best-beach-campsites-new-zealand\">rantaleirintäalueista</a>."
+          ],
+          "tips": [
+            "Ōkāreka: ajoneuvoraja 6 m",
+            "Varaa kesäksi",
+            "Surffirannan leireillä ei tarvita lupaa"
+          ],
+          "table": {
+            "caption": "DOC:n leirintäalueet kalavesien vieressä, aikuisen hinta yöltä luettu 23. joulukuuta 2026. Kesällä voivat olla voimassa huippusesongin hinnat.",
+            "head": [
+              "Leirintäalue",
+              "Vesi",
+              "Aikuinen yöltä"
+            ],
+            "rows": [
+              [
+                "Rerewhakaaitu, Brett Road",
+                "Lake Rerewhakaaitu, taimenlupa",
+                "15 $"
+              ],
+              [
+                "Lake Ōkāreka",
+                "Lake Ōkāreka, taimenlupa",
+                "18 $"
+              ],
+              [
+                "West Bay",
+                "Lake Rotoiti, veneenlaskupaikka",
+                "20 $"
+              ],
+              [
+                "Kerr Bay",
+                "Lake Rotoiti, veneenlaskupaikka",
+                "27 $ kesällä ja 30 $ sähköpaikalta"
+              ],
+              [
+                "Uretiti Beach",
+                "Surffiranta, Northland",
+                "18 $"
+              ],
+              [
+                "Waikawau Bay",
+                "Ranta ja suistot, Coromandel",
+                "18 $ tai 20 $ 26. joulukuuta alkaen 8. helmikuuta asti"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whitebait ja varusteiden puhdistus",
+          "body": [
+            "Whitebait on nuoria alkuperäiskaloja, ei urheilukaloja, joten merkitystä on DOC:n kaudella eikä Fish & Gamen luvalla. Kausi alkaa 1. syyskuuta ja päättyy 30. lokakuuta, ja whitebaitin pyytäminen muulloin on kielletty.",
+            "Tarkista, puhdista ja kuivaa kaikki vedessä käytetty aina, kun siirryt järvestä tai joesta toiseen, jotta et kuljeta kasveja ja leviä leiriltä toiselle. Puhdista varusteet ja anna niiden kuivua kosketukselle sisältä ja ulkoa, ja odota vielä 48 tuntia ennen kuin käytät niitä uudelleen. Veneet ja kajakit vaativat saman, myös kohdat, joihin vesi kerääntyy."
+          ],
+          "tips": [
+            "Whitebait: 1. syyskuuta alkaen 30. lokakuuta asti",
+            "Tarkista, puhdista, kuivaa vesistöjen välillä",
+            "Kuivaa 48 tuntia"
+          ]
+        },
+        {
+          "heading": "Kalastusleirien löytäminen KiwiCampingin avulla",
+          "body": [
+            "KiwiCamping näyttää <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a> ja lomapuistot kartalla, joten löydät järven tai rannan vieressä olevat ennen kuin päätät, missä kalastat. Tallenna ne matkan pysähdyspaikoiksi, pidä lupien päivämäärät muistiinpanoissa ja tarkista kunkin ennuste.",
+            "Se ei myy lupia eikä listaa kalastussääntöjä, joten osta luvat Fish & Gamelta tai DOC:lta ja tarkista meren säännöt MPI:ltä. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Vesien äärellä olevat leirit yhdellä kartalla",
+            "Lupien päivämäärät muistiinpanoihin",
+            "Osta luvat alkulähteeltä"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Tarvitaanko Uudessa-Seelannissa kalastuslupa?",
+          "Merellä ei. Makean veden urheilukaloille, kuten taimenelle ja lohelle, lupa tarvitaan Fish & Gamelta tai Taupōn kalastusalueella DOC:lta."
+        ],
+        [
+          "Paljonko kalastuslupa maksaa Uudessa-Seelannissa turistille?",
+          "Fish & Gamen ei-asukkaan lupa on aikuiselta 39 $ päivältä tai 273 $ kaudelta 2026/27. Taupōn kalastusalueella DOC veloittaa vierailijoilta 89 $ viikolta tai 169 $ kaudelta, ja aikuisen 24 tunnin lupa maksaa 23 $."
+        ],
+        [
+          "Tarvitsevatko lapset kalastusluvan?",
+          "Kyllä taimenelle ja lohelle. 11-vuotias tai nuorempi asukaslapsi saa ilmaisen Fish & Gamen luvan, mutta hänen täytyy silti pitää se mukana. Asukasnuori, joka on iältään 12 - 17 vuotta, maksaa kaudesta 31 $ tai päivästä 6 $, ja vierailevat lapset maksavat kaudesta 52 $ tai päivästä 24 $."
+        ],
+        [
+          "Voinko ostaa kalastusluvan verkosta?",
+          "Kyllä. Fish & Game myy lupia verkossa, alueellisissa toimistoissaan ja myyntiedustajien kautta, kuten kalastus- ja ulkoilukaupoissa, ja DOC myy Taupō-lupia omassa verkkokaupassaan."
+        ],
+        [
+          "Kattaako yksi lupa koko maan?",
+          "Fish & Gamen lupa, joka ei ole Local Area -lupa, kattaa kaikki alueet paitsi Taupōn kalastusalueen, joka vaatii DOC:n luvan. Joihinkin jokiin sekä North Canterburyn ja Central South Islandin merestä nousevalle lohelle tarvitaan lisäksi ylimääräinen lupa."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Fish & Game: yleiset kalastuslupatiedot"
+        },
+        {
+          "label": "Fish & Game: osta kauden 2026/27 kalastuslupa"
+        },
+        {
+          "label": "Fish & Game: nimettyjen vesien lupa"
+        },
+        {
+          "label": "Fish & Game: merestä nousevan lohen kausi 2026/27"
+        },
+        {
+          "label": "Fish & Game: merestä nousevaa lohta koskevat kysymykset"
+        },
+        {
+          "label": "Fish & Game: Check Clean Dry"
+        },
+        {
+          "label": "DOC: Taupōn kalastusluvat ja maksut"
+        },
+        {
+          "label": "DOC: whitebait-kalastus"
+        },
+        {
+          "label": "MPI: kalastussäännöt"
+        },
+        {
+          "label": "MPI: Challenger-alueen kalastussäännöt"
+        },
+        {
+          "label": "DOC: Maitai Bay -leirintäalue"
+        },
+        {
+          "label": "DOC: Lake Ōkāreka -leirintäalue"
+        },
+        {
+          "label": "DOC: Rerewhakaaitu, Brett Road -leirintäalue"
+        },
+        {
+          "label": "DOC: West Bay -leirintäalue"
+        },
+        {
+          "label": "DOC: Kerr Bay -leirintäalue"
+        },
+        {
+          "label": "DOC: Uretiti Beach -leirintäalue"
+        },
+        {
+          "label": "DOC: Waikawau Bay -leirintäalue"
         }
       ]
     }

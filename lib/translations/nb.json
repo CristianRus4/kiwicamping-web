@@ -328,7 +328,9 @@
     "queenstown-to-te-anau-drive-guide": "Velg en natt i Kingston, ved Mavora Lakes eller i Te Anau før du kjører fra Queenstown, med <a>appen KiwiCamping</a> som viser avstanden fra hver til den neste.",
     "te-anau-to-milford-sound-drive-guide": "Legg natten i Te Anau og en campingplass langs Milford Road inn i kjørerekkefølge med <a>appen KiwiCamping</a> før du mister dekningen oppover dalen.",
     "tekapo-to-wanaka-drive-guide": "Legg inn Tekapo, avkjøringen til Clay Cliffs ved Ōmārama og campingplassen din i Wānaka i <a>KiwiCamping-appen</a>, så ser du hver etappe før du drar.",
-    "rotorua-to-wellington-drive-guide": "Legg Rotorua, natten på halvveien og Wellington i rekkefølge i <a>appen KiwiCamping</a>, så ser du hvor lang hver dag egentlig blir."
+    "rotorua-to-wellington-drive-guide": "Legg Rotorua, natten på halvveien og Wellington i rekkefølge i <a>appen KiwiCamping</a>, så ser du hvor lang hver dag egentlig blir.",
+    "queen-charlotte-track-camping": "Merk av hvor båten setter deg av og hver camp som stopp i <a>appen KiwiCamping</a>, med bestillingsnumrene i notatene, før du seiler fra Picton.",
+    "fishing-licence-camping-new-zealand": "Finn en campingplass ved ørretvannet eller brandingsstranden på kartet i <a>appen KiwiCamping</a>, og lagre den med datoene for lisensen i notatene."
   },
   "pages": {
     "support": {
@@ -48295,6 +48297,595 @@
         },
         {
           "label": "Tourism New Zealand: Rotorua Airport"
+        }
+      ]
+    },
+    "queen-charlotte-track-camping": {
+      "title": "Camping på Queen Charlotte Track 2027: DOC, pass og båtkostnader",
+      "description": "Queen Charlotte Track har seks DOC-campingplasser til 10 NZD til 15 NZD per voksen, og alle må bestilles på forhånd. Hvor du bør bo, landpasset, båtene og hva fire netter koster for to.",
+      "region": "Marlborough",
+      "imageAlt": "En turkis bukt i Marlborough Sounds sett fra høyt oppe på Queen Charlotte Track, med trebregner i forgrunnen og skogkledde åsrygger bak",
+      "intro": "Du kan campe langs hele Queen Charlotte Track i Marlborough Sounds: DOC har seks campingplasser langs de 73,5 km, til 10 NZD til 15 NZD per voksen per natt, og alle må bestilles. En båt tar deg fra Picton til starten ved Meretoto/Ship Cove, og du går tilbake mot byen til Anakiwa.",
+      "sections": [
+        {
+          "heading": "Campingplasser på Queen Charlotte Track",
+          "body": [
+            "Bestill Bay of Many Coves og Black Rock tidlig, for hver av dem har bare omtrent 10 teltplasser. De seks DOC-campingplassene har alle toalett og vannforsyning, ingen har kokeskjul, og ingen plasser holdes av til dem som dukker opp uten bestilling. Det er ikke tillatt å campe ved selve Meretoto/Ship Cove.",
+            "Barn fra 5 til 17 år betaler 5 NZD per natt på campene til 10 NZD, og barn under 5 år er gratis. På Cowshed Bay betaler voksne 15 NZD og barn 5 NZD, og det er en kald dusj. DOC Campsite Pass gjelder på alle seks. Bestill på nett, for bestilling på telefon eller på et besøkssenter gir et gebyr på 10 NZD.",
+            "Bay of Many Coves og Black Rock ligger oppe på ryggen. Vannet samles opp fra taket på skjulet, er ubehandlet og kan bli knapt eller ta slutt i en tørr sommer, så kom med eget vann.",
+            "Mistletoe Bay Eco Village er den bekvemme. Den har mer enn 40 plasser uten strøm, felleskjøkken og varme dusjer til 2 NZD for 4 minutter. Prisen er 24 NZD per voksen og 12 NZD per barn fra 5 til 15 år, med minstepris 48 NZD per plass fra 15. desember til 15. februar og i helligdager, med mindre du går stien alene. Den har ikke strøm og tillater ikke hunder."
+          ],
+          "tips": [
+            "Bestill hver DOC-natt",
+            "Ingen camping ved Ship Cove",
+            "Bær vann opp til campene på ryggen"
+          ],
+          "table": {
+            "caption": "Campene langs stien, fra nord til sør. Avgift per voksen per natt, lest 23. desember 2026; antall telt er omtrentlige tall fra DOC. Bagasje betyr at båten til Beachcomber kan sette av bagasjen din der.",
+            "head": [
+              "Campingplass",
+              "Voksen per natt",
+              "Teltplasser",
+              "Kokeskjul",
+              "Bagasje med båt"
+            ],
+            "rows": [
+              [
+                "Schoolhouse Bay (DOC)",
+                "10 NZD",
+                "Omtrent 15",
+                "Nei",
+                "Nei"
+              ],
+              [
+                "Camp Bay (DOC)",
+                "10 NZD",
+                "Omtrent 20",
+                "Ja",
+                "Ja"
+              ],
+              [
+                "Bay of Many Coves (DOC)",
+                "10 NZD",
+                "Omtrent 10",
+                "Ja",
+                "Nei"
+              ],
+              [
+                "Black Rock (DOC)",
+                "10 NZD",
+                "Omtrent 10",
+                "Ja",
+                "Nei"
+              ],
+              [
+                "Cowshed Bay (DOC)",
+                "15 NZD",
+                "Omtrent 30",
+                "Ja",
+                "Ja, via brygga ved Torea"
+              ],
+              [
+                "Davies Bay (DOC)",
+                "10 NZD",
+                "Omtrent 25",
+                "Ja",
+                "Nei"
+              ],
+              [
+                "Mistletoe Bay (privat)",
+                "24 NZD",
+                "Over 40",
+                "Felleskjøkken",
+                "Ja"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Et forslag til fire netter til fots",
+          "body": [
+            "Gå fra nord til sør over fem dager og bær alt selv, hvis du vil sove i telt uten noen enorme dager. Første dag er bevisst kort: Den levner tid til båten, til fosseturen ved Ship Cove og til stigningen over til Resolution Bay.",
+            "Dag fire er der du kan ombestemme deg. Cowshed Bay ligger 700 m ned fra Torea Saddle langs en sti, og du må opp igjen om morgenen, så å gå videre til Mistletoe Bay sparer deg for omveien og gir deg en varm dusj. Vil du heller avslutte på en DOC-campingplass, ligger Davies Bay omtrent en time før Anakiwa og har en trygg badestrand."
+          ],
+          "tips": [
+            "Lengste dag er omtrent 22 km",
+            "Kort første dag",
+            "Du bærer eget utstyr"
+          ],
+          "table": {
+            "caption": "Avstander og tider fra stisiden til DOC, med dag fire lagt sammen fra delstrekningene. DOC sier at tidene er satt for en som går sakte.",
+            "head": [
+              "Dag",
+              "Etappe",
+              "Tid",
+              "Overnatting"
+            ],
+            "rows": [
+              [
+                "1",
+                "Ship Cove til Resolution Bay, 4,5 km",
+                "Omtrent 2 t",
+                "Schoolhouse Bay"
+              ],
+              [
+                "2",
+                "Resolution Bay til Camp Bay, 22 km",
+                "Omtrent 7 t",
+                "Camp Bay"
+              ],
+              [
+                "3",
+                "Camp Bay langs ryggen til Black Rock",
+                "Omtrent 6 t",
+                "Black Rock"
+              ],
+              [
+                "4",
+                "Black Rock over Torea Saddle til Mistletoe Bay",
+                "Omtrent 6 t",
+                "Mistletoe Bay"
+              ],
+              [
+                "5",
+                "Mistletoe Bay til Anakiwa, 12,5 km",
+                "Omtrent 4 t",
+                "Hjem eller Picton"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Gå med dagstursekk i stedet",
+          "body": [
+            "Du kan la båten frakte teltet ditt, men bare til noen av campene, og det gir lengre dager. Beachcomber flytter bagasje til Camp Bay, til Cowshed Bay via brygga ved Torea og til Mistletoe Bay, men ikke til Schoolhouse Bay, Bay of Many Coves, Black Rock eller Davies Bay.",
+            "Versjonen med tre netter er Camp Bay, så Cowshed Bay, så Mistletoe Bay. Haken er første dag, omtrent 26,5 km og 9 timer fra Ship Cove, etterfulgt av omtrent 24,5 km og 8 timer langs ryggen. Den passer for spreke turgåere som tar den første båten. Høres det for mye ut, bær sekken selv og bruk planen ovenfor.",
+            "Beachcomber inkluderer én bag på under 20 kg per person i stipasset, flytter bagasje bare fra nord til sør, og sier at tjenesten kanskje ikke går etter den reduserte vinterruta."
+          ],
+          "tips": [
+            "Camp Bay, Cowshed Bay, Mistletoe Bay",
+            "Én bag per person, under 20 kg",
+            "Bagasje går fra nord til sør"
+          ]
+        },
+        {
+          "heading": "Vanntaxier: til Ship Cove og hjem",
+          "body": [
+            "Ta en morgenbåt fra Picton til Ship Cove, omtrent halvannen time, og bestill henting fra Anakiwa samtidig. Det går ingen vei til Ship Cove, så båten er den ene delen du ikke kan hoppe over hvis du vil gå hele stien.",
+            "Great Track and Pack Pass fra Beachcomber koster fra 150 NZD per voksen og 83 NZD per barn fra 5 til 14 år, med transport begge veier og bagasjeleveringen ovenfor. Båten går fra Picton kl. 8.00 fra 1. oktober til 30. april, eller kl. 9.00 hele året, og den oppførte hentingen drar fra Anakiwa kl. 15.30. Round Trip Track Pass fra Cougar Line koster 155 NZD per voksen og 77,50 NZD per barn fra 2 til 15 år, inkluderer daglig bagasjetransport, og sykkel koster 15 NZD hver vei.",
+            "Anakiwa ligger også ved veien, omtrent 30 minutters kjøring fra Picton, og det går både vanlige busser og busser på bestilling mellom stedene. Hvis du er på dag fem fra Mistletoe Bay med båt kl. 15.30, bør du gå ved midt på formiddagen, så en langsom stigning ikke koster deg turen."
+          ],
+          "tips": [
+            "Ingen vei til Ship Cove",
+            "Bestill begge ender samtidig",
+            "Sett av 4 timer til siste dag"
+          ]
+        },
+        {
+          "heading": "Passet for Queen Charlotte Track",
+          "body": [
+            "Kjøp et pass fra Queen Charlotte Track Land Cooperative før du kommer til Kenepuru Saddle, for stien krysser privat grunn mellom Kenepuru Saddle, Torea Saddle, Te Mahia Saddle og Anakiwa. Det koster 25 NZD for én dag, 50 NZD for opptil 5 dager på rad og 75 NZD for en sesong, og skolebarn går gratis.",
+            "For hele stien er flerdagerspasset til 50 NZD det rette. Passet betaler for adkomst og vedlikehold av stien, ikke camping, og båtbillettene inkluderer det ikke. Du kan kjøpe det på nett eller i appen til kooperativet, på i-SITE i Picton, hos Cougar Line og noen steder langs stien.",
+            "Den nordlige delen, fra Ship Cove til Kenepuru Saddle, krever ikke pass, så en dagstur fra Ship Cove til Endeavour Inlet koster bare båten."
+          ],
+          "tips": [
+            "50 NZD dekker opptil 5 dager",
+            "Gratis for skolebarn",
+            "Ikke inkludert i båtbillettene"
+          ]
+        },
+        {
+          "heading": "Hva camping koster for to personer",
+          "body": [
+            "Regn med omtrent 508 NZD for to voksne på planen med fire netter, før mat. Det er 108 NZD i camping (tre DOC-netter til 20 NZD for to, og 48 NZD på Mistletoe Bay), 100 NZD for to flerdagerspass og 300 NZD for to stipass fra Beachcomber.",
+            "Planen med tre netter og bagasjetransport kommer på omtrent 498 NZD: 98 NZD i camping, de samme 100 NZD i landpass og 300 NZD for båten. Den sparer lite penger, så velg etter hvor langt du vil gå på en dag. Med billetten fra Cougar Line blir begge totalene 10 NZD høyere.",
+            "Lodger er den dyrere måten. Furneaux Lodge, Punga Cove, Ngahere Hou og Portage Resort er blant stedene langs stien med senger, og de setter sine egne priser, så sjekk hvert sted for datoene dine."
+          ],
+          "tips": [
+            "Omtrent 508 NZD for to, fire netter",
+            "Campingen er den lille delen",
+            "Båtene er den store kostnaden"
+          ]
+        },
+        {
+          "heading": "Hvor krevende det er, når du bør dra og hva du bør ha med",
+          "body": [
+            "Stien er mer lang enn bratt, og middels form holder hvis du gir den dagene. Høyeste punkt er under 500 m, men det er humpete, steinete og bratte nedoverbakker, og leiren blir glatt etter regn.",
+            "Den er åpen hele året. Sommeren er varm, travel og god for bading, og høsten er varm og roligere. DOC sier at du bør bestille god tid i forveien for 1. desember til 28. februar og helger med offentlig fridag. Veps er vanlig på bøketrær seint på sommeren og om høsten, så ta med antihistaminer hvis stikk er et problem for deg.",
+            "Behandle alt vann, også fra kranene på DOC-campene, som DOC sier ikke er trygt å drikke som det er: filtrer det, behandle det eller kok det i 3 minutter. Åpen ild er ikke tillatt, så ta med et bærbart kokeapparat, og deler av stien kan stenge ved ekstrem brannfare. Det finnes ingen søppelkasser noe sted på stien.",
+            "Terrengsyklister bruker 2 til 3 dager. Nettsiden til stien sier at den er åpen for sykler hele året, mens den trykte DOC-brosjyren viser at strekningen fra Ship Cove til Kenepuru Saddle er stengt for sykler fra 1. desember til 28. februar, så spør DOC eller i-SITE i Picton før du sykler den enden om sommeren."
+          ],
+          "tips": [
+            "Behandle kranvann på DOC-campene",
+            "Bare kokeapparat, ingen bål",
+            "Ta søpla med deg ut"
+          ]
+        },
+        {
+          "heading": "Dagsturer og hvor du parkerer bobilen",
+          "body": [
+            "Hvis fem dager er for mye, gå fra Anakiwa til Davies Bay, en enkel tur på to timer tur-retur på en gammel ridesti som verken trenger båt eller pass. For en større dag, ta en båt til Ship Cove og gå til innerst i Endeavour Inlet, omtrent 5 og en halv time til fots, eller gå fra Torea Bay til Mistletoe Bay, omtrent 3 timer, og da trenger du passet.",
+            "Har du bobil, ordne den før du seiler. Smiths Farm <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> ligger ved Queen Charlotte Drive nær Anakiwa-enden, oppgir plasser uten strøm fra 25 NZD og plasser med strøm fra 28 NZD per natt, og kan ordne skyss fra brygga i Anakiwa hvis du spør på forhånd. DOC-campingplassen Whatamango Bay, 15 minutter fra fergeterminalen, koster 15 NZD per voksen.",
+            "Ikke planlegg å sove på en parkeringsplass i Picton, slik guiden vår om <a data-guide=\"freedom-camping-picton\">freedom camping i Picton</a> forklarer. Kommer du fra fergen, les ferjeguiden for Cookstredet, og skal du vestover etterpå, sammenligner kjøreturen fra Picton til Nelson de to veiene."
+          ],
+          "tips": [
+            "Davies Bay: enkelt og uten pass",
+            "Smiths Farm ligger nær Anakiwa",
+            "Ikke sov på parkeringsplasser i Picton"
+          ]
+        },
+        {
+          "heading": "Planlegg stien med KiwiCamping",
+          "body": [
+            "KiwiCamping viser <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingplassene</a> og ferieparkene rundt Picton og Sounds på ett kart, så du ser hvor hver natt havner. Lagre dem som stopp i en tur med datoer og notater, for eksempel båttiden og bestillingsnumre, og sjekk værmeldingen for hvert sted før du drar.",
+            "Appen tar ikke imot bestillinger og melder ikke om stenginger av stien, så bestill campene hos DOC og sjekk DOC-siden om stien for ras og varsler dagen før. Det er en iPhone-app."
+          ],
+          "tips": [
+            "Campene på ett kart",
+            "Datoer og notater på hvert stopp",
+            "Bestill DOC-plasser hos DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kan du campe på Queen Charlotte Track?",
+          "Ja. DOC driver seks campingplasser på stien, ved Schoolhouse Bay, Camp Bay, Bay of Many Coves, Black Rock, Cowshed Bay og Davies Bay, og alle må bestilles når som helst på året. Mistletoe Bay Eco Village har også en privat campingplass."
+        ],
+        [
+          "Hva koster Queen Charlotte Track?",
+          "Stien har ikke noe eget bestillingsgebyr, men to voksne betaler for det private landpasset, camping og båter. En tur over fire netter kommer på omtrent 508 NZD for to, før mat, med DOC-campingplasser, Mistletoe Bay og en båt til 150 NZD per voksen."
+        ],
+        [
+          "Trenger jeg pass for Queen Charlotte Track?",
+          "Du trenger et pass fra Queen Charlotte Track Land Cooperative for den private grunnen mellom Kenepuru Saddle og Anakiwa. Det koster 25 NZD for én dag, 50 NZD for opptil 5 dager på rad eller 75 NZD for en sesong, og skolebarn går gratis."
+        ],
+        [
+          "Hvor lang tid tar det å gå Queen Charlotte Track?",
+          "De fleste bruker 3 til 5 dager på de 73,5 km fra Meretoto/Ship Cove til Anakiwa. Med DOC-campingplasser holder fem dager og fire netter hver dag på omtrent 7 timer eller mindre."
+        ],
+        [
+          "Kan jeg ta med hunden på Queen Charlotte Track?",
+          "Bare mellom Anakiwa og Davies Bay, i bånd og med DOC-tillatelse fra Nelson Visitor Centre. Hunder er ikke tillatt på resten av stien."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Queen Charlotte Track"
+        },
+        {
+          "label": "DOC: brosjyre for Queen Charlotte Track"
+        },
+        {
+          "label": "DOC: campingplassen Schoolhouse Bay"
+        },
+        {
+          "label": "DOC: campingplassen Camp Bay"
+        },
+        {
+          "label": "DOC: campingplassen Bay of Many Coves"
+        },
+        {
+          "label": "DOC: campingplassen Black Rock"
+        },
+        {
+          "label": "DOC: campingplassen Cowshed Bay"
+        },
+        {
+          "label": "DOC: campingplassen Davies Bay"
+        },
+        {
+          "label": "DOC: campingplassen Whatamango Bay"
+        },
+        {
+          "label": "Queen Charlotte Track Land Cooperative: kjøp pass"
+        },
+        {
+          "label": "Queen Charlotte Track: det du bør vite"
+        },
+        {
+          "label": "Beachcomber Cruises: Great Track and Pack Pass"
+        },
+        {
+          "label": "Cougar Line: Round Trip Track Pass"
+        },
+        {
+          "label": "Mistletoe Bay Eco Village: camping"
+        },
+        {
+          "label": "Smiths Farm Holiday Park"
+        }
+      ]
+    },
+    "fishing-licence-camping-new-zealand": {
+      "title": "Fiskelisens på New Zealand 2027: hvem, pris og hvor du kan campe",
+      "description": "Du trenger ikke lisens for å fiske i sjøen på New Zealand. For ørret og laks koster det 25 NZD per dag for bosatte og 39 NZD for besøkende, og Taupō har sin egen. Regler og campingplasser ved vannet.",
+      "region": "New Zealand",
+      "imageAlt": "To fiskere sett bakfra som fisker fra en liten trebrygge på Parkinsons Lake ved Waiuku, med kålpalmer og grønne åser bak",
+      "intro": "Du trenger ikke lisens for å fiske i sjøen på New Zealand, men du trenger det for ørret, laks og annen sportsfisk i innsjøer og elver. En dag koster 25 NZD for en bosatt voksen og 39 NZD for en besøkende, og fiskedistriktet Taupō har sin egen lisens fra DOC.",
+      "sections": [
+        {
+          "heading": "Trenger du fiskelisens på New Zealand?",
+          "body": [
+            "Det kommer an på vannet. Å fiske i sjøen krever ingen lisens, men kvoter, minstemål og stengte områder gjelder likevel. Å fiske sportsfisk i innsjøer og elver krever lisens for alle uansett alder, enten en egen lisens eller en familielisens der hovedinnehaveren er til stede.",
+            "Fish & Game selger lisensen for det meste av landet. Distriktet Lake Taupō forvaltes av DOC, og en Fish & Game-lisens gjelder ikke der. Å fiske med feil lisens regnes som å fiske uten lisens.",
+            "Ha lisensen med deg når du fisker eller bærer sammensatt utstyr, og vis den hvis en oppsynsmann ber om det. En PDF på telefonen går bra hvis du også har med legitimasjon med bilde. Lisensen gir ikke rett til å gå over privat grunn, så spør grunneieren før du går gjennom en gård ned til en elv."
+          ],
+          "tips": [
+            "Sjøen: ingen lisens",
+            "Innsjøer og elver: lisens",
+            "Taupō: DOC-lisens"
+          ]
+        },
+        {
+          "heading": "Pris på fiskelisens for 2026/27",
+          "body": [
+            "En hel sesong koster 158 NZD for en bosatt voksen og 273 NZD for en besøkende, og varer til 30. september 2027. En besøkende, altså en ikke-bosatt, kan bare velge en dag eller hele sesongen, mens bosatte i tillegg kan velge tredagers, nidagers, familie- og enregionslisens.",
+            "Bosatt betyr newzealandsk statsborger, eller en person med oppholds-, student- eller arbeidsvisum som har bodd her i minst seks av de 12 månedene før kjøpet og har hovedbolig her. Alderen regnes på 1. oktober, så et barn som fyller 12 i november, regnes fortsatt som 11 for sesongen."
+          ],
+          "tips": [
+            "Sesongen slutter 30. september 2027",
+            "Besøkende: dag eller sesong",
+            "Alder regnes 1. oktober"
+          ],
+          "table": {
+            "caption": "Fish & Game-lisenser for sesongen 2026/27, lest 23. desember 2026. Juniorer er 12 til 17 år og barn 11 år og yngre.",
+            "head": [
+              "Lisens",
+              "Bosatt",
+              "Besøkende (ikke bosatt)"
+            ],
+            "rows": [
+              [
+                "Voksen, én dag",
+                "25 NZD",
+                "39 NZD"
+              ],
+              [
+                "Voksen, tre dager",
+                "57 NZD",
+                "Selges ikke"
+              ],
+              [
+                "Voksen, ni dager",
+                "111 NZD",
+                "Selges ikke"
+              ],
+              [
+                "Voksen, hel sesong",
+                "158 NZD",
+                "273 NZD"
+              ],
+              [
+                "Voksen, én region, hel sesong",
+                "127 NZD",
+                "Selges ikke"
+              ],
+              [
+                "Familie, hel sesong",
+                "207 NZD",
+                "Selges ikke"
+              ],
+              [
+                "Junior, én dag",
+                "6 NZD",
+                "24 NZD"
+              ],
+              [
+                "Junior, hel sesong",
+                "31 NZD",
+                "52 NZD"
+              ],
+              [
+                "Barn, hel sesong",
+                "Gratis",
+                "52 NZD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hvilken lisens du bør kjøpe på campingtur",
+          "body": [
+            "Tell fiskedagene, ikke campingnettene. En bosatt med en lang helg bør kjøpe tredagerslisensen til 57 NZD, siden tre enkeltdager koster 75 NZD, og for seks til ni dager på rad er nidagerslisensen til 111 NZD den rette. To voksne på en lang helg betaler 114 NZD til sammen.",
+            "En besøkende bør kjøpe enkeltdager opp til omtrent en ukes fiske, for sju dager til 39 NZD blir 273 NZD, som er prisen på sesonglisensen. To besøkende voksne som fisker tre dager, betaler 234 NZD i dagslisenser.",
+            "Et bosatt par med ett til fire barn eller barnebarn under 18 år får familielisensen til 207 NZD. Lisensen for én region til 127 NZD passer for en bosatt som bare fisker nær hjemmet, og den er til ingen nytte når du krysser regiongrensen. Lisenser kan ikke refunderes."
+          ],
+          "tips": [
+            "Lang helg: tredagerslisens",
+            "Besøkende: dager opp til omtrent en uke",
+            "Ingen refusjon"
+          ]
+        },
+        {
+          "heading": "Fiskelisens for Lake Taupō",
+          "body": [
+            "Kjøp en DOC-lisens for Taupō til Lake Taupō og elvene som renner inn i den, inkludert Tongariro. Distriktet omfatter også Waikato River ned til Huka Falls, Lake Kuratau, Moawhango og Otamangakau.",
+            "En 24-timerslisens koster 23 NZD for voksne og 5 NZD for barn. En uke koster 49 NZD, eller 89 NZD for ikke-bosatte, og en sesong koster 105 NZD, eller 169 NZD for ikke-bosatte, 90 NZD for seniorer, 13,50 NZD for barn og 159 NZD for familie med inntil fire barn. Sesongen går fra 1. juli til 30. juni, og barn betyr her under 18 år 1. juli.",
+            "Lisensene selges i DOCs nettbutikk, så kjøp før du kjører et sted uten dekning. Lake Rotoaira har sin egen lisens. Guiden vår om camping ved Taupō viser hvor du kan campe, og <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> ved Taupō tar for seg de gratis og rimelige plassene."
+          ],
+          "tips": [
+            "Inkluderer Tongariro River",
+            "Kjøp på nett før du drar",
+            "Rotoaira har egen lisens"
+          ]
+        },
+        {
+          "heading": "Utpekte vassdrag og havlaks",
+          "body": [
+            "Noen få elver og fiskeriene etter havlaks krever en ekstra lisens i tillegg til en sesonglisens. Utpekte vassdrag er et lite utvalg elver med høyt press, for det meste i villmarka, i regionene Wellington, Nelson/Marlborough, West Coast, North Canterbury, Otago og Southland.",
+            "En bosatt betaler 5 NZD for en sesonglisens for utpekte vassdrag i en region. En besøkende betaler 40 NZD for hver dag på en av disse elvene, opptil fem dager per region, og må ha sesonglisensen først.",
+            "I North Canterbury og Central South Island trenger alle som fisker havlaks, også havlakslisensen til 5 NZD. For 2026/27 kan du beholde én havlaks for hele sesongen, og når du har gjort det, slutter du å fiske laks."
+          ],
+          "tips": [
+            "Krever sesonglisens",
+            "Besøkende: 40 NZD per dag",
+            "Én havlaks per sesong"
+          ]
+        },
+        {
+          "heading": "Sjøfiske: ingen lisens, men regler",
+          "body": [
+            "Sjekk reglene for området du er i hver gang, for de varierer langs kysten og endres ofte. MPI-appen NZ Fishing Rules for iPhone og Android og områdesidene deres viser daglige kvoter, minstemål og stengte områder.",
+            "Stengte områder tar campere på senga. Det er forbudt å ta blue cod i Marlborough Sounds fra 1. september til 10. januar hvert år, og Maitai Bay på Karikari Peninsula er under rāhui, så der er det forbudt å fiske eller samle sjømat, selv om DOC har en campingplass på stranden. Før du samler skalldyr, sjekk MPIs liste over steder der det er utrygt, og husk at det er ulovlig å selge eller bytte fangsten."
+          ],
+          "tips": [
+            "Sjekk grensene for området hver tur",
+            "Ikke fisk ved Maitai Bay",
+            "Selg aldri fangsten"
+          ]
+        },
+        {
+          "heading": "Campingplasser å fiske fra",
+          "body": [
+            "Velg Lake Ōkāreka eller Lake Rerewhakaaitu nær Rotorua for innsjøfiske like ved teltet, Lake Rotoiti for båt i Nelson Lakes, og Uretiti eller Waikawau Bay for fiske i bølgene, der du ikke trenger lisens. DOCs avgifter gjelder per voksen, så to personer betaler det dobbelte.",
+            "Lake Ōkāreka ligger 15 minutter fra Rotorua, krever en Fish & Game Eastern-lisens og har ikke plass til kjøretøy over 6 m. Rerewhakaaitu har godt fiske, men ta med eget drikkevann. Ved Lake Rotoiti er West Bay åpen fra slutten av november til slutten av april, og Kerr Bay ved siden av St Arnaud er åpen hele året med plasser med strøm til 30 NZD per voksen om sommeren.",
+            "Bestill DOC-campingplassene tidlig til sommeren. Barn fra 5 til 17 år betaler halv voksenpris på campingplassene nedenfor, og hunder er ikke tillatt på campingplassene ved innsjøene i Rotorua. Guiden vår om camping ved innsjøer på Sørøya og <a data-guide=\"best-beach-campsites-new-zealand\">guidene til campingplasser ved stranden</a> har mer."
+          ],
+          "tips": [
+            "Ōkāreka: kjøretøy opptil 6 m",
+            "Bestill til sommeren",
+            "Fiske i bølgene: ingen lisens"
+          ],
+          "table": {
+            "caption": "DOC-campingplasser ved fiskevann, avgift per voksen per natt, lest 23. desember 2026. Om sommeren kan høysesongpriser gjelde.",
+            "head": [
+              "Campingplass",
+              "Vann",
+              "Voksen per natt"
+            ],
+            "rows": [
+              [
+                "Rerewhakaaitu, Brett Road",
+                "Lake Rerewhakaaitu, ørretlisens",
+                "15 NZD"
+              ],
+              [
+                "Lake Ōkāreka",
+                "Lake Ōkāreka, ørretlisens",
+                "18 NZD"
+              ],
+              [
+                "West Bay",
+                "Lake Rotoiti, båtrampe",
+                "20 NZD"
+              ],
+              [
+                "Kerr Bay",
+                "Lake Rotoiti, båtrampe",
+                "27 NZD om sommeren, 30 NZD med strøm"
+              ],
+              [
+                "Uretiti Beach",
+                "Brandingsstrand, Northland",
+                "18 NZD"
+              ],
+              [
+                "Waikawau Bay",
+                "Strand og elvemunninger, Coromandel",
+                "18 NZD, og 20 NZD fra 26. desember til 8. februar"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whitebait og rengjøring av utstyret",
+          "body": [
+            "Whitebait er unge, stedegne fisk og ikke sportsfisk, så det er DOCs sesong som gjelder, ikke en Fish & Game-lisens. Den varer fra 1. september til 30. oktober, og det er forbudt å ta whitebait til andre tider.",
+            "Gjør Check, Clean, Dry på alt som har vært i vannet hver gang du flytter mellom innsjøer og elver, så du ikke tar med vannugress og alger fra én campingplass til den neste. Rengjør utstyret og la det bli tørt å ta på, både ute og inne, og la det så stå i 48 timer til før du bruker det igjen. Det samme gjelder båter og kajakker, også alle steder der vann samler seg."
+          ],
+          "tips": [
+            "Whitebait: 1. september til 30. oktober",
+            "Check, Clean, Dry mellom vassdrag",
+            "Tørk i 48 timer"
+          ]
+        },
+        {
+          "heading": "Finn campingplasser for fiske med KiwiCamping",
+          "body": [
+            "KiwiCamping viser <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingplasser</a> og ferieparker på et kart, så du kan finne dem som ligger ved en innsjø eller strand før du bestemmer hvor du skal fiske. Lagre dem som stopp i en tur, ha datoene for lisensen i notatene og sjekk værmeldingen for hver av dem.",
+            "Appen selger ikke lisenser og viser ikke fiskeregler, så kjøp hos Fish & Game eller DOC og sjekk MPI for sjøen. Den er en iPhone-app."
+          ],
+          "tips": [
+            "Campingplasser ved vannet på ett kart",
+            "Lisensdatoer i notatene",
+            "Kjøp lisenser direkte hos utsteder"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Trenger du fiskelisens på New Zealand?",
+          "Ikke for sjøen. For sportsfisk i ferskvann som ørret og laks trenger du lisens, fra Fish & Game, eller fra DOC i fiskedistriktet Taupō."
+        ],
+        [
+          "Hva koster fiskelisens på New Zealand for turister?",
+          "En Fish & Game-lisens for ikke-bosatte koster 39 NZD for en dag eller 273 NZD for sesongen 2026/27 for en voksen. I distriktet Taupō tar DOC 89 NZD av besøkende for en uke eller 169 NZD for en sesong, og en 24-timerslisens for voksne koster 23 NZD."
+        ],
+        [
+          "Trenger barn fiskelisens?",
+          "Ja for ørret og laks. Et bosatt barn på 11 år og yngre får gratis Fish & Game-lisens, men må likevel ha den, en bosatt på 12 til 17 år betaler 31 NZD for sesongen eller 6 NZD for en dag, og besøkende barn betaler 52 NZD for sesongen eller 24 NZD for en dag."
+        ],
+        [
+          "Kan jeg kjøpe fiskelisens på nett?",
+          "Ja. Fish & Game selger lisenser på nett, på kontorene i regionene og gjennom agenter som fiske- og friluftsbutikker, og DOC selger lisenser for Taupō gjennom sin egen nettbutikk."
+        ],
+        [
+          "Dekker én lisens hele landet?",
+          "En Fish & Game-lisens som ikke er Local Area-lisensen, gjelder i alle regioner unntatt distriktet Taupō, som krever DOCs lisens. Noen elver og havlaks i North Canterbury og Central South Island krever en ekstra lisens i tillegg."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Fish & Game: generell informasjon om fiskelisens"
+        },
+        {
+          "label": "Fish & Game: kjøp fiskelisens for 2026/27"
+        },
+        {
+          "label": "Fish & Game: lisens for utpekte vassdrag"
+        },
+        {
+          "label": "Fish & Game: havlakssesongen 2026/27"
+        },
+        {
+          "label": "Fish & Game: spørsmål om havlaks"
+        },
+        {
+          "label": "Fish & Game: Check Clean Dry"
+        },
+        {
+          "label": "DOC: fiskelisenser og avgifter for Taupō"
+        },
+        {
+          "label": "DOC: whitebait-fiske"
+        },
+        {
+          "label": "MPI: fiskeregler"
+        },
+        {
+          "label": "MPI: fiskeregler for Challenger-området"
+        },
+        {
+          "label": "DOC: Maitai Bay campingplass"
+        },
+        {
+          "label": "DOC: Lake Ōkāreka campingplass"
+        },
+        {
+          "label": "DOC: Rerewhakaaitu, Brett Road campingplass"
+        },
+        {
+          "label": "DOC: West Bay campingplass"
+        },
+        {
+          "label": "DOC: Kerr Bay campingplass"
+        },
+        {
+          "label": "DOC: Uretiti Beach campingplass"
+        },
+        {
+          "label": "DOC: Waikawau Bay campingplass"
         }
       ]
     }

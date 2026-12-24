@@ -357,7 +357,9 @@
     "queenstown-to-te-anau-drive-guide": "Kies een nacht in Kingston, Mavora of Te Anau voordat je Queenstown verlaat, met de <a>KiwiCamping-app</a> die de afstand van elke plek tot de volgende toont.",
     "te-anau-to-milford-sound-drive-guide": "Zet je overnachting in Te Anau en een camping langs de Milford Road in rijvolgorde met de <a>KiwiCamping-app</a> voordat je het bereik in de vallei kwijtraakt.",
     "tekapo-to-wanaka-drive-guide": "Zet Tekapo, de afslag naar de Clay Cliffs bij Ōmārama en je kampeerplek in Wānaka in de <a>KiwiCamping-app</a>, dan zie je elk traject voordat je vertrekt.",
-    "rotorua-to-wellington-drive-guide": "Zet Rotorua, je overnachting halverwege en Wellington op volgorde in de <a>KiwiCamping-app</a> en zie hoe lang elke dag echt duurt."
+    "rotorua-to-wellington-drive-guide": "Zet Rotorua, je overnachting halverwege en Wellington op volgorde in de <a>KiwiCamping-app</a> en zie hoe lang elke dag echt duurt.",
+    "queen-charlotte-track-camping": "Zet het afzetpunt van je boot en elk kamp als stops in de <a>KiwiCamping-app</a>, met je reserveringsnummers in de notities, voordat je vanuit Picton vaart.",
+    "fishing-licence-camping-new-zealand": "Zoek op de kaart in de <a>KiwiCamping-app</a> een camping naast je forelwater of brandingstrand en bewaar die met je vergunningsdata in de notities."
   },
   "pages": {
     "support": {
@@ -48324,6 +48326,595 @@
         },
         {
           "label": "Tourism New Zealand: Rotorua Airport"
+        }
+      ]
+    },
+    "queen-charlotte-track-camping": {
+      "title": "Kamperen aan de Queen Charlotte Track 2027: DOC-campings, pas en bootkosten",
+      "description": "De Queen Charlotte Track heeft zes DOC-campings van NZ$ 10 tot NZ$ 15 per volwassene, allemaal vooraf te reserveren. Welke je kiest, de landpas, de boten en wat vier nachten voor twee personen kosten.",
+      "region": "Marlborough",
+      "imageAlt": "Een turquoise baai in de Marlborough Sounds, gezien van hoog op de Queen Charlotte Track, met boomvarens op de voorgrond en beboste bergruggen erachter",
+      "intro": "Je kunt de hele Queen Charlotte Track in de Marlborough Sounds kamperen: DOC heeft zes campings langs de 73,5 km, voor NZ$ 10 tot NZ$ 15 per volwassene per nacht, en je moet elke plek reserveren. Een boot brengt je van Picton naar de start bij Meretoto/Ship Cove, en je loopt terug richting het stadje naar Anakiwa.",
+      "sections": [
+        {
+          "heading": "Campings aan de Queen Charlotte Track",
+          "body": [
+            "Reserveer Bay of Many Coves en Black Rock vroeg, want er zijn maar ongeveer 10 tentplekken per camping. De zes kampen van DOC hebben allemaal toiletten en watervoorziening, geen enkele heeft kookvoorzieningen, en er worden geen plekken vrijgehouden voor wie zonder reservering komt. Kamperen bij Meretoto/Ship Cove zelf mag niet.",
+            "Kinderen van 5 tot 17 jaar betalen NZ$ 5 per nacht bij de kampen van NZ$ 10 en kinderen onder de 5 jaar zijn gratis. Bij Cowshed Bay betalen volwassenen NZ$ 15 en kinderen NZ$ 5, en er is een koude douche. De DOC Campsite Pass geldt voor alle zes. Reserveer online, want reserveren per telefoon of bij een bezoekerscentrum kost NZ$ 10 extra.",
+            "Bay of Many Coves en Black Rock liggen hoog op de bergrug. Het water wordt opgevangen van het dak van de overkapping, is onbehandeld en kan in een droge zomer schaars worden of opraken, dus kom aan met je eigen water.",
+            "Mistletoe Bay Eco Village is de comfortabele optie. Er zijn meer dan 40 plekken zonder stroom, een kampkeuken en warme douches (NZ$ 2 voor 4 minuten). Je betaalt NZ$ 24 per volwassene en NZ$ 12 per kind van 5 tot 15 jaar, met een minimum van NZ$ 48 per plek van 15 december tot 15 februari en op feestdagen, tenzij je als solowandelaar de track loopt. Er is geen stroom en honden zijn niet toegestaan."
+          ],
+          "tips": [
+            "Reserveer elke DOC-nacht",
+            "Niet kamperen bij Ship Cove",
+            "Neem water mee naar de kampen op de bergrug"
+          ],
+          "table": {
+            "caption": "Kampen langs de track, van noord naar zuid. Tarief per volwassene per nacht, bekeken op 23 december 2026; het aantal tentplekken is bij benadering, volgens DOC. Bagage betekent dat de boot van Beachcomber je bagage daar kan afzetten.",
+            "head": [
+              "Camping",
+              "Prijs per volwassene per nacht",
+              "Tentplekken",
+              "Kookoverkapping",
+              "Bagage per boot"
+            ],
+            "rows": [
+              [
+                "Schoolhouse Bay (DOC)",
+                "NZ$ 10",
+                "Ongeveer 15",
+                "Nee",
+                "Nee"
+              ],
+              [
+                "Camp Bay (DOC)",
+                "NZ$ 10",
+                "Ongeveer 20",
+                "Ja",
+                "Ja"
+              ],
+              [
+                "Bay of Many Coves (DOC)",
+                "NZ$ 10",
+                "Ongeveer 10",
+                "Ja",
+                "Nee"
+              ],
+              [
+                "Black Rock (DOC)",
+                "NZ$ 10",
+                "Ongeveer 10",
+                "Ja",
+                "Nee"
+              ],
+              [
+                "Cowshed Bay (DOC)",
+                "NZ$ 15",
+                "Ongeveer 30",
+                "Ja",
+                "Ja, bij de steiger van Torea"
+              ],
+              [
+                "Davies Bay (DOC)",
+                "NZ$ 10",
+                "Ongeveer 25",
+                "Ja",
+                "Nee"
+              ],
+              [
+                "Mistletoe Bay (privé)",
+                "NZ$ 24",
+                "Meer dan 40",
+                "Kampkeuken",
+                "Ja"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Een wandelroute van vier nachten",
+          "body": [
+            "Loop in vijf dagen van noord naar zuid en draag alles zelf, als je in een tent wilt slapen zonder enorme dagen. De eerste dag is bewust kort: er is tijd voor de boot, voor de wandeling naar de waterval bij Ship Cove en voor de klim over de bergrug naar Resolution Bay.",
+            "Op dag vier kun je van gedachten veranderen. Cowshed Bay ligt aan een pad van 700 m naar beneden vanaf Torea Saddle en ’s ochtends klim je weer omhoog, dus doorlopen naar Mistletoe Bay scheelt je die omweg en levert een warme douche op. Wil je liever op een DOC-camping eindigen, dan ligt Davies Bay ongeveer een uur voor Anakiwa en heeft het een veilig zwemstrand."
+          ],
+          "tips": [
+            "Langste dag is ongeveer 22 km",
+            "Korte eerste dag",
+            "Je draagt je eigen spullen"
+          ],
+          "table": {
+            "caption": "Afstanden en tijden van de trackpagina van DOC, met dag vier opgeteld uit de onderdelen. DOC zegt dat de tijden uitgaan van een langzame wandelaar.",
+            "head": [
+              "Dag",
+              "Wandeling",
+              "Tijd",
+              "Slapen bij"
+            ],
+            "rows": [
+              [
+                "1",
+                "Ship Cove naar Resolution Bay, 4,5 km",
+                "Ongeveer 2 uur",
+                "Schoolhouse Bay"
+              ],
+              [
+                "2",
+                "Resolution Bay naar Camp Bay, 22 km",
+                "Ongeveer 7 uur",
+                "Camp Bay"
+              ],
+              [
+                "3",
+                "Camp Bay over de bergrug naar Black Rock",
+                "Ongeveer 6 uur",
+                "Black Rock"
+              ],
+              [
+                "4",
+                "Black Rock over Torea Saddle naar Mistletoe Bay",
+                "Ongeveer 6 uur",
+                "Mistletoe Bay"
+              ],
+              [
+                "5",
+                "Mistletoe Bay naar Anakiwa, 12,5 km",
+                "Ongeveer 4 uur",
+                "Naar huis of Picton"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Lopen met een dagrugzak",
+          "body": [
+            "Je kunt je tent door de boot laten vervoeren, maar alleen naar sommige kampen, en dan worden de dagen langer. Beachcomber brengt bagage naar Camp Bay, naar Cowshed Bay via de steiger van Torea en naar Mistletoe Bay, maar niet naar Schoolhouse Bay, Bay of Many Coves, Black Rock of Davies Bay.",
+            "De versie van drie nachten is Camp Bay, dan Cowshed Bay, dan Mistletoe Bay. Het addertje is de eerste dag, ongeveer 26,5 km en 9 uur vanaf Ship Cove, gevolgd door ongeveer 24,5 km en 8 uur over de bergrug. Het past bij fitte wandelaars die met de eerste boot vertrekken. Lijkt dat te veel, draag dan je rugzak zelf en volg het plan hierboven.",
+            "Beachcomber rekent één tas van minder dan 20 kg per persoon bij de trackpas, vervoert tassen alleen van noord naar zuid en meldt dat de dienst op de beperkte winterdienstregeling mogelijk niet vaart."
+          ],
+          "tips": [
+            "Camp Bay, Cowshed Bay, Mistletoe Bay",
+            "Eén tas per persoon, minder dan 20 kg",
+            "Tassen gaan van noord naar zuid"
+          ]
+        },
+        {
+          "heading": "Watertaxi’s: naar Ship Cove en weer naar huis",
+          "body": [
+            "Neem een ochtendboot van Picton naar Ship Cove, ongeveer anderhalf uur, en reserveer meteen ook het ophalen bij Anakiwa. Er is geen weg naar Ship Cove, dus de boot is het ene onderdeel dat je niet kunt overslaan als je de hele track wilt lopen.",
+            "De Great Track and Pack Pass van Beachcomber kost vanaf NZ$ 150 per volwassene en NZ$ 83 per kind van 5 tot 14 jaar, met vervoer heen en terug en de bagagedrops hierboven. De boot vertrekt van 1 oktober tot 30 april om 8.00 uur uit Picton, of het hele jaar om 9.00 uur, en de vermelde ophaalboot vertrekt om 15.30 uur uit Anakiwa. De Round Trip Track Pass van Cougar Line kost NZ$ 155 per volwassene en NZ$ 77,50 per kind van 2 tot 15 jaar, is inclusief dagelijkse bagagetransfers en rekent NZ$ 15 per enkele reis voor een fiets.",
+            "Anakiwa ligt ook aan de weg, ongeveer 30 minuten rijden van Picton, en er rijden reguliere bussen en bussen op afroep tussen beide plaatsen. Ben je op dag vijf vanuit Mistletoe Bay met een boot van 15.30 uur, vertrek dan halverwege de ochtend, zodat een trage klim je de overtocht niet kost."
+          ],
+          "tips": [
+            "Geen weg naar Ship Cove",
+            "Reserveer beide kanten samen",
+            "Reken op 4 uur voor de laatste dag"
+          ]
+        },
+        {
+          "heading": "De pas voor de Queen Charlotte Track",
+          "body": [
+            "Koop een pas van de Queen Charlotte Track Land Cooperative voordat je Kenepuru Saddle bereikt, want de track loopt tussen daar, Torea Saddle, Te Mahia Saddle en Anakiwa over privéland. Een pas kost NZ$ 25 voor één dag, NZ$ 50 voor maximaal 5 opeenvolgende dagen en NZ$ 75 voor een seizoen, en schoolkinderen lopen gratis.",
+            "Voor de hele track is de meerdaagse pas van NZ$ 50 de juiste. De pas betaalt toegang en onderhoud van de track, niet het kamperen, en zit niet in de bootprijzen. Je koopt hem online of in de app van de cooperative, bij de i-SITE in Picton, bij Cougar Line en op sommige plekken langs de track.",
+            "Het noordelijke deel, van Ship Cove tot Kenepuru Saddle, heeft geen pas nodig, dus een dagwandeling van Ship Cove naar Endeavour Inlet kost alleen de boot."
+          ],
+          "tips": [
+            "NZ$ 50 geldt voor maximaal 5 dagen",
+            "Gratis voor schoolkinderen",
+            "Niet inbegrepen in bootkaartjes"
+          ]
+        },
+        {
+          "heading": "Wat kamperen kost voor twee personen",
+          "body": [
+            "Reken op ongeveer NZ$ 508 voor twee volwassenen met het plan van vier nachten, exclusief eten. Dat is NZ$ 108 aan kamperen (drie DOC-nachten van NZ$ 20 voor twee personen, plus NZ$ 48 bij Mistletoe Bay), NZ$ 100 voor twee meerdaagse landpassen en NZ$ 300 voor twee trackpassen van Beachcomber.",
+            "Het plan van drie nachten met bagagetransport komt op ongeveer NZ$ 498: NZ$ 98 aan kamperen, dezelfde NZ$ 100 aan landpassen en NZ$ 300 voor de boot. Dat scheelt weinig geld, dus kies op basis van hoeveel je op een dag wilt lopen. Met het tarief van Cougar Line is elk totaal NZ$ 10 hoger.",
+            "Lodges zijn de duurdere manier. Furneaux Lodge, Punga Cove, Ngahere Hou en Portage Resort horen bij de plekken langs de track met bedden, en ze bepalen hun eigen prijzen, dus check per lodge de prijs voor jouw data."
+          ],
+          "tips": [
+            "Ongeveer NZ$ 508 voor twee, vier nachten",
+            "Kamperen is het kleine deel",
+            "De boten zijn de grootste kostenpost"
+          ]
+        },
+        {
+          "heading": "Hoe zwaar het is, wanneer je gaat en wat je meeneemt",
+          "body": [
+            "De track is lang, niet steil, en een redelijke conditie is genoeg als je er de dagen voor neemt. Het hoogste punt ligt onder de 500 m, maar er zijn ruwe, rotsachtige en steile afdalingen, en de klei wordt glad na regen.",
+            "De track is het hele jaar open. De zomer is warm, druk en goed om te zwemmen, en de herfst is warm en rustiger. DOC zegt dat je ruim van tevoren moet reserveren voor 1 december tot 28 februari en voor weekenden met een feestdag. Wespen komen veel voor op beuken in de late zomer en herfst, dus neem antihistamine mee als steken voor jou een probleem zijn.",
+            "Behandel al het water, ook dat uit de kranen bij de DOC-kampen, want volgens DOC is het niet drinkbaar zoals het uit de kraan komt: filter het, behandel het of kook het 3 minuten. Open vuur is niet toegestaan, dus neem een draagbaar kooktoestel mee, en delen van de track kunnen sluiten bij extreem brandgevaar. Er zijn nergens langs de track afvalbakken.",
+            "Mountainbikers doen er 2 tot 3 dagen over. Volgens de eigen website van de track is die het hele jaar open voor fietsen, terwijl de gedrukte brochure van DOC het deel van Ship Cove naar Kenepuru Saddle van 1 december tot 28 februari voor fietsen gesloten toont, dus vraag het aan DOC of de i-SITE in Picton voordat je dat uiteinde in de zomer fietst."
+          ],
+          "tips": [
+            "Behandel kraanwater bij DOC-kampen",
+            "Alleen kooktoestel, geen vuur",
+            "Neem je afval mee"
+          ]
+        },
+        {
+          "heading": "Dagwandelingen en waar je de camper parkeert",
+          "body": [
+            "Zijn vijf dagen te veel, loop dan van Anakiwa naar Davies Bay, een makkelijke wandeling van twee uur heen en terug over een oud ruiterpad, zonder boot en zonder pas. Voor een langere dag neem je een boot naar Ship Cove en loop je naar de kop van Endeavour Inlet, ongeveer 5,5 uur lopen, of loop je van Torea Bay naar Mistletoe Bay, ongeveer 3 uur, waarvoor je de pas nodig hebt.",
+            "Heb je een camper, regel dat dan voordat je vaart. Smiths Farm <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> ligt aan Queen Charlotte Drive bij de kant van Anakiwa, heeft plekken zonder stroom vanaf NZ$ 25 en plekken met stroom vanaf NZ$ 28 per nacht, en kan een lift vanaf de steiger van Anakiwa regelen als je vooraf vraagt. De DOC-camping Whatamango Bay, 15 minuten van de veerterminal, kost NZ$ 15 per volwassene.",
+            "Reken er niet op om op een parkeerplaats in Picton te slapen, zoals onze gids over <a data-guide=\"freedom-camping-picton\">freedom camping in Picton</a> uitlegt. Kom je van de veerboot, lees dan de gids over de veerboot over Cook Strait, en rijd je daarna naar het westen, dan vergelijkt de rit van Picton naar Nelson de twee wegen."
+          ],
+          "tips": [
+            "Davies Bay: makkelijk en zonder pas",
+            "Smiths Farm ligt bij Anakiwa",
+            "Niet slapen op parkeerplaatsen in Picton"
+          ]
+        },
+        {
+          "heading": "Je track plannen met KiwiCamping",
+          "body": [
+            "KiwiCamping zet de <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campings</a> en holiday parks rond Picton en de Sounds op één kaart, zodat je ziet waar elke nacht valt. Sla ze op als stops in een reis met data en notities, zoals je boottijd en reserveringsnummers, en check voor je vertrekt het weerbericht voor elke plek.",
+            "De app neemt geen reserveringen aan en meldt geen sluitingen van de track, dus reserveer kampen bij DOC en check de trackpagina van DOC de dag ervoor op aardverschuivingen en meldingen. Het is een iPhone-app."
+          ],
+          "tips": [
+            "Kampen op één kaart",
+            "Data en notities bij elke stop",
+            "Reserveer DOC-plekken bij DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kun je kamperen aan de Queen Charlotte Track?",
+          "Ja. DOC beheert zes campings aan de track, bij Schoolhouse Bay, Camp Bay, Bay of Many Coves, Black Rock, Cowshed Bay en Davies Bay, en je moet ze allemaal reserveren, het hele jaar door. Mistletoe Bay Eco Village heeft daarnaast een particuliere camping."
+        ],
+        [
+          "Wat kost de Queen Charlotte Track?",
+          "De track kent geen eigen reserveringskosten, maar twee volwassenen betalen wel voor de particuliere landpas, het kamperen en de boten. Vier nachten lopen kost ongeveer NZ$ 508 voor twee, exclusief eten, met DOC-kampen, Mistletoe Bay en een boot van NZ$ 150 per volwassene."
+        ],
+        [
+          "Heb ik een pas nodig voor de Queen Charlotte Track?",
+          "Je hebt een pas van de Queen Charlotte Track Land Cooperative nodig voor het privéland tussen Kenepuru Saddle en Anakiwa. Een pas kost NZ$ 25 voor een dag, NZ$ 50 voor maximaal 5 opeenvolgende dagen of NZ$ 75 voor een seizoen, en schoolkinderen lopen gratis."
+        ],
+        [
+          "Hoe lang duurt het om de Queen Charlotte Track te lopen?",
+          "De meeste wandelaars doen 3 tot 5 dagen over de 73,5 km van Meretoto/Ship Cove naar Anakiwa. Met DOC-campings houden vijf dagen en vier nachten elke dag op ongeveer 7 uur of minder."
+        ],
+        [
+          "Mag mijn hond mee op de Queen Charlotte Track?",
+          "Alleen tussen Anakiwa en Davies Bay, aangelijnd en met een DOC-vergunning van het Nelson Visitor Centre. Op de rest van de track zijn honden niet toegestaan."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Queen Charlotte Track"
+        },
+        {
+          "label": "DOC: brochure Queen Charlotte Track"
+        },
+        {
+          "label": "DOC: camping Schoolhouse Bay"
+        },
+        {
+          "label": "DOC: camping Camp Bay"
+        },
+        {
+          "label": "DOC: camping Bay of Many Coves"
+        },
+        {
+          "label": "DOC: camping Black Rock"
+        },
+        {
+          "label": "DOC: camping Cowshed Bay"
+        },
+        {
+          "label": "DOC: camping Davies Bay"
+        },
+        {
+          "label": "DOC: camping Whatamango Bay"
+        },
+        {
+          "label": "Queen Charlotte Track Land Cooperative: passen kopen"
+        },
+        {
+          "label": "Queen Charlotte Track: wat je moet weten"
+        },
+        {
+          "label": "Beachcomber Cruises: Great Track and Pack Pass"
+        },
+        {
+          "label": "Cougar Line: Round Trip Track Pass"
+        },
+        {
+          "label": "Mistletoe Bay Eco Village: kamperen"
+        },
+        {
+          "label": "Smiths Farm Holiday Park"
+        }
+      ]
+    },
+    "fishing-licence-camping-new-zealand": {
+      "title": "Visvergunning Nieuw-Zeeland 2027: kosten, regels en waar je kampeert",
+      "description": "Op zee vissen in Nieuw-Zeeland kan zonder vergunning. Voor forel en zalm kost het NZ$ 25 per dag voor inwoners en NZ$ 39 voor bezoekers, en Taupō heeft een eigen vergunning. Regels en kampeerplekken aan het water.",
+      "region": "Nieuw-Zeeland",
+      "imageAlt": "Twee hengelaars van achteren gezien, vissend vanaf een kleine houten steiger aan Parkinsons Lake bij Waiuku, met kool­palmen en groene heuvels erachter",
+      "intro": "Op zee vissen mag in Nieuw-Zeeland zonder vergunning, maar voor forel, zalm en andere sportvissen in meren en rivieren heb je er wel een nodig. Een dag kost NZ$ 25 voor een volwassen inwoner en NZ$ 39 voor een bezoeker, en het visdistrict Taupō heeft een eigen vergunning van DOC (Department of Conservation, de Nieuw-Zeelandse natuurbeheerder).",
+      "sections": [
+        {
+          "heading": "Heb je een visvergunning nodig in Nieuw-Zeeland?",
+          "body": [
+            "Dat hangt van het water af. Vissen op zee kan zonder vergunning, al gelden vangstlimieten, minimummaten en afsluitingen wel. Voor sportvissen in meren en rivieren heeft iedereen, van elke leeftijd, een vergunning nodig: een eigen vergunning of een gezinsvergunning waarbij de hoofdhouder erbij is.",
+            "Fish & Game verkoopt de vergunning voor het grootste deel van het land. Het district rond Lake Taupō wordt beheerd door DOC en een vergunning van Fish & Game geldt daar niet. Vissen met de verkeerde vergunning telt als vissen zonder vergunning.",
+            "Heb je vergunning bij je zodra je vist of met opgebouwd gerei loopt, en laat hem zien als een boswachter erom vraagt. Een pdf op je telefoon is prima als je ook een identiteitsbewijs met foto bij je hebt. Een vergunning geeft geen toegang tot privéland, dus vraag het de eigenaar voordat je over een boerderij naar een rivier loopt."
+          ],
+          "tips": [
+            "Zee: geen vergunning",
+            "Meren en rivieren: vergunning",
+            "Taupō: DOC-vergunning"
+          ]
+        },
+        {
+          "heading": "Kosten visvergunning 2026/27",
+          "body": [
+            "Een heel seizoen kost een volwassen inwoner NZ$ 158 en een bezoeker NZ$ 273, en loopt tot 30 september 2027. Een bezoeker, oftewel niet-inwoner, kan alleen een dag of het hele seizoen kiezen, terwijl inwoners ook kunnen kiezen voor drie dagen, negen dagen, een gezin of één regio.",
+            "Inwoner is een Nieuw-Zeelands staatsburger, of iemand met een verblijfs-, studenten- of werkvisum die hier in de 12 maanden voor de aankoop minstens zes maanden heeft gewoond en wiens hoofdverblijf hier ligt. De leeftijd geldt op 1 oktober, dus een kind dat in november 12 wordt, telt voor het seizoen nog als 11."
+          ],
+          "tips": [
+            "Seizoen eindigt 30 september 2027",
+            "Bezoekers: dag of seizoen",
+            "Leeftijd telt op 1 oktober"
+          ],
+          "table": {
+            "caption": "Vergunningen van Fish & Game voor het seizoen 2026/27, gelezen op 23 december 2026. Junioren zijn 12 tot 17 jaar en kinderen 11 jaar en jonger.",
+            "head": [
+              "Vergunning",
+              "Inwoner",
+              "Bezoeker (niet-inwoner)"
+            ],
+            "rows": [
+              [
+                "Volwassene, één dag",
+                "NZ$ 25",
+                "NZ$ 39"
+              ],
+              [
+                "Volwassene, drie dagen",
+                "NZ$ 57",
+                "Niet verkrijgbaar"
+              ],
+              [
+                "Volwassene, negen dagen",
+                "NZ$ 111",
+                "Niet verkrijgbaar"
+              ],
+              [
+                "Volwassene, heel seizoen",
+                "NZ$ 158",
+                "NZ$ 273"
+              ],
+              [
+                "Volwassene, één regio, heel seizoen",
+                "NZ$ 127",
+                "Niet verkrijgbaar"
+              ],
+              [
+                "Gezin, heel seizoen",
+                "NZ$ 207",
+                "Niet verkrijgbaar"
+              ],
+              [
+                "Junior, één dag",
+                "NZ$ 6",
+                "NZ$ 24"
+              ],
+              [
+                "Junior, heel seizoen",
+                "NZ$ 31",
+                "NZ$ 52"
+              ],
+              [
+                "Kind, heel seizoen",
+                "Gratis",
+                "NZ$ 52"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Welke vergunning je koopt voor een kampeerreis",
+          "body": [
+            "Tel je visdagen, niet je kampeernachten. Een inwoner met een lang weekend koopt de driedaagse vergunning van NZ$ 57, want drie losse dagen kosten NZ$ 75, en voor zes tot negen dagen achter elkaar is de negendaagse vergunning van NZ$ 111 de beste keuze. Twee volwassenen betalen voor een lang weekend samen NZ$ 114.",
+            "Een bezoeker koopt tot ongeveer een week vissen het best losse dagen, want zeven dagen tegen NZ$ 39 per dag komt neer op NZ$ 273, de prijs van het seizoen. Twee bezoekende volwassenen die drie dagen vissen betalen NZ$ 234 aan dagvergunningen.",
+            "Een stel dat inwoner is en één tot vier kinderen of kleinkinderen jonger dan 18 heeft, krijgt de gezinsvergunning van NZ$ 207. De regiovergunning van NZ$ 127 past bij een inwoner die alleen dicht bij huis vist, en is nutteloos zodra je de grens over gaat. Vergunningen worden niet terugbetaald."
+          ],
+          "tips": [
+            "Lang weekend: driedaagse vergunning",
+            "Bezoeker: dagen tot ongeveer een week",
+            "Geen restitutie"
+          ]
+        },
+        {
+          "heading": "Visvergunning voor Lake Taupō",
+          "body": [
+            "Koop een DOC-vergunning voor Taupō voor Lake Taupō en de rivieren die erin uitkomen, waaronder de Tongariro. Het district omvat ook de Waikato River tot aan Huka Falls, Lake Kuratau, Moawhango en Otamangakau.",
+            "Een vergunning voor 24 uur kost NZ$ 23 voor een volwassene en NZ$ 5 voor een kind. Een week kost NZ$ 49, of NZ$ 89 voor een niet-inwoner. Een seizoen kost NZ$ 105, of NZ$ 169 voor een niet-inwoner, NZ$ 90 voor een senior, NZ$ 13,50 voor een kind en NZ$ 159 voor een gezin met maximaal vier kinderen. Het seizoen loopt van 1 juli tot 30 juni, en kind betekent hier jonger dan 18 op 1 juli.",
+            "Vergunningen worden verkocht via de online winkel van DOC, dus koop ze voordat je naar een plek zonder bereik rijdt. Lake Rotoaira heeft een eigen vergunning. In onze gids over kamperen bij Taupō lees je waar je overnacht, en in onze gids over <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> bij Taupō vind je de gratis en goedkope plekken."
+          ],
+          "tips": [
+            "Inclusief de Tongariro River",
+            "Koop online voordat je vertrekt",
+            "Rotoaira staat los"
+          ]
+        },
+        {
+          "heading": "Aangewezen wateren en zeetrekzalm",
+          "body": [
+            "Een paar rivieren en de visserij op zeetrekzalm vragen naast een vergunning voor het hele seizoen om een tweede vergunning. Aangewezen wateren zijn een kleine groep zwaar belaste, meestal afgelegen rivieren in de regio’s Wellington, Nelson/Marlborough, West Coast, North Canterbury, Otago en Southland.",
+            "Een inwoner betaalt NZ$ 5 voor een seizoensvergunning voor aangewezen wateren in een regio. Een bezoeker betaalt NZ$ 40 per dag op een van die rivieren, tot vijf dagen per regio, en heeft eerst de seizoensvergunning nodig.",
+            "In North Canterbury en Central South Island heeft iedereen die op zeetrekzalm vist ook de zeetrekzalmvergunning van NZ$ 5 nodig. In 2026/27 mag je één zeetrekzalm houden voor het hele seizoen, en heb je die gevangen, dan stop je met vissen op zalm."
+          ],
+          "tips": [
+            "Vergunning voor het hele seizoen nodig",
+            "Bezoekers: NZ$ 40 per dag",
+            "Eén zeetrekzalm per seizoen"
+          ]
+        },
+        {
+          "heading": "Vissen op zee: geen vergunning, wel regels",
+          "body": [
+            "Check elke keer de regels voor het gebied waar je bent, want ze verschillen langs de kust en veranderen vaak. De app NZ Fishing Rules van MPI voor iPhone en Android en de gebiedspagina’s geven de daglimieten, minimummaten en afsluitingen.",
+            "Afsluitingen verrassen kampeerders vaak. Blue cod in de Marlborough Sounds mag elk jaar niet worden gevangen van 1 september tot 10 januari, en Maitai Bay op het Karikari Peninsula valt onder een rāhui (tijdelijk verbod), dus daar mag je niet vissen of zeevruchten verzamelen, ook al heeft DOC een camping op het strand. Check voordat je schelpdieren verzamelt de lijst van MPI met plekken waar dat onveilig is, en bedenk dat het verboden is je vangst te verkopen of te ruilen."
+          ],
+          "tips": [
+            "Check bij elke trip de limieten van het gebied",
+            "Niet vissen bij Maitai Bay",
+            "Verkoop je vangst nooit"
+          ]
+        },
+        {
+          "heading": "Campings om vanaf te vissen",
+          "body": [
+            "Kies Lake Ōkāreka of Lake Rerewhakaaitu bij Rotorua om vlak bij je tent in een meer te vissen, Lake Rotoiti voor een boot in de Nelson Lakes, en Uretiti of Waikawau Bay voor de branding, waar je geen vergunning nodig hebt. De tarieven van DOC gelden per volwassene, dus twee personen betalen het dubbele.",
+            "Lake Ōkāreka ligt 15 minuten van Rotorua, vraagt een vergunning van Fish & Game Eastern en heeft geen ruimte voor voertuigen langer dan 6 m. Rerewhakaaitu heeft goed viswater, maar neem je eigen drinkwater mee. Bij Lake Rotoiti is West Bay open van eind november tot eind april, en Kerr Bay naast St Arnaud het hele jaar, met plekken met stroom voor NZ$ 30 per volwassene in de zomer.",
+            "Boek DOC-campings in de zomer op tijd. Kinderen van 5 tot 17 jaar betalen op de onderstaande campings de helft van het volwassenentarief, en honden zijn niet toegestaan op de campings bij de meren van Rotorua. In onze gidsen over kamperen aan meren in het South Island en over <a data-guide=\"best-beach-campsites-new-zealand\">campings aan het strand</a> vind je meer."
+          ],
+          "tips": [
+            "Ōkāreka: maximaal 6 m voertuiglengte",
+            "Boek voor de zomer",
+            "Campings bij de branding: geen vergunning nodig"
+          ],
+          "table": {
+            "caption": "DOC-campings naast viswater, tarieven per volwassene per nacht, gelezen op 23 december 2026. In de zomer kunnen piektarieven gelden.",
+            "head": [
+              "Camping",
+              "Water",
+              "Volwassene per nacht"
+            ],
+            "rows": [
+              [
+                "Rerewhakaaitu, Brett Road",
+                "Lake Rerewhakaaitu, forelvergunning",
+                "NZ$ 15"
+              ],
+              [
+                "Lake Ōkāreka",
+                "Lake Ōkāreka, forelvergunning",
+                "NZ$ 18"
+              ],
+              [
+                "West Bay",
+                "Lake Rotoiti, boothelling",
+                "NZ$ 20"
+              ],
+              [
+                "Kerr Bay",
+                "Lake Rotoiti, boothelling",
+                "NZ$ 27 in de zomer en NZ$ 30 met stroom"
+              ],
+              [
+                "Uretiti Beach",
+                "Brandingstrand, Northland",
+                "NZ$ 18"
+              ],
+              [
+                "Waikawau Bay",
+                "Strand en riviermondingen, Coromandel",
+                "NZ$ 18, of NZ$ 20 van 26 december tot 8 februari"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whitebait en je gerei schoonmaken",
+          "body": [
+            "Whitebait zijn jonge inheemse vissen, geen sportvissen, dus het gaat om het seizoen van DOC in plaats van om een vergunning van Fish & Game. Het loopt van 1 september tot 30 oktober, en whitebait vangen op andere momenten is verboden.",
+            "Pas Check, Clean, Dry toe op alles wat het water raakt, telkens als je van meer naar rivier gaat, zodat je geen waterplanten en algen van de ene kampeerplek naar de andere meeneemt. Maak het schoon, laat gerei van binnen en buiten droog aanvoelen en laat het daarna nog 48 uur liggen voordat je het weer gebruikt. Boten en kajaks vragen hetzelfde, ook op plekken waar water blijft staan."
+          ],
+          "tips": [
+            "Whitebait: 1 september tot 30 oktober",
+            "Check, Clean, Dry tussen wateren",
+            "48 uur laten drogen"
+          ]
+        },
+        {
+          "heading": "Viskampeerplekken vinden met KiwiCamping",
+          "body": [
+            "KiwiCamping toont <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campings</a> en holiday parks op een kaart, zodat je die naast een meer of strand vindt voordat je beslist waar je gaat vissen. Bewaar ze als stops in een reis, zet je vergunningsdata in de notities en check het weerbericht voor elke plek.",
+            "De app verkoopt geen vergunningen en toont geen visregels, dus koop je vergunning bij Fish & Game of DOC en check voor de zee MPI. Het is een iPhone-app."
+          ],
+          "tips": [
+            "Campings aan het water op één kaart",
+            "Vergunningsdata in je notities",
+            "Koop vergunningen bij de bron"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Heb je een visvergunning nodig in Nieuw-Zeeland?",
+          "Niet voor de zee. Voor zoetwater-sportvissen zoals forel en zalm heb je er wel een nodig, van Fish & Game, of van DOC in het visdistrict Taupō."
+        ],
+        [
+          "Hoeveel kost een visvergunning in Nieuw-Zeeland voor een toerist?",
+          "Een vergunning van Fish & Game voor niet-inwoners kost voor een volwassene NZ$ 39 per dag of NZ$ 273 voor het seizoen 2026/27. In het district Taupō rekent DOC bezoekers NZ$ 89 voor een week of NZ$ 169 voor een seizoen, met een volwassenenvergunning voor 24 uur van NZ$ 23."
+        ],
+        [
+          "Hebben kinderen een visvergunning nodig?",
+          "Ja, voor forel en zalm. Een kind dat inwoner is en 11 jaar of jonger, krijgt een gratis vergunning van Fish & Game, maar moet die wel bij zich hebben. Een inwoner van 12 tot 17 jaar betaalt NZ$ 31 voor het seizoen of NZ$ 6 voor een dag, en bezoekende kinderen betalen NZ$ 52 voor het seizoen of NZ$ 24 voor een dag."
+        ],
+        [
+          "Kan ik online een visvergunning kopen?",
+          "Ja. Fish & Game verkoopt vergunningen online, bij de regionale kantoren en via verkooppunten zoals vis- en outdoorwinkels, en DOC verkoopt vergunningen voor Taupō via de eigen online winkel."
+        ],
+        [
+          "Geldt één vergunning voor het hele land?",
+          "Een vergunning van Fish & Game, behalve de Local Area-vergunning, geldt in elke regio behalve het district Taupō, waar je de vergunning van DOC nodig hebt. Voor sommige rivieren en voor zeetrekzalm in North Canterbury en Central South Island is daarnaast een extra vergunning nodig."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Fish & Game: algemene informatie over visvergunningen"
+        },
+        {
+          "label": "Fish & Game: visvergunning 2026/27 kopen"
+        },
+        {
+          "label": "Fish & Game: vergunning voor aangewezen wateren"
+        },
+        {
+          "label": "Fish & Game: zeetrekzalmseizoen 2026/27"
+        },
+        {
+          "label": "Fish & Game: vragen over zeetrekzalm"
+        },
+        {
+          "label": "Fish & Game: Check Clean Dry"
+        },
+        {
+          "label": "DOC: visvergunningen en tarieven voor Taupō"
+        },
+        {
+          "label": "DOC: whitebait vangen"
+        },
+        {
+          "label": "MPI: visregels"
+        },
+        {
+          "label": "MPI: visregels voor het gebied Challenger"
+        },
+        {
+          "label": "DOC: camping Maitai Bay"
+        },
+        {
+          "label": "DOC: camping Lake Ōkāreka"
+        },
+        {
+          "label": "DOC: camping Rerewhakaaitu, Brett Road"
+        },
+        {
+          "label": "DOC: camping West Bay"
+        },
+        {
+          "label": "DOC: camping Kerr Bay"
+        },
+        {
+          "label": "DOC: camping Uretiti Beach"
+        },
+        {
+          "label": "DOC: camping Waikawau Bay"
         }
       ]
     }

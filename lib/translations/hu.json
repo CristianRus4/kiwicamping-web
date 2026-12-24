@@ -333,7 +333,9 @@
     "queenstown-to-te-anau-drive-guide": "Válaszd ki a kingstoni, mavorai vagy te anaui éjszakát, mielőtt elhagyod Queenstownt: a <a>KiwiCamping alkalmazás</a> megmutatja az egyiktől a következőig tartó távolságot.",
     "te-anau-to-milford-sound-drive-guide": "Told útvonal szerinti sorrendbe a Te Anau-i éjszakádat és egy Milford Road menti kempinget a <a>KiwiCamping alkalmazással</a>, mielőtt elveszted a térerőt a völgyben.",
     "tekapo-to-wanaka-drive-guide": "Vedd fel a <a>KiwiCamping alkalmazásban</a> Tekapo települést, az Ōmārama melletti Clay Cliffs-letérőt és a wānakai kempinged, hogy indulás előtt lásd az egyes szakaszokat.",
-    "rotorua-to-wellington-drive-guide": "Rakd sorba a Rotoruát, a félúti éjszakát és Wellingtont a <a>KiwiCamping alkalmazásban</a>, és meglátod, valójában milyen hosszú az egyes napok útja."
+    "rotorua-to-wellington-drive-guide": "Rakd sorba a Rotoruát, a félúti éjszakát és Wellingtont a <a>KiwiCamping alkalmazásban</a>, és meglátod, valójában milyen hosszú az egyes napok útja.",
+    "queen-charlotte-track-camping": "Jelöld meg a hajós kiszállóhelyet és minden kempinget állomásként a <a>KiwiCamping alkalmazásban</a>, a jegyzetekben a foglalási számaiddal, mielőtt Pictonból elhajózol.",
+    "fishing-licence-camping-new-zealand": "Keress kempinget a pisztrángos vized vagy a hullámos strandod mellett a <a>KiwiCamping alkalmazás</a> térképén, majd mentsd el az engedélyeid dátumával a jegyzetekben."
   },
   "pages": {
     "support": {
@@ -48563,6 +48565,595 @@
         },
         {
           "label": "Tourism New Zealand: Rotorua Airport"
+        }
+      ]
+    },
+    "queen-charlotte-track-camping": {
+      "title": "Queen Charlotte Track kemping 2027: DOC kempingek, engedély és hajóköltség",
+      "description": "A Queen Charlotte Track mentén hat DOC kemping van, felnőttenként $10 és $15 között, mindet előre le kell foglalni. Hol szállj meg, a földengedély, a hajók, és mennyibe kerül négy éjszaka két embernek.",
+      "region": "Marlborough",
+      "imageAlt": "Türkiz öböl a Marlborough Soundsban, a Queen Charlotte Track magasából nézve, előtérben fás páfrányokkal, mögötte erdős gerincekkel",
+      "intro": "Az egész Queen Charlotte Trackot végigkempingezheted a Marlborough Soundsban: a DOC-nak hat kempingje van a 73,5 km mentén, felnőttenként $10 és $15 között éjszakánként, és mindegyiket előre le kell foglalni. Hajó visz Pictonból a kiindulóponthoz, Meretoto/Ship Cove-ba, te pedig a város felé sétálsz vissza Anakiwa-ig.",
+      "sections": [
+        {
+          "heading": "A Queen Charlotte Track kempingjei",
+          "body": [
+            "Foglald le korán a Bay of Many Coves-t és a Black Rockot, mert mindegyikben csak nagyjából 10 sátorhely van. A DOC mind a hat kempingjében van vécé és vízellátás, egyikben sincs főzési lehetőség, és nincs fenntartva hely azoknak, akik foglalás nélkül érkeznek. Magán a Meretoto/Ship Cove-ban nem szabad kempingezni.",
+            "Az 5 és 17 év közötti gyerekek $5-t fizetnek éjszakánként a $10-os kempingekben, az 5 év alattiak ingyenesek. A Cowshed Bay-ben a felnőttek $15-t, a gyerekek $5-t fizetnek, és van hideg zuhany. A DOC Campsite Pass mind a hat helyen érvényes. Foglalj online, mert a telefonos vagy látogatóközponti foglalás $10 felárral jár.",
+            "A Bay of Many Coves és a Black Rock fent van a gerincen. A vizüket a menedékház tetejéről gyűjtik, kezeletlen, és száraz nyáron kevés lehet vagy elfogyhat, ezért a saját vizeddel érkezz.",
+            "A Mistletoe Bay Eco Village a kényelmes választás. Több mint 40 áram nélküli hely, kempingkonyha és forró zuhany ($2 négy percre) van. A felnőtt $24-t fizet, az 5 és 15 év közötti gyerek $12-t, sátorhelyenként a minimum $48 december 15. és február 15. között és ünnepnapokon, kivéve az egyedül túrázókat. Nincs áram, és kutyát nem engedélyeznek."
+          ],
+          "tips": [
+            "Minden DOC-éjszakát foglalj le",
+            "Ship Cove-ban nem lehet kempingezni",
+            "Vigyél vizet a gerinci kempingekbe"
+          ],
+          "table": {
+            "caption": "Kempingek a track mentén, északról délre. Felnőttárak éjszakánként, 2026. december 23-i állapot szerint; a sátorhelyek száma a DOC hozzávetőleges adata. A „csomag hajóval” azt jelenti, hogy a Beachcomber hajója ott ki tudja tenni a poggyászodat.",
+            "head": [
+              "Kemping",
+              "Felnőtt éjszakánként",
+              "Sátorhelyek",
+              "Fedett főzőhely",
+              "Csomag hajóval"
+            ],
+            "rows": [
+              [
+                "Schoolhouse Bay (DOC)",
+                "$10",
+                "Kb. 15",
+                "Nem",
+                "Nem"
+              ],
+              [
+                "Camp Bay (DOC)",
+                "$10",
+                "Kb. 20",
+                "Igen",
+                "Igen"
+              ],
+              [
+                "Bay of Many Coves (DOC)",
+                "$10",
+                "Kb. 10",
+                "Igen",
+                "Nem"
+              ],
+              [
+                "Black Rock (DOC)",
+                "$10",
+                "Kb. 10",
+                "Igen",
+                "Nem"
+              ],
+              [
+                "Cowshed Bay (DOC)",
+                "$15",
+                "Kb. 30",
+                "Igen",
+                "Igen, a Torea mólónál"
+              ],
+              [
+                "Davies Bay (DOC)",
+                "$10",
+                "Kb. 25",
+                "Igen",
+                "Nem"
+              ],
+              [
+                "Mistletoe Bay (magán)",
+                "$24",
+                "Több mint 40",
+                "Kempingkonyha",
+                "Igen"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Négyéjszakás túraterv",
+          "body": [
+            "Északról délre haladj öt nap alatt, mindent magaddal cipelve, ha sátorban akarsz aludni óriási napok nélkül. Az első nap szándékosan rövid: marad idő a hajóra, a Ship Cove-i vízeséshez vezető sétára és a Resolution Bay-re való átmászásra.",
+            "A negyedik napon még meggondolhatod magad. A Cowshed Bay a Torea Saddle-től lefelé, egy 700 m-es ösvény végén van, és reggel vissza kell mászni, így ha továbbmész a Mistletoe Bay-be, megspórolod a kitérőt, és forró zuhanyt kapsz. Ha inkább DOC-kempingben fejeznéd be, a Davies Bay nagyjából egy órányira van Anakiwa előtt, és biztonságosan fürdőzhető strandja van."
+          ],
+          "tips": [
+            "A leghosszabb nap kb. 22 km",
+            "Rövid első nap",
+            "Magad cipeled a felszerelésed"
+          ],
+          "table": {
+            "caption": "A távolságok és időtartamok a DOC oldaláról valók, a negyedik nap a szakaszaiból összeadva. A DOC szerint az időket a lassabb gyalogosokhoz igazították.",
+            "head": [
+              "Nap",
+              "Szakasz",
+              "Idő",
+              "Alvás"
+            ],
+            "rows": [
+              [
+                "1",
+                "Ship Cove-tól a Resolution Bay-ig, 4,5 km",
+                "Kb. 2 óra",
+                "Schoolhouse Bay"
+              ],
+              [
+                "2",
+                "Resolution Bay-től a Camp Bay-ig, 22 km",
+                "Kb. 7 óra",
+                "Camp Bay"
+              ],
+              [
+                "3",
+                "Camp Bay-től a gerincen a Black Rockig",
+                "Kb. 6 óra",
+                "Black Rock"
+              ],
+              [
+                "4",
+                "Black Rocktól a Torea Saddle-en át a Mistletoe Bay-ig",
+                "Kb. 6 óra",
+                "Mistletoe Bay"
+              ],
+              [
+                "5",
+                "Mistletoe Bay-től Anakiwa-ig, 12,5 km",
+                "Kb. 4 óra",
+                "Haza vagy Picton"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Túra napi hátizsákkal",
+          "body": [
+            "A hajó elviheti a sátradat, de csak néhány kempingbe, és ettől hosszabbak lesznek a napok. A Beachcomber a Camp Bay-be, a Cowshed Bay-re a Torea mólón keresztül és a Mistletoe Bay-be szállítja a csomagokat, a Schoolhouse Bay-be, a Bay of Many Coves-ba, a Black Rockra és a Davies Bay-re nem.",
+            "A hároméjszakás változat: Camp Bay, aztán Cowshed Bay, aztán Mistletoe Bay. A bökkenő az első nap, a Ship Cove-tól nagyjából 26,5 km és 9 óra, majd a gerincen nagyjából 24,5 km és 8 óra. Erőnlétben jó gyalogosoknak való, akik az első hajóval indulnak. Ha ez sok, cipeld a csomagodat, és használd a fenti tervet.",
+            "A Beachcomber a track-jegy árában személyenként egy 20 kg alatti csomagot visz, csak északról délre szállítja a csomagokat, és azt írja, hogy a szolgáltatás a csökkentett téli menetrend szerint nem biztos, hogy közlekedik."
+          ],
+          "tips": [
+            "Camp Bay, Cowshed Bay, Mistletoe Bay",
+            "Személyenként egy csomag, 20 kg alatt",
+            "A csomagok északról délre mennek"
+          ]
+        },
+        {
+          "heading": "Vízitaxik: Ship Cove-ba és haza",
+          "body": [
+            "Reggeli hajóval menj Pictonból Ship Cove-ba, nagyjából másfél óra, és ugyanakkor foglald le az Anakiwa-i felvételt is. Ship Cove-ba nem vezet út, így a hajó az egyetlen rész, amit nem hagyhatsz ki, ha a teljes útvonalat akarod.",
+            "A Beachcomber Great Track and Pack Pass ára felnőttenként $150-tól, 5 és 14 év közötti gyerekenként $83-tól indul, oda-vissza szállítással és a fenti csomagszállítással. Pictonból 8:00-kor indul október 1. és április 30. között, vagy egész évben 9:00-kor, a feltüntetett felvétel pedig 15:30-kor indul Anakiwa-ból. A Cougar Line Round Trip Track Pass ára felnőttenként $155, a 2 és 15 év közötti gyerekeknek pedig $77,50; tartalmazza a napi csomagszállítást, a kerékpár pedig $15 irányonként.",
+            "Anakiwa közúton is elérhető, Pictontól nagyjából 30 perc autóval, és rendszeres és igény szerinti buszok közlekednek köztük. Ha az ötödik napon Mistletoe Bay-ből indulsz, és 15:30-as hajód van, legkésőbb délelőtt tájban indulj el, hogy egy lassú kapaszkodó miatt ne késd le a hajót."
+          ],
+          "tips": [
+            "Ship Cove-ba nem vezet út",
+            "Foglald le mindkét végét együtt",
+            "Az utolsó napra számolj 4 órával"
+          ]
+        },
+        {
+          "heading": "A Queen Charlotte Track engedélye",
+          "body": [
+            "Vedd meg a Queen Charlotte Track Land Cooperative engedélyét, mielőtt a Kenepuru Saddle-hez érsz, mert az ösvény magánterületen halad Kenepuru Saddle, Torea Saddle, Te Mahia Saddle és Anakiwa között. Egy napra $25-ba kerül, legfeljebb 5 egymást követő napra $50-be, egy szezonra pedig $75-be, az iskolás gyerekek ingyen mehetnek.",
+            "A teljes útvonalhoz a $50-os többnapos engedély való. Az engedély a hozzáférést és az ösvény karbantartását fizeti, nem a kempingezést, és a hajójegyek nem tartalmazzák. Megveheted online vagy a szövetkezet appjában, a Picton i-SITE-nál, a Cougar Line-nál és néhány helyen a track mentén.",
+            "Az északi rész, Ship Cove-tól Kenepuru Saddle-ig, nem kér engedélyt, így a Ship Cove-tól az Endeavour Inlet legbelső végéig tartó napi túra csak a hajó árába kerül."
+          ],
+          "tips": [
+            "$50 legfeljebb 5 napra szól",
+            "Iskolásoknak ingyenes",
+            "A hajójegy nem tartalmazza"
+          ]
+        },
+        {
+          "heading": "Mennyibe kerül a kempingezés két embernek",
+          "body": [
+            "Számolj nagyjából $508-cal két felnőttre a négyéjszakás tervben, étel nélkül. Ebből $108 a kempingezés (három DOC-éjszaka $20-ért kettőnek, és $48 a Mistletoe Bay-ben), $100 két többnapos földengedély és $300 két Beachcomber track-jegy.",
+            "A hároméjszakás terv csomagszállítással nagyjából $498: $98 kempingezés, ugyanaz a $100 földengedély és $300 a hajóra. Ezzel keveset spórolsz, ezért aszerint válassz, mennyit akarsz egy nap gyalogolni. A Cougar Line árával mindkét végösszeg $10-rel magasabb.",
+            "A vendégházak a drágább megoldás. A Furneaux Lodge, a Punga Cove, a Ngahere Hou és a Portage Resort azok közé a helyek közé tartoznak a track mentén, ahol ágy van, és maguk szabják meg az áraikat, ezért nézd meg mindegyiket a dátumaidra."
+          ],
+          "tips": [
+            "Kb. $508 kettőnek, négy éjszakára",
+            "A kempingezés a kisebb tétel",
+            "A hajók a nagy költség"
+          ]
+        },
+        {
+          "heading": "Mennyire nehéz, mikor menj és mit vigyél",
+          "body": [
+            "Az útvonal inkább hosszú, mint meredek, és mérsékelt kondíció elég, ha megadod rá a napokat. A legmagasabb pontja 500 m alatt van, de vannak durva, köves és meredek lejtős szakaszok, és az agyag esőben csúszós lesz.",
+            "Egész évben nyitva van. A nyár meleg, forgalmas és fürdésre jó, az ősz meleg és csendesebb. A DOC szerint december 1. és február 28. között, valamint az ünnepnapos hétvégéken jóval előre foglalj. A darazsak gyakoriak a bükkfákon nyár végén és ősszel, ezért vigyél antihisztamint, ha a csípés gondot jelent neked.",
+            "Kezelj minden vizet, a DOC kempingek csapjából valót is, amelyet a DOC szerint úgy, ahogy van, nem biztonságos meginni: szűrd, kezeld vagy forrald 3 percig. Nyílt tűz nem engedélyezett, ezért hozz hordozható főzőt, és szélsőséges tűzveszély esetén szakaszok lezárhatók. A track mentén sehol sincs szemetes.",
+            "A hegyikerékpárosok 2 vagy 3 nap alatt teszik meg. A track saját weboldala szerint egész évben nyitva áll a kerékpárosoknak, a DOC nyomtatott brosúrája viszont a Ship Cove és Kenepuru Saddle közötti szakaszt december 1. és február 28. között lezártnak mutatja a kerékpárosok előtt, ezért kérdezd meg a DOC-ot vagy a Picton i-SITE-ot, mielőtt nyáron arra a végére indulsz."
+          ],
+          "tips": [
+            "Kezeld a csapvizet a DOC kempingekben",
+            "Csak főző, tűz nem",
+            "Vidd magaddal a szemetet"
+          ]
+        },
+        {
+          "heading": "Napi túrák és hol parkolj a lakóautóval",
+          "body": [
+            "Ha öt nap sok, sétálj Anakiwa-tól a Davies Bay-ig, könnyű, oda-vissza összesen két óra egy régi lovasösvényen, amihez nem kell hajó és engedély. Nagyobb naphoz menj hajóval Ship Cove-ba, és sétálj az Endeavour Inlet legbelső végéig, nagyjából 5 és fél óra gyalog, vagy sétálj a Torea Bay-től a Mistletoe Bay-ig, nagyjából 3 óra, amihez kell az engedély.",
+            "Lakóautóval hajózás előtt rendezd, hol marad. A Smiths Farm <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> a Queen Charlotte Drive-on van az Anakiwa-i végnél, az áram nélküli helyeit $25-tól, az áramos helyeit $28-tól hirdeti éjszakánként, és ha előre szólsz, fuvart szervez az Anakiwa-i mólótól. A DOC Whatamango Bay kempingje, 15 percre a komptermináltól, felnőttenként $15.",
+            "Ne számíts rá, hogy Picton egyik parkolójában alszol, ahogy a <a data-guide=\"freedom-camping-picton\">szabad kempingezés Pictonban</a> útmutatónk elmagyarázza. Ha a kompról jössz, olvasd el a Cook Strait kompútmutatót, ha pedig utána nyugatra tartasz, a Pictontól Nelsonig tartó autóút útmutató összeveti a két utat."
+          ],
+          "tips": [
+            "Davies Bay: könnyű, engedély nélkül",
+            "A Smiths Farm Anakiwa közelében van",
+            "Picton parkolóiban alvás tilos"
+          ]
+        },
+        {
+          "heading": "A track tervezése a KiwiCamping segítségével",
+          "body": [
+            "A KiwiCamping egy térképre teszi a Picton és a Sounds környéki <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kempingeket</a> és nyaralóparkokat, így látod, hová esik minden éjszaka. Mentsd őket egy út állomásaiként dátumokkal és jegyzetekkel, például a hajód indulási idejével és a foglalási számokkal, és indulás előtt nézd meg az időjárás-előrejelzést minden helyre.",
+            "Nem fogad foglalást, és nem jelent track-lezárásokat, ezért a kempingeket a DOC-nál foglald le, és a DOC track-oldalán nézd meg a csuszamlásokat és figyelmeztetéseket az előző napon. iPhone-ra készült alkalmazás."
+          ],
+          "tips": [
+            "Kempingek egy térképen",
+            "Dátumok és jegyzetek minden állomáshoz",
+            "A DOC helyeket a DOC-nál foglald"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Lehet kempingezni a Queen Charlotte Tracken?",
+          "Igen. A DOC hat kempinget üzemeltet a track mentén: Schoolhouse Bay, Camp Bay, Bay of Many Coves, Black Rock, Cowshed Bay és Davies Bay, és mindet az év bármely szakában le kell foglalni. A Mistletoe Bay Eco Village-nek is van magánkempingje."
+        ],
+        [
+          "Mennyibe kerül a Queen Charlotte Track?",
+          "A trackhez nincs külön foglalási díj, de két felnőtt fizet a magán földengedélyért, a kempingezésért és a hajókért. Négy éjszaka alatt végigjárva nagyjából $508 kettőnek, étel nélkül, DOC kempingekkel, Mistletoe Bay-jel és felnőttenként $150-os hajóval."
+        ],
+        [
+          "Kell engedély a Queen Charlotte Trackhez?",
+          "Kell a Queen Charlotte Track Land Cooperative engedélye a Kenepuru Saddle és Anakiwa közötti magánterületre. Egy napra $25-ba kerül, legfeljebb 5 egymást követő napra $50-be, egy szezonra pedig $75-be, az iskolás gyerekek ingyen mehetnek."
+        ],
+        [
+          "Mennyi idő a Queen Charlotte Track végigjárása?",
+          "A legtöbben 3 és 5 nap között járják végig a 73,5 km-t Meretoto/Ship Cove-tól Anakiwa-ig. DOC kempingekkel öt nap és négy éjszaka mellett minden nap legfeljebb nagyjából 7 óra."
+        ],
+        [
+          "Vihetem a kutyámat a Queen Charlotte Trackre?",
+          "Csak Anakiwa és a Davies Bay között, pórázon és a Nelson Visitor Centre-ből kapott DOC-engedéllyel. A track többi részén a kutya nem megengedett."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Queen Charlotte Track"
+        },
+        {
+          "label": "DOC: Queen Charlotte Track brosúra"
+        },
+        {
+          "label": "DOC: Schoolhouse Bay kemping"
+        },
+        {
+          "label": "DOC: Camp Bay kemping"
+        },
+        {
+          "label": "DOC: Bay of Many Coves kemping"
+        },
+        {
+          "label": "DOC: Black Rock kemping"
+        },
+        {
+          "label": "DOC: Cowshed Bay kemping"
+        },
+        {
+          "label": "DOC: Davies Bay kemping"
+        },
+        {
+          "label": "DOC: Whatamango Bay kemping"
+        },
+        {
+          "label": "Queen Charlotte Track Land Cooperative: engedélyek vásárlása"
+        },
+        {
+          "label": "Queen Charlotte Track: tudnivalók"
+        },
+        {
+          "label": "Beachcomber Cruises: Great Track and Pack Pass"
+        },
+        {
+          "label": "Cougar Line: Round Trip Track Pass"
+        },
+        {
+          "label": "Mistletoe Bay Eco Village: kempingezés"
+        },
+        {
+          "label": "Smiths Farm Holiday Park"
+        }
+      ]
+    },
+    "fishing-licence-camping-new-zealand": {
+      "title": "Horgászengedély Új-Zélandon 2027: kinek kell, mennyibe kerül, hol kempingezz",
+      "description": "Új-Zélandon a tengeri horgászathoz nem kell engedély. Pisztrángra és lazacra rezidensnek napi $25, látogatónak $39, Taupōnak pedig saját engedélye van. Szabályok és kempingek a víz mellett.",
+      "region": "Új-Zéland",
+      "imageAlt": "Két horgász hátulról, amint egy kis fa mólóról horgásznak a Waiuku melletti Parkinsons Lake-en, mögöttük káposztapálmák és zöld dombok",
+      "intro": "Új-Zélandon a tengeri horgászathoz nem kell engedély, de tavakban és folyókban a pisztránghoz, a lazachoz és más sporthalakhoz igen. Egy nap egy rezidens felnőttnek $25, egy látogatónak $39, a Taupō horgászkörzetnek pedig saját engedélye van a DOC-tól.",
+      "sections": [
+        {
+          "heading": "Kell horgászengedély Új-Zélandon?",
+          "body": [
+            "Attól függ, milyen vízről van szó. A tengeri horgászathoz nem kell engedély, de a kifogható mennyiségre, a méretkorlátra és a lezárásokra így is vonatkoznak szabályok. A tavakban és folyókban sporthalra horgászáshoz minden korú embernek kell engedély, vagy saját, vagy családi engedély, ha ott van a fő jogosult.",
+            "A Fish & Game az ország nagy részére árulja az engedélyt. A Lake Taupō körzetet a DOC kezeli, és a Fish & Game engedélye ott nem érvényes. A rossz engedéllyel horgászás ugyanannyit számít, mint az engedély nélküli.",
+            "Vidd magaddal az engedélyt, valahányszor horgászol vagy összeszerelt felszerelést viszel, és mutasd meg, ha egy ranger kéri. A telefonodon lévő PDF megfelel, ha fényképes igazolványt is hordasz. Az engedély nem jogosít magánterület átlépésére, ezért kérdezd meg a tulajdonost, mielőtt egy farmon át sétálsz a folyóhoz."
+          ],
+          "tips": [
+            "Tenger: nincs engedély",
+            "Tavak és folyók: engedély",
+            "Taupō: DOC-engedély"
+          ]
+        },
+        {
+          "heading": "Horgászengedély ára 2026/27-re",
+          "body": [
+            "Egy teljes szezon rezidens felnőttnek $158, látogatónak $273, és 2027. szeptember 30-ig érvényes. A látogató, azaz nem rezidens csak napi vagy teljes szezonra szóló engedélyt választhat, a rezidensek viszont háromnapos, kilencnapos, családi és egyrégiós lehetőséget is kapnak.",
+            "Rezidens az új-zélandi állampolgár, vagy aki tartózkodási, diák- vagy munkavízummal él itt, a vásárlás előtti 12 hónapból legalább hatot itt töltött, és a fő lakhelye itt van. A kort október 1-jén számítják, így az a gyerek, aki novemberben tölti be a 12-t, a szezonban még 11 évesnek számít."
+          ],
+          "tips": [
+            "A szezon 2027. szeptember 30-án ér véget",
+            "Látogatók: napi vagy szezonengedély",
+            "A kort október 1-jén számítják"
+          ],
+          "table": {
+            "caption": "Fish & Game engedélyek a 2026/27-es szezonra, 2026. december 23-i állapot szerint. A juniorok 12 és 17 év közöttiek, a gyerekek 11 évesek és fiatalabbak.",
+            "head": [
+              "Engedély",
+              "Rezidens",
+              "Látogató (nem rezidens)"
+            ],
+            "rows": [
+              [
+                "Felnőtt, egy nap",
+                "$25",
+                "$39"
+              ],
+              [
+                "Felnőtt, három nap",
+                "$57",
+                "Nem kapható"
+              ],
+              [
+                "Felnőtt, kilenc nap",
+                "$111",
+                "Nem kapható"
+              ],
+              [
+                "Felnőtt, teljes szezon",
+                "$158",
+                "$273"
+              ],
+              [
+                "Felnőtt, egy régió, teljes szezon",
+                "$127",
+                "Nem kapható"
+              ],
+              [
+                "Család, teljes szezon",
+                "$207",
+                "Nem kapható"
+              ],
+              [
+                "Junior, egy nap",
+                "$6",
+                "$24"
+              ],
+              [
+                "Junior, teljes szezon",
+                "$31",
+                "$52"
+              ],
+              [
+                "Gyerek, teljes szezon",
+                "Ingyenes",
+                "$52"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Melyik engedélyt vedd egy kempingútra",
+          "body": [
+            "A horgásznapokat számold, ne a kempingéjszakákat. Egy hosszú hétvégére érkező rezidens a háromnapos, $57-os engedélyt vegye, mert három külön nap $75-ba kerül, hat-kilenc egymást követő napra pedig a $111-os kilencnapos való. Két felnőtt egy hosszú hétvégén együtt $114-t fizet.",
+            "A látogató körülbelül egy hétig vegyen napi engedélyeket, mert hét nap $39-ért $273, ami a szezonengedély ára. Két látogató felnőtt, aki három napot horgászik, $234-t fizet napi engedélyekben.",
+            "Az a rezidens pár, akinek egy-négy 18 év alatti gyereke vagy unokája van, a családi engedélyt kapja $207-ért. A $127-os egyrégiós engedély annak a rezidensnek jó, aki csak otthona közelében horgászik, és a régióhatár átlépése után nem használható. Az engedély árát nem térítik vissza."
+          ],
+          "tips": [
+            "Hosszú hétvége: háromnapos engedély",
+            "Látogató: napi engedély körülbelül egy hétig",
+            "Nincs visszatérítés"
+          ]
+        },
+        {
+          "heading": "Horgászengedély a Lake Taupōhoz",
+          "body": [
+            "Vegyél DOC Taupō engedélyt a Lake Taupōhoz és a belefolyó folyókhoz, köztük a Tongariro is ide tartozik. A körzethez tartozik még a Waikato River a Huka Fallsig, valamint a Lake Kuratau, a Moawhango és az Otamangakau.",
+            "A 24 órás engedély felnőttnek $23, gyereknek $5. Egy hét $49, nem rezidensnek $89, egy szezon $105, nem rezidensnek $169, nyugdíjasnak $90, gyereknek $13,50 és családnak legfeljebb négy gyerekkel $159. A szezon július 1-jétől június 30-ig tart, és gyerek itt a július 1-jén 18 év alatti.",
+            "Az engedélyeket a DOC online boltja árulja, ezért vedd meg, mielőtt olyan helyre indulsz, ahol nincs térerő. A Lake Rotoirának saját engedélye van. A Taupōról szóló kempingútmutatónk azt mutatja be, hol szállj meg, a Taupō <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezéséről</a> szóló pedig az ingyenes és olcsó helyeket."
+          ],
+          "tips": [
+            "A Tongariro River is beletartozik",
+            "Indulás előtt vedd meg online",
+            "A Rotoaira külön van"
+          ]
+        },
+        {
+          "heading": "Kijelölt vizek és a tengerből érkező lazac",
+          "body": [
+            "Néhány folyóhoz és a tengerből érkező lazac horgászterületeihez a teljes szezonra szóló engedélyen felül második engedély is kell. A kijelölt vizek egy kis csoportot alkotnak: erősen horgászott, többnyire hátországi folyók a Wellington, Nelson/Marlborough, West Coast, North Canterbury, Otago és Southland régiókban.",
+            "Egy rezidens régiónként $5-ot fizet a kijelölt vizek szezonengedélyéért. Egy látogató $40-t fizet minden napért ezeken a folyókon, régiónként legfeljebb öt napig, és előtte szezonengedély kell neki.",
+            "North Canterbury és Central South Island területén mindenkinek, aki tengerből érkező lazacra horgászik, kell a $5-os engedély is. 2026/27-ben az egész szezonban egyetlen tengerből érkező lazacot tarthatsz meg, és ha ez megvan, abbahagyod a lazachorgászatot."
+          ],
+          "tips": [
+            "Teljes szezonra szóló engedély kell hozzá",
+            "Látogatók: napi $40",
+            "Szezononként egy tengerből érkező lazac"
+          ]
+        },
+        {
+          "heading": "Tengeri horgászat: nincs engedély, de vannak szabályok",
+          "body": [
+            "Minden alkalommal nézd meg az adott terület szabályait, mert a part mentén eltérnek és gyakran változnak. Az MPI iPhone-ra és Android-ra készült NZ Fishing Rules alkalmazása és a területi oldalai megadják a napi limiteket, a minimális méreteket és a lezárásokat.",
+            "A lezárások könnyen meglephetik a kempingezőket. A Marlborough Soundsban kék tőkehalat nem szabad fogni minden évben szeptember 1. és január 10. között, a Karikari Peninsulán lévő Maitai Bay pedig rāhui alatt áll, ezért ott tilos a horgászat és a tenger gyümölcseinek gyűjtése, bár a DOC kempingje a parton van. Kagylók gyűjtése előtt nézd meg az MPI listáját azokról a helyekről, ahol ez nem biztonságos, és ne feledd, hogy a fogás eladása vagy cseréje tilos."
+          ],
+          "tips": [
+            "Minden úton nézd meg a terület limitjeit",
+            "Maitai Bay: tilos a horgászat",
+            "Soha ne add el a fogásod"
+          ]
+        },
+        {
+          "heading": "Kempingek horgászathoz",
+          "body": [
+            "Rotorua mellett a Lake Ōkāreka és a Lake Rerewhakaaitu való a sátor közeli tavi horgászathoz, a Lake Rotoiti a Nelson Lakes csónakos horgászatához, az Uretiti és a Waikawau Bay pedig a parti, hullámtörésben való horgászathoz, ahol nem kell engedély. A DOC díjai felnőttenként értendők, két ember tehát dupláját fizeti.",
+            "A Lake Ōkāreka 15 percre van Rotoruától, Fish & Game Eastern engedély kell hozzá, és a 6 m-nél hosszabb járműveknek nincs hely. A Rerewhakaaitunál jó a horgászat, de vidd magaddal az ivóvizet. A Lake Rotoitinál a West Bay késő novembertől április végéig tart nyitva, a St Arnaud melletti Kerr Bay egész évben nyitva van, áramos helyekkel nyáron $30 felnőttenként.",
+            "Nyárra korán foglalj DOC kempinget. Az 5 és 17 év közötti gyerekek az alábbi kempingekben a felnőtt díj felét fizetik, a Rotorua környéki tavi kempingekbe pedig kutyát nem lehet vinni. A South Island tóparti kempingezéséről szóló útmutatónk és a <a data-guide=\"best-beach-campsites-new-zealand\">tengerparti kempingek útmutatója</a> többet mutatnak."
+          ],
+          "tips": [
+            "Ōkāreka: 6 m-es járműkorlát",
+            "Nyárra foglalj",
+            "A hullámos strandok kempingjeihez nem kell engedély"
+          ],
+          "table": {
+            "caption": "Horgászvizek melletti DOC kempingek, felnőtt díjak éjszakánként, 2026. december 23-i állapot szerint. Nyáron csúcsidőszaki díjak is lehetnek.",
+            "head": [
+              "Kemping",
+              "Víz",
+              "Felnőtt éjszakánként"
+            ],
+            "rows": [
+              [
+                "Rerewhakaaitu, Brett Road",
+                "Lake Rerewhakaaitu, pisztrángengedély",
+                "$15"
+              ],
+              [
+                "Lake Ōkāreka",
+                "Lake Ōkāreka, pisztrángengedély",
+                "$18"
+              ],
+              [
+                "West Bay",
+                "Lake Rotoiti, csónakrámpa",
+                "$20"
+              ],
+              [
+                "Kerr Bay",
+                "Lake Rotoiti, csónakrámpa",
+                "$27 nyáron, áramos hellyel $30"
+              ],
+              [
+                "Uretiti Beach",
+                "Hullámos tengerpart, Northland",
+                "$18"
+              ],
+              [
+                "Waikawau Bay",
+                "Strand és torkolatok, Coromandel",
+                "$18, december 26-tól február 8-ig $20"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whitebait és a felszerelés tisztítása",
+          "body": [
+            "A whitebait fiatal őshonos hal, nem sporthal, ezért nem a Fish & Game engedélye számít, hanem a DOC szezonja. Szeptember 1-jétől október 30-ig tart, és bármely más időben tilos whitebaitet fogni.",
+            "Hajtsd végre a Check, Clean, Dry eljárást mindenen, ami a vízhez ér, valahányszor tavak és folyók között váltasz, hogy ne vidd át a hínárt és az algát az egyik kempingből a másikba. Tisztítsd meg, és hagyd, hogy a felszerelés kívül-belül tapintásra száraz legyen, majd hagyd még 48 órát, mielőtt újra használod. A csónakoknak és kajakoknak ugyanez kell, minden olyan helyen is, ahol megáll a víz."
+          ],
+          "tips": [
+            "Whitebait: szeptember 1. és október 30. között",
+            "Check, Clean, Dry vízi utak között",
+            "Szárítás 48 órán át"
+          ]
+        },
+        {
+          "heading": "Horgászkempingek keresése a KiwiCamping segítségével",
+          "body": [
+            "A KiwiCamping térképen mutatja a <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kempingeket</a> és a nyaralóparkokat, így megtalálhatod a tó vagy a strand melletti helyeket, mielőtt eldöntöd, hol horgássz. Mentsd őket egy út állomásaiként, írd a jegyzetekbe az engedélyeid dátumát, és nézd meg mindegyikhez az előrejelzést.",
+            "Nem árul engedélyeket és nem sorolja fel a horgászszabályokat, ezért a Fish & Game-nél vagy a DOC-nál vedd meg, a tengerre vonatkozó szabályokat pedig nézd meg az MPI-nél. iPhone-alkalmazás."
+          ],
+          "tips": [
+            "A vízparti kempingek egy térképen",
+            "Engedélydátumok a jegyzetekben",
+            "Az engedélyt a forrásnál vedd meg"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kell horgászengedély Új-Zélandon?",
+          "A tengerre nem. Az édesvízi sporthalakhoz, például pisztránghoz és lazachoz viszont igen, a Fish & Game-től, a Taupō horgászkörzetben pedig a DOC-tól."
+        ],
+        [
+          "Mennyi egy horgászengedély Új-Zélandon turistának?",
+          "A Fish & Game nem rezidenseknek szóló engedélye felnőttnek egy napra $39, a 2026/27-es szezonra $273. A Taupō körzetben a DOC a látogatóktól egy hétre $89-t, egy szezonra $169-t kér, a 24 órás felnőtt engedély pedig $23."
+        ],
+        [
+          "Kell a gyerekeknek horgászengedély?",
+          "Igen, pisztrángra és lazacra. A 11 éves és fiatalabb rezidens gyerek ingyenes Fish & Game engedélyt kap, de azt birtokolnia kell. A 12 és 17 év közötti rezidens szezonra $31-t vagy egy napra $6-t fizet, a látogató gyerekek szezonra $52-t vagy egy napra $24-t."
+        ],
+        [
+          "Megvehetem online a horgászengedélyt?",
+          "Igen. A Fish & Game online, a regionális irodáiban és ügynökökön, például horgász- és outdoorboltokon keresztül árul engedélyt, a DOC pedig a Taupō engedélyeket a saját online boltjában."
+        ],
+        [
+          "Egy engedély az egész országra érvényes?",
+          "A Local Area engedélyen kívüli Fish & Game engedély minden régióra érvényes, kivéve a Taupō körzetet, ahová a DOC engedélye kell. Egyes folyókhoz, valamint a North Canterbury és Central South Island tengerből érkező lazacához külön engedély is kell."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Fish & Game: általános horgászengedély-információk"
+        },
+        {
+          "label": "Fish & Game: 2026/27-es horgászengedély vásárlása"
+        },
+        {
+          "label": "Fish & Game: kijelölt vizek engedélye"
+        },
+        {
+          "label": "Fish & Game: 2026/27-es szezon, tengerből érkező lazac"
+        },
+        {
+          "label": "Fish & Game: kérdések a tengerből érkező lazacról"
+        },
+        {
+          "label": "Fish & Game: Check Clean Dry"
+        },
+        {
+          "label": "DOC: Taupō horgászengedélyek és díjak"
+        },
+        {
+          "label": "DOC: whitebait-horgászat"
+        },
+        {
+          "label": "MPI: horgászszabályok"
+        },
+        {
+          "label": "MPI: Challenger körzet horgászszabályai"
+        },
+        {
+          "label": "DOC: Maitai Bay kemping"
+        },
+        {
+          "label": "DOC: Lake Ōkāreka kemping"
+        },
+        {
+          "label": "DOC: Rerewhakaaitu, Brett Road kemping"
+        },
+        {
+          "label": "DOC: West Bay kemping"
+        },
+        {
+          "label": "DOC: Kerr Bay kemping"
+        },
+        {
+          "label": "DOC: Uretiti Beach kemping"
+        },
+        {
+          "label": "DOC: Waikawau Bay kemping"
         }
       ]
     }

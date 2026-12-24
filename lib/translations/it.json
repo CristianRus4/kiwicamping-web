@@ -357,7 +357,9 @@
     "queenstown-to-te-anau-drive-guide": "Scegli una notte a Kingston, Mavora o Te Anau prima di lasciare Queenstown, con l’<a>app KiwiCamping</a> che mostra la distanza da una all’altra.",
     "te-anau-to-milford-sound-drive-guide": "Metti in ordine di percorso la notte a Te Anau e un campeggio sulla Milford Road con l'<a>app KiwiCamping</a> prima di perdere il segnale nella valle.",
     "tekapo-to-wanaka-drive-guide": "Metti in fila Tekapo, la deviazione per le Clay Cliffs a Ōmārama e il tuo campeggio a Wānaka nell’<a>app KiwiCamping</a> per vedere ogni tratta prima di partire.",
-    "rotorua-to-wellington-drive-guide": "Metti in ordine Rotorua, la notte a metà strada e Wellington nell’<a>app KiwiCamping</a> per vedere quanto dura davvero ogni giornata."
+    "rotorua-to-wellington-drive-guide": "Metti in ordine Rotorua, la notte a metà strada e Wellington nell’<a>app KiwiCamping</a> per vedere quanto dura davvero ogni giornata.",
+    "queen-charlotte-track-camping": "Segna come tappe nell’<a>app KiwiCamping</a> il punto di sbarco e ogni campeggio, con i numeri di prenotazione nelle note, prima di salpare da Picton.",
+    "fishing-licence-camping-new-zealand": "Trova un campeggio accanto all’acqua delle trote o alla spiaggia con onde sulla mappa dell’<a>app KiwiCamping</a>, poi salvalo con le date della licenza nelle note."
   },
   "pages": {
     "support": {
@@ -48587,6 +48589,595 @@
         },
         {
           "label": "Tourism New Zealand: Rotorua Airport"
+        }
+      ]
+    },
+    "queen-charlotte-track-camping": {
+      "title": "Campeggio sul Queen Charlotte Track 2027: campeggi DOC, pass e barche",
+      "description": "Il Queen Charlotte Track ha sei campeggi DOC da 10 $ a 15 $ per adulto, tutti da prenotare in anticipo. Dove dormire, il pass per i terreni privati, le barche e quanto costano quattro notti in due.",
+      "region": "Marlborough",
+      "imageAlt": "Una baia turchese nei Marlborough Sounds vista dall’alto del Queen Charlotte Track, con felci arboree in primo piano e creste boscose sullo sfondo",
+      "intro": "Puoi campeggiare lungo tutto il Queen Charlotte Track, nei Marlborough Sounds: il DOC (Department of Conservation, l’ente neozelandese per la conservazione) ha sei campeggi lungo i 73,5 km, da 10 $ a 15 $ a notte per adulto, e vanno prenotati tutti. Una barca ti porta da Picton all’inizio, a Meretoto/Ship Cove, e tu torni a piedi verso la città fino ad Anakiwa.",
+      "sections": [
+        {
+          "heading": "Campeggi lungo il Queen Charlotte Track",
+          "body": [
+            "Prenota presto Bay of Many Coves e Black Rock, perché ognuno ha solo circa 10 piazzole per tende. I sei campeggi del DOC hanno tutti bagni e acqua, nessuno ha una cucina, e non si tiene nessun posto per chi si presenta senza prenotazione. A Meretoto/Ship Cove non si può campeggiare.",
+            "I bambini da 5 a 17 anni pagano 5 $ a notte nei campeggi da 10 $ e i minori di 5 anni sono gratis. A Cowshed Bay gli adulti pagano 15 $, i bambini 5 $, e c’è una doccia fredda. Il DOC Campsite Pass vale in tutti e sei. Prenota online, perché prenotare per telefono o in un centro visitatori comporta una tariffa aggiuntiva di 10 $.",
+            "Bay of Many Coves e Black Rock sono sul crinale. L’acqua viene raccolta dal tetto del riparo, non è trattata e in un’estate secca può scarseggiare o finire, quindi arriva con la tua scorta.",
+            "Mistletoe Bay Eco Village è quello comodo. Ha più di 40 piazzole senza corrente, una cucina comune e docce calde (2 $ per 4 minuti). Costa 24 $ per adulto e 12 $ per bambino da 5 a 15 anni, con un minimo di 48 $ a piazzola dal 15 dicembre al 15 febbraio e nei giorni festivi, a meno che tu non percorra il sentiero da solo. Non ha corrente e non ammette cani."
+          ],
+          "tips": [
+            "Prenota ogni notte nei campeggi DOC",
+            "Niente campeggio a Ship Cove",
+            "Porta l’acqua ai campeggi sul crinale"
+          ],
+          "table": {
+            "caption": "Campeggi lungo il sentiero, da nord a sud. Tariffe per adulto a notte, lette il 23 dicembre 2026; il numero di tende è una stima approssimativa del DOC. «Bagagli» significa che la barca di Beachcomber può lasciarvi i bagagli.",
+            "head": [
+              "Campeggio",
+              "Adulto a notte",
+              "Piazzole per tende",
+              "Riparo per cucinare",
+              "Bagagli in barca"
+            ],
+            "rows": [
+              [
+                "Schoolhouse Bay (DOC)",
+                "10 $",
+                "Circa 15",
+                "No",
+                "No"
+              ],
+              [
+                "Camp Bay (DOC)",
+                "10 $",
+                "Circa 20",
+                "Sì",
+                "Sì"
+              ],
+              [
+                "Bay of Many Coves (DOC)",
+                "10 $",
+                "Circa 10",
+                "Sì",
+                "No"
+              ],
+              [
+                "Black Rock (DOC)",
+                "10 $",
+                "Circa 10",
+                "Sì",
+                "No"
+              ],
+              [
+                "Cowshed Bay (DOC)",
+                "15 $",
+                "Circa 30",
+                "Sì",
+                "Sì, al molo di Torea"
+              ],
+              [
+                "Davies Bay (DOC)",
+                "10 $",
+                "Circa 25",
+                "Sì",
+                "No"
+              ],
+              [
+                "Mistletoe Bay (privato)",
+                "24 $",
+                "Più di 40",
+                "Cucina comune",
+                "Sì"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Itinerario a piedi in quattro notti",
+          "body": [
+            "Cammina da nord a sud in cinque giorni, portando tutto con te, se vuoi dormire in tenda senza giornate enormi. Il primo giorno è corto di proposito: lascia tempo per la barca, per la camminata alla cascata di Ship Cove e per la salita fino a Resolution Bay.",
+            "Il quarto giorno puoi cambiare idea. Cowshed Bay è a 700 m di sentiero in discesa da Torea Saddle e al mattino bisogna risalire, quindi proseguire fino a Mistletoe Bay evita la deviazione e ti regala una doccia calda. Se preferisci finire in un campeggio DOC, Davies Bay è a circa un’ora prima di Anakiwa e ha una spiaggia sicura per fare il bagno."
+          ],
+          "tips": [
+            "Il giorno più lungo è di circa 22 km",
+            "Primo giorno breve",
+            "L’attrezzatura la porti tu"
+          ],
+          "table": {
+            "caption": "Distanze e tempi dalla pagina del DOC sul sentiero, con il quarto giorno sommato dalle sue sezioni. Il DOC precisa che i tempi sono pensati per chi cammina piano.",
+            "head": [
+              "Giorno",
+              "Percorso",
+              "Tempo",
+              "Notte a"
+            ],
+            "rows": [
+              [
+                "1",
+                "Da Ship Cove a Resolution Bay, 4,5 km",
+                "Circa 2 h",
+                "Schoolhouse Bay"
+              ],
+              [
+                "2",
+                "Da Resolution Bay a Camp Bay, 22 km",
+                "Circa 7 h",
+                "Camp Bay"
+              ],
+              [
+                "3",
+                "Da Camp Bay a Black Rock lungo il crinale",
+                "Circa 6 h",
+                "Black Rock"
+              ],
+              [
+                "4",
+                "Da Black Rock a Mistletoe Bay passando per Torea Saddle",
+                "Circa 6 h",
+                "Mistletoe Bay"
+              ],
+              [
+                "5",
+                "Da Mistletoe Bay ad Anakiwa, 12,5 km",
+                "Circa 4 h",
+                "Casa o Picton"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Con lo zaino leggero da giornata",
+          "body": [
+            "Puoi far portare la tenda dalla barca, ma solo ad alcuni campeggi, e le giornate si allungano. Beachcomber trasferisce i bagagli a Camp Bay, a Cowshed Bay dal molo di Torea e a Mistletoe Bay, non a Schoolhouse Bay, Bay of Many Coves, Black Rock o Davies Bay.",
+            "La versione di tre notti prevede Camp Bay, poi Cowshed Bay, poi Mistletoe Bay. Il problema è il primo giorno, circa 26,5 km e 9 ore da Ship Cove, seguito da circa 24,5 km e 8 ore lungo il crinale. Va bene per chi è allenato e parte con la prima barca. Se ti sembra troppo, porta lo zaino e segui il piano qui sopra.",
+            "Beachcomber include un bagaglio a testa di meno di 20 kg nel pass del sentiero, sposta i bagagli solo da nord a sud e avverte che il servizio potrebbe non essere attivo con l’orario ridotto invernale."
+          ],
+          "tips": [
+            "Camp Bay, Cowshed Bay, Mistletoe Bay",
+            "Un bagaglio a testa, meno di 20 kg",
+            "I bagagli vanno da nord a sud"
+          ]
+        },
+        {
+          "heading": "Taxi acquatici: per arrivare a Ship Cove e tornare",
+          "body": [
+            "Prendi una barca la mattina da Picton a Ship Cove, circa un’ora e mezza, e prenota insieme il passaggio da Anakiwa. A Ship Cove non arriva nessuna strada, quindi la barca è l’unico tratto che non puoi saltare se vuoi fare tutto il sentiero.",
+            "Il Great Track and Pack Pass di Beachcomber costa da 150 $ per adulto e 83 $ per bambino da 5 a 14 anni, con trasporto all’andata e al ritorno e i trasferimenti dei bagagli descritti sopra. Parte da Picton alle 8 dal 1º ottobre al 30 aprile, oppure alle 9 tutto l’anno, e il ritorno indicato parte da Anakiwa alle 15.30. Il Round Trip Track Pass di Cougar Line costa 155 $ per adulto e 77,50 $ per bambino da 2 a 15 anni, include il trasferimento giornaliero dei bagagli e per una bici si pagano 15 $ per tratta.",
+            "Anakiwa è raggiungibile anche in auto, a circa 30 minuti da Picton, e tra le due località circolano autobus di linea e a richiesta. Se il quinto giorno parti da Mistletoe Bay con la barca delle 15.30, esci entro metà mattina, così una salita lenta non ti fa perdere il passaggio."
+          ],
+          "tips": [
+            "Nessuna strada per Ship Cove",
+            "Prenota andata e ritorno insieme",
+            "Calcola 4 ore per l’ultimo giorno"
+          ]
+        },
+        {
+          "heading": "Il pass del Queen Charlotte Track",
+          "body": [
+            "Compra un pass della Queen Charlotte Track Land Cooperative prima di arrivare a Kenepuru Saddle, perché il sentiero attraversa terreni privati tra lì, Torea Saddle, Te Mahia Saddle e Anakiwa. Costa 25 $ per un giorno, 50 $ fino a 5 giorni consecutivi e 75 $ per una stagione, e i bambini in età scolare camminano gratis.",
+            "Per il sentiero completo serve il pass multigiorno da 50 $. Il pass paga l’accesso e la manutenzione del sentiero, non il campeggio, e non è compreso nei biglietti della barca. Lo compri online o nell’app della cooperativa, all’i-SITE di Picton, da Cougar Line e in alcuni punti lungo il sentiero.",
+            "La parte nord, da Ship Cove a Kenepuru Saddle, non richiede il pass, quindi una camminata in giornata da Ship Cove a Endeavour Inlet costa solo la barca."
+          ],
+          "tips": [
+            "50 $ valgono fino a 5 giorni",
+            "Gratis per i bambini in età scolare",
+            "Non compreso nei biglietti della barca"
+          ]
+        },
+        {
+          "heading": "Quanto costa campeggiare in due",
+          "body": [
+            "Calcola circa 508 $ per due adulti con il piano di quattro notti, cibo escluso. Sono 108 $ di campeggio (tre notti nei campeggi DOC a 20 $ per due, più 48 $ a Mistletoe Bay), 100 $ per due pass multigiorno per i terreni privati e 300 $ per due track pass di Beachcomber.",
+            "Il piano di tre notti con i bagagli costa circa 498 $: 98 $ di campeggio, gli stessi 100 $ di pass per i terreni privati e 300 $ per la barca. Scegliendolo si risparmia poco, quindi scegli in base a quanto vuoi camminare in un giorno. Con la tariffa di Cougar Line entrambi i totali salgono di 10 $.",
+            "I lodge sono il modo più caro di farlo. Furneaux Lodge, Punga Cove, Ngahere Hou e Portage Resort sono tra i posti lungo il sentiero con i letti, e fissano i prezzi da soli, quindi verifica ciascuno per le tue date."
+          ],
+          "tips": [
+            "Circa 508 $ in due, quattro notti",
+            "Il campeggio pesa poco",
+            "Le barche sono il costo grosso"
+          ]
+        },
+        {
+          "heading": "Difficoltà, quando andare e cosa portare",
+          "body": [
+            "Il sentiero è lungo più che ripido, e basta un allenamento moderato se gli dedichi i giorni giusti. Resta sotto i 500 m, ma ci sono tratti accidentati, rocciosi e in forte discesa, e l’argilla diventa scivolosa dopo la pioggia.",
+            "È aperto tutto l’anno. L’estate è calda, affollata e adatta al bagno, l’autunno è caldo e più tranquillo. Il DOC consiglia di prenotare con largo anticipo per il periodo dal 1º dicembre al 28 febbraio e per i weekend dei giorni festivi. Le vespe sono comuni sui faggi a fine estate e in autunno, quindi porta antistaminici se le punture sono un problema per te.",
+            "Tratta tutta l’acqua, anche quella dei rubinetti nei campeggi DOC, che secondo il DOC non è potabile così com’è: filtrala, trattala o falla bollire per 3 minuti. Non sono ammessi fuochi, quindi porta un fornello portatile, e alcuni tratti possono chiudere in caso di pericolo estremo d’incendio. Lungo il sentiero non ci sono cestini per i rifiuti.",
+            "Chi va in mountain bike impiega da 2 a 3 giorni. Il sito ufficiale del sentiero dice che è aperto alle bici tutto l’anno, mentre l’opuscolo stampato del DOC mostra il tratto da Ship Cove a Kenepuru Saddle chiuso alle bici dal 1º dicembre al 28 febbraio, quindi chiedi al DOC o all’i-SITE di Picton prima di percorrere quel tratto in estate."
+          ],
+          "tips": [
+            "Tratta l’acqua dei rubinetti nei campeggi DOC",
+            "Solo fornello, niente fuochi",
+            "Porta via i rifiuti"
+          ]
+        },
+        {
+          "heading": "Camminate in giornata e dove lasciare il camper",
+          "body": [
+            "Se cinque giorni sono troppi, cammina da Anakiwa a Davies Bay, due ore facili tra andata e ritorno su una vecchia mulattiera che non richiede né barca né pass. Per una giornata più lunga, prendi una barca fino a Ship Cove e cammina fino all’estremità di Endeavour Inlet, circa 5 ore e mezza a piedi, oppure da Torea Bay a Mistletoe Bay, circa 3 ore, per cui serve il pass.",
+            "Se viaggi in camper, sistemalo prima di imbarcarti. Smiths Farm <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> è sulla Queen Charlotte Drive, vicino al lato di Anakiwa, ha piazzole senza corrente da 25 $ e con corrente da 28 $ a notte, e può organizzare un passaggio dal molo di Anakiwa se lo chiedi in anticipo. Il campeggio DOC di Whatamango Bay, a 15 minuti dal terminal dei traghetti, costa 15 $ per adulto.",
+            "Non contare di dormire in un parcheggio di Picton, come spiega la nostra guida al <a data-guide=\"freedom-camping-picton\">freedom camping a Picton</a>. Se arrivi dal traghetto, leggi la guida ai traghetti dello Stretto di Cook, e se dopo vai verso ovest, il confronto sul tragitto da Picton a Nelson mette a paragone le due strade."
+          ],
+          "tips": [
+            "Davies Bay: facile e senza pass",
+            "Smiths Farm è vicino ad Anakiwa",
+            "Niente notti nei parcheggi di Picton"
+          ]
+        },
+        {
+          "heading": "Pianificare il sentiero con KiwiCamping",
+          "body": [
+            "KiwiCamping mette sulla stessa mappa i <a data-guide=\"doc-campsites-new-zealand-guide\">campeggi DOC</a> e gli holiday park intorno a Picton e ai Sounds, così vedi dove cade ogni notte. Salvali come tappe di un viaggio con date e note, per esempio l’orario della barca e i numeri di prenotazione, e controlla le previsioni per ogni posto prima di partire.",
+            "Non gestisce prenotazioni né segnala le chiusure del sentiero, quindi prenota i campeggi con il DOC e controlla la pagina del DOC sul sentiero per frane e avvisi il giorno prima. È un’app per iPhone."
+          ],
+          "tips": [
+            "Campeggi su una sola mappa",
+            "Date e note su ogni tappa",
+            "Prenota i campeggi DOC con il DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Si può campeggiare sul Queen Charlotte Track?",
+          "Sì. Il DOC gestisce sei campeggi sul sentiero, a Schoolhouse Bay, Camp Bay, Bay of Many Coves, Black Rock, Cowshed Bay e Davies Bay, e tutti vanno prenotati in qualsiasi periodo dell’anno. Anche Mistletoe Bay Eco Village ha un campeggio privato."
+        ],
+        [
+          "Quanto costa il Queen Charlotte Track?",
+          "Il sentiero non ha una tariffa di prenotazione propria, ma due adulti pagano il pass per i terreni privati, il campeggio e le barche. Farlo in quattro notti costa circa 508 $ in due, cibo escluso, con campeggi DOC, Mistletoe Bay e una barca a 150 $ per adulto."
+        ],
+        [
+          "Serve un pass per il Queen Charlotte Track?",
+          "Serve il pass della Queen Charlotte Track Land Cooperative per i terreni privati tra Kenepuru Saddle e Anakiwa. Costa 25 $ per un giorno, 50 $ fino a 5 giorni consecutivi o 75 $ per una stagione, e i bambini in età scolare camminano gratis."
+        ],
+        [
+          "Quanto ci vuole per fare a piedi il Queen Charlotte Track?",
+          "Di solito si impiegano da 3 a 5 giorni per i 73,5 km da Meretoto/Ship Cove ad Anakiwa. Con i campeggi DOC, cinque giorni e quattro notti tengono ogni giornata a circa 7 ore o meno."
+        ],
+        [
+          "Posso portare il cane sul Queen Charlotte Track?",
+          "Solo tra Anakiwa e Davies Bay, al guinzaglio e con un permesso del DOC rilasciato dal Nelson Visitor Centre. Sul resto del sentiero i cani non sono ammessi."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Queen Charlotte Track"
+        },
+        {
+          "label": "DOC: opuscolo del Queen Charlotte Track"
+        },
+        {
+          "label": "DOC: campeggio di Schoolhouse Bay"
+        },
+        {
+          "label": "DOC: campeggio di Camp Bay"
+        },
+        {
+          "label": "DOC: campeggio di Bay of Many Coves"
+        },
+        {
+          "label": "DOC: campeggio di Black Rock"
+        },
+        {
+          "label": "DOC: campeggio di Cowshed Bay"
+        },
+        {
+          "label": "DOC: campeggio di Davies Bay"
+        },
+        {
+          "label": "DOC: campeggio di Whatamango Bay"
+        },
+        {
+          "label": "Queen Charlotte Track Land Cooperative: acquisto dei pass"
+        },
+        {
+          "label": "Queen Charlotte Track: cosa sapere"
+        },
+        {
+          "label": "Beachcomber Cruises: Great Track and Pack Pass"
+        },
+        {
+          "label": "Cougar Line: Round Trip Track Pass"
+        },
+        {
+          "label": "Mistletoe Bay Eco Village: campeggio"
+        },
+        {
+          "label": "Smiths Farm Holiday Park"
+        }
+      ]
+    },
+    "fishing-licence-camping-new-zealand": {
+      "title": "Licenza di pesca in Nuova Zelanda 2027: chi la deve avere, costi e dove campeggiare",
+      "description": "In Nuova Zelanda per pescare in mare non serve licenza. Per trota e salmone costa 25 $ al giorno per i residenti e 39 $ per i visitatori; Taupō ha la sua. Regole e campeggi sull’acqua.",
+      "region": "Nuova Zelanda",
+      "imageAlt": "Due pescatori visti di spalle pescano da un piccolo molo di legno su Parkinsons Lake, vicino a Waiuku, con cordiline e colline verdi sullo sfondo",
+      "intro": "In Nuova Zelanda per pescare in mare non serve nessuna licenza, ma ce n’è bisogno per trote, salmoni e altri pesci sportivi in laghi e fiumi. Un giorno costa 25 $ per un adulto residente e 39 $ per un visitatore, e il distretto di pesca di Taupō ha una licenza propria, rilasciata dal DOC (Department of Conservation, l’ente neozelandese per la conservazione).",
+      "sections": [
+        {
+          "heading": "Serve la licenza di pesca in Nuova Zelanda?",
+          "body": [
+            "Dipende dall’acqua. Per pescare in mare non serve licenza, anche se limiti di cattura, misure minime e chiusure valgono comunque. Per i pesci sportivi in laghi e fiumi la licenza serve a tutti, di qualsiasi età: o personale, o familiare con il titolare principale presente.",
+            "Fish & Game vende la licenza per gran parte del Paese. Il distretto del Lake Taupō è gestito dal DOC e lì la licenza Fish & Game non vale. Pescare con la licenza sbagliata equivale a pescare senza.",
+            "Porta con te la licenza ogni volta che peschi o hai con te l’attrezzatura montata, e mostrala se te la chiede un ranger. Va bene un PDF sul telefono, se hai anche un documento d’identità con foto. La licenza non dà il diritto di attraversare terreni privati: chiedi al proprietario prima di passare da una fattoria per arrivare a un fiume."
+          ],
+          "tips": [
+            "Mare: nessuna licenza",
+            "Laghi e fiumi: licenza",
+            "Taupō: licenza DOC"
+          ]
+        },
+        {
+          "heading": "Costo della licenza di pesca 2026/27",
+          "body": [
+            "Una stagione intera costa 158 $ a un adulto residente e 273 $ a un visitatore, e dura fino al 30 settembre 2027. Un visitatore, cioè un non residente, può scegliere solo il giorno singolo o la stagione intera, mentre i residenti hanno anche le opzioni da tre giorni, da nove giorni, familiare e per una sola regione.",
+            "Residente significa cittadino neozelandese, oppure chi ha un visto di residenza, di studio o di lavoro, vive qui da almeno sei dei 12 mesi prima dell’acquisto e ha qui la casa principale. L’età si calcola al 1º ottobre, quindi un bambino che compie 12 anni a novembre conta ancora come undicenne per la stagione."
+          ],
+          "tips": [
+            "La stagione finisce il 30 settembre 2027",
+            "Visitatori: giorno o stagione",
+            "L’età conta al 1º ottobre"
+          ],
+          "table": {
+            "caption": "Licenze Fish & Game per la stagione 2026/27, consultate il 23 dicembre 2026. Junior: da 12 a 17 anni; bambini: 11 anni e meno.",
+            "head": [
+              "Licenza",
+              "Residente",
+              "Visitatore (non residente)"
+            ],
+            "rows": [
+              [
+                "Adulto, un giorno",
+                "25 $",
+                "39 $"
+              ],
+              [
+                "Adulto, tre giorni",
+                "57 $",
+                "Non in vendita"
+              ],
+              [
+                "Adulto, nove giorni",
+                "111 $",
+                "Non in vendita"
+              ],
+              [
+                "Adulto, stagione intera",
+                "158 $",
+                "273 $"
+              ],
+              [
+                "Adulto, una regione, stagione intera",
+                "127 $",
+                "Non in vendita"
+              ],
+              [
+                "Famiglia, stagione intera",
+                "207 $",
+                "Non in vendita"
+              ],
+              [
+                "Junior, un giorno",
+                "6 $",
+                "24 $"
+              ],
+              [
+                "Junior, stagione intera",
+                "31 $",
+                "52 $"
+              ],
+              [
+                "Bambino, stagione intera",
+                "Gratis",
+                "52 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Quale licenza comprare per una vacanza in campeggio",
+          "body": [
+            "Conta i giorni di pesca, non le notti in campeggio. Un residente con un weekend lungo dovrebbe prendere la licenza da tre giorni a 57 $, perché tre giorni singoli costano 75 $, e per da sei a nove giorni di fila conviene quella da nove giorni a 111 $. Due adulti in un weekend lungo pagano 114 $ in totale.",
+            "Un visitatore dovrebbe comprare giorni singoli fino a circa una settimana di pesca, perché sette giorni a 39 $ fanno 273 $, il prezzo della stagione. Due adulti visitatori che pescano tre giorni pagano 234 $ in licenze giornaliere.",
+            "Una coppia di residenti con da uno a quattro figli o nipoti sotto i 18 anni prende la licenza familiare a 207 $. La licenza per una regione a 127 $ va bene per un residente che pesca solo vicino a casa, ma non serve a nulla una volta superato il confine. Le licenze non sono rimborsabili."
+          ],
+          "tips": [
+            "Weekend lungo: licenza da tre giorni",
+            "Visitatore: giorni singoli fino a circa una settimana",
+            "Nessun rimborso"
+          ]
+        },
+        {
+          "heading": "Licenza di pesca per il Lake Taupō",
+          "body": [
+            "Per il Lake Taupō e i fiumi che vi sfociano, compreso il Tongariro, compra una licenza DOC Taupō. Il distretto comprende anche il Waikato River fino alle Huka Falls, il Lake Kuratau, Moawhango e Otamangakau.",
+            "Una licenza di 24 ore costa 23 $ per un adulto e 5 $ per un bambino. Una settimana costa 49 $, o 89 $ per un non residente, e una stagione 105 $, oppure 169 $ per un non residente, 90 $ per un senior, 13,50 $ per un bambino e 159 $ per una famiglia con fino a quattro figli. La stagione va dal 1º luglio al 30 giugno, e qui per bambino si intende chi ha meno di 18 anni al 1º luglio.",
+            "Le licenze si vendono nello store online del DOC, quindi compra prima di metterti in auto verso zone senza copertura. Il Lake Rotoaira ha una licenza a parte. La nostra guida al campeggio a Taupō spiega dove dormire, e il <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> a Taupō elenca i posti gratuiti e a basso costo."
+          ],
+          "tips": [
+            "Include il Tongariro River",
+            "Compra online prima di partire",
+            "Rotoaira è a parte"
+          ]
+        },
+        {
+          "heading": "Acque designate e salmone di mare",
+          "body": [
+            "Alcuni fiumi e le zone di pesca del salmone di mare richiedono una seconda licenza oltre a quella per l’intera stagione. Le acque designate sono un piccolo gruppo di fiumi sotto pressione, per lo più nelle zone selvagge, nelle regioni di Wellington, Nelson/Marlborough, West Coast, North Canterbury, Otago e Southland.",
+            "Un residente paga 5 $ per la licenza stagionale delle acque designate di una regione. Un visitatore paga 40 $ per ogni giorno su uno di quei fiumi, fino a cinque giorni per regione, e deve avere prima la licenza stagionale.",
+            "Nel North Canterbury e nel Central South Island chi pesca il salmone di mare ha bisogno anche della licenza per il salmone di mare da 5 $. Per il 2026/27 puoi tenere un solo salmone di mare per tutta la stagione, e una volta fatto smetti di pescare il salmone."
+          ],
+          "tips": [
+            "Serve la licenza per l’intera stagione",
+            "Visitatori: 40 $ al giorno",
+            "Un salmone di mare a stagione"
+          ]
+        },
+        {
+          "heading": "Pesca in mare: niente licenza, ma ci sono regole",
+          "body": [
+            "Controlla ogni volta le regole della zona in cui ti trovi, perché cambiano lungo la costa e spesso vengono aggiornate. L’app NZ Fishing Rules dell’MPI (Ministry for Primary Industries, il ministero neozelandese per le industrie primarie), per iPhone e Android, e le sue pagine per area indicano i limiti giornalieri, le misure minime e le chiusure.",
+            "Le chiusure sorprendono chi campeggia. Il merluzzo blu nei Marlborough Sounds non si può prelevare dal 1º settembre al 10 gennaio di ogni anno, e Maitai Bay, sulla Karikari Peninsula, è sotto rāhui, quindi lì niente pesca né raccolta di frutti di mare, anche se il DOC ha un campeggio sulla spiaggia. Prima di raccogliere molluschi controlla l’elenco dell’MPI dei posti dove non è sicuro, e ricorda che vendere o scambiare il pescato è illegale."
+          ],
+          "tips": [
+            "Controlla i limiti della zona a ogni viaggio",
+            "Niente pesca a Maitai Bay",
+            "Non vendere mai il pescato"
+          ]
+        },
+        {
+          "heading": "Campeggi da cui pescare",
+          "body": [
+            "Scegli Lake Ōkāreka o Lake Rerewhakaaitu vicino a Rotorua per pescare nel lago a due passi dalla tenda, Lake Rotoiti per una barca nei Nelson Lakes, e Uretiti o Waikawau Bay per la pesca dalla spiaggia con le onde, dove non serve licenza. Le tariffe del DOC sono per adulto, e due persone pagano il doppio.",
+            "Lake Ōkāreka dista 15 minuti da Rotorua, richiede una licenza Fish & Game Eastern e non ha spazio per veicoli più lunghi di 6 m. Rerewhakaaitu ha una buona pesca, ma porta l’acqua potabile. A Lake Rotoiti, West Bay apre da fine novembre a fine aprile, e Kerr Bay, accanto a St Arnaud, è aperta tutto l’anno con piazzole con corrente a 30 $ per adulto in estate.",
+            "Prenota presto i campeggi DOC per l’estate. I bambini da 5 a 17 anni pagano metà della tariffa adulti nei campeggi qui sotto, e i cani non sono ammessi nei campeggi dei laghi di Rotorua. La nostra guida al campeggio sui laghi dell’Isola del Sud (South Island) e le <a data-guide=\"best-beach-campsites-new-zealand\">guide ai campeggi sulla spiaggia</a> ne propongono altri."
+          ],
+          "tips": [
+            "Ōkāreka: limite di 6 m per i veicoli",
+            "Prenota per l’estate",
+            "Campeggi sul mare aperto: nessuna licenza"
+          ],
+          "table": {
+            "caption": "Campeggi DOC vicino ad acque da pesca, tariffe per adulto a notte consultate il 23 dicembre 2026. In estate possono valere le tariffe di alta stagione.",
+            "head": [
+              "Campeggio",
+              "Acqua",
+              "Adulto a notte"
+            ],
+            "rows": [
+              [
+                "Rerewhakaaitu, Brett Road",
+                "Lake Rerewhakaaitu, licenza per la trota",
+                "15 $"
+              ],
+              [
+                "Lake Ōkāreka",
+                "Lake Ōkāreka, licenza per la trota",
+                "18 $"
+              ],
+              [
+                "West Bay",
+                "Lake Rotoiti, rampa per barche",
+                "20 $"
+              ],
+              [
+                "Kerr Bay",
+                "Lake Rotoiti, rampa per barche",
+                "27 $ d’estate e 30 $ con corrente"
+              ],
+              [
+                "Uretiti Beach",
+                "Spiaggia con onde, Northland",
+                "18 $"
+              ],
+              [
+                "Waikawau Bay",
+                "Spiaggia ed estuari, Coromandel",
+                "18 $, o 20 $ dal 26 dicembre all’8 febbraio"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whitebait e pulizia dell’attrezzatura",
+          "body": [
+            "I whitebait sono giovani pesci autoctoni, non pesci sportivi, quindi conta la stagione del DOC e non una licenza Fish & Game. Va dal 1º settembre al 30 ottobre, e raccogliere whitebait in qualsiasi altro periodo è vietato.",
+            "Check, Clean, Dry: ogni volta che passi da un lago o un fiume a un altro, applica il metodo a tutto ciò che tocca l’acqua, così non porti alghe e piante acquatiche da un campeggio al successivo. Pulisci l’attrezzatura e lasciala asciugare al tatto dentro e fuori, poi aspetta altre 48 ore prima di riusarla. Barche e kayak vanno trattati allo stesso modo, compresi i punti in cui l’acqua ristagna."
+          ],
+          "tips": [
+            "Whitebait: dal 1º settembre al 30 ottobre",
+            "Check, Clean, Dry tra un corso d’acqua e l’altro",
+            "Asciuga per 48 ore"
+          ]
+        },
+        {
+          "heading": "Trovare campeggi per la pesca con KiwiCamping",
+          "body": [
+            "KiwiCamping mostra su una mappa i <a data-guide=\"doc-campsites-new-zealand-guide\">campeggi DOC</a> e gli holiday park (campeggi-villaggio con bungalow, piscina e servizi), così trovi quelli accanto a un lago o a una spiaggia prima di decidere dove pescare. Salvali come tappe di un viaggio, tieni le date delle licenze nelle note e controlla le previsioni per ciascuno.",
+            "Non vende licenze né elenca le regole di pesca: compra da Fish & Game o dal DOC e per il mare controlla l’MPI. È un’app per iPhone."
+          ],
+          "tips": [
+            "I campeggi sull’acqua su un’unica mappa",
+            "Le date delle licenze nelle note",
+            "Compra le licenze alla fonte"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Serve la licenza di pesca in Nuova Zelanda?",
+          "Non per il mare. Serve per i pesci sportivi d’acqua dolce come trota e salmone, da Fish & Game o dal DOC nel distretto di pesca di Taupō."
+        ],
+        [
+          "Quanto costa la licenza di pesca in Nuova Zelanda per un turista?",
+          "La licenza Fish & Game per non residenti costa 39 $ al giorno o 273 $ per la stagione 2026/27 per un adulto. Nel distretto di Taupō il DOC fa pagare ai visitatori 89 $ per una settimana o 169 $ per una stagione, con la licenza adulti di 24 ore a 23 $."
+        ],
+        [
+          "I bambini hanno bisogno della licenza di pesca?",
+          "Sì, per trota e salmone. Un bambino residente di 11 anni o meno ha una licenza Fish & Game gratuita ma deve comunque possederla, un residente da 12 a 17 anni paga 31 $ per la stagione o 6 $ per un giorno, e i bambini visitatori pagano 52 $ per la stagione o 24 $ per un giorno."
+        ],
+        [
+          "Posso comprare la licenza di pesca online?",
+          "Sì. Fish & Game vende le licenze online, nei suoi uffici regionali e tramite rivenditori come i negozi di pesca e outdoor, e il DOC vende le licenze Taupō nel proprio store online."
+        ],
+        [
+          "Una licenza vale per tutto il Paese?",
+          "Una licenza Fish & Game diversa dalla Local Area vale in tutte le regioni tranne il distretto di Taupō, che richiede la licenza del DOC. Per alcuni fiumi e per il salmone di mare del North Canterbury e del Central South Island serve una licenza aggiuntiva."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Fish & Game: informazioni generali sulla licenza di pesca"
+        },
+        {
+          "label": "Fish & Game: acquista una licenza di pesca 2026/27"
+        },
+        {
+          "label": "Fish & Game: licenza per le acque designate"
+        },
+        {
+          "label": "Fish & Game: stagione 2026/27 del salmone di mare"
+        },
+        {
+          "label": "Fish & Game: domande sul salmone di mare"
+        },
+        {
+          "label": "Fish & Game: Check Clean Dry"
+        },
+        {
+          "label": "DOC: licenze di pesca e tariffe di Taupō"
+        },
+        {
+          "label": "DOC: pesca dei whitebait"
+        },
+        {
+          "label": "MPI: regole di pesca"
+        },
+        {
+          "label": "MPI: regole di pesca nell’area di Challenger"
+        },
+        {
+          "label": "DOC: campeggio di Maitai Bay"
+        },
+        {
+          "label": "DOC: campeggio di Lake Ōkāreka"
+        },
+        {
+          "label": "DOC: campeggio di Rerewhakaaitu, Brett Road"
+        },
+        {
+          "label": "DOC: campeggio di West Bay"
+        },
+        {
+          "label": "DOC: campeggio di Kerr Bay"
+        },
+        {
+          "label": "DOC: campeggio di Uretiti Beach"
+        },
+        {
+          "label": "DOC: campeggio di Waikawau Bay"
         }
       ]
     }

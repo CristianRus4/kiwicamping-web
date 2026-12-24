@@ -333,7 +333,9 @@
     "queenstown-to-te-anau-drive-guide": "Preden zapustite Queenstown, izberite noč v Kingston, Mavora ali Te Anau, <a>aplikacija KiwiCamping</a> pa vam pokaže razdaljo od vsakega do naslednjega.",
     "te-anau-to-milford-sound-drive-guide": "Preden izgubite signal više v dolini, v <a>aplikaciji KiwiCamping</a> razvrstite noč v Te Anau in kamp ob Milford Road po vrstnem redu vožnje.",
     "tekapo-to-wanaka-drive-guide": "Dodajte Tekapo, odcep za Clay Cliffs v Ōmārama in svoj kamp v Wānaka v <a>aplikaciji KiwiCamping</a>, da pred odhodom vidite vsak odsek.",
-    "rotorua-to-wellington-drive-guide": "V <a>aplikaciji KiwiCamping</a> razporedite Rotorua, nočitev na pol poti in Wellington po vrsti ter si oglejte, kako dolg je v resnici vsak dan."
+    "rotorua-to-wellington-drive-guide": "V <a>aplikaciji KiwiCamping</a> razporedite Rotorua, nočitev na pol poti in Wellington po vrsti ter si oglejte, kako dolg je v resnici vsak dan.",
+    "queen-charlotte-track-camping": "Pred plovbo iz Picton označite mesto izkrcanja z ladje in vsak kamp kot postanke v <a>aplikaciji KiwiCamping</a>, s številkami rezervacij v zapiskih.",
+    "fishing-licence-camping-new-zealand": "Na zemljevidu v <a>aplikaciji KiwiCamping</a> poiščite kamp ob svoji postrvji vodi ali plaži z valovi, nato ga shranite z datumi dovolilnice v zapiskih."
   },
   "pages": {
     "support": {
@@ -48563,6 +48565,595 @@
         },
         {
           "label": "Tourism New Zealand: Rotorua Airport"
+        }
+      ]
+    },
+    "queen-charlotte-track-camping": {
+      "title": "Kampiranje na Queen Charlotte Track 2027: kampi DOC, dovoljenje in stroški ladij",
+      "description": "Queen Charlotte Track ima šest kampov DOC po od $10 do $15 na odraslo osebo, vse je treba rezervirati vnaprej. Kje prenočiti, dovoljenje za zasebno zemljo, ladje in koliko stanejo štiri noči za dve osebi.",
+      "region": "Marlborough",
+      "imageAlt": "Turkizen zaliv v Marlborough Sounds, viden z visoko na Queen Charlotte Track, z drevesnimi praprotmi v ospredju in z gozdom poraslimi grebeni zadaj",
+      "intro": "Na Queen Charlotte Track v Marlborough Sounds lahko kampirate vso pot: DOC ima ob njenih 73,5 km šest kampov, od $10 do $15 na odraslo osebo na noč, vsakega pa je treba rezervirati. Ladja vas iz Picton odpelje do začetka poti v Meretoto/Ship Cove, nato pa hodite nazaj proti mestu, do Anakiwa.",
+      "sections": [
+        {
+          "heading": "Kampi na Queen Charlotte Track",
+          "body": [
+            "Bay of Many Coves in Black Rock rezervirajte zgodaj, saj ima vsak le okoli 10 mest za šotore. Vseh šest kampov DOC ima stranišča in oskrbo z vodo, noben nima možnosti za kuhanje, za ljudi, ki pridejo brez rezervacije, pa ni prihranjenih nobenih mest. Kampiranje v Meretoto/Ship Cove samem ni dovoljeno.",
+            "Otroci, stari od 5 do 17 let, plačajo $5 na noč v kampih po $10, otroci, mlajši od 5 let, pa so brezplačni. V Cowshed Bay odrasli plačajo $15, otroci $5, na voljo pa je hladen tuš. DOC Campsite Pass velja v vseh šestih. Rezervirajte prek spleta, saj rezervacija po telefonu ali v obiskovalnem centru doda pristojbino $10.",
+            "Bay of Many Coves in Black Rock sta na grebenu. Voda se zbira s strehe zavetišča, ni prečiščena in je v suhem poletju lahko malo ali je zmanjka, zato pridite z lastno vodo.",
+            "Mistletoe Bay Eco Village je udobna izbira. Ima več kot 40 mest brez elektrike, kampsko kuhinjo in tople tuše po $2 za 4 minute, po $24 za odraslega in $12 za otroka, starega od 5 do 15 let, z najmanjšim zneskom $48 na mesto od 15. decembra do 15. februarja in ob praznikih, razen če pot prehodite sami. Nima elektrike in ne dovoljuje psov."
+          ],
+          "tips": [
+            "Rezervirajte vsako noč v kampih DOC",
+            "Brez kampiranja v Ship Cove",
+            "Vodo odnesite v kampe na grebenu"
+          ],
+          "table": {
+            "caption": "Kampi ob poti, od severa proti jugu. Cene na noč za odraslega, preverjene 23. decembra 2026; števila šotorov so približne številke DOC. Prtljaga pomeni, da lahko ladja Beachcomber tja odloži vašo prtljago.",
+            "head": [
+              "Kamp",
+              "Odrasli na noč",
+              "Mesta za šotore",
+              "Zavetje za kuhanje",
+              "Prtljaga z ladjo"
+            ],
+            "rows": [
+              [
+                "Schoolhouse Bay (DOC)",
+                "$10",
+                "Približno 15",
+                "Ne",
+                "Ne"
+              ],
+              [
+                "Camp Bay (DOC)",
+                "$10",
+                "Približno 20",
+                "Da",
+                "Da"
+              ],
+              [
+                "Bay of Many Coves (DOC)",
+                "$10",
+                "Približno 10",
+                "Da",
+                "Ne"
+              ],
+              [
+                "Black Rock (DOC)",
+                "$10",
+                "Približno 10",
+                "Da",
+                "Ne"
+              ],
+              [
+                "Cowshed Bay (DOC)",
+                "$15",
+                "Približno 30",
+                "Da",
+                "Da, pri pomolu Torea"
+              ],
+              [
+                "Davies Bay (DOC)",
+                "$10",
+                "Približno 25",
+                "Da",
+                "Ne"
+              ],
+              [
+                "Mistletoe Bay (zasebni)",
+                "$24",
+                "Več kot 40",
+                "Kampska kuhinja",
+                "Da"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Štirinočni načrt hoje",
+          "body": [
+            "Hodite od severa proti jugu pet dni in vse nosite s seboj, če želite spati v šotoru brez prevelikih dnevnih etap. Prvi dan je namenoma kratek: pusti čas za ladjo, za sprehod do slapa v Ship Cove in za vzpon čez do Resolution Bay.",
+            "Četrti dan lahko premislite. Do Cowshed Bay vodi 700 m dolga pot navzdol s Torea Saddle, zjutraj pa se po njej spet povzpnete, zato nadaljevanje do Mistletoe Bay prihrani ovinek in vam prinese topel tuš. Če bi raje končali v kampu DOC, je Davies Bay približno uro hoje pred Anakiwa in ima varno plažo za kopanje."
+          ],
+          "tips": [
+            "Najdaljši dan je približno 22 km",
+            "Kratek prvi dan",
+            "Opremo nosite sami"
+          ],
+          "table": {
+            "caption": "Razdalje in časi po strani DOC o poti, četrti dan pa je seštet iz njenih odsekov. DOC pravi, da časi ustrezajo počasnejšemu pohodniku.",
+            "head": [
+              "Dan",
+              "Hoja",
+              "Čas",
+              "Prenočišče"
+            ],
+            "rows": [
+              [
+                "1",
+                "Ship Cove do Resolution Bay, 4,5 km",
+                "Približno 2 h",
+                "Schoolhouse Bay"
+              ],
+              [
+                "2",
+                "Resolution Bay do Camp Bay, 22 km",
+                "Približno 7 h",
+                "Camp Bay"
+              ],
+              [
+                "3",
+                "Camp Bay po grebenu do Black Rock",
+                "Približno 6 h",
+                "Black Rock"
+              ],
+              [
+                "4",
+                "Black Rock prek Torea Saddle do Mistletoe Bay",
+                "Približno 6 h",
+                "Mistletoe Bay"
+              ],
+              [
+                "5",
+                "Mistletoe Bay do Anakiwa, 12,5 km",
+                "Približno 4 h",
+                "Domov ali v Picton"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hoja z dnevnim nahrbtnikom namesto tega",
+          "body": [
+            "Ladja lahko prepelje vaš šotor, a le do nekaterih kampov, dnevne etape pa so zato daljše. Beachcomber prtljago prevaža v Camp Bay, v Cowshed Bay prek pomola Torea in v Mistletoe Bay, ne pa v Schoolhouse Bay, Bay of Many Coves, Black Rock ali Davies Bay.",
+            "Tridnevna različica je Camp Bay, nato Cowshed Bay, nato Mistletoe Bay. Težava je prvi dan, približno 26,5 km in 9 ur od Ship Cove, nato pa še približno 24,5 km in 8 ur po grebenu. Primerna je za dobre pohodnike, ki gredo z prvo ladjo. Če se vam zdi to preveč, nosite nahrbtnik in uporabite zgornji načrt.",
+            "Beachcomber s svojo karto za pot vključuje po eno torbo, lažjo od 20 kg, prevaža torbe samo od severa proti jugu in pravi, da storitev po zmanjšanem zimskem voznem redu morda ne vozi."
+          ],
+          "tips": [
+            "Camp Bay, Cowshed Bay, Mistletoe Bay",
+            "Ena torba na osebo, lažja od 20 kg",
+            "Torbe gredo od severa proti jugu"
+          ]
+        },
+        {
+          "heading": "Vodni taksiji: pot do Ship Cove in domov",
+          "body": [
+            "Zjutraj se z ladjo odpeljite iz Picton do Ship Cove, kar traja približno uro in pol, in hkrati rezervirajte še prevzem v Anakiwa. Do Ship Cove ni ceste, zato je ladja edini del, ki ga ne morete izpustiti, če želite prehoditi celotno pot.",
+            "Great Track and Pack Pass podjetja Beachcomber stane od $150 za odraslega in $83 za otroka, starega od 5 do 14 let, s prevozom v obe smeri in odlaganjem prtljage, omenjenim zgoraj. Iz Picton odpelje ob 8. uri od 1. oktobra do 30. aprila ali ob 9. uri skozi vse leto, navedeni prevzem pa odpelje iz Anakiwa ob 15.30. Round Trip Track Pass podjetja Cougar Line stane $155 za odraslega in $77,50 za otroka, starega od 2 do 15 let, vključuje dnevni prevoz prtljage, za kolo pa zaračuna $15 v vsako smer.",
+            "Do Anakiwa vodi tudi cesta, približno 30 minut vožnje od Picton, med obema krajema pa vozijo redni avtobusi in avtobusi na klic. Če ste peti dan v Mistletoe Bay in imate ladjo ob 15.30, krenite najkasneje sredi dopoldneva, da vas počasen vzpon ne stane prevoza."
+          ],
+          "tips": [
+            "Do Ship Cove ni ceste",
+            "Rezervirajte obe smeri skupaj",
+            "Za zadnji dan računajte 4 ure"
+          ]
+        },
+        {
+          "heading": "Dovoljenje za Queen Charlotte Track",
+          "body": [
+            "Dovoljenje Queen Charlotte Track Land Cooperative kupite, preden pridete do Kenepuru Saddle, saj pot med tem mestom, Torea Saddle, Te Mahia Saddle in Anakiwa prečka zasebno zemljo. Stane $25 za en dan, $50 za do 5 zaporednih dni in $75 za sezono, šolarji pa hodijo brezplačno.",
+            "Za celotno pot je prava izbira večdnevno dovoljenje za $50. Dovoljenje plača dostop in vzdrževanje poti, ne kampiranja, vozovnice za ladjo pa ga ne vključujejo. Kupite ga lahko prek spleta ali v aplikaciji zadruge, v Picton i-SITE, pri Cougar Line in na nekaterih mestih ob poti.",
+            "Severni del, od Ship Cove do Kenepuru Saddle, dovoljenja ne potrebuje, zato dnevni pohod od Ship Cove do Endeavour Inlet stane samo prevoz z ladjo."
+          ],
+          "tips": [
+            "$50 velja do 5 dni",
+            "Brezplačno za šolarje",
+            "Ni vključeno v vozovnice za ladjo"
+          ]
+        },
+        {
+          "heading": "Koliko stane kampiranje za dve osebi",
+          "body": [
+            "Za dva odrasla na štirinočnem načrtu računajte približno $508, brez hrane. To je $108 za kampiranje (tri noči v kampih DOC po $20 za dva in $48 v Mistletoe Bay), nato $100 za dve večdnevni dovoljenji za zemljo in $300 za dve karti Beachcomber za pot.",
+            "Tridnevni načrt s prevozom prtljage pride na približno $498: $98 za kampiranje, enakih $100 za dovoljenji za zemljo in $300 za ladjo. Z izbiro prihranite malo, zato izberite glede na to, kako daleč želite hoditi na dan. S ceno Cougar Line je vsak skupni znesek za $10 višji.",
+            "Gostišča so dražji način. Furneaux Lodge, Punga Cove, Ngahere Hou in Portage Resort so med kraji ob poti s posteljami, cene pa določijo sami, zato za svoje datume preverite vsakega posebej."
+          ],
+          "tips": [
+            "Približno $508 za dva, štiri noči",
+            "Kampiranje je majhen del",
+            "Ladje so velik strošek"
+          ]
+        },
+        {
+          "heading": "Kako težka je pot, kdaj iti in kaj nesti s seboj",
+          "body": [
+            "Pot je dolga in ne strma, zmerna kondicija pa zadošča, če si vzamete dovolj dni. Najvišja točka je pod 500 m, vendar so tudi neravni, skalnati in strmi spusti, glina pa je po dežju spolzka.",
+            "Odprta je vse leto. Poletje je toplo, obljudeno in dobro za kopanje, jesen pa je topla in mirnejša. DOC svetuje rezervacijo precej vnaprej za čas od 1. decembra do 28. februarja in za praznične konce tedna. Ose so pogoste na bukvah pozno poleti in jeseni, zato vzemite antihistaminike, če so vam piki težava.",
+            "Obdelajte vso vodo, tudi iz pip v kampih DOC, ki po navedbah DOC ni varna za pitje, kakršna priteče: prefiltrirajte jo, kemično obdelajte ali prekuhajte 3 minute. Odprti ognji niso dovoljeni, zato vzemite prenosni kuhalnik, odseki pa se lahko zaprejo ob izredni nevarnosti požara. Nikjer na poti ni košev za smeti.",
+            "Gorski kolesarji potrebujejo 2 do 3 dni. Spletna stran poti same pravi, da je vse leto odprta za kolesa, tiskana brošura DOC pa kaže, da je odsek od Ship Cove do Kenepuru Saddle za kolesa zaprt od 1. decembra do 28. februarja, zato pred vožnjo po tem koncu poleti vprašajte DOC ali Picton i-SITE."
+          ],
+          "tips": [
+            "Vodo iz pip v kampih DOC obdelajte",
+            "Samo kuhalnik, brez ognja",
+            "Smeti odnesite s seboj"
+          ]
+        },
+        {
+          "heading": "Dnevni pohodi in kje parkirati avtodom",
+          "body": [
+            "Če je pet dni preveč, prehodite pot od Anakiwa do Davies Bay, lahkih dveh ur hoje tja in nazaj skupaj po stari jahalni poti, ki ne zahteva ne ladje ne dovoljenja. Za daljši dan se z ladjo odpeljite do Ship Cove in pojdite do konca Endeavour Inlet, kar je peš približno 5 ur in pol, ali pa od Torea Bay do Mistletoe Bay, približno 3 ure, za kar potrebujete dovoljenje.",
+            "Če imate avtodom, ga uredite, preden odplujete. Smiths Farm <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> je ob Queen Charlotte Drive blizu konca poti pri Anakiwa, navaja mesta brez elektrike od $25 in mesta z elektriko od $28 na noč, če vprašate vnaprej, pa lahko uredi prevoz od pomola Anakiwa. Kamp DOC Whatamango Bay, 15 minut od pristanišča za trajekte, stane $15 za odraslega.",
+            "Ne računajte na spanje na parkirišču v Picton, kot pojasnjuje naš vodnik o <a data-guide=\"freedom-camping-picton\">prostem kampiranju v Picton</a>. Če prihajate s trajekta, preberite vodnik o trajektu čez Cook Strait, če pa potem nadaljujete proti zahodu, vodnik o vožnji od Picton do Nelson primerja obe cesti."
+          ],
+          "tips": [
+            "Davies Bay: lahko in brez dovoljenja",
+            "Smiths Farm je blizu Anakiwa",
+            "Brez spanja na parkiriščih v Picton"
+          ]
+        },
+        {
+          "heading": "Načrtovanje poti s KiwiCamping",
+          "body": [
+            "KiwiCamping prikaže <a data-guide=\"doc-campsites-new-zealand-guide\">kampe DOC</a> in počitniške parke okoli Picton in območja Sounds na enem zemljevidu, tako da vidite, kje pade vsaka noč. Shranite jih kot postanke v potovanju z datumi in zapiski, na primer z uro ladje in številkami rezervacij, pred odhodom pa preverite vremensko napoved za vsak kraj.",
+            "Ne sprejema rezervacij in ne poroča o zaprtjih poti, zato kampe rezervirajte pri DOC, dan prej pa na strani DOC o poti preverite plazove in opozorila. Je aplikacija za iPhone."
+          ],
+          "tips": [
+            "Kampi na enem zemljevidu",
+            "Datumi in zapiski pri vsakem postanku",
+            "Mesta DOC rezervirajte pri DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ali lahko kampiram na Queen Charlotte Track?",
+          "Da. DOC upravlja šest kampov ob poti, in sicer v Schoolhouse Bay, Camp Bay, Bay of Many Coves, Black Rock, Cowshed Bay in Davies Bay, vse pa je treba rezervirati ob vsakem času leta. Mistletoe Bay Eco Village ima tudi zasebni kamp."
+        ],
+        [
+          "Koliko stane Queen Charlotte Track?",
+          "Pot sama nima pristojbine za rezervacijo, a dva odrasla plačata zasebno dovoljenje za zemljo, kampiranje in ladje. Štirinočni pohod stane približno $508 za dva, brez hrane, s kampi DOC, Mistletoe Bay in ladjo po $150 na odraslega."
+        ],
+        [
+          "Ali potrebujem dovoljenje za Queen Charlotte Track?",
+          "Potrebujete dovoljenje Queen Charlotte Track Land Cooperative za zasebno zemljo med Kenepuru Saddle in Anakiwa. Stane $25 za en dan, $50 za do 5 zaporednih dni ali $75 za sezono, šolarji pa hodijo brezplačno."
+        ],
+        [
+          "Koliko časa traja hoja po Queen Charlotte Track?",
+          "Večina pohodnikov potrebuje 3 do 5 dni za 73,5 km od Meretoto/Ship Cove do Anakiwa. S kampi DOC pet dni in štiri noči vsak dan zadrži na približno 7 ur ali manj."
+        ],
+        [
+          "Ali lahko na Queen Charlotte Track vzamem psa?",
+          "Samo med Anakiwa in Davies Bay, na povodcu in z dovoljenjem DOC iz Nelson Visitor Centre. Na preostalem delu poti psi niso dovoljeni."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Queen Charlotte Track"
+        },
+        {
+          "label": "DOC: brošura Queen Charlotte Track"
+        },
+        {
+          "label": "DOC: kamp Schoolhouse Bay"
+        },
+        {
+          "label": "DOC: kamp Camp Bay"
+        },
+        {
+          "label": "DOC: kamp Bay of Many Coves"
+        },
+        {
+          "label": "DOC: kamp Black Rock"
+        },
+        {
+          "label": "DOC: kamp Cowshed Bay"
+        },
+        {
+          "label": "DOC: kamp Davies Bay"
+        },
+        {
+          "label": "DOC: kamp Whatamango Bay"
+        },
+        {
+          "label": "Queen Charlotte Track Land Cooperative: nakup dovoljenj"
+        },
+        {
+          "label": "Queen Charlotte Track: kaj morate vedeti"
+        },
+        {
+          "label": "Beachcomber Cruises: Great Track and Pack Pass"
+        },
+        {
+          "label": "Cougar Line: Round Trip Track Pass"
+        },
+        {
+          "label": "Mistletoe Bay Eco Village: kampiranje"
+        },
+        {
+          "label": "Smiths Farm Holiday Park"
+        }
+      ]
+    },
+    "fishing-licence-camping-new-zealand": {
+      "title": "Ribolovna dovolilnica NZ 2027: kdo jo potrebuje, cena in kje kampirati",
+      "description": "V Novi Zelandiji za ribolov v morju dovolilnica ni potrebna. Za postrvi in lososa stane $25 na dan za stalne prebivalce in $39 za obiskovalce, Taupō pa ima svojo dovolilnico. Pravila in kampi ob vodi.",
+      "region": "Nova Zelandija",
+      "imageAlt": "Dva ribiča, posneta od zadaj, ribarita z majhnega lesenega pomola na Parkinsons Lake blizu Waiuku, za njima pa so kordiline in zeleni griči",
+      "intro": "V Novi Zelandiji za ribolov v morju dovolilnica ni potrebna, potrebujete pa jo za postrvi, lososa in druge športne ribe v jezerih in rekah. Dan stane $25 za odraslega stalnega prebivalca in $39 za obiskovalca, ribolovno območje Taupō pa ima svojo dovolilnico, ki jo izdaja DOC.",
+      "sections": [
+        {
+          "heading": "Ali v Novi Zelandiji potrebujete ribolovno dovolilnico?",
+          "body": [
+            "Odvisno od vode. Za ribolov v morju dovolilnica ni potrebna, vendar še vedno veljajo omejitve ulova, najmanjše velikosti in zapore. Za ribolov športnih rib v jezerih in rekah potrebuje dovolilnico vsakdo v vsaki starosti, bodisi svojo bodisi družinsko, ob prisotnosti glavnega imetnika.",
+            "Dovolilnico za večino države prodaja Fish & Game. Območje Lake Taupō upravlja DOC in dovolilnica Fish & Game tam ne velja. Ribolov z napačno dovolilnico se šteje enako kot ribolov brez nje.",
+            "Dovolilnico imejte pri sebi, kadar ribarite ali nosite sestavljen ribiški pribor, in jo pokažite, če to zahteva čuvaj. PDF v telefonu je v redu, če imate s seboj tudi osebni dokument s fotografijo. Dovolilnica vam ne dovoljuje prehoda čez zasebno zemljo, zato vprašajte lastnika, preden greste čez kmetijo do reke."
+          ],
+          "tips": [
+            "Morje: brez dovolilnice",
+            "Jezera in reke: dovolilnica",
+            "Taupō: dovolilnica DOC"
+          ]
+        },
+        {
+          "heading": "Cena ribolovne dovolilnice za 2026/27",
+          "body": [
+            "Celotna sezona stane odraslega stalnega prebivalca $158, obiskovalca pa $273, velja pa do 30. septembra 2027. Obiskovalec oziroma nerezident lahko izbere le dan ali celo sezono, stalni prebivalci pa imajo na voljo tudi tridnevno, devetdnevno, družinsko in enoregijsko možnost.",
+            "Stalni prebivalec je državljan Nove Zelandije ali nekdo z vizo za prebivanje, študij ali delo, ki je tu živel vsaj šest od 12 mesecev pred nakupom in ima tu glavni dom. Starost se šteje na dan 1. oktobra, zato otrok, ki dopolni 12 let novembra, v sezoni še vedno velja za 11-letnika."
+          ],
+          "tips": [
+            "Sezona se konča 30. septembra 2027",
+            "Obiskovalci: dan ali sezona",
+            "Starost se šteje 1. oktobra"
+          ],
+          "table": {
+            "caption": "Dovolilnice Fish & Game za sezono 2026/27, stanje 23. decembra 2026. Mladi so stari od 12 do 17 let, otroci pa 11 let in manj.",
+            "head": [
+              "Dovolilnica",
+              "Stalni prebivalec",
+              "Obiskovalec (nerezident)"
+            ],
+            "rows": [
+              [
+                "Odrasli, en dan",
+                "$25",
+                "$39"
+              ],
+              [
+                "Odrasli, tri dni",
+                "$57",
+                "Ni naprodaj"
+              ],
+              [
+                "Odrasli, devet dni",
+                "$111",
+                "Ni naprodaj"
+              ],
+              [
+                "Odrasli, cela sezona",
+                "$158",
+                "$273"
+              ],
+              [
+                "Odrasli, ena regija, cela sezona",
+                "$127",
+                "Ni naprodaj"
+              ],
+              [
+                "Družina, cela sezona",
+                "$207",
+                "Ni naprodaj"
+              ],
+              [
+                "Mladi, en dan",
+                "$6",
+                "$24"
+              ],
+              [
+                "Mladi, cela sezona",
+                "$31",
+                "$52"
+              ],
+              [
+                "Otrok, cela sezona",
+                "Brezplačno",
+                "$52"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Katero dovolilnico kupiti za potovanje s kampiranjem",
+          "body": [
+            "Štejte ribolovne dneve, ne noči kampiranja. Stalni prebivalec z dolgim vikendom naj kupi tridnevno dovolilnico za $57, saj trije posamezni dnevi stanejo $75, za šest do devet dni zapored pa je prava devetdnevna dovolilnica za $111. Dva odrasla na dolgem vikendu skupaj plačata $114.",
+            "Obiskovalec naj do približno enega tedna ribolova kupuje posamezne dneve, saj sedem dni po $39 znese $273, kar je cena sezone. Dva odrasla obiskovalca, ki ribarita tri dni, plačata $234 za dnevne dovolilnice.",
+            "Par stalnih prebivalcev z enim do štirimi otroki ali vnuki, mlajšimi od 18 let, dobi družinsko dovolilnico za $207. Enoregijska dovolilnica za $127 ustreza stalnemu prebivalcu, ki ribari le blizu doma, čez mejo regije pa ne velja. Dovolilnic ni mogoče vrniti."
+          ],
+          "tips": [
+            "Dolg vikend: tridnevna dovolilnica",
+            "Obiskovalec: dnevi do približno enega tedna",
+            "Brez povračil"
+          ]
+        },
+        {
+          "heading": "Ribolovna dovolilnica za Lake Taupō",
+          "body": [
+            "Za Lake Taupō in reke, ki se vanj stekajo, kupite dovolilnico DOC za Taupō, ki velja tudi za Tongariro. Območje zajema še Waikato River do Huka Falls, Lake Kuratau, Moawhango in Otamangakau.",
+            "24-urna dovolilnica stane $23 za odraslega in $5 za otroka. Teden stane $49 ali $89 za nerezidenta, sezona pa $105 ali $169 za nerezidenta, za upokojenca $90, za otroka $13,50 in za družino z do štirimi otroki $159. Sezona traja od 1. julija do 30. junija, otrok pa tu pomeni mlajši od 18 let na dan 1. julija.",
+            "Dovolilnice se prodajajo prek spletne trgovine DOC, zato jih kupite, preden se odpeljete kam brez signala. Lake Rotoaira ima svojo dovolilnico. Naš vodnik po kampiranju v Taupō zajema, kje prenočiti, <a data-guide=\"freedom-camping-new-zealand-guide\">prosto kampiranje</a> v Taupō pa brezplačna in poceni mesta."
+          ],
+          "tips": [
+            "Vključuje Tongariro River",
+            "Kupite prek spleta pred odhodom",
+            "Rotoaira je ločen"
+          ]
+        },
+        {
+          "heading": "Določene vode in morski losos",
+          "body": [
+            "Nekaj rek in ribolovi morskega lososa zahtevajo drugo dovolilnico poleg celosezonske. Določene vode so majhna skupina obremenjenih, večinoma odročnih rek v regijah Wellington, Nelson/Marlborough, West Coast, North Canterbury, Otago in Southland.",
+            "Stalni prebivalec plača $5 za sezonsko dovolilnico za določene vode v regiji. Obiskovalec plača $40 za vsak dan na eni od teh rek, do pet dni na regijo, in najprej potrebuje sezonsko dovolilnico.",
+            "V North Canterbury in Central South Island mora vsak, ki lovi morskega lososa, imeti tudi dovolilnico za morskega lososa za $5. V sezoni 2026/27 lahko obdržite enega morskega lososa za vso sezono, ko ga imate, pa z ribolovom lososa prenehate."
+          ],
+          "tips": [
+            "Potrebna je celosezonska dovolilnica",
+            "Obiskovalci: $40 na dan",
+            "En morski losos na sezono"
+          ]
+        },
+        {
+          "heading": "Morski ribolov: brez dovolilnice, a s pravili",
+          "body": [
+            "Pravila za območje, v katerem ste, preverite vsakič, ker se po obali razlikujejo in se pogosto spreminjajo. Aplikacija NZ Fishing Rules organizacije MPI za iPhone in Android ter strani po območjih navajajo dnevne omejitve, najmanjše velikosti in zapore.",
+            "Zapore presenetijo tiste, ki kampirajo. Modre trske v Marlborough Sounds ni dovoljeno loviti od 1. septembra do 10. januarja vsako leto, Maitai Bay na Karikari Peninsula pa je pod prepovedjo rāhui, zato tam ni ribolova ali nabiranja morske hrane, čeprav ima DOC kamp na plaži. Pred nabiranjem školjk preverite seznam krajev MPI, kjer je nevarno, in ne pozabite, da je prodaja ali zamenjava ulova nezakonita."
+          ],
+          "tips": [
+            "Vsakič preverite omejitve območja",
+            "Brez ribolova v Maitai Bay",
+            "Ulova nikoli ne prodajajte"
+          ]
+        },
+        {
+          "heading": "Kampi ob vodi, kjer lahko ribarite",
+          "body": [
+            "Izberite Lake Ōkāreka ali Lake Rerewhakaaitu blizu Rotorua za ribolov v jezeru blizu šotora, Lake Rotoiti za čoln v Nelson Lakes ter Uretiti ali Waikawau Bay za valove, kjer dovolilnica ni potrebna. Cene DOC so na odraslo osebo, dva človeka pa plačata dvojno.",
+            "Lake Ōkāreka je 15 minut od Rotorua, zahteva dovolilnico Fish & Game Eastern in nima prostora za vozila nad 6 m. Pri Rerewhakaaitu je dober ribolov, a vzemite s seboj lastno pitno vodo. Ob Lake Rotoiti je West Bay odprt od konca novembra do konca aprila, Kerr Bay ob St Arnaud pa je odprt vse leto z mesti z elektriko po $30 na odraslega poleti.",
+            "Kampe DOC za poletje rezervirajte zgodaj. Otroci, stari od 5 do 17 let, v spodnjih kampih plačajo polovico cene za odrasle, psi pa v kampih ob jezerih pri Rotorua niso dovoljeni. Več najdete v našem vodniku po kampiranju ob jezerih na Južnem otoku in v <a data-guide=\"best-beach-campsites-new-zealand\">vodnikih po kampih ob plaži</a>."
+          ],
+          "tips": [
+            "Ōkāreka: omejitev vozil na 6 m",
+            "Rezervirajte za poletje",
+            "Kampi ob valovih: brez dovolilnice"
+          ],
+          "table": {
+            "caption": "Kampi DOC ob ribolovnih vodah, cene na noč za odraslega, stanje 23. decembra 2026. Poleti lahko veljajo najvišje cene.",
+            "head": [
+              "Kamp",
+              "Voda",
+              "Odrasli na noč"
+            ],
+            "rows": [
+              [
+                "Rerewhakaaitu, Brett Road",
+                "Lake Rerewhakaaitu, dovolilnica za postrvi",
+                "$15"
+              ],
+              [
+                "Lake Ōkāreka",
+                "Lake Ōkāreka, dovolilnica za postrvi",
+                "$18"
+              ],
+              [
+                "West Bay",
+                "Lake Rotoiti, čolnarski spust",
+                "$20"
+              ],
+              [
+                "Kerr Bay",
+                "Lake Rotoiti, čolnarski spust",
+                "$27 poleti in $30 z elektriko"
+              ],
+              [
+                "Uretiti Beach",
+                "Plaža z valovi, Northland",
+                "$18"
+              ],
+              [
+                "Waikawau Bay",
+                "Plaža in estuariji, Coromandel",
+                "$18 ali $20 od 26. decembra do 8. februarja"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whitebait in čiščenje opreme",
+          "body": [
+            "Whitebait so mladice domačih rib, ne športne ribe, zato šteje sezona DOC in ne dovolilnica Fish & Game. Traja od 1. septembra do 30. oktobra, v drugem času je lov na whitebait prepovedan.",
+            "Pri vsem, kar pride v stik z vodo, vsakič, ko preidete z jezera na reko ali obratno, uporabite postopek Check, Clean, Dry (preverite, očistite, posušite), da z enega kampa na drugega ne prenesete vodnega plevela in alg. Opremo očistite in pustite, da se znotraj in zunaj posuši na otip, nato počakajte še 48 ur, preden jo spet uporabite. Enako velja za čolne in kajake, tudi za vsak kotiček, kjer se zadržuje voda."
+          ],
+          "tips": [
+            "Whitebait: od 1. septembra do 30. oktobra",
+            "Check, Clean, Dry med vodami",
+            "Sušite 48 ur"
+          ]
+        },
+        {
+          "heading": "Iskanje ribolovnih kampov s KiwiCamping",
+          "body": [
+            "KiwiCamping prikazuje <a data-guide=\"doc-campsites-new-zealand-guide\">kampe DOC</a> in počitniške parke na zemljevidu, da lahko najdete tiste ob jezeru ali plaži, preden se odločite, kje boste ribarili. Shranite jih kot postanke potovanja, v zapiske vpišite datume dovolilnic in za vsakega preverite napoved.",
+            "Ne prodaja dovolilnic in ne navaja ribolovnih pravil, zato kupite pri Fish & Game ali DOC, za morje pa preverite MPI. Je aplikacija za iPhone."
+          ],
+          "tips": [
+            "Kampi ob vodi na enem zemljevidu",
+            "Datumi dovolilnic v zapiskih",
+            "Dovolilnice kupite pri izvoru"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ali v Novi Zelandiji potrebujete ribolovno dovolilnico?",
+          "Za morje ne. Za sladkovodne športne ribe, kot sta postrv in losos, jo potrebujete, in sicer pri Fish & Game ali pri DOC na ribolovnem območju Taupō."
+        ],
+        [
+          "Koliko stane ribolovna dovolilnica v Novi Zelandiji za turista?",
+          "Dovolilnica Fish & Game za nerezidente stane $39 na dan ali $273 za sezono 2026/27 za odraslega. Na območju Taupō DOC obiskovalcem zaračuna $89 za teden ali $169 za sezono, 24-urna dovolilnica za odraslega pa stane $23."
+        ],
+        [
+          "Ali otroci potrebujejo ribolovno dovolilnico?",
+          "Da, za postrvi in lososa. Otrok stalni prebivalec, star 11 let ali manj, dobi brezplačno dovolilnico Fish & Game, a jo mora imeti pri sebi, stalni prebivalec, star od 12 do 17 let, plača $31 za sezono ali $6 za dan, otroci obiskovalci pa $52 za sezono ali $24 za dan."
+        ],
+        [
+          "Ali lahko ribolovno dovolilnico kupim prek spleta?",
+          "Da. Fish & Game prodaja dovolilnice prek spleta, v regionalnih pisarnah in prek agentov, kot so trgovine za ribolov in aktivnosti na prostem, DOC pa dovolilnice za Taupō prodaja v svoji spletni trgovini."
+        ],
+        [
+          "Ali ena dovolilnica velja za celo državo?",
+          "Dovolilnica Fish & Game, ki ni dovolilnica Local Area, velja za vse regije razen območja Taupō, kjer je potrebna dovolilnica DOC. Nekatere reke in morski losos v North Canterbury in Central South Island zahtevajo še dodatno dovolilnico."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Fish & Game: splošne informacije o ribolovnih dovolilnicah"
+        },
+        {
+          "label": "Fish & Game: nakup ribolovne dovolilnice 2026/27"
+        },
+        {
+          "label": "Fish & Game: dovolilnica za določene vode"
+        },
+        {
+          "label": "Fish & Game: sezona morskega lososa 2026/27"
+        },
+        {
+          "label": "Fish & Game: vprašanja o morskem lososu"
+        },
+        {
+          "label": "Fish & Game: Check Clean Dry"
+        },
+        {
+          "label": "DOC: ribolovne dovolilnice in cene za Taupō"
+        },
+        {
+          "label": "DOC: lov na whitebait"
+        },
+        {
+          "label": "MPI: ribolovna pravila"
+        },
+        {
+          "label": "MPI: ribolovna pravila za območje Challenger"
+        },
+        {
+          "label": "DOC: kamp Maitai Bay"
+        },
+        {
+          "label": "DOC: kamp Lake Ōkāreka"
+        },
+        {
+          "label": "DOC: kamp Rerewhakaaitu, Brett Road"
+        },
+        {
+          "label": "DOC: kamp West Bay"
+        },
+        {
+          "label": "DOC: kamp Kerr Bay"
+        },
+        {
+          "label": "DOC: kamp Uretiti Beach"
+        },
+        {
+          "label": "DOC: kamp Waikawau Bay"
         }
       ]
     }

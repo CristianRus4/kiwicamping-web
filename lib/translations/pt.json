@@ -357,7 +357,9 @@
     "queenstown-to-te-anau-drive-guide": "Escolhe uma noite em Kingston, Mavora ou Te Anau antes de saíres de Queenstown, com a <a>app KiwiCamping</a> a mostrar a distância de cada uma até à seguinte.",
     "te-anau-to-milford-sound-drive-guide": "Põe por ordem de condução a tua noite em Te Anau e um parque de campismo da Milford Road com a <a>app KiwiCamping</a> antes de perderes a rede no vale.",
     "tekapo-to-wanaka-drive-guide": "Junta Tekapo, o desvio para as Clay Cliffs em Ōmārama e o teu sítio de campismo em Wānaka na <a>app KiwiCamping</a> para veres cada troço antes de partires.",
-    "rotorua-to-wellington-drive-guide": "Põe Rotorua, a noite a meio e Wellington por ordem na <a>app KiwiCamping</a> para veres quanto dura mesmo cada dia."
+    "rotorua-to-wellington-drive-guide": "Põe Rotorua, a noite a meio e Wellington por ordem na <a>app KiwiCamping</a> para veres quanto dura mesmo cada dia.",
+    "queen-charlotte-track-camping": "Marca o ponto de desembarque do barco e cada parque de campismo como paragens na <a>app KiwiCamping</a>, com os números de reserva nas notas, antes de embarcares em Picton.",
+    "fishing-licence-camping-new-zealand": "Encontra um parque de campismo junto à tua água de trutas ou à tua praia de surf no mapa da <a>app KiwiCamping</a> e guarda-o com as datas da licença nas notas."
   },
   "pages": {
     "support": {
@@ -48587,6 +48589,595 @@
         },
         {
           "label": "Tourism New Zealand: Rotorua Airport"
+        }
+      ]
+    },
+    "queen-charlotte-track-camping": {
+      "title": "Campismo no Queen Charlotte Track 2027: parques do DOC, passe e barcos",
+      "description": "O Queen Charlotte Track tem seis parques de campismo do DOC a entre 10 NZD e 15 NZD por adulto, todos com reserva prévia. Onde ficar, o passe, os barcos e quanto custam quatro noites a duas pessoas.",
+      "region": "Marlborough",
+      "imageAlt": "Uma baía turquesa nos Marlborough Sounds vista do alto do Queen Charlotte Track, com fetos arbóreos em primeiro plano e cumeadas arborizadas ao fundo",
+      "intro": "Podes acampar ao longo de todo o Queen Charlotte Track, nos Marlborough Sounds: o DOC (Department of Conservation, o serviço público que gere os parques e as áreas protegidas) tem seis parques de campismo nos seus 73,5 km, a entre 10 NZD e 15 NZD por adulto e noite, e todos têm de ser reservados. Um barco leva-te de Picton ao início, em Meretoto/Ship Cove, e depois caminhas de volta em direção à cidade até Anakiwa.",
+      "sections": [
+        {
+          "heading": "Parques de campismo do Queen Charlotte Track",
+          "body": [
+            "Reserva cedo Bay of Many Coves e Black Rock, porque cada um tem apenas cerca de 10 lugares para tendas. Os seis parques de campismo do DOC têm todos casas de banho e abastecimento de água, nenhum tem instalações para cozinhar, e não há lugares guardados para quem aparecer sem reserva. Não é permitido acampar no próprio Meretoto/Ship Cove.",
+            "As crianças dos 5 aos 17 anos pagam 5 NZD por noite nos parques de 10 NZD e os menores de 5 anos não pagam. Em Cowshed Bay os adultos pagam 15 NZD, as crianças 5 NZD, e há um duche de água fria. O DOC Campsite Pass vale nos seis. Reserva online, porque a reserva por telefone ou num centro de visitantes tem um custo adicional de 10 NZD.",
+            "Bay of Many Coves e Black Rock ficam na crista. A água é recolhida do telhado do abrigo, não é tratada e pode escassear ou acabar num verão seco, por isso chega já com a tua própria água.",
+            "O Mistletoe Bay Eco Village é o mais confortável. Tem mais de 40 lugares sem eletricidade, cozinha comum e duches quentes a 2 NZD por 4 minutos. Custa 24 NZD por adulto e 12 NZD por criança dos 5 aos 15 anos, com um mínimo de 48 NZD por lugar de 15 de dezembro a 15 de fevereiro e nos feriados, exceto para quem faz o trilho sozinho. Não tem eletricidade e não aceita cães."
+          ],
+          "tips": [
+            "Reserva todas as noites do DOC",
+            "Sem campismo em Ship Cove",
+            "Leva água para os parques da crista"
+          ],
+          "table": {
+            "caption": "Parques de campismo ao longo do trilho, de norte para sul. Preço por adulto e noite, consultado a 23 de dezembro de 2026; os números de tendas são valores aproximados do DOC. «Bagagem de barco» significa que o barco da Beachcomber pode deixar lá a bagagem.",
+            "head": [
+              "Parque de campismo",
+              "Adulto por noite",
+              "Lugares para tendas",
+              "Abrigo para cozinhar",
+              "Bagagem de barco"
+            ],
+            "rows": [
+              [
+                "Schoolhouse Bay (DOC)",
+                "10 NZD",
+                "Cerca de 15",
+                "Não",
+                "Não"
+              ],
+              [
+                "Camp Bay (DOC)",
+                "10 NZD",
+                "Cerca de 20",
+                "Sim",
+                "Sim"
+              ],
+              [
+                "Bay of Many Coves (DOC)",
+                "10 NZD",
+                "Cerca de 10",
+                "Sim",
+                "Não"
+              ],
+              [
+                "Black Rock (DOC)",
+                "10 NZD",
+                "Cerca de 10",
+                "Sim",
+                "Não"
+              ],
+              [
+                "Cowshed Bay (DOC)",
+                "15 NZD",
+                "Cerca de 30",
+                "Sim",
+                "Sim, no cais de Torea"
+              ],
+              [
+                "Davies Bay (DOC)",
+                "10 NZD",
+                "Cerca de 25",
+                "Sim",
+                "Não"
+              ],
+              [
+                "Mistletoe Bay (privado)",
+                "24 NZD",
+                "Mais de 40",
+                "Cozinha comum",
+                "Sim"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Um itinerário a pé de quatro noites",
+          "body": [
+            "Caminha de norte para sul ao longo de cinco dias, levando tudo contigo, se queres dormir em tenda sem dias enormes. O primeiro dia é curto de propósito: deixa tempo para o barco, para o percurso até à cascata de Ship Cove e para a subida até Resolution Bay.",
+            "O dia 4 é aquele em que podes mudar de ideias. Cowshed Bay fica a um trilho de 700 m a descer desde Torea Saddle e de manhã tens de voltar a subir, por isso seguir até Mistletoe Bay poupa o desvio e dá-te um duche quente. Se preferires acabar num parque de campismo do DOC, Davies Bay fica a cerca de uma hora de Anakiwa e tem uma praia segura para nadar."
+          ],
+          "tips": [
+            "O dia mais longo tem cerca de 22 km",
+            "Primeiro dia curto",
+            "Levas o teu equipamento"
+          ],
+          "table": {
+            "caption": "Distâncias e tempos da página do trilho no DOC, com o dia 4 somado a partir dos troços. Segundo o DOC, os tempos têm em conta quem anda devagar.",
+            "head": [
+              "Dia",
+              "Percurso",
+              "Tempo",
+              "Dormir em"
+            ],
+            "rows": [
+              [
+                "1",
+                "De Ship Cove a Resolution Bay, 4,5 km",
+                "Cerca de 2h",
+                "Schoolhouse Bay"
+              ],
+              [
+                "2",
+                "De Resolution Bay a Camp Bay, 22 km",
+                "Cerca de 7h",
+                "Camp Bay"
+              ],
+              [
+                "3",
+                "De Camp Bay a Black Rock, ao longo da crista",
+                "Cerca de 6h",
+                "Black Rock"
+              ],
+              [
+                "4",
+                "De Black Rock a Mistletoe Bay, por Torea Saddle",
+                "Cerca de 6h",
+                "Mistletoe Bay"
+              ],
+              [
+                "5",
+                "De Mistletoe Bay a Anakiwa, 12,5 km",
+                "Cerca de 4h",
+                "Casa ou Picton"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Caminhar apenas com uma mochila de dia",
+          "body": [
+            "Podes pedir ao barco que leve a tenda, mas só para alguns parques, e isso dá dias mais longos. A Beachcomber transporta bagagem para Camp Bay, para Cowshed Bay pelo cais de Torea e para Mistletoe Bay, e não para Schoolhouse Bay, Bay of Many Coves, Black Rock ou Davies Bay.",
+            "A versão de três noites é Camp Bay, depois Cowshed Bay e depois Mistletoe Bay. O senão é o primeiro dia, com cerca de 26,5 km e 9 horas desde Ship Cove, seguido de cerca de 24,5 km e 8 horas ao longo da crista. Serve para quem está em boa forma e apanha o primeiro barco. Se parecer demasiado, leva a mochila às costas e segue o plano acima.",
+            "A Beachcomber inclui uma mala de menos de 20 kg por pessoa no passe do trilho, só transporta bagagem de norte para sul e avisa que o serviço pode não funcionar no horário reduzido de inverno."
+          ],
+          "tips": [
+            "Camp Bay, Cowshed Bay, Mistletoe Bay",
+            "Uma mala por pessoa, com menos de 20 kg",
+            "A bagagem segue de norte para sul"
+          ]
+        },
+        {
+          "heading": "Táxis aquáticos: chegar a Ship Cove e voltar",
+          "body": [
+            "Apanha um barco de manhã de Picton para Ship Cove, cerca de uma hora e meia, e reserva ao mesmo tempo a recolha em Anakiwa. Não há estrada até Ship Cove, por isso o barco é a única parte que não podes dispensar se queres fazer o trilho completo.",
+            "O Great Track and Pack Pass da Beachcomber custa a partir de 150 NZD por adulto e 83 NZD por criança dos 5 aos 14 anos, com transporte de ida e volta e o transporte de bagagem acima descrito. O barco sai de Picton às 8h de 1 de outubro a 30 de abril, ou às 9h durante todo o ano, e a recolha indicada sai de Anakiwa às 15h30. O Round Trip Track Pass da Cougar Line custa 155 NZD por adulto e 77,50 NZD por criança dos 2 aos 15 anos, inclui transferências diárias de bagagem e cobra 15 NZD por trajeto por uma bicicleta.",
+            "Anakiwa também fica na estrada, a cerca de 30 minutos de carro de Picton, e há autocarros regulares e a pedido entre os dois sítios. Se estiveres no dia 5 a sair de Mistletoe Bay com o barco às 15h30, parte a meio da manhã para que uma subida lenta não te faça perder o barco."
+          ],
+          "tips": [
+            "Não há estrada até Ship Cove",
+            "Reserva os dois lados em conjunto",
+            "Conta com 4 horas para o último dia"
+          ]
+        },
+        {
+          "heading": "O passe do Queen Charlotte Track",
+          "body": [
+            "Compra um passe da Queen Charlotte Track Land Cooperative antes de chegares a Kenepuru Saddle, porque o trilho atravessa terrenos privados entre aí, Torea Saddle, Te Mahia Saddle e Anakiwa. Custa 25 NZD por um dia, 50 NZD por até 5 dias seguidos e 75 NZD por uma época, e as crianças em idade escolar não pagam.",
+            "Para o trilho completo, o passe de vários dias de 50 NZD é o indicado. O passe paga o acesso e a manutenção do trilho, não o campismo, e os bilhetes de barco não o incluem. Podes comprá-lo online ou na app da cooperativa, no i-SITE de Picton, na Cougar Line e em alguns sítios ao longo do trilho.",
+            "A parte norte, de Ship Cove a Kenepuru Saddle, não precisa de passe, por isso uma caminhada de um dia de Ship Cove a Endeavour Inlet custa apenas o barco."
+          ],
+          "tips": [
+            "50 NZD cobrem até 5 dias",
+            "Grátis para crianças em idade escolar",
+            "Não incluído nos bilhetes de barco"
+          ]
+        },
+        {
+          "heading": "Quanto custa acampar para duas pessoas",
+          "body": [
+            "Conta com cerca de 508 NZD para dois adultos no plano de quatro noites, sem comida. São 108 NZD de campismo (três noites no DOC a 20 NZD para dois e 48 NZD em Mistletoe Bay), 100 NZD de dois passes de vários dias e 300 NZD de dois passes de trilho da Beachcomber.",
+            "O plano de três noites com transporte de bagagem fica em cerca de 498 NZD: 98 NZD de campismo, os mesmos 100 NZD de passes e 300 NZD de barco. Escolhê-lo poupa pouco dinheiro, por isso escolhe consoante a distância que queres fazer por dia. Com a tarifa da Cougar Line, qualquer dos totais sobe 10 NZD.",
+            "Os lodges são a forma mais cara de o fazer. Furneaux Lodge, Punga Cove, Ngahere Hou e Portage Resort são alguns dos sítios ao longo do trilho com camas, e definem eles próprios os preços, por isso confirma cada um para as tuas datas."
+          ],
+          "tips": [
+            "Cerca de 508 NZD para dois, quatro noites",
+            "O campismo é a parte pequena",
+            "Os barcos são o grande custo"
+          ]
+        },
+        {
+          "heading": "Dificuldade, quando ir e o que levar",
+          "body": [
+            "O trilho é mais comprido do que íngreme, e uma forma física moderada chega se lhe deres os dias. Não chega aos 500 m de altitude, mas há troços de descida difíceis, pedregosos e íngremes, e a argila fica escorregadia depois da chuva.",
+            "Está aberto todo o ano. O verão é quente, movimentado e bom para nadar, e o outono é quente e mais sossegado. O DOC recomenda reservar com muita antecedência de 1 de dezembro a 28 de fevereiro e nos fins de semana de feriado. As vespas são comuns nas faias no fim do verão e no outono, por isso leva anti-histamínicos se as picadas forem um problema para ti.",
+            "Trata toda a água, incluindo a das torneiras dos parques de campismo do DOC, que segundo o DOC não é segura para beber tal como sai: filtra-a, trata-a ou ferve-a durante 3 minutos. Não são permitidas fogueiras, por isso leva um fogareiro portátil, e alguns troços podem fechar em caso de perigo extremo de incêndio. Não há caixotes do lixo em todo o trilho.",
+            "Quem anda de bicicleta de montanha demora 2 a 3 dias. O site do próprio trilho diz que está aberto a bicicletas todo o ano, mas o folheto impresso do DOC mostra o troço de Ship Cove a Kenepuru Saddle fechado a bicicletas de 1 de dezembro a 28 de fevereiro, por isso pergunta ao DOC ou ao i-SITE de Picton antes de fazeres esse lado no verão."
+          ],
+          "tips": [
+            "Trata a água das torneiras nos parques do DOC",
+            "Só fogareiro, sem fogueiras",
+            "Leva o lixo contigo"
+          ]
+        },
+        {
+          "heading": "Caminhadas de um dia e onde deixar a campervan",
+          "body": [
+            "Se cinco dias forem demasiados, faz Anakiwa a Davies Bay, duas horas fáceis, ida e volta, num antigo caminho de cavalos que não precisa de barco nem de passe. Para um dia maior, apanha um barco até Ship Cove e caminha até ao fundo de Endeavour Inlet, cerca de 5 horas e meia a pé, ou caminha de Torea Bay a Mistletoe Bay, cerca de 3 horas, para o que precisas do passe.",
+            "Se vais de campervan, deixa tudo tratado antes de embarcar. O Smiths Farm <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> (parque de campismo com bungalows, piscina e mais serviços) fica na Queen Charlotte Drive, perto do lado de Anakiwa, indica lugares sem eletricidade a partir de 25 NZD e lugares com eletricidade a partir de 28 NZD por noite, e pode organizar boleia desde o cais de Anakiwa se pedires com antecedência. O parque de campismo de Whatamango Bay do DOC, a 15 minutos do terminal de ferries, custa 15 NZD por adulto.",
+            "Não contes dormir num parque de estacionamento de Picton, como explica o nosso guia de <a data-guide=\"freedom-camping-picton\">campismo livre (freedom camping) em Picton</a>. Se vens do ferry, lê o guia do ferry do Cook Strait, e se segues depois para oeste, o guia da viagem de Picton a Nelson compara as duas estradas."
+          ],
+          "tips": [
+            "Davies Bay: fácil e sem passe",
+            "Smiths Farm fica perto de Anakiwa",
+            "Não dormir nos parques de estacionamento de Picton"
+          ]
+        },
+        {
+          "heading": "Planear o trilho com a KiwiCamping",
+          "body": [
+            "A KiwiCamping reúne num só mapa os <a data-guide=\"doc-campsites-new-zealand-guide\">parques de campismo do DOC</a> e os holiday parks à volta de Picton e dos Sounds, para veres onde cai cada noite. Guarda-os como paragens numa viagem com datas e notas, como a hora do barco e os números de reserva, e consulta a previsão do tempo de cada sítio antes de partires.",
+            "Não faz reservas nem comunica encerramentos de trilhos, por isso reserva os parques de campismo no DOC e consulta a página do trilho do DOC no dia anterior para veres derrocadas e avisos. É uma app para iPhone."
+          ],
+          "tips": [
+            "Parques de campismo num só mapa",
+            "Datas e notas em cada paragem",
+            "Reserva os lugares do DOC no DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Podes acampar no Queen Charlotte Track?",
+          "Sim. O DOC gere seis parques de campismo no trilho, em Schoolhouse Bay, Camp Bay, Bay of Many Coves, Black Rock, Cowshed Bay e Davies Bay, e todos têm de ser reservados em qualquer época do ano. O Mistletoe Bay Eco Village tem também um parque de campismo privado."
+        ],
+        [
+          "Quanto custa o Queen Charlotte Track?",
+          "O trilho não tem taxa de reserva própria, mas dois adultos pagam o passe de terreno privado, o campismo e os barcos. Fazê-lo em quatro noites fica em cerca de 508 NZD para dois, sem comida, com parques do DOC, Mistletoe Bay e um barco a 150 NZD por adulto."
+        ],
+        [
+          "Preciso de um passe para o Queen Charlotte Track?",
+          "Precisas de um passe da Queen Charlotte Track Land Cooperative para o terreno privado entre Kenepuru Saddle e Anakiwa. Custa 25 NZD por um dia, 50 NZD por até 5 dias seguidos ou 75 NZD por uma época, e as crianças em idade escolar não pagam."
+        ],
+        [
+          "Quanto tempo leva a percorrer o Queen Charlotte Track?",
+          "A maioria das pessoas demora 3 a 5 dias para os 73,5 km de Meretoto/Ship Cove a Anakiwa. Com os parques de campismo do DOC, cinco dias e quatro noites mantêm cada dia em cerca de 7 horas ou menos."
+        ],
+        [
+          "Posso levar o cão para o Queen Charlotte Track?",
+          "Só entre Anakiwa e Davies Bay, com trela e com licença do DOC passada pelo Nelson Visitor Centre. Não são permitidos cães no resto do trilho."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Queen Charlotte Track"
+        },
+        {
+          "label": "DOC: folheto do Queen Charlotte Track"
+        },
+        {
+          "label": "DOC: parque de campismo de Schoolhouse Bay"
+        },
+        {
+          "label": "DOC: parque de campismo de Camp Bay"
+        },
+        {
+          "label": "DOC: parque de campismo de Bay of Many Coves"
+        },
+        {
+          "label": "DOC: parque de campismo de Black Rock"
+        },
+        {
+          "label": "DOC: parque de campismo de Cowshed Bay"
+        },
+        {
+          "label": "DOC: parque de campismo de Davies Bay"
+        },
+        {
+          "label": "DOC: parque de campismo de Whatamango Bay"
+        },
+        {
+          "label": "Queen Charlotte Track Land Cooperative: comprar passes"
+        },
+        {
+          "label": "Queen Charlotte Track: o que precisas de saber"
+        },
+        {
+          "label": "Beachcomber Cruises: Great Track and Pack Pass"
+        },
+        {
+          "label": "Cougar Line: Round Trip Track Pass"
+        },
+        {
+          "label": "Mistletoe Bay Eco Village: campismo"
+        },
+        {
+          "label": "Smiths Farm Holiday Park"
+        }
+      ]
+    },
+    "fishing-licence-camping-new-zealand": {
+      "title": "Licença de pesca na Nova Zelândia 2027: quem precisa, preço e onde acampar",
+      "description": "Não precisas de licença para pescar no mar na Nova Zelândia. Para truta e salmão são 25 NZD por dia para residentes e 39 NZD para visitantes, e Taupō tem licença própria. Regras e onde acampar junto à água.",
+      "region": "Nova Zelândia",
+      "imageAlt": "Dois pescadores vistos de costas a pescar num pequeno cais de madeira em Parkinsons Lake, perto de Waiuku, com cabbage trees e colinas verdes ao fundo",
+      "intro": "Não precisas de licença para pescar no mar na Nova Zelândia, mas precisas de uma para truta, salmão e outros peixes de pesca desportiva em lagos e rios. Um dia custa 25 NZD para um adulto residente e 39 NZD para um visitante, e o distrito de pesca de Taupō tem uma licença própria do DOC (Department of Conservation, o serviço público que gere os parques e as áreas protegidas).",
+      "sections": [
+        {
+          "heading": "Precisas de licença de pesca na Nova Zelândia?",
+          "body": [
+            "Depende da água. Pescar no mar não exige licença, mas os limites de captura, os limites de tamanho e os períodos de proibição continuam a aplicar-se. Para pescar peixes de pesca desportiva em lagos e rios é preciso licença, seja qual for a idade: a própria ou uma licença familiar, com o titular principal presente.",
+            "A Fish & Game vende a licença para a maior parte do país. O distrito do Lake Taupō é gerido pelo DOC e lá a licença da Fish & Game não vale. Pescar com a licença errada é o mesmo que pescar sem licença.",
+            "Leva a licença sempre que estiveres a pescar ou a transportar material de pesca montado, e mostra-a se um guarda (ranger) a pedir. Um PDF no telemóvel serve, desde que leves também um documento de identificação com fotografia. A licença não dá direito a atravessar terrenos privados, por isso pergunta ao proprietário antes de passares por uma quinta para chegar a um rio."
+          ],
+          "tips": [
+            "Mar: sem licença",
+            "Lagos e rios: licença",
+            "Taupō: licença do DOC"
+          ]
+        },
+        {
+          "heading": "Preço da licença de pesca em 2026/27",
+          "body": [
+            "Uma época completa custa 158 NZD a um adulto residente e 273 NZD a um visitante, e vai até 30 de setembro de 2027. Um visitante, ou não residente, só pode escolher um dia ou a época completa, enquanto os residentes têm também licenças de três dias, de nove dias, familiar e de uma região.",
+            "Residente é um cidadão neozelandês, ou quem tem visto de residência, de estudante ou de trabalho, viveu cá pelo menos seis dos 12 meses anteriores à compra e tem aqui a casa principal. A idade conta a 1 de outubro, por isso uma criança que faz 12 anos em novembro continua a contar como tendo 11 durante a época."
+          ],
+          "tips": [
+            "A época termina a 30 de setembro de 2027",
+            "Visitantes: dia ou época",
+            "A idade conta a 1 de outubro"
+          ],
+          "table": {
+            "caption": "Licenças da Fish & Game para a época 2026/27, consultadas a 23 de dezembro de 2026. Os juniores têm de 12 a 17 anos e as crianças 11 anos ou menos.",
+            "head": [
+              "Licença",
+              "Residente",
+              "Visitante (não residente)"
+            ],
+            "rows": [
+              [
+                "Adulto, um dia",
+                "25 NZD",
+                "39 NZD"
+              ],
+              [
+                "Adulto, três dias",
+                "57 NZD",
+                "Não disponível"
+              ],
+              [
+                "Adulto, nove dias",
+                "111 NZD",
+                "Não disponível"
+              ],
+              [
+                "Adulto, época completa",
+                "158 NZD",
+                "273 NZD"
+              ],
+              [
+                "Adulto, uma região, época completa",
+                "127 NZD",
+                "Não disponível"
+              ],
+              [
+                "Família, época completa",
+                "207 NZD",
+                "Não disponível"
+              ],
+              [
+                "Júnior, um dia",
+                "6 NZD",
+                "24 NZD"
+              ],
+              [
+                "Júnior, época completa",
+                "31 NZD",
+                "52 NZD"
+              ],
+              [
+                "Criança, época completa",
+                "Grátis",
+                "52 NZD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Que licença comprar para uma viagem de campismo",
+          "body": [
+            "Conta os dias de pesca, não as noites de campismo. Um residente com um fim de semana prolongado deve comprar a licença de três dias por 57 NZD, já que três dias avulsos custam 75 NZD, e para seis a nove dias seguidos a indicada é a licença de nove dias por 111 NZD. Dois adultos num fim de semana prolongado pagam 114 NZD ao todo.",
+            "Um visitante deve comprar dias avulsos até cerca de uma semana de pesca, porque sete dias a 39 NZD dão 273 NZD, o preço da época. Dois adultos visitantes que pesquem três dias pagam 234 NZD em licenças diárias.",
+            "Um casal residente com um a quatro filhos ou netos menores de 18 anos fica com a licença familiar por 207 NZD. A licença de uma região, por 127 NZD, serve a um residente que só pesca perto de casa e não serve de nada depois de passares o limite da região. As licenças não são reembolsáveis."
+          ],
+          "tips": [
+            "Fim de semana prolongado: licença de três dias",
+            "Visitante: dias avulsos até cerca de uma semana",
+            "Sem reembolsos"
+          ]
+        },
+        {
+          "heading": "Licença de pesca para Lake Taupō",
+          "body": [
+            "Compra uma licença do DOC para Taupō, válida para Lake Taupō e para os rios que nele desaguam, o que inclui o Tongariro River. O distrito abrange também o Waikato River até Huka Falls, Lake Kuratau, Moawhango e Otamangakau.",
+            "Uma licença de 24 horas custa 23 NZD a um adulto e 5 NZD a uma criança. Uma semana custa 49 NZD, ou 89 NZD para não residentes. A época custa 105 NZD, ou 169 NZD para não residentes; os seniores pagam 90 NZD, as crianças 13,50 NZD e uma família com até quatro crianças 159 NZD. A época vai de 1 de julho a 30 de junho, e aqui criança quer dizer menos de 18 anos a 1 de julho.",
+            "As licenças vendem-se na loja online do DOC, por isso compra antes de conduzires para um sítio sem rede. Lake Rotoaira tem licença própria. O nosso guia de campismo em Taupō diz-te onde ficar, e o guia de <a data-guide=\"freedom-camping-new-zealand-guide\">campismo livre</a> em Taupō indica os sítios gratuitos e baratos."
+          ],
+          "tips": [
+            "Inclui o Tongariro River",
+            "Compra online antes de partires",
+            "Rotoaira é à parte"
+          ]
+        },
+        {
+          "heading": "Águas designadas e salmão migratório",
+          "body": [
+            "Alguns rios e as pescarias de salmão migratório exigem uma segunda licença, além da licença de época completa. As águas designadas são um pequeno conjunto de rios sujeitos a muita pressão, na maioria em zonas remotas, nas regiões de Wellington, Nelson/Marlborough, West Coast, North Canterbury, Otago e Southland.",
+            "Um residente paga 5 NZD pela licença de águas designadas da época para uma região. Um visitante paga 40 NZD por cada dia num desses rios, até cinco dias por região, e precisa antes da licença de época.",
+            "Na North Canterbury e na Central South Island, quem pesca salmão migratório precisa também da licença de salmão migratório de 5 NZD. Em 2026/27 podes ficar com um salmão migratório durante toda a época e, depois disso, deixas de pescar salmão."
+          ],
+          "tips": [
+            "Exige licença de época completa",
+            "Visitantes: 40 NZD por dia",
+            "Um salmão migratório por época"
+          ]
+        },
+        {
+          "heading": "Pesca no mar: sem licença, mas com regras",
+          "body": [
+            "Confirma sempre as regras da zona onde estás, porque variam ao longo da costa e mudam com frequência. A app NZ Fishing Rules do MPI (Ministry for Primary Industries, o ministério neozelandês das pescas e da agricultura) para iPhone e Android, e as suas páginas por zona, dão os limites diários, os tamanhos mínimos e os períodos de proibição.",
+            "Os períodos de proibição apanham muitos campistas desprevenidos. O pargo-azul (blue cod) nos Marlborough Sounds não pode ser capturado de 1 de setembro a 10 de janeiro de cada ano, e Maitai Bay, na Karikari Peninsula, está sob um rāhui (proibição temporária), por isso não se pode pescar nem apanhar marisco lá, mesmo havendo um parque de campismo do DOC na praia. Antes de apanhares marisco, consulta a lista do MPI dos locais onde não é seguro, e lembra-te de que é ilegal vender ou trocar o que pescas."
+          ],
+          "tips": [
+            "Confirma os limites da zona em cada viagem",
+            "Sem pesca em Maitai Bay",
+            "Nunca vendas o que pescas"
+          ]
+        },
+        {
+          "heading": "Parques de campismo para pescar",
+          "body": [
+            "Escolhe Lake Ōkāreka ou Lake Rerewhakaaitu, perto de Rotorua, para pescar em lagos junto à tenda, Lake Rotoiti para ir de barco nos Nelson Lakes, e Uretiti ou Waikawau Bay para pescar na rebentação, onde não precisas de licença. As taxas do DOC são por adulto, e duas pessoas pagam o dobro.",
+            "Lake Ōkāreka fica a 15 minutos de Rotorua, exige a licença Fish & Game Eastern e não tem espaço para veículos com mais de 6 m. Rerewhakaaitu tem boa pesca, mas leva a tua própria água potável. Em Lake Rotoiti, West Bay abre do fim de novembro ao fim de abril, e Kerr Bay, junto a St Arnaud, está aberto todo o ano, com lugares com eletricidade a 30 NZD por adulto no verão.",
+            "Reserva cedo os parques de campismo do DOC para o verão. As crianças dos 5 aos 17 anos pagam metade do preço de adulto nos parques abaixo, e os cães não são permitidos nos parques de campismo dos lagos de Rotorua. O nosso guia de campismo junto a lagos na South Island e o <a data-guide=\"best-beach-campsites-new-zealand\">guia de parques de campismo de praia</a> têm mais."
+          ],
+          "tips": [
+            "Ōkāreka: limite de 6 m para veículos",
+            "Reserva para o verão",
+            "Pesca na rebentação: sem licença"
+          ],
+          "table": {
+            "caption": "Parques de campismo do DOC junto a águas de pesca, preço por adulto e por noite consultado a 23 de dezembro de 2026. No verão podem aplicar-se preços de época alta.",
+            "head": [
+              "Parque de campismo",
+              "Água",
+              "Adulto por noite"
+            ],
+            "rows": [
+              [
+                "Rerewhakaaitu, Brett Road",
+                "Lake Rerewhakaaitu, licença de truta",
+                "15 NZD"
+              ],
+              [
+                "Lake Ōkāreka",
+                "Lake Ōkāreka, licença de truta",
+                "18 NZD"
+              ],
+              [
+                "West Bay",
+                "Lake Rotoiti, rampa para barcos",
+                "20 NZD"
+              ],
+              [
+                "Kerr Bay",
+                "Lake Rotoiti, rampa para barcos",
+                "27 NZD no verão e 30 NZD com eletricidade"
+              ],
+              [
+                "Uretiti Beach",
+                "Praia de surf, Northland",
+                "18 NZD"
+              ],
+              [
+                "Waikawau Bay",
+                "Praia e estuários, Coromandel",
+                "18 NZD, ou 20 NZD de 26 de dezembro a 8 de fevereiro"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Whitebait e limpeza do material",
+          "body": [
+            "Os whitebait são peixes nativos jovens e não peixes de pesca desportiva, por isso o que conta é a época do DOC e não uma licença da Fish & Game. Vai de 1 de setembro a 30 de outubro, e apanhar whitebait em qualquer outra altura é proibido.",
+            "Aplica o Check, Clean, Dry a tudo o que toca na água de cada vez que passas de um lago ou rio para outro, para não levares ervas e algas de um parque de campismo para o seguinte. Limpa o material e deixa-o secar ao toque por dentro e por fora, e espera mais 48 horas antes de o voltares a usar. Os barcos e os caiaques precisam do mesmo, incluindo qualquer sítio onde a água se acumule."
+          ],
+          "tips": [
+            "Whitebait: de 1 de setembro a 30 de outubro",
+            "Check, Clean, Dry entre massas de água",
+            "Secar durante 48 horas"
+          ]
+        },
+        {
+          "heading": "Encontrar parques de campismo para pescar com a KiwiCamping",
+          "body": [
+            "A KiwiCamping mostra os <a data-guide=\"doc-campsites-new-zealand-guide\">parques de campismo do DOC</a> e os holiday parks (parques de campismo com bungalows, piscina e mais serviços) num mapa, para encontrares os que ficam junto a um lago ou a uma praia antes de decidires onde pescar. Guarda-os como paragens numa viagem, põe nas notas as datas da licença e vê a previsão do tempo de cada um.",
+            "Não vende licenças nem lista regras de pesca, por isso compra à Fish & Game ou ao DOC e consulta o MPI para o mar. É uma app para iPhone."
+          ],
+          "tips": [
+            "Parques de campismo junto à água num só mapa",
+            "Datas da licença nas notas",
+            "Compra as licenças na fonte"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Precisas de licença de pesca na Nova Zelândia?",
+          "No mar, não. Para peixes de água doce de pesca desportiva, como truta e salmão, sim: pede-a à Fish & Game, ou ao DOC no distrito de pesca de Taupō."
+        ],
+        [
+          "Quanto custa uma licença de pesca na Nova Zelândia para um turista?",
+          "Uma licença de não residente da Fish & Game custa 39 NZD por um dia ou 273 NZD pela época 2026/27, para um adulto. No distrito de Taupō o DOC cobra aos visitantes 89 NZD por uma semana ou 169 NZD por uma época, e uma licença de 24 horas para adulto custa 23 NZD."
+        ],
+        [
+          "As crianças precisam de licença de pesca?",
+          "Sim, para truta e salmão. Uma criança residente com 11 anos ou menos recebe uma licença da Fish & Game gratuita, mas tem de a ter consigo, um residente de 12 a 17 anos paga 31 NZD pela época ou 6 NZD por um dia, e as crianças visitantes pagam 52 NZD pela época ou 24 NZD por um dia."
+        ],
+        [
+          "Posso comprar uma licença de pesca online?",
+          "Sim. A Fish & Game vende licenças online, nos seus escritórios regionais e através de agentes como lojas de pesca e de atividades ao ar livre, e o DOC vende as licenças de Taupō na sua loja online."
+        ],
+        [
+          "Uma só licença vale para o país todo?",
+          "Uma licença da Fish & Game que não seja a Local Area vale para todas as regiões, exceto o distrito de Taupō, que exige a licença do DOC. Alguns rios e o salmão migratório da North Canterbury e da Central South Island exigem ainda uma licença extra."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Fish & Game: informação geral sobre licenças de pesca"
+        },
+        {
+          "label": "Fish & Game: comprar uma licença de pesca 2026/27"
+        },
+        {
+          "label": "Fish & Game: licença de águas designadas"
+        },
+        {
+          "label": "Fish & Game: época do salmão migratório 2026/27"
+        },
+        {
+          "label": "Fish & Game: perguntas sobre o salmão migratório"
+        },
+        {
+          "label": "Fish & Game: Check Clean Dry"
+        },
+        {
+          "label": "DOC: licenças de pesca e preços em Taupō"
+        },
+        {
+          "label": "DOC: pesca de whitebait"
+        },
+        {
+          "label": "MPI: regras de pesca"
+        },
+        {
+          "label": "MPI: regras de pesca na zona de Challenger"
+        },
+        {
+          "label": "DOC: parque de campismo de Maitai Bay"
+        },
+        {
+          "label": "DOC: parque de campismo de Lake Ōkāreka"
+        },
+        {
+          "label": "DOC: parque de campismo de Rerewhakaaitu, Brett Road"
+        },
+        {
+          "label": "DOC: parque de campismo de West Bay"
+        },
+        {
+          "label": "DOC: parque de campismo de Kerr Bay"
+        },
+        {
+          "label": "DOC: parque de campismo de Uretiti Beach"
+        },
+        {
+          "label": "DOC: parque de campismo de Waikawau Bay"
         }
       ]
     }
