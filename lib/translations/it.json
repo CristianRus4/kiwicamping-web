@@ -353,7 +353,9 @@
     "camping-in-te-anau": "Per scegliere tra un campeggio in paese, Manapouri e un campeggio sulla Milford Road, l’<a>app KiwiCamping</a> li mappa tutti con il tragitto da ciascuno alla tua prossima tappa nel Fiordland.",
     "camping-in-twizel": "Per confrontare un campeggio sul lago a Ruataniwha con una notte a White Horse Hill, l’<a>app KiwiCamping</a> mostra entrambi su un’unica mappa, con il tragitto in auto tra le tue tappe a Twizel.",
     "camping-in-dunedin": "Scegliere tra una notte sulla spiaggia, sulla penisola o fuori città è più facile quando l'<a>app KiwiCamping</a> mostra ogni campeggio su un'unica mappa di Dunedin.",
-    "rotorua-to-taupo-drive-guide": "Metti in ordine la tappa geotermica e la notte a Taupō nell’<a>app KiwiCamping</a> per vedere ogni tratta e le previsioni a destinazione."
+    "rotorua-to-taupo-drive-guide": "Metti in ordine la tappa geotermica e la notte a Taupō nell’<a>app KiwiCamping</a> per vedere ogni tratta e le previsioni a destinazione.",
+    "queenstown-to-te-anau-drive-guide": "Scegli una notte a Kingston, Mavora o Te Anau prima di lasciare Queenstown, con l’<a>app KiwiCamping</a> che mostra la distanza da una all’altra.",
+    "te-anau-to-milford-sound-drive-guide": "Metti in ordine di percorso la notte a Te Anau e un campeggio sulla Milford Road con l'<a>app KiwiCamping</a> prima di perdere il segnale nella valle."
   },
   "pages": {
     "support": {
@@ -47362,6 +47364,572 @@
         },
         {
           "label": "InterCity: autobus da Rotorua a Taupō"
+        }
+      ]
+    },
+    "queenstown-to-te-anau-drive-guide": {
+      "title": "Da Queenstown a Te Anau in auto 2027: 170 km, soste, bus e campeggio",
+      "description": "Da Queenstown a Te Anau sono circa 170 km e 2 ore di auto. Percorso via Kingston e Mossburn, dove fermarsi, il bus a 75 $ e dove campeggiare lungo la strada.",
+      "region": "Southland",
+      "imageAlt": "La State Highway 6 curva lungo una parete di roccia accanto al Lake Wakatipu al Devil's Staircase, con un guard rail e montagne innevate oltre l’acqua",
+      "intro": "Da Queenstown a Te Anau sono circa 170 km e 2 ore di auto, o poco più, sulle State Highway 6, 97 e 94. Fai il tragitto di giorno per vedere il Lake Wakatipu, fermati a Kingston, e fai il pieno e la spesa a Queenstown prima di partire. Senza veicolo, il bus costa 75 $ a adulto. Per spezzare il viaggio, campeggia a Kingston, Lumsden, Mossburn o Mavora Lakes.",
+      "sections": [
+        {
+          "heading": "Distanza e tempo di guida da Queenstown a Te Anau",
+          "body": [
+            "Calcola da 2 ore a 2 ore e 15 per circa 170 km in auto, e di più in camper. Visit Fiordland indica 2 ore comprese le soste di riposo ma non le visite, quindi aggiungi un’ora se vuoi camminare lungo il lago o fermarti a pranzo.",
+            "La strada esce da Queenstown passando per Frankton, corre a sud lungo il Lake Wakatipu fino a Kingston, poi attraversa terreni agricoli passando per Garston e Athol fino a Five Rivers. Lì svolta sulla State Highway 97 e si entra nella State Highway 94 a Mossburn per il tratto verso ovest fino a Te Anau. Anche la strada per Lumsden porta lì, ma è più lunga di circa 13 km."
+          ],
+          "tips": [
+            "Circa 170 km, 2 ore o più",
+            "SH6, SH97, poi SH94",
+            "Fai il pieno prima di partire"
+          ],
+          "table": {
+            "caption": "Distanze e tempi in auto dal centro di Queenstown, da calcolo di percorso OSRM su dati OpenStreetMap del 23 dicembre 2026, arrotondati.",
+            "head": [
+              "Luogo",
+              "Da Queenstown",
+              "Tempo di guida",
+              "Cosa c’è"
+            ],
+            "rows": [
+              [
+                "Kingston",
+                "47 km",
+                "40 min",
+                "Estremità sud del lago, holiday park (campeggio-villaggio con bungalow, piscina e servizi), negozio e caffè"
+              ],
+              [
+                "Garston",
+                "65 km",
+                "55 min",
+                "Bagno pubblico"
+              ],
+              [
+                "Athol",
+                "76 km",
+                "1 h",
+                "Bagno pubblico, lodge e holiday park"
+              ],
+              [
+                "Five Rivers",
+                "94 km",
+                "1 h 15",
+                "Svolta per la State Highway 97"
+              ],
+              [
+                "Mossburn",
+                "113 km",
+                "1 h 30",
+                "Bagno pubblico"
+              ],
+              [
+                "Te Anau",
+                "171 km",
+                "2 h 15",
+                "Negozi, carburante e il lago"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "La strada del lago fino a Kingston",
+          "body": [
+            "I primi 47 km sono il tratto in cui vale la pena rallentare. Dopo Frankton la strada segue il Lake Wakatipu sotto le Remarkables, e le curve note come Devil's Staircase salgono sopra l’acqua con un punto panoramico sul lago. Qui la strada è stretta e tortuosa, quindi fermati solo nelle piazzole di sosta e lascia passare le auto più veloci.",
+            "Kingston si trova all’estremità del lago ed è la prima tappa naturale, con un negozio e un caffè a due minuti dall’<a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> e circa cinque minuti a piedi dalla riva. In inverno le curve in ombra possono avere il ghiaccio, quindi controlla il Journey Planner di NZTA (l’ente dei trasporti neozelandese) prima di partire e viaggia con la luce del giorno."
+          ],
+          "tips": [
+            "Il lago è a destra andando verso sud",
+            "Kingston per il caffè",
+            "Meglio con la luce del giorno"
+          ]
+        },
+        {
+          "heading": "Garston, Athol, Mossburn e The Key",
+          "body": [
+            "Dopo Kingston il lago lascia il posto a una valle aperta e i paesi sono piccoli, quindi pianifica le pause e non dare per scontato di trovare tutto ciò che ti serve. Il Southland District Council elenca bagni pubblici a Garston, Athol e Mossburn. L’Around the Mountains Cycle Trail parte da Kingston e attraversa questa zona, quindi aspettati dei ciclisti vicino ai paesi.",
+            "Dopo Mossburn la strada va a ovest tra terreni agricoli fino a The Key e poi Te Anau. È una guida facile, su strada aperta, il tipo di tratto in cui ci si stanca, quindi cambia guidatore o fermati dieci minuti se sei appena sceso da un volo. Se hai appena ritirato un mezzo a noleggio, leggi prima la nostra guida alla guida a sinistra."
+          ],
+          "tips": [
+            "Dopo Kingston i servizi scarseggiano",
+            "Bagni a Garston, Athol e Mossburn",
+            "Riposa se sei appena atterrato"
+          ]
+        },
+        {
+          "heading": "Dove campeggiare tra Queenstown e Te Anau",
+          "body": [
+            "Campeggia a Kingston per una notte sul lago vicino a Queenstown, a Lumsden per non spendere nulla, e a Mavora Lakes se vuoi bush e acqua e hai tempo per lo sterrato. Il Kingston Top 10 accetta tende e camper, ha un <a data-guide=\"camping-wastewater-rubbish-new-zealand\">punto di scarico</a> e accetta i cani previo accordo. Il Mossburn Country Park, sulla State Highway 97, ha piazzole con e senza corrente in una fattoria, accetta gli animali e chiude i cancelli alle 21:30.",
+            "L’area verde di Lumsden accanto al centro informazioni ammette tende e veicoli con o senza certificazione self-contained, fino a sette notti ogni 30, mentre altrove in paese possono sostare solo veicoli self-contained certificati (autosufficienti: bagno fisso, serbatoi per acque chiare e grigie), per tre giorni ogni 30. Dal 20 novembre 2026 il comune stava raccogliendo pareri su un nuovo regolamento comunale, quindi leggi il cartello. La nostra guida al <a data-guide=\"freedom-camping-lumsden\">freedom camping a Lumsden</a> (il campeggio libero neozelandese) ha i dettagli, e la nostra guida al freedom camping nei Queenstown Lakes copre i parcheggi dal lato di Queenstown, compresa Kingston Road.",
+            "Il campeggio del DOC (Department of Conservation, l’ente neozelandese per la conservazione) a Mavora Lakes ha 60 piazzole per tende e senza corrente tra due laghi, a 10 $ per adulto e 5 $ per bambino, con cani al guinzaglio e prenotazione obbligatoria. Sono 39 km di sterrato dal bivio di Centre Hill o da quello di Burwood Station sulla State Highway 94, circa un’ora e mezza da Te Anau, quindi è più adatto a due notti che a una sosta. In inverno non c’è acqua dal rubinetto, e da dicembre a febbraio si riempie."
+          ],
+          "tips": [
+            "Kingston: holiday park sul lago",
+            "Lumsden: gratis",
+            "Mavora: prenota e porta pazienza"
+          ],
+          "table": {
+            "caption": "Opzioni per la notte lungo il percorso, per due adulti. Per Kingston è la tariffa normale di una piazzola con corrente per il 16 febbraio 2027; le altre sono quelle indicate il 23 dicembre 2026.",
+            "head": [
+              "Dove",
+              "Costo per due",
+              "Fuori percorso",
+              "Cani"
+            ],
+            "rows": [
+              [
+                "Kingston Top 10",
+                "70 $ a notte con corrente",
+                "Sulla SH6",
+                "Previo accordo"
+              ],
+              [
+                "Area comunale di Lumsden",
+                "Gratis",
+                "Breve deviazione per Lumsden",
+                "Al guinzaglio"
+              ],
+              [
+                "Mossburn Country Park",
+                "Chiedi al campeggio",
+                "Sulla SH97",
+                "Benvenuti"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "20 $ a notte",
+                "39 km di sterrato",
+                "Al guinzaglio"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "In bus da Queenstown a Te Anau",
+          "body": [
+            "Il bus è la scelta comoda se non noleggi un veicolo: due adulti pagano 150 $ solo andata con Tracknet. L’orario estivo, dal 25 novembre 2026 al 1º maggio 2027, prevede partenze da Queenstown per Te Anau alle 7:15, alle 10:15 e alle 16:30, a 75 $ per adulto e 45 $ per bambino, con ritiro all’aeroporto di Queenstown se lo scegli in fase di prenotazione. Anche <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> fa servizio ogni giorno, con un viaggio di circa 2 ore e 30 da Athol Street a Queenstown.",
+            "Le partenze Tracknet delle 7:15 e delle 10:15 proseguono anche fino a Milford Sound, a 129 $ per adulto da Queenstown. Chi fa trekking lo usa per raggiungere il Milford Track, il Kepler Track e il Routeburn Track, e Tracknet consiglia di prenotare almeno due settimane prima in alta stagione."
+          ],
+          "tips": [
+            "75 $ per adulto, solo andata",
+            "Tre partenze Tracknet al giorno in estate",
+            "Prenota due settimane prima"
+          ]
+        },
+        {
+          "heading": "Quando arrivi a Te Anau",
+          "body": [
+            "Se la tappa dopo è Milford Sound, programma una notte e non una sosta per pranzo. Sono circa 120 km più avanti sulla Milford Road senza carburante lungo il percorso, e partire da Te Anau ti porta lì con ore di anticipo. Fai il pieno e compra da mangiare in città prima di dormire.",
+            "La nostra guida al campeggio a Te Anau confronta gli holiday park e i campeggi del DOC, con prezzi e regole per i cani, e la nostra guida da Te Anau a Milford Sound in auto segue la tratta successiva tappa per tappa. Fare Milford Sound in giornata da Queenstown è possibile, ma il DOC consiglia di lasciare il lungo viaggio di andata e ritorno da Queenstown a un autista di pullman, come spiega la nostra guida da Queenstown a Milford Sound in auto. Se arrivi da nord, il <a data-guide=\"christchurch-to-te-anau-drive-guide\">road trip da Christchurch a Te Anau</a> copre il tragitto più lungo."
+          ],
+          "tips": [
+            "Dormi la notte prima di Milford",
+            "Fai il pieno",
+            "Prenota presto le notti d’estate"
+          ]
+        },
+        {
+          "heading": "Pianificare il percorso in KiwiCamping",
+          "body": [
+            "KiwiCamping mostra sulla mappa gli <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> di Kingston e Te Anau, il campeggio del DOC a Mavora Lakes e i punti di scarico in tutto il Southland. Metti le tappe in un viaggio nell’ordine di guida e vedrai la distanza tra una coppia e l’altra e le previsioni meteo per ciascuna.",
+            "L’app non contiene i <a data-guide=\"freedom-camping-rules-new-zealand\">regolamenti del freedom camping</a> dei comuni né le chiusure stradali, quindi controlla la pagina del comune, i cartelli e NZTA. È un’app per iPhone."
+          ],
+          "tips": [
+            "Tappe in ordine di guida",
+            "Meteo a ogni tappa",
+            "Controlla le regole sul cartello"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Quanto ci vuole in auto da Queenstown a Te Anau?",
+          "Circa 2 ore, fino a 2 ore e 15, per 170 km, senza soste per visitare. Calcola di più in camper e con il traffico estivo."
+        ],
+        [
+          "C’è un bus da Queenstown a Te Anau?",
+          "Sì. Tracknet ha tre corse al giorno dal 25 novembre 2026 al 1º maggio 2027, con partenza da Queenstown alle 7:15, alle 10:15 e alle 16:30, a 75 $ per adulto e 45 $ per bambino. Anche InterCity ha un servizio giornaliero."
+        ],
+        [
+          "Si può fare Te Anau in giornata da Queenstown?",
+          "Si può, ma sono circa 340 km tra andata e ritorno in totale, più di quattro ore di guida. Se prosegui per Milford Sound, fermati a dormire a Te Anau."
+        ],
+        [
+          "Dove si può campeggiare tra Queenstown e Te Anau?",
+          "Kingston ha un holiday park Top 10, Lumsden ha un’area comunale gratuita con una breve deviazione, Mossburn ha un country park e il campeggio del DOC a Mavora Lakes è fuori strada dopo Mossburn."
+        ],
+        [
+          "Che strada fare da Queenstown a Te Anau?",
+          "Prendi la State Highway 6 fino a Five Rivers, la State Highway 97 fino a Mossburn, poi la State Highway 94. Passando per Lumsden sono circa 13 km in più."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Calcolo di percorso OSRM su dati OpenStreetMap (calcolato il 23 dicembre 2026)"
+        },
+        {
+          "label": "Visit Fiordland: come arrivare a Fiordland"
+        },
+        {
+          "label": "DOC: consigli di viaggio per la Milford Road"
+        },
+        {
+          "label": "Kingston Top 10 Holiday Park"
+        },
+        {
+          "label": "Mossburn Country Park"
+        },
+        {
+          "label": "Around the Mountains: The Lodge Athol and Holiday Park"
+        },
+        {
+          "label": "Around the Mountains: panoramica del percorso"
+        },
+        {
+          "label": "Southland District Council: luoghi per il freedom camping"
+        },
+        {
+          "label": "Southland District Council: mappa del campeggio a Lumsden"
+        },
+        {
+          "label": "DOC: Mavora Lakes Campsite"
+        },
+        {
+          "label": "Tracknet: orario estivo e tariffe 2026-27"
+        },
+        {
+          "label": "Tracknet: da Queenstown a Te Anau"
+        },
+        {
+          "label": "InterCity: bus da Queenstown a Te Anau"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "te-anau-to-milford-sound-drive-guide": {
+      "title": "Da Te Anau a Milford Sound 2027: tappe, tempi, parcheggi, campeggi",
+      "description": "Da Te Anau a Milford Sound sono 120 km, circa 2-2,5 ore di auto per tratta. Le tappe della Milford Road in ordine, campeggi DOC a 18 $ ad adulto, tariffe dei parcheggi di Milford e quando partire.",
+      "region": "Fiordland",
+      "imageAlt": "Acqua ferma ai Mirror Lakes, accanto alla Milford Road, che riflette le nuvole e le ripide Earl Mountains coperte di bush, con il lino neozelandese lungo le rive",
+      "intro": "La strada da Te Anau a Milford Sound è lunga 120 km sulla State Highway 94, circa 2-2,5 ore per tratta in auto senza soste. Dedicale l'intera giornata, fai il pieno in paese e parti abbastanza presto da fermarti ai Mirror Lakes, fare il sentiero del Lake Gunn e tenere conto dell'eventuale attesa all'Homer Tunnel prima della crociera. Per dormire lungo il percorso, prenota uno dei sette campeggi del DOC (Department of Conservation, l'ente neozelandese per la conservazione) a 18 $ ad adulto.",
+      "sections": [
+        {
+          "heading": "Quanto dura il viaggio e quando partire",
+          "body": [
+            "Calcola circa 2-2,5 ore per tratta senza soste, e di più in camper. Il DOC avverte che il viaggio dura più di quanto molti visitatori si aspettino e consiglia di prevedere più tempo di quello indicato da Google o da altri navigatori. I semafori dell'Homer Tunnel possono aggiungere fino a 20 minuti.",
+            "Traffico e parcheggi sono al massimo tra le 9.30 e le 13.30, soprattutto da ottobre ad aprile, e il DOC consiglia di arrivare dopo le 13.30 per evitare la folla. Per una crociera verso le 15, parti da Te Anau entro le 10: ci stanno il viaggio, un'ora per parcheggiare e raggiungere il terminal a piedi e circa un'ora e mezza di soste. Il check-in della crociera è di solito 20 minuti prima della partenza, quindi confermalo con l'operatore."
+          ],
+          "tips": [
+            "120 km, circa 2-2,5 ore per tratta",
+            "Arriva dopo le 13.30 per trovare meno gente",
+            "Prevedi un'ora per parcheggiare e arrivare a piedi"
+          ]
+        },
+        {
+          "heading": "Le tappe da Te Anau a Milford Sound, in ordine",
+          "body": [
+            "Mirror Lakes, Lake Gunn e The Chasm sono le soste per quasi tutti, mentre il Key Summit è per chi ha mezza giornata e vuole camminare. Le distanze salgono verso nord partendo da Te Anau, così puoi spuntarle sul contachilometri parziale.",
+            "Lascia il belvedere di Pops View sulla Hollyford Valley per il ritorno. A Monkey Creek tieni d'occhio i whio (anatre blu) e i kea, e non dare loro da mangiare: il cibo umano fa male ai kea."
+          ],
+          "tips": [
+            "Mirror Lakes: 10 minuti",
+            "Key Summit: circa 3 ore tra andata e ritorno",
+            "Pops View al ritorno"
+          ],
+          "table": {
+            "caption": "Distanze lungo la Milford Road da Te Anau, dalla brochure della strada e dalle pagine dei sentieri del DOC.",
+            "head": [
+              "Da Te Anau",
+              "Tappa",
+              "Tempo da prevedere"
+            ],
+            "rows": [
+              [
+                "23 km",
+                "Henry Creek, sul Lake Te Anau",
+                "Una breve occhiata"
+              ],
+              [
+                "28 km",
+                "Te Anau Downs, da dove partono i battelli del Milford Track",
+                "Una breve occhiata"
+              ],
+              [
+                "52 km",
+                "Pannelli informativi della Eglinton Valley",
+                "10 minuti"
+              ],
+              [
+                "56 km",
+                "Sentiero Mirror Lakes",
+                "10 minuti, 400 m tra andata e ritorno"
+              ],
+              [
+                "62 km",
+                "Knobs Flat, servizi igienici e pannelli sulle valanghe",
+                "10 minuti"
+              ],
+              [
+                "Circa 71 km",
+                "Sentiero naturalistico del Lake Gunn, vicino a Cascade Creek",
+                "45 minuti, anello di 1,4 km"
+              ],
+              [
+                "83 km",
+                "The Divide, per il Key Summit",
+                "3 ore tra andata e ritorno"
+              ],
+              [
+                "85 km",
+                "Pops View",
+                "5 minuti"
+              ],
+              [
+                "87 km",
+                "Marian Corner, bivio per il Lake Marian",
+                "Vedi sotto"
+              ],
+              [
+                "99 km",
+                "Homer Tunnel",
+                "Attesa fino a 20 minuti"
+              ],
+              [
+                "Circa 109 km",
+                "Sentiero The Chasm",
+                "20 minuti, 400 m tra andata e ritorno"
+              ],
+              [
+                "120 km",
+                "Milford Sound / Piopiotahi",
+                "Mezza giornata"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Quali camminate brevi valgono la sosta",
+          "body": [
+            "Se ti fermi solo tre volte, scegli Mirror Lakes, Lake Gunn e The Chasm. Il sentiero dei Mirror Lakes è accessibile in sedia a rotelle ed è al meglio nelle giornate calme, quando le Earl Mountains si specchiano nell'acqua. L'anello del Lake Gunn è quasi tutto in piano, tra faggi rossi fino a una spiaggia di sassi, adatto ai bambini, anche se radici e fango escludono i passeggini. The Chasm ha riaperto ad aprile 2023 in versione più corta: arriva al bordo del Cleddau River senza attraversarlo, quindi cerca le ultime notizie sulla pagina del DOC.",
+            "Se la mattina è bella e hai mezza giornata libera, sali da The Divide lungo il Routeburn Track fino al Key Summit, circa tre ore tra andata e ritorno. Il Lake Marian è una scelta più impegnativa: le cascate sono a 10 minuti dal parcheggio, a 1 km lungo la Hollyford Road sterrata, ma il lago è un'altra ora e 30 su un sentiero ripido e fangoso, per escursionisti allenati ed esperti, e lungo il percorso cresce l'ortica urticante (ongaonga). Le Humboldt Falls, in fondo alla Hollyford Road, sono più facili: 30 minuti tra andata e ritorno."
+          ],
+          "tips": [
+            "Mattine calme per i riflessi",
+            "Il Lake Gunn va bene con i bambini",
+            "Lake Marian: oltre le cascate solo per escursionisti esperti"
+          ]
+        },
+        {
+          "heading": "Campeggi DOC sulla Milford Road",
+          "body": [
+            "Prenota una piazzola DOC per spezzare il viaggio: tutte e sette costano 18 $ ad adulto e 9 $ a bambino a notte, quindi 36 $ in due, e nessuna accetta cani. Serve la prenotazione, non ci sono posti tenuti da parte per chi si presenta senza, e le prenotazioni per lo stesso giorno restano aperte online fino alle 20, se c'è posto. Il <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> (il campeggio libero neozelandese) a meno di 200 m dalla strada non è consentito.",
+            "Scegli Cascade Creek se vuoi le maggiori probabilità di trovare posto e una partenza anticipata per il tunnel. Scegli Totara per un van più grande, e Henry Creek se arrivi tardi da Te Anau. A Kiosk Creek non c'è acqua potabile, quindi portala con te, e Deer Flat si è allagato più volte, il che può chiudere alcune piazzole. Nessuno ha un <a data-guide=\"camping-wastewater-rubbish-new-zealand\">punto di scarico</a>.",
+            "Per dormire a Milford Sound in un mezzo, l'unica possibilità è l'area camper di Milford Sound Lodge: 20 piazzole con corrente per mezzi self-contained (certificati come autosufficienti: bagno fisso, serbatoi per acque chiare e grigie), niente tende né tende da tetto. A dicembre 2026 era tutto prenotato fino a fine marzo 2027, quindi contaci solo se hai prenotato con mesi di anticipo."
+          ],
+          "tips": [
+            "36 $ per due adulti a notte",
+            "Cascade Creek è il più grande",
+            "Prenota prima di lasciare Te Anau"
+          ],
+          "table": {
+            "caption": "Pagine del DOC sui campeggi. Tutti senza corrente, accesso su ghiaia, prenotazione obbligatoria.",
+            "head": [
+              "Campeggio",
+              "Da Te Anau",
+              "Piazzole",
+              "Da sapere prima di prenotare"
+            ],
+            "rows": [
+              [
+                "Henry Creek",
+                "23 km",
+                "30",
+                "Niente fuochi, adatto ai camper"
+              ],
+              [
+                "Walker Creek",
+                "47 km",
+                "5",
+                "Piccolo, accanto alla strada"
+              ],
+              [
+                "Totara",
+                "50 km",
+                "20",
+                "Accoglie mezzi più grandi, c'è segnale telefonico"
+              ],
+              [
+                "Deer Flat",
+                "62 km",
+                "15",
+                "A volte si allaga"
+              ],
+              [
+                "Kiosk Creek",
+                "63 km",
+                "10",
+                "Porta acqua potabile"
+              ],
+              [
+                "Upper Eglinton",
+                "68 km",
+                "3",
+                "Strada non adatta ai mezzi più grandi"
+              ],
+              [
+                "Cascade Creek",
+                "71 km",
+                "140",
+                "Piazzola assegnata o scelta all'arrivo"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Parcheggio e crociere a Milford Sound",
+          "body": [
+            "Metti in conto il parcheggio oltre alla crociera: i parcheggi DOC di Deepwater Basin e Cleddau River costano 3,50 $ ogni mezz’ora o 35 $ per l’intera giornata, con i primi 10 minuti gratis, e si paga con la carta. Sono a circa 20 minuti a piedi dal terminal delle crociere. Il parcheggio più vicino al terminal non è del DOC e costa 10 $ all’ora se arrivi prima delle 15, mentre dopo l’orario costa 5 $ all’ora. Pochi posti gratuiti vicino a Pembroke Drive si riempiono per ordine di arrivo.",
+            "Le tariffe della sola crociera partono da circa 160 $ ad adulto con Pure Milford, 179 $ con Mitre Peak Cruises per due ore e 198,86 $ con Cruise Milford, quindi due adulti pagano più o meno da 320 $ a 400 $ più il parcheggio. Senza crociera, fai il sentiero lungo la riva, circa 30 minuti, oppure sali per il sentiero di 10 minuti dietro il caffè fino al punto panoramico sul Mitre Peak. Se mentre sei lì un <a data-guide=\"earthquake-tsunami-camping-new-zealand\">terremoto</a> è lungo o forte, sali e allontanati dall'acqua."
+          ],
+          "tips": [
+            "Parcheggio DOC a 35 $ al giorno",
+            "Crociere da circa 160 $ ad adulto",
+            "Il sentiero lungo la riva è gratuito"
+          ]
+        },
+        {
+          "heading": "Percorrere la strada in camper",
+          "body": [
+            "Parti da Te Anau con il serbatoio pieno, cibo e strati caldi, perché lungo la strada non ci sono distributori né negozi. I bagni pubblici sono solo a Te Anau, Knobs Flat e Milford Sound, e i <a data-guide=\"camping-wastewater-rubbish-new-zealand\">punti di scarico</a> sono a Te Anau e Manapōuri. Il segnale telefonico è scarso: il DOC indica Te Anau Downs, il campeggio Totara, The Divide e Milford Sound.",
+            "Dopo The Divide la strada si restringe e diventa tortuosa. L'Homer Tunnel è lungo 1,2 km, a 945 m sul livello del mare, con due corsie strette in forte discesa verso Milford e una piazzola di sosta a ogni estremità per i mezzi più grandi. Accendi i fari prima di entrare. Non fermarti tra l'incrocio con la Hollyford Road e The Chasm, una zona a rischio valanghe. Accostati in sicurezza per far passare chi va più veloce.",
+            "In inverno, quando i cartelli lo indicano, i veicoli devono avere o montare le <a data-guide=\"winter-driving-new-zealand-campervan\">catene da neve</a>, e puoi noleggiarle nelle stazioni di servizio di Te Anau. La strada chiude anche per pericolo di valanghe, caduta massi e maltempo, quindi controlla il Journey Planner di NZTA (l'agenzia dei trasporti neozelandese) prima di partire. La nostra guida alla guida invernale spiega cosa portare."
+          ],
+          "tips": [
+            "Fai il pieno a Te Anau",
+            "Non fermarti nella zona a rischio valanghe",
+            "Controlla prima la strada"
+          ]
+        },
+        {
+          "heading": "Guidare da solo o prendere il pullman da Te Anau",
+          "body": [
+            "Guida tu se vuoi fare le camminate e andare al tuo ritmo, e prendi il pullman se non ti fidi del tunnel, della strada d'inverno o di un van a noleggio. La giornata con pullman e crociera di Pure Milford da Te Anau parte da 230 $ ad adulto, contro 160 $ per la sola crociera se guidi, quindi in due si pagano circa 140 $ in più, prima di carburante e parcheggio.",
+            "In ogni caso, dormi a Te Anau la notte prima. La nostra guida al campeggio a Te Anau confronta gli holiday park del paese, e quella sul freedom camping a Te Anau spiega perché il lungolago è vietato. Arrivare da Queenstown in un solo giorno è molto più lungo, quindi leggi la guida alla strada <a data-guide=\"queenstown-to-milford-sound-drive-guide\">da Queenstown a Milford Sound</a> prima di decidere."
+          ],
+          "tips": [
+            "Pullman: niente parcheggio da cercare",
+            "In auto: ti fermi quando vuoi",
+            "Prima dormi a Te Anau"
+          ]
+        },
+        {
+          "heading": "Pianificare la Milford Road con KiwiCamping",
+          "body": [
+            "KiwiCamping mostra sulla mappa i <a data-guide=\"doc-campsites-new-zealand-guide\">campeggi DOC</a> della Milford Road e gli holiday park e i punti di scarico di Te Anau. Metti in un viaggio la notte a Te Anau e il campeggio in ordine di percorso: l'app mostra la distanza tra i due e le previsioni del tempo per ogni tappa, da controllare prima di una strada così.",
+            "L'app non gestisce prenotazioni e non mostra le chiusure stradali, quindi prenota i campeggi con il DOC e controlla NZTA il giorno stesso. È un'app per iPhone."
+          ],
+          "tips": [
+            "Tappe in ordine di percorso",
+            "Previsioni a ogni tappa",
+            "Prenota con il DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Quanto ci vuole in auto da Te Anau a Milford Sound?",
+          "Circa 2-2,5 ore per tratta in auto senza soste, e di più in camper. Il consiglio del DOC è di prevedere 2,5 ore. Con camminate brevi, parcheggio e crociera ci va un'intera giornata."
+        ],
+        [
+          "Si può andare a Milford Sound in camper per conto proprio?",
+          "Sì. La State Highway 94 è condivisa da auto, pullman e camper. Dopo The Divide è stretta e tortuosa, l'Homer Tunnel è ripido e in inverno possono servire le catene. Controlla prima il contratto di noleggio e lo stato della strada."
+        ],
+        [
+          "Si può passare la notte in camper a Milford Sound?",
+          "Solo al Milford Sound Lodge, che ha 20 piazzole con corrente per mezzi self-contained e di solito è al completo da ottobre ad aprile. Altrimenti prenota un campeggio DOC sulla Milford Road, il più vicino è Cascade Creek, a circa 50 km a ritroso."
+        ],
+        [
+          "C'è carburante sulla Milford Road?",
+          "No. Tra Te Anau e Milford Sound non ci sono distributori né negozi, quindi parti da Te Anau con il serbatoio pieno."
+        ],
+        [
+          "Il parcheggio a Milford Sound è gratuito?",
+          "Quasi mai. I parcheggi del DOC costano 3,50 $ ogni mezz'ora o 35 $ al giorno, e quello più vicino al terminal costa 10 $ all'ora prima delle 15. Ci sono pochi posti gratuiti intorno a Pembroke Drive, a 20-30 minuti a piedi dal terminal."
+        ],
+        [
+          "Si può portare il cane a Milford Sound?",
+          "No. Gli animali domestici non sono ammessi nel Parco nazionale del Fiordland, quindi lascia il cane a qualcuno prima di percorrere la strada."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: consigli per il viaggio sulla Milford Road"
+        },
+        {
+          "label": "DOC: area di Milford Sound/Piopiotahi e tariffe dei parcheggi"
+        },
+        {
+          "label": "DOC: brochure della strada da Te Anau a Milford (PDF)"
+        },
+        {
+          "label": "DOC: sentiero Mirror Lakes"
+        },
+        {
+          "label": "DOC: sentiero naturalistico del Lake Gunn"
+        },
+        {
+          "label": "DOC: sentiero del Lake Marian"
+        },
+        {
+          "label": "DOC: sentiero delle Humboldt Falls"
+        },
+        {
+          "label": "DOC: sentiero The Chasm"
+        },
+        {
+          "label": "DOC: campeggio Henry Creek"
+        },
+        {
+          "label": "DOC: campeggio Walker Creek"
+        },
+        {
+          "label": "DOC: campeggio Totara"
+        },
+        {
+          "label": "DOC: campeggio Deer Flat"
+        },
+        {
+          "label": "DOC: campeggio Kiosk Creek"
+        },
+        {
+          "label": "DOC: campeggio Upper Eglinton"
+        },
+        {
+          "label": "DOC: campeggio Cascade Creek"
+        },
+        {
+          "label": "Milford Sound Tourism: parcheggi e consigli di viaggio"
+        },
+        {
+          "label": "Mitre Peak Cruises"
+        },
+        {
+          "label": "Pure Milford: crociere e tour in pullman"
+        },
+        {
+          "label": "Cruise Milford"
+        },
+        {
+          "label": "Milford Sound Lodge: area camper"
+        },
+        {
+          "label": "Milford Sound Lodge: avviso sulle prenotazioni"
+        },
+        {
+          "label": "Journey Planner di NZTA"
         }
       ]
     }

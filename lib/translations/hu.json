@@ -329,7 +329,9 @@
     "camping-in-te-anau": "Ha városi park, Manapouri és Milford Road menti kemping között választanál, a <a>KiwiCamping alkalmazás</a> mindet feltérképezi, és megmutatja az utat mindegyiktől a következő Fiordland-megállódig.",
     "camping-in-twizel": "Ha a Ruataniwha melletti tóparti helyet egy White Horse Hill-i éjszakával akarod összevetni, a <a>KiwiCamping alkalmazás</a> mindkettőt egy térképen mutatja, a twizeli megállóid közötti úttal.",
     "camping-in-dunedin": "Ha a <a>KiwiCamping alkalmazás</a> egy Dunedin-térképen mutatja az összes kempinget, könnyebb választani egy strand, a félsziget vagy a városon kívüli éjszaka között.",
-    "rotorua-to-taupo-drive-guide": "Rendezd sorba a geotermikus megállódat és a taupōi éjszakádat a <a>KiwiCamping alkalmazásban</a>, hogy lásd az egyes szakaszokat és a végponti előrejelzést."
+    "rotorua-to-taupo-drive-guide": "Rendezd sorba a geotermikus megállódat és a taupōi éjszakádat a <a>KiwiCamping alkalmazásban</a>, hogy lásd az egyes szakaszokat és a végponti előrejelzést.",
+    "queenstown-to-te-anau-drive-guide": "Válaszd ki a kingstoni, mavorai vagy te anaui éjszakát, mielőtt elhagyod Queenstownt: a <a>KiwiCamping alkalmazás</a> megmutatja az egyiktől a következőig tartó távolságot.",
+    "te-anau-to-milford-sound-drive-guide": "Told útvonal szerinti sorrendbe a Te Anau-i éjszakádat és egy Milford Road menti kempinget a <a>KiwiCamping alkalmazással</a>, mielőtt elveszted a térerőt a völgyben."
   },
   "pages": {
     "support": {
@@ -47338,6 +47340,572 @@
         },
         {
           "label": "InterCity: busz Rotoruából Taupōba"
+        }
+      ]
+    },
+    "queenstown-to-te-anau-drive-guide": {
+      "title": "Queenstownból Te Anauba 2027: 170 km, megállók, busz és kemping",
+      "description": "Queenstown és Te Anau között nagyjából 170 km, autóval 2 óra az út. Az útvonal Kingstonon és Mossburnön át, hol állj meg, a $75-os buszjegy és hol kempingezz útközben.",
+      "region": "Southland",
+      "imageAlt": "A State Highway 6 egy sziklafal körül kanyarodik a Lake Wakatipu mellett a Devil's Staircase-nél, védőkorláttal, a víz túloldalán hósapkás hegyekkel",
+      "intro": "Queenstown és Te Anau között nagyjából 170 km és 2 óra az út autóval, vagy kicsit több, a State Highway 6, 97 és 94 úton. Nappal menj, hogy lásd a Lake Wakatipu-t, állj meg Kingstonban, és indulás előtt tankolj és vásárolj be Queenstownban. Jármű nélkül a busz $75 felnőttenként. Az utat megszakítandó kempingezz Kingstonban, Lumsdenben, Mossburnben vagy a Mavora Lakesnél.",
+      "sections": [
+        {
+          "heading": "Queenstown és Te Anau távolsága és menetideje autóval",
+          "body": [
+            "Számolj 2 és 2 óra 15 perc között a nagyjából 170 km-re autóval, lakóautóval többel. A Visit Fiordland 2 órát ad meg a pihenőkkel együtt, de városnézés nélkül, így adj hozzá egy órát, ha sétálnál a tó mellett vagy leülnél ebédelni.",
+            "Az út Queenstownból Frankton mellett indul, délnek halad a Lake Wakatipu mentén Kingstonig, majd termőföldek között visz Garstonon és Atholon át Five Riversig. Itt fordulj rá a State Highway 97-re, és Mossburnnél csatlakozz a State Highway 94-hez a nyugati szakaszra Te Anauig. A Lumsdenen átvezető út is odavisz, nagyjából 13 km-rel hosszabb."
+          ],
+          "tips": [
+            "Nagyjából 170 km, 2 óra vagy több",
+            "SH6, SH97, majd SH94",
+            "Tankolj indulás előtt"
+          ],
+          "table": {
+            "caption": "Távolságok és idők Queenstown központjától autóval, az OpenStreetMap-adatokon alapuló OSRM-útvonaltervezésből, 2026. december 23-án számolva, kerekítve.",
+            "head": [
+              "Hely",
+              "Queenstowntól",
+              "Menetidő",
+              "Mi van ott"
+            ],
+            "rows": [
+              [
+                "Kingston",
+                "47 km",
+                "40 perc",
+                "A tó déli vége, nyaralópark, bolt és kávézó"
+              ],
+              [
+                "Garston",
+                "65 km",
+                "55 perc",
+                "Nyilvános WC"
+              ],
+              [
+                "Athol",
+                "76 km",
+                "1 óra",
+                "Nyilvános WC, lodge és nyaralópark"
+              ],
+              [
+                "Five Rivers",
+                "94 km",
+                "1 óra 15 perc",
+                "Letérő a State Highway 97-re"
+              ],
+              [
+                "Mossburn",
+                "113 km",
+                "1 óra 30 perc",
+                "Nyilvános WC"
+              ],
+              [
+                "Te Anau",
+                "171 km",
+                "2 óra 15 perc",
+                "Boltok, üzemanyag és a tó"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A tóparti út Kingstonig",
+          "body": [
+            "Az első 47 km az a szakasz, ahol érdemes lassítani. Frankton után az országút a Lake Wakatipu mentén halad a Remarkables alatt, és a Devil's Staircase néven ismert kanyarok a víz fölé kapaszkodnak, kilátóval a tóra. Az út itt keskeny és kanyargós, ezért csak a kiállókban állj meg, és engedd el a gyorsabb autókat.",
+            "Kingston a tó déli végén fekszik, és természetes első megálló: a <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralóparktól</a> két percre bolt és kávézó van, a partig pedig nagyjából öt perc séta. Télen az árnyékos kanyarokban jég lehet, ezért indulás előtt nézd meg az NZTA Journey Plannerét, és nappal vezess."
+          ],
+          "tips": [
+            "A tó jobbra van dél felé haladva",
+            "Kingston egy kávéra",
+            "Nappal a legjobb"
+          ]
+        },
+        {
+          "heading": "Garston, Athol, Mossburn és The Key",
+          "body": [
+            "Kingstontól délre a tó helyét nyílt völgy veszi át, a települések kicsik, ezért tervezz pihenőket, és ne számíts rá, hogy mindent megtalálsz, amire szükséged van. A Southland District Council nyilvános WC-ket sorol fel Garstonban, Atholban és Mossburnben. Az Around the Mountains kerékpárút Kingstonnál indul, és ezen a vidéken halad át, ezért a falvak körül számíts kerékpárosokra.",
+            "Mossburn után az út nyugatnak halad a termőföldek között The Key felé, majd Te Anauba. Könnyű, nyílt vezetés, épp az a fajta szakasz, ahol a sofőrök elfáradnak, ezért cseréljetek sofőrt, vagy állj meg tíz percre, ha éppen most szálltál le a gépről. Ha most vetted át a bérautót, érdemes előbb elolvasnod a bal oldali közlekedésről szóló útmutatónkat."
+          ],
+          "tips": [
+            "Kingston után kevés a szolgáltatás",
+            "WC Garstonban, Atholban és Mossburnben",
+            "Pihenj, ha most szálltál le a gépről"
+          ]
+        },
+        {
+          "heading": "Hol kempingezz Queenstown és Te Anau között",
+          "body": [
+            "Kingstonban kempingezz, ha egy tóparti éjszakát szeretnél Queenstown közelében, Lumsdenben, ha nem akarsz fizetni, a Mavora Lakesnél pedig, ha erdőt és vizet szeretnél, és jut időd a kavicsútra. A Kingston Top 10 sátrakat és lakóautókat fogad, van <a data-guide=\"camping-wastewater-rubbish-new-zealand\">ürítőállomása</a>, és kutyát előzetes egyeztetéssel enged be. A Mossburn Country Park a State Highway 97 mentén áramos és áram nélküli helyeket kínál egy farmon, szívesen látja a háziállatokat, és 21:30-kor zárja a kapuit.",
+            "Lumsdenben az információs központ melletti zöld terület sátrakat és önellátó vagy nem önellátó járműveket is megenged, bármely 30 napban legfeljebb hét éjszakára, a város más részein viszont csak tanúsítvánnyal rendelkező önellátó járművek maradhatnak, 30 napból három napig. Az önkormányzat 2026. november 20-tól egyeztetett egy új rendeletről, ezért olvasd el a táblát. A <a data-guide=\"freedom-camping-lumsden\">szabad kempingezés Lumsdenben</a> útmutatónkban megtalálod a részleteket, a Queenstown Lakes szabad kempingezési útmutatónk pedig a Queenstown felőli végén lévő parkolókat tárgyalja, köztük a Kingston Roadot.",
+            "A DOC Mavora Lakes kempingjében 60 sátor- és áram nélküli hely van két tó között, $10 felnőttenként és $5 gyerekenként, a kutyákat pórázon kell tartani, és foglalás kell. A State Highway 94 mentén a Centre Hill vagy a Burwood Station letérőtől 39 km kavicsúton lehet megközelíteni, Te Anautól nagyjából másfél óra, ezért inkább két éjszakás tartózkodásra való, mint útközbeni megállóra. Télen nincs csapvíz, és decembertől februárig megtelik."
+          ],
+          "tips": [
+            "Kingston: tóparti nyaralópark",
+            "Lumsden: ingyenes",
+            "Mavora: foglalj, és legyen türelmed"
+          ],
+          "table": {
+            "caption": "Éjszakai lehetőségek útközben két felnőttnek. Kingstonnál a szokásos áramos hely ára szerepel 2027. február 16-ra, a többi a 2026. december 23-i adat.",
+            "head": [
+              "Hol",
+              "Ár két főre",
+              "Eltérés az útvonaltól",
+              "Kutya"
+            ],
+            "rows": [
+              [
+                "Kingston Top 10",
+                "$70 áramos hely éjszakánként",
+                "Az SH6-on",
+                "Egyeztetés szerint"
+              ],
+              [
+                "Lumsden önkormányzati terület",
+                "Ingyenes",
+                "Rövid kitérő Lumsdenen át",
+                "Pórázon"
+              ],
+              [
+                "Mossburn Country Park",
+                "Kérdezd a parkot",
+                "Az SH97-en",
+                "Szívesen látják"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "$20 éjszakánként",
+                "39 km kavicsút",
+                "Pórázon"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Busszal Queenstownból Te Anauba",
+          "body": [
+            "A busz a könnyű választás, ha nem bérelsz járművet: két felnőtt $150-t fizet egy útra a Tracknetnél. A nyári menetrend szerint, 2026. november 25-től 2027. május 1-ig, Queenstownból 7:15-kor, 10:15-kor és 16:30-kor indul Te Anauba, $75 felnőttenként és $45 gyerekenként, és ha foglaláskor kéred, a Queenstown Airportnál is felvesznek. Az <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> is naponta közlekedik, az út nagyjából 2 óra 30 perc a queenstowni Athol Streetről.",
+            "A Tracknet 7:15-ös és 10:15-ös járata Milford Soundig is továbbmegy, $129 felnőttenként Queenstownból. A túrázók ezzel jutnak el a Milford Trackre, a Kepler Trackre és a Routeburn Trackre, és a Tracknet azt tanácsolja, hogy főszezonban legalább két héttel előre foglalj."
+          ],
+          "tips": [
+            "$75 felnőttenként egy útra",
+            "Nyáron naponta három Tracknet-járat",
+            "Foglalj két héttel előre"
+          ]
+        },
+        {
+          "heading": "Amikor megérkezel Te Anauba",
+          "body": [
+            "Egy éjszakával számolj, ne ebédmegállóval, ha ezután Milford Sound jön. A Milford Roadon nagyjából 120 km-rel van följebb, útközben üzemanyag nélkül, és ha Te Anauból indulsz, órákkal korábban odaérsz. Aludás előtt tankolj, és vásárolj élelmiszert a városban.",
+            "A Te Anau kempingezési útmutatónk összehasonlítja a nyaralóparkokat és a DOC kempingeket az áraikkal és a kutyaszabályokkal együtt, a Te Anauból Milford Soundba vezető útmutatónk pedig megállóról megállóra végigvezet a következő szakaszon. Milford Soundot Queenstownból egy nap alatt is meg lehet csinálni, de a DOC azt javasolja, hogy a Queenstownból induló hosszú oda-vissza utat bízd egy buszsofőrre, ahogy a Queenstownból Milford Soundba vezető útmutatónk elmagyarázza. Északról érkezve a <a data-guide=\"christchurch-to-te-anau-drive-guide\">Christchurchből Te Anauba vezető autós utazás</a> a hosszabb utat mutatja be."
+          ],
+          "tips": [
+            "Aludj egyet Milford előtt",
+            "Tankolj",
+            "Nyári éjszakákra foglalj korán"
+          ]
+        },
+        {
+          "heading": "Az út tervezése a KiwiCamping alkalmazásban",
+          "body": [
+            "A KiwiCamping megmutatja a kingstoni és a te anaui <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralóparkokat</a>, a DOC Mavora Lakes kempingjét és az ürítőállomásokat egész Southlandben. Ha a megállóidat útirányban rendezed egy utazásba, megmutatja az egyes párok közötti távolságot és mindegyikhez az előrejelzést.",
+            "Az alkalmazás nem tartalmazza az önkormányzatok <a data-guide=\"freedom-camping-rules-new-zealand\">szabad kempingezési szabályait</a> és az útlezárásokat, ezért nézd meg az önkormányzat oldalát, a táblákat és az NZTA-t. iPhone-alkalmazás."
+          ],
+          "tips": [
+            "Megállók útirányban",
+            "Előrejelzés minden megállóhoz",
+            "A szabályokat a táblán ellenőrizd"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Mennyi idő autóval Queenstownból Te Anauba?",
+          "Autóval nagyjából 2 óra és 2 óra 15 perc között 170 km, városnézési megállók nélkül. Lakóautóval és nyári forgalomban számolj hosszabb idővel."
+        ],
+        [
+          "Van busz Queenstownból Te Anauba?",
+          "Igen. A Tracknet naponta háromszor indít járatot 2026. november 25-től 2027. május 1-ig, Queenstownból 7:15-kor, 10:15-kor és 16:30-kor, $75 felnőttenként és $45 gyerekenként. Az InterCity is naponta közlekedik."
+        ],
+        [
+          "Meg lehet csinálni Te Anaut egynapos kirándulásként Queenstownból?",
+          "Meg lehet, de oda-vissza összesen nagyjából 340 km, több mint négy óra vezetés. Ha tovább mész Milford Soundba, inkább aludj egyet Te Anauban."
+        ],
+        [
+          "Hol kempingezhetsz Queenstown és Te Anau között?",
+          "Kingstonban van egy Top 10 nyaralópark, Lumsdenben egy ingyenes önkormányzati terület rövid kitérővel, Mossburnben egy country park, a DOC Mavora Lakes kempingje pedig a Mossburn utáni úttól letérve található."
+        ],
+        [
+          "Merre menj Queenstownból Te Anauba?",
+          "Menj a State Highway 6-on Five Riversig, a State Highway 97-en Mossburnig, majd a State Highway 94-en. Lumsdenen át nagyjából 13 km-rel hosszabb."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-útvonaltervezés OpenStreetMap-adatokon (számolva 2026. december 23-án)"
+        },
+        {
+          "label": "Visit Fiordland: eljutás Fiordlandbe"
+        },
+        {
+          "label": "DOC: tippek a Milford Roadhoz"
+        },
+        {
+          "label": "Kingston Top 10 Holiday Park"
+        },
+        {
+          "label": "Mossburn Country Park"
+        },
+        {
+          "label": "Around the Mountains: The Lodge Athol and Holiday Park"
+        },
+        {
+          "label": "Around the Mountains: az útvonal áttekintése"
+        },
+        {
+          "label": "Southland District Council: szabad kempingezési helyek"
+        },
+        {
+          "label": "Southland District Council: Lumsden kempingtérkép"
+        },
+        {
+          "label": "DOC: Mavora Lakes kemping"
+        },
+        {
+          "label": "Tracknet: nyári menetrend és viteldíjak 2026-27"
+        },
+        {
+          "label": "Tracknet: Queenstownból Te Anauba"
+        },
+        {
+          "label": "InterCity: busz Queenstownból Te Anauba"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "te-anau-to-milford-sound-drive-guide": {
+      "title": "Te Anau és Milford Sound közötti út 2027: megállók, idő, parkolás és kempingek",
+      "description": "A Te Anau és Milford Sound közötti út 120 km, autóval irányonként 2 és 2,5 óra között. A Milford Road megállói sorrendben, felnőttenként $18 díjú DOC-kempingek, milfordi parkolási díjak és mikor indulj.",
+      "region": "Fiordland",
+      "imageAlt": "Csendes víz a Mirror Lakesnél a Milford Road mellett: tükrözi a felhőket és a sűrű bozótos erdővel borított, meredek Earl Mountainst, a partokon újzélandi lennel",
+      "intro": "A Te Anau és Milford Sound közötti út 120 km a State Highway 94-en, megállók nélkül autóval irányonként 2 és 2,5 óra között. Szánj rá egy egész napot, tankolj tele a városban, és indulj elég korán ahhoz, hogy a hajóút előtt beleférjen a Mirror Lakes, a Lake Gunn séta és az esetleges várakozás a Homer Tunnelnél. Ha útközben akarsz aludni, foglalj egyet a hét DOC-kemping közül, amelyeken a díj felnőttenként $18.",
+      "sections": [
+        {
+          "heading": "Mennyi ideig tart az út, és mikor indulj",
+          "body": [
+            "Számolj irányonként 2 és 2,5 óra között megállók nélkül, lakóautóval pedig többel. A DOC szerint az út tovább tart, mint sok látogató gondolná, ezért a Google vagy más útvonaltervezők becslésénél több időt érdemes hagyni. A Homer Tunnel jelzőlámpái akár 20 percet is hozzáadhatnak.",
+            "A forgalom és a parkolás szempontjából a legzsúfoltabb idő 9:30 és 13:30 között van, főleg októbertől áprilisig, a DOC pedig azt javasolja, hogy a tömeg elkerülése végett 13:30 után érkezz. Ha a hajóutad 15 óra körül indul, legkésőbb 10 órakor indulj el Te Anauból: ez fedezi az utat, egy órát a parkolásra és a terminálig gyaloglásra, valamint nagyjából másfél óra megállót. A hajóra jellemzően az indulás előtt 20 perccel kell bejelentkezni, ezt egyeztesd az üzemeltetővel."
+          ],
+          "tips": [
+            "120 km, irányonként 2 és 2,5 óra között",
+            "Érkezz 13:30 után, kevesebb tömeg lesz",
+            "Számolj egy órával a parkolásra és a bejutásra"
+          ]
+        },
+        {
+          "heading": "Megállók Te Anautól Milford Soundig, sorrendben",
+          "body": [
+            "A Mirror Lakes, a Lake Gunn és a The Chasm szinte mindenkinek megálló, a Key Summit pedig azoknak a gyalogosoknak való, akik fél napot szánnak rá. A távolságok Te Anautól északra haladnak, így a napi kilométer-számlálón könnyen követheted őket.",
+            "A Hollyford Valley feletti Pops View kilátót tartogasd hazafelé. A Monkey Creeknél figyeld a whiót (kék kacsa) és a keákat, de ne etesd őket: az emberi étel árt a keának."
+          ],
+          "tips": [
+            "Mirror Lakes: 10 perc",
+            "Key Summit: oda-vissza nagyjából 3 óra",
+            "Pops View visszafelé"
+          ],
+          "table": {
+            "caption": "Távolságok a Milford Roadon Te Anautól, a DOC autóút-füzete és sétaoldalai alapján.",
+            "head": [
+              "Te Anautól",
+              "Megálló",
+              "Szánt idő"
+            ],
+            "rows": [
+              [
+                "23 km",
+                "Henry Creek, a Lake Te Anau partján",
+                "Gyors körülnézés"
+              ],
+              [
+                "28 km",
+                "Te Anau Downs, innen indulnak a Milford Track hajói",
+                "Gyors körülnézés"
+              ],
+              [
+                "52 km",
+                "Eglinton Valley tájékoztató táblái",
+                "10 perc"
+              ],
+              [
+                "56 km",
+                "Mirror Lakes séta",
+                "10 perc, oda-vissza 400 m"
+              ],
+              [
+                "62 km",
+                "Knobs Flat, mosdók és lavinatájékoztató kiállítás",
+                "10 perc"
+              ],
+              [
+                "Nagyjából 71 km",
+                "Lake Gunn természetjáró séta, a Cascade Creeknél",
+                "45 perc, 1,4 km-es kör"
+              ],
+              [
+                "83 km",
+                "The Divide, a Key Summit felé",
+                "Oda-vissza 3 óra"
+              ],
+              [
+                "85 km",
+                "Pops View",
+                "5 perc"
+              ],
+              [
+                "87 km",
+                "Marian Corner, a Lake Marianhoz vezető elágazás",
+                "Lásd lent"
+              ],
+              [
+                "99 km",
+                "Homer Tunnel",
+                "Legfeljebb 20 perc várakozás"
+              ],
+              [
+                "Nagyjából 109 km",
+                "The Chasm séta",
+                "20 perc, oda-vissza 400 m"
+              ],
+              [
+                "120 km",
+                "Milford Sound / Piopiotahi",
+                "Fél nap"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Melyik rövid séta éri meg a megállót",
+          "body": [
+            "Ha csak háromszor állsz meg, legyen a Mirror Lakes, a Lake Gunn és a The Chasm. A Mirror Lakes kerekesszékkel is járható, és nyugodt napon a legszebb, amikor az Earl Mountains a vízben tükröződik. A Lake Gunn kör többnyire sík, vörös bükkerdőn át vezet egy köves partra, gyerekekkel is jó, bár a gyökerek és a sár miatt babakocsival nem járható. A The Chasm 2023 áprilisában nyílt meg újra rövidebb formában: a Cleddau River széléig visz, anélkül hogy átkelnél rajta, ezért a legfrissebb tudnivalókat nézd meg a DOC oldalán.",
+            "Ha szép a reggel és van egy fél napod, mássz fel a The Divide-tól a Routeburn ösvényen a Key Summitra, oda-vissza nagyjából három óra. A Lake Marian nehezebb választás: a vízesések 10 percre vannak a parkolótól, amely 1 km-re van a burkolatlan Hollyford Roadon, a tó viszont még 1 óra 30 perc meredek, sáros ösvényen át, erős, tapasztalt gyalogosoknak, és az ösvény mentén csalán (ongaonga) nő. A Humboldt Falls, a Hollyford Road túlsó végén, könnyebb: oda-vissza 30 perc."
+          ],
+          "tips": [
+            "Nyugodt reggelek a tükröződésért",
+            "A Lake Gunn gyerekeknek való",
+            "Lake Marian: a vízesésen túl csak gyakorlott túrázóknak"
+          ]
+        },
+        {
+          "heading": "DOC-kempingek a Milford Roadon",
+          "body": [
+            "Foglalj egy DOC-kempinget, hogy két részre oszd az utat: mind a hét felnőttenként $18, gyerekenként $9 éjszakánként, vagyis kettőnek $36, és egyik sem fogad kutyát. Foglalás kell, a foglalás nélkül érkezőknek nem tartanak fenn helyet, és ha van szabad hely, aznapra is lehet online foglalni este 8-ig. Az úttól 200 m-en belül a <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezés</a> nem engedélyezett.",
+            "A Cascade Creeket válaszd, ha a legnagyobb eséllyel akarsz helyet kapni, és korán indulnál az alagút felé. A Totara nagyobb lakóautónak jó, a Henry Creek pedig akkor, ha későn érkezel a városból. A Kiosk Creeknél nincs biztosított ivóvíz, ezért hozz magaddal, a Deer Flatet pedig többször elöntötte a víz, ami miatt egyes helyek lezárhatók. Egyiken sincs <a data-guide=\"camping-wastewater-rubbish-new-zealand\">ürítőállomás</a>.",
+            "Ha magában Milford Soundban akarsz járműben aludni, az egyetlen lehetőség a Milford Sound Lodge lakóautó-parkja: 20 áramos hely önellátó járműveknek, sátrak és tetősátrak nélkül. 2026 decemberében 2027 március végéig teljesen foglalt volt, így csak akkor számíts rá, ha hónapokkal korábban lefoglaltad."
+          ],
+          "tips": [
+            "Két felnőttnek $36 éjszakánként",
+            "A Cascade Creek a legnagyobb",
+            "Foglalj, mielőtt elhagyod Te Anaut"
+          ],
+          "table": {
+            "caption": "A DOC kempingoldalai alapján. Mind áram nélküli, kavicsos megközelítéssel, foglalás kötelező.",
+            "head": [
+              "Kemping",
+              "Te Anautól",
+              "Helyek",
+              "Foglalás előtt jó tudni"
+            ],
+            "rows": [
+              [
+                "Henry Creek",
+                "23 km",
+                "30",
+                "Tűzrakás tilos, lakóautóknak jó"
+              ],
+              [
+                "Walker Creek",
+                "47 km",
+                "5",
+                "Kicsi, az út mellett"
+              ],
+              [
+                "Totara",
+                "50 km",
+                "20",
+                "Nagyobb járművek is jöhetnek, van térerő"
+              ],
+              [
+                "Deer Flat",
+                "62 km",
+                "15",
+                "Időnként elönti a víz"
+              ],
+              [
+                "Kiosk Creek",
+                "63 km",
+                "10",
+                "Hozz ivóvizet"
+              ],
+              [
+                "Upper Eglinton",
+                "68 km",
+                "3",
+                "Az út nagyobb járműveknek nem alkalmas"
+              ],
+              [
+                "Cascade Creek",
+                "71 km",
+                "140",
+                "A helyet kijelölik, vagy érkezéskor választod"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Parkolás és hajóutak Milford Soundnál",
+          "body": [
+            "A hajóút mellett a parkolással is számolj: a DOC Deepwater Basin és Cleddau River parkolói félóránként $3,50 vagy egész napra $35 díjúak, az első 10 perc ingyenes, és kártyával fizetsz. A hajóterminálhoz nagyjából 20 perc gyaloglásra vannak. A terminálhoz közelebbi parkoló nem a DOC-é, és ha 15 óra előtt érkezel, óránként $10 a díja, utána pedig óránként $5. A Pembroke Drive közelében néhány ingyenes hely van, ezek érkezési sorrendben telnek meg.",
+            "A csak hajóútra szóló jegyek felnőttenként nagyjából az alábbi áraknál kezdődnek: a Pure Milfordnál $160, a Mitre Peak Cruisesnál $179 két órára, a Cruise Milfordnál $198,86, így két felnőtt nagyjából $320 és $400 között fizet, plusz a parkolás. Hajóút nélkül sétálj végig a parti sétán, ami nagyjából 30 perc, vagy mássz fel a kávézó mögötti 10 perces kilátóösvényen, ahonnan a Mitre Peakre látni. Ha ott tartózkodva egy <a data-guide=\"earthquake-tsunami-camping-new-zealand\">földrengés</a> hosszú vagy erős, menj felfelé és el a víztől."
+          ],
+          "tips": [
+            "DOC parkolás: $35 egy napra",
+            "Hajóutak felnőttenként nagyjából $160-tól",
+            "A parti séta ingyenes"
+          ]
+        },
+        {
+          "heading": "Az út megtétele lakóautóval",
+          "body": [
+            "Teli tankkal, élelemmel és meleg ruharétegekkel indulj el Te Anauból, mert útközben nincs benzinkút és bolt. Nyilvános mosdó csak Te Anauban, Knobs Flatnél és Milford Soundban van, az <a data-guide=\"camping-wastewater-rubbish-new-zealand\">ürítőállomások</a> pedig Te Anauban és Manapōuriban. A térerő gyenge: a DOC a Te Anau Downst, a Totara kempinget, a The Divide-ot és Milford Soundot említi.",
+            "A The Divide után az út keskenyebb lesz és kanyargós. A Homer Tunnel 1,2 km hosszú, 945 m-rel van a tengerszint felett, két keskeny sávja meredeken lejt Milford felé, mindkét végén kitérővel a nagyobb járműveknek. Belépés előtt kapcsold be a fényszórót. A Hollyford Road elágazása és a The Chasm között ne állj meg, mert lavinaveszélyes terület. Húzódj le biztonságos helyen, hogy a gyorsabb forgalom elhaladhasson.",
+            "Télen, ha a táblák úgy jelzik, a járműveknek <a data-guide=\"winter-driving-new-zealand-campervan\">hólánccal</a> kell rendelkezniük vagy fel kell tenniük, és Te Anau benzinkútjain bérelhetsz is. Az utat lavinaveszély, kőomlás és az időjárás miatt is lezárhatják, ezért indulás előtt nézd meg az NZTA Journey Planner oldalát. Téli vezetési útmutatónk leírja, mit vigyél magaddal."
+          ],
+          "tips": [
+            "Tankolj Te Anauban",
+            "A lavinaveszélyes szakaszon tilos megállni",
+            "Előbb nézd meg az út állapotát"
+          ]
+        },
+        {
+          "heading": "Vezess magad, vagy menj busszal Te Anauból",
+          "body": [
+            "Vezess magad, ha sétálni akarsz és a saját tempódban haladnál, és válaszd a buszt, ha bizonytalan vagy az alagút, a téli út vagy egy bérelt autó miatt. A Pure Milford Te Anauból induló buszos és hajós napja felnőttenként $230-tól kezdődik, míg ha te vezetsz, a hajóút $160, így két főre nagyjából $140 a különbség, a saját üzemanyag és a parkolás nélkül számolva.",
+            "Akárhogy is, a megelőző éjszakát Te Anauban töltsd. A Te Anau kempingezési útmutatónk összehasonlítja a városi nyaralóparkokat, a Te Anau szabad kempingezési útmutatónk pedig elmagyarázza, miért tilos a tópart. Queenstownból egy menetben jönni sokkal hosszabb nap, ezért mielőtt döntesz, nézd meg a <a data-guide=\"queenstown-to-milford-sound-drive-guide\">Queenstown és Milford Sound</a> közötti útvonal útmutatóját."
+          ],
+          "tips": [
+            "Busz: nem kell parkolóhelyet keresni",
+            "Autó: akkor állsz meg, amikor akarsz",
+            "Előbb aludj Te Anauban"
+          ]
+        },
+        {
+          "heading": "A Milford Road tervezése a KiwiCamping alkalmazással",
+          "body": [
+            "A KiwiCamping megjeleníti a térképen a Milford Road menti <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kempingeket</a>, valamint a Te Anau-i nyaralóparkokat és ürítőállomásokat. Ha a Te Anau-i éjszakádat és a kempingedet útvonal szerinti sorrendben beteszed egy utazásba, megmutatja a köztük lévő távolságot és az egyes megállók előrejelzését, amit egy ilyen út előtt érdemes megnézni.",
+            "Az alkalmazás nem fogad foglalásokat és nem mutat útlezárásokat, ezért a kempingeket a DOC-nál foglald, az NZTA oldalát pedig aznap nézd meg. iPhone-alkalmazás."
+          ],
+          "tips": [
+            "Megállók útvonal szerinti sorrendben",
+            "Előrejelzés minden megállónál",
+            "Foglalj a DOC-nál"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Mennyi ideig tart az út Te Anauból Milford Soundig?",
+          "Megállók nélkül autóval irányonként 2 és 2,5 óra között, lakóautóval hosszabb. A DOC azt tanácsolja, számolj 2,5 órával. Rövid sétákkal, parkolással és hajóúttal egész napot kitölt."
+        ],
+        [
+          "El lehet jutni Milford Soundba lakóautóval, saját vezetéssel?",
+          "Igen. A State Highway 94-en autók, buszok és lakóautók osztoznak. A The Divide után keskeny és kanyargós, a Homer Tunnel meredek, télen pedig szükség lehet hóláncra. Előbb nézd meg a bérleti szerződésedet és az út állapotát."
+        ],
+        [
+          "Lehet lakóautóban éjszakázni Milford Soundnál?",
+          "Csak a Milford Sound Lodge-ban, ahol 20 áramos hely van önellátó járműveknek, és októbertől áprilisig jellemzően tele van. Ettől eltekintve foglalj egy DOC-kempinget a Milford Roadon, a legközelebbi a Cascade Creek, nagyjából 50 km-re visszafelé."
+        ],
+        [
+          "Van üzemanyag a Milford Roadon?",
+          "Nem. Te Anau és Milford Sound között nincs benzinkút és bolt, ezért teli tankkal indulj el Te Anauból."
+        ],
+        [
+          "Ingyenes a parkolás Milford Soundnál?",
+          "Többnyire nem. A DOC parkolói félóránként $3,50 vagy naponta $35 díjúak, a terminálhoz közelebbi parkoló pedig 15 óra előtt óránként $10. A Pembroke Drive körül van néhány ingyenes hely, a terminálhoz 20 és 30 perc közötti gyaloglásra."
+        ],
+        [
+          "Elvihetem a kutyámat Milford Soundba?",
+          "Nem. A Fiordland National Parkba háziállat nem vihető, ezért az út előtt hagyd a kutyádat valakinél."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: a Milford Road utazási tippjei"
+        },
+        {
+          "label": "DOC: Milford Sound/Piopiotahi környéke és parkolási díjak"
+        },
+        {
+          "label": "DOC: a Te Anau és Milford közötti autóút füzete (PDF)"
+        },
+        {
+          "label": "DOC: Mirror Lakes séta"
+        },
+        {
+          "label": "DOC: Lake Gunn természetjáró séta"
+        },
+        {
+          "label": "DOC: Lake Marian ösvény"
+        },
+        {
+          "label": "DOC: Humboldt Falls ösvény"
+        },
+        {
+          "label": "DOC: The Chasm séta"
+        },
+        {
+          "label": "DOC: Henry Creek kemping"
+        },
+        {
+          "label": "DOC: Walker Creek kemping"
+        },
+        {
+          "label": "DOC: Totara kemping"
+        },
+        {
+          "label": "DOC: Deer Flat kemping"
+        },
+        {
+          "label": "DOC: Kiosk Creek kemping"
+        },
+        {
+          "label": "DOC: Upper Eglinton kemping"
+        },
+        {
+          "label": "DOC: Cascade Creek kemping"
+        },
+        {
+          "label": "Milford Sound Tourism: parkolás és utazási tippek"
+        },
+        {
+          "label": "Mitre Peak Cruises"
+        },
+        {
+          "label": "Pure Milford: hajóutak és buszos túrák"
+        },
+        {
+          "label": "Cruise Milford"
+        },
+        {
+          "label": "Milford Sound Lodge: lakóautó-park"
+        },
+        {
+          "label": "Milford Sound Lodge: foglalási közlemény"
+        },
+        {
+          "label": "NZTA Journey Planner"
         }
       ]
     }

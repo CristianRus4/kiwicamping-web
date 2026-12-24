@@ -329,7 +329,9 @@
     "camping-in-te-anau": "Kasaba içindeki bir park, Manapouri ya da Milford Road'daki bir kamp arasında seçim yapmak için <a>KiwiCamping uygulaması</a> hepsini haritada gösterir ve her birinden sonraki Fiordland durağınıza sürüşü verir.",
     "camping-in-twizel": "Ruataniwha'daki bir göl alanını White Horse Hill'de bir geceyle karşılaştırmak için <a>KiwiCamping uygulaması</a> ikisini de tek haritada ve Twizel durakları arasındaki sürüşle gösterir.",
     "camping-in-dunedin": "Plaj, yarımada ya da şehir dışı gece arasında seçim yapmak, <a>KiwiCamping uygulaması</a> her kampı Dunedin'in tek bir haritasında gösterdiğinde kolaylaşır.",
-    "rotorua-to-taupo-drive-guide": "Jeotermal durağınızı ve Taupō gecenizi <a>KiwiCamping uygulamasında</a> sıraya koyun; her etabı ve uzak uçtaki hava tahminini görün."
+    "rotorua-to-taupo-drive-guide": "Jeotermal durağınızı ve Taupō gecenizi <a>KiwiCamping uygulamasında</a> sıraya koyun; her etabı ve uzak uçtaki hava tahminini görün.",
+    "queenstown-to-te-anau-drive-guide": "Queenstown'dan ayrılmadan önce bir Kingston, Mavora ya da Te Anau gecesi seçin; <a>KiwiCamping uygulaması</a> her birinden diğerine mesafeyi gösterir.",
+    "te-anau-to-milford-sound-drive-guide": "Vadide kapsama alanını kaybetmeden önce Te Anau gecenizi ve bir Milford Road kamp alanını <a>KiwiCamping uygulaması</a> ile sürüş sırasına dizin."
   },
   "pages": {
     "support": {
@@ -47338,6 +47340,572 @@
         },
         {
           "label": "InterCity: Rotorua'dan Taupō'ya otobüs"
+        }
+      ]
+    },
+    "queenstown-to-te-anau-drive-guide": {
+      "title": "Queenstown'dan Te Anau'ya Yolculuk 2027: 170 km, Duraklar, Otobüs ve Kamp",
+      "description": "Queenstown'dan Te Anau'ya arabayla yaklaşık 170 km ve 2 saat sürer. Kingston ve Mossburn üzerinden rota, nerede durulur, $75'lık otobüs ve yolda nerede kamp yapılır.",
+      "region": "Southland",
+      "imageAlt": "Devil's Staircase'te Lake Wakatipu kıyısında bir kaya yüzeyinin çevresinde kıvrılan State Highway 6: bir korkuluk ve suyun karşısında karla kaplı dağlar var",
+      "intro": "Queenstown'dan Te Anau'ya State Highway 6, 97 ve 94 üzerinden arabayla yaklaşık 170 km ve 2 saat, ya da biraz daha fazla sürer. Lake Wakatipu için gündüz sürün, Kingston'da durun, yola çıkmadan önce Queenstown'da depoyu doldurun ve alışveriş yapın. Aracınız yoksa otobüs yetişkin başına $75'tır. Yolculuğu bölmek için Kingston, Lumsden, Mossburn ya da Mavora Lakes'te kamp yapın.",
+      "sections": [
+        {
+          "heading": "Queenstown'dan Te Anau'ya mesafe ve sürüş süresi",
+          "body": [
+            "Arabayla yaklaşık 170 km için 2 ile 2 saat 15 dakika ayırın, karavanla daha fazla. Visit Fiordland dinlenme molaları dahil 2 saat veriyor ama gezi durakları hariç; gölün kenarında yürümek ya da oturup öğle yemeği yemek istiyorsanız bir saat ekleyin.",
+            "Yol Queenstown'dan Frankton'ı geçerek çıkar, Lake Wakatipu'nun yanında güneye Kingston'a gider, sonra Garston ve Athol üzerinden çiftlik arazisini geçerek Five Rivers'a ulaşır. Orada State Highway 97'ye sapın ve Te Anau'ya batı yönündeki bölüm için Mossburn'de State Highway 94'e katılın. Lumsden üzerinden giden yol da sizi oraya ulaştırır, yaklaşık 13 km daha uzundur."
+          ],
+          "tips": [
+            "Yaklaşık 170 km, 2 saat ve üzeri",
+            "SH6, SH97, sonra SH94",
+            "Yola çıkmadan depoyu doldurun"
+          ],
+          "table": {
+            "caption": "Queenstown merkezinden arabayla mesafe ve süreler, OpenStreetMap verileri üzerinde OSRM rotalamasıyla 23 Aralık 2026'da hesaplanmıştır, yuvarlanmıştır.",
+            "head": [
+              "Yer",
+              "Queenstown'dan",
+              "Sürüş süresi",
+              "Neler var"
+            ],
+            "rows": [
+              [
+                "Kingston",
+                "47 km",
+                "40 dk",
+                "Gölün güney ucu, tatil parkı, dükkân ve kafe"
+              ],
+              [
+                "Garston",
+                "65 km",
+                "55 dk",
+                "Umumi tuvalet"
+              ],
+              [
+                "Athol",
+                "76 km",
+                "1 sa",
+                "Umumi tuvalet, lodge ve tatil parkı"
+              ],
+              [
+                "Five Rivers",
+                "94 km",
+                "1 sa 15 dk",
+                "State Highway 97'ye sapak"
+              ],
+              [
+                "Mossburn",
+                "113 km",
+                "1 sa 30 dk",
+                "Umumi tuvalet"
+              ],
+              [
+                "Te Anau",
+                "171 km",
+                "2 sa 15 dk",
+                "Dükkânlar, yakıt ve göl"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kingston'a göl yolu",
+          "body": [
+            "İlk 47 km yavaşlamaya değer bölümdür. Frankton'ı geçince karayolu Remarkables'ın altında Lake Wakatipu'yu izler ve Devil's Staircase olarak bilinen virajlar gölün üzerinde, göle bakan bir seyir noktasıyla yükselir. Yol burada dar ve kıvrımlıdır; bu yüzden yalnızca yol kenarı cep alanlarında durun ve daha hızlı arabaları geçirin.",
+            "Kingston gölün dibinde yer alır ve doğal ilk duraktır; <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parkına</a> iki dakika mesafede bir dükkân ve kafe vardır, kıyıya yaklaşık beş dakikalık yürüyüş. Kışın gölgeli virajlarda buz olabilir; bu yüzden yola çıkmadan önce NZTA'nın Journey Planner'ına bakın ve kendinize gün ışığı bırakın."
+          ],
+          "tips": [
+            "Güneye giderken göl sağınızda",
+            "Kahve için Kingston",
+            "En iyisi gün ışığı"
+          ]
+        },
+        {
+          "heading": "Garston, Athol, Mossburn ve The Key",
+          "body": [
+            "Kingston'ın güneyinde göl yerini açık vadiye bırakır ve kasabalar küçüktür; bu yüzden molalarınızı planlayın ve ihtiyacınız olan her şeyi bulacağınıza güvenmeyin. Southland District Council Garston, Athol ve Mossburn'da umumi tuvaletler listeler. Around the Mountains Cycle Trail Kingston'da başlar ve bu araziden geçer; köylerin yakınında bisikletçiler görmeyi bekleyin.",
+            "Mossburn'dan sonra yol çiftlik arazisinin içinden batıya, The Key'e ve sonra Te Anau'ya gider. Kolay, açık bir sürüştür; sürücülerin yorulduğu türden bir bölümdür, bu yüzden uçaktan yeni indiyseniz sürücü değiştirin ya da on dakika durun. Kiralık aracı yeni aldıysanız önce sol taraftan sürüş rehberimizi okumanız iyi olur."
+          ],
+          "tips": [
+            "Kingston'dan sonra hizmetler az",
+            "Garston, Athol, Mossburn'da tuvaletler",
+            "Yeni uçtuysanız dinlenin"
+          ]
+        },
+        {
+          "heading": "Queenstown ile Te Anau arasında nerede kamp yapılır",
+          "body": [
+            "Queenstown'a yakın bir göl gecesi için Kingston'da, hiçbir şey ödemeden kalmak için Lumsden'de, doğa ve su istiyorsanız ve çakıl yol için zamanınız varsa Mavora Lakes'te kamp yapın. Kingston Top 10 çadır ve karavan kabul eder, bir <a data-guide=\"camping-wastewater-rubbish-new-zealand\">atık boşaltma istasyonu</a> vardır ve köpekleri önceden anlaşmayla kabul eder. State Highway 97 üzerindeki Mossburn Country Park bir çiftlikte elektrikli ve elektriksiz alanlar sunar, evcil hayvanları karşılar ve kapılarını 21.30'da kapatır.",
+            "Lumsden'de bilgi merkezinin yanındaki yeşil alan, kendi kendine yeterli olsun olmasın çadırlara ve araçlara, her 30 günde en fazla yedi geceye izin verir; kasabanın başka yerlerinde yalnızca sertifikalı kendi kendine yeterli araçlar 30 günde üç gün kalabilir. Belediye 20 Kasım 2026'dan itibaren yeni bir yönetmelik için görüş alıyordu, bu yüzden tabelayı okuyun. <a data-guide=\"freedom-camping-lumsden\">Lumsden'de serbest kamp</a> rehberimizde ayrıntılar var, Queenstown Lakes serbest kamp rehberimiz de Queenstown ucundaki otoparkları, Kingston Road dahil, kapsar.",
+            "DOC'un Mavora Lakes kamp alanında iki göl arasında 60 çadır ve elektriksiz alan vardır; yetişkin başına $10, çocuk başına $5, köpekler tasmalı ve rezervasyon zorunludur. State Highway 94 üzerindeki Centre Hill ya da Burwood Station sapağından 39 km çakıl yoldur, Te Anau'dan yaklaşık bir buçuk saat; bu yüzden ara durak olmaktan çok iki gecelik konaklamaya uygundur. Kışın musluk suyu yoktur ve Aralık'tan Şubat'a kadar dolar."
+          ],
+          "tips": [
+            "Kingston: göl kenarı tatil parkı",
+            "Lumsden: ücretsiz",
+            "Mavora: rezervasyon yapın ve sabırlı olun"
+          ],
+          "table": {
+            "caption": "Yol üzerindeki konaklama seçenekleri, iki yetişkin için. Kingston, 16 Şubat 2027 için olağan elektrikli alan fiyatıdır; diğerleri 23 Aralık 2026'da görüldüğü gibidir.",
+            "head": [
+              "Nerede",
+              "İki kişi için maliyet",
+              "Rotadan sapma",
+              "Köpekler"
+            ],
+            "rows": [
+              [
+                "Kingston Top 10",
+                "Geceliği $70 elektrikli alan",
+                "SH6 üzerinde",
+                "Anlaşmayla"
+              ],
+              [
+                "Lumsden belediye alanı",
+                "Ücretsiz",
+                "Lumsden üzerinden kısa sapma",
+                "Tasmalı"
+              ],
+              [
+                "Mossburn Country Park",
+                "Parka sorun",
+                "SH97 üzerinde",
+                "Kabul edilir"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "Geceliği $20",
+                "39 km çakıl yol",
+                "Tasmalı"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Queenstown'dan Te Anau'ya otobüsle",
+          "body": [
+            "Araç kiralamıyorsanız otobüs kolay seçimdir: iki yetişkin Tracknet ile tek yön $150 öder. 25 Kasım 2026'dan 1 Mayıs 2027'ye kadar geçerli yaz tarifesi Queenstown'dan Te Anau'ya 07.15, 10.15 ve 16.30'da kalkar; yetişkin başına $75, çocuk başına $45, rezervasyon sırasında seçerseniz Queenstown Airport'tan alınış da vardır. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> de her gün çalışır, Queenstown'daki Athol Street'ten yaklaşık 2 saat 30 dakikalık bir yolculuk.",
+            "Tracknet'in 07.15 ve 10.15 seferleri Queenstown'dan yetişkin başına $129 karşılığında Milford Sound'a da bağlanır. Patika yürüyüşçüleri bunu Milford, Kepler ve Routeburn patikalarına ulaşmak için kullanır ve Tracknet yoğun sezonda en az iki hafta önceden rezervasyon yapmayı önerir."
+          ],
+          "tips": [
+            "Tek yön yetişkin başına $75",
+            "Yazın günde üç Tracknet seferi",
+            "İki hafta önceden rezervasyon yapın"
+          ]
+        },
+        {
+          "heading": "Te Anau'ya vardığınızda",
+          "body": [
+            "Sırada Milford Sound varsa öğle molası değil, bir gece planlayın. Milford Road boyunca yaklaşık 120 km daha ileridedir ve yolda yakıt yoktur; Te Anau'dan başlamak sizi oraya saatler önce ulaştırır. Uyumadan önce depoyu doldurun ve kasabadan yiyecek alın.",
+            "Te Anau'da kamp rehberimiz tatil parklarını ve DOC kamplarını fiyatları ve köpek kurallarıyla karşılaştırır, Te Anau'dan Milford Sound'a yolculuk rehberimiz de bir sonraki etabı durak durak anlatır. Milford Sound'u Queenstown'dan tek günde yapmak mümkündür, ama DOC Queenstown'dan uzun gidiş dönüş sürüşünü bir otobüs şoförüne bırakmayı önerir; Queenstown'dan Milford Sound'a yolculuk rehberimiz bunu açıklar. Kuzeyden geliyorsanız <a data-guide=\"christchurch-to-te-anau-drive-guide\">Christchurch'ten Te Anau'ya yol gezisi</a> daha uzun sürüşü kapsar."
+          ],
+          "tips": [
+            "Milford'dan önceki geceyi burada geçirin",
+            "Depoyu doldurun",
+            "Yaz geceleri için erken rezervasyon yapın"
+          ]
+        },
+        {
+          "heading": "KiwiCamping'de sürüşü planlama",
+          "body": [
+            "KiwiCamping, Kingston ve Te Anau'daki <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parklarını</a>, DOC'un Mavora Lakes kamp alanını ve Southland genelindeki atık boşaltma istasyonlarını haritalar. Duraklarınızı sürüş sırasına göre bir gezide toplayın; her çift arasındaki mesafeyi ve her durak için hava tahminini gösterir.",
+            "Uygulama belediyelerin <a data-guide=\"freedom-camping-rules-new-zealand\">serbest kamp kurallarını</a> ya da yol kapanmalarını içermez; bu yüzden belediyenin sayfasına, tabelalara ve NZTA'ya bakın. Bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Duraklar sürüş sırasında",
+            "Her durakta hava tahmini",
+            "Kuralları tabelada kontrol edin"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Queenstown'dan Te Anau'ya arabayla ne kadar sürer?",
+          "Gezi durakları olmadan 170 km için arabayla yaklaşık 2 ile 2 saat 15 dakika. Karavanla ve yaz trafiğinde daha uzun süre ayırın."
+        ],
+        [
+          "Queenstown'dan Te Anau'ya otobüs var mı?",
+          "Evet. Tracknet 25 Kasım 2026'dan 1 Mayıs 2027'ye kadar günde üç sefer yapar; Queenstown'dan 07.15, 10.15 ve 16.30'da kalkar, yetişkin başına $75, çocuk başına $45. InterCity de günlük sefer işletir."
+        ],
+        [
+          "Te Anau'yu Queenstown'dan günübirlik gezi olarak yapabilir misiniz?",
+          "Yapabilirsiniz, ama gidiş dönüş yaklaşık 340 km, yani dört saatten fazla sürüş demektir. Milford Sound'a devam edecekseniz bunun yerine geceyi Te Anau'da geçirin."
+        ],
+        [
+          "Queenstown ile Te Anau arasında nerede kamp yapabilirsiniz?",
+          "Kingston'da bir Top 10 tatil parkı vardır, Lumsden'de kısa bir sapmayla ulaşılan ücretsiz bir belediye alanı bulunur, Mossburn'da bir country park vardır ve DOC'un Mavora Lakes kamp alanı Mossburn'u geçince yoldan ayrılır."
+        ],
+        [
+          "Queenstown'dan Te Anau'ya hangi yoldan gitmelisiniz?",
+          "Five Rivers'a kadar State Highway 6'yı, Mossburn'a kadar State Highway 97'yi, sonra State Highway 94'ü izleyin. Lumsden üzerinden gitmek yaklaşık 13 km daha uzundur."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rotalaması (23 Aralık 2026'da hesaplandı)"
+        },
+        {
+          "label": "Visit Fiordland: Fiordland'a ulaşım"
+        },
+        {
+          "label": "DOC: Milford Road yolculuk ipuçları"
+        },
+        {
+          "label": "Kingston Top 10 Holiday Park"
+        },
+        {
+          "label": "Mossburn Country Park"
+        },
+        {
+          "label": "Around the Mountains: The Lodge Athol and Holiday Park"
+        },
+        {
+          "label": "Around the Mountains: patika genel bakışı"
+        },
+        {
+          "label": "Southland District Council: serbest kamp yerleri"
+        },
+        {
+          "label": "Southland District Council: Lumsden kamp haritası"
+        },
+        {
+          "label": "DOC: Mavora Lakes Campsite"
+        },
+        {
+          "label": "Tracknet: 2026-27 yaz tarifesi ve ücretler"
+        },
+        {
+          "label": "Tracknet: Queenstown'dan Te Anau'ya"
+        },
+        {
+          "label": "InterCity: Queenstown'dan Te Anau'ya otobüs"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "te-anau-to-milford-sound-drive-guide": {
+      "title": "Te Anau'dan Milford Sound'a Yolculuk 2027: Duraklar, Süre, Park ve Kamp Alanları",
+      "description": "Te Anau ile Milford Sound arası 120 km, arabayla her yöne yaklaşık 2 ile 2,5 saat. Milford Road durakları sırasıyla, yetişkin başı $18 olan DOC kamp alanları, park ücretleri ve ne zaman yola çıkılır.",
+      "region": "Fiordland",
+      "imageAlt": "Milford Road kenarındaki Mirror Lakes'te bulutu ve dik, ormanla kaplı Earl Mountains'ı yansıtan durgun su; kıyılarda keten otları",
+      "intro": "Te Anau'dan Milford Sound'a yolculuk State Highway 94 üzerinde 120 km'dir; duraksız arabayla her yöne yaklaşık 2 ile 2,5 saat sürer. Güne tamamını ayırın, kasabada depoyu doldurun ve tekne turundan önce Mirror Lakes, Lake Gunn yürüyüşü ve Homer Tunnel'daki olası bekleme için yeterince erken yola çıkın. Yolda geceyi geçirmek için yetişkin başı $18 olan yedi DOC kamp alanından birini rezerve edin.",
+      "sections": [
+        {
+          "heading": "Yolculuk ne kadar sürer ve ne zaman yola çıkılır",
+          "body": [
+            "Duraksız her yöne yaklaşık 2 ile 2,5 saat ayırın, karavanla daha fazla. DOC, yolculuğun birçok ziyaretçinin beklediğinden uzun sürdüğünü ve Google ya da diğer yolculuk planlayıcılarının önerdiğinden daha fazla zaman ayırmanız gerektiğini söyler. Homer Tunnel'ın trafik ışıkları 20 dakikaya kadar ekleyebilir.",
+            "Trafik ve park için en yoğun zaman, çoğunlukla Ekim'den Nisan'a kadar, 09.30 ile 13.30 arasıdır; DOC kalabalıktan kaçınmak için 13.30'dan sonra varmanızı önerir. Saat 15.00 civarındaki bir tekne turu için Te Anau'dan 10.00'a kadar yola çıkın: bu, sürüşü, park etmek ve terminale yürümek için bir saati ve yaklaşık bir buçuk saatlik durakları karşılar. Tekne turu girişi genellikle kalkıştan 20 dakika önce yapılır; bu yüzden işletmecinizle doğrulayın."
+          ],
+          "tips": [
+            "120 km, her yöne yaklaşık 2 ile 2,5 saat",
+            "Daha az kalabalık için 13.30'dan sonra varın",
+            "Park etmek ve yürümek için bir saat ayırın"
+          ]
+        },
+        {
+          "heading": "Te Anau'dan Milford Sound'a duraklar, sırasıyla",
+          "body": [
+            "Mirror Lakes, Lake Gunn ve The Chasm hemen herkesin durağıdır; Key Summit ise yarım günü olan yürüyüşçüler içindir. Mesafeler Te Anau'dan kuzeye doğru ilerler; böylece kilometre sayacınızla işaretleyebilirsiniz.",
+            "Hollyford Valley'e bakan Pops View seyir noktasını dönüş yolu için bırakın. Monkey Creek'te whio (mavi ördek) ve kea'ya dikkat edin ve onları beslemeyin: insan yiyeceği kea'ya zarar verir."
+          ],
+          "tips": [
+            "Mirror Lakes: 10 dakika",
+            "Key Summit: gidiş dönüş yaklaşık 3 saat",
+            "Pops View dönüşte"
+          ],
+          "table": {
+            "caption": "Te Anau'dan Milford Road boyunca mesafeler, DOC'un karayolu broşüründen ve yürüyüş sayfalarından.",
+            "head": [
+              "Te Anau'dan",
+              "Durak",
+              "Ayrılacak süre"
+            ],
+            "rows": [
+              [
+                "23 km",
+                "Henry Creek, Lake Te Anau kıyısında",
+                "Kısa bir bakış"
+              ],
+              [
+                "28 km",
+                "Te Anau Downs, Milford patikası teknelerinin kalktığı yer",
+                "Kısa bir bakış"
+              ],
+              [
+                "52 km",
+                "Eglinton Valley bilgi panoları",
+                "10 dakika"
+              ],
+              [
+                "56 km",
+                "Mirror Lakes yürüyüşü",
+                "10 dakika, gidiş dönüş 400 m"
+              ],
+              [
+                "62 km",
+                "Knobs Flat, tuvaletler ve çığ sergileri",
+                "10 dakika"
+              ],
+              [
+                "Yaklaşık 71 km",
+                "Lake Gunn doğa yürüyüşü, Cascade Creek yanında",
+                "45 dakika, 1,4 km'lik döngü"
+              ],
+              [
+                "83 km",
+                "The Divide, Key Summit için",
+                "Gidiş dönüş 3 saat"
+              ],
+              [
+                "85 km",
+                "Pops View",
+                "5 dakika"
+              ],
+              [
+                "87 km",
+                "Marian Corner, Lake Marian'a ayrılan yol",
+                "Aşağıya bakın"
+              ],
+              [
+                "99 km",
+                "Homer Tunnel",
+                "20 dakikaya kadar bekleme"
+              ],
+              [
+                "Yaklaşık 109 km",
+                "The Chasm yürüyüşü",
+                "20 dakika, gidiş dönüş 400 m"
+              ],
+              [
+                "120 km",
+                "Milford Sound / Piopiotahi",
+                "Yarım gün"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hangi kısa yürüyüşler durmaya değer",
+          "body": [
+            "Yalnızca üç kez duracaksanız Mirror Lakes, Lake Gunn ve The Chasm olsun. Mirror Lakes tekerlekli sandalyeyle erişilebilir ve Earl Mountains'ın suya yansıdığı sakin bir günde en güzeldir. Lake Gunn döngüsü çoğunlukla düzdür, kırmızı kayın ormanından taşlı bir plaja uzanır ve çocuklarla iyidir; ancak kökler ve çamur bebek arabalarını engeller. The Chasm Nisan 2023'te daha kısa bir biçimde yeniden açıldı ve Cleddau River'ın kenarına nehri geçmeden ulaşır; bu yüzden en son durum için DOC'un sayfasına bakın.",
+            "Güzel bir sabahınız ve yarım gün boş vaktiniz varsa The Divide'dan Routeburn patikası boyunca Key Summit'e tırmanın; gidiş dönüş yaklaşık üç saat sürer. Lake Marian daha zor bir seçimdir: şelaleler, asfaltsız Hollyford Road'da 1 km içeride bulunan otoparktan 10 dakikadır, ancak göl, formda ve deneyimli yürüyüşçüler için dik ve çamurlu bir patikada 1 saat 30 dakika daha uzaktadır ve patika boyunca ısırgan otu (ongaonga) yetişir. Hollyford Road'un uzak ucundaki Humboldt Falls, gidiş dönüş 30 dakikalık daha kolay bir yürüyüştür."
+          ],
+          "tips": [
+            "Yansımalar için sakin sabahlar",
+            "Lake Gunn çocuklara uygun",
+            "Lake Marian: şelalenin ötesi yalnızca doğa yürüyüşçülerine"
+          ]
+        },
+        {
+          "heading": "Milford Road üzerindeki DOC kamp alanları",
+          "body": [
+            "Yolculuğu bölmek için bir DOC alanı rezerve edin: yedisi de geceliği yetişkin başı $18 ve çocuk başı $9'dır, yani iki kişi için $36, ve hiçbiri köpek kabul etmez. Rezervasyon gerekir, rezervasyonsuz gelenler için yer ayrılmaz ve yer varsa aynı gün rezervasyonları çevrimiçi 20.00'ye kadar açıktır. Yolun 200 m yakınında <a data-guide=\"freedom-camping-new-zealand-guide\">serbest kamp</a> yapmak yasaktır.",
+            "Yer bulma şansınızın en yüksek olmasını ve tünel için erken başlamayı istiyorsanız Cascade Creek'i seçin. Daha büyük bir karavan için Totara'yı, kasabadan geç geliyorsanız Henry Creek'i seçin. Kiosk Creek'te içme suyu sağlanmaz; bu yüzden kendi suyunuzu getirin. Deer Flat defalarca su altında kaldı ve bu bazı alanları kapatabilir. Hiçbirinde <a data-guide=\"camping-wastewater-rubbish-new-zealand\">atık boşaltma istasyonu</a> yoktur.",
+            "Milford Sound'un kendisinde bir araçta geceyi geçirmenin tek seçeneği Milford Sound Lodge'un karavan parkıdır: kendi kendine yeten araçlar için 20 elektrikli alan; çadır ya da çatı çadırı yoktur. Aralık 2026'da Mart 2027 sonuna kadar tamamen doluydu; bu yüzden buna yalnızca aylar önce rezerve ettiyseniz güvenin."
+          ],
+          "tips": [
+            "Geceliği iki yetişkin için $36",
+            "Cascade Creek en büyüğüdür",
+            "Te Anau'dan ayrılmadan önce rezerve edin"
+          ],
+          "table": {
+            "caption": "DOC kamp alanı sayfaları. Hepsi elektriksiz, çakıllı erişim, rezervasyon gerekli.",
+            "head": [
+              "Kamp alanı",
+              "Te Anau'dan",
+              "Alanlar",
+              "Rezerve etmeden önce bilin"
+            ],
+            "rows": [
+              [
+                "Henry Creek",
+                "23 km",
+                "30",
+                "Ateş yakılmaz, karavanlara uygun"
+              ],
+              [
+                "Walker Creek",
+                "47 km",
+                "5",
+                "Küçük, yolun kenarında"
+              ],
+              [
+                "Totara",
+                "50 km",
+                "20",
+                "Daha büyük araçları alır, telefon çeker"
+              ],
+              [
+                "Deer Flat",
+                "62 km",
+                "15",
+                "Zaman zaman su altında kalır"
+              ],
+              [
+                "Kiosk Creek",
+                "63 km",
+                "10",
+                "İçme suyu getirin"
+              ],
+              [
+                "Upper Eglinton",
+                "68 km",
+                "3",
+                "Yol büyük araçlara uygun değil"
+              ],
+              [
+                "Cascade Creek",
+                "71 km",
+                "140",
+                "Alan varışta atanır ya da seçilir"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Milford Sound'da park ve tekne turları",
+          "body": [
+            "Tekne turunun yanı sıra park için de bütçe ayırın: DOC'un Deepwater Basin ve Cleddau River otoparkları yarım saat için $3,50 ya da tüm gün için $35'tır; ilk 10 dakika ücretsizdir ve kartla ödersiniz. Bunlar tekne turu terminaline yaklaşık 20 dakikalık yürüme mesafesindedir. Terminale daha yakın otopark DOC'a ait değildir ve 15.00'ten önce gelirseniz saat başı $10, sonra saat başı $5 alır. Pembroke Drive yakınındaki birkaç ücretsiz yer ilk gelen alır esasıyla dolar.",
+            "Yalnızca tekne turu fiyatları Pure Milford ile yetişkin başı yaklaşık $160'dan, Mitre Peak Cruises ile iki saatlik tur için $179'dan ve Cruise Milford ile $198,86'dan başlar; bu yüzden iki yetişkin park ücretine ek olarak yaklaşık $320 ile $400 arası öder. Tekne turu yapmadan Kıyı yürüyüşünü yapın, yaklaşık 30 dakika, ya da Mitre Peak manzarası için kafenin arkasındaki 10 dakikalık seyir noktası patikasına tırmanın. Orada bulunurken bir <a data-guide=\"earthquake-tsunami-camping-new-zealand\">deprem</a> uzun ya da şiddetliyse sudan uzağa ve yukarıya çıkın."
+          ],
+          "tips": [
+            "DOC parkı günlüğü $35",
+            "Tekne turları yetişkin başı yaklaşık $160'dan",
+            "Kıyı yürüyüşü ücretsiz"
+          ]
+        },
+        {
+          "heading": "Yolu karavanla sürmek",
+          "body": [
+            "Te Anau'dan dolu depo, yiyecek ve sıcak katmanlarla ayrılın, çünkü yolda akaryakıt istasyonu ya da dükkân yoktur. Genel tuvaletler yalnızca Te Anau, Knobs Flat ve Milford Sound'dadır, <a data-guide=\"camping-wastewater-rubbish-new-zealand\">atık boşaltma istasyonları</a> ise Te Anau ve Manapōuri'dedir. Telefon çekimi zayıftır: DOC Te Anau Downs, Totara kamp alanı, The Divide ve Milford Sound'u sayar.",
+            "The Divide'dan sonra yol daralır ve kıvrılır. Homer Tunnel 1,2 km uzunluğunda ve deniz seviyesinden 945 m yüksekliktedir; Milford'a doğru dik inen iki dar şeridi vardır ve her iki ucunda daha büyük araçlar için bir geçiş bölmesi bulunur. İçeri girmeden önce farlarınızı yakın. Hollyford Road kavşağı ile The Chasm arasında durmayın, orası bir çığ bölgesidir. Daha hızlı trafiğin geçmesi için güvenli bir yerde kenara çekin.",
+            "Kışın, tabelalar öyle diyorsa, araçlar <a data-guide=\"winter-driving-new-zealand-campervan\">kar zinciri</a> taşımalı ya da takmalıdır ve bunları Te Anau'daki akaryakıt istasyonlarından kiralayabilirsiniz. Yol ayrıca çığ tehlikesi, kaya düşmesi ve hava nedeniyle kapanır; bu yüzden yola çıkmadan önce NZTA Journey Planner'a bakın. Kış sürüşü rehberimiz neleri yanınıza almanız gerektiğini anlatır."
+          ],
+          "tips": [
+            "Te Anau'da depoyu doldurun",
+            "Çığ bölgesinde durmak yasak",
+            "Önce yolu kontrol edin"
+          ]
+        },
+        {
+          "heading": "Kendiniz sürün ya da Te Anau'dan otobüse binin",
+          "body": [
+            "Yürüyüşleri ve kendi temponuzu istiyorsanız kendiniz sürün; tünel, kış yolu ya da kiralık karavan konusunda emin değilseniz otobüsü tercih edin. Pure Milford'un Te Anau'dan otobüs ve tekne turu günü yetişkin başı $230'dan başlar; kendiniz sürerseniz tekne turu $160'dır, bu yüzden iki kişi kendi yakıtınız ve park ücretinizden önce yaklaşık $140 daha fazla öder.",
+            "Hangi yolu seçerseniz seçin, bir önceki geceyi Te Anau'da geçirin. Te Anau'da kamp rehberimiz kasabadaki tatil parklarını karşılaştırır, Te Anau'da serbest kamp rehberimiz ise göl kıyısının neden yasak olduğunu açıklar. Queenstown'dan tek seferde gelmek çok daha uzun bir gündür; bu yüzden karar vermeden önce <a data-guide=\"queenstown-to-milford-sound-drive-guide\">Queenstown'dan Milford Sound'a</a> yolculuk rehberine bakın."
+          ],
+          "tips": [
+            "Otobüs: park yeri aramak yok",
+            "Kendi aracınız: istediğinizde durun",
+            "Önce Te Anau'da kalın"
+          ]
+        },
+        {
+          "heading": "Milford Road'u KiwiCamping'de planlamak",
+          "body": [
+            "KiwiCamping, Milford Road üzerindeki <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanlarını</a> ve Te Anau'daki tatil parklarını ile atık boşaltma istasyonlarını haritada gösterir. Te Anau gecenizi ve kamp alanınızı sürüş sırasına göre bir gezide toplayın; uygulama aralarındaki mesafeyi ve her durak için hava tahminini gösterir, böyle bir yoldan önce bakmaya değer.",
+            "Uygulama rezervasyon almaz ve yol kapanmalarını göstermez; bu yüzden kamp alanlarını DOC'tan rezerve edin ve o gün NZTA'ya bakın. Bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Duraklar sürüş sırasıyla",
+            "Her durakta hava tahmini",
+            "DOC'tan rezerve edin"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Te Anau'dan Milford Sound'a arabayla ne kadar sürer?",
+          "Duraksız arabayla her yöne yaklaşık 2 ile 2,5 saat, karavanla daha uzun. DOC'un tavsiyesi 2,5 saat ayırmaktır. Kısa yürüyüşler, park ve bir tekne turuyla tam bir gün dolar."
+        ],
+        [
+          "Milford Sound'a karavanla kendiniz sürebilir misiniz?",
+          "Evet. State Highway 94'ü arabalar, otobüsler ve karavanlar paylaşır. The Divide'dan sonra dar ve kıvrımlıdır, Homer Tunnel diktir ve kışın zincir gerekebilir. Önce kiralama sözleşmenizi ve yol durumunu kontrol edin."
+        ],
+        [
+          "Milford Sound'da karavanla geceleyebilir misiniz?",
+          "Yalnızca Milford Sound Lodge'da; orada kendi kendine yeten araçlar için 20 elektrikli alan vardır ve Ekim'den Nisan'a kadar genellikle doludur. Aksi halde Milford Road üzerindeki bir DOC kamp alanını rezerve edin; en yakını yaklaşık 50 km geride Cascade Creek'tir."
+        ],
+        [
+          "Milford Road'da akaryakıt var mı?",
+          "Hayır. Te Anau ile Milford Sound arasında akaryakıt istasyonu ya da dükkân yoktur; bu yüzden Te Anau'dan dolu depoyla ayrılın."
+        ],
+        [
+          "Milford Sound'da park ücretsiz mi?",
+          "Çoğunlukla hayır. DOC otoparkları yarım saat için $3,50 ya da gün için $35'tır; terminale daha yakın otopark 15.00'ten önce saat başı $10'dır. Pembroke Drive çevresinde, terminale 20 ile 30 dakika yürüme mesafesinde birkaç ücretsiz yer vardır."
+        ],
+        [
+          "Milford Sound'a köpek götürebilir misiniz?",
+          "Hayır. Fiordland National Park'ta evcil hayvanlara izin verilmez; bu yüzden yola çıkmadan önce köpeğinizi bir bakıcıya bırakın."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Milford Road yolculuk ipuçları"
+        },
+        {
+          "label": "DOC: Milford Sound/Piopiotahi bölgesi ve park ücretleri"
+        },
+        {
+          "label": "DOC: Te Anau'dan Milford'a karayolu broşürü (PDF)"
+        },
+        {
+          "label": "DOC: Mirror Lakes yürüyüşü"
+        },
+        {
+          "label": "DOC: Lake Gunn doğa yürüyüşü"
+        },
+        {
+          "label": "DOC: Lake Marian patikası"
+        },
+        {
+          "label": "DOC: Humboldt Falls patikası"
+        },
+        {
+          "label": "DOC: The Chasm yürüyüşü"
+        },
+        {
+          "label": "DOC: Henry Creek kamp alanı"
+        },
+        {
+          "label": "DOC: Walker Creek kamp alanı"
+        },
+        {
+          "label": "DOC: Totara kamp alanı"
+        },
+        {
+          "label": "DOC: Deer Flat kamp alanı"
+        },
+        {
+          "label": "DOC: Kiosk Creek kamp alanı"
+        },
+        {
+          "label": "DOC: Upper Eglinton kamp alanı"
+        },
+        {
+          "label": "DOC: Cascade Creek kamp alanı"
+        },
+        {
+          "label": "Milford Sound Tourism: park ve seyahat ipuçları"
+        },
+        {
+          "label": "Mitre Peak Cruises"
+        },
+        {
+          "label": "Pure Milford: tekne turları ve otobüs turları"
+        },
+        {
+          "label": "Cruise Milford"
+        },
+        {
+          "label": "Milford Sound Lodge: karavan parkı"
+        },
+        {
+          "label": "Milford Sound Lodge: rezervasyon duyurusu"
+        },
+        {
+          "label": "NZTA Journey Planner"
         }
       ]
     }

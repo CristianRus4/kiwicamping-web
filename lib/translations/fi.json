@@ -329,7 +329,9 @@
     "camping-in-te-anau": "Jos haluat valita kaupungin puiston, Manapourin ja Milford Roadin leirin väliltä, <a>KiwiCamping-sovellus</a> näyttää ne kaikki kartalla sekä ajomatkan kustakin seuraavalle Fiordlandin pysähdyspaikallesi.",
     "camping-in-twizel": "Jos haluat verrata Ruataniwhan järvipaikkaa yöhön White Horse Hillillä, <a>KiwiCamping-sovellus</a> näyttää molemmat samalla kartalla ja Twizelin pysäkkiesi välisen ajomatkan.",
     "camping-in-dunedin": "Rannan, niemimaan tai kaupungin ulkopuolisen yön valinta helpottuu, kun <a>KiwiCamping-sovellus</a> näyttää jokaisen leirintäpaikan yhdellä Dunedinin kartalla.",
-    "rotorua-to-taupo-drive-guide": "Järjestä geoterminen pysähdyksesi ja Taupōn yösi <a>KiwiCamping-sovelluksessa</a>, niin näet jokaisen osuuden ja sääennusteen päätepisteessä."
+    "rotorua-to-taupo-drive-guide": "Järjestä geoterminen pysähdyksesi ja Taupōn yösi <a>KiwiCamping-sovelluksessa</a>, niin näet jokaisen osuuden ja sääennusteen päätepisteessä.",
+    "queenstown-to-te-anau-drive-guide": "Valitse yö Kingstonissa, Mavora Lakesilla tai Te Anaussa ennen kuin lähdet Queenstownista, ja katso <a>KiwiCamping-sovelluksesta</a> etäisyys kustakin seuraavaan.",
+    "te-anau-to-milford-sound-drive-guide": "Järjestä yösi Te Anaussa ja Milford Roadin leirintäalue ajojärjestykseen <a>KiwiCamping-sovelluksella</a>, ennen kuin kuuluvuus katoaa laaksossa."
   },
   "pages": {
     "support": {
@@ -47338,6 +47340,572 @@
         },
         {
           "label": "InterCity: bussi Rotoruasta Taupōhon"
+        }
+      ]
+    },
+    "queenstown-to-te-anau-drive-guide": {
+      "title": "Queenstownista Te Anauhun ajo 2027: 170 km, pysähdykset, bussi ja leirintä",
+      "description": "Queenstownista Te Anauhun on noin 170 km ja 2 tuntia autolla. Reitti Kingstonin ja Mossburnin kautta, missä pysähtyä, bussi hintaan 75 $ ja missä leiriytyä matkan varrella.",
+      "region": "Southland",
+      "imageAlt": "State Highway 6 kaartaa kallioseinämän ohi Lake Wakatipun rannalla Devil's Staircasella: tiellä on suojakaide, ja veden toisella puolella näkyy lumihuippuisia vuoria",
+      "intro": "Queenstownista Te Anauhun on noin 170 km ja 2 tuntia autolla tai hieman enemmän, teitä State Highway 6, 97 ja 94 pitkin. Aja se päiväsaikaan, jotta näet Lake Wakatipun, pysähdy Kingstonissa ja tankkaa sekä tee ostokset Queenstownissa ennen lähtöä. Jos sinulla ei ole ajoneuvoa, bussi maksaa 75 $ aikuiselta. Matkan voi katkaista leiriytymällä Kingstonissa, Lumsdenissa, Mossburnissa tai Mavora Lakesilla.",
+      "sections": [
+        {
+          "heading": "Queenstownista Te Anauhun: matka ja ajoaika",
+          "body": [
+            "Varaa noin 170 km:n ajoon autolla 2 tuntia tai 2 tuntia 15 minuuttia, matkailuautolla enemmän. Visit Fiordland ilmoittaa 2 tuntia lepopysähdykset mukaan lukien mutta ilman nähtävyyksiä, joten lisää tunti, jos haluat kävellä järven rannalla tai istahtaa lounaalle.",
+            "Tie lähtee Queenstownista Franktonin ohi, kulkee etelään Lake Wakatipun vartta Kingstoniin ja ylittää sitten maatilamaata Garstonin ja Atholin kautta Five Riversiin. Käänny siellä State Highway 97:lle ja liity State Highway 94:ään Mossburnissa matkalla länteen Te Anauhun. Myös Lumsdenin kautta kulkeva tie vie perille, mutta on noin 13 km pidempi."
+          ],
+          "tips": [
+            "Noin 170 km, vähintään 2 tuntia",
+            "SH6, SH97, sitten SH94",
+            "Tankkaa ennen lähtöä"
+          ],
+          "table": {
+            "caption": "Etäisyydet ja ajoajat Queenstownin keskustasta autolla, OSRM-reititys OpenStreetMapin datalla laskettuna 23. joulukuuta 2026, pyöristettyinä.",
+            "head": [
+              "Paikka",
+              "Queenstownista",
+              "Ajoaika",
+              "Mitä siellä on"
+            ],
+            "rows": [
+              [
+                "Kingston",
+                "47 km",
+                "40 min",
+                "Järven eteläpää, lomapuisto, kauppa ja kahvila"
+              ],
+              [
+                "Garston",
+                "65 km",
+                "55 min",
+                "Yleinen vessa"
+              ],
+              [
+                "Athol",
+                "76 km",
+                "1 h",
+                "Yleinen vessa, lodge ja lomapuisto"
+              ],
+              [
+                "Five Rivers",
+                "94 km",
+                "1 h 15",
+                "Risteys State Highway 97:lle"
+              ],
+              [
+                "Mossburn",
+                "113 km",
+                "1 h 30",
+                "Yleinen vessa"
+              ],
+              [
+                "Te Anau",
+                "171 km",
+                "2 h 15",
+                "Kauppoja, polttoainetta ja järvi"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Järvitie Kingstoniin",
+          "body": [
+            "Ensimmäiset 47 km ovat se osuus, jolla kannattaa ajaa hitaasti. Franktonin jälkeen valtatie seuraa Lake Wakatipua Remarkablesin juurella, ja Devil's Staircase -nimiset mutkat nousevat veden yläpuolelle, ja siellä on näköalapaikka järvelle. Tie on tässä kapea ja mutkainen, joten pysähdy vain levikkeille ja päästä nopeammat autot ohi.",
+            "Kingston sijaitsee järven eteläpäässä ja on luonteva ensimmäinen pysähdyspaikka: kauppa ja kahvila ovat kahden minuutin päässä <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuistosta</a>, ja rantaan on noin viiden minuutin kävely. Talvella varjoisissa mutkissa voi olla jäätä, joten tarkista NZTA:n Journey Planner ennen lähtöä ja varaa matkalle päivänvaloa."
+          ],
+          "tips": [
+            "Järvi oikealla etelään ajettaessa",
+            "Kingston kahville",
+            "Päivänvalo on paras"
+          ]
+        },
+        {
+          "heading": "Garston, Athol, Mossburn ja The Key",
+          "body": [
+            "Kingstonin eteläpuolella järvi vaihtuu avoimeen laaksoon ja kaupungit ovat pieniä, joten suunnittele tauot äläkä oleta löytäväsi kaikkea tarvitsemaasi. Southland District Council luettelee yleiset vessat Garstonissa, Atholissa ja Mossburnissa. Around the Mountains Cycle Trail alkaa Kingstonista ja kulkee tämän seudun halki, joten kylien lähellä on pyöräilijöitä.",
+            "Mossburnin jälkeen tie jatkuu länteen maatilamaiden halki The Keylle ja sitten Te Anauhun. Ajaminen on helppoa ja avointa, juuri sellaista osuutta, jolla kuljettajat väsyvät, joten vaihtakaa kuljettajaa tai pysähdy kymmeneksi minuutiksi, jos olet juuri tullut lennolta. Vasemmanpuoleisen liikenteen oppaamme kannattaa lukea ensin, jos olet juuri noutanut vuokra-auton."
+          ],
+          "tips": [
+            "Palveluita on vähän Kingstonin jälkeen",
+            "Vessat Garstonissa, Atholissa ja Mossburnissa",
+            "Lepää, jos olet juuri lentänyt perille"
+          ]
+        },
+        {
+          "heading": "Missä leiriytyä Queenstownin ja Te Anaun välillä",
+          "body": [
+            "Leiriydy Kingstonissa, jos haluat yön järven rannalla lähellä Queenstownia, Lumsdenissa, jos et halua maksaa mitään, ja Mavora Lakesilla, jos haluat luontoa ja vettä ja sinulla on aikaa sorateille. Kingston Top 10 ottaa vastaan teltat ja matkailuautot, siellä on <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tyhjennyspiste</a> ja koirat sallitaan ennakkosopimuksella. Mossburn Country Park State Highway 97:n varrella tarjoaa sähköllisiä ja sähköttömiä paikkoja maatilalla, ottaa lemmikit vastaan ja sulkee porttinsa klo 21.30.",
+            "Lumsdenin infokeskuksen vieressä oleva viheralue sallii teltat ja ajoneuvot joko omavaraisina tai ilman, enintään seitsemän yötä kunakin 30 päivän jaksona, kun taas muualla kaupungissa saavat yöpyä vain sertifioidut omavaraiset ajoneuvot, kolme päivää 30 päivän aikana. Kunta kuuli asukkaita uudesta säännöstä 20. marraskuuta 2026 alkaen, joten lue kyltti. Yksityiskohdat löytyvät <a data-guide=\"freedom-camping-lumsden\">vapaan leiriytymisen oppaastamme Lumsdenissa</a>, ja Queenstown Lakesin vapaan leiriytymisen oppaamme käsittelee Queenstownin pään pysäköintialueet, myös Kingston Roadin.",
+            "DOC:n Mavora Lakes -leirintäalueella on 60 teltta- ja sähköttömää paikkaa kahden järven välissä, hinta 10 $ aikuiselta ja 5 $ lapselta, koirat talutushihnassa ja varaus pakollinen. Sinne on 39 km soratietä joko Centre Hillin tai Burwood Stationin risteyksestä State Highway 94:llä, noin puolitoista tuntia Te Anausta, joten se sopii paremmin kahden yön oleskeluun kuin välipysähdykseen. Talvella ei ole hanavettä, ja alue täyttyy joulukuusta helmikuuhun."
+          ],
+          "tips": [
+            "Kingston: lomapuisto järven rannalla",
+            "Lumsden: ilmainen",
+            "Mavora: varaa ja ota mukaan kärsivällisyyttä"
+          ],
+          "table": {
+            "caption": "Yöpymisvaihtoehdot matkan varrella kahdelle aikuiselle. Kingstonin hinta on tavallinen sähköpaikan hinta 16. helmikuuta 2027; muut hinnat ovat 23. joulukuuta 2026 näkyneiden tietojen mukaiset.",
+            "head": [
+              "Sijainti",
+              "Hinta kahdelle",
+              "Poikkeama reitiltä",
+              "Koirat"
+            ],
+            "rows": [
+              [
+                "Kingston Top 10",
+                "70 $ sähköpaikka yöltä",
+                "SH6:n varrella",
+                "Sopimuksen mukaan"
+              ],
+              [
+                "Lumsdenin kunnan alue",
+                "Ilmainen",
+                "Lyhyt kierto Lumsdenin kautta",
+                "Talutushihnassa"
+              ],
+              [
+                "Mossburn Country Park",
+                "Kysy puistosta",
+                "SH97:n varrella",
+                "Tervetulleita"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "20 $ yöltä",
+                "39 km soratietä",
+                "Talutushihnassa"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Bussilla Queenstownista Te Anauhun",
+          "body": [
+            "Bussi on helppo valinta, jos et vuokraa ajoneuvoa: kaksi aikuista maksaa Tracknetilla 150 $ yhteen suuntaan. Sen kesäaikataulu 25. marraskuuta 2026 alkaen 1. toukokuuta 2027 asti lähtee Queenstownista Te Anauhun klo 7.15, 10.15 ja 16.30 hintaan 75 $ aikuiselta ja 45 $ lapselta, ja noudon Queenstownin lentokentältä voi valita varattaessa. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> kulkee myös päivittäin, noin 2 tunnin 30 minuutin matka Queenstownin Athol Streetiltä.",
+            "Tracknetin klo 7.15 ja 10.15 lähtevät vuorot jatkavat myös Milford Soundiin hintaan 129 $ aikuiselta Queenstownista. Vaeltajat käyttävät sitä päästäkseen Milford Trackille, Kepler Trackille ja Routeburn Trackille, ja Tracknet suosittelee varaamaan vähintään kaksi viikkoa etukäteen sesonkiaikaan."
+          ],
+          "tips": [
+            "75 $ aikuiselta yhteen suuntaan",
+            "Kolme Tracknetin lähtöä päivässä kesällä",
+            "Varaa kaksi viikkoa etukäteen"
+          ]
+        },
+        {
+          "heading": "Kun saavut Te Anauhun",
+          "body": [
+            "Suunnittele yö, ei lounaspysähdystä, jos seuraavaksi on vuorossa Milford Sound. Sinne on noin 120 km lisää Milford Roadia pitkin eikä matkalla ole polttoainetta, ja Te Anausta lähtö tuo sinut perille tuntikausia aikaisemmin. Tankkaa ja osta ruokaa kaupungista ennen nukkumaan menoa.",
+            "Oppaamme leiriytymisestä Te Anaussa vertailee lomapuistoja ja DOC:n leirejä hintoineen ja koirasääntöineen, ja Te Anausta Milford Soundiin -ajo-oppaamme kuljettaa seuraavan osuuden pysähdys kerrallaan. Milford Soundin voi tehdä Queenstownista päivässä, mutta DOC ehdottaa jättämään pitkän edestakaisen ajomatkan Queenstownista linja-autonkuljettajalle, kuten Queenstownista Milford Soundiin -ajo-oppaamme selittää. Pohjoisesta tullessa pidemmän ajon käsittelee <a data-guide=\"christchurch-to-te-anau-drive-guide\">Christchurchista Te Anauhun suuntautuva automatka</a>."
+          ],
+          "tips": [
+            "Yövy ennen Milfordia",
+            "Tankkaa",
+            "Varaa kesäyöt ajoissa"
+          ]
+        },
+        {
+          "heading": "Ajon suunnittelu KiwiCampingissa",
+          "body": [
+            "KiwiCamping näyttää kartalla Kingstonin ja Te Anaun <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuistot</a>, DOC:n Mavora Lakes -leirintäalueen ja tyhjennyspisteet eri puolilla Southlandia. Kun lisäät pysähdyksesi matkaan ajojärjestyksessä, se näyttää kunkin parin välisen etäisyyden ja sääennusteen kullekin.",
+            "Sovellus ei sisällä kuntien <a data-guide=\"freedom-camping-rules-new-zealand\">vapaan leiriytymisen sääntöjä</a> eikä tiesulkuja, joten tarkista kunnan sivu, kyltit ja NZTA. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Pysähdykset ajojärjestyksessä",
+            "Ennuste jokaiselle pysähdykselle",
+            "Tarkista säännöt kyltistä"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kuinka kauan Queenstownista Te Anauhun ajaa?",
+          "Autolla noin 2 tuntia tai 2 tuntia 15 minuuttia 170 km:n matkalla ilman nähtävyyspysähdyksiä. Matkailuautolla ja kesäliikenteessä varaa enemmän."
+        ],
+        [
+          "Kulkeeko Queenstownista Te Anauhun bussi?",
+          "Kulkee. Tracknet ajaa kolme vuoroa päivässä 25. marraskuuta 2026 alkaen 1. toukokuuta 2027 asti, lähtö Queenstownista klo 7.15, 10.15 ja 16.30, hinta 75 $ aikuiselta ja 45 $ lapselta. Myös InterCity ajaa päivittäin."
+        ],
+        [
+          "Voiko Te Anaussa käydä päiväretkellä Queenstownista?",
+          "Voi, mutta edestakaisin matkaa on noin 340 km, yli neljä tuntia ajoa. Jos jatkat Milford Soundiin, yövy mieluummin Te Anaussa."
+        ],
+        [
+          "Missä voi leiriytyä Queenstownin ja Te Anaun välillä?",
+          "Kingstonissa on Top 10 -lomapuisto, Lumsdenissa ilmainen kunnan alue lyhyen kierron päässä, Mossburnissa on Mossburn Country Park, ja DOC:n Mavora Lakes -leirintäalue sijaitsee Mossburnin jälkeen tieltä sivuun."
+        ],
+        [
+          "Mitä reittiä Queenstownista Te Anauhun kannattaa ajaa?",
+          "Aja State Highway 6:ta Five Riversiin, State Highway 97:ää Mossburniin ja sitten State Highway 94:ää. Lumsdenin kautta matka on noin 13 km pidempi."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMapin datalla (laskettu 23. joulukuuta 2026)"
+        },
+        {
+          "label": "Visit Fiordland: matkustaminen Fiordlandiin"
+        },
+        {
+          "label": "DOC: Milford Roadin matkavinkit"
+        },
+        {
+          "label": "Kingston Top 10 Holiday Park"
+        },
+        {
+          "label": "Mossburn Country Park"
+        },
+        {
+          "label": "Around the Mountains: The Lodge Athol and Holiday Park"
+        },
+        {
+          "label": "Around the Mountains: reitin yleiskatsaus"
+        },
+        {
+          "label": "Southland District Council: vapaan leiriytymisen paikat"
+        },
+        {
+          "label": "Southland District Council: Lumsdenin leirintäkartta"
+        },
+        {
+          "label": "DOC: Mavora Lakes -leirintäalue"
+        },
+        {
+          "label": "Tracknet: kesäaikataulu ja hinnat 2026-27"
+        },
+        {
+          "label": "Tracknet: Queenstownista Te Anauhun"
+        },
+        {
+          "label": "InterCity: bussi Queenstownista Te Anauhun"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "te-anau-to-milford-sound-drive-guide": {
+      "title": "Te Anaulta Milford Soundiin 2027: pysähdykset, aika, parkki ja leirit",
+      "description": "Te Anaulta Milford Soundiin on 120 km, noin 2 - 2,5 tuntia autolla suuntaansa. Milford Roadin pysähdykset järjestyksessä, DOC:n leirintäalueet 18 $ aikuiselta, pysäköintimaksut ja lähtöaika.",
+      "region": "Fiordland",
+      "imageAlt": "Tyyni vesi Mirror Lakesilla Milford Roadin vieressä: pilvet ja jyrkät, metsän peittämät Earl Mountains heijastuvat siihen, ja rannoilla kasvaa uudenseelanninpellavaa",
+      "intro": "Ajomatka Te Anaulta Milford Soundiin on 120 km valtatietä 94, noin 2 - 2,5 tuntia suuntaansa autolla ilman pysähdyksiä. Varaa matkalle koko päivä, tankkaa kaupungissa ja lähde riittävän aikaisin, jotta ehdit Mirror Lakesille, Lake Gunnin kävelyreitille ja mahdolliseen odotukseen Homer Tunnelilla ennen risteilyäsi. Jos haluat yöpyä matkan varrella, varaa paikka jollakin seitsemästä DOC:n leirintäalueesta hintaan 18 $ aikuiselta.",
+      "sections": [
+        {
+          "heading": "Ajomatkan kesto ja lähtöaika",
+          "body": [
+            "Varaa noin 2 - 2,5 tuntia suuntaansa ilman pysähdyksiä, ja matkailuautolla enemmän. DOC:n mukaan matka kestää pidempään kuin monet kävijät odottavat, ja aikaa kannattaa varata enemmän kuin Google tai muut reittioppaat neuvovat. Homer Tunnelin liikennevalot voivat lisätä matkaan jopa 20 minuuttia.",
+            "Liikenteen ja pysäköinnin vilkkain aika on klo 9.30 ja 13.30 välillä, enimmäkseen lokakuusta huhtikuuhun, ja DOC suosittelee saapumaan klo 13.30 jälkeen väenpaljouden välttämiseksi. Jos risteilysi on noin klo 15, lähde Te Anaulta klo 10 mennessä: siihen mahtuvat ajomatka, tunti pysäköintiin ja terminaaliin kävelyyn sekä noin puolitoista tuntia pysähdyksiä. Risteilylle ilmoittaudutaan yleensä 20 minuuttia ennen lähtöä, joten varmista aika operaattorilta."
+          ],
+          "tips": [
+            "120 km, noin 2 - 2,5 tuntia suuntaansa",
+            "Saavu klo 13.30 jälkeen, niin väkeä on vähemmän",
+            "Varaa tunti pysäköintiin ja kävelyyn perille"
+          ]
+        },
+        {
+          "heading": "Pysähdykset Te Anaulta Milford Soundiin järjestyksessä",
+          "body": [
+            "Mirror Lakes, Lake Gunn ja The Chasm ovat pysähdykset lähes kaikille, ja Key Summit on kävelijöille, joilla on puoli päivää aikaa. Etäisyydet kasvavat pohjoiseen Te Anaulta, joten voit seurata niitä matkamittarista.",
+            "Jätä Hollyford Valleyn Pops View -näköalapaikka paluumatkalle. Monkey Creekillä tarkkaile whio-sorsia ja keoja, äläkä ruoki niitä: ihmisten ruoka vahingoittaa keoja."
+          ],
+          "tips": [
+            "Mirror Lakes: 10 minuuttia",
+            "Key Summit: noin 3 tuntia meno-paluu",
+            "Pops View paluumatkalla"
+          ],
+          "table": {
+            "caption": "Etäisyydet Milford Roadia pitkin Te Anaulta, DOC:n tie-esitteestä ja kävelyreittien sivuilta.",
+            "head": [
+              "Te Anaulta",
+              "Pysäkki",
+              "Varattava aika"
+            ],
+            "rows": [
+              [
+                "23 km",
+                "Henry Creek, Lake Te Anaun rannalla",
+                "Pikainen vilkaisu"
+              ],
+              [
+                "28 km",
+                "Te Anau Downs, josta Milford Trackin veneet lähtevät",
+                "Pikainen vilkaisu"
+              ],
+              [
+                "52 km",
+                "Eglinton Valleyn opastaulut",
+                "10 minuuttia"
+              ],
+              [
+                "56 km",
+                "Mirror Lakes Walk",
+                "10 minuuttia, 400 m meno-paluu"
+              ],
+              [
+                "62 km",
+                "Knobs Flat, vessat ja lumivyörynäyttelyt",
+                "10 minuuttia"
+              ],
+              [
+                "Noin 71 km",
+                "Lake Gunn Nature Walk, Cascade Creekin vieressä",
+                "45 minuuttia, 1,4 km:n kierros"
+              ],
+              [
+                "83 km",
+                "The Divide, Key Summitille",
+                "3 tuntia meno-paluu"
+              ],
+              [
+                "85 km",
+                "Pops View",
+                "5 minuuttia"
+              ],
+              [
+                "87 km",
+                "Marian Corner, Lake Marianin risteys",
+                "Katso alla"
+              ],
+              [
+                "99 km",
+                "Homer Tunnel",
+                "Odotusta enintään 20 minuuttia"
+              ],
+              [
+                "Noin 109 km",
+                "The Chasm Walk",
+                "20 minuuttia, 400 m meno-paluu"
+              ],
+              [
+                "120 km",
+                "Milford Sound / Piopiotahi",
+                "Puoli päivää"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mitkä lyhyet kävelyt kannattaa pysähtyä tekemään",
+          "body": [
+            "Jos pysähdyt vain kolme kertaa, valitse Mirror Lakes, Lake Gunn ja The Chasm. Mirror Lakesille pääsee pyörätuolilla, ja se on parhaimmillaan tyynenä päivänä, kun Earl Mountains näkyvät vedessä. Lake Gunnin kierros kulkee enimmäkseen tasaisesti punapyökkimetsän halki kivikkoiselle rannalle ja sopii hyvin lasten kanssa, mutta juurten ja mudan takia sillä ei pääse lastenvaunuilla. The Chasm avattiin uudelleen huhtikuussa 2023 lyhyempänä: reitti yltää Cleddau Riverin reunalle ylittämättä jokea, joten katso uusimmat tiedot DOC:n sivulta.",
+            "Jos aamu on kirkas ja sinulla on puoli päivää aikaa, kiipeä The Dividelta Routeburn Trackia pitkin Key Summitille, noin kolme tuntia meno-paluu. Lake Marian on vaativampi valinta: vesiputoukset ovat 10 minuutin päässä parkkipaikalta, joka on 1 km:n päässä päällystämätöntä Hollyford Roadia pitkin, mutta järvelle on vielä 1 h 30 jyrkkää, mutaista polkua kuntoisille ja kokeneille kävelijöille, ja sen varrella kasvaa polttonokkosta (ongaonga). Hollyford Roadin päässä oleva Humboldt Falls on helpompi, 30 minuutin meno-paluu."
+          ],
+          "tips": [
+            "Tyynet aamut heijastuksille",
+            "Lake Gunn sopii lapsille",
+            "Lake Marian: putousten jälkeen vain vaeltajille"
+          ]
+        },
+        {
+          "heading": "DOC:n leirintäalueet Milford Roadilla",
+          "body": [
+            "Varaa paikka DOC:n leirintäalueelta jakaaksesi ajomatkan: kaikki seitsemän maksavat 18 $ aikuiselta ja 9 $ lapselta yöltä, eli 36 $ kahdelta, eikä yksikään ota koiria. Tarvitset varauksen, eikä ilman varausta saapuville pidetä paikkoja, ja saman päivän varauksia voi tehdä verkossa klo 20 asti, jos tilaa on. <a data-guide=\"freedom-camping-new-zealand-guide\">Vapaa leiriytyminen</a> 200 m:n säteellä tiestä ei ole sallittua.",
+            "Valitse Cascade Creek, jos haluat parhaan mahdollisuuden saada paikan ja varhaisen lähdön tunnelille. Valitse Totara isommalle autolle ja Henry Creek, jos saavut myöhään kaupungista. Kiosk Creekillä ei ole juomavettä, joten ota omaa mukaan, ja Deer Flat on tulvinut toistuvasti, mikä voi sulkea osan paikoista. Millään niistä ei ole <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tyhjennyspistettä</a>.",
+            "Jos haluat yöpyä ajoneuvossa Milford Soundilla itsellään, ainoa vaihtoehto on Milford Sound Lodgen matkailuautopuisto: 20 sähköpaikkaa omavaraisille ajoneuvoille, ei telttoja eikä kattotelttoja. Joulukuussa 2026 se oli täysin varattu maaliskuun 2027 loppuun asti, joten luota siihen vain, jos olet varannut kuukausia etukäteen."
+          ],
+          "tips": [
+            "36 $ kahdelta aikuiselta yöltä",
+            "Cascade Creek on suurin",
+            "Varaa ennen kuin lähdet Te Anaulta"
+          ],
+          "table": {
+            "caption": "DOC:n leirintäalueiden sivut. Kaikki ovat sähköttömiä, perille pääsee soratietä, ja varaus vaaditaan.",
+            "head": [
+              "Leirintäalue",
+              "Te Anaulta",
+              "Paikat",
+              "Hyvä tietää ennen varausta"
+            ],
+            "rows": [
+              [
+                "Henry Creek",
+                "23 km",
+                "30",
+                "Ei nuotioita, sopii matkailuautoille"
+              ],
+              [
+                "Walker Creek",
+                "47 km",
+                "5",
+                "Pieni, tien vieressä"
+              ],
+              [
+                "Totara",
+                "50 km",
+                "20",
+                "Ottaa isompia ajoneuvoja, puhelinkenttä"
+              ],
+              [
+                "Deer Flat",
+                "62 km",
+                "15",
+                "Tulvii ajoittain"
+              ],
+              [
+                "Kiosk Creek",
+                "63 km",
+                "10",
+                "Ota juomavesi mukaan"
+              ],
+              [
+                "Upper Eglinton",
+                "68 km",
+                "3",
+                "Tie ei sovi isommille ajoneuvoille"
+              ],
+              [
+                "Cascade Creek",
+                "71 km",
+                "140",
+                "Paikka annetaan tai valitaan saavuttaessa"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Pysäköinti ja risteilyt Milford Soundilla",
+          "body": [
+            "Varaa budjettiin pysäköinti risteilyn lisäksi: DOC:n Deepwater Basinin ja Cleddau Riverin parkkipaikat maksavat 3,50 $ puolelta tunnilta tai 35 $ päivältä, ja ensimmäiset 10 minuuttia ovat ilmaisia. Maksat kortilla. Ne ovat noin 20 minuutin kävelymatkan päässä risteilyterminaalista. Terminaalia lähempänä oleva parkkipaikka ei ole DOC:n, ja se maksaa 10 $ tunnilta, jos saavut ennen klo 15, ja 5 $ tunnilta sen jälkeen. Pembroke Driven lähellä on muutama ilmainen paikka, jotka täyttyvät ensin tulleiden järjestyksessä.",
+            "Pelkät risteilyliput alkavat noin 160 $:sta aikuiselta Pure Milfordilla, 179 $:sta Mitre Peak Cruisesilla kahden tunnin risteilyltä ja 198,86 $:sta Cruise Milfordilla, joten kaksi aikuista maksaa noin 320 $:sta 400 $:iin plus pysäköinti. Ilman risteilyä kävele Foreshore Walk -reitti, noin 30 minuuttia, tai kiipeä kahvilan takaa 10 minuutin näköalapolkua, josta näkyy Mitre Peak. Jos <a data-guide=\"earthquake-tsunami-camping-new-zealand\">maanjäristys</a> on pitkä tai voimakas ollessasi siellä, siirry ylemmäs pois veden äärestä."
+          ],
+          "tips": [
+            "DOC:n pysäköinti 35 $ päivältä",
+            "Risteilyt alkaen noin 160 $ aikuiselta",
+            "Foreshore Walk on ilmainen"
+          ]
+        },
+        {
+          "heading": "Tien ajaminen matkailuautolla",
+          "body": [
+            "Lähde Te Anaulta täydellä tankilla, evään ja lämpimien kerrosten kanssa, sillä matkalla ei ole huoltoasemia eikä kauppoja. Yleisiä vessoja on vain Te Anaussa, Knobs Flatilla ja Milford Soundilla, ja <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tyhjennyspisteet</a> ovat Te Anaussa ja Manapōurissa. Puhelinkuuluvuus on heikko: DOC mainitsee Te Anau Downsin, Totaran leirintäalueen, The Divide ja Milford Soundin.",
+            "The Dividen jälkeen tie kapenee ja mutkittelee. Homer Tunnel on 1,2 km pitkä ja 945 m merenpinnan yläpuolella, siinä on kaksi kapeaa kaistaa, jotka viettävät jyrkästi alas Milfordiin, ja kummassakin päässä on ohituslevennys isommille ajoneuvoille. Laita ajovalot päälle ennen tunneliin ajamista. Älä pysähdy Hollyford Roadin risteyksen ja The Chasmin välillä, koska se on lumivyöryaluetta. Pysähdy turvallisesti sivuun päästääksesi nopeamman liikenteen ohi.",
+            "Talvella, kun kyltit niin sanovat, ajoneuvossa on oltava <a data-guide=\"winter-driving-new-zealand-campervan\">lumiketjut</a> mukana tai asennettuina, ja voit vuokrata ne Te Anaun huoltoasemilta. Tie suljetaan myös lumivyörVaaran, kivenputoamisen ja sään takia, joten tarkista NZTA:n Journey Planner ennen lähtöä. Talviajo-oppaassamme kerrotaan, mitä ottaa mukaan."
+          ],
+          "tips": [
+            "Tankkaa Te Anaussa",
+            "Ei pysähtymistä lumivyöryalueella",
+            "Tarkista tien tilanne ensin"
+          ]
+        },
+        {
+          "heading": "Aja itse tai ota bussi Te Anaulta",
+          "body": [
+            "Aja itse, jos haluat kävellä omaan tahtiisi, ja ota bussi, jos tunneli, talvitie tai vuokra-auto mietityttää. Pure Milfordin bussi- ja risteilypäivä Te Anaulta alkaa 230 $:sta aikuiselta, kun sen risteily maksaa 160 $, jos ajat itse, joten kaksi henkilöä maksaa noin 140 $ enemmän, ennen omaa polttoainetta ja pysäköintiä.",
+            "Yövy joka tapauksessa Te Anaussa edellisenä yönä. Te Anaun leirintäoppaassamme vertaillaan kaupungin lomapuistoja, ja Te Anaun vapaan leiriytymisen oppaassamme selitetään, miksi järven ranta-alue on kielletty. Jos tulet Queenstownista yhdellä kertaa, päivä on paljon pidempi, joten lue <a data-guide=\"queenstown-to-milford-sound-drive-guide\">Queenstownista Milford Soundiin</a> -ajo-opas ennen päätöstäsi."
+          ],
+          "tips": [
+            "Bussi: ei parkkipaikan etsintää",
+            "Oma auto: pysähdy, kun haluat",
+            "Yövy ensin Te Anaussa"
+          ]
+        },
+        {
+          "heading": "Milford Roadin suunnittelu KiwiCamping-sovelluksessa",
+          "body": [
+            "KiwiCamping näyttää kartalla Milford Roadin <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a> sekä Te Anaun lomapuistot ja tyhjennyspisteet. Lisää yösi Te Anaussa ja leirintäalueesi matkaan ajojärjestyksessä, niin sovellus näyttää niiden välisen etäisyyden ja ennusteen jokaiselle pysähdykselle, mikä kannattaa tarkistaa ennen tällaista tietä.",
+            "Sovellus ei ota varauksia eikä näytä tiesulkuja, joten varaa leirintäalueet DOC:lta ja tarkista NZTA samana päivänä. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Pysähdykset ajojärjestyksessä",
+            "Ennuste jokaiselle pysäkille",
+            "Varaa DOC:lta"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kuinka kauan Te Anaulta Milford Soundiin ajaa?",
+          "Noin 2 - 2,5 tuntia autolla suuntaansa ilman pysähdyksiä, ja matkailuautolla kauemmin. DOC neuvoo varaamaan 2,5 tuntia. Lyhyiden kävelyjen, pysäköinnin ja risteilyn kanssa siihen kuluu koko päivä."
+        ],
+        [
+          "Voiko Milford Soundiin ajaa itse matkailuautolla?",
+          "Kyllä. Valtatietä 94 käyttävät henkilöautot, bussit ja matkailuautot. Se on kapea ja mutkainen The Dividen jälkeen, Homer Tunnel on jyrkkä, ja talvella saatat tarvita lumiketjut. Tarkista ensin vuokrasopimus ja tien tilanne."
+        ],
+        [
+          "Voiko Milford Soundilla yöpyä matkailuautolla?",
+          "Vain Milford Sound Lodgessa, jossa on 20 sähköpaikkaa omavaraisille ajoneuvoille ja joka on yleensä täynnä lokakuusta huhtikuuhun. Muuten varaa DOC:n leirintäalue Milford Roadilta, lähin on Cascade Creek, noin 50 km takaisin päin."
+        ],
+        [
+          "Onko Milford Roadilla polttoainetta?",
+          "Ei. Te Anaun ja Milford Soundin välillä ei ole huoltoasemia eikä kauppoja, joten lähde Te Anaulta täydellä tankilla."
+        ],
+        [
+          "Onko pysäköinti Milford Soundilla ilmaista?",
+          "Enimmäkseen ei. DOC:n parkkipaikat maksavat 3,50 $ puolelta tunnilta tai 35 $ päivältä, ja terminaalia lähempänä oleva parkkipaikka maksaa 10 $ tunnilta ennen klo 15. Pembroke Driven ympärillä on muutama ilmainen paikka, 20 - 30 minuutin kävelymatkan päässä terminaalista."
+        ],
+        [
+          "Voiko koiran viedä Milford Soundiin?",
+          "Ei. Lemmikit eivät ole sallittuja Fiordland National Parkissa, joten jätä koirasi hoitajalle ennen kuin ajat tien."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Milford Roadin matkavinkit"
+        },
+        {
+          "label": "DOC: Milford Sound/Piopiotahi -alue ja pysäköintimaksut"
+        },
+        {
+          "label": "DOC: Te Anaulta Milfordiin johtavan tien esite (PDF)"
+        },
+        {
+          "label": "DOC: Mirror Lakes Walk"
+        },
+        {
+          "label": "DOC: Lake Gunn Nature Walk"
+        },
+        {
+          "label": "DOC: Lake Marian Track"
+        },
+        {
+          "label": "DOC: Humboldt Falls Track"
+        },
+        {
+          "label": "DOC: The Chasm Walk"
+        },
+        {
+          "label": "DOC: Henry Creek -leirintäalue"
+        },
+        {
+          "label": "DOC: Walker Creek -leirintäalue"
+        },
+        {
+          "label": "DOC: Totara-leirintäalue"
+        },
+        {
+          "label": "DOC: Deer Flat -leirintäalue"
+        },
+        {
+          "label": "DOC: Kiosk Creek -leirintäalue"
+        },
+        {
+          "label": "DOC: Upper Eglinton -leirintäalue"
+        },
+        {
+          "label": "DOC: Cascade Creek -leirintäalue"
+        },
+        {
+          "label": "Milford Sound Tourism: pysäköinti ja matkavinkit"
+        },
+        {
+          "label": "Mitre Peak Cruises"
+        },
+        {
+          "label": "Pure Milford: risteilyt ja bussikierrokset"
+        },
+        {
+          "label": "Cruise Milford"
+        },
+        {
+          "label": "Milford Sound Lodge: matkailuautopuisto"
+        },
+        {
+          "label": "Milford Sound Lodge: varausilmoitus"
+        },
+        {
+          "label": "NZTA Journey Planner"
         }
       ]
     }

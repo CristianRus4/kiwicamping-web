@@ -329,7 +329,9 @@
     "camping-in-te-anau": "Untuk memilih antara park di kota, Manapouri, dan perkemahan di Milford Road, <a>aplikasi KiwiCamping</a> memetakan semuanya beserta jarak tempuh dari masing-masing ke perhentian Fiordland Anda berikutnya.",
     "camping-in-twizel": "Untuk menimbang lokasi tepi danau di Ruataniwha dengan satu malam di White Horse Hill, <a>aplikasi KiwiCamping</a> menampilkan keduanya dalam satu peta beserta jarak berkendara di antara perhentian Twizel Anda.",
     "camping-in-dunedin": "Memilih antara semalam di pantai, peninsula, atau luar kota jadi lebih mudah ketika <a>aplikasi KiwiCamping</a> menampilkan setiap camp pada satu peta Dunedin.",
-    "rotorua-to-taupo-drive-guide": "Susun perhentian geotermal dan malam Anda di Taupō secara berurutan di <a>aplikasi KiwiCamping</a> untuk melihat setiap ruas perjalanan dan prakiraan cuaca di ujung sana."
+    "rotorua-to-taupo-drive-guide": "Susun perhentian geotermal dan malam Anda di Taupō secara berurutan di <a>aplikasi KiwiCamping</a> untuk melihat setiap ruas perjalanan dan prakiraan cuaca di ujung sana.",
+    "queenstown-to-te-anau-drive-guide": "Pilih malam di Kingston, Mavora, atau Te Anau sebelum meninggalkan Queenstown, dengan <a>aplikasi KiwiCamping</a> yang menampilkan jarak dari masing-masing ke berikutnya.",
+    "te-anau-to-milford-sound-drive-guide": "Susun malam Anda di Te Anau dan area perkemahan Milford Road menurut urutan perjalanan dengan <a>aplikasi KiwiCamping</a> sebelum sinyal hilang di lembah."
   },
   "pages": {
     "support": {
@@ -47338,6 +47340,572 @@
         },
         {
           "label": "InterCity: bus dari Rotorua ke Taupō"
+        }
+      ]
+    },
+    "queenstown-to-te-anau-drive-guide": {
+      "title": "Berkendara dari Queenstown ke Te Anau 2027: 170 km, Perhentian, Bus, dan Berkemah",
+      "description": "Queenstown ke Te Anau sekitar 170 km dan 2 jam berkendara. Rute lewat Kingston dan Mossburn, tempat berhenti, bus seharga $75, dan tempat berkemah di sepanjang jalan.",
+      "region": "Southland",
+      "imageAlt": "State Highway 6 yang berkelok di sekitar dinding batu di tepi Lake Wakatipu di Devil's Staircase, dengan pagar pengaman dan pegunungan berpuncak salju di seberang air",
+      "intro": "Queenstown ke Te Anau sekitar 170 km dan 2 jam berkendara, atau sedikit lebih lama, lewat State Highways 6, 97, dan 94. Berkendaralah di siang hari untuk menikmati Lake Wakatipu, berhenti di Kingston, serta isi bahan bakar dan berbelanja di Queenstown sebelum berangkat. Tanpa kendaraan, bus berharga $75 per orang dewasa. Untuk memecah perjalanan, berkemahlah di Kingston, Lumsden, Mossburn, atau Mavora Lakes.",
+      "sections": [
+        {
+          "heading": "Jarak dan waktu berkendara Queenstown ke Te Anau",
+          "body": [
+            "Sediakan 2 sampai 2 jam 15 menit untuk sekitar 170 km dengan mobil, dan lebih lama dengan campervan. Visit Fiordland menyebut 2 jam termasuk berhenti istirahat tetapi tidak termasuk berwisata, jadi tambahkan satu jam jika Anda ingin berjalan di tepi danau atau duduk makan siang.",
+            "Jalan keluar dari Queenstown melewati Frankton, berjalan ke selatan di samping Lake Wakatipu sampai Kingston, lalu melintasi lahan pertanian melewati Garston dan Athol sampai Five Rivers. Belok ke State Highway 97 di sana dan bergabung dengan State Highway 94 di Mossburn untuk perjalanan ke barat menuju Te Anau. Jalan lewat Lumsden juga sampai ke sana, sekitar 13 km lebih panjang."
+          ],
+          "tips": [
+            "Sekitar 170 km, 2 jam atau lebih",
+            "SH6, SH97, lalu SH94",
+            "Isi bahan bakar sebelum berangkat"
+          ],
+          "table": {
+            "caption": "Jarak dan waktu dari pusat Queenstown dengan mobil, dari perutean OSRM pada data OpenStreetMap yang dihitung pada 23 Desember 2026, dibulatkan.",
+            "head": [
+              "Tempat",
+              "Dari Queenstown",
+              "Waktu berkendara",
+              "Yang ada di sana"
+            ],
+            "rows": [
+              [
+                "Kingston",
+                "47 km",
+                "40 menit",
+                "Ujung selatan danau, holiday park, toko, dan kafe"
+              ],
+              [
+                "Garston",
+                "65 km",
+                "55 menit",
+                "Toilet umum"
+              ],
+              [
+                "Athol",
+                "76 km",
+                "1 jam",
+                "Toilet umum, lodge, dan holiday park"
+              ],
+              [
+                "Five Rivers",
+                "94 km",
+                "1 jam 15",
+                "Pertigaan ke State Highway 97"
+              ],
+              [
+                "Mossburn",
+                "113 km",
+                "1 jam 30",
+                "Toilet umum"
+              ],
+              [
+                "Te Anau",
+                "171 km",
+                "2 jam 15",
+                "Toko, bahan bakar, dan danau"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Jalan tepi danau menuju Kingston",
+          "body": [
+            "47 km pertama adalah bagian yang layak dilalui dengan pelan. Setelah Frankton, jalan raya mengikuti Lake Wakatipu di bawah Remarkables, dan tikungan yang dikenal sebagai Devil's Staircase naik di atas air dengan titik pandang ke danau. Jalan di sini sempit dan berkelok, jadi berhentilah hanya di tempat singgah, dan biarkan mobil yang lebih cepat mendahului.",
+            "Kingston terletak di ujung bawah danau dan menjadi perhentian pertama yang wajar, dengan toko dan kafe dua menit dari <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> dan jalan kaki sekitar lima menit ke tepi danau. Di musim dingin, tikungan yang teduh bisa berlapis es, jadi periksa Journey Planner NZTA sebelum berangkat dan berkendaralah selagi siang."
+          ],
+          "tips": [
+            "Danau di sisi kanan saat menuju selatan",
+            "Kingston untuk kopi",
+            "Siang hari paling baik"
+          ]
+        },
+        {
+          "heading": "Garston, Athol, Mossburn, dan The Key",
+          "body": [
+            "Di selatan Kingston danau berganti lembah terbuka dan kotanya kecil, jadi rencanakan waktu istirahat dan jangan mengandalkan semua kebutuhan tersedia. Southland District Council mencantumkan toilet umum di Garston, Athol, dan Mossburn. Around the Mountains Cycle Trail dimulai di Kingston dan melintasi wilayah ini, jadi akan ada pesepeda di dekat desa-desa.",
+            "Setelah Mossburn jalan menuju barat melintasi lahan pertanian ke The Key lalu Te Anau. Jalannya mudah dan terbuka, jenis ruas yang membuat pengemudi lelah, jadi bergantian mengemudi atau berhentilah sepuluh menit jika Anda baru turun dari penerbangan. Panduan berkendara di sisi kiri kami layak dibaca dulu jika Anda baru mengambil mobil sewaan."
+          ],
+          "tips": [
+            "Layanan sedikit setelah Kingston",
+            "Toilet di Garston, Athol, Mossburn",
+            "Istirahatlah jika baru tiba dengan pesawat"
+          ]
+        },
+        {
+          "heading": "Tempat berkemah antara Queenstown dan Te Anau",
+          "body": [
+            "Berkemahlah di Kingston untuk semalam di tepi danau dekat Queenstown, di Lumsden jika tidak ingin membayar, dan di Mavora Lakes jika Anda ingin hutan dan air serta punya waktu untuk jalan kerikil. Kingston Top 10 menerima tenda dan campervan, punya <a data-guide=\"camping-wastewater-rubbish-new-zealand\">dump station</a>, dan menerima anjing dengan pengaturan sebelumnya. Mossburn Country Park, di State Highway 97, punya lokasi berlistrik dan tanpa listrik di sebuah peternakan, menerima hewan peliharaan, dan menutup gerbangnya pukul 21.30.",
+            "Area hijau Lumsden di samping pusat informasi mengizinkan tenda dan kendaraan dengan atau tanpa self-contained, sampai tujuh malam dalam 30 hari, sedangkan di tempat lain di kota hanya kendaraan self-contained bersertifikat yang boleh menginap, selama tiga hari dalam 30 hari. Dewan setempat meminta masukan tentang peraturan daerah baru mulai 20 November 2026, jadi bacalah papan petunjuknya. Panduan <a data-guide=\"freedom-camping-lumsden\">freedom camping di Lumsden</a> kami memuat rinciannya, dan panduan freedom camping Queenstown Lakes kami mencakup tempat parkir di sisi Queenstown, termasuk Kingston Road.",
+            "Area perkemahan DOC Mavora Lakes punya 60 lokasi tenda dan tanpa listrik di antara dua danau, seharga $10 per orang dewasa dan $5 per anak, dengan anjing harus dirantai dan pemesanan wajib. Jaraknya 39 km jalan kerikil dari pertigaan Centre Hill atau Burwood Station di State Highway 94, sekitar satu setengah jam dari Te Anau, jadi lebih cocok untuk menginap dua malam daripada singgah. Tidak ada air keran di musim dingin, dan tempat ini penuh dari Desember sampai Februari."
+          ],
+          "tips": [
+            "Kingston: holiday park di tepi danau",
+            "Lumsden: gratis",
+            "Mavora: pesan dan bawa kesabaran"
+          ],
+          "table": {
+            "caption": "Pilihan menginap di sepanjang jalan, untuk dua orang dewasa. Kingston adalah harga normal lokasi berlistrik untuk 16 Februari 2027; yang lain seperti tertera pada 23 Desember 2026.",
+            "head": [
+              "Di mana",
+              "Biaya untuk dua orang",
+              "Dari rute",
+              "Anjing"
+            ],
+            "rows": [
+              [
+                "Kingston Top 10",
+                "$70 per malam berlistrik",
+                "Di SH6",
+                "Dengan pengaturan"
+              ],
+              [
+                "Area dewan Lumsden",
+                "Gratis",
+                "Jalan memutar singkat lewat Lumsden",
+                "Dirantai"
+              ],
+              [
+                "Mossburn Country Park",
+                "Tanyakan ke holiday park",
+                "Di SH97",
+                "Diterima"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "$20 per malam",
+                "39 km jalan kerikil",
+                "Dirantai"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Naik bus dari Queenstown ke Te Anau",
+          "body": [
+            "Bus adalah pilihan mudah jika Anda tidak menyewa kendaraan: dua orang dewasa membayar $150 sekali jalan dengan Tracknet. Jadwal musim panasnya, dari 25 November 2026 sampai 1 Mei 2027, berangkat dari Queenstown ke Te Anau pukul 07.15, 10.15, dan 16.30, seharga $75 per orang dewasa dan $45 per anak, dengan penjemputan di Queenstown Airport jika Anda memilihnya saat memesan. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> juga beroperasi setiap hari, dengan perjalanan sekitar 2 jam 30 menit dari Athol Street di Queenstown.",
+            "Keberangkatan Tracknet pukul 07.15 dan 10.15 juga tersambung terus ke Milford Sound, seharga $129 per orang dewasa dari Queenstown. Para pejalan jalur menggunakannya untuk mencapai Milford, Kepler, dan Routeburn Tracks, dan Tracknet menyarankan memesan setidaknya dua minggu sebelumnya di musim ramai."
+          ],
+          "tips": [
+            "$75 per orang dewasa sekali jalan",
+            "Tiga keberangkatan Tracknet per hari di musim panas",
+            "Pesan dua minggu sebelumnya"
+          ]
+        },
+        {
+          "heading": "Saat tiba di Te Anau",
+          "body": [
+            "Rencanakan menginap semalam, bukan sekadar berhenti makan siang, jika Milford Sound adalah tujuan berikutnya. Jaraknya sekitar 120 km lebih jauh di Milford Road tanpa bahan bakar di sepanjang jalan, dan berangkat dari Te Anau membuat Anda tiba berjam-jam lebih awal. Isi tangki dan beli makanan di kota sebelum tidur.",
+            "Panduan berkemah di Te Anau kami membandingkan holiday park dan area perkemahan DOC, lengkap dengan harga dan aturan anjing, dan panduan berkendara Te Anau ke Milford Sound kami membahas etape berikutnya perhentian demi perhentian. Mengunjungi Milford Sound dari Queenstown dalam satu hari memang mungkin, tetapi DOC menyarankan agar perjalanan pulang pergi yang panjang dari Queenstown diserahkan kepada sopir bus wisata, seperti dijelaskan panduan berkendara Queenstown ke Milford Sound kami. Jika datang dari utara, <a data-guide=\"christchurch-to-te-anau-drive-guide\">perjalanan darat Christchurch ke Te Anau</a> membahas rute yang lebih panjang."
+          ],
+          "tips": [
+            "Menginaplah semalam sebelum Milford",
+            "Isi tangki",
+            "Pesan malam musim panas lebih awal"
+          ]
+        },
+        {
+          "heading": "Merencanakan perjalanan di KiwiCamping",
+          "body": [
+            "KiwiCamping memetakan <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> di Kingston dan Te Anau, area perkemahan DOC Mavora Lakes, dan dump station di seluruh Southland. Susun perhentian Anda dalam satu trip menurut urutan perjalanan dan aplikasi menampilkan jarak antara setiap pasangan serta prakiraan cuaca untuk masing-masing.",
+            "Aplikasi ini tidak memuat <a data-guide=\"freedom-camping-rules-new-zealand\">aturan freedom camping</a> dewan setempat maupun penutupan jalan, jadi periksa halaman dewan, papan petunjuk, dan NZTA. Ini adalah aplikasi iPhone."
+          ],
+          "tips": [
+            "Perhentian menurut urutan perjalanan",
+            "Prakiraan cuaca di setiap perhentian",
+            "Periksa aturan di papan petunjuk"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Berapa lama berkendara dari Queenstown ke Te Anau?",
+          "Sekitar 2 jam sampai 2 jam 15 menit dengan mobil untuk 170 km, tanpa berhenti berwisata. Sediakan waktu lebih lama dengan campervan dan saat lalu lintas musim panas."
+        ],
+        [
+          "Apakah ada bus dari Queenstown ke Te Anau?",
+          "Ada. Tracknet menjalankan tiga keberangkatan per hari dari 25 November 2026 sampai 1 Mei 2027, berangkat dari Queenstown pukul 07.15, 10.15, dan 16.30 seharga $75 per orang dewasa dan $45 per anak. InterCity juga menjalankan layanan harian."
+        ],
+        [
+          "Bisakah Te Anau dikunjungi sebagai perjalanan sehari dari Queenstown?",
+          "Bisa, tetapi jaraknya sekitar 340 km pulang pergi, lebih dari empat jam berkendara. Jika Anda melanjutkan ke Milford Sound, menginaplah semalam di Te Anau."
+        ],
+        [
+          "Di mana bisa berkemah antara Queenstown dan Te Anau?",
+          "Kingston punya holiday park Top 10, Lumsden punya area dewan gratis dengan jalan memutar singkat, Mossburn punya country park, dan area perkemahan DOC Mavora Lakes berada di luar jalan utama setelah Mossburn."
+        ],
+        [
+          "Lewat mana sebaiknya dari Queenstown ke Te Anau?",
+          "Ambil State Highway 6 sampai Five Rivers, State Highway 97 sampai Mossburn, lalu State Highway 94. Lewat Lumsden sekitar 13 km lebih panjang."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Perutean OSRM pada data OpenStreetMap (dihitung 23 Desember 2026)"
+        },
+        {
+          "label": "Visit Fiordland: getting to Fiordland"
+        },
+        {
+          "label": "DOC: Milford Road journey tips"
+        },
+        {
+          "label": "Kingston Top 10 Holiday Park"
+        },
+        {
+          "label": "Mossburn Country Park"
+        },
+        {
+          "label": "Around the Mountains: The Lodge Athol and Holiday Park"
+        },
+        {
+          "label": "Around the Mountains: trail overview"
+        },
+        {
+          "label": "Southland District Council: freedom camping locations"
+        },
+        {
+          "label": "Southland District Council: Lumsden camping map"
+        },
+        {
+          "label": "DOC: Mavora Lakes Campsite"
+        },
+        {
+          "label": "Tracknet: summer timetable and fares 2026-27"
+        },
+        {
+          "label": "Tracknet: Queenstown to Te Anau"
+        },
+        {
+          "label": "InterCity: bus Queenstown to Te Anau"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "te-anau-to-milford-sound-drive-guide": {
+      "title": "Berkendara dari Te Anau ke Milford Sound 2027: Perhentian, Waktu, Parkir, Area Perkemahan",
+      "description": "Te Anau ke Milford Sound berjarak 120 km, sekitar 2 sampai 2,5 jam berkendara sekali jalan. Perhentian Milford Road berurutan, area perkemahan DOC $18 per orang dewasa, biaya parkir Milford, dan kapan berangkat.",
+      "region": "Fiordland",
+      "imageAlt": "Air tenang di Mirror Lakes di samping Milford Road, memantulkan awan dan Earl Mountains yang curam dan tertutup hutan, dengan tanaman flax di tepiannya",
+      "intro": "Perjalanan dari Te Anau ke Milford Sound sejauh 120 km di State Highway 94, sekitar 2 sampai 2,5 jam sekali jalan dengan mobil tanpa berhenti. Sediakan satu hari penuh, isi penuh tangki di kota, dan berangkatlah cukup pagi untuk Mirror Lakes, jalan Lake Gunn, dan antrean di Homer Tunnel sebelum cruise Anda. Untuk bermalam di sepanjang jalan, pesan salah satu dari tujuh area perkemahan DOC seharga $18 per orang dewasa.",
+      "sections": [
+        {
+          "heading": "Berapa lama perjalanan dan kapan berangkat",
+          "body": [
+            "Sediakan sekitar 2 sampai 2,5 jam sekali jalan tanpa berhenti, dan lebih lama dengan campervan. DOC menyebut perjalanan ini lebih lama daripada yang dikira banyak pengunjung dan menyarankan untuk menyediakan waktu lebih banyak daripada yang disarankan Google atau perencana perjalanan lain. Lampu lalu lintas di Homer Tunnel bisa menambah hingga 20 menit.",
+            "Waktu tersibuk untuk lalu lintas dan parkir adalah antara pukul 09.30 dan 13.30, terutama dari Oktober sampai April, dan DOC menyarankan tiba setelah pukul 13.30 untuk menghindari keramaian. Untuk cruise sekitar pukul 15.00, berangkatlah dari Te Anau paling lambat pukul 10.00: itu mencakup perjalanan, satu jam untuk parkir dan berjalan kaki ke terminal, dan sekitar satu setengah jam untuk perhentian. Check-in cruise biasanya 20 menit sebelum keberangkatan, jadi konfirmasikan dengan operator Anda."
+          ],
+          "tips": [
+            "120 km, sekitar 2 sampai 2,5 jam sekali jalan",
+            "Tiba setelah pukul 13.30 agar lebih sepi",
+            "Sediakan satu jam untuk parkir dan berjalan kaki"
+          ]
+        },
+        {
+          "heading": "Perhentian dari Te Anau ke Milford Sound, berurutan",
+          "body": [
+            "Mirror Lakes, Lake Gunn, dan The Chasm adalah perhentian bagi hampir semua orang, dan Key Summit untuk pejalan kaki yang punya setengah hari. Jarak dihitung ke arah utara dari Te Anau, jadi Anda bisa mencocokkannya dengan trip meter.",
+            "Sisakan titik pandang Pops View di atas Hollyford Valley untuk perjalanan pulang. Di Monkey Creek perhatikan whio (bebek biru) dan kea, dan jangan beri mereka makan: makanan manusia membahayakan kea."
+          ],
+          "tips": [
+            "Mirror Lakes: 10 menit",
+            "Key Summit: sekitar 3 jam pulang pergi",
+            "Pops View saat perjalanan kembali"
+          ],
+          "table": {
+            "caption": "Jarak di sepanjang Milford Road dari Te Anau, dari brosur jalan raya dan halaman jalur jalan kaki DOC.",
+            "head": [
+              "Dari Te Anau",
+              "Perhentian",
+              "Waktu yang disediakan"
+            ],
+            "rows": [
+              [
+                "23 km",
+                "Henry Creek, di Lake Te Anau",
+                "Sekilas saja"
+              ],
+              [
+                "28 km",
+                "Te Anau Downs, tempat perahu Milford Track berangkat",
+                "Sekilas saja"
+              ],
+              [
+                "52 km",
+                "Panel informasi Eglinton Valley",
+                "10 menit"
+              ],
+              [
+                "56 km",
+                "Mirror Lakes Walk",
+                "10 menit, 400 m pulang pergi"
+              ],
+              [
+                "62 km",
+                "Knobs Flat, toilet dan pameran longsor salju",
+                "10 menit"
+              ],
+              [
+                "Sekitar 71 km",
+                "Lake Gunn Nature Walk, di dekat Cascade Creek",
+                "45 menit, jalur lingkaran 1,4 km"
+              ],
+              [
+                "83 km",
+                "The Divide, untuk Key Summit",
+                "3 jam pulang pergi"
+              ],
+              [
+                "85 km",
+                "Pops View",
+                "5 menit"
+              ],
+              [
+                "87 km",
+                "Marian Corner, pertigaan ke Lake Marian",
+                "Lihat di bawah"
+              ],
+              [
+                "99 km",
+                "Homer Tunnel",
+                "Menunggu hingga 20 menit"
+              ],
+              [
+                "Sekitar 109 km",
+                "The Chasm Walk",
+                "20 menit, 400 m pulang pergi"
+              ],
+              [
+                "120 km",
+                "Milford Sound / Piopiotahi",
+                "Setengah hari"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Jalan kaki singkat mana yang layak disinggahi",
+          "body": [
+            "Jika Anda hanya berhenti tiga kali, pilih Mirror Lakes, Lake Gunn, dan The Chasm. Mirror Lakes dapat diakses kursi roda dan paling bagus pada hari yang tenang, saat Earl Mountains terpantul di air. Jalur lingkaran Lake Gunn sebagian besar datar melewati hutan beech merah menuju pantai berbatu, cocok untuk anak-anak, meski akar dan lumpur membuatnya tidak cocok untuk kereta bayi. The Chasm dibuka kembali pada April 2023 dalam bentuk yang lebih pendek, mencapai tepi Cleddau River tanpa menyeberanginya, jadi lihat informasi terbaru di halaman DOC.",
+            "Saat pagi cerah dan Anda punya setengah hari luang, mendakilah dari The Divide lewat Routeburn Track ke Key Summit, sekitar tiga jam pulang pergi. Lake Marian pilihan yang lebih berat: air terjunnya 10 menit dari tempat parkir, 1 km menyusuri Hollyford Road yang tidak beraspal, tetapi danaunya masih 1 jam 30 menit lagi mendaki jalur yang curam dan berlumpur untuk pejalan kaki yang bugar dan berpengalaman, dan jelatang (ongaonga) tumbuh di sepanjang jalur itu. Humboldt Falls, di ujung Hollyford Road, lebih mudah: 30 menit pulang pergi."
+          ],
+          "tips": [
+            "Pagi tenang untuk pantulan",
+            "Lake Gunn cocok untuk anak-anak",
+            "Lake Marian: hanya pendaki berpengalaman setelah air terjun"
+          ]
+        },
+        {
+          "heading": "Area perkemahan DOC di Milford Road",
+          "body": [
+            "Pesan lokasi DOC untuk membagi perjalanan: ketujuhnya berbiaya $18 per orang dewasa dan $9 per anak per malam, jadi $36 untuk dua orang, dan tidak ada yang menerima anjing. Anda perlu reservasi, tidak ada tempat yang disisihkan bagi orang yang datang tanpa reservasi, dan reservasi untuk hari yang sama dibuka online hingga pukul 20.00 jika masih ada tempat. <a data-guide=\"freedom-camping-new-zealand-guide\">Freedom camping</a> dalam jarak 200 m dari jalan tidak diizinkan.",
+            "Pilih Cascade Creek jika Anda ingin peluang terbaik mendapat tempat dan berangkat lebih awal ke terowongan. Pilih Totara untuk van yang lebih besar, dan Henry Creek jika Anda tiba larut dari kota. Kiosk Creek tidak menyediakan air minum, jadi bawa sendiri, dan Deer Flat berulang kali banjir, yang bisa menutup beberapa lokasi. Tidak satu pun punya <a data-guide=\"camping-wastewater-rubbish-new-zealand\">dump station</a>.",
+            "Untuk bermalam di Milford Sound sendiri dengan kendaraan, satu-satunya pilihan adalah campervan park Milford Sound Lodge: 20 lokasi berlistrik untuk kendaraan self-contained, tanpa tenda atau tenda atap. Pada Desember 2026 park ini penuh dipesan sampai akhir Maret 2027, jadi andalkan hanya jika Anda memesannya berbulan-bulan lalu."
+          ],
+          "tips": [
+            "$36 untuk dua orang dewasa per malam",
+            "Cascade Creek yang terbesar",
+            "Pesan sebelum meninggalkan Te Anau"
+          ],
+          "table": {
+            "caption": "Halaman area perkemahan DOC. Semuanya tanpa listrik, akses kerikil, wajib reservasi.",
+            "head": [
+              "Area perkemahan",
+              "Dari Te Anau",
+              "Lokasi",
+              "Ketahui sebelum memesan"
+            ],
+            "rows": [
+              [
+                "Henry Creek",
+                "23 km",
+                "30",
+                "Dilarang api unggun, cocok untuk campervan"
+              ],
+              [
+                "Walker Creek",
+                "47 km",
+                "5",
+                "Kecil, di samping jalan"
+              ],
+              [
+                "Totara",
+                "50 km",
+                "20",
+                "Menerima kendaraan lebih besar, ada sinyal telepon"
+              ],
+              [
+                "Deer Flat",
+                "62 km",
+                "15",
+                "Kadang banjir"
+              ],
+              [
+                "Kiosk Creek",
+                "63 km",
+                "10",
+                "Bawa air minum"
+              ],
+              [
+                "Upper Eglinton",
+                "68 km",
+                "3",
+                "Jalan tidak cocok untuk kendaraan besar"
+              ],
+              [
+                "Cascade Creek",
+                "71 km",
+                "140",
+                "Lokasi ditentukan atau dipilih saat tiba"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Parkir dan cruise di Milford Sound",
+          "body": [
+            "Siapkan anggaran untuk parkir selain cruise: tempat parkir Deepwater Basin dan Cleddau River milik DOC berbiaya $3,50 per setengah jam atau $35 per hari, dengan 10 menit pertama gratis, dan Anda membayar dengan kartu. Jaraknya sekitar 20 menit jalan kaki dari terminal cruise. Tempat parkir yang lebih dekat ke terminal bukan milik DOC dan memungut $10 per jam jika Anda tiba sebelum pukul 15.00, dan $5 per jam sesudahnya. Beberapa tempat gratis di dekat Pembroke Drive terisi siapa cepat dia dapat.",
+            "Tarif cruise saja mulai dari sekitar $160 per orang dewasa dengan Pure Milford, lalu $179 dengan Mitre Peak Cruises untuk dua jam, dan $198,86 dengan Cruise Milford, jadi dua orang dewasa membayar sekitar $320 sampai $400 plus parkir. Tanpa cruise, jalani Foreshore Walk, sekitar 30 menit, atau naiki jalur titik pandang 10 menit di belakang kafe untuk melihat Mitre Peak. Jika <a data-guide=\"earthquake-tsunami-camping-new-zealand\">gempa bumi</a> terasa lama atau kuat saat Anda di sana, naiklah ke tempat tinggi dan menjauh dari air."
+          ],
+          "tips": [
+            "Parkir DOC $35 per hari",
+            "Cruise mulai dari sekitar $160 per orang dewasa",
+            "Foreshore Walk gratis"
+          ]
+        },
+        {
+          "heading": "Mengemudi di jalan ini dengan campervan",
+          "body": [
+            "Berangkatlah dari Te Anau dengan tangki penuh, makanan, dan pakaian hangat berlapis, karena tidak ada pom bensin atau toko di sepanjang jalan. Toilet umum hanya ada di Te Anau, Knobs Flat, dan Milford Sound, dan <a data-guide=\"camping-wastewater-rubbish-new-zealand\">dump station</a> ada di Te Anau dan Manapōuri. Sinyal telepon terbatas: DOC menyebut Te Anau Downs, Totara Campsite, The Divide, dan Milford Sound.",
+            "Setelah The Divide jalan menyempit dan berkelok. Homer Tunnel panjangnya 1,2 km, 945 m di atas permukaan laut, dua lajur sempit yang menurun curam ke arah Milford, dengan tempat menepi di setiap ujung untuk kendaraan yang lebih besar. Nyalakan lampu depan sebelum masuk. Jangan berhenti antara pertigaan Hollyford Road dan The Chasm, area longsoran salju. Menepilah dengan aman untuk memberi jalan bagi lalu lintas yang lebih cepat.",
+            "Di musim dingin, bila rambu menyatakannya, kendaraan wajib membawa atau memasang <a data-guide=\"winter-driving-new-zealand-campervan\">rantai salju</a>, dan Anda bisa menyewanya di pom bensin Te Anau. Jalan juga ditutup karena bahaya longsoran salju, jatuhan batu, dan cuaca, jadi periksa Journey Planner NZTA sebelum berangkat. Panduan berkendara musim dingin kami membahas apa yang perlu dibawa."
+          ],
+          "tips": [
+            "Isi bahan bakar di Te Anau",
+            "Dilarang berhenti di zona longsoran salju",
+            "Periksa jalan terlebih dahulu"
+          ]
+        },
+        {
+          "heading": "Menyetir sendiri atau naik bus dari Te Anau",
+          "body": [
+            "Menyetirlah sendiri jika Anda ingin berjalan kaki dan mengatur kecepatan sendiri, dan naik bus jika Anda ragu soal terowongan, jalan di musim dingin, atau van sewaan. Paket bus dan cruise sehari dari Pure Milford dari Te Anau mulai dari $230 per orang dewasa, dibandingkan $160 untuk cruise-nya jika Anda menyetir, jadi dua orang membayar sekitar $140 lebih banyak, sebelum bahan bakar dan parkir Anda sendiri.",
+            "Bagaimanapun, bermalamlah di Te Anau pada malam sebelumnya. Panduan berkemah di Te Anau kami membandingkan holiday park di kota, dan panduan freedom camping di Te Anau kami menjelaskan mengapa tepi danau tidak boleh dipakai. Datang dari Queenstown sekaligus adalah hari yang jauh lebih panjang, jadi lihat panduan berkendara <a data-guide=\"queenstown-to-milford-sound-drive-guide\">Queenstown ke Milford Sound</a> sebelum memutuskan."
+          ],
+          "tips": [
+            "Bus: tak perlu mencari parkir",
+            "Menyetir: berhenti kapan saja",
+            "Menginap di Te Anau dulu"
+          ]
+        },
+        {
+          "heading": "Merencanakan Milford Road di KiwiCamping",
+          "body": [
+            "KiwiCamping memetakan <a data-guide=\"doc-campsites-new-zealand-guide\">area perkemahan DOC</a> di Milford Road serta holiday park dan dump station di Te Anau. Masukkan malam Anda di Te Anau dan area perkemahan Anda ke dalam sebuah trip menurut urutan perjalanan, dan aplikasi menampilkan jarak di antaranya serta prakiraan cuaca untuk setiap perhentian, yang layak diperiksa sebelum menempuh jalan seperti ini.",
+            "Aplikasi ini tidak menerima reservasi atau menampilkan penutupan jalan, jadi pesan area perkemahan lewat DOC dan periksa NZTA pada hari itu. Ini adalah aplikasi iPhone."
+          ],
+          "tips": [
+            "Perhentian menurut urutan perjalanan",
+            "Prakiraan cuaca di setiap perhentian",
+            "Pesan lewat DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Berapa lama berkendara dari Te Anau ke Milford Sound?",
+          "Sekitar 2 sampai 2,5 jam dengan mobil sekali jalan tanpa berhenti, dan lebih lama dengan campervan. Saran DOC adalah menyediakan waktu 2,5 jam. Dengan jalan kaki singkat, parkir, dan cruise, perjalanan ini memakan sehari penuh."
+        ],
+        [
+          "Bisakah menyetir sendiri ke Milford Sound dengan campervan?",
+          "Bisa. State Highway 94 dipakai bersama oleh mobil, bus, dan campervan. Jalannya sempit dan berkelok setelah The Divide, Homer Tunnel curam, dan di musim dingin Anda mungkin perlu rantai. Periksa perjanjian sewa Anda dan status jalan terlebih dahulu."
+        ],
+        [
+          "Bisakah bermalam dengan campervan di Milford Sound?",
+          "Hanya di Milford Sound Lodge, yang punya 20 lokasi berlistrik untuk kendaraan self-contained dan biasanya penuh dari Oktober sampai April. Selain itu, pesan area perkemahan DOC di Milford Road, yang terdekat adalah Cascade Creek, sekitar 50 km ke belakang."
+        ],
+        [
+          "Apakah ada bahan bakar di Milford Road?",
+          "Tidak. Tidak ada pom bensin atau toko antara Te Anau dan Milford Sound, jadi berangkatlah dari Te Anau dengan tangki penuh."
+        ],
+        [
+          "Apakah parkir di Milford Sound gratis?",
+          "Sebagian besar tidak. Tempat parkir DOC berbiaya $3,50 per setengah jam atau $35 per hari, dan tempat parkir yang lebih dekat ke terminal $10 per jam sebelum pukul 15.00. Beberapa tempat gratis ada di sekitar Pembroke Drive, 20 sampai 30 menit jalan kaki dari terminal."
+        ],
+        [
+          "Bolehkah membawa anjing ke Milford Sound?",
+          "Tidak. Hewan peliharaan tidak diizinkan di Fiordland National Park, jadi titipkan anjing Anda pada pengasuh sebelum menempuh jalan ini."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Tips perjalanan di Milford Road"
+        },
+        {
+          "label": "DOC: Kawasan Milford Sound/Piopiotahi dan biaya parkir"
+        },
+        {
+          "label": "DOC: Brosur jalan raya Te Anau ke Milford (PDF)"
+        },
+        {
+          "label": "DOC: Mirror Lakes Walk"
+        },
+        {
+          "label": "DOC: Lake Gunn Nature Walk"
+        },
+        {
+          "label": "DOC: Lake Marian Track"
+        },
+        {
+          "label": "DOC: Humboldt Falls Track"
+        },
+        {
+          "label": "DOC: The Chasm Walk"
+        },
+        {
+          "label": "DOC: Henry Creek Campsite"
+        },
+        {
+          "label": "DOC: Walker Creek Campsite"
+        },
+        {
+          "label": "DOC: Totara Campsite"
+        },
+        {
+          "label": "DOC: Deer Flat Campsite"
+        },
+        {
+          "label": "DOC: Kiosk Creek Campsite"
+        },
+        {
+          "label": "DOC: Upper Eglinton Campsite"
+        },
+        {
+          "label": "DOC: Cascade Creek Campsite"
+        },
+        {
+          "label": "Milford Sound Tourism: tips parkir dan perjalanan"
+        },
+        {
+          "label": "Mitre Peak Cruises"
+        },
+        {
+          "label": "Pure Milford: cruise dan tur bus"
+        },
+        {
+          "label": "Cruise Milford"
+        },
+        {
+          "label": "Milford Sound Lodge: campervan park"
+        },
+        {
+          "label": "Milford Sound Lodge: pemberitahuan pemesanan"
+        },
+        {
+          "label": "NZTA Journey Planner"
         }
       ]
     }

@@ -329,7 +329,9 @@
     "camping-in-te-anau": "Ak si chcete vybrať medzi mestským parkom, Manapouri a kempom na Milford Road, <a>aplikácia KiwiCamping</a> ich zobrazí všetky na mape spolu s cestou z každého z nich do vašej ďalšej zastávky vo Fiordland.",
     "camping-in-twizel": "Ak chcete porovnať miesto pri Lake Ruataniwha s nocou na White Horse Hill, <a>aplikácia KiwiCamping</a> zobrazí obe na jednej mape spolu s jazdou medzi vašimi zastávkami v Twizel.",
     "camping-in-dunedin": "Výber medzi nocou pri pláži, na polostrove alebo mimo mesta je jednoduchší, keď <a>aplikácia KiwiCamping</a> zobrazí každý kemp na jednej mape Dunedinu.",
-    "rotorua-to-taupo-drive-guide": "Zoraďte svoju geotermálnu zastávku a noc v Taupō v <a>aplikácii KiwiCamping</a> a uvidíte každý úsek a predpoveď na jeho konci."
+    "rotorua-to-taupo-drive-guide": "Zoraďte svoju geotermálnu zastávku a noc v Taupō v <a>aplikácii KiwiCamping</a> a uvidíte každý úsek a predpoveď na jeho konci.",
+    "queenstown-to-te-anau-drive-guide": "Vyberte si noc v Kingston, Mavora alebo Te Anau ešte pred odchodom z Queenstown, s <a>aplikáciou KiwiCamping</a>, ktorá ukáže vzdialenosť z každého miesta k ďalšiemu.",
+    "te-anau-to-milford-sound-drive-guide": "Zoraďte si noc v Te Anau a kemp pri Milford Road v poradí jazdy v <a>aplikácii KiwiCamping</a>, kým v údolí stratíte signál."
   },
   "pages": {
     "support": {
@@ -47338,6 +47340,572 @@
         },
         {
           "label": "InterCity: autobus z Rotorua do Taupō"
+        }
+      ]
+    },
+    "queenstown-to-te-anau-drive-guide": {
+      "title": "Cesta z Queenstown do Te Anau 2027: 170 km, zastávky, autobus a kempovanie",
+      "description": "Z Queenstown do Te Anau je to autom asi 170 km a 2 hodiny. Trasa cez Kingston a Mossburn, kde zastaviť, autobus za 75 $ a kde cestou kempovať.",
+      "region": "Southland",
+      "imageAlt": "State Highway 6 zatáča okolo skalnej steny pri Lake Wakatipu na Devil's Staircase, s ochranným zábradlím a zasneženými horami za vodou",
+      "intro": "Z Queenstown do Te Anau je to autom asi 170 km a 2 hodiny alebo o niečo viac po State Highway 6, 97 a 94. Choďte cez deň kvôli Lake Wakatipu, zastavte v Kingston a pred odchodom natankujte a nakúpte v Queenstown. Bez vozidla stojí autobus 75 $ za dospelého. Ak chcete cestu prerušiť, kempujte v Kingston, Lumsden, Mossburn alebo pri Mavora Lakes.",
+      "sections": [
+        {
+          "heading": "Vzdialenosť a čas jazdy z Queenstown do Te Anau",
+          "body": [
+            "Rátajte s 2 hodinami až 2 hodinami 15 minútami na asi 170 km autom a s dlhším časom v kempervane. Visit Fiordland uvádza 2 hodiny vrátane prestávok na odpočinok, ale bez obhliadky, takže pridajte hodinu, ak sa chcete prejsť popri jazere alebo si sadnúť na obed.",
+            "Cesta vedie z Queenstown cez Frankton, potom na juh popri Lake Wakatipu do Kingston a ďalej cez poľnohospodársku krajinu cez Garston a Athol do Five Rivers. Tam odbočte na State Highway 97 a v Mossburn sa napojte na State Highway 94 na úsek na západ do Te Anau. Dostanete sa tam aj cez Lumsden, asi o 13 km dlhšou cestou."
+          ],
+          "tips": [
+            "Asi 170 km, 2 hodiny a viac",
+            "SH6, SH97, potom SH94",
+            "Natankujte pred odchodom"
+          ],
+          "table": {
+            "caption": "Vzdialenosti a časy z centra Queenstown autom podľa trasovania OSRM na dátach OpenStreetMap vypočítaného 23. decembra 2026, zaokrúhlené.",
+            "head": [
+              "Miesto",
+              "Z Queenstown",
+              "Čas jazdy",
+              "Čo tam je"
+            ],
+            "rows": [
+              [
+                "Kingston",
+                "47 km",
+                "40 min",
+                "Južný koniec jazera, prázdninový park, obchod a kaviareň"
+              ],
+              [
+                "Garston",
+                "65 km",
+                "55 min",
+                "Verejné toalety"
+              ],
+              [
+                "Athol",
+                "76 km",
+                "1 h",
+                "Verejné toalety, ubytovňa a prázdninový park"
+              ],
+              [
+                "Five Rivers",
+                "94 km",
+                "1 h 15",
+                "Odbočka na State Highway 97"
+              ],
+              [
+                "Mossburn",
+                "113 km",
+                "1 h 30",
+                "Verejné toalety"
+              ],
+              [
+                "Te Anau",
+                "171 km",
+                "2 h 15",
+                "Obchody, palivo a jazero"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Cesta popri jazere do Kingston",
+          "body": [
+            "Prvých 47 km stojí za to prejsť pomaly. Za Frankton vedie diaľnica popri Lake Wakatipu pod pohorím Remarkables a zákruty známe ako Devil's Staircase stúpajú nad vodou s vyhliadkou na jazero. Cesta je tu úzka a kľukatá, preto zastavujte len v odstavných pruhoch a pustite rýchlejšie autá.",
+            "Kingston leží na južnom konci jazera a je prirodzenou prvou zastávkou, s obchodom a kaviarňou dve minúty od <a data-guide=\"holiday-parks-new-zealand-guide\">prázdninového parku</a> a asi päť minút pešo na breh. V zime môžu tienisté zákruty skrývať ľad, preto si pred odchodom pozrite NZTA Journey Planner a vyrazte za denného svetla."
+          ],
+          "tips": [
+            "Jazero po pravej strane smerom na juh",
+            "Kingston na kávu",
+            "Najlepšie za denného svetla"
+          ]
+        },
+        {
+          "heading": "Garston, Athol, Mossburn a The Key",
+          "body": [
+            "Za Kingston ustúpi jazero otvorenej doline a mestečká sú malé, preto si naplánujte prestávky a nerátajte s tým, že nájdete všetko, čo potrebujete. Southland District Council uvádza verejné toalety v Garston, Athol a Mossburn. Around the Mountains Cycle Trail začína v Kingston a vedie touto krajinou, takže pri dedinách rátajte s cyklistami.",
+            "Za Mossburn vedie cesta na západ cez poľnohospodársku krajinu do The Key a potom do Te Anau. Je to ľahká, otvorená jazda, na takomto úseku vodiči unavia, preto sa vystriedajte alebo na desať minút zastavte, ak ste práve vystúpili z lietadla. Ak ste si práve prevzali požičané auto, najprv si prečítajte náš sprievodca jazdou po ľavej strane."
+          ],
+          "tips": [
+            "Za Kingston je služieb málo",
+            "Toalety v Garston, Athol a Mossburn",
+            "Oddýchnite si, ak ste práve pricestovali lietadlom"
+          ]
+        },
+        {
+          "heading": "Kde kempovať medzi Queenstown a Te Anau",
+          "body": [
+            "Kempujte v Kingston, ak chcete noc pri jazere blízko Queenstown, v Lumsden, ak nechcete platiť nič, a pri Mavora Lakes, ak chcete prírodu a vodu a máte čas na štrkovú cestu. Kingston Top 10 prijíma stany a kempervany, má <a data-guide=\"camping-wastewater-rubbish-new-zealand\">vypúšťaciu stanicu</a> a psy prijíma po dohode vopred. Mossburn Country Park na State Highway 97 má miesta s elektrinou aj bez nej na farme, víta domáce zvieratá a bránu zatvára o 21:30.",
+            "Zelená plocha v Lumsden pri informačnom centre povoľuje stany a vozidlá s vlastným sanitárnym zariadením aj bez neho, najviac sedem nocí z 30, zatiaľ čo inde v meste môžu prenocovať iba vozidlá s certifikovaným vlastným sanitárnym zariadením, tri dni z 30. Samospráva viedla od 20. novembra 2026 konzultáciu k novému nariadeniu, preto si prečítajte tabuľu. Náš sprievodca <a data-guide=\"freedom-camping-lumsden\">voľným kempovaním v Lumsden</a> obsahuje podrobnosti a náš sprievodca voľným kempovaním v Queenstown Lakes pokrýva parkoviská na strane Queenstown vrátane Kingston Road.",
+            "Kemp DOC Mavora Lakes má 60 miest pre stany a bez elektriny medzi dvoma jazerami, za 10 $ za dospelého a 5 $ za dieťa, psy na vodítku a povinnú rezerváciu. Je to 39 km štrkovej cesty od odbočky Centre Hill alebo Burwood Station na State Highway 94, asi hodinu a pol od Te Anau, takže sa hodí skôr na pobyt na dve noci než na zastávku. V zime tu nie je vodovodná voda a od decembra do februára býva plný."
+          ],
+          "tips": [
+            "Kingston: prázdninový park pri jazere",
+            "Lumsden: zadarmo",
+            "Mavora: rezervujte a majte trpezlivosť"
+          ],
+          "table": {
+            "caption": "Možnosti na noc cestou, pre dvoch dospelých. Kingston je bežná cena miesta s elektrinou na 16. február 2027, ostatné ceny sú podľa stavu z 23. decembra 2026.",
+            "head": [
+              "Kde",
+              "Cena pre dvoch",
+              "Odbočka z trasy",
+              "Psy"
+            ],
+            "rows": [
+              [
+                "Kingston Top 10",
+                "70 $ za noc s elektrinou",
+                "Na SH6",
+                "Po dohode"
+              ],
+              [
+                "Plocha samosprávy v Lumsden",
+                "Zadarmo",
+                "Krátka odbočka cez Lumsden",
+                "Na vodítku"
+              ],
+              [
+                "Mossburn Country Park",
+                "Opýtajte sa v parku",
+                "Na SH97",
+                "Vítané"
+              ],
+              [
+                "DOC Mavora Lakes",
+                "20 $ za noc",
+                "39 km štrkovej cesty",
+                "Na vodítku"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Autobusom z Queenstown do Te Anau",
+          "body": [
+            "Autobus je jednoduchá voľba, ak si nepožičiavate vozidlo: dvaja dospelí zaplatia s Tracknet 150 $ jedným smerom. Jeho letný cestovný poriadok od 25. novembra 2026 do 1. mája 2027 odchádza z Queenstown do Te Anau o 7:15, 10:15 a 16:30, za 75 $ za dospelého a 45 $ za dieťa, s vyzdvihnutím na Queenstown Airport, ak si ho pri rezervácii zvolíte. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> tiež premáva denne, cesta z Athol Street v Queenstown trvá asi 2 hodiny 30 minút.",
+            "Odchody Tracknet o 7:15 a 10:15 majú napojenie až do Milford Sound, za 129 $ za dospelého z Queenstown. Využívajú ich turisti, ktorí sa chcú dostať na Milford, Kepler a Routeburn Tracks, a Tracknet radí rezervovať aspoň dva týždne vopred vo vysokej sezóne."
+          ],
+          "tips": [
+            "75 $ za dospelého jedným smerom",
+            "Tri odchody Tracknet denne v lete",
+            "Rezervujte dva týždne vopred"
+          ]
+        },
+        {
+          "heading": "Keď dorazíte do Te Anau",
+          "body": [
+            "Ak je ďalšou cestou Milford Sound, rátajte s nocou, nie so zastávkou na obed. Je to asi 120 km ďalej po Milford Road bez čerpacej stanice po ceste a ak vyrazíte z Te Anau, budete tam o niekoľko hodín skôr. Skôr než pôjdete spať, natankujte a nakúpte jedlo v meste.",
+            "Náš sprievodca kempovaním v Te Anau porovnáva prázdninové parky a kempy DOC s cenami a pravidlami pre psov a náš sprievodca jazdou z Te Anau do Milford Sound prechádza ďalší úsek zastávku po zastávke. Milford Sound z Queenstown za jeden deň sa dá stihnúť, ale DOC odporúča nechať dlhú cestu tam a späť z Queenstown na vodiča autobusu, ako vysvetľuje náš sprievodca jazdou z Queenstown do Milford Sound. Ak prichádzate zo severu, <a data-guide=\"christchurch-to-te-anau-drive-guide\">výlet z Christchurch do Te Anau</a> pokrýva dlhšiu jazdu."
+          ],
+          "tips": [
+            "Prenocujte pred Milford",
+            "Natankujte",
+            "Letné noci rezervujte včas"
+          ]
+        },
+        {
+          "heading": "Plánovanie cesty v KiwiCamping",
+          "body": [
+            "KiwiCamping zobrazuje na mape <a data-guide=\"holiday-parks-new-zealand-guide\">prázdninové parky</a> v Kingston a Te Anau, kemp DOC Mavora Lakes a vypúšťacie stanice v celom Southland. Ak zastávky vložíte do výletu v poradí jazdy, ukáže vzdialenosť medzi každou dvojicou a predpoveď pre každú.",
+            "Aplikácia neobsahuje <a data-guide=\"freedom-camping-rules-new-zealand\">pravidlá voľného kempovania</a> samospráv ani uzávierky ciest, preto si pozrite stránku samosprávy, tabule a NZTA. Je to aplikácia pre iPhone."
+          ],
+          "tips": [
+            "Zastávky v poradí jazdy",
+            "Predpoveď pri každej zastávke",
+            "Pravidlá si overte na tabuli"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ako dlho trvá cesta autom z Queenstown do Te Anau?",
+          "Asi 2 hodiny až 2 hodiny 15 minút autom na 170 km, bez zastávok na obhliadku. V kempervane a v letnej premávke rátajte s dlhším časom."
+        ],
+        [
+          "Chodí autobus z Queenstown do Te Anau?",
+          "Áno. Tracknet premáva trikrát denne od 25. novembra 2026 do 1. mája 2027, s odchodom z Queenstown o 7:15, 10:15 a 16:30 za 75 $ za dospelého a 45 $ za dieťa. InterCity tiež premáva denne."
+        ],
+        [
+          "Dá sa Te Anau stihnúť ako jednodňový výlet z Queenstown?",
+          "Dá, ale je to asi 340 km tam a späť, viac než štyri hodiny jazdy. Ak pokračujete do Milford Sound, radšej v Te Anau prenocujte."
+        ],
+        [
+          "Kde sa dá kempovať medzi Queenstown a Te Anau?",
+          "Kingston má prázdninový park Top 10, Lumsden má bezplatnú plochu samosprávy na krátkej odbočke, Mossburn má country park a kemp DOC Mavora Lakes je mimo hlavnej cesty za Mossburn."
+        ],
+        [
+          "Ktorou cestou ísť z Queenstown do Te Anau?",
+          "Choďte po State Highway 6 do Five Rivers, po State Highway 97 do Mossburn a potom po State Highway 94. Cesta cez Lumsden je asi o 13 km dlhšia."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Trasovanie OSRM na dátach OpenStreetMap (vypočítané 23. decembra 2026)"
+        },
+        {
+          "label": "Visit Fiordland: ako sa dostať do Fiordland"
+        },
+        {
+          "label": "DOC: tipy na cestu po Milford Road"
+        },
+        {
+          "label": "Kingston Top 10 Holiday Park"
+        },
+        {
+          "label": "Mossburn Country Park"
+        },
+        {
+          "label": "Around the Mountains: The Lodge Athol and Holiday Park"
+        },
+        {
+          "label": "Around the Mountains: prehľad trasy"
+        },
+        {
+          "label": "Southland District Council: miesta na voľné kempovanie"
+        },
+        {
+          "label": "Southland District Council: mapa kempovania v Lumsden"
+        },
+        {
+          "label": "DOC: kemp Mavora Lakes"
+        },
+        {
+          "label": "Tracknet: letný cestovný poriadok a cestovné 2026-27"
+        },
+        {
+          "label": "Tracknet: z Queenstown do Te Anau"
+        },
+        {
+          "label": "InterCity: autobus z Queenstown do Te Anau"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "te-anau-to-milford-sound-drive-guide": {
+      "title": "Cesta z Te Anau do Milford Sound 2027: zastávky, čas, parkovanie a kempy",
+      "description": "Z Te Anau do Milford Sound je to 120 km, asi 2 až 2,5 hodiny autom jedným smerom. Zastávky na Milford Road v poradí, kempy DOC za 18 $ za dospelého, poplatky za parkovanie v Milford Sound a kedy vyraziť.",
+      "region": "Fiordland",
+      "imageAlt": "Pokojná hladina Mirror Lakes popri Milford Road, v ktorej sa odrážajú oblaky a strmé, lesom porastené Earl Mountains, s novozélandským ľanom po brehoch",
+      "intro": "Cesta z Te Anau do Milford Sound má 120 km po State Highway 94, asi 2 až 2,5 hodiny jedným smerom autom bez zastávok. Vyhraďte si na ňu celý deň, natankujte v meste a vyrazte dosť skoro na Mirror Lakes, prechádzku pri Lake Gunn a prípadné čakanie pri Homer Tunnel pred plavbou. Ak chcete cestou prenocovať, rezervujte si jeden zo siedmich kempov DOC za 18 $ za dospelého.",
+      "sections": [
+        {
+          "heading": "Ako dlho cesta trvá a kedy vyraziť",
+          "body": [
+            "Počítajte s 2 až 2,5 hodinami jedným smerom bez zastávok, v kempervane s viac. DOC uvádza, že cesta trvá dlhšie, než mnohí návštevníci čakajú, a odporúča vyhradiť si viac času, než radí Google alebo iné plánovače trasy. Semafory pri Homer Tunnel môžu pridať až 20 minút.",
+            "Najrušnejší čas pre dopravu a parkovanie je od 9:30 do 13:30, väčšinou od októbra do apríla, a DOC odporúča prísť po 13:30, aby ste sa vyhli davom. Pri plavbe okolo 15:00 vyrazte z Te Anau do 10:00: to pokryje cestu, hodinu na zaparkovanie a prechod k terminálu a asi hodinu a pol na zastávky. Odbavenie na plavbu je zvyčajne 20 minút pred odchodom, preto si ho overte u svojho prevádzkovateľa."
+          ],
+          "tips": [
+            "120 km, asi 2 až 2,5 hodiny jedným smerom",
+            "Príďte po 13:30, bude menej ľudí",
+            "Na parkovanie a cestu pešo počítajte hodinu"
+          ]
+        },
+        {
+          "heading": "Zastávky z Te Anau do Milford Sound v poradí",
+          "body": [
+            "Mirror Lakes, Lake Gunn a The Chasm sú zastávky pre takmer každého a Key Summit je pre turistov s polovicou dňa navyše. Vzdialenosti idú na sever od Te Anau, takže ich môžete odškrtávať podľa počítadla kilometrov.",
+            "Pops View, výhľad na Hollyford Valley, si nechajte na cestu domov. Pri Monkey Creek sledujte whio (kačicu modrú) a kea a nekŕmte ich: ľudské jedlo kea škodí."
+          ],
+          "tips": [
+            "Mirror Lakes: 10 minút",
+            "Key Summit: asi 3 hodiny tam a späť",
+            "Pops View cestou späť"
+          ],
+          "table": {
+            "caption": "Vzdialenosti pozdĺž Milford Road od Te Anau podľa brožúry DOC o ceste a stránok o túrach.",
+            "head": [
+              "Od Te Anau",
+              "Zastávka",
+              "Potrebný čas"
+            ],
+            "rows": [
+              [
+                "23 km",
+                "Henry Creek, pri Lake Te Anau",
+                "Krátky pohľad"
+              ],
+              [
+                "28 km",
+                "Te Anau Downs, odkiaľ odchádzajú lode na Milford Track",
+                "Krátky pohľad"
+              ],
+              [
+                "52 km",
+                "Informačné panely v Eglinton Valley",
+                "10 minút"
+              ],
+              [
+                "56 km",
+                "Chodník Mirror Lakes",
+                "10 minút, 400 m tam a späť"
+              ],
+              [
+                "62 km",
+                "Knobs Flat, toalety a panely o lavínach",
+                "10 minút"
+              ],
+              [
+                "Asi 71 km",
+                "Náučný chodník Lake Gunn pri Cascade Creek",
+                "45 minút, okruh 1,4 km"
+              ],
+              [
+                "83 km",
+                "The Divide, pre Key Summit",
+                "3 hodiny tam a späť"
+              ],
+              [
+                "85 km",
+                "Pops View",
+                "5 minút"
+              ],
+              [
+                "87 km",
+                "Marian Corner, odbočka k Lake Marian",
+                "Pozri nižšie"
+              ],
+              [
+                "99 km",
+                "Homer Tunnel",
+                "Čakanie až 20 minút"
+              ],
+              [
+                "Asi 109 km",
+                "Chodník The Chasm",
+                "20 minút, 400 m tam a späť"
+              ],
+              [
+                "120 km",
+                "Milford Sound / Piopiotahi",
+                "Pol dňa"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ktoré krátke prechádzky stoja za zastávku",
+          "body": [
+            "Ak zastavíte len trikrát, nech je to Mirror Lakes, Lake Gunn a The Chasm. Mirror Lakes je prístupné pre invalidný vozík a najlepšie za pokojného dňa, keď sa Earl Mountains zrkadlia vo vode. Okruh pri Lake Gunn je väčšinou rovný, vedie cez les s červenými bukmi ku kamenistej pláži a je vhodný s deťmi, hoci korene a blato vylučujú kočíky. The Chasm sa v apríli 2023 znovu otvoril v kratšej podobe, dosahuje breh Cleddau River bez prekročenia rieky, preto najnovšie informácie hľadajte na stránke DOC.",
+            "Za pekného rána a s voľným polovicou dňa vystúpte z The Divide po chodníku Routeburn Track ku Key Summit, asi tri hodiny tam a späť. Lake Marian je ťažšia voľba: vodopády sú 10 minút od parkoviska, 1 km po nespevnenej ceste Hollyford Road, ale jazero je ďalšiu hodinu a pol hore strmým blatistým chodníkom pre zdatných a skúsených turistov a pozdĺž neho rastie žihľava (ongaonga). Humboldt Falls na vzdialenom konci Hollyford Road je ľahšia túra, 30 minút tam a späť."
+          ],
+          "tips": [
+            "Pokojné rána pre odrazy",
+            "Lake Gunn je vhodné pre deti",
+            "Lake Marian: za vodopádmi len turisti"
+          ]
+        },
+        {
+          "heading": "Kempy DOC pri Milford Road",
+          "body": [
+            "Rezervujte si miesto DOC a rozdeľte si cestu: všetkých sedem stojí 18 $ za dospelého a 9 $ za dieťa na noc, teda 36 $ za dvoch, a žiadny neprijíma psy. Rezervácia je nutná, pre ľudí, ktorí prídu bez nej, sa nedržia žiadne miesta a rezervácie v ten istý deň sú online otvorené do 20:00, ak je voľné miesto. <a data-guide=\"freedom-camping-new-zealand-guide\">Voľné kempovanie</a> do 200 m od cesty nie je povolené.",
+            "Vyberte si Cascade Creek, ak chcete mať najväčšiu šancu na miesto a skorý štart k tunelu. Totara vyberte pre väčší kempervan a Henry Creek, ak z mesta prichádzate neskoro. V Kiosk Creek nie je zabezpečená pitná voda, preto si prineste vlastnú, a Deer Flat sa opakovane zaplavil, čo môže uzavrieť niektoré miesta. Žiadny z nich nemá <a data-guide=\"camping-wastewater-rubbish-new-zealand\">vypúšťaciu stanicu</a>.",
+            "Ak chcete prespať v samotnom Milford Sound vo vozidle, jedinou možnosťou je park pre kempervany Milford Sound Lodge: 20 miest s elektrinou pre sebestačné vozidlá, bez stanov a strešných stanov. V decembri 2026 bol plne obsadený do konca marca 2027, preto sa naň spoliehajte, len ak ste rezervovali pred mesiacmi."
+          ],
+          "tips": [
+            "36 $ za dvoch dospelých na noc",
+            "Cascade Creek je najväčší",
+            "Rezervujte si pred odchodom z Te Anau"
+          ],
+          "table": {
+            "caption": "Stránky kempov DOC. Všetky bez elektriny, štrkový prístup, rezervácia nutná.",
+            "head": [
+              "Kemp",
+              "Od Te Anau",
+              "Miesta",
+              "Dobré vedieť pred rezerváciou"
+            ],
+            "rows": [
+              [
+                "Henry Creek",
+                "23 km",
+                "30",
+                "Bez ohňov, vhodný pre kempervany"
+              ],
+              [
+                "Walker Creek",
+                "47 km",
+                "5",
+                "Malý, pri ceste"
+              ],
+              [
+                "Totara",
+                "50 km",
+                "20",
+                "Prijíma väčšie vozidlá, má signál"
+              ],
+              [
+                "Deer Flat",
+                "62 km",
+                "15",
+                "Občas sa zaplaví"
+              ],
+              [
+                "Kiosk Creek",
+                "63 km",
+                "10",
+                "Prineste si pitnú vodu"
+              ],
+              [
+                "Upper Eglinton",
+                "68 km",
+                "3",
+                "Cesta nie je vhodná pre väčšie vozidlá"
+              ],
+              [
+                "Cascade Creek",
+                "71 km",
+                "140",
+                "Miesto sa pridelí alebo vyberie po príchode"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Parkovanie a plavby v Milford Sound",
+          "body": [
+            "Počítajte s parkovaním aj s plavbou: parkoviská DOC Deepwater Basin a Cleddau River stoja 3,50 $ za pol hodiny alebo 35 $ za deň, prvých 10 minút je zadarmo, a platí sa kartou. Sú asi 20 minút pešo od terminálu plavieb. Parkovisko bližšie k terminálu nepatrí DOC a stojí 10 $ za hodinu, ak prídete pred 15:00, a 5 $ za hodinu, ak prídete neskôr. Niekoľko bezplatných miest pri Pembroke Drive sa zaplní podľa poradia príchodu.",
+            "Samotné plavby začínajú pri približne 160 $ za dospelého s Pure Milford, pri 179 $ s Mitre Peak Cruises na dve hodiny a pri 198,86 $ s Cruise Milford, takže dvaja dospelí zaplatia zhruba 320 $ až 400 $ plus parkovanie. Bez plavby prejdite pobrežný chodník, asi 30 minút, alebo vystúpte desaťminútovým chodníkom k vyhliadke za kaviarňou na výhľad na Mitre Peak. Ak je <a data-guide=\"earthquake-tsunami-camping-new-zealand\">zemetrasenie</a> počas vášho pobytu dlhé alebo silné, presuňte sa vyššie a preč od vody."
+          ],
+          "tips": [
+            "Parkovanie DOC 35 $ na deň",
+            "Plavby od približne 160 $ za dospelého",
+            "Pobrežný chodník je zadarmo"
+          ]
+        },
+        {
+          "heading": "Jazda po ceste v kempervane",
+          "body": [
+            "Z Te Anau vyrazte s plnou nádržou, jedlom a teplými vrstvami, pretože cestou nie sú čerpacie stanice ani obchody. Verejné toalety sú len v Te Anau, Knobs Flat a Milford Sound a <a data-guide=\"camping-wastewater-rubbish-new-zealand\">vypúšťacie stanice</a> sú v Te Anau a Manapōuri. Pokrytie telefónom je slabé: DOC uvádza Te Anau Downs, kemp Totara, The Divide a Milford Sound.",
+            "Za The Divide sa cesta zužuje a kľukatí. Homer Tunnel je dlhý 1,2 km, leží 945 m nad morom, má dva úzke pruhy so strmým klesaním k Milford a na každom konci výhybňu pre väčšie vozidlá. Pred vjazdom zapnite svetlá. Nezastavujte medzi križovatkou s Hollyford Road a The Chasm, čo je lavínová oblasť. Bezpečne zastavte na kraji, aby ste pustili rýchlejšiu dopravu.",
+            "V zime, keď to značky vyžadujú, musia vozidlá viezť alebo mať nasadené <a data-guide=\"winter-driving-new-zealand-campervan\">snehové reťaze</a> a môžete si ich požičať na čerpacích staniciach v Te Anau. Cesta sa tiež zatvára pre lavínové nebezpečenstvo, padanie skál a počasie, preto pred odchodom skontrolujte NZTA Journey Planner. Náš sprievodca zimnou jazdou uvádza, čo vziať so sebou."
+          ],
+          "tips": [
+            "Natankujte v Te Anau",
+            "V lavínovej zóne nezastavujte",
+            "Najprv skontrolujte cestu"
+          ]
+        },
+        {
+          "heading": "Choďte sami alebo autobusom z Te Anau",
+          "body": [
+            "Choďte vlastným autom, ak chcete túry a vlastné tempo, a autobusom, ak si nie ste istí tunelom, zimnou cestou alebo požičaným kempervanom. Deň s autobusom a plavbou od Pure Milford z Te Anau začína na 230 $ za dospelého, zatiaľ čo plavba samotná stojí 160 $, ak šoférujete, takže dvaja zaplatia asi o 140 $ viac, pred vlastným palivom a parkovaním.",
+            "Tak či onak prespite v Te Anau noc predtým. Náš sprievodca kempovaním v Te Anau porovnáva mestské prázdninové parky a náš sprievodca voľným kempovaním v Te Anau vysvetľuje, prečo je breh jazera zakázaný. Cesta z Queenstown naraz je oveľa dlhší deň, preto si pred rozhodnutím pozrite sprievodcu jazdou z <a data-guide=\"queenstown-to-milford-sound-drive-guide\">Queenstown do Milford Sound</a>."
+          ],
+          "tips": [
+            "Autobus: netreba hľadať parkovanie",
+            "Auto: zastavíte, kedy chcete",
+            "Najprv prespite v Te Anau"
+          ]
+        },
+        {
+          "heading": "Plánovanie Milford Road v KiwiCamping",
+          "body": [
+            "KiwiCamping zobrazuje na mape <a data-guide=\"doc-campsites-new-zealand-guide\">kempy DOC</a> pri Milford Road a prázdninové parky a vypúšťacie stanice v Te Anau. Keď si do výletu dáte noc v Te Anau a svoj kemp v poradí jazdy, ukáže vzdialenosť medzi nimi a predpoveď pre každú zastávku, ktorú sa pri takejto ceste oplatí skontrolovať.",
+            "Aplikácia neprijíma rezervácie ani nezobrazuje uzávierky ciest, preto kempy rezervujte u DOC a v deň cesty skontrolujte NZTA. Je to aplikácia pre iPhone."
+          ],
+          "tips": [
+            "Zastávky v poradí jazdy",
+            "Predpoveď pri každej zastávke",
+            "Rezervujte u DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ako dlho trvá cesta z Te Anau do Milford Sound autom?",
+          "Asi 2 až 2,5 hodiny autom jedným smerom bez zastávok, v kempervane dlhšie. DOC radí počítať s 2,5 hodinami. S krátkymi prechádzkami, parkovaním a plavbou vyplní celý deň."
+        ],
+        [
+          "Dá sa do Milford Sound ísť vlastným kempervanom?",
+          "Áno. State Highway 94 zdieľajú autá, autobusy a kempervany. Za The Divide je úzka a kľukatá, Homer Tunnel je strmý a v zime môžete potrebovať reťaze. Najprv skontrolujte zmluvu o prenájme a stav cesty."
+        ],
+        [
+          "Dá sa v Milford Sound prenocovať v kempervane?",
+          "Len v Milford Sound Lodge, ktorý má 20 miest s elektrinou pre sebestačné vozidlá a od októbra do apríla je zvyčajne plný. Inak si rezervujte kemp DOC pri Milford Road, najbližší je Cascade Creek, asi 50 km späť."
+        ],
+        [
+          "Je na Milford Road palivo?",
+          "Nie. Medzi Te Anau a Milford Sound nie sú čerpacie stanice ani obchody, preto z Te Anau vyrazte s plnou nádržou."
+        ],
+        [
+          "Je parkovanie v Milford Sound zadarmo?",
+          "Väčšinou nie. Parkoviská DOC stoja 3,50 $ za pol hodiny alebo 35 $ za deň a parkovisko bližšie k terminálu stojí 10 $ za hodinu pred 15:00. Niekoľko bezplatných miest je okolo Pembroke Drive, 20 až 30 minút pešo od terminálu."
+        ],
+        [
+          "Dá sa do Milford Sound vziať pes?",
+          "Nie. Zvieratá nie sú vo Fiordland National Park povolené, preto psa nechajte u opatrovateľa, kým pôjdete po tejto ceste."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: tipy na cestu po Milford Road"
+        },
+        {
+          "label": "DOC: oblasť Milford Sound/Piopiotahi a poplatky za parkovanie"
+        },
+        {
+          "label": "DOC: brožúra o ceste z Te Anau do Milford (PDF)"
+        },
+        {
+          "label": "DOC: chodník Mirror Lakes"
+        },
+        {
+          "label": "DOC: náučný chodník Lake Gunn"
+        },
+        {
+          "label": "DOC: chodník Lake Marian"
+        },
+        {
+          "label": "DOC: chodník Humboldt Falls"
+        },
+        {
+          "label": "DOC: chodník The Chasm"
+        },
+        {
+          "label": "DOC: kemp Henry Creek"
+        },
+        {
+          "label": "DOC: kemp Walker Creek"
+        },
+        {
+          "label": "DOC: kemp Totara"
+        },
+        {
+          "label": "DOC: kemp Deer Flat"
+        },
+        {
+          "label": "DOC: kemp Kiosk Creek"
+        },
+        {
+          "label": "DOC: kemp Upper Eglinton"
+        },
+        {
+          "label": "DOC: kemp Cascade Creek"
+        },
+        {
+          "label": "Milford Sound Tourism: parkovanie a tipy na cestu"
+        },
+        {
+          "label": "Mitre Peak Cruises"
+        },
+        {
+          "label": "Pure Milford: plavby a autobusové zájazdy"
+        },
+        {
+          "label": "Cruise Milford"
+        },
+        {
+          "label": "Milford Sound Lodge: park pre kempervany"
+        },
+        {
+          "label": "Milford Sound Lodge: oznam o rezerváciách"
+        },
+        {
+          "label": "NZTA Journey Planner"
         }
       ]
     }
