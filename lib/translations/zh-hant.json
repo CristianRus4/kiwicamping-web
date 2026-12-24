@@ -330,7 +330,9 @@
     "tekapo-to-wanaka-drive-guide": "在 <a>KiwiCamping App</a> 排好 Tekapo、Ōmārama 的 Clay Cliffs 岔路口和 Wānaka 的營地，出發前就能看到每一段路。",
     "rotorua-to-wellington-drive-guide": "在 <a>KiwiCamping App</a> 裡依序排好 Rotorua、中途過夜的地點和 Wellington，就能看出每天實際要開多久。",
     "queen-charlotte-track-camping": "從 Picton 上船前，先在 <a>KiwiCamping App</a> 裡把下船地點和每個營地存成停靠點，並在備註寫上訂位編號。",
-    "fishing-licence-camping-new-zealand": "在 <a>KiwiCamping App</a> 的地圖上找鱒魚水域或海浪海灘旁的營地，再存起來，並把執照日期寫在備註裡。"
+    "fishing-licence-camping-new-zealand": "在 <a>KiwiCamping App</a> 的地圖上找鱒魚水域或海浪海灘旁的營地，再存起來，並把執照日期寫在備註裡。",
+    "car-hire-new-zealand": "訂好車之後，<a>KiwiCamping App</a> 會顯示路線沿途的 DOC 營地和度假營地，每晚帳篷搭在哪裡就心裡有數。",
+    "esim-sim-card-phone-coverage-new-zealand-camping": "訊號消失前，先把接下來的營地存進 <a>KiwiCamping App</a>，核心資料沒有訊號也看得到。"
   },
   "pages": {
     "support": {
@@ -48886,6 +48888,622 @@
         },
         {
           "label": "DOC：Waikawau Bay 營地"
+        }
+      ]
+    },
+    "car-hire-new-zealand": {
+      "title": "紐西蘭租車 2027：費用、年齡限制、單程與渡輪",
+      "description": "Christchurch 一輛租賃掀背車，7 月一週報價每日 $66 紐幣（2 月則是每日 $118.80 紐幣）。另附未滿 25 歲與超過 70 歲的規定、單程租車、渡輪、自負額與露營。",
+      "region": "紐西蘭",
+      "imageAlt": "一條鋪裝道路畫著雙黃線，往 Lake Pukaki 下坡，前方有一輛車，湖的另一端是積雪的 Aoraki / Mount Cook",
+      "intro": "在紐西蘭租車，小型或中型車還回原取車地點，每天約 $60 紐幣至 $120 紐幣，依 Apex Car Rentals 2027 年日期的報價，7 月在區間低端，2 月在高端。如果在別的城鎮或另一座島還車，每天可能超過 $160 紐幣，所以在哪裡還車和何時出發一樣重要。",
+      "sections": [
+        {
+          "heading": "在紐西蘭租車要多少錢？",
+          "body": [
+            "一週的中型掀背車，在 Christchurch 7 月報價 $462 紐幣，在 Auckland 2 月報價 $693 紐幣，在 Christchurch 2 月則是 $831.60 紐幣。這些是同一家公司在 2026 年 12 月 23 日取得的單筆報價，只當參考，自己的日期要另外查價。Apex 不收訂位費、機場費或加駕駛費，而且里程不限。",
+            "訂得比較久，日租費會降：在 Auckland 2 月租兩週，每日 $91.12 紐幣，租一週則是每日 $99 紐幣。在這些 Auckland 和 Christchurch 的報價中，小型 SUV 只比掀背車每天貴約 $4 紐幣，兩個人帶帳篷、冰桶和背包，選它更合適。",
+            "這些數字都不含油錢，可參考我們的<a data-guide=\"new-zealand-road-trip-fuel-cost-2026\">油錢指南</a>。道路使用費也要問清楚：JUCY 說是另外收費，GO Rentals 則把它併入每天 $3 紐幣的方案，同時含道路救援與過路費。"
+          ],
+          "tips": [
+            "7 月報價遠低於 2 月",
+            "租兩週的日租費比一週低",
+            "回原站還車最便宜"
+          ],
+          "table": {
+            "caption": "Apex Car Rentals 線上報價，車款為 Hyundai i30 或同級，2026 年 12 月 23 日查詢。含有自負額的基本保險；不含油錢與加購保障。",
+            "head": [
+              "租車",
+              "2027 年日期",
+              "每日",
+              "總計"
+            ],
+            "rows": [
+              [
+                "Christchurch 取還車，7 天",
+                "7 月 6 日至 13 日",
+                "$66.00 紐幣",
+                "$462.00 紐幣"
+              ],
+              [
+                "Auckland 取還車，7 天",
+                "2 月 9 日至 16 日",
+                "$99.00 紐幣",
+                "$693.00 紐幣"
+              ],
+              [
+                "Christchurch 取還車，7 天",
+                "2 月 9 日至 16 日",
+                "$118.80 紐幣",
+                "$831.60 紐幣"
+              ],
+              [
+                "Christchurch 至 Queenstown，7 天",
+                "2 月 9 日至 16 日",
+                "$165.33 紐幣",
+                "$1,157.31 紐幣"
+              ],
+              [
+                "Auckland 取還車，14 天",
+                "2 月 9 日至 23 日",
+                "$91.12 紐幣",
+                "$1,275.68 紐幣"
+              ],
+              [
+                "Christchurch 取還車，14 天",
+                "2 月 9 日至 23 日",
+                "$107.40 紐幣",
+                "$1,503.60 紐幣"
+              ],
+              [
+                "Auckland 至 Christchurch，14 天",
+                "2 月 9 日至 23 日",
+                "$163.90 紐幣",
+                "$2,294.60 紐幣"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "租車搭帳篷，還是露營車？",
+          "body": [
+            "想要比較便宜的車、好停車、走窄路不擔心，也願意睡營地和度假營地，就選車加帳篷。想不論天氣都能在有遮蔽的地方煮飯睡覺，或是自由露營時睡在車上，就選露營車；在大多數地方議會管轄的土地上，自由露營需要經認證的自給自足車輛。我們的露營車租車費用指南列有車價，<a data-guide=\"campervan-vs-car-and-tent-new-zealand\">露營車與車加帳篷的比較</a>則把兩種放在一起對照。",
+            "<a data-guide=\"camping-fees-new-zealand-2026\">露營費</a>是另一半開銷。紐西蘭保育部（DOC）的標準型營地大多每位成人每晚 $10 紐幣至 $20 紐幣，服務型營地的帳篷營位 $25 紐幣，基本型營地免費，所以兩個人住標準型營地最多 $40 紐幣，住服務型營地約 $50 紐幣。住七晚服務型營地，加上 Auckland 2 月的掀背車，兩人合計 $1,043 紐幣，還不含油錢和伙食。",
+            "有些露營車公司也租改裝成可露營的旅行車。Travellers Autobarn 的旅行車有選配的露營組，內含雙人帳篷、椅子、瓦斯爐和炊具，兩人費用 $45 紐幣。車上沒有床或床墊，也不屬於該公司的<a data-guide=\"self-contained-campervan-green-warrant\">經認證自給自足</a>車輛。"
+          ],
+          "tips": [
+            "車加帳篷：住營地和度假營地",
+            "自給自足露營車：自由露營點更多",
+            "標準型 DOC 營地兩人：最多 $40 紐幣"
+          ]
+        },
+        {
+          "heading": "未滿 25 歲與超過 70 歲：誰肯租車給你",
+          "body": [
+            "21 歲以上的駕駛，在下列每家公司都能租一般車款，各家的年齡規定自行訂定。Apex、GO Rentals 和 Budget 要求持有正式駕照，學習駕照或限制駕照不行。",
+            "更年輕的話，Ezi Car Rental 從 20 歲起租。Snap Rentals 會租給持限制駕照或 P 牌駕照的未滿 25 歲駕駛，條件是加購該公司的專屬保障，每日 $39 紐幣，自負額和保證金都歸零。Hertz 的租車條款對 20 歲以下的駕駛加收年輕駕駛附加費。",
+            "年長駕駛在 GO Rentals 最簡單，沒有年齡上限，不要求健康證明，也不收高齡附加費。持 SuperGold 卡的人取車時出示，Apex 的標準日租費打九折。"
+          ],
+          "tips": [
+            "未滿 25 歲：確認有沒有每日附加費",
+            "限制駕照：選擇很少",
+            "超過 70 歲：付款前先問"
+          ],
+          "table": {
+            "caption": "各公司公布的年齡與單程規定，2026 年 12 月 23 日查閱。",
+            "head": [
+              "公司",
+              "最低駕駛年齡",
+              "年長駕駛",
+              "單程費"
+            ],
+            "rows": [
+              [
+                "Apex",
+                "21 歲，不收 25 歲以下附加費",
+                "不收高齡附加費",
+                "無，視車況而定"
+              ],
+              [
+                "GO Rentals",
+                "21 歲；電動車為 25 歲",
+                "無上限",
+                "可能收取，$100 紐幣至 $2,000 紐幣"
+              ],
+              [
+                "Ezi",
+                "20 歲",
+                "無年齡上限",
+                "適用時收取"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "單程租車與庫克海峽渡輪",
+          "body": [
+            "通常可以異地還車，但單程往往更貴，就算沒有列出單程費也一樣。Apex 不收單程費，但<a data-guide=\"christchurch-to-queenstown-drive-guide\">Christchurch 至 Queenstown</a>一週的報價是每日 $165.33 紐幣，回 Christchurch 還車則是 $118.80 紐幣。GO Rentals 會在結帳前顯示費用，並依距離設定最短租期 1 至 7 天。",
+            "跨島怎麼處理，各公司不同。GO Rentals 的車都能上渡輪，不加收費用，保險也不中斷。Apex 的日租費含車輛的渡輪票，前提是乘客船票也透過 Apex 訂，這也是表中 Auckland 至 Christchurch 兩週租金較高的原因之一。Ezi 同樣可以把車開過去，2026 年 12 月 1 日至 2027 年 3 月 31 日透過它預訂，車輛 $247 紐幣，每位成人每趟 $93 紐幣。Budget 允許，但渡輪要自己訂。",
+            "Hertz 則相反。每座島各訂一次，在 Wellington 或 Picton 碼頭還第一輛車，到海峽對岸再取另一輛，而且那裡的櫃檯不是每班船都有人。如果把同一輛 Hertz 開過海峽，在另一座島還車，要收最高 $1,000 紐幣另加 GST 的調車費。",
+            "夏天和學校假期要早點訂<a data-guide=\"cook-strait-ferry-campervan-guide\">庫克海峽渡輪</a>。航程約三個半小時，期間不能待在車上，記得帶個包包到乘客甲板。"
+          ],
+          "tips": [
+            "比較來回與單程的報價",
+            "確認車子可以上渡輪",
+            "訂車前先排好渡輪時間"
+          ]
+        },
+        {
+          "heading": "保險、自負額、保證金與過路費",
+          "body": [
+            "報價通常含有自負額的基本保險，自負額就是車子損壞時你最多要付的金額，通常還會在信用卡上凍結一筆保證金。Snap 的基本方案自負額 $3,000 紐幣、保證金 $2,000 紐幣，不另收費；每日 $29 紐幣可把兩者降到 $500 紐幣，每日 $34 紐幣則降到零。條款仍排除部分損壞，包括車頂和車底。",
+            "Apex 的自負額依車款而定，許多車組可加購方案降到 $1,000 紐幣或歸零。GO Rentals 的免費基本保障需要主租車人名下的信用卡，最高等級則可用簽帳金融卡，也沒有保證金。出發前先確認你帶的是哪張卡。",
+            "紐西蘭有三條常會遇到的收費公路：Auckland 北邊的 Northern Gateway，以及 Tauranga 的 Takitimu Drive 和 Tauranga Eastern Link。Apex 和 Budget 都要求你上路前自己向紐西蘭交通局（NZTA）付過路費，GO Rentals 每天 $3 紐幣的方案則已包含。停車與超速罰單由租車人負責，通常另收手續費。"
+          ],
+          "tips": [
+            "先看自負額，再看價格",
+            "保證金要用信用卡",
+            "問清楚過路費誰付"
+          ]
+        },
+        {
+          "heading": "租來的車不能開的路",
+          "body": [
+            "鋪裝道路和一般成形的<a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">碎石路</a>通常沒問題，但海灘、溪流和少數路況差的路不行，在那裡造成的損壞由你負擔。各家清單不同，要讀自己合約上的那份。Apex、GO Rentals、Ezi 和 Hertz 全都禁止開上 Ninety Mile Beach 和 Queenstown 附近的 Skippers Canyon。",
+            "露營的人還會碰到其他幾條。Ezi 禁止 Glenorchy 至 Paradise 路上 Diamond Lake <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 營地</a>以後的路段、Coromandel 的 Tapu 至 Coroglen 路，以及 Aoraki / Mount Cook 野餐區以後的 Tasman Valley Road。Apex 禁止 Wānaka 附近 Treble Cone 岔路以後的 Matukituki Road，以及通往 Macetown 的路。",
+            "GO Rentals 和 Ezi 也禁止車內帶動物，身心障礙協助犬除外，所以要帶狗的話，訂車前先確認。能開的路上，碎石路要多留時間，也要記得<a data-guide=\"left-side-driving-new-zealand\">靠左行駛</a>需要一兩天才會習慣。"
+          ],
+          "tips": [
+            "不能開上海灘或涉水過溪",
+            "確認碎石路的限制",
+            "GO 和 Ezi 不能帶寵物"
+          ]
+        },
+        {
+          "heading": "駕照與取車時要檢查的事",
+          "body": [
+            "持有效的<a data-guide=\"overseas-driver-licence-new-zealand\">外國駕照</a>就能開車；如果你最近一次入境是在 2026 年 11 月 1 日或之後，可用 12 個月。非英文的駕照需要準確的翻譯本或國際駕照，並與駕照一起隨身攜帶。細節見我們的外國駕照指南。",
+            "到櫃檯時，每位駕駛都要到場並帶實體駕照，另外帶繳保證金的卡。繞車一圈，每道刮痕和擋風玻璃都拍照，記下油量，並問清楚要加什麼油。冬天離開市區前，問一下<a data-guide=\"winter-driving-new-zealand-campervan\">雪鏈</a>的事。"
+          ],
+          "tips": [
+            "每位駕駛都要到場",
+            "把車況拍下來",
+            "冬天問一下雪鏈"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 規劃租車露營",
+          "body": [
+            "先排好每晚住哪裡，再排路線，因為沒有綠色認證標章的車，不能用專供自給自足車輛的自由露營地點。自由露營規定依地方議會而異，<a data-guide=\"can-i-sleep-in-my-car-in-new-zealand\">睡在車上</a>也繞不過去。KiwiCamping 把 DOC 營地和度假營地放在同一張地圖上，可以為每晚存一個停靠點，並看到各點的距離和天氣預報。",
+            "它不負責預訂車子、渡輪或營地，要向各業者自己訂。這是 iPhone 的 App。"
+          ],
+          "tips": [
+            "每晚存一個停靠點",
+            "旺季營位直接向營地訂",
+            "查地方議會的規定"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "在紐西蘭租車要多少錢？",
+          "Apex 的報價：2027 年 7 月在 Christchurch 租一週 Hyundai i30 或同級掀背車，每日 $66 紐幣；2 月在 Auckland 租一週每日 $99 紐幣；同樣的 2 月一週在 Christchurch 每日 $118.80 紐幣。油錢、渡輪票和額外保險另計。"
+        ],
+        [
+          "在紐西蘭 20 歲可以租車嗎？",
+          "部分公司可以。Ezi Car Rental 租給 20 歲以上、持正式駕照的駕駛；Apex 和 GO Rentals 從 21 歲起；Budget 要求超過 21 歲，且取得駕照至少 12 個月。"
+        ],
+        [
+          "紐西蘭租車有年齡上限嗎？",
+          "不是每家都有。GO Rentals 和 Ezi Car Rental 表示沒有年齡上限，GO 也不要求健康證明，Apex 對超過 60 歲的駕駛不加收附加費。其他公司各有規定，付款前要先讀條款。"
+        ],
+        [
+          "租來的車可以從北島開到南島嗎？",
+          "通常可以，但不是每家都能一筆訂單搞定。GO Rentals、Apex、Ezi 和 Budget 允許車子搭渡輪過去。Hertz 每座島分開訂，在 Wellington 和 Picton 碼頭換車。"
+        ],
+        [
+          "在紐西蘭可以睡在租來的車上嗎？",
+          "可以，但要在允許的營地或度假營地，或經同意後在私人土地上。一般租來的車沒有綠色認證標章，在地方議會管轄的土地上、許可地點以外自由露營，會被開 $400 紐幣的罰單。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Apex Car Rentals：線上預訂報價"
+        },
+        {
+          "label": "Apex Car Rentals：租車條款與細則"
+        },
+        {
+          "label": "Apex Car Rentals：常見問題"
+        },
+        {
+          "label": "Apex Car Rentals：降低自負額的保障"
+        },
+        {
+          "label": "Apex Car Rentals：收費公路與違規罰單"
+        },
+        {
+          "label": "Apex Car Rentals：SuperGold 卡"
+        },
+        {
+          "label": "Apex Car Rentals：跨島旅行"
+        },
+        {
+          "label": "GO Rentals：條款與細則"
+        },
+        {
+          "label": "GO Rentals：高齡者租車"
+        },
+        {
+          "label": "GO Rentals：跨島租車"
+        },
+        {
+          "label": "GO Rentals：保險選項"
+        },
+        {
+          "label": "Ezi Car Rental：常見問題"
+        },
+        {
+          "label": "Ezi Car Rental：條款與細則"
+        },
+        {
+          "label": "Ezi Car Rental：渡輪預訂"
+        },
+        {
+          "label": "Budget：租車條件"
+        },
+        {
+          "label": "Budget：訂位與費率常見問題"
+        },
+        {
+          "label": "Budget：過路費與違規罰單"
+        },
+        {
+          "label": "Hertz：租車條款與細則"
+        },
+        {
+          "label": "Hertz：跨島租車"
+        },
+        {
+          "label": "Snap Rentals：常見問題"
+        },
+        {
+          "label": "Snap Rentals：25 歲以下租車"
+        },
+        {
+          "label": "JUCY：租車"
+        },
+        {
+          "label": "Travellers Autobarn：旅行車租賃"
+        },
+        {
+          "label": "Travellers Autobarn：露營車常見問題"
+        },
+        {
+          "label": "NZTA：在紐西蘭道路上駕駛"
+        },
+        {
+          "label": "NZTA：收費公路"
+        },
+        {
+          "label": "DOC：營地設施與費用"
+        },
+        {
+          "label": "New Zealand Legislation：自由露營違規罰則規定"
+        }
+      ]
+    },
+    "esim-sim-card-phone-coverage-new-zealand-camping": {
+      "title": "紐西蘭 eSIM 與 SIM 卡 2027：露營訊號與方案比較",
+      "description": "One NZ 和 Spark 的旅客 eSIM 從 $29 紐幣起。附方案比較、營地哪裡收不到訊號、衛星簡訊，以及手機能不能撥 111。",
+      "region": "紐西蘭",
+      "imageAlt": "在 Napier 的 Taradale，湛藍天空下的一座行動電話基地台",
+      "intro": "待超過幾天的話，建議辦紐西蘭的 eSIM 或 SIM 卡。One NZ 和 Spark 的旅客 eSIM 2 GB 方案 $29 紐幣起，手機若是較新的 iPhone，One NZ Travel eSIM 內含衛星簡訊，很適合露營。沒有哪家業者涵蓋所有營地，手機只是有用的工具，而不是脫困的依靠。",
+      "sections": [
+        {
+          "heading": "露營旅行該買哪種 eSIM 或 SIM 卡",
+          "body": [
+            "想在沒有基地台的地方傳簡訊，選 One NZ。短期旅行想要吃到飽流量，選 2degrees。沿途的涵蓋範圍圖 Spark 看起來比較好，或想要效期 90 天、$29 紐幣起的方案，就選 Spark。所有價格皆以紐幣計。",
+            "兩個人不必用同一種方案：一支支援衛星的手機用 One NZ，另一支依流量和價格挑，這樣其中一家沒訊號時還有第二家網路可以試。14 天內、常看串流的行程，$60 紐幣的 2degrees 吃到飽方案比算 GB 簡單。"
+          ],
+          "tips": [
+            "離開大馬路露營：One NZ",
+            "流量用得多、行程短：2degrees",
+            "查好沿途的涵蓋範圍圖"
+          ],
+          "table": {
+            "caption": "旅客方案價格取自各電信業者或其銷售夥伴 2026 年 12 月 23 日的標示。購買前請再確認是否有變動。",
+            "head": [
+              "方案",
+              "價格",
+              "流量",
+              "效期"
+            ],
+            "rows": [
+              [
+                "One NZ Travel eSIM $29 紐幣",
+                "$29 紐幣",
+                "2 GB",
+                "30 天"
+              ],
+              [
+                "One NZ Travel eSIM $49 紐幣",
+                "$49 紐幣",
+                "10 GB",
+                "60 天"
+              ],
+              [
+                "One NZ Travel eSIM $69 紐幣",
+                "$69 紐幣",
+                "40 GB",
+                "90 天"
+              ],
+              [
+                "One NZ Travel eSIM $99 紐幣",
+                "$99 紐幣",
+                "100 GB",
+                "90 天"
+              ],
+              [
+                "Spark Travel Pack 2 GB",
+                "$29 紐幣",
+                "2 GB",
+                "90 天"
+              ],
+              [
+                "Spark Travel Pack 10 GB",
+                "$49 紐幣",
+                "10 GB",
+                "90 天"
+              ],
+              [
+                "Spark Travel Pack 50 GB",
+                "$79 紐幣",
+                "50 GB",
+                "90 天"
+              ],
+              [
+                "Spark Travel Pack 120 GB",
+                "$129 紐幣",
+                "120 GB，之後降速",
+                "90 天"
+              ],
+              [
+                "2degrees 旅客 SIM，7 天",
+                "$35 紐幣",
+                "吃到飽，合理使用",
+                "7 天"
+              ],
+              [
+                "2degrees 旅客 SIM，14 天",
+                "$60 紐幣",
+                "吃到飽，合理使用",
+                "14 天"
+              ],
+              [
+                "2degrees 旅客 SIM，30 天",
+                "$95 紐幣",
+                "吃到飽，合理使用",
+                "30 天"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "哪裡買、先檢查什麼",
+          "body": [
+            "出發前可先線上購買 eSIM，也可以到機場或市區買 SIM 卡。One NZ 在機場的免稅店或入境大廳附近有門市，Spark 在 Auckland 和 Christchurch 機場設有服務亭，2degrees 的旅客 SIM 則在部分機場、觀光景點和自家門市販售。One NZ 的旅客落地後要撥 777 啟用。",
+            "手機必須已解鎖，選 eSIM 的話還要支援 eSIM。可以的話在家用 Wi-Fi 先買好、裝好，落地後再把數據切換過去。如果銀行驗證碼會寄到原本的 SIM 卡，就把它留在手機裡，並關閉該線路的數據漫遊，免得產生額外費用。"
+          ],
+          "tips": [
+            "出發前先解鎖手機",
+            "用 Wi-Fi 安裝",
+            "家用線路關閉漫遊"
+          ]
+        },
+        {
+          "heading": "你露營的地方有行動訊號嗎？",
+          "body": [
+            "市區和附近的度假營地通常有，偏遠的 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 營地</a>常常沒有。One NZ 表示，基地台到不了的地方由衛星服務接手，涵蓋約全國 40% 的土地。各家電信宣傳的整體涵蓋率，說不準某個山谷的情況，所以要睡的那個地點，記得查涵蓋範圍圖。",
+            "每個營地的 DOC 網頁也要看，不少頁面會寫明訊號狀況。涵蓋圖預測的是戶外訊號，並不保證，山丘、森林、天氣和車內都會有影響。"
+          ],
+          "tips": [
+            "查各家電信的涵蓋圖",
+            "看 DOC 營地網頁",
+            "離開市區前先下載訂位資料"
+          ],
+          "table": {
+            "caption": "DOC 在 2026 年 12 月 23 日對幾個熱門露營區行動訊號的說明。",
+            "head": [
+              "地點",
+              "DOC 的說明"
+            ],
+            "rows": [
+              [
+                "Milford Road",
+                "有限，Te Anau Downs、Totara Campsite、The Divide 和 Milford Sound 有訊號"
+              ],
+              [
+                "Purakaunui Bay，Catlins",
+                "沒有行動訊號"
+              ],
+              [
+                "Tōtaranui，Abel Tasman",
+                "不穩定"
+              ],
+              [
+                "Otto/MacDonalds，Westland",
+                "有限，所以抵達前先訂好"
+              ],
+              [
+                "Broken Hills，科羅曼德",
+                "有限"
+              ],
+              [
+                "Peel Forest，Canterbury",
+                "變動很大，營地內有公用卡式電話"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "偏遠地區的衛星簡訊",
+          "body": [
+            "One NZ 和 Spark 都讓符合條件的手機在沒有基地台時，透過 Starlink 衛星傳簡訊，前提是看得到天空。One NZ 的旅客 eSIM 內含符合條件手機的衛星簡訊（TXT），每月 $20 紐幣的加購方案則可讓 iPhone 13 或更新機型及部分 Samsung 機型，使用 WhatsApp 和 Google Maps 等指定 App 的數據。",
+            "Spark 部分方案內含衛星數據和簡訊，其他方案則可加購，$10 紐幣起，所以要依賴它之前，先在 Spark app 裡查看你的旅客方案。2degrees 表示，旗下客戶的衛星數據預計 2027 年內推出。",
+            "在海外買的 Android 手機，大多無法使用 Spark 的衛星服務，One NZ 也提醒可能無法使用他們的衛星服務。樹木、建築和深谷會擋住訊號，所以走到空曠處，讓訊息有時間送出。"
+          ],
+          "tips": [
+            "需要視野開闊的天空",
+            "海外買的 Android 手機可能不能用",
+            "2degrees 衛星數據預計 2027 年推出"
+          ]
+        },
+        {
+          "heading": "你的手機在這裡能撥 111 嗎？",
+          "body": [
+            "依賴之前先確認。紐西蘭所有 3G 網路已在 2026 年 3 月 31 日前關閉，現在撥電話需要 4G 語音通話。有些海外買的手機即使數據和一般通話正常，也無法撥 111，One NZ 在旅客 eSIM 網頁上也有同樣的提醒。",
+            "手機裡裝了紐西蘭 SIM 卡後，可以免費傳簡訊「3G」到 550，向電信業者檢查，並先更新軟體。111 通話免費，自己的網路中斷時可能轉用其他網路，所以即使手機顯示沒訊號也要試試。電信業者的衛星簡訊不等於能撥 111。",
+            "iPhone 14 或更新機型有衛星緊急 SOS，視野開闊時可以傳簡訊給緊急救援單位。手機啟用後兩年內免費，旅客也能用，但在中國大陸等少數地區買的 iPhone 不提供。"
+          ],
+          "tips": [
+            "傳簡訊 3G 到 550 檢查手機",
+            "沒訊號也試撥 111",
+            "衛星 SOS 需要空曠天空"
+          ]
+        },
+        {
+          "heading": "偏遠營地和步道要帶求救信標",
+          "body": [
+            "訊號沒把握的地方，建議攜帶個人定位信標，紐西蘭警方也建議。啟動後會發出衛星訊號，讓紐西蘭救援協調中心大致知道你的位置，不需要行動訊號。",
+            "DOC 列出購買一個要 $300 紐幣至 $500 紐幣，也可以向健行用品店和部分 DOC 遊客中心租。要先註冊，並告訴別人你要去哪裡、何時回來。手機用來規劃和聊天，信標是有人受傷時用的。"
+          ],
+          "tips": [
+            "短程旅行可租一個",
+            "先註冊",
+            "把行程告訴別人"
+          ]
+        },
+        {
+          "heading": "路上省電省流量",
+          "body": [
+            "手機開低耗電模式，冷夜要保暖，開車時順便在車上充電。關掉用行動數據自動備份照片和更新 App，否則小流量方案不知不覺就用完。有 Wi-Fi 的地方，可用 Wi-Fi 通話打電話回家，不需要行動訊號。",
+            "沒訊號前，先存好訂位確認信、下一個營地的地址和天氣預報。天氣變壞時，這些資料已經在螢幕上最方便。"
+          ],
+          "tips": [
+            "帳篷裡放行動電源",
+            "只在 Wi-Fi 下備份",
+            "離開市區前看預報"
+          ]
+        },
+        {
+          "heading": "訊號不穩時使用 KiwiCamping",
+          "body": [
+            "KiwiCamping 的核心地點資訊在<a data-guide=\"kiwicamping-offline-data-guide\">沒有訊號</a>時仍可查看，所以存下的營地在訊號格消失後照樣顯示。即時地圖、天氣、路線規劃和外部網頁可能需要連線，趁還有訊號時先打開。",
+            "離開市區前先把停靠點存成行程，並到 DOC 網頁查看有無變動。這是 iPhone App。"
+          ],
+          "tips": [
+            "出發前存好停靠點",
+            "在市區查天氣",
+            "看 DOC 公告"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "紐西蘭觀光客最適合哪種 SIM 卡？",
+          "露營的話，手機若支援衛星，One NZ Travel eSIM 是不錯的選擇，因為內含衛星簡訊：$49 紐幣可得 10 GB，效期 60 天。短期旅行想要吃到飽流量，2degrees 旅客 SIM 7 天 $35 紐幣（14 天 $60 紐幣）。"
+        ],
+        [
+          "抵達前可以先買紐西蘭 eSIM 嗎？",
+          "可以。One NZ、Spark 和 2degrees 都在線上販售旅客 eSIM。手機要支援 eSIM 且已解鎖，落地後再連上紐西蘭網路。"
+        ],
+        [
+          "南島有行動訊號嗎？",
+          "城鎮和許多主要道路沿線有，但不是每個地方都有。Fiordland、山谷、West Coast 部分地區和偏遠營地可能訊號很弱或完全沒有，所以請查你的電信業者的涵蓋圖，並做好沒訊號的準備。"
+        ],
+        [
+          "Milford Sound 有手機訊號嗎？",
+          "DOC 列出 Milford Sound、Te Anau Downs、Totara Campsite 和 The Divide 有訊號，並表示 Milford Road 沿線其他地方的行動訊號有限。"
+        ],
+        [
+          "在紐西蘭用海外手機能撥 111 嗎？",
+          "大概可以，但不能保證。3G 關閉後，電信業者無法保證海外買的手機能接通 111，所以要先檢查，訊號沒把握的地方也要帶求救信標。"
+        ],
+        [
+          "在紐西蘭能用衛星傳簡訊嗎？",
+          "可以，在 One NZ 或 Spark 上，要有符合條件的手機、方案，且看得到天空。iPhone 14 或更新機型也能用衛星緊急 SOS 傳簡訊給緊急救援單位，不需要行動網路。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "One NZ：旅客 SIM 與 eSIM"
+        },
+        {
+          "label": "One NZ：衛星"
+        },
+        {
+          "label": "One NZ：衛星常見問題"
+        },
+        {
+          "label": "Spark：旅遊方案"
+        },
+        {
+          "label": "Spark：到紐西蘭旅遊"
+        },
+        {
+          "label": "Spark：衛星"
+        },
+        {
+          "label": "Spark：衛星上線與加購價格"
+        },
+        {
+          "label": "2degrees：吃到飽旅客 SIM"
+        },
+        {
+          "label": "2degrees 旅客 SIM 銷售夥伴：方案價格"
+        },
+        {
+          "label": "2degrees：衛星合作夥伴"
+        },
+        {
+          "label": "2degrees：涵蓋圖"
+        },
+        {
+          "label": "One NZ：涵蓋圖"
+        },
+        {
+          "label": "Telecommunications Forum：3G 關閉"
+        },
+        {
+          "label": "Telecommunications Forum：緊急時的通訊"
+        },
+        {
+          "label": "Apple：衛星緊急 SOS"
+        },
+        {
+          "label": "NZ Police：個人定位信標"
+        },
+        {
+          "label": "DOC：求救信標"
+        },
+        {
+          "label": "DOC：Milford Road"
+        },
+        {
+          "label": "DOC：Purakaunui Bay 營地"
+        },
+        {
+          "label": "DOC：Tōtaranui 營地"
+        },
+        {
+          "label": "DOC：Otto/MacDonalds 營地"
+        },
+        {
+          "label": "DOC：Broken Hills 營地"
+        },
+        {
+          "label": "DOC：Peel Forest 營地"
         }
       ]
     }

@@ -359,7 +359,9 @@
     "tekapo-to-wanaka-drive-guide": "Junta Tekapo, o desvio para as Clay Cliffs em Ōmārama e o teu sítio de campismo em Wānaka na <a>app KiwiCamping</a> para veres cada troço antes de partires.",
     "rotorua-to-wellington-drive-guide": "Põe Rotorua, a noite a meio e Wellington por ordem na <a>app KiwiCamping</a> para veres quanto dura mesmo cada dia.",
     "queen-charlotte-track-camping": "Marca o ponto de desembarque do barco e cada parque de campismo como paragens na <a>app KiwiCamping</a>, com os números de reserva nas notas, antes de embarcares em Picton.",
-    "fishing-licence-camping-new-zealand": "Encontra um parque de campismo junto à tua água de trutas ou à tua praia de surf no mapa da <a>app KiwiCamping</a> e guarda-o com as datas da licença nas notas."
+    "fishing-licence-camping-new-zealand": "Encontra um parque de campismo junto à tua água de trutas ou à tua praia de surf no mapa da <a>app KiwiCamping</a> e guarda-o com as datas da licença nas notas.",
+    "car-hire-new-zealand": "Depois de reservares o carro, a <a>app KiwiCamping</a> mostra parques de campismo do DOC e holiday parks ao longo do teu percurso, para saberes onde montar a tenda em cada noite.",
+    "esim-sim-card-phone-coverage-new-zealand-camping": "Antes de perderes o sinal, guarda os próximos locais onde vais acampar na <a>app KiwiCamping</a>, onde os detalhes principais continuam legíveis sem rede."
   },
   "pages": {
     "support": {
@@ -49178,6 +49180,622 @@
         },
         {
           "label": "DOC: parque de campismo de Waikawau Bay"
+        }
+      ]
+    },
+    "car-hire-new-zealand": {
+      "title": "Aluguer de carros na Nova Zelândia 2027: preço, idade, one-way e ferry",
+      "description": "Um carro compacto de aluguer em Christchurch foi cotado a 66 NZD por dia numa semana de julho e a 118,80 NZD em fevereiro. Regras para menores de 25 e maiores de 70 anos, aluguer one-way, ferry, franquia e campismo.",
+      "region": "Nova Zelândia",
+      "imageAlt": "Estrada asfaltada com linhas amarelas duplas a descer para Lake Pukaki, com um veículo à frente e o Aoraki / Mount Cook coberto de neve ao fundo do lago",
+      "intro": "Alugar um carro na Nova Zelândia custa cerca de 60 NZD a 120 NZD por dia para um carro pequeno ou médio que volta ao sítio onde o levantaste, segundo as cotações da Apex Car Rentals para datas de 2027, com julho no limite mais baixo e fevereiro no mais alto. Deixar o carro noutra cidade ou na outra ilha pode fazer o preço passar os 160 NZD por dia, por isso o sítio onde acabas conta tanto como a altura em que vais.",
+      "sections": [
+        {
+          "heading": "Quanto custa alugar um carro na Nova Zelândia?",
+          "body": [
+            "Uma semana num carro compacto de gama média foi cotada a 462 NZD em Christchurch em julho, 693 NZD em Auckland em fevereiro e 831,60 NZD em Christchurch em fevereiro. São cotações avulsas de uma só empresa, obtidas a 23 de dezembro de 2026, por isso serve-te delas como referência e pede o preço para as tuas datas. A Apex não cobra taxa de reserva, taxa de aeroporto nem taxa de segundo condutor, e inclui quilómetros ilimitados.",
+            "Alugar por mais tempo baixou o preço diário: duas semanas de fevereiro em Auckland saíram a 91,12 NZD por dia contra 99 NZD por uma semana. Um SUV pequeno custou apenas cerca de 4 NZD por dia a mais do que o compacto nessas cotações de Auckland e Christchurch, e é a melhor escolha para duas pessoas com tenda, geleira e mochilas.",
+            "O combustível não está em nenhum destes valores, por isso soma-o a partir do nosso <a data-guide=\"new-zealand-road-trip-fuel-cost-2026\">guia de custos de combustível</a>. Pergunta também pelas taxas de utilização rodoviária: a JUCY diz que são cobradas à parte, enquanto a GO Rentals as inclui num pacote de 3 NZD por dia com assistência em viagem e portagens."
+          ],
+          "tips": [
+            "As cotações de julho ficaram muito abaixo das de fevereiro",
+            "Duas semanas custam menos por dia do que uma",
+            "Devolver no mesmo local é o mais barato"
+          ],
+          "table": {
+            "caption": "Cotações online da Apex Car Rentals para um Hyundai i30 ou semelhante, consultadas a 23 de dezembro de 2026. Inclui seguro básico com franquia; o combustível e a cobertura extra não estão incluídos.",
+            "head": [
+              "Aluguer",
+              "Datas de 2027",
+              "Por dia",
+              "Total"
+            ],
+            "rows": [
+              [
+                "Christchurch, ida e volta, 7 dias",
+                "6 a 13 de julho",
+                "66,00 NZD",
+                "462,00 NZD"
+              ],
+              [
+                "Auckland, ida e volta, 7 dias",
+                "9 a 16 de fevereiro",
+                "99,00 NZD",
+                "693,00 NZD"
+              ],
+              [
+                "Christchurch, ida e volta, 7 dias",
+                "9 a 16 de fevereiro",
+                "118,80 NZD",
+                "831,60 NZD"
+              ],
+              [
+                "Christchurch–Queenstown, 7 dias",
+                "9 a 16 de fevereiro",
+                "165,33 NZD",
+                "1.157,31 NZD"
+              ],
+              [
+                "Auckland, ida e volta, 14 dias",
+                "9 a 23 de fevereiro",
+                "91,12 NZD",
+                "1.275,68 NZD"
+              ],
+              [
+                "Christchurch, ida e volta, 14 dias",
+                "9 a 23 de fevereiro",
+                "107,40 NZD",
+                "1.503,60 NZD"
+              ],
+              [
+                "Auckland–Christchurch, 14 dias",
+                "9 a 23 de fevereiro",
+                "163,90 NZD",
+                "2.294,60 NZD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Carro e tenda ou campervan?",
+          "body": [
+            "Leva carro e tenda se queres o veículo mais barato, estacionamento mais fácil e estradas estreitas sem preocupações, e não te importas de dormir em parques de campismo e holiday parks. Leva uma campervan se queres cozinhar e dormir abrigado com qualquer tempo, ou dormir no veículo quando fazes campismo livre (freedom camping), o que na maioria dos terrenos municipais exige um veículo autónomo certificado. O nosso guia de custos de aluguer de campervans tem os preços das carrinhas, e <a data-guide=\"campervan-vs-car-and-tent-new-zealand\">campervan ou carro e tenda</a> compara as duas opções lado a lado.",
+            "As <a data-guide=\"camping-fees-new-zealand-2026\">taxas de campismo</a> são a outra metade da conta. Os parques de campismo normais do DOC cobram sobretudo 10 NZD a 20 NZD por adulto e por noite, e os lugares de tenda com serviços 25 NZD, com os lugares básicos gratuitos, por isso duas pessoas pagam até 40 NZD num parque normal e cerca de 50 NZD num com serviços. Sete noites com serviços e o carro compacto de Auckland em fevereiro dariam 1.043 NZD para duas pessoas, antes de combustível e comida.",
+            "Algumas empresas de campervans alugam uma station wagon preparada para campismo. A Travellers Autobarn tem um kit opcional com tenda para duas pessoas, cadeiras, fogão a gás e utensílios de cozinha por 45 NZD para duas pessoas. Não tem cama nem colchão, e não é um dos veículos <a data-guide=\"self-contained-campervan-green-warrant\">autónomos certificados</a> da empresa."
+          ],
+          "tips": [
+            "Carro e tenda: parques de campismo e holiday parks",
+            "Carrinha autónoma: mais sítios de campismo livre",
+            "Parque de campismo normal do DOC para dois: até 40 NZD"
+          ]
+        },
+        {
+          "heading": "Menores de 25 e maiores de 70 anos: quem te aluga o carro",
+          "body": [
+            "Condutores com 21 anos ou mais podem alugar um carro normal em todas as empresas abaixo, e cada empresa define as suas regras de idade. Na Apex, na GO Rentals e na Budget precisas de carta completa, não de carta de aprendizagem nem restrita.",
+            "Para condutores mais novos, a Ezi Car Rental aceita a partir dos 20 anos. A Snap Rentals aluga a menores de 25 anos com carta restrita ou P se comprarem a cobertura própria para isso, a 39 NZD por dia, que reduz a franquia e a caução a zero. Os termos de aluguer da Hertz acrescentam uma sobretaxa de condutor jovem para quem tenha 20 anos ou menos.",
+            "Os condutores mais velhos têm a vida facilitada na GO Rentals, que não define idade máxima, não pede atestado médico e não cobra taxa para seniores. Os titulares do cartão SuperGold têm 10% de desconto nas tarifas diárias normais da Apex se mostrarem o cartão no levantamento."
+          ],
+          "tips": [
+            "Menos de 25 anos: vê se há sobretaxa diária",
+            "Carta restrita: muito poucas opções",
+            "Mais de 70 anos: pergunta antes de pagar"
+          ],
+          "table": {
+            "caption": "Regras de idade e de aluguer one-way tal como cada empresa as publicou, consultadas a 23 de dezembro de 2026.",
+            "head": [
+              "Empresa",
+              "Condutor mais novo",
+              "Condutores mais velhos",
+              "Taxa one-way"
+            ],
+            "rows": [
+              [
+                "Apex",
+                "21, sem sobretaxa para menores de 25",
+                "Sem sobretaxa para seniores",
+                "Nenhuma, sujeito a disponibilidade"
+              ],
+              [
+                "GO Rentals",
+                "21, ou 25 para carro elétrico",
+                "Sem limite máximo",
+                "Pode aplicar-se, de 100 NZD a 2.000 NZD"
+              ],
+              [
+                "Ezi",
+                "20",
+                "Sem idade máxima",
+                "Cobrada quando se aplica"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Aluguer one-way e o ferry do Cook Strait",
+          "body": [
+            "Normalmente podes deixar o carro alugado noutro sítio, mas uma viagem one-way costuma custar mais, mesmo quando não há uma linha de taxa. A Apex não cobra taxa one-way, mas a semana <a data-guide=\"christchurch-to-queenstown-drive-guide\">Christchurch–Queenstown</a> foi cotada a 165,33 NZD por dia contra 118,80 NZD para voltar a Christchurch. A GO Rentals mostra qualquer taxa antes do pagamento e define um mínimo de 1 a 7 dias, consoante a distância.",
+            "A travessia entre ilhas depende da empresa. A GO Rentals deixa qualquer um dos seus carros entrar no ferry, sem sobretaxa e sem interrupção do seguro. O preço diário da Apex inclui o bilhete do carro no ferry quando reservas os bilhetes de passageiros através da Apex, e é em parte por isso que a quinzena Auckland–Christchurch da tabela custa mais. A Ezi também deixa levar o carro, e indica 247 NZD pelo veículo e 93 NZD por adulto em cada travessia, de 1 de dezembro de 2026 a 31 de março de 2027, quando reservado com ela. A Budget permite-o e deixa a reserva do ferry contigo.",
+            "A Hertz funciona de outra maneira. Fazes uma reserva por ilha, deixas o primeiro carro no terminal de Wellington ou de Picton e levantas outro do outro lado do estreito, e os balcões de lá não cobrem todas as travessias. Se levares o mesmo carro da Hertz para o outro lado e acabares na outra ilha, há uma taxa de transferência até 1.000 NZD mais GST.",
+            "Reserva cedo o <a data-guide=\"cook-strait-ferry-campervan-guide\">ferry do Cook Strait</a> para o verão e as férias escolares. Não podes ficar no carro durante a travessia, de cerca de três horas e meia, por isso leva uma mala para o convés de passageiros."
+          ],
+          "tips": [
+            "Compara cotações de ida e volta e de one-way",
+            "Confirma que o carro pode ir no ferry",
+            "Marca o horário do ferry antes de reservares o carro"
+          ]
+        },
+        {
+          "heading": "Seguro, franquia, caução e portagens",
+          "body": [
+            "O preço cotado inclui normalmente seguro básico com franquia, o máximo que pagas por danos, e muitas vezes uma caução retida no teu cartão. O nível básico da Snap tem uma franquia de 3.000 NZD e uma caução de 2.000 NZD sem custo adicional. Com 29 NZD por dia, ambas descem para 500 NZD, e com 34 NZD por dia ficam a zero. Os termos continuam a excluir alguns danos, incluindo no teto e na parte inferior do carro.",
+            "A franquia da Apex depende do carro, com opções pagas para a reduzir para 1.000 NZD ou a zero em muitos grupos de veículos. A cobertura básica gratuita da GO Rentals exige um cartão de crédito em nome do titular principal, enquanto o nível mais alto aceita cartão de débito e dispensa caução. Confirma que cartão levas antes de voares.",
+            "A Nova Zelândia tem três estradas com portagem que provavelmente vais encontrar: a Northern Gateway, a norte de Auckland, e a Takitimu Drive e a Tauranga Eastern Link, em Tauranga. A Apex e a Budget esperam que pagues as portagens através da NZTA antes de percorreres a estrada, enquanto o pacote de 3 NZD por dia da GO Rentals as cobre. As multas de estacionamento e de excesso de velocidade seguem para o titular do aluguer, normalmente com uma taxa administrativa."
+          ],
+          "tips": [
+            "Lê a franquia antes do preço",
+            "Cartão de crédito para a caução",
+            "Pergunta quem paga as portagens"
+          ]
+        },
+        {
+          "heading": "Estradas onde não podes levar um carro alugado",
+          "body": [
+            "As estradas asfaltadas e as <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">estradas de gravilha</a> normais costumam estar bem, mas as praias, os cursos de água e uma pequena lista de estradas difíceis não, e os danos aí são por tua conta. As listas diferem, por isso lê a do teu contrato. A Apex, a GO Rentals, a Ezi e a Hertz proíbem todas Ninety Mile Beach e Skippers Canyon, perto de Queenstown.",
+            "Quem acampa depara-se com mais algumas. A Ezi proíbe a estrada de Glenorchy a Paradise para lá do <a data-guide=\"doc-campsites-new-zealand-guide\">parque de campismo do DOC</a> de Diamond Lake, a estrada de Tapu a Coroglen em Coromandel e a Tasman Valley Road depois da área de merendas em Aoraki / Mount Cook. A Apex proíbe a Matukituki Road depois do desvio para Treble Cone, perto de Wānaka, e a estrada para Macetown.",
+            "A GO Rentals e a Ezi também proíbem animais no carro, exceto cães de assistência a pessoas com deficiência, por isso resolve isto antes de reservares se o teu cão vai contigo. Nas estradas que podes usar, dá-te tempo na gravilha e lembra-te de que <a data-guide=\"left-side-driving-new-zealand\">conduzir pela esquerda</a> leva um ou dois dias a parecer normal."
+          ],
+          "tips": [
+            "Sem praias nem travessias de rios",
+            "Confirma os limites nas estradas de gravilha",
+            "Sem animais na GO nem na Ezi"
+          ]
+        },
+        {
+          "heading": "Carta de condução e o que verificar no levantamento",
+          "body": [
+            "Podes conduzir com uma <a data-guide=\"overseas-driver-licence-new-zealand\">carta estrangeira</a> válida, e se chegaste pela última vez a 1 de novembro de 2026 ou depois, essa validade é de 12 meses. Uma carta que não esteja em inglês precisa de uma tradução rigorosa ou de uma licença internacional de condução, levada junto com a própria carta. O nosso guia da carta estrangeira tem os pormenores.",
+            "No balcão, leva todos os condutores com a carta física, além do cartão para a caução. Dá a volta ao carro, fotografa cada risco e o para-brisas, anota o nível de combustível e pergunta que combustível leva. No inverno, pergunta pelas <a data-guide=\"winter-driving-new-zealand-campervan\">correntes de neve</a> antes de saíres da cidade."
+          ],
+          "tips": [
+            "Leva todos os condutores",
+            "Fotografa o carro",
+            "Pergunta pelas correntes no inverno"
+          ]
+        },
+        {
+          "heading": "Acampar com um carro alugado e a KiwiCamping",
+          "body": [
+            "Planeia as noites antes das estradas, porque um carro sem warrant verde de autonomia não pode usar os sítios de campismo livre reservados a veículos autónomos. As regras de campismo livre mudam de município para município, e <a data-guide=\"can-i-sleep-in-my-car-in-new-zealand\">dormir no carro</a> não as contorna. A KiwiCamping mostra parques de campismo do DOC e holiday parks num só mapa, por isso podes guardar uma paragem para cada noite e ver a distância e a previsão do tempo de cada uma.",
+            "Não reserva carros, ferries nem lugares de campismo, por isso faz essas reservas com cada fornecedor. É uma app para iPhone."
+          ],
+          "tips": [
+            "Uma paragem para cada noite",
+            "Reserva diretamente os lugares da época alta",
+            "Confirma as regras do município"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Quanto custa alugar um carro na Nova Zelândia?",
+          "A Apex cotou 66 NZD por dia para um Hyundai i30 ou carro compacto semelhante durante uma semana em Christchurch em julho de 2027. Para uma semana em Auckland em fevereiro, cotou 99 NZD por dia, e para a mesma semana de fevereiro em Christchurch cotou 118,80 NZD por dia. O combustível, os bilhetes de ferry e a cobertura extra de seguro são à parte."
+        ],
+        [
+          "Podes alugar um carro na Nova Zelândia aos 20 anos?",
+          "Sim, em algumas empresas. A Ezi Car Rental aluga a condutores a partir dos 20 anos com carta completa, enquanto a Apex e a GO Rentals começam nos 21 e a Budget pede condutores com mais de 21 anos que tenham a carta há pelo menos 12 meses."
+        ],
+        [
+          "Há idade máxima para alugar um carro na Nova Zelândia?",
+          "Nem em todas as empresas. A GO Rentals e a Ezi Car Rental dizem que não têm idade máxima, a GO não pede atestado médico, e a Apex não cobra sobretaxa a condutores com mais de 60 anos. As outras empresas definem as suas regras, por isso lê os termos antes de pagar."
+        ],
+        [
+          "Posso levar um carro alugado da North Island para a South Island?",
+          "Normalmente sim, mas não como uma só reserva em todas as empresas. A GO Rentals, a Apex, a Ezi e a Budget deixam o carro atravessar no ferry. A Hertz reserva cada ilha em separado e trocas de carro nos terminais de Wellington e de Picton."
+        ],
+        [
+          "Pode dormir-se num carro alugado na Nova Zelândia?",
+          "Sim, num parque de campismo ou holiday park que o permita, ou em terreno privado com autorização. Um carro de aluguer normal não tem warrant verde, por isso fazer campismo livre nele em terrenos municipais fora dos locais permitidos acarreta uma multa de 400 NZD."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Apex Car Rentals: cotações de reserva online"
+        },
+        {
+          "label": "Apex Car Rentals: termos e condições de aluguer"
+        },
+        {
+          "label": "Apex Car Rentals: perguntas e respostas"
+        },
+        {
+          "label": "Apex Car Rentals: cobertura de redução da franquia"
+        },
+        {
+          "label": "Apex Car Rentals: estradas com portagem e multas"
+        },
+        {
+          "label": "Apex Car Rentals: cartão SuperGold"
+        },
+        {
+          "label": "Apex Car Rentals: viagens entre ilhas"
+        },
+        {
+          "label": "GO Rentals: termos e condições"
+        },
+        {
+          "label": "GO Rentals: aluguer de carros para seniores"
+        },
+        {
+          "label": "GO Rentals: aluguer de carros entre ilhas"
+        },
+        {
+          "label": "GO Rentals: opções de seguro"
+        },
+        {
+          "label": "Ezi Car Rental: perguntas e respostas"
+        },
+        {
+          "label": "Ezi Car Rental: termos e condições"
+        },
+        {
+          "label": "Ezi Car Rental: reservas de ferry"
+        },
+        {
+          "label": "Budget: requisitos para alugar"
+        },
+        {
+          "label": "Budget: perguntas sobre reservas e preços"
+        },
+        {
+          "label": "Budget: portagens e multas"
+        },
+        {
+          "label": "Hertz: termos e condições de aluguer"
+        },
+        {
+          "label": "Hertz: alugueres entre ilhas"
+        },
+        {
+          "label": "Snap Rentals: perguntas e respostas"
+        },
+        {
+          "label": "Snap Rentals: aluguer de carros para menores de 25 anos"
+        },
+        {
+          "label": "JUCY: aluguer de carros"
+        },
+        {
+          "label": "Travellers Autobarn: aluguer de station wagon"
+        },
+        {
+          "label": "Travellers Autobarn: perguntas sobre campervans"
+        },
+        {
+          "label": "NZTA: conduzir nas estradas da Nova Zelândia"
+        },
+        {
+          "label": "NZTA: estradas com portagem"
+        },
+        {
+          "label": "DOC: instalações e preços dos parques de campismo"
+        },
+        {
+          "label": "New Zealand Legislation: regulamento das multas de campismo livre"
+        }
+      ]
+    },
+    "esim-sim-card-phone-coverage-new-zealand-camping": {
+      "title": "eSIM e cartões SIM na Nova Zelândia 2027: cobertura para campismo",
+      "description": "Os eSIM para visitantes da One NZ e da Spark custam desde 29 NZD. Planos comparados, onde se perde rede ao acampar, SMS por satélite e se o telemóvel liga ao 111.",
+      "region": "Nova Zelândia",
+      "imageAlt": "Uma torre de telemóvel contra um céu azul limpo em Taradale, Napier",
+      "intro": "Arranja um eSIM ou cartão SIM neozelandês se ficares mais do que uns dias: os eSIM para visitantes da One NZ e da Spark custam desde 29 NZD por 2 GB, e quem viaja de campervan com um iPhone recente fica bem servido com o eSIM de viagem da One NZ, porque inclui SMS por satélite. Nenhum plano cobre todos os parques de campismo, por isso vê o telemóvel como uma ajuda e não como a tua saída em caso de aperto.",
+      "sections": [
+        {
+          "heading": "Que eSIM ou cartão SIM comprar para uma viagem de campismo",
+          "body": [
+            "Escolhe a One NZ se queres enviar mensagens em sítios sem torre de rede, a 2degrees se queres dados ilimitados para uma viagem curta, e a Spark se o mapa de cobertura for melhor ao longo do teu percurso ou se queres um plano de 90 dias a partir de 29 NZD. Todos os preços são em dólares neozelandeses.",
+            "Dois viajantes não precisam de planos iguais: põe um telemóvel compatível com satélite na One NZ e escolhe o outro pelos dados e pelo preço, o que também te dá uma segunda rede para experimentar quando uma não tem sinal. Numa viagem até 14 dias com muito streaming, o plano ilimitado da 2degrees, a 60 NZD, é mais simples do que contar gigabytes."
+          ],
+          "tips": [
+            "Campismo fora da estrada principal: One NZ",
+            "Muitos dados, viagem curta: 2degrees",
+            "Consulta o mapa ao longo do percurso"
+          ],
+          "table": {
+            "caption": "Preços dos planos para visitantes tal como cada rede ou o seu parceiro de vendas os indicava a 23 de dezembro de 2026. Confirma se mudaram antes de comprares.",
+            "head": [
+              "Plano",
+              "Preço",
+              "Dados",
+              "Validade"
+            ],
+            "rows": [
+              [
+                "One NZ Travel eSIM 29 NZD",
+                "29 NZD",
+                "2 GB",
+                "30 dias"
+              ],
+              [
+                "One NZ Travel eSIM 49 NZD",
+                "49 NZD",
+                "10 GB",
+                "60 dias"
+              ],
+              [
+                "One NZ Travel eSIM 69 NZD",
+                "69 NZD",
+                "40 GB",
+                "90 dias"
+              ],
+              [
+                "One NZ Travel eSIM 99 NZD",
+                "99 NZD",
+                "100 GB",
+                "90 dias"
+              ],
+              [
+                "Spark Travel Pack 2 GB",
+                "29 NZD",
+                "2 GB",
+                "90 dias"
+              ],
+              [
+                "Spark Travel Pack 10 GB",
+                "49 NZD",
+                "10 GB",
+                "90 dias"
+              ],
+              [
+                "Spark Travel Pack 50 GB",
+                "79 NZD",
+                "50 GB",
+                "90 dias"
+              ],
+              [
+                "Spark Travel Pack 120 GB",
+                "129 NZD",
+                "120 GB, depois mais lento",
+                "90 dias"
+              ],
+              [
+                "Cartão SIM de viagem 2degrees, 7 dias",
+                "35 NZD",
+                "Ilimitados, uso razoável",
+                "7 dias"
+              ],
+              [
+                "Cartão SIM de viagem 2degrees, 14 dias",
+                "60 NZD",
+                "Ilimitados, uso razoável",
+                "14 dias"
+              ],
+              [
+                "Cartão SIM de viagem 2degrees, 30 dias",
+                "95 NZD",
+                "Ilimitados, uso razoável",
+                "30 dias"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Onde obter e o que verificar primeiro",
+          "body": [
+            "Compra o eSIM online antes de voares, ou apanha um cartão SIM no aeroporto ou na cidade. A One NZ tem lojas nos aeroportos, perto do duty free ou das chegadas, a Spark tem quiosques nos aeroportos de Auckland e Christchurch, e a 2degrees vende o cartão SIM de viagem em alguns aeroportos, locais turísticos e nas suas próprias lojas. Os visitantes da One NZ ligam para o 777 depois de aterrar para ativar.",
+            "O telemóvel tem de estar desbloqueado e, se optares pelo eSIM, ser compatível. Compra e instala em casa com Wi-Fi, se puderes, e passa a linha de dados para o novo plano quando aterrares. Mantém o cartão SIM de casa no telemóvel se o banco lhe enviar códigos, e desativa o roaming de dados para não gerar custos."
+          ],
+          "tips": [
+            "Desbloqueia o telemóvel antes de partires",
+            "Instala com Wi-Fi",
+            "Roaming desligado na linha de casa"
+          ]
+        },
+        {
+          "heading": "Há cobertura móvel onde acampas?",
+          "body": [
+            "Muitas vezes nas cidades e nos holiday parks (parques de campismo com bungalows, piscina e mais serviços) perto delas, e muitas vezes não nos <a data-guide=\"doc-campsites-new-zealand-guide\">parques de campismo do DOC</a> (Department of Conservation, o serviço público que gere os parques e as áreas protegidas) mais remotos. A One NZ diz que o serviço de satélite assume onde as torres não chegam, o que, segundo a operadora, corresponde a cerca de 40% do território do país. As afirmações de cobertura das redes dizem pouco sobre um vale em concreto, por isso consulta o mapa do sítio onde vais dormir.",
+            "Lê também a página do DOC de cada parque de campismo, porque muitas indicam o que esperar. Os mapas preveem a cobertura ao ar livre e não a garantem, e colinas, vegetação cerrada, tempo e o interior de uma carrinha fazem diferença."
+          ],
+          "tips": [
+            "Consulta o mapa de cada rede",
+            "Lê a página do parque de campismo do DOC",
+            "Transfere as reservas antes de saíres da localidade"
+          ],
+          "table": {
+            "caption": "O que o DOC indicava sobre a cobertura móvel em algumas zonas de campismo populares, a 23 de dezembro de 2026.",
+            "head": [
+              "Local",
+              "O que diz o DOC"
+            ],
+            "rows": [
+              [
+                "Milford Road",
+                "Limitada, com rede em Te Anau Downs, Totara Campsite, The Divide e Milford Sound"
+              ],
+              [
+                "Purakaunui Bay, Catlins",
+                "Sem cobertura móvel"
+              ],
+              [
+                "Tōtaranui, Abel Tasman",
+                "Instável"
+              ],
+              [
+                "Otto/MacDonalds, Westland",
+                "Limitada, por isso reserva antes de chegares"
+              ],
+              [
+                "Broken Hills, Coromandel",
+                "Limitada"
+              ],
+              [
+                "Peel Forest, Canterbury",
+                "Muito variável, com um telefone público de cartão no local"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "SMS por satélite em zonas remotas",
+          "body": [
+            "A One NZ e a Spark permitem ambas que um telemóvel compatível envie mensagens através de satélites Starlink quando não há torre, desde que se veja o céu. Na One NZ, os eSIM de viagem incluem SMS por satélite num telemóvel compatível, e um extra de 20 NZD por mês traz dados para apps selecionadas, como WhatsApp e Google Maps, num iPhone 13 ou mais recente e em alguns modelos Samsung.",
+            "A Spark inclui dados e mensagens por satélite em alguns planos e vende-os como extra a partir de 10 NZD noutros, por isso confirma o teu pacote de viagem na app da Spark antes de contares com isso. A 2degrees diz que os dados por satélite para os seus clientes chegam durante 2027.",
+            "A maioria dos telemóveis Android comprados no estrangeiro não funciona com o serviço de satélite da Spark, e a One NZ avisa que pode não funcionar com o seu. Árvores, edifícios e desfiladeiros profundos podem bloquear o sinal, por isso caminha para um sítio aberto e dá tempo à mensagem."
+          ],
+          "tips": [
+            "Precisa de vista desimpedida para o céu",
+            "Android comprado no estrangeiro pode não funcionar",
+            "Dados por satélite da 2degrees previstos para 2027"
+          ]
+        },
+        {
+          "heading": "O teu telemóvel liga para o 111 aqui?",
+          "body": [
+            "Confirma antes de contares com isso. Todas as redes 3G da Nova Zelândia fecharam até 31 de março de 2026, e as chamadas passam a exigir chamadas de voz 4G. Alguns telemóveis comprados no estrangeiro não conseguem fazer chamadas para o 111 assim, mesmo que os dados e as chamadas normais funcionem, e a One NZ dá o mesmo aviso na página do eSIM de viagem.",
+            "Com um cartão SIM neozelandês no telemóvel, envia gratuitamente a mensagem 3G para o 550 para o teu operador fazer uma verificação, e atualiza primeiro o software. As chamadas para o 111 são gratuitas e podem funcionar noutra rede quando a tua está em baixo, por isso tenta mesmo que o telemóvel não mostre sinal. As mensagens por satélite de uma rede não dão acesso a uma chamada para o 111.",
+            "Um iPhone 14 ou posterior tem Emergency SOS via satellite, que permite enviar mensagens aos serviços de emergência com o céu desimpedido. É gratuito durante dois anos após a ativação do telemóvel, e os visitantes podem usá-lo, embora não esteja disponível em iPhones comprados na China continental e em alguns outros sítios."
+          ],
+          "tips": [
+            "Envia 3G para o 550 para verificar o telemóvel",
+            "Tenta o 111 mesmo sem sinal",
+            "O Emergency SOS precisa de céu aberto"
+          ]
+        },
+        {
+          "heading": "Leva uma baliza de socorro para campismo e caminhadas em zonas remotas",
+          "body": [
+            "Uma baliza de localização pessoal é o que convém levar onde a cobertura é duvidosa, e a Polícia recomenda uma nesses casos. Quando a acionas, envia um sinal por satélite que mostra ao Rescue Coordination Centre (centro de coordenação de salvamento) da Nova Zelândia mais ou menos onde estás, sem precisar de cobertura móvel.",
+            "O DOC indica entre 300 NZD e 500 NZD como preço de compra, e podes alugá-las em lojas de caminhadas e em alguns centros de visitantes do DOC. Regista-a e diz a alguém para onde vais e quando voltas. O telemóvel serve para planear e conversar; a baliza é para quando alguém se magoa."
+          ],
+          "tips": [
+            "Aluga uma para uma viagem curta",
+            "Regista-a",
+            "Deixa o teu plano com alguém"
+          ]
+        },
+        {
+          "heading": "Poupa bateria e dados na estrada",
+          "body": [
+            "Usa o telemóvel em modo de pouca energia, mantém-no quente nas noites frias e carrega-o no carro enquanto conduzes. Desativa a cópia de segurança automática de fotos e as atualizações de apps com dados móveis, ou um plano pequeno acaba sem dares por isso. Onde houver Wi-Fi, as chamadas por Wi-Fi permitem ligar para casa sem sinal móvel.",
+            "Guarda as confirmações de reserva, a morada do próximo parque de campismo e a previsão do tempo antes de perderes sinal. Se o tempo virar, convém já os teres no ecrã."
+          ],
+          "tips": [
+            "Power bank na tenda",
+            "Cópias de segurança só com Wi-Fi",
+            "Previsão do tempo antes de saíres da localidade"
+          ]
+        },
+        {
+          "heading": "Usar a KiwiCamping com sinal fraco",
+          "body": [
+            "Os detalhes principais dos locais na KiwiCamping ficam disponíveis <a data-guide=\"kiwicamping-offline-data-guide\">sem rede</a>, por isso o parque de campismo que guardaste continua a aparecer quando as barras desaparecem. Os mapas em direto, a meteorologia, o cálculo de percursos e as páginas web externas podem precisar de ligação, por isso abre-os enquanto ainda a tens.",
+            "Guarda as paragens numa viagem antes de saíres da localidade e consulta a página do DOC para ver o que muda. É uma app para iPhone."
+          ],
+          "tips": [
+            "Guarda as paragens antes de partires",
+            "Vê a meteorologia na cidade",
+            "Lê os alertas do DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Qual é o melhor cartão SIM para turistas na Nova Zelândia?",
+          "Para campismo, o eSIM de viagem da One NZ é uma boa escolha se o telemóvel for compatível com satélite, porque inclui SMS por satélite: 49 NZD dão 10 GB durante 60 dias. Para dados ilimitados numa viagem curta, o cartão SIM de viagem da 2degrees custa 35 NZD por 7 dias ou 60 NZD por 14."
+        ],
+        [
+          "Posso comprar um eSIM neozelandês antes de chegar?",
+          "Sim. A One NZ, a Spark e a 2degrees vendem eSIM para visitantes online. O telemóvel tem de ser compatível com eSIM e estar desbloqueado, e ligas-te à rede neozelandesa assim que aterrares."
+        ],
+        [
+          "Há cobertura móvel na South Island?",
+          "Nas localidades e em muitas estradas principais, sim, mas não em todo o lado. Fiordland, vales de montanha, partes da West Coast e parques de campismo remotos podem ter sinal fraco ou nenhum, por isso consulta o mapa de cobertura da tua rede e conta ficar sem ele."
+        ],
+        [
+          "Há rede em Milford Sound?",
+          "O DOC indica rede em Milford Sound, Te Anau Downs, Totara Campsite e The Divide, e diz que, no resto da Milford Road, a cobertura móvel é limitada."
+        ],
+        [
+          "Posso ligar para o 111 com um telemóvel estrangeiro na Nova Zelândia?",
+          "Provavelmente, mas não é certo. As redes não podem prometer que um telemóvel comprado no estrangeiro consiga fazer uma chamada para o 111 desde que o 3G foi desligado, por isso confirma o teu e leva uma baliza de socorro onde a cobertura é duvidosa."
+        ],
+        [
+          "Pode-se enviar SMS por satélite na Nova Zelândia?",
+          "Sim, com um telemóvel e um plano compatíveis e céu desimpedido, na One NZ ou na Spark. Um iPhone 14 ou posterior também pode enviar mensagens aos serviços de emergência com Emergency SOS via satellite, sem depender de uma rede móvel."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "One NZ: cartão SIM e eSIM de viagem"
+        },
+        {
+          "label": "One NZ: satélite"
+        },
+        {
+          "label": "One NZ: perguntas sobre satélite"
+        },
+        {
+          "label": "Spark: pacotes de viagem"
+        },
+        {
+          "label": "Spark: visitar a Nova Zelândia"
+        },
+        {
+          "label": "Spark: satélite"
+        },
+        {
+          "label": "Spark: lançamento do satélite e preço do extra"
+        },
+        {
+          "label": "2degrees: cartão SIM de viagem ilimitado"
+        },
+        {
+          "label": "Parceiro de vendas do cartão SIM de viagem da 2degrees: preços dos planos"
+        },
+        {
+          "label": "2degrees: parceiros de satélite"
+        },
+        {
+          "label": "2degrees: mapa de cobertura"
+        },
+        {
+          "label": "One NZ: mapa de cobertura"
+        },
+        {
+          "label": "Telecommunications Forum: encerramento do 3G"
+        },
+        {
+          "label": "Telecommunications Forum: comunicações em emergência"
+        },
+        {
+          "label": "Apple: Emergency SOS via satellite"
+        },
+        {
+          "label": "NZ Police: balizas de localização pessoal"
+        },
+        {
+          "label": "DOC: balizas de socorro"
+        },
+        {
+          "label": "DOC: Milford Road"
+        },
+        {
+          "label": "DOC: Purakaunui Bay Campsite"
+        },
+        {
+          "label": "DOC: Tōtaranui Campground"
+        },
+        {
+          "label": "DOC: Otto/MacDonalds Campsite"
+        },
+        {
+          "label": "DOC: Broken Hills Campsite"
+        },
+        {
+          "label": "DOC: Peel Forest Campground"
         }
       ]
     }

@@ -330,7 +330,9 @@
     "tekapo-to-wanaka-drive-guide": "Naplánujte si Tekapo, odbočku ke Clay Cliffs u Ōmārama a svůj kemp ve Wānaka v <a>aplikaci KiwiCamping</a> a před odjezdem uvidíte každý úsek.",
     "rotorua-to-wellington-drive-guide": "Seřaďte Rotorua, nocleh v půli cesty a Wellington v <a>aplikaci KiwiCamping</a> a uvidíte, jak dlouhý je každý den doopravdy.",
     "queen-charlotte-track-camping": "Než z Picton vyplujete, označte si v <a>aplikaci KiwiCamping</a> jako zastávky místo vysazení z lodi a každý kemp a do poznámek zapište čísla rezervací.",
-    "fishing-licence-camping-new-zealand": "Kemp u pstruží vody nebo pláže s příbojem najdete na mapě v <a>aplikaci KiwiCamping</a>, uložte si ho a do poznámek napište data licencí."
+    "fishing-licence-camping-new-zealand": "Kemp u pstruží vody nebo pláže s příbojem najdete na mapě v <a>aplikaci KiwiCamping</a>, uložte si ho a do poznámek napište data licencí.",
+    "car-hire-new-zealand": "Jakmile máte auto zarezervované, <a>aplikace KiwiCamping</a> ukáže kempy DOC a holiday parky podél trasy, takže víte, kam každou noc postavit stan.",
+    "esim-sim-card-phone-coverage-new-zealand-camping": "Než vám zmizí signál, uložte si další kempy v <a>aplikaci KiwiCamping</a>, kde zůstanou jejich základní údaje čitelné i bez signálu."
   },
   "pages": {
     "support": {
@@ -49149,6 +49151,622 @@
         },
         {
           "label": "DOC: kemp Waikawau Bay"
+        }
+      ]
+    },
+    "car-hire-new-zealand": {
+      "title": "Půjčovna aut na Novém Zélandu 2027: cena, věk, jednosměrně, trajekt",
+      "description": "Hatchback z půjčovny v Christchurchi stál v nabídce 66 NZD na den na červencový týden a 118,80 NZD v únoru. Pravidla pro řidiče mladší 25 a starší 70 let, jednosměrné pronájmy, trajekt, spoluúčast a kempování.",
+      "region": "Nový Zéland",
+      "imageAlt": "Zpevněná silnice s dvojitou žlutou čarou klesá k Lake Pukaki, před námi jede auto a na konci jezera stojí zasněžený Aoraki / Mount Cook",
+      "intro": "Půjčení auta na Novém Zélandu stojí podle nabídek Apex Car Rentals na termíny v roce 2027 zhruba od 60 NZD do 120 NZD na den za malé nebo střední auto, které vrátíte tam, kde jste si ho vyzvedli. Červenec je na dolním konci tohoto rozpětí, únor na horním. Vrátíte-li auto v jiném městě nebo na druhém ostrově, může cena překročit 160 NZD na den, takže záleží na místě, kde cestu skončíte, stejně jako na tom, kdy jedete.",
+      "sections": [
+        {
+          "heading": "Kolik stojí půjčení auta na Novém Zélandu?",
+          "body": [
+            "Týden ve středním hatchbacku vyšel v nabídce na 462 NZD v Christchurchi v červenci, 693 NZD v Aucklandu v únoru a 831,60 NZD v Christchurchi v únoru. Jde o jednotlivé nabídky jedné společnosti ze 23. prosince 2026, berte je proto jako orientaci a ceny si ověřte pro své termíny. Apex neúčtuje rezervační poplatek, poplatek za letiště ani poplatek za dalšího řidiče a v ceně jsou neomezené kilometry.",
+            "Delší pronájem snížil denní sazbu: dva únorové týdny v Aucklandu vyšly na 91,12 NZD na den oproti 99 NZD za jeden týden. Malé SUV stálo v nabídkách pro Auckland a Christchurch jen asi o 4 NZD na den víc než hatchback a pro dva lidi se stanem, chladicím boxem a batohy je lepší volba.",
+            "Palivo v žádné z těchto částek není, přičtěte ho podle našeho <a data-guide=\"new-zealand-road-trip-fuel-cost-2026\">přehledu nákladů na palivo</a>. Zeptejte se i na silniční poplatky: JUCY je účtuje zvlášť, zatímco GO Rentals je zahrnuje do balíčku za 3 NZD na den, v němž je i pomoc na cestě a mýtné."
+          ],
+          "tips": [
+            "Červencové nabídky byly mnohem nižší než únorové",
+            "Dva týdny vyjdou na den levněji než jeden",
+            "Vrácení do stejné pobočky vychází nejlevněji"
+          ],
+          "table": {
+            "caption": "Online nabídky Apex Car Rentals na Hyundai i30 nebo podobné auto z 23. prosince 2026. V ceně je základní pojištění se spoluúčastí, palivo a dodatečné pojištění ne.",
+            "head": [
+              "Pronájem",
+              "Termíny 2027",
+              "Za den",
+              "Celkem"
+            ],
+            "rows": [
+              [
+                "Christchurch tam i zpět, 7 dní",
+                "6. až 13. července",
+                "66,00 NZD",
+                "462,00 NZD"
+              ],
+              [
+                "Auckland tam i zpět, 7 dní",
+                "9. až 16. února",
+                "99,00 NZD",
+                "693,00 NZD"
+              ],
+              [
+                "Christchurch tam i zpět, 7 dní",
+                "9. až 16. února",
+                "118,80 NZD",
+                "831,60 NZD"
+              ],
+              [
+                "Christchurch–Queenstown, 7 dní",
+                "9. až 16. února",
+                "165,33 NZD",
+                "1 157,31 NZD"
+              ],
+              [
+                "Auckland tam i zpět, 14 dní",
+                "9. až 23. února",
+                "91,12 NZD",
+                "1 275,68 NZD"
+              ],
+              [
+                "Christchurch tam i zpět, 14 dní",
+                "9. až 23. února",
+                "107,40 NZD",
+                "1 503,60 NZD"
+              ],
+              [
+                "Auckland–Christchurch, 14 dní",
+                "9. až 23. února",
+                "163,90 NZD",
+                "2 294,60 NZD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Auto a stan, nebo obytné auto?",
+          "body": [
+            "Auto a stan zvolte, pokud chcete levnější vozidlo, snazší parkování a úzké silnice bez obav a nevadí vám spát v kempech a holiday parcích. Obytné auto zvolte, pokud chcete vařit a spát pod střechou za každého počasí, nebo spát ve vozidle při freedom campingu, na což je na většině pozemků místních samospráv potřeba certifikované vozidlo self-contained. Ceny obytných aut najdete v našem přehledu nákladů na pronájem obytného auta a <a data-guide=\"campervan-vs-car-and-tent-new-zealand\">obytné auto, nebo auto a stan</a> obě varianty srovnává vedle sebe.",
+            "<a data-guide=\"camping-fees-new-zealand-2026\">Poplatky za kempování</a> jsou druhou polovinou výpočtu. Standardní kempy DOC (Department of Conservation, novozélandský úřad pro ochranu přírody) stojí většinou od 10 NZD do 20 NZD za dospělého a noc, místa pro stany se zázemím 25 NZD a základní kempy jsou zdarma, takže dva lidé zaplatí ve standardním kempu až 40 NZD a v kempu se zázemím asi 50 NZD. Sedm nocí v kempu se zázemím a únorový hatchback z Aucklandu by vyšly na 1 043 NZD pro dva, bez paliva a jídla.",
+            "Některé půjčovny obytných aut nabízejí kombi upravené ke kempování. Travellers Autobarn má volitelnou sadu s dvoumístným stanem, židlemi, plynovým vařičem a nádobím za poplatek 45 NZD pro dva lidi. Nemá postel ani matraci a nepatří mezi vozidla společnosti s <a data-guide=\"self-contained-campervan-green-warrant\">certifikací self-contained</a>."
+          ],
+          "tips": [
+            "Auto a stan: kempy a holiday parky",
+            "Vůz self-contained: víc míst pro freedom camping",
+            "Standardní kemp DOC pro dva: až 40 NZD"
+          ]
+        },
+        {
+          "heading": "Mladší 25 a starší 70 let: kdo vám auto půjčí",
+          "body": [
+            "Řidiči od 21 let si mohou půjčit běžné auto u každé z níže uvedených společností a každá si věkové podmínky stanoví sama. U Apex, GO Rentals a Budget potřebujete plný řidičský průkaz, ne zkušební ani omezený.",
+            "Mladším řidičům půjčuje Ezi Car Rental od 20 let. Snap Rentals půjčuje řidičům mladším 25 let s omezeným nebo P průkazem, pokud si koupí jeho pojištění za 39 NZD na den, které snižuje spoluúčast i kauci na nulu. Podle podmínek pronájmu Hertz platí pro řidiče do 20 let včetně příplatek za mladého řidiče.",
+            "Starší řidiči to mají u GO Rentals jednoduché: společnost nestanoví maximální věk, nevyžaduje lékařské potvrzení a neúčtuje příplatek pro seniory. Držitelé karty SuperGold mají u Apex 10 % slevu ze standardních denních sazeb, když kartu ukážou při převzetí."
+          ],
+          "tips": [
+            "Mladší 25 let: ověřte denní příplatek",
+            "Omezený průkaz: velmi málo možností",
+            "Starší 70 let: zeptejte se před platbou"
+          ],
+          "table": {
+            "caption": "Věkové podmínky a pravidla pro jednosměrný pronájem podle údajů zveřejněných jednotlivými společnostmi, stav z 23. prosince 2026.",
+            "head": [
+              "Společnost",
+              "Nejmladší řidič",
+              "Starší řidiči",
+              "Poplatek za jednosměrný pronájem"
+            ],
+            "rows": [
+              [
+                "Apex",
+                "21 let, bez příplatku pro mladší 25 let",
+                "Bez příplatku pro seniory",
+                "Žádný, podle dostupnosti"
+              ],
+              [
+                "GO Rentals",
+                "21 let, u elektromobilu 25 let",
+                "Bez horní hranice",
+                "Může se účtovat, od 100 NZD do 2 000 NZD"
+              ],
+              [
+                "Ezi",
+                "20 let",
+                "Bez maximálního věku",
+                "Účtuje se, pokud platí"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Jednosměrný pronájem a trajekt přes Cook Strait",
+          "body": [
+            "Auto z půjčovny můžete obvykle vrátit jinde, jednosměrná cesta ale často vyjde dráž, i když v ceníku žádný poplatek není. Apex neúčtuje poplatek za jednosměrný pronájem, a přesto byl týden s trasou <a data-guide=\"christchurch-to-queenstown-drive-guide\">Christchurch–Queenstown</a> nabídnut za 165,33 NZD na den oproti 118,80 NZD při návratu do Christchurch. GO Rentals ukáže případný poplatek před platbou a stanoví minimální dobu pronájmu 1 až 7 dní podle vzdálenosti.",
+            "Přeplavba mezi ostrovy závisí na společnosti. GO Rentals pustí na trajekt kterékoli své auto bez příplatku a bez přerušení pojištění. V denní sazbě Apex je jízdenka pro auto, pokud si jízdenky pro cestující rezervujete přes Apex, což je část důvodu, proč čtrnáctidenní pronájem Auckland–Christchurch v tabulce vychází dráž. Ezi také dovolí auto převézt a od 1. prosince 2026 do 31. března 2027 uvádí 247 NZD za vozidlo a 93 NZD za dospělého a jednu plavbu, když se rezervuje u nich. Budget to povoluje a rezervaci trajektu nechává na vás.",
+            "Hertz to řeší opačně. Rezervaci děláte zvlášť pro každý ostrov, první auto necháte na terminálu ve Wellingtonu nebo v Picton a druhé si vyzvednete na druhé straně úžiny, přičemž tamní přepážky nepokrývají každou plavbu. Převezete-li jedno auto Hertz přes úžinu a skončíte na druhém ostrově, účtuje se poplatek za přemístění až 1 000 NZD plus GST.",
+            "<a data-guide=\"cook-strait-ferry-campervan-guide\">Trajekt přes Cook Strait</a> si na léto a školní prázdniny rezervujte s předstihem. Během plavby, která trvá asi tři a půl hodiny, nesmíte zůstat v autě, sbalte si proto tašku na palubu pro cestující."
+          ],
+          "tips": [
+            "Porovnejte nabídky tam i zpět a jednosměrné",
+            "Ověřte, že auto smí na trajekt",
+            "Čas trajektu řešte před rezervací auta"
+          ]
+        },
+        {
+          "heading": "Pojištění, spoluúčast, kauce a mýtné",
+          "body": [
+            "Uváděná sazba obvykle zahrnuje základní pojištění se spoluúčastí, tedy s částkou, kterou nejvýš zaplatíte za škodu, a často i kauci blokovanou na kartě. Základní úroveň Snap má spoluúčast 3 000 NZD a kauci 2 000 NZD bez příplatku. Za 29 NZD denně klesnou obě částky na 500 NZD a za 34 NZD denně na nulu. Podmínky i tak vylučují některé škody, například na střeše a podvozku.",
+            "Spoluúčast u Apex závisí na autě a u mnoha skupin vozidel ji lze za příplatek snížit na 1 000 NZD nebo na nulu. Bezplatné základní pojištění u GO Rentals vyžaduje kreditní kartu na jméno hlavního nájemce, nejvyšší úroveň přijímá debetní kartu a kauci nevyžaduje. Zkontrolujte před odletem, jakou kartu máte u sebe.",
+            "Na Novém Zélandu jsou tři zpoplatněné silnice, na které pravděpodobně narazíte: Northern Gateway severně od Aucklandu a Takitimu Drive a Tauranga Eastern Link v Tauranga. Apex i Budget čekají, že mýtné zaplatíte sami přes NZTA (novozélandský úřad pro dopravu) dřív, než po silnici pojedete, zatímco balíček GO Rentals za 3 NZD na den je pokrývá. Pokuty za parkování a rychlost jdou za nájemcem, obvykle s administrativním poplatkem."
+          ],
+          "tips": [
+            "Spoluúčast čtěte dřív než cenu",
+            "Kreditní karta na kauci",
+            "Zeptejte se, kdo platí mýtné"
+          ]
+        },
+        {
+          "heading": "Silnice, na které s autem z půjčovny nesmíte",
+          "body": [
+            "Zpevněné silnice a běžné upravené <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">šotolinové cesty</a> jsou obvykle v pořádku, ale pláže, potoky a krátký seznam hrubých cest ne, a škodu tam platíte vy. Seznamy se liší, proto si přečtěte ten ve své smlouvě. Apex, GO Rentals, Ezi a Hertz všechny zakazují Ninety Mile Beach a Skippers Canyon u Queenstownu.",
+            "Kempující narazí na několik dalších zákazů. Ezi zakazuje silnici z Glenorchy do Paradise za <a data-guide=\"doc-campsites-new-zealand-guide\">kempem DOC</a> Diamond Lake, silnici z Tapu do Coroglen v oblasti Coromandel a Tasman Valley Road za piknikovým místem u Aoraki / Mount Cook. Apex zakazuje Matukituki Road za odbočkou na Treble Cone u Wānaka a silnici do Macetown.",
+            "GO Rentals a Ezi také zakazují zvířata v autě, s výjimkou asistenčních psů pro osoby se zdravotním postižením, vyřešte to proto před rezervací, pokud jede i pes. Na povolených silnicích si na šotolině dejte načas a počítejte s tím, že <a data-guide=\"left-side-driving-new-zealand\">jízda vlevo</a> si na pocit normálnosti vyžádá den dva."
+          ],
+          "tips": [
+            "Žádné pláže ani brody přes řeky",
+            "Ověřte omezení pro šotolinové cesty",
+            "Se zvířaty ne u GO ani Ezi"
+          ]
+        },
+        {
+          "heading": "Řidičský průkaz a co zkontrolovat při převzetí",
+          "body": [
+            "Můžete řídit s platným <a data-guide=\"overseas-driver-licence-new-zealand\">zahraničním řidičským průkazem</a> a pokud jste naposledy přijeli 1. listopadu 2026 nebo později, platí 12 měsíců. Průkaz, který není v angličtině, vyžaduje přesný překlad nebo mezinárodní řidičský průkaz, který vozíte spolu s průkazem samotným. Podrobnosti najdete v našem přehledu o zahraničních řidičských průkazech.",
+            "Na přepážce mějte s sebou každého řidiče s fyzickým průkazem a kartu na kauci. Obejděte auto, vyfotografujte každý škrábanec i čelní sklo, poznamenejte si stav paliva a zeptejte se, jaké palivo auto bere. V zimě se před odjezdem z města zeptejte na <a data-guide=\"winter-driving-new-zealand-campervan\">sněhové řetězy</a>."
+          ],
+          "tips": [
+            "Vezměte všechny řidiče",
+            "Vyfoťte auto",
+            "V zimě se ptejte na řetězy"
+          ]
+        },
+        {
+          "heading": "Kempování s autem z půjčovny a KiwiCamping",
+          "body": [
+            "Noci plánujte dřív než silnice, protože auto bez zeleného štítku (green warrant) nemůže využívat místa pro freedom camping určená pro vozidla self-contained. Pravidla freedom campingu se liší podle místní samosprávy a <a data-guide=\"can-i-sleep-in-my-car-in-new-zealand\">spaní v autě</a> je neobchází. KiwiCamping ukazuje kempy DOC a holiday parky na jedné mapě, takže si můžete uložit zastávku na každou noc a vidět u každé vzdálenost i předpověď počasí.",
+            "Auta, trajekty ani kempy nerezervuje, to vyřiďte u jednotlivých poskytovatelů. Je to aplikace pro iPhone."
+          ],
+          "tips": [
+            "Jedna zastávka na každou noc",
+            "Místa v sezoně rezervujte přímo",
+            "Ověřte pravidla místní samosprávy"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kolik stojí půjčení auta na Novém Zélandu?",
+          "Apex nabídl Hyundai i30 nebo podobný hatchback na týden v Christchurchi v červenci 2027 za 66 NZD na den, týden v Aucklandu v únoru za 99 NZD na den a stejný únorový týden v Christchurchi za 118,80 NZD na den. Palivo, jízdenky na trajekt a dodatečné pojištění se platí navíc."
+        ],
+        [
+          "Půjčí vám auto na Novém Zélandu ve 20 letech?",
+          "Ano, u některých společností. Ezi Car Rental půjčuje řidičům od 20 let s plným řidičským průkazem, Apex a GO Rentals od 21 let a Budget požaduje řidiče starší 21 let, kteří mají průkaz nejméně 12 měsíců."
+        ],
+        [
+          "Je na Novém Zélandu horní věková hranice pro půjčení auta?",
+          "Ne u každé společnosti. GO Rentals a Ezi Car Rental uvádějí, že maximální věk nemají, GO nevyžaduje lékařské potvrzení a Apex neúčtuje příplatek řidičům starším 60 let. Ostatní společnosti mají vlastní pravidla, přečtěte si proto podmínky před platbou."
+        ],
+        [
+          "Mohu s autem z půjčovny přejet ze Severního ostrova (North Island) na Jižní ostrov (South Island)?",
+          "Obvykle ano, ale ne jednou rezervací u každé společnosti. GO Rentals, Apex, Ezi a Budget dovolují převoz auta na trajektu. Hertz rezervuje každý ostrov zvlášť a auta vyměníte na terminálech ve Wellingtonu a v Picton."
+        ],
+        [
+          "Dá se na Novém Zélandu přespat v autě z půjčovny?",
+          "Ano, v kempu nebo holiday parku, který to dovoluje, nebo na soukromém pozemku se svolením. Běžné auto z půjčovny nemá zelený štítek (green warrant), takže freedom camping v něm na pozemcích místní samosprávy mimo povolená místa znamená pokutu 400 NZD."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Apex Car Rentals: nabídky při online rezervaci"
+        },
+        {
+          "label": "Apex Car Rentals: podmínky pronájmu"
+        },
+        {
+          "label": "Apex Car Rentals: otázky a odpovědi"
+        },
+        {
+          "label": "Apex Car Rentals: pojištění snižující spoluúčast"
+        },
+        {
+          "label": "Apex Car Rentals: zpoplatněné silnice a pokuty"
+        },
+        {
+          "label": "Apex Car Rentals: karta SuperGold"
+        },
+        {
+          "label": "Apex Car Rentals: cestování mezi ostrovy"
+        },
+        {
+          "label": "GO Rentals: obchodní podmínky"
+        },
+        {
+          "label": "GO Rentals: pronájem aut pro seniory"
+        },
+        {
+          "label": "GO Rentals: pronájem auta mezi ostrovy"
+        },
+        {
+          "label": "GO Rentals: možnosti pojištění"
+        },
+        {
+          "label": "Ezi Car Rental: otázky a odpovědi"
+        },
+        {
+          "label": "Ezi Car Rental: obchodní podmínky"
+        },
+        {
+          "label": "Ezi Car Rental: rezervace trajektu"
+        },
+        {
+          "label": "Budget: požadavky na pronájem"
+        },
+        {
+          "label": "Budget: rezervace a otázky k cenám"
+        },
+        {
+          "label": "Budget: mýtné a pokuty"
+        },
+        {
+          "label": "Hertz: podmínky pronájmu"
+        },
+        {
+          "label": "Hertz: pronájmy mezi ostrovy"
+        },
+        {
+          "label": "Snap Rentals: otázky a odpovědi"
+        },
+        {
+          "label": "Snap Rentals: pronájem aut pro řidiče mladší 25 let"
+        },
+        {
+          "label": "JUCY: pronájem aut"
+        },
+        {
+          "label": "Travellers Autobarn: pronájem kombi"
+        },
+        {
+          "label": "Travellers Autobarn: otázky k obytným autům"
+        },
+        {
+          "label": "NZTA: jízda po silnicích na Novém Zélandu"
+        },
+        {
+          "label": "NZTA: zpoplatněné silnice"
+        },
+        {
+          "label": "DOC: vybavení a poplatky v kempech"
+        },
+        {
+          "label": "New Zealand Legislation: předpisy o pokutách za freedom camping"
+        }
+      ]
+    },
+    "esim-sim-card-phone-coverage-new-zealand-camping": {
+      "title": "eSIM a SIM karty na Novém Zélandu 2027: pokrytí pro kempování",
+      "description": "Návštěvnické eSIM od One NZ a Spark začínají na 29 NZD. Srovnání tarifů, kde v kempech mizí signál, satelitní SMS a zda z telefonu zavoláte na 111.",
+      "region": "Nový Zéland",
+      "imageAlt": "Vysílač mobilního signálu před jasně modrou oblohou v Taradale v Napier",
+      "intro": "Na Novém Zélandu si pořiďte eSIM nebo SIM kartu, pokud tu zůstanete déle než pár dní: návštěvnické eSIM od One NZ a Spark začínají na 29 NZD za 2 GB a kdo má novější iPhone, vyjde dobře s One NZ Travel eSIM, protože se k ní satelitní SMS dostanete rovnou. Žádný tarif nepokryje všechny kempy, takže telefon berte jako užitečnou pomůcku, ne jako záchranu z každé situace.",
+      "sections": [
+        {
+          "heading": "Jakou eSIM nebo SIM kartu koupit na kempování",
+          "body": [
+            "Vyberte One NZ, pokud chcete posílat SMS i z míst bez vysílače, 2degrees, pokud potřebujete na krátkou cestu neomezená data, a Spark, pokud má lepší mapu pokrytí podél vaší trasy nebo chcete tarif na 90 dní od 29 NZD. Všechny ceny jsou v novozélandských dolarech.",
+            "Dva cestovatelé nemusejí mít stejný tarif: jeden telefon s podporou satelitu dejte na One NZ a druhý vyberte podle dat a ceny, a budete mít navíc druhou síť pro případ, že jedna nemá signál. Na cestě do 14 dnů s hodně streamování je neomezený tarif 2degrees za 60 NZD jednodušší než počítání gigabajtů."
+          ],
+          "tips": [
+            "Kempování mimo hlavní silnice: One NZ",
+            "Hodně dat, krátká cesta: 2degrees",
+            "Zkontrolujte mapu podél trasy"
+          ],
+          "table": {
+            "caption": "Ceny návštěvnických tarifů podle údajů sítí nebo jejich prodejních partnerů z 23. prosince 2026. Před koupí si ověřte, jestli se nezměnily.",
+            "head": [
+              "Tarif",
+              "Cena",
+              "Data",
+              "Platnost"
+            ],
+            "rows": [
+              [
+                "One NZ Travel eSIM 29 NZD",
+                "29 NZD",
+                "2 GB",
+                "30 dní"
+              ],
+              [
+                "One NZ Travel eSIM 49 NZD",
+                "49 NZD",
+                "10 GB",
+                "60 dní"
+              ],
+              [
+                "One NZ Travel eSIM 69 NZD",
+                "69 NZD",
+                "40 GB",
+                "90 dní"
+              ],
+              [
+                "One NZ Travel eSIM 99 NZD",
+                "99 NZD",
+                "100 GB",
+                "90 dní"
+              ],
+              [
+                "Spark Travel Pack 2 GB",
+                "29 NZD",
+                "2 GB",
+                "90 dní"
+              ],
+              [
+                "Spark Travel Pack 10 GB",
+                "49 NZD",
+                "10 GB",
+                "90 dní"
+              ],
+              [
+                "Spark Travel Pack 50 GB",
+                "79 NZD",
+                "50 GB",
+                "90 dní"
+              ],
+              [
+                "Spark Travel Pack 120 GB",
+                "129 NZD",
+                "120 GB, poté pomalejší",
+                "90 dní"
+              ],
+              [
+                "Cestovní SIM 2degrees, 7 dní",
+                "35 NZD",
+                "Neomezená, fair use",
+                "7 dní"
+              ],
+              [
+                "Cestovní SIM 2degrees, 14 dní",
+                "60 NZD",
+                "Neomezená, fair use",
+                "14 dní"
+              ],
+              [
+                "Cestovní SIM 2degrees, 30 dní",
+                "95 NZD",
+                "Neomezená, fair use",
+                "30 dní"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kde ji sehnat a co ověřit jako první",
+          "body": [
+            "eSIM kupte online ještě před odletem, nebo si vyzvedněte SIM kartu na letišti či ve městě. One NZ má obchody na letištích poblíž duty free nebo příletové haly, Spark má stánky na letištích v Aucklandu a Christchurchi a 2degrees prodává cestovní SIM na vybraných letištích, na turistických místech a ve vlastních obchodech. Návštěvníci One NZ po přistání zavolají na 777 a tarif si aktivují.",
+            "Telefon musí být odemčený a pro eSIM musí tuto funkci podporovat. Pokud to jde, kupte a nainstalujte ji doma přes Wi-Fi a datovou linku přepněte až po příletu. Domácí SIM nechte v telefonu, pokud na ni banka posílá kódy, a vypněte na ní datové roamingové služby, aby nenarůstaly poplatky."
+          ],
+          "tips": [
+            "Odemkněte telefon před odjezdem",
+            "Instalace přes Wi-Fi",
+            "Roaming vypnutý na domácí lince"
+          ]
+        },
+        {
+          "heading": "Je v místě kempování mobilní signál?",
+          "body": [
+            "Často ve městech a v holiday parcích (komerčních kempech s chatkami a zázemím) poblíž nich, v odlehlých <a data-guide=\"doc-campsites-new-zealand-guide\">kempech DOC</a> ale často ne. One NZ uvádí, že satelitní služba funguje tam, kam vysílače nedosáhnou, což podle něj tvoří zhruba 40 % rozlohy země. Souhrnná tvrzení sítí o pokrytí o jednom konkrétním údolí mnoho neřeknou, proto si na mapě ověřte místo, kde budete spát.",
+            "Přečtěte si také stránku DOC u každého kempu, mnohé z nich popisují, s čím počítat. Mapy odhadují pokrytí venku a nic nezaručují, a rozdíl dělají kopce, buš, počasí i to, že sedíte uvnitř obytného auta."
+          ],
+          "tips": [
+            "Podívejte se na mapu každé sítě",
+            "Přečtěte si stránku kempu na DOC",
+            "Stáhněte si rezervace dřív, než opustíte město"
+          ],
+          "table": {
+            "caption": "Co DOC uvádí o mobilním pokrytí v několika oblíbených oblastech pro kempování k 23. prosinci 2026.",
+            "head": [
+              "Místo",
+              "Co uvádí DOC"
+            ],
+            "rows": [
+              [
+                "Milford Road",
+                "Omezené, signál je v Te Anau Downs, v kempu Totara, na The Divide a v Milford Sound"
+              ],
+              [
+                "Purakaunui Bay, Catlins",
+                "Bez mobilního signálu"
+              ],
+              [
+                "Tōtaranui, Abel Tasman",
+                "Nespolehlivé"
+              ],
+              [
+                "Otto/MacDonalds, Westland",
+                "Omezené, takže rezervujte před příjezdem"
+              ],
+              [
+                "Broken Hills, Coromandel",
+                "Omezené"
+              ],
+              [
+                "Peel Forest, Canterbury",
+                "Velmi proměnlivé, na místě je veřejný telefonní automat na karty"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Satelitní SMS z odlehlých oblastí",
+          "body": [
+            "One NZ i Spark umožňují telefonu s podporou posílat SMS přes satelity Starlink, když není poblíž vysílač, pokud vidíte na oblohu. U One NZ zahrnují cestovní eSIM satelitní SMS na vhodném telefonu a za 20 NZD měsíčně lze přidat data pro vybrané aplikace, například WhatsApp a Google Maps, na iPhonu 13 nebo novějším a na některých modelech Samsung.",
+            "Spark zahrnuje satelitní data a SMS u některých tarifů a u jiných je prodává jako doplněk od 10 NZD, takže si cestovní balíček zkontrolujte v aplikaci Spark, než na něj budete spoléhat. 2degrees uvádí, že satelitní data pro své zákazníky chystá v průběhu roku 2027.",
+            "Většina telefonů s Androidem koupených v zahraničí satelitní službu Spark nepodporuje a One NZ upozorňuje, že nemusí fungovat ani s tou jeho. Signál mohou blokovat stromy, budovy i hluboké soutěsky, proto vyjděte na volné prostranství a zprávě dejte čas."
+          ],
+          "tips": [
+            "Potřebuje volný výhled na oblohu",
+            "Android koupený v zahraničí nemusí fungovat",
+            "Satelitní data 2degrees se chystají na 2027"
+          ]
+        },
+        {
+          "heading": "Zavoláte tady z telefonu na 111?",
+          "body": [
+            "Ověřte si to dřív, než na to budete spoléhat. Všechny novozélandské sítě 3G byly do 31. března 2026 vypnuty a hovory teď vyžadují hlasové volání přes 4G. Některé telefony koupené v zahraničí na něm nezvládnou volat na 111, i když data a běžné hovory fungují, a stejné upozornění uvádí One NZ na stránce své cestovní eSIM.",
+            "S novozélandskou SIM v telefonu pošlete zdarma SMS s textem 3G na číslo 550, kterou vám poskytovatel zkontroluje, a nejdřív aktualizujte software. Hovory na 111 jsou zdarma a mohou fungovat přes jinou síť, když ta vaše vypadne, proto to zkuste, i když telefon ukazuje, že signál nemá. Satelitní SMS od sítě hovor na 111 nenahrazuje.",
+            "iPhone 14 nebo novější má funkci Emergency SOS via satellite, s níž můžete při volném výhledu na oblohu poslat zprávu záchranným službám. Dva roky od aktivace telefonu je zdarma a mohou ji používat i návštěvníci, i když se nenabízí na iPhonech koupených v pevninské Číně a na několika dalších místech."
+          ],
+          "tips": [
+            "Telefon ověříte SMS s textem 3G na 550",
+            "Zkuste 111 i bez signálu",
+            "Satelitní SOS potřebuje otevřenou oblohu"
+          ]
+        },
+        {
+          "heading": "Do odlehlých kempů a na túry vezměte nouzový maják",
+          "body": [
+            "Osobní nouzový maják (personal locator beacon) se hodí tam, kde je pokrytí nejisté, a Police ho tam doporučuje. Po spuštění vyšle satelitní signál, podle něhož Rescue Coordination Centre Nového Zélandu zhruba pozná, kde jste, a mobilní signál k tomu nepotřebuje.",
+            "DOC uvádí cenu při koupi 300 až 500 NZD a půjčit si ho můžete v obchodech pro turisty a v některých informačních centrech DOC. Zaregistrujte ho a někomu řekněte, kam jdete a kdy se vrátíte. Telefon slouží k plánování a povídání, maják k situaci, kdy je někdo zraněný."
+          ],
+          "tips": [
+            "Na krátkou cestu si ho půjčte",
+            "Zaregistrujte ho",
+            "Nechte plán cesty někomu doma"
+          ]
+        },
+        {
+          "heading": "Šetřete baterii a data na cestě",
+          "body": [
+            "Zapněte v telefonu úsporný režim, za chladných nocí ho udržujte v teple a při jízdě ho dobíjejte v autě. Vypněte automatické zálohování fotek a aktualizace aplikací přes mobilní data, jinak malý tarif zmizí dřív, než se nadějete. Kde najdete Wi-Fi, můžete přes volání přes Wi-Fi zavolat domů i bez mobilního signálu.",
+            "Než ztratíte signál, uložte si potvrzení rezervací, adresu dalšího kempu a předpověď počasí. Když se počasí zhorší, budete je chtít mít hned na displeji."
+          ],
+          "tips": [
+            "Powerbanka ve stanu",
+            "Zálohy jen přes Wi-Fi",
+            "Předpověď před odjezdem z města"
+          ]
+        },
+        {
+          "heading": "KiwiCamping se slabým signálem",
+          "body": [
+            "Základní údaje o místech v KiwiCamping zůstávají dostupné <a data-guide=\"kiwicamping-offline-data-guide\">bez signálu</a>, takže uložený kemp se zobrazí, i když zmizí čárky signálu. Živé mapy, počasí, navigace a externí webové stránky mohou připojení vyžadovat, otevřete je proto, dokud signál máte.",
+            "Zastávky si uložte jako cestu ještě před odjezdem z města a na stránce DOC ověřte, jestli se něco nezměnilo. Je to aplikace pro iPhone."
+          ],
+          "tips": [
+            "Uložte si zastávky předem",
+            "Počasí zjistěte ve městě",
+            "Čtěte upozornění DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Jaká je pro turisty nejlepší SIM karta na Nový Zéland?",
+          "Pro kempování je One NZ Travel eSIM silná volba, pokud má váš telefon podporu satelitu, protože satelitní SMS je v ceně: za 49 NZD dostanete 10 GB na 60 dní. Pro neomezená data na krátkou cestu stojí cestovní SIM 2degrees 35 NZD na 7 dní nebo 60 NZD na 14 dní."
+        ],
+        [
+          "Mohu si koupit eSIM pro Nový Zéland ještě před příjezdem?",
+          "Ano. One NZ, Spark i 2degrees prodávají návštěvnické eSIM online. Telefon musí eSIM podporovat a být odemčený a k novozélandské síti se připojíte po příletu."
+        ],
+        [
+          "Je na Jižním ostrově (South Island) mobilní pokrytí?",
+          "Ve městech a podél mnoha hlavních silnic ano, ale ne všude. Ve Fiordland, v horských údolích, v částech West Coast a v odlehlých kempech může být signál slabý nebo žádný, proto si zkontrolujte mapu pokrytí své sítě a počítejte s tím, že ho mít nebudete."
+        ],
+        [
+          "Je v Milford Sound signál?",
+          "DOC uvádí signál v Milford Sound, Te Anau Downs, v kempu Totara a na The Divide a dodává, že jinde podél Milford Road je mobilní signál omezený."
+        ],
+        [
+          "Mohu na Novém Zélandu volat na 111 z telefonu koupeného v zahraničí?",
+          "Pravděpodobně ano, ale jistě ne. Sítě nemohou slíbit, že telefon koupený v zahraničí od vypnutí 3G hovor na 111 spojí, proto si ho ověřte a tam, kde je pokrytí nejisté, vezměte nouzový maják."
+        ],
+        [
+          "Dá se na Novém Zélandu posílat SMS přes satelit?",
+          "Ano, s vhodným telefonem a tarifem u One NZ nebo Spark a při volném výhledu na oblohu. iPhone 14 nebo novější může záchranným službám psát také přes Emergency SOS via satellite, bez závislosti na mobilní síti."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "One NZ: cestovní SIM a eSIM"
+        },
+        {
+          "label": "One NZ: satelit"
+        },
+        {
+          "label": "One NZ: otázky k satelitu"
+        },
+        {
+          "label": "Spark: cestovní balíčky"
+        },
+        {
+          "label": "Spark: návštěva Nového Zélandu"
+        },
+        {
+          "label": "Spark: satelit"
+        },
+        {
+          "label": "Spark: spuštění satelitu a cena doplňku"
+        },
+        {
+          "label": "2degrees: neomezená cestovní SIM"
+        },
+        {
+          "label": "Prodejní partner cestovní SIM 2degrees: ceny tarifů"
+        },
+        {
+          "label": "2degrees: satelitní partneři"
+        },
+        {
+          "label": "2degrees: mapa pokrytí"
+        },
+        {
+          "label": "One NZ: mapa pokrytí"
+        },
+        {
+          "label": "Telecommunications Forum: vypnutí 3G"
+        },
+        {
+          "label": "Telecommunications Forum: komunikace v nouzi"
+        },
+        {
+          "label": "Apple: Emergency SOS via satellite"
+        },
+        {
+          "label": "NZ Police: osobní nouzové majáky"
+        },
+        {
+          "label": "DOC: nouzové majáky"
+        },
+        {
+          "label": "DOC: Milford Road"
+        },
+        {
+          "label": "DOC: kemp Purakaunui Bay"
+        },
+        {
+          "label": "DOC: kemp Tōtaranui"
+        },
+        {
+          "label": "DOC: kemp Otto/MacDonalds"
+        },
+        {
+          "label": "DOC: kemp Broken Hills"
+        },
+        {
+          "label": "DOC: kemp Peel Forest"
         }
       ]
     }

@@ -335,7 +335,9 @@
     "tekapo-to-wanaka-drive-guide": "Dodajte Tekapo, odcep za Clay Cliffs v Ōmārama in svoj kamp v Wānaka v <a>aplikaciji KiwiCamping</a>, da pred odhodom vidite vsak odsek.",
     "rotorua-to-wellington-drive-guide": "V <a>aplikaciji KiwiCamping</a> razporedite Rotorua, nočitev na pol poti in Wellington po vrsti ter si oglejte, kako dolg je v resnici vsak dan.",
     "queen-charlotte-track-camping": "Pred plovbo iz Picton označite mesto izkrcanja z ladje in vsak kamp kot postanke v <a>aplikaciji KiwiCamping</a>, s številkami rezervacij v zapiskih.",
-    "fishing-licence-camping-new-zealand": "Na zemljevidu v <a>aplikaciji KiwiCamping</a> poiščite kamp ob svoji postrvji vodi ali plaži z valovi, nato ga shranite z datumi dovolilnice v zapiskih."
+    "fishing-licence-camping-new-zealand": "Na zemljevidu v <a>aplikaciji KiwiCamping</a> poiščite kamp ob svoji postrvji vodi ali plaži z valovi, nato ga shranite z datumi dovolilnice v zapiskih.",
+    "car-hire-new-zealand": "Ko je avto rezerviran, <a>aplikacija KiwiCamping</a> prikaže kampe DOC in počitniške parke vzdolž vaše poti, tako da veste, kje bo vsako noč stal šotor.",
+    "esim-sim-card-phone-coverage-new-zealand-camping": "Preden signal izgine, shranite svoje naslednje kampe v <a>aplikaciji KiwiCamping</a>, kjer njihovi osnovni podatki ostanejo berljivi brez sprejema."
   },
   "pages": {
     "support": {
@@ -49154,6 +49156,622 @@
         },
         {
           "label": "DOC: kamp Waikawau Bay"
+        }
+      ]
+    },
+    "car-hire-new-zealand": {
+      "title": "Najem avta na Novi Zelandiji 2027: cena, starost, enosmerni, trajekt",
+      "description": "Najemni hatchback v Christchurchu: $66 na dan za julijski teden in $118,80 februarja. Pravila za mlajše od 25 in starejše od 70 let, enosmerni najem, trajekt, franšiza in kampiranje.",
+      "region": "Nova Zelandija",
+      "imageAlt": "Asfaltirana cesta z dvojno rumeno črto se spušča proti jezeru Pukaki, pred njo je vozilo, na skrajnem koncu jezera pa se dviga zasnežen Aoraki / Mount Cook",
+      "intro": "Najem avta na Novi Zelandiji stane približno od $60 do $120 na dan za majhen ali srednje velik avto, ki ga vrnete tja, kjer ste ga prevzeli, po ponudbah Apex Car Rentals za datume 2027, pri čemer je julij na dnu tega razpona, februar pa na vrhu. Če avto oddate v drugem mestu ali na drugem otoku, lahko cena preseže $160 na dan, zato je pomembno, kje končate, prav toliko kot kdaj greste.",
+      "sections": [
+        {
+          "heading": "Koliko stane najem avta na Novi Zelandiji?",
+          "body": [
+            "Teden v srednje velikem hatchbacku je bil v ponudbi za $462 v Christchurchu julija, za $693 v Aucklandu februarja in za $831,60 v Christchurchu februarja. To so posamezne ponudbe enega podjetja z dne 23. decembra 2026, zato jih imejte za orientacijo in preverite ceno za svoje datume. Apex ne zaračunava rezervacijske pristojbine, letališke pristojbine ali pristojbine za dodatnega voznika, neomejeni kilometri pa so vključeni.",
+            "Daljši najem je znižal dnevno ceno: dva februarska tedna v Aucklandu sta znesla $91,12 na dan proti $99 za en teden. Majhen SUV je bil v teh ponudbah za Auckland in Christchurch le približno $4 na dan dražji od hatchbacka in je boljša izbira za dve osebi s šotorom, hladilno torbo in nahrbtniki.",
+            "Gorivo ni vključeno v nobeno od teh številk, zato ga prištejte po našem <a data-guide=\"new-zealand-road-trip-fuel-cost-2026\">vodniku po stroških goriva</a>. Vprašajte tudi o dajatvah za uporabo cest: JUCY pravi, da se zaračunavajo posebej, GO Rentals pa jih vključi v paket za $3 na dan s pomočjo na cesti in cestninami."
+          ],
+          "tips": [
+            "Julijske ponudbe so bile precej nižje od februarskih",
+            "Dva tedna stane na dan manj kot en",
+            "Vrnitev v isto poslovalnico je najcenejša"
+          ],
+          "table": {
+            "caption": "Spletne ponudbe Apex Car Rentals za Hyundai i30 ali podoben avto, prebrane 23. decembra 2026. Osnovno zavarovanje z odbitno franšizo je vključeno; gorivo in dodatno kritje nista.",
+            "head": [
+              "Najem",
+              "Datumi 2027",
+              "Na dan",
+              "Skupaj"
+            ],
+            "rows": [
+              [
+                "Christchurch, vrnitev, 7 dni",
+                "6. do 13. julija",
+                "$66,00",
+                "$462,00"
+              ],
+              [
+                "Auckland, vrnitev, 7 dni",
+                "9. do 16. februarja",
+                "$99,00",
+                "$693,00"
+              ],
+              [
+                "Christchurch, vrnitev, 7 dni",
+                "9. do 16. februarja",
+                "$118,80",
+                "$831,60"
+              ],
+              [
+                "Christchurch–Queenstown, 7 dni",
+                "9. do 16. februarja",
+                "$165,33",
+                "$1.157,31"
+              ],
+              [
+                "Auckland, vrnitev, 14 dni",
+                "9. do 23. februarja",
+                "$91,12",
+                "$1.275,68"
+              ],
+              [
+                "Christchurch, vrnitev, 14 dni",
+                "9. do 23. februarja",
+                "$107,40",
+                "$1.503,60"
+              ],
+              [
+                "Auckland–Christchurch, 14 dni",
+                "9. do 23. februarja",
+                "$163,90",
+                "$2.294,60"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Avto in šotor ali avtodom?",
+          "body": [
+            "Vzemite avto in šotor, če želite cenejše vozilo, lažje parkiranje in vožnjo po ozkih cestah brez skrbi ter vam ustreza spanje v kampih in počitniških parkih. Vzemite avtodom, če želite kuhati in spati pod streho v vsakem vremenu ali spati v vozilu pri prostem kampiranju, kar na večini občinskih zemljišč zahteva certificirano samozadostno vozilo. Naš vodnik po cenah najema avtodomov vsebuje cene za avtodome, <a data-guide=\"campervan-vs-car-and-tent-new-zealand\">avtodom ali avto in šotor</a> pa ju postavi vzporedno.",
+            "<a data-guide=\"camping-fees-new-zealand-2026\">Pristojbine za kampiranje</a> so druga polovica računa. Standardni kampi DOC večinoma zaračunavajo od $10 do $20 na odraslo osebo na noč, urejena mesta za šotore pa $25, osnovna mesta so brezplačna, zato dve osebi plačata do $40 v standardnem kampu in približno $50 v urejenem. Sedem noči v urejenem kampu in februarski hatchback v Aucklandu bi skupaj znesli $1.043 za dva, brez goriva in hrane.",
+            "Nekatera podjetja za najem avtodomov oddajajo karavan, opremljen za kampiranje. Travellers Autobarn ima neobvezen komplet s šotorom za dve osebi, stoli, plinskim kuhalnikom in kuhinjsko opremo za $45 za dve osebi. Nima postelje ali vzmetnice in ni med <a data-guide=\"self-contained-campervan-green-warrant\">certificiranimi samozadostnimi</a> vozili podjetja."
+          ],
+          "tips": [
+            "Avto in šotor: kampi in počitniški parki",
+            "Samozadostni avtodom: več mest za prosto kampiranje",
+            "Standardni kamp DOC za dva: do $40"
+          ]
+        },
+        {
+          "heading": "Mlajši od 25 in starejši od 70 let: kdo vam bo oddal avto",
+          "body": [
+            "Vozniki, stari 21 let ali več, lahko pri vseh spodnjih podjetjih najamejo navaden avto, vsako podjetje pa določa svoja starostna pravila. Pri Apex, GO Rentals in Budget potrebujete polno vozniško dovoljenje, ne učnega ali omejenega.",
+            "Za mlajše voznike Ezi Car Rental sprejema od 20 let. Snap Rentals oddaja avtomobile mlajšim od 25 let z omejenim dovoljenjem ali dovoljenjem P, če kupijo njegovo kritje za ta primer za $39 na dan, ki odbitno franšizo in varščino zniža na nič. Najemni pogoji podjetja Hertz dodajajo doplačilo za mlade voznike za vse, stare 20 let ali manj.",
+            "Starejši vozniki imajo pri GO Rentals preprosto: podjetje ne določa najvišje starosti, ne zahteva zdravniškega potrdila in ne zaračunava doplačila za starejše. Imetniki kartice SuperGold dobijo pri Apex 10% popusta na standardne dnevne cene, če kartico pokažejo ob prevzemu."
+          ],
+          "tips": [
+            "Mlajši od 25 let: preverite dnevno doplačilo",
+            "Omejeno dovoljenje: zelo malo možnosti",
+            "Starejši od 70 let: vprašajte, preden plačate"
+          ],
+          "table": {
+            "caption": "Starostna pravila in pravila za enosmerni najem, kot jih je objavilo vsako podjetje, prebrano 23. decembra 2026.",
+            "head": [
+              "Podjetje",
+              "Najmlajši voznik",
+              "Starejši vozniki",
+              "Pristojbina za enosmerni najem"
+            ],
+            "rows": [
+              [
+                "Apex",
+                "21, brez doplačila za mlajše od 25 let",
+                "Brez doplačila za starejše",
+                "Brez, glede na razpoložljivost"
+              ],
+              [
+                "GO Rentals",
+                "21 ali 25 za električni avto",
+                "Brez zgornje meje",
+                "Lahko velja, od $100 do $2.000"
+              ],
+              [
+                "Ezi",
+                "20",
+                "Brez najvišje starosti",
+                "Zaračuna se, kjer velja"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Enosmerni najem avta in trajekt Cook Strait",
+          "body": [
+            "Najeti avto lahko običajno oddate drugje, a enosmerno potovanje je pogosto dražje, tudi kjer ni posebne postavke za pristojbino. Apex ne zaračunava pristojbine za enosmerni najem, vendar je bil teden <a data-guide=\"christchurch-to-queenstown-drive-guide\">Christchurch–Queenstown</a> v ponudbi po $165,33 na dan, vrnitev v Christchurch pa po $118,80. GO Rentals pokaže vsako pristojbino pred zaključkom nakupa in določa minimalni najem od 1 do 7 dni, odvisno od razdalje.",
+            "Prečkanje med otokoma je odvisno od podjetja. GO Rentals dovoli na trajekt vsak svoj avto brez doplačila in brez prekinitve zavarovanja. Dnevna cena pri Apex vključuje trajektno vozovnico za avto, če potniške vozovnice rezervirate prek Apex, kar je delno razlog, da dva tedna Auckland–Christchurch v tabeli stanesta več. Ezi prav tako dovoli, da avto obdržite, in navaja $247 za vozilo in $93 na odraslo osebo za prečkanje od 1. decembra 2026 do 31. marca 2027, če rezervirate pri njem. Budget to dovoljuje, rezervacijo trajekta pa prepusti vam.",
+            "Hertz deluje drugače. Naredite eno rezervacijo za vsak otok, prvi avto pustite na terminalu Wellington ali Picton, drugega pa prevzamete na drugi strani preliva, njegove pisarne tam pa ne pokrivajo vsakega odhoda. Če en avto Hertz peljete čez in končate na drugem otoku, sledijo stroški premestitve do $1.000 plus davek GST.",
+            "Zgodaj rezervirajte <a data-guide=\"cook-strait-ferry-campervan-guide\">trajekt Cook Strait</a> za poletje in šolske počitnice. Med prečkanjem, ki traja približno tri ure in pol, v avtu ne smete ostati, zato spakirajte torbo za potniško palubo."
+          ],
+          "tips": [
+            "Primerjajte ponudbe za vrnitev in enosmerni najem",
+            "Preverite, ali sme avto na trajekt",
+            "Čas trajekta določite, preden rezervirate avto"
+          ]
+        },
+        {
+          "heading": "Zavarovanje, odbitna franšiza, varščina in cestnine",
+          "body": [
+            "Navedena cena običajno vključuje osnovno zavarovanje z odbitno franšizo, torej največ, kar plačate za škodo, in pogosto varščino, blokirano na vaši kartici. Osnovna raven pri Snap Rentals prinaša odbitno franšizo $3.000 in varščino $2.000 brez doplačila, $29 na dan zmanjša obe na $500, pri $34 na dan pa na nič. Njegovi pogoji še vedno izključujejo nekatero škodo, med drugim na strehi in podvozju.",
+            "Odbitna franšiza pri Apex je odvisna od avta, pri mnogih skupinah vozil pa so na voljo plačljive možnosti za znižanje na $1.000 ali na nič. Brezplačno osnovno kritje GO Rentals zahteva kreditno kartico na ime glavnega najemnika, najvišja raven pa sprejme debetno kartico in ne zahteva varščine. Preverite, katero kartico imate s seboj, preden poletite.",
+            "Na Novi Zelandiji so tri cestninske ceste, na katere boste verjetno naleteli: Northern Gateway severno od Aucklanda ter Takitimu Drive in Tauranga Eastern Link pri Tauranga. Apex in Budget od vas pričakujeta, da cestnine plačate sami prek NZTA, preden se odpeljete po cesti, paket GO Rentals za $3 na dan pa jih pokriva. Kazni za parkiranje in prehitro vožnjo pripadejo najemniku, običajno z administrativno pristojbino."
+          ],
+          "tips": [
+            "Odbitno franšizo preberite pred ceno",
+            "Kreditna kartica za varščino",
+            "Vprašajte, kdo plača cestnine"
+          ]
+        },
+        {
+          "heading": "Ceste, kjer z najetim avtom ne smete voziti",
+          "body": [
+            "Asfaltirane ceste in običajne urejene <a data-guide=\"one-lane-bridges-gravel-roads-new-zealand\">makadamske ceste</a> so na splošno v redu, plaže, potoki in kratek seznam grobih cest pa ne, škodo tam pa plačate sami. Seznami se razlikujejo, zato preberite tistega v svoji pogodbi. Apex, GO Rentals, Ezi in Hertz vsi prepovedujejo Ninety Mile Beach in Skippers Canyon blizu mesta Queenstown.",
+            "Kdor kampira, naleti še na nekaj drugih omejitev. Ezi prepoveduje cesto Glenorchy–Paradise za <a data-guide=\"doc-campsites-new-zealand-guide\">kampom DOC</a> Diamond Lake, cesto Tapu–Coroglen na Coromandelu in Tasman Valley Road mimo območja za piknik pri Aoraki / Mount Cook. Apex prepoveduje Matukituki Road mimo odcepa za Treble Cone blizu Wānaka in cesto do Macetown.",
+            "GO Rentals in Ezi prav tako prepovedujeta živali v avtu, razen psov pomočnikov za invalide, zato to uredite pred rezervacijo, če prihaja tudi vaš pes. Na cestah, ki jih smete uporabljati, si vzemite čas na makadamu in upoštevajte, da <a data-guide=\"left-side-driving-new-zealand\">vožnja po levi</a> potrebuje dan ali dva, da se zdi običajna."
+          ],
+          "tips": [
+            "Brez plaž in vožnje skozi reke",
+            "Preverite omejitve za makadamske ceste",
+            "Brez hišnih ljubljenčkov pri GO ali Ezi"
+          ]
+        },
+        {
+          "heading": "Vozniško dovoljenje in kaj preveriti ob prevzemu",
+          "body": [
+            "Vozite lahko z veljavnim <a data-guide=\"overseas-driver-licence-new-zealand\">tujim vozniškim dovoljenjem</a>, in če ste nazadnje prispeli 1. novembra 2026 ali pozneje, velja 12 mesecev. Dovoljenje, ki ni v angleščini, potrebuje natančen prevod ali mednarodno vozniško dovoljenje, ki ga nosite skupaj z dovoljenjem. Naš vodnik po tujih vozniških dovoljenjih vsebuje podrobnosti.",
+            "Na pultu naj bodo vsi vozniki s fizičnim vozniškim dovoljenjem, poleg tega pa kartica za varščino. Obhodite avto, fotografirajte vsako opraskanino in vetrobransko steklo, zapišite stanje goriva in vprašajte, katero gorivo potrebuje. Pozimi pred odhodom iz mesta vprašajte o <a data-guide=\"winter-driving-new-zealand-campervan\">verigah za sneg</a>."
+          ],
+          "tips": [
+            "Pripeljite vse voznike",
+            "Fotografirajte avto",
+            "Pozimi vprašajte o verigah"
+          ]
+        },
+        {
+          "heading": "Kampiranje z najetim avtom s KiwiCamping",
+          "body": [
+            "Nočitve načrtujte pred potmi, saj avto brez zelenega potrdila ne sme uporabljati mest za prosto kampiranje, namenjenih samozadostnim vozilom. Pravila za prosto kampiranje se razlikujejo od občine do občine, <a data-guide=\"can-i-sleep-in-my-car-in-new-zealand\">spanje v avtu</a> pa jih ne zaobide. KiwiCamping prikazuje kampe DOC in počitniške parke na enem zemljevidu, tako da lahko shranite postanek za vsako noč in vidite razdaljo ter vremensko napoved zanj.",
+            "Ne rezervira avtov, trajektov ali kampov, zato to uredite pri vsakem ponudniku. Je aplikacija za iPhone."
+          ],
+          "tips": [
+            "En postanek za vsako noč",
+            "Mesta v visoki sezoni rezervirajte neposredno",
+            "Preverite občinska pravila"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Koliko stane najem avta na Novi Zelandiji?",
+          "Apex je ponudil $66 na dan za Hyundai i30 ali podoben hatchback za teden v Christchurchu julija 2027, $99 na dan za teden v Aucklandu februarja in $118,80 na dan za isti februarski teden v Christchurchu. Gorivo, trajektne vozovnice in dodatno zavarovalno kritje pridejo povrh."
+        ],
+        [
+          "Ali lahko na Novi Zelandiji najamete avto pri 20 letih?",
+          "Da, pri nekaterih podjetjih. Ezi Car Rental oddaja avtomobile voznikom od 20 let s polnim vozniškim dovoljenjem, Apex in GO Rentals začneta pri 21, Budget pa zahteva voznike, starejše od 21 let, ki imajo dovoljenje vsaj 12 mesecev."
+        ],
+        [
+          "Ali obstaja zgornja starostna meja za najem avta na Novi Zelandiji?",
+          "Ne pri vseh podjetjih. GO Rentals in Ezi Car Rental pravita, da nimata najvišje starosti, GO ne zahteva zdravniškega potrdila, Apex pa ne zaračunava doplačila za voznike, starejše od 60 let. Druga podjetja določajo svoja pravila, zato pred plačilom preberite pogoje."
+        ],
+        [
+          "Ali lahko najeti avto peljem s Severnega na Južni otok?",
+          "Običajno da, vendar ne kot ena rezervacija pri vsakem podjetju. GO Rentals, Apex, Ezi in Budget dovolijo, da avto prečka na trajektu. Hertz rezervira vsak otok posebej, avta pa zamenjate na terminalih Wellington in Picton."
+        ],
+        [
+          "Ali lahko na Novi Zelandiji spite v najetem avtu?",
+          "Da, v kampu ali počitniškem parku, ki to dovoljuje, ali na zasebnem zemljišču z dovoljenjem. Navaden najeti avto nima zelenega potrdila, zato prosto kampiranje v njem na občinskem zemljišču zunaj dovoljenih krajev prinese kazen $400."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Apex Car Rentals: spletne ponudbe za rezervacijo"
+        },
+        {
+          "label": "Apex Car Rentals: najemni pogoji"
+        },
+        {
+          "label": "Apex Car Rentals: vprašanja in odgovori"
+        },
+        {
+          "label": "Apex Car Rentals: kritje za znižanje odbitne franšize"
+        },
+        {
+          "label": "Apex Car Rentals: cestninske ceste in kršitve"
+        },
+        {
+          "label": "Apex Car Rentals: kartica SuperGold"
+        },
+        {
+          "label": "Apex Car Rentals: potovanje med otokoma"
+        },
+        {
+          "label": "GO Rentals: pogoji poslovanja"
+        },
+        {
+          "label": "GO Rentals: najem avta za starejše"
+        },
+        {
+          "label": "GO Rentals: najem avta med otokoma"
+        },
+        {
+          "label": "GO Rentals: možnosti zavarovanja"
+        },
+        {
+          "label": "Ezi Car Rental: vprašanja in odgovori"
+        },
+        {
+          "label": "Ezi Car Rental: pogoji poslovanja"
+        },
+        {
+          "label": "Ezi Car Rental: rezervacije trajekta"
+        },
+        {
+          "label": "Budget: zahteve za najem"
+        },
+        {
+          "label": "Budget: vprašanja o rezervacijah in cenah"
+        },
+        {
+          "label": "Budget: cestnine in kršitve"
+        },
+        {
+          "label": "Hertz: pogoji najema"
+        },
+        {
+          "label": "Hertz: najem med otokoma"
+        },
+        {
+          "label": "Snap Rentals: vprašanja in odgovori"
+        },
+        {
+          "label": "Snap Rentals: najem avta za mlajše od 25 let"
+        },
+        {
+          "label": "JUCY: najem avtomobilov"
+        },
+        {
+          "label": "Travellers Autobarn: najem karavana"
+        },
+        {
+          "label": "Travellers Autobarn: vprašanja o avtodomih"
+        },
+        {
+          "label": "NZTA: vožnja po cestah Nove Zelandije"
+        },
+        {
+          "label": "NZTA: cestninske ceste"
+        },
+        {
+          "label": "DOC: objekti in pristojbine v kampih"
+        },
+        {
+          "label": "New Zealand Legislation: predpisi o kaznih za prosto kampiranje"
+        }
+      ]
+    },
+    "esim-sim-card-phone-coverage-new-zealand-camping": {
+      "title": "eSIM in kartice SIM v Novi Zelandiji 2027: pokritost za kampiranje",
+      "description": "Obiskovalske eSIM One NZ in Spark so od $29. Primerjava paketov, kje v kampih izgubite signal, satelitska sporočila in ali lahko s telefonom pokličete 111.",
+      "region": "Nova Zelandija",
+      "imageAlt": "Stolp za mobilno telefonijo pred jasnim modrim nebom v Taradale, Napier",
+      "intro": "Če ste tu več kot nekaj dni, si omislite eSIM ali kartico SIM za Novo Zelandijo: obiskovalske eSIM One NZ in Spark so od $29 za 2 GB, kamper z novejšim iPhonom pa se dobro odreže z One NZ Travel eSIM, ker je v njej vključeno satelitsko pošiljanje sporočil. Noben paket ne pokrije vseh kampov, zato telefon obravnavajte kot koristen pripomoček, ne pa kot svojo rešitev iz težav.",
+      "sections": [
+        {
+          "heading": "Katero eSIM ali kartico SIM kupiti za potovanje s kampiranjem",
+          "body": [
+            "Izberite One NZ, če želite pošiljati sporočila s krajev brez bazne postaje, 2degrees, če želite neomejen prenos podatkov za kratko potovanje, in Spark, če je njegov zemljevid pokritosti boljši vzdolž vaše poti ali želite paket, ki velja 90 dni, od $29. Vse cene so v novozelandskih dolarjih.",
+            "Dva popotnika ne potrebujeta enakih paketov: en telefon, pripravljen na satelit, dajte na One NZ, drugega pa izberite glede na podatke in ceno, kar vam da tudi drugo omrežje, ki ga lahko poskusite, ko prvo nima signala. Na potovanju do 14 dni z veliko pretakanja je neomejeni paket 2degrees za $60 preprostejši od štetja gigabajtov."
+          ],
+          "tips": [
+            "Kampiranje stran od glavne ceste: One NZ",
+            "Veliko podatkov, kratko potovanje: 2degrees",
+            "Preverite zemljevid vzdolž svoje poti"
+          ],
+          "table": {
+            "caption": "Cene paketov za obiskovalce, kot jih je 23. decembra 2026 navedlo posamezno omrežje ali njegov prodajni partner. Pred nakupom preverite spremembe.",
+            "head": [
+              "Paket",
+              "Cena",
+              "Podatki",
+              "Velja"
+            ],
+            "rows": [
+              [
+                "One NZ Travel eSIM $29",
+                "$29",
+                "2 GB",
+                "30 dni"
+              ],
+              [
+                "One NZ Travel eSIM $49",
+                "$49",
+                "10 GB",
+                "60 dni"
+              ],
+              [
+                "One NZ Travel eSIM $69",
+                "$69",
+                "40 GB",
+                "90 dni"
+              ],
+              [
+                "One NZ Travel eSIM $99",
+                "$99",
+                "100 GB",
+                "90 dni"
+              ],
+              [
+                "Spark Travel Pack 2 GB",
+                "$29",
+                "2 GB",
+                "90 dni"
+              ],
+              [
+                "Spark Travel Pack 10 GB",
+                "$49",
+                "10 GB",
+                "90 dni"
+              ],
+              [
+                "Spark Travel Pack 50 GB",
+                "$79",
+                "50 GB",
+                "90 dni"
+              ],
+              [
+                "Spark Travel Pack 120 GB",
+                "$129",
+                "120 GB, nato počasneje",
+                "90 dni"
+              ],
+              [
+                "Potovalna kartica SIM 2degrees, 7 dni",
+                "$35",
+                "Neomejeno, v okviru poštene rabe",
+                "7 dni"
+              ],
+              [
+                "Potovalna kartica SIM 2degrees, 14 dni",
+                "$60",
+                "Neomejeno, v okviru poštene rabe",
+                "14 dni"
+              ],
+              [
+                "Potovalna kartica SIM 2degrees, 30 dni",
+                "$95",
+                "Neomejeno, v okviru poštene rabe",
+                "30 dni"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kje jo dobiti in kaj najprej preveriti",
+          "body": [
+            "eSIM kupite prek spleta pred poletom ali pa kartico SIM vzemite na letališču ali v mestu. One NZ ima trgovine na letališčih blizu brezcarinskih trgovin ali prihodov, Spark ima stojnice na letališčih Auckland in Christchurch, 2degrees pa svojo potovalno kartico SIM prodaja na izbranih letališčih, turističnih krajih in v lastnih trgovinah. Obiskovalci One NZ po pristanku pokličejo 777 za aktivacijo.",
+            "Telefon mora biti odklenjen, za to pot pa mora podpirati eSIM. Če lahko, kupite in namestite doma prek Wi-Fi, podatkovno linijo pa preklopite, ko pristanete. Domačo kartico SIM pustite v telefonu, če vam banka pošilja kode nanjo, in izklopite podatkovno gostovanje, da ne naraste račun."
+          ],
+          "tips": [
+            "Odklenite telefon pred odhodom",
+            "Namestite prek Wi-Fi",
+            "Gostovanje izklopljeno na domači liniji"
+          ]
+        },
+        {
+          "heading": "Je tam, kjer kampirate, mobilno pokritje?",
+          "body": [
+            "Pogosto v mestih in počitniških parkih blizu njih, na odmaknjenih <a data-guide=\"doc-campsites-new-zealand-guide\">kampih DOC</a> pa pogosto ne. One NZ pravi, da njegova satelitska storitev prevzame tam, kamor bazne postaje ne dosežejo, kar je po njegovem okoli 40% kopnega v državi. Glavne trditve omrežij o pokritosti malo povedo o eni določeni dolini, zato preverite zemljevid za kraj, kjer boste spali.",
+            "Preberite tudi stran DOC za vsak kamp, saj mnoge povedo, kaj lahko pričakujete. Zemljevidi napovedujejo pokritost na prostem in je ne zagotavljajo, razliko pa naredijo hribi, goščava, vreme in notranjost avtodoma."
+          ],
+          "tips": [
+            "Preverite zemljevid vsakega omrežja",
+            "Preberite stran DOC o kampu",
+            "Prenesite rezervacije, preden zapustite mesto"
+          ],
+          "table": {
+            "caption": "Kaj je DOC 23. decembra 2026 navedel o mobilnem pokritju na nekaterih priljubljenih območjih za kampiranje.",
+            "head": [
+              "Kraj",
+              "Kaj pravi DOC"
+            ],
+            "rows": [
+              [
+                "Milford Road",
+                "Omejeno, s sprejemom pri Te Anau Downs, kampu Totara, The Divide in Milford Sound"
+              ],
+              [
+                "Purakaunui Bay, Catlins",
+                "Brez mobilnega pokritja"
+              ],
+              [
+                "Tōtaranui, Abel Tasman",
+                "Nezanesljivo"
+              ],
+              [
+                "Otto/MacDonalds, Westland",
+                "Omejeno, zato rezervirajte pred prihodom"
+              ],
+              [
+                "Broken Hills, Coromandel",
+                "Omejeno"
+              ],
+              [
+                "Peel Forest, Canterbury",
+                "Zelo spremenljivo, na kraju je javni telefon na kartice"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Satelitska sporočila z odmaknjenih območij",
+          "body": [
+            "One NZ in Spark omogočata ustreznemu telefonu pošiljanje sporočil prek satelitov Starlink, kadar ni bazne postaje, če vidite nebo. Pri One NZ potovalne eSIM vključujejo satelitski TXT na ustreznem telefonu, dodatek za $20 na mesec pa prinese podatke za izbrane aplikacije, kot sta WhatsApp in Google Maps, na iPhonu 13 ali novejšem in nekaterih modelih Samsung.",
+            "Spark satelitske podatke in sporočila vključuje v nekatere pakete, pri drugih pa jih prodaja kot dodatek od $10, zato preverite svoj potovalni paket v aplikaciji Spark, preden se nanj zanesete. 2degrees pravi, da bodo satelitski podatki za njegove stranke na voljo med letom 2027.",
+            "Večina telefonov Android, kupljenih v tujini, s satelitsko storitvijo Spark ne bo delovala, One NZ pa opozarja, da morda ne bodo delovali niti z njegovo. Drevesa, stavbe in globoke soteske lahko blokirajo signal, zato stopite na odprto in sporočilu dajte čas."
+          ],
+          "tips": [
+            "Potreben je jasen pogled na nebo",
+            "Telefoni Android iz tujine morda ne delujejo",
+            "Satelitski podatki 2degrees prihajajo leta 2027"
+          ]
+        },
+        {
+          "heading": "Ali bo vaš telefon tu poklical 111?",
+          "body": [
+            "Preverite, preden se zanesete. Vsa omrežja 3G v Novi Zelandiji so bila ugasnjena do 31. marca 2026, klici pa zdaj zahtevajo glasovne klice 4G. Nekateri telefoni, kupljeni v tujini, prek njih ne morejo klicati 111, tudi če podatki in navadni klici delujejo, enako opozorilo pa daje One NZ na strani svoje potovalne eSIM.",
+            "Z novozelandsko kartico SIM v telefonu brezplačno pošljite besedilo 3G na 550 za preverjanje pri vašem ponudniku in prej posodobite programsko opremo. Klici na 111 so brezplačni in lahko delujejo prek drugega omrežja, ko vaše ne dela, zato poskusite, tudi če telefon kaže, da ni signala. Satelitska sporočila prek omrežja vam ne omogočajo klica na 111.",
+            "iPhone 14 ali novejši ima Emergency SOS via satellite, ki omogoča pošiljanje sporočil nujnim službam z jasnim pogledom na nebo. Brezplačen je dve leti po aktivaciji telefona in ga lahko uporabljajo tudi obiskovalci, vendar ni na voljo na iPhonih, kupljenih v celinski Kitajski in nekaterih drugih krajih."
+          ],
+          "tips": [
+            "Za preverjanje telefona pošljite 3G na 550",
+            "Poskusite 111 tudi brez signala",
+            "Satelitski SOS potrebuje odprto nebo"
+          ]
+        },
+        {
+          "heading": "Za odmaknjene kampe in pohode vzemite svetilnik za klic v sili",
+          "body": [
+            "Osebni lokacijski svetilnik je tisto, kar je dobro imeti s sabo tam, kjer je pokritost dvomljiva, policija pa ga tam priporoča. Ko ga sprožite, pošlje satelitski signal, ki centru Rescue Coordination Centre Nova Zelandija pokaže približno, kje ste, mobilno pokritje pa ni potrebno.",
+            "DOC navaja ceno od $300 do $500 za nakup, najamete pa ga lahko v trgovinah za pohodnike in nekaterih obiskovalnih centrih DOC. Registrirajte ga in nekomu povejte, kam greste in kdaj se boste vrnili. Telefon je za načrtovanje in klepet, svetilnik pa za primer, ko je nekdo poškodovan."
+          ],
+          "tips": [
+            "Za kratko potovanje ga najemite",
+            "Registrirajte ga",
+            "Svoj načrt zaupajte komu"
+          ]
+        },
+        {
+          "heading": "Varčujte z baterijo in podatki na poti",
+          "body": [
+            "Telefon naj deluje v načinu nizke porabe, ob hladnih nočeh ga hranite na toplem, med vožnjo pa ga polnite v avtu. Izklopite samodejno varnostno kopiranje fotografij in posodobitve aplikacij prek mobilnih podatkov, sicer bo majhen paket porabljen, preden se zavedate. Kjer najdete Wi-Fi, vam klicanje prek Wi-Fi omogoča klic domov brez mobilnega signala.",
+            "Shranite potrdila rezervacij, naslov naslednjega kampa in vremensko napoved, preden izgubite signal. Če se vreme obrne, jih želite imeti že na zaslonu."
+          ],
+          "tips": [
+            "Zunanja baterija v šotoru",
+            "Varnostne kopije samo prek Wi-Fi",
+            "Napoved pred odhodom iz mesta"
+          ]
+        },
+        {
+          "heading": "Uporaba KiwiCamping pri slabem signalu",
+          "body": [
+            "Osnovni podatki o krajih v KiwiCamping ostanejo na voljo <a data-guide=\"kiwicamping-offline-data-guide\">brez sprejema</a>, zato se kamp, ki ste ga shranili, še vedno prikaže, ko izgineta črtici signala. Zemljevidi v živo, vreme, načrtovanje poti in zunanje spletne strani lahko potrebujejo povezavo, zato jih odprite, dokler jo še imate.",
+            "Svoje postanke shranite kot potovanje, preden zapustite mesto, in na strani DOC preverite vse, kar se spreminja. To je aplikacija za iPhone."
+          ],
+          "tips": [
+            "Shranite postanke pred odhodom",
+            "Vreme preverite v mestu",
+            "Preberite opozorila DOC"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Katera je najboljša kartica SIM za turiste v Novi Zelandiji?",
+          "Za kampiranje je One NZ Travel eSIM dobra izbira, če je vaš telefon pripravljen na satelit, ker je satelitsko pošiljanje sporočil vključeno: za $49 dobite 10 GB za 60 dni. Za neomejen prenos podatkov na kratkem potovanju stane potovalna kartica SIM 2degrees $35 za 7 dni ali $60 za 14 dni."
+        ],
+        [
+          "Ali lahko eSIM za Novo Zelandijo kupim pred prihodom?",
+          "Da. One NZ, Spark in 2degrees vsi prodajajo obiskovalske eSIM prek spleta. Telefon mora podpirati eSIM in biti odklenjen, na novozelandsko omrežje pa se povežete, ko pristanete."
+        ],
+        [
+          "Ali je na Južnem otoku mobilno pokritje?",
+          "V mestih in ob številnih glavnih cestah da, vendar ne povsod. Fiordland, gorske doline, deli West Coast in odmaknjeni kampi imajo lahko šibak signal ali nobenega, zato preverite zemljevid pokritosti za svoje omrežje in računajte, da ga ne boste imeli."
+        ],
+        [
+          "Ali je pri Milford Sound telefonski sprejem?",
+          "DOC navaja sprejem pri Milford Sound, Te Anau Downs, kampu Totara in The Divide, drugod ob Milford Road pa pravi, da je mobilni sprejem omejen."
+        ],
+        [
+          "Ali lahko s telefonom iz tujine v Novi Zelandiji pokličem 111?",
+          "Verjetno, a ne zagotovo. Omrežja ne morejo obljubiti, da se bo telefon, kupljen v tujini, od ugasnitve 3G povezal za klic na 111, zato preverite svojega, tam, kjer je pokritost dvomljiva, pa imejte s sabo svetilnik za klic v sili."
+        ],
+        [
+          "Ali je v Novi Zelandiji mogoče pošiljati sporočila prek satelita?",
+          "Da, z ustreznim telefonom, paketom in jasnim pogledom na nebo pri One NZ ali Spark. iPhone 14 ali novejši lahko nujnim službam pošilja sporočila tudi z Emergency SOS via satellite, ne da bi bil odvisen od mobilnega omrežja."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "One NZ: potovalna kartica SIM in eSIM"
+        },
+        {
+          "label": "One NZ: satelit"
+        },
+        {
+          "label": "One NZ: vprašanja o satelitu"
+        },
+        {
+          "label": "Spark: potovalni paketi"
+        },
+        {
+          "label": "Spark: obisk Nove Zelandije"
+        },
+        {
+          "label": "Spark: satelit"
+        },
+        {
+          "label": "Spark: začetek satelitske storitve in cena dodatka"
+        },
+        {
+          "label": "2degrees: neomejena potovalna kartica SIM"
+        },
+        {
+          "label": "Prodajni partner potovalne kartice SIM 2degrees: cene paketov"
+        },
+        {
+          "label": "2degrees: satelitski partnerji"
+        },
+        {
+          "label": "2degrees: zemljevid pokritosti"
+        },
+        {
+          "label": "One NZ: zemljevid pokritosti"
+        },
+        {
+          "label": "Telecommunications Forum: ugasnitev 3G"
+        },
+        {
+          "label": "Telecommunications Forum: komunikacije v sili"
+        },
+        {
+          "label": "Apple: Emergency SOS via satellite"
+        },
+        {
+          "label": "NZ Police: osebni lokacijski svetilniki"
+        },
+        {
+          "label": "DOC: svetilniki za klic v sili"
+        },
+        {
+          "label": "DOC: Milford Road"
+        },
+        {
+          "label": "DOC: kamp Purakaunui Bay"
+        },
+        {
+          "label": "DOC: kamp Tōtaranui"
+        },
+        {
+          "label": "DOC: kamp Otto/MacDonalds"
+        },
+        {
+          "label": "DOC: kamp Broken Hills"
+        },
+        {
+          "label": "DOC: kamp Peel Forest"
         }
       ]
     }
