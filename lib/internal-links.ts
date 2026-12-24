@@ -59,7 +59,6 @@ const targets: LinkTarget[] = [
   { pattern: /\bQueenstown to W[aā]naka guide\b/i, slug: "queenstown-to-wanaka-drive-guide" },
   { pattern: /\bfreedom camping in Rotorua\b/i, slug: "freedom-camping-rotorua-2026" },
   { pattern: /\bfreedom camping in Raglan\b/i, slug: "freedom-camping-raglan" },
-  { pattern: /\bguide to camping without a self-contained vehicle\b/i, slug: "camping-without-self-contained-vehicle-new-zealand" },
   { pattern: /\bguide to freedom camping in a tent\b/i, slug: "freedom-camping-tent-new-zealand" },
   { pattern: /\bgravel road guide\b/i, slug: "one-lane-bridges-gravel-roads-new-zealand" },
   { pattern: /\bguide to camping on a farm or private land\b/i, slug: "can-i-camp-on-a-farm-or-private-land-in-nz" },
