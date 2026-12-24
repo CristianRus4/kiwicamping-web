@@ -85,8 +85,7 @@ export const article = a({
       ],
     }),
     s("Planning Nelson camping in KiwiCamping", [
-      "KiwiCamping maps holiday parks, DOC campsites and dump stations around Nelson and Tasman. Put your Nelson, Mapua and St Arnaud nights into one trip to compare how far apart they are and what weather is due at all three.",
-      "The app does not take bookings, so book with the park or DOC, and read the council's page before you park. It is an iPhone app.",
+      "KiwiCamping maps holiday parks, DOC campsites and dump stations around Nelson and Tasman. Put your Nelson, Mapua and St Arnaud nights into one trip to compare how far apart they are and what weather is due at all three. The app does not take bookings, so book with the park or DOC, and read the council's page before you park. It is an iPhone app.",
     ], ["Stops in driving order", "Forecast at each stop", "Book with the park or DOC"], undefined, true),
   ],
   faq,
