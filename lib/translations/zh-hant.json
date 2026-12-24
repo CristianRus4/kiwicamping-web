@@ -322,7 +322,9 @@
     "camping-in-nelson": "想在尼爾森安排海灘、山谷或湖邊的住宿，<a>KiwiCamping App</a> 能把度假營地、DOC 營地和排污站放在同一張地圖上，還會顯示各站之間的距離。",
     "camping-in-whangarei": "選擇 Whangārei 的哪一側之前，先用 <a>KiwiCamping App</a> 在同一張地圖上比較 Tutukaka Coast、Bream Bay 和市區的營地。",
     "camping-in-te-anau": "要在鎮上的營地、Manapouri 和 Milford Road 的營地之間做選擇，<a>KiwiCamping App</a> 把它們全標在地圖上，還顯示從每個營地到你下一個 Fiordland 停靠點的車程。",
-    "camping-in-twizel": "想比較 Ruataniwha 的湖邊營位和 White Horse Hill 的一晚，<a>KiwiCamping App</a> 可以把兩處放在同一張地圖上，並顯示 Twizel 各停靠點之間的車程。"
+    "camping-in-twizel": "想比較 Ruataniwha 的湖邊營位和 White Horse Hill 的一晚，<a>KiwiCamping App</a> 可以把兩處放在同一張地圖上，並顯示 Twizel 各停靠點之間的車程。",
+    "camping-in-dunedin": "要在海灘、半島或城外之間挑一晚，用 <a>KiwiCamping App</a> 把每個營地標在同一張但尼丁地圖上，會輕鬆許多。",
+    "rotorua-to-taupo-drive-guide": "在 <a>KiwiCamping App</a> 裡排好你的地熱停靠點和陶波住宿，就能看到每段路程，以及終點的天氣預報。"
   },
   "pages": {
     "support": {
@@ -46550,6 +46552,524 @@
         },
         {
           "label": "OpenStreetMap 上的 OSRM 路線規劃（2026 年 12 月 23 日計算）"
+        }
+      ]
+    },
+    "camping-in-dunedin": {
+      "title": "但尼丁露營 2027：度假營地、半島營地與價格",
+      "description": "2027 年但尼丁露營：Otago Peninsula 兩人帳篷營位 $50 紐幣起，St Kilda 海灘旁 $57 紐幣，Waikouaiti $35 紐幣起，另附 DOC、自由露營與帶狗須知。",
+      "region": "奧塔哥",
+      "imageAlt": "從 Otago Peninsula 的山丘望向 Otago Harbour 上游的但尼丁，前景是松樹，天空晴朗",
+      "intro": "想要城市和衝浪海灘，就住 St Kilda 的 Dunedin Holiday Park；為了 Otago Peninsula 的野生動物而來，就住 Portobello Village Tourist Park。兩位成人的帳篷營位，2 月某晚在 St Kilda 是 $57 紐幣，在 Portobello 是 $50 紐幣。往北約 40 分鐘的 Waikouaiti 更便宜，只要 $35 紐幣。",
+      "sections": [
+        {
+          "heading": "但尼丁營地怎麼選",
+          "body": [
+            "圖方便住 St Kilda，想看野生動物又要安靜住半島，想省錢就往城外走。Dunedin City Council 表示市區範圍內沒有 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 營地</a>，所以要住 DOC 營地得往北開車。",
+            "以下價格都是兩位成人一晚。Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> 的價格是 2027 年 2 月 16 日的；其他是各營地或 DOC 在 2026 年 12 月 23 日列出的費率，之後可能會調整。車程是從 Octagon 開車出發的時間。"
+          ],
+          "tips": [
+            "St Kilda：靠近市區和海灘",
+            "Portobello：半島上的野生動物",
+            "Waikouaiti：更便宜，在海邊"
+          ],
+          "table": {
+            "caption": "但尼丁市區及周邊的營地，價格為兩位成人一晚。Lake Waihola 按人頭收費，所以表中數字是兩位成人相加的金額。",
+            "head": [
+              "營地",
+              "有電",
+              "無電",
+              "車程",
+              "狗"
+            ],
+            "rows": [
+              [
+                "Dunedin Holiday Park, St Kilda",
+                "$69 紐幣",
+                "$57 紐幣",
+                "約 5 公里，10 分鐘",
+                "需先聯絡安排"
+              ],
+              [
+                "Portobello Village Tourist Park",
+                "$56 紐幣",
+                "$50 紐幣",
+                "約 19 公里，25 分鐘",
+                "需繫繩"
+              ],
+              [
+                "Waikouaiti Beach Motor Camp",
+                "$37 紐幣",
+                "$35 紐幣",
+                "約 43 公里，40 分鐘",
+                "先問營地"
+              ],
+              [
+                "Lake Waihola Holiday Park",
+                "$50 紐幣",
+                "$48 紐幣",
+                "約 41 公里，35 分鐘",
+                "訂位時告知營地"
+              ],
+              [
+                "DOC Trotters Gorge, Moeraki",
+                "無",
+                "$30 紐幣",
+                "約 66 公里，1 小時",
+                "需繫繩"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dunedin Holiday Park, St Kilda",
+          "body": [
+            "第一次來的人，位於 41 Victoria Road 的 Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> 最省事：緊鄰 St Kilda Beach，離 Octagon 約 5 公里，大門外就有公車站。有有電與無電營位、小木屋、套房和汽車旅館，另有公用廚房、投幣式洗衣、免費烤肉區和排污站。",
+            "2027 年 2 月 16 日的價格：有電營位 $69 紐幣，無電營位 $57 紐幣，兩人小木屋 $112 紐幣，附電視的小木屋 $123 紐幣。國定假日最少住兩晚，任何取消都要收 $30 紐幣的手續費。",
+            "寵物只有事先安排才能帶。不能進任何房間或建築，必須睡在你的車或拖車裡，所以帶狗過去之前先打電話問清楚。"
+          ],
+          "tips": [
+            "緊鄰 St Kilda Beach",
+            "從大門口搭公車進市區",
+            "國定假日最少住兩晚"
+          ]
+        },
+        {
+          "heading": "在 Otago Peninsula 露營",
+          "body": [
+            "Portobello Village Tourist Park 是半島上排行程時最該考慮的營地，是位於 Portobello 村 27 Hereweka Street 的小型營地。列出的費率：有電營位第一位成人 $34 紐幣，每多一位 $22 紐幣；無電營位 $30 紐幣和 $20 紐幣；5 至 15 歲孩童有電 $15 紐幣、無電 $13 紐幣；兩人小木屋 $110 紐幣。淋浴已含在內，有廚房、投幣式洗衣和排污點。",
+            "要提早訂：預訂時營地要求付全額，14 天內取消要收一晚費用。10 月到 3 月的入住時間是下午 1 點到晚上 9 點。要參加夜間企鵝導覽嗎？路過時順便辦入住。",
+            "Taiaroa Head 的 Royal Albatross Centre 再往外約 12 公里。一小時的 Albatross Classic 導覽，成人 $71.55 紐幣起，孩童（5 至 17 歲）$15.78 紐幣，值得先訂。別指望在這一帶<a data-guide=\"freedom-camping-new-zealand-guide\">自由露營</a>：議會在半島劃了幾個區域，只有領有執照的度假營地可以露營。"
+          ],
+          "tips": [
+            "Portobello：先訂位、先付款",
+            "Albatross 導覽 $71.55 紐幣起",
+            "半島有禁止露營區"
+          ]
+        },
+        {
+          "heading": "南北兩邊有更便宜的營地",
+          "body": [
+            "Waikouaiti Beach Motor Camp 最划算：有電營位兩人 $37 紐幣，無電 $35 紐幣，小木屋 $73 紐幣起。位在 Waikouaiti 的 Beach Street 盡頭，走路五分鐘就到白沙灘，有廚房、投幣式洗衣、遊戲區和<a data-guide=\"camping-wastewater-rubbish-new-zealand\">排污站</a>。透過網站上的表單預訂，營地會回覆確認費率。從基督城開下來、隔天早上想逛市區的話，可以住這裡。",
+            "Lake Waihola <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> 在機場另一頭的市區南邊，有電營位每人 $25 紐幣，無電 $24 紐幣，小木屋 $90 紐幣起。適合搭早班機前或繼續往南走的最後一晚。狗必須登記並接種疫苗，要出示證明，也不能進小木屋。",
+            "DOC 的 Trotters Gorge Campsite 在 Moeraki 南邊，有 10 個帳篷營位，環境在林地裡，有兩條沿河步道，成人 $15 紐幣，孩童 $7.50 紐幣，必須預訂。禁止營火，冬天車輛大門會關閉。議會也列出 Brighton、Taieri Mouth 和 Middlemarch 的營地，以及 Mosgiel 的露營車營地：費率請打電話詢問。"
+          ],
+          "tips": [
+            "Waikouaiti：無電兩人 $35 紐幣",
+            "Waihola：離機場方便",
+            "Trotters Gorge：先訂位"
+          ]
+        },
+        {
+          "heading": "但尼丁的自由露營",
+          "body": [
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">自由露營</a>在這裡只有開對車或選對地點才合法。經認證的自給自足（self-contained）車輛，可以停在多數鋪碎石或柏油的議會停車用地，同一地點最多兩晚，早上 8 點 30 分前離開。沒有認證的話有三處可選：Warrington Domain、Ocean View Recreation Reserve，以及 11 月 1 日至 4 月 30 日開放的 Thomas Burns Street 停車場。帳篷只能搭在 Warrington，中午前要離開。",
+            "到了先看告示牌，心裡備好第二個地點，因為這些地方很容易客滿。議會警告罰款最高 $800 紐幣。我們的<a data-guide=\"freedom-camping-dunedin-2026\">但尼丁自由露營</a>指南有詳細資訊。"
+          ],
+          "tips": [
+            "同一地點最多兩晚",
+            "帳篷只限 Warrington",
+            "禁止營火"
+          ]
+        },
+        {
+          "heading": "從營地出發的但尼丁玩法",
+          "body": [
+            "先從免費的博物館開始：Toitū Otago Settlers Museum 每天上午 10 點到下午 5 點開放，免費入場。Tūhura Otago Museum 紐西蘭居民免費，18 歲以上的國際旅客參觀展廳要 $20 紐幣起。",
+            "Tunnel Beach 是必走的步道：來回 2.6 公里，約一小時，沿陡峭小徑下去，穿過人工開鑿的隧道，到達一處小海灘。停車場離鎮上 15 分鐘車程，露營車免費，9 月到 3 月上午 8 點到晚上 9 點開放，夏天人很多。不可帶狗。無論在那裡或半島的海灘，遇到海獅都要保持至少 20 公尺的距離。",
+            "Larnach Castle 離 Portobello 約 9 公里，城堡加花園成人 $50 紐幣，只逛花園 $25 紐幣。想看完整的逐日安排，請看我們的<a data-guide=\"dunedin-3-days-campervan\">但尼丁 3 天行程</a>指南。"
+          ],
+          "tips": [
+            "Toitū：免費",
+            "Tunnel Beach：預留一小時",
+            "與海獅保持 20 公尺"
+          ]
+        },
+        {
+          "heading": "海灘與游泳",
+          "body": [
+            "要游泳，請在 St Clair 或 St Kilda 的旗子之間下水，議會表示這兩處整個夏天都有救生員巡邏。西南邊的 Brighton 和北邊的 Warrington 在人多的時段或夏季也有巡邏。Tomahawk 和 Smaills 適合散步和看野生動物，而不是家庭戲水。",
+            "海水太冷的話，St Clair Hot Salt Water Pool 在海灘南端，水溫加熱到 28°C，成人 $9.20 紐幣，孩童 $4.30 紐幣，家庭 $19.80 紐幣。開放季到 2027 年 4 月 11 日，2027 年 3 月 11 日至 23 日因衝浪賽事，泳池不開放游泳。",
+            "想找適合小小孩的平靜水域？試試通往半島的港邊公路上的 Macandrew Bay，範圍小、有遮蔽、水也淺。"
+          ],
+          "tips": [
+            "救生巡邏：St Clair 與 St Kilda",
+            "鹹水池：28°C",
+            "Macandrew Bay 適合小小孩"
+          ]
+        },
+        {
+          "heading": "天氣、住幾晚與交通",
+          "body": [
+            "預留三晚，晚上涼，要帶保暖衣物。但尼丁夏天溫和：1 月平均高溫 18.9°C、低溫 11.6°C，2 月是 18.7°C 和 11.5°C，3 月是 17.6°C 和 10.2°C，每月降雨 54 至 71 公釐。4 月降到 15.4°C 和 8.2°C。睡無電營位的人要帶保暖的睡袋。",
+            "從基督城開車約 360 公里、5 小時，開露營車更久，我們的基督城到但尼丁指南列有沿途停靠點。繼續往西走，請看<a data-guide=\"dunedin-to-queenstown-drive-guide\">但尼丁到皇后鎮指南</a>；往南則走經過 Catlins 的 Southern Scenic Route。"
+          ],
+          "tips": [
+            "三晚",
+            "2 月也要帶保暖衣物",
+            "從基督城約 5 小時"
+          ]
+        },
+        {
+          "heading": "在 KiwiCamping 規劃但尼丁",
+          "body": [
+            "KiwiCamping 標出但尼丁周邊的度假營地和 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 營地</a>，附設施資訊和露營車可進入的篩選條件。把你在但尼丁的據點和下一晚都加入行程成為停靠點，就能看到兩地之間的距離，以及各自的天氣預報。",
+            "App 不提供預訂，也不顯示地方議會的規定，所以請向營地或 DOC 預訂，<a data-guide=\"freedom-camping-new-zealand-guide\">自由露營</a>則要看現場的告示牌。這是 iPhone App。"
+          ],
+          "tips": [
+            "依行車順序排列停靠點",
+            "每一站的天氣預報",
+            "向營地預訂"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "但尼丁哪裡最適合露營？",
+          "想要城市和海灘，選 St Kilda 的 Dunedin Holiday Park。想看野生動物、睡得安靜，選 Otago Peninsula 的 Portobello Village Tourist Park。想要便宜的海邊住宿又離市區不遠，選往北約 40 分鐘的 Waikouaiti Beach Motor Camp。"
+        ],
+        [
+          "在但尼丁露營要花多少錢？",
+          "兩位成人，Dunedin Holiday Park 在 2027 年 2 月 16 日無電營位 $57 紐幣，有電營位 $69 紐幣。Portobello 列出無電 $50 紐幣、有電 $56 紐幣，Waikouaiti 是 $35 紐幣和 $37 紐幣。DOC 的 Trotters Gorge 是 $30 紐幣。"
+        ],
+        [
+          "在但尼丁可以自由露營嗎？",
+          "可以，但有限制。經認證的自給自足車輛，可以在多數鋪柏油或碎石的議會停車用地最多停兩晚。帳篷只能在 Warrington Domain 劃定的區域自由露營，沒有自給自足認證的車輛有三處議會地點可選。"
+        ],
+        [
+          "在但尼丁要待幾天？",
+          "多數人住三晚剛好：一天逛市區，一天玩 Otago Peninsula，一天去 Tunnel Beach 和海岸。如果跳過最後一天，兩晚也行。"
+        ],
+        [
+          "但尼丁有可以帶狗的營地嗎？",
+          "有。Portobello Village Tourist Park 歡迎繫繩的狗。Dunedin Holiday Park 只有事先安排才收寵物，而且寵物要睡在你的車裡。Lake Waihola 接受乖巧的狗，訂位時要告訴營地。"
+        ],
+        [
+          "什麼時候去但尼丁最好？",
+          "12 月到 3 月天氣最暖。2 月白天平均約 19°C，所以夏天也要帶保暖衣物。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Dunedin Holiday Park：線上預訂"
+        },
+        {
+          "label": "Dunedin Holiday Park：條款與細則"
+        },
+        {
+          "label": "Portobello Village Tourist Park：住宿與費率"
+        },
+        {
+          "label": "Portobello Village Tourist Park：常見問題"
+        },
+        {
+          "label": "Waikouaiti Beach Motor Camp：住宿與費率"
+        },
+        {
+          "label": "Lake Waihola Holiday Park：費率"
+        },
+        {
+          "label": "DOC：Trotters Gorge Campsite"
+        },
+        {
+          "label": "Dunedin City Council：自由露營"
+        },
+        {
+          "label": "Dunedin City Council：在但尼丁哪裡可以露營（手冊）"
+        },
+        {
+          "label": "Dunedin City Council：但尼丁周邊的海灘"
+        },
+        {
+          "label": "Dunedin City Council：St Clair Hot Salt Water Pool"
+        },
+        {
+          "label": "DOC：Tunnel Beach Walk 步道"
+        },
+        {
+          "label": "DOC：看到紐西蘭海獅時該怎麼做"
+        },
+        {
+          "label": "Royal Albatross Centre：Albatross Classic"
+        },
+        {
+          "label": "Larnach Castle：票價"
+        },
+        {
+          "label": "Toitū Otago Settlers Museum：規劃你的參觀"
+        },
+        {
+          "label": "Tūhura Otago Museum：國際旅客票價"
+        },
+        {
+          "label": "NIWA：1991 至 2020 年氣候平均值"
+        },
+        {
+          "label": "OSRM 依 OpenStreetMap 資料計算的路線（2026 年 12 月 23 日計算）"
+        }
+      ]
+    },
+    "rotorua-to-taupo-drive-guide": {
+      "title": "羅托魯瓦到陶波自駕 2027：83 公里、時間、停靠點與露營",
+      "description": "羅托魯瓦到陶波約 83 公里，走 SH5 開車約 1 小時 10 分鐘。附 Wai-O-Tapu、Waikite Valley、Orakei Korako、Huka Falls 的門票價格與兩人露營費用。",
+      "region": "北島中部",
+      "imageAlt": "陶波附近懷卡托河上的 Huka Falls，一大片淡藍色水流沖過岩石，上方是原生灌木叢和樹蕨",
+      "intro": "羅托魯瓦到陶波（Taupō）走 5 號國道（SH5）約 83 公里，開車約 1 小時 10 分鐘，路程短，剩下的時間都可以拿來沿路玩。大型地熱園區挑一個停就好，不用每個都去，最後再到 Huka Falls。如果能多住一晚，就在 Waikite Valley 露營，熱水池就在營位旁邊。",
+      "sections": [
+        {
+          "heading": "路線、距離與車程",
+          "body": [
+            "從羅托魯瓦沿 5 號國道（State Highway 5）往南開，會經過 Waimangu 的岔路、Wai-O-Tapu 和往 Waikite Valley 的路，再經 Wairakei 進入陶波。地圖 App 可能會改走 30 號國道（SH30）和 1 號國道（SH1），約 81 公里，快幾分鐘，但就會錯過這些停靠點。",
+            "下面的時間是開車不停留的時間，開露營車要抓長一點。出發前先到 NZTA 的 Journey Planner 查有沒有道路施工。"
+          ],
+          "tips": [
+            "走 SH5 才有這些停靠點",
+            "約 83 公里",
+            "開露營車要更久"
+          ],
+          "table": {
+            "caption": "路上與附近的停靠點，以開車計算。入場價格是一位成人的票價，查詢日期為 2026 年 12 月 23 日。價格可能隨季節調整。",
+            "head": [
+              "停靠點",
+              "距離與時間",
+              "成人票價"
+            ],
+            "rows": [
+              [
+                "Waimangu Volcanic Valley",
+                "離羅托魯瓦 26 公里，30 分鐘",
+                "$135 紐幣起"
+              ],
+              [
+                "Te Ranga（Kerosene Creek）",
+                "離羅托魯瓦 30 公里，40 分鐘",
+                "未列費用"
+              ],
+              [
+                "Wai-O-Tapu",
+                "離羅托魯瓦 31 公里，30 分鐘",
+                "$51.56 紐幣"
+              ],
+              [
+                "Waikite Valley 熱水池",
+                "離羅托魯瓦 35 公里，35 分鐘",
+                "$27.50 紐幣"
+              ],
+              [
+                "Orakei Korako（繞路）",
+                "離羅托魯瓦 68 公里，1 小時",
+                "$63 紐幣"
+              ],
+              [
+                "Craters of the Moon",
+                "離陶波 7 公里，10 分鐘",
+                "$16.78 紐幣"
+              ],
+              [
+                "Huka Falls",
+                "離陶波 7 公里，10 分鐘",
+                "免費"
+              ],
+              [
+                "Aratiatia Rapids",
+                "離陶波 13 公里，15 分鐘",
+                "免費"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wai-O-Tapu 還是 Waimangu",
+          "body": [
+            "想看繽紛的色彩和間歇泉就選 Wai-O-Tapu，想走更長的路線加遊湖就選 Waimangu。Wai-O-Tapu 開放時間是上午 8 點 30 分到下午 4 點 30 分，最後入場時間下午 3 點，成人 $51.56 紐幣；5 到 15 歲兒童 $18.94 紐幣，家庭票 $126.26 紐幣。Lady Knox Geyser 在上午 10 點 15 分噴發，所以最好在 9 點 45 分前抵達。步道上遮蔭少，也沒有水，先把水瓶裝滿。",
+            "Waimangu 完整的步行加遊湖行程要三小時以上，$135 紐幣起，上午 8 點 30 分開始入場，最後入場時間是下午 1 點 30 分。名額有限，要先預訂。不管選哪一個，都要早點從羅托魯瓦出發，下午就還有時間去陶波。"
+          ],
+          "tips": [
+            "間歇泉：上午 10 點 15 分",
+            "Waimangu：先訂票，預留 3 小時",
+            "先裝滿水瓶"
+          ]
+        },
+        {
+          "heading": "沿路泡熱水",
+          "body": [
+            "要付費泡湯，選 Waikite Valley，從 5 號國道岔出去，離 Wai-O-Tapu 約 9 公里。熱水池開放時間是上午 10 點 30 分到晚上 8 點，最後入場時間晚上 7 點，成人 $27.50 紐幣，兒童 $14.20 紐幣，兩大兩小 $73.50 紐幣。12 月 25 日和 26 日休息，2027 年 2 月 9 日到 23 日也因維修關閉。",
+            "免費的是 Te Ranga，大家比較常叫它 Kerosene Creek，是一條天然溫水小溪，有廁所和停車場。下水前先試一下水溫。在陶波，Spa Thermal Park 可以進去 Otumuheke Stream 的熱水池，園區的車輛閘門晚上 8 點到早上 7 點會上鎖。",
+            "不管泡哪種地熱水，頭都要露出水面。Health New Zealand（紐西蘭衛生機構）說這樣可以預防阿米巴腦膜炎，這種病是由住在熱水池裡的阿米巴原蟲引起的。我們的<a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">熱水池與溫泉指南</a>還有更多泡湯地點。"
+          ],
+          "tips": [
+            "Waikite：成人 $27.50 紐幣",
+            "Kerosene Creek：先試水溫",
+            "頭露出水面"
+          ]
+        },
+        {
+          "heading": "繞去 Orakei Korako",
+          "body": [
+            "想在主要道路之外看間歇泉、溫泉、泥漿池和洞穴，Orakei Korako 值得繞一趟。在 Golden Springs 南邊 3 公里處轉進 Tutukau Road，從羅托魯瓦經這裡到陶波，全程開車約 104 公里，1 小時 30 分鐘。",
+            "門票成人 $63 紐幣，兒童 $25 紐幣，家庭票 $152 紐幣，含搭乘短程渡輪過湖。渡輪從上午 8 點起視需求開，最後一班過去的船是下午 4 點，不用預訂。園區歡迎帶狗。"
+          ],
+          "tips": [
+            "全程約 104 公里",
+            "含渡輪，最後一班下午 4 點",
+            "歡迎帶狗"
+          ]
+        },
+        {
+          "heading": "抵達陶波前：急流、瀑布與火山口",
+          "body": [
+            "可以的話，抓時間到 Aratiatia Rapids。Mercury 會在 10 月到 3 月的上午 10 點、中午、下午 2 點和 4 點開閘，4 月到 9 月則沒有下午 4 點那一場，原本乾涸的峽谷會瞬間灌滿白色水流。請在觀景台上看，任何時候都要遠離急流。",
+            "Huka Falls 最輕鬆，走 10 分鐘、167 公尺到觀景台，狗可以帶，但要牽好控制住。Craters of the Moon 是 45 分鐘的木棧道，穿過冒著蒸氣的地面，開放時間是上午 9 點 30 分到下午 5 點，最後入場時間下午 4 點，成人 $16.78 紐幣。"
+          ],
+          "tips": [
+            "Aratiatia：10、12、2 和 4 點",
+            "Huka Falls：免費",
+            "Craters：最後入場下午 4 點"
+          ]
+        },
+        {
+          "heading": "沿路與陶波的露營選擇",
+          "body": [
+            "想泡熱水池又想要安靜，就在 Waikite Valley 露營；想離商店和湖近一點，就住陶波。Waikite 設施簡單，手機訊號有限，營地費包含晚上 8 點前的熱水池，早上也可以先去泡一下。",
+            "從聖誕節到 1 月底，陶波很滿，所以要先訂。如果你從羅托魯瓦出發，想先在那裡住一晚，我們的<a data-guide=\"camping-in-rotorua\">羅托魯瓦露營指南</a>有比較各個營地，陶波露營指南則介紹湖邊這一頭。"
+          ],
+          "tips": [
+            "Waikite：含熱水池",
+            "陶波要先訂",
+            "DeBretts：有電營位"
+          ],
+          "table": {
+            "caption": "價格是兩位成人一晚。陶波的價格是 2026 年 12 月 23 日查到各預訂頁面上 2027 年 2 月 16 日的價格，當天 Taupō TOP 10 要求最少住兩晚。Waikite 的是公布的起價，2 月 9 日到 23 日休息期間不適用。",
+            "head": [
+              "營地",
+              "無電營位",
+              "有電營位"
+            ],
+            "rows": [
+              [
+                "Waikite Valley（含熱水池）",
+                "$65 紐幣起",
+                "$76 紐幣起"
+              ],
+              [
+                "Lake Taupō Holiday Resort",
+                "$53 紐幣至 $63 紐幣",
+                "$71 紐幣至 $74 紐幣"
+              ],
+              [
+                "Taupō TOP 10 Holiday Park",
+                "$55 紐幣至 $61 紐幣",
+                "$66 紐幣至 $74 紐幣"
+              ],
+              [
+                "Taupō DeBretts Spa Resort",
+                "請洽營地",
+                "$90 紐幣"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "陶波附近的自由露營",
+          "body": [
+            "<a data-guide=\"self-contained-campervan-green-warrant\">有自給自足認證</a>的車輛，可以在陶波區議會管理的大部分土地過夜，但保留地和 Ferry Road 不行，那裡不准露營。沒有認證的車輛只能在三處議會管理的區域，離市區最近的是 Hipapatua Recreation Reserve，也就是大家說的 Reid's Farm。另外兩處在 Mangakino 和 Whakamaru。",
+            "每個人住滿三晚就要離開，違規可能被罰 $400 紐幣。到了先看現場告示，詳情請看我們的<a data-guide=\"freedom-camping-taupo\">陶波自由露營指南</a>。"
+          ],
+          "tips": [
+            "最多三晚",
+            "其他車輛去 Reid's Farm",
+            "罰款 $400 紐幣"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 規劃羅托魯瓦到陶波",
+          "body": [
+            "KiwiCamping 標出羅托魯瓦到陶波之間的度假營地、<a data-guide=\"doc-campsites-new-zealand-guide\">DOC 營地</a>和排污站。依順序加入停靠點，行程就會顯示每兩點之間的距離和各點的天氣預報。",
+            "App 不賣票，也不追蹤封閉資訊，所以營地要直接向營地預訂，Waikite 的日期也要自己確認。這是 iPhone App。"
+          ],
+          "tips": [
+            "依行車順序排停靠點",
+            "每個停靠點的天氣預報",
+            "直接預訂"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "從羅托魯瓦開車到陶波要多久？",
+          "不停留的話，走 5 號國道約 83 公里，開車約 1 小時 10 分鐘。開露營車要抓長一點，如果想去兩個地熱景點，大概要花大半天。"
+        ],
+        [
+          "羅托魯瓦和陶波之間有什麼好玩的？",
+          "有 Waimangu Volcanic Valley、Wai-O-Tapu、Te Ranga（Kerosene Creek）的溫水小溪、Waikite Valley 熱水池，繞路的話還有 Orakei Korako。陶波這一頭有 Aratiatia Rapids、Huka Falls 和 Craters of the Moon。"
+        ],
+        [
+          "羅托魯瓦到陶波有巴士嗎？",
+          "有。InterCity 每天有班次，約 1 小時 15 分鐘，從羅托魯瓦的 1167 Fenton Street 出發，到陶波 30 Tongariro Street i-SITE 遊客中心外下車。"
+        ],
+        [
+          "羅托魯瓦和陶波之間可以露營嗎？",
+          "可以。Waikite Valley 有營地，費用含熱水池，兩人一晚 $65 紐幣起。2027 年 2 月 9 日到 23 日因維修關閉。"
+        ],
+        [
+          "住羅托魯瓦還是陶波比較好？",
+          "想看地熱園區和森林步道就住羅托魯瓦，想看湖又想一早往南走就住陶波。如果有兩晚，一邊住一晚。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM 路線規劃，使用 OpenStreetMap 資料（2026 年 12 月 23 日計算）"
+        },
+        {
+          "label": "Wai-O-Tapu：探索與門票"
+        },
+        {
+          "label": "Waimangu：Full Waimangu Experience"
+        },
+        {
+          "label": "Waikite Valley：熱水池"
+        },
+        {
+          "label": "Waikite Valley：營地"
+        },
+        {
+          "label": "Orakei Korako：參觀資訊"
+        },
+        {
+          "label": "Craters of the Moon"
+        },
+        {
+          "label": "Mercury：Aratiatia 水力發電站"
+        },
+        {
+          "label": "DOC：Aratiatia Rapids 觀景台步道"
+        },
+        {
+          "label": "DOC：Huka Falls 觀景台步道"
+        },
+        {
+          "label": "DOC：Maunga Kākaramea 環狀步道，含 Te Ranga（Kerosene Creek）"
+        },
+        {
+          "label": "Taupō District Council：Spa Thermal Park"
+        },
+        {
+          "label": "Health New Zealand：水上活動"
+        },
+        {
+          "label": "Taupō District Council：自由露營"
+        },
+        {
+          "label": "Lake Taupō Holiday Resort：預訂"
+        },
+        {
+          "label": "Taupō TOP 10 Holiday Park：預訂"
+        },
+        {
+          "label": "Taupō DeBretts Spa Resort：線上預訂"
+        },
+        {
+          "label": "InterCity：羅托魯瓦到陶波的巴士"
         }
       ]
     }

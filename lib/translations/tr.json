@@ -327,7 +327,9 @@
     "camping-in-nelson": "Nelson çevresinde bir plaj, vadi ya da göl gecesini ayarlamak için <a>KiwiCamping uygulaması</a> tatil parklarını, DOC kamp alanlarını ve atık boşaltma istasyonlarını, duraklarınız arasındaki mesafeyle birlikte tek haritada gösterir.",
     "camping-in-whangarei": "Whangārei'nin hangi tarafını seçeceğinize karar vermeden önce Tutukaka Coast, Bream Bay ve kasabadaki kampları <a>KiwiCamping uygulamasında</a> tek haritada karşılaştırın.",
     "camping-in-te-anau": "Kasaba içindeki bir park, Manapouri ya da Milford Road'daki bir kamp arasında seçim yapmak için <a>KiwiCamping uygulaması</a> hepsini haritada gösterir ve her birinden sonraki Fiordland durağınıza sürüşü verir.",
-    "camping-in-twizel": "Ruataniwha'daki bir göl alanını White Horse Hill'de bir geceyle karşılaştırmak için <a>KiwiCamping uygulaması</a> ikisini de tek haritada ve Twizel durakları arasındaki sürüşle gösterir."
+    "camping-in-twizel": "Ruataniwha'daki bir göl alanını White Horse Hill'de bir geceyle karşılaştırmak için <a>KiwiCamping uygulaması</a> ikisini de tek haritada ve Twizel durakları arasındaki sürüşle gösterir.",
+    "camping-in-dunedin": "Plaj, yarımada ya da şehir dışı gece arasında seçim yapmak, <a>KiwiCamping uygulaması</a> her kampı Dunedin'in tek bir haritasında gösterdiğinde kolaylaşır.",
+    "rotorua-to-taupo-drive-guide": "Jeotermal durağınızı ve Taupō gecenizi <a>KiwiCamping uygulamasında</a> sıraya koyun; her etabı ve uzak uçtaki hava tahminini görün."
   },
   "pages": {
     "support": {
@@ -46818,6 +46820,524 @@
         },
         {
           "label": "OpenStreetMap üzerinde OSRM rotalama (23 Aralık 2026'da hesaplandı)"
+        }
+      ]
+    },
+    "camping-in-dunedin": {
+      "title": "Dunedin'de Kamp 2027: Tatil Parkları, Otago Peninsula Alanları ve Fiyatlar",
+      "description": "Dunedin'de 2027 kampı: iki kişilik çadır alanı Otago Peninsula'da $50'den, St Kilda plajı yanında $57'den, Waikouaiti'de $35'ten; DOC, serbest kamp ve köpekler.",
+      "region": "Otago",
+      "imageAlt": "Otago Peninsula tepelerinden yukarı Otago Harbour boyunca görünen Dunedin: ön planda çam ağaçları ve açık bir gökyüzü",
+      "intro": "Şehir ve sörf plajı istiyorsanız St Kilda'daki Dunedin Holiday Park'ta, Otago Peninsula'nın yaban hayatı için geldiyseniz Portobello Village Tourist Park'ta kamp yapın. İki yetişkin için çadır alanı Şubat'ta bir gece St Kilda'da $57, Portobello'da $50'dir. Yaklaşık 40 dakika kuzeydeki Waikouaiti $35 ile daha da ucuzdur.",
+      "sections": [
+        {
+          "heading": "Dunedin'de hangi kamp alanı seçilmeli",
+          "body": [
+            "Kolaylık için St Kilda'da, yaban hayatı ve sessizlik için yarımadada, daha düşük fiyat için şehir dışında kalın. Dunedin City Council'a göre şehir sınırları içinde <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanı</a> yoktur; bu yüzden DOC seçeneği kuzeye doğru bir sürüştür.",
+            "Aşağıdaki fiyatlar iki yetişkin için gecelik fiyatlardır. Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> fiyatları 16 Şubat 2027 içindir; diğerleri her parkın ya da DOC'un 23 Aralık 2026'da listelediği fiyatlardır ve değişebilir. Sürüşler Octagon'dan arabayladır."
+          ],
+          "tips": [
+            "St Kilda: şehir ve plaj",
+            "Portobello: yarımadanın yaban hayatı",
+            "Waikouaiti: daha ucuz, deniz kenarında"
+          ],
+          "table": {
+            "caption": "Dunedin ve çevresindeki kamp alanları, iki yetişkin için gecelik fiyatlar. Lake Waihola kişi başı ücret alır; bu yüzden rakamları iki yetişkinin toplamıdır.",
+            "head": [
+              "Kamp",
+              "Elektrikli",
+              "Elektriksiz",
+              "Sürüş",
+              "Köpekler"
+            ],
+            "rows": [
+              [
+                "Dunedin Holiday Park, St Kilda",
+                "$69",
+                "$57",
+                "Yaklaşık 5 km, 10 dk",
+                "Önceden anlaşın"
+              ],
+              [
+                "Portobello Village Tourist Park",
+                "$56",
+                "$50",
+                "Yaklaşık 19 km, 25 dk",
+                "Tasmayla"
+              ],
+              [
+                "Waikouaiti Beach Motor Camp",
+                "$37",
+                "$35",
+                "Yaklaşık 43 km, 40 dk",
+                "Kampa sorun"
+              ],
+              [
+                "Lake Waihola Holiday Park",
+                "$50",
+                "$48",
+                "Yaklaşık 41 km, 35 dk",
+                "Rezervasyonda bildirin"
+              ],
+              [
+                "DOC Trotters Gorge, Moeraki",
+                "Yok",
+                "$30",
+                "Yaklaşık 66 km, 1 saat",
+                "Tasmayla"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dunedin Holiday Park, St Kilda",
+          "body": [
+            "41 Victoria Road'daki Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, ilk ziyaret için kolay seçimdir: St Kilda Beach'in yanındadır, Octagon'a yaklaşık 5 km uzaktadır ve kapısının önünde otobüs durağı vardır. Elektrikli ve elektriksiz alanları, bungalovları, üniteleri ve motelleri, ortak mutfakları, jetonlu çamaşırhanesi, ücretsiz barbekü alanları ve atık boşaltma istasyonu vardır.",
+            "16 Şubat 2027 için elektrikli alan $69, elektriksiz alan $57, iki kişilik küçük bir bungalov $112 ve TV'li bir bungalov $123 olarak görünüyordu. Resmi tatillerde asgari iki gece uygulanır ve her iptal için $30 ücret vardır.",
+            "Evcil hayvanlara yalnızca önceden anlaşmayla izin verilir. Hiçbir odaya ya da binaya giremezler ve aracınızda ya da römorkunuzda uyumalıdırlar; bu yüzden köpekle gelmeden önce arayın."
+          ],
+          "tips": [
+            "St Kilda Beach'in yanında",
+            "Kapıdan şehre otobüs",
+            "Resmi tatillerde asgari iki gece"
+          ]
+        },
+        {
+          "heading": "Otago Peninsula'da kamp",
+          "body": [
+            "Portobello Village Tourist Park, yarımadada planınızı çevresine kurmanız gereken kamp alanıdır; Portobello köyünde 27 Hereweka Street'teki küçük bir parktır. Elektrikli alanları ilk yetişkin için $34 ve her ek yetişkin için $22 olarak listeler. Elektriksiz alanlar ilk yetişkin için $30 ve her ek yetişkin için $20'dir. 5 ile 15 yaş arası çocuklar için elektrikli alanda $15 ve elektriksiz alanda $13 ücret vardır; iki kişilik bir bungalov ise $110'dir. Duşlar dahildir; ayrıca bir mutfağı, jetonlu çamaşırhanesi ve bir atık boşaltma noktası vardır.",
+            "Önceden rezerve edin: park rezervasyon sırasında tam ödeme ister ve 14 gün içindeki bir iptal bir geceye mal olur. Ekim'den Mart'a kadar giriş 13.00 ile 21.00 arasındadır. Gece penguen turuna mı gidiyorsunuz? Yolunuzun üstünden geçerken giriş yapın.",
+            "Taiaroa Head'deki Royal Albatross Centre yaklaşık 12 km daha uzaktadır. Bir saatlik Albatross Classic turu yetişkin için $71,55'ten ve 5 ile 17 yaş arası çocuk için $15,78'den başlar; rezerve etmeye değer. Burada <a data-guide=\"freedom-camping-new-zealand-guide\">serbest kampa</a> güvenmeyin: belediye yarımadada yalnızca lisanslı tatil parklarında kamp yapılabilen bölgeler belirlemiştir."
+          ],
+          "tips": [
+            "Portobello: önceden rezerve edin ve ödeyin",
+            "Albatros turu $71,55'ten",
+            "Yarımadada kamp yasağı bölgeleri var"
+          ]
+        },
+        {
+          "heading": "Kuzeyde ve güneyde daha ucuz kamplar",
+          "body": [
+            "Waikouaiti Beach Motor Camp fiyat avantajı sunan seçimdir: elektrikli alanda iki kişi için $37, elektriksiz alanda $35 ve bungalovlar $73'ten başlar. Waikouaiti'de Beach Street'in sonundadır, beyaz kumlu bir plaja beş dakikalık yürüme mesafesindedir; bir mutfağı, jetonlu çamaşırhanesi, bir oyun alanı ve bir <a data-guide=\"camping-wastewater-rubbish-new-zealand\">atık boşaltma istasyonu</a> vardır. Web sitesindeki bir formla rezerve edersiniz ve kamp fiyatı onaylar. Christchurch'ten iniyorsanız ve ertesi sabah şehri gezmek istiyorsanız buraya gelin.",
+            "Şehrin güneyinde, havalimanının ötesindeki Lake Waihola <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, elektrikli alanda kişi başı $25, elektriksiz alanda kişi başı $24 alır; bungalovlar $90'den başlar. Erken bir uçuştan önceki son gece için ya da güneye giden yol için uygundur. Köpeklerin kayıtlı ve aşılı olması gerekir, belge istenir ve bungalovlarda köpeklere izin verilmez.",
+            "DOC'un Moeraki'nin güneyindeki Trotters Gorge Campsite alanında doğal bir ortamda 10 çadır alanı ve nehir kıyısında iki patika vardır; yetişkin başına $15, çocuk başına $7,50 alınır ve rezerve etmeniz gerekir. Ateş yasaktır ve araç kapısı kışın kapalıdır. Belediye ayrıca Brighton, Taieri Mouth ve Middlemarch'ta kamp alanlarını ve Mosgiel'de bir karavan parkını listeler: fiyatlar için arayın."
+          ],
+          "tips": [
+            "Waikouaiti: iki kişi için $35, elektriksiz",
+            "Waihola: havalimanına yakın",
+            "Trotters Gorge: önce rezerve edin"
+          ]
+        },
+        {
+          "heading": "Dunedin'de serbest kamp",
+          "body": [
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">Serbest kamp</a> burada yalnızca doğru araçla ya da doğru yerde yasaldır. Sertifikalı, kendi kendine yeterli bir araç çoğu çakıllı ya da asfalt belediye park alanında aynı yerde iki gece kalabilir ve 08.30'a kadar ayrılmalıdır. Sertifikasız üç alanınız vardır: Warrington Domain, Ocean View Recreation Reserve ve 1 Kasım'dan 30 Nisan'a kadar Thomas Burns Street otoparkı. Çadırlara yalnızca öğlen 12.00'ye kadar ayrılmanız gereken Warrington'da izin verilir.",
+            "Vardığınızda tabelaları okuyun ve aklınızda ikinci bir alan bulundurun, çünkü bu alanlar dolar. Belediye $800'e kadar para cezası konusunda uyarır. <a data-guide=\"freedom-camping-dunedin-2026\">Dunedin'de serbest kamp</a> rehberimizde ayrıntılar var."
+          ],
+          "tips": [
+            "Her yerde en çok iki gece",
+            "Çadır: yalnızca Warrington",
+            "Ateş yasak"
+          ]
+        },
+        {
+          "heading": "Kamp alanınızdan Dunedin'de yapılacaklar",
+          "body": [
+            "Listedeki ücretsiz müzeyle başlayın: Toitū Otago Settlers Museum her gün 10.00 ile 17.00 arasında açıktır ve giriş ücretsizdir. Tūhura Otago Museum Yeni Zelanda sakinleri için ücretsizdir; 18 yaş ve üzeri yabancı ziyaretçiler galeriler için $20'den başlayan ücret öder.",
+            "Tunnel Beach yapılacak yürüyüştür: gidiş dönüş 2,6 km, yaklaşık bir saat; dik bir patikadan inip oyulmuş bir tünelden geçerek küçük bir plaja varılır. Otopark şehirden 15 dakika uzaktadır, karavanlar için ücretsizdir, Eylül'den Mart'a 08.00 ile 21.00 arasında açıktır ve yazın kalabalıktır. Köpek yasak. Orada ya da yarımadadaki plajlarda herhangi bir deniz aslanından en az 20 m uzak durun.",
+            "Portobello'ya yaklaşık 9 km uzaklıktaki Larnach Castle, kale ve bahçeler için yetişkin başına $50, yalnızca bahçeler için $25'tir. Gün gün tam bir sıra için <a data-guide=\"dunedin-3-days-campervan\">3 günde Dunedin</a> rehberimize bakın."
+          ],
+          "tips": [
+            "Toitū: ücretsiz",
+            "Tunnel Beach: bir saat ayırın",
+            "Deniz aslanlarından 20 m uzakta durun"
+          ]
+        },
+        {
+          "heading": "Plajlar ve yüzme",
+          "body": [
+            "St Clair ya da St Kilda'da bayraklar arasında yüzün; belediyeye göre buralarda yaz boyunca cankurtaran devriyesi vardır. Güneybatıdaki Brighton ve kuzeydeki Warrington'da da yoğun zamanlarda ya da yazın cankurtaran vardır. Tomahawk ve Smaills aile yüzmesi için değil, yürüyüş ve yaban hayatı gözlemi içindir.",
+            "Deniz çok soğuksa, St Clair Hot Salt Water Pool plajın güney ucundadır, 28°C'ye ısıtılır; yetişkin için $9,20, çocuk için $4,30 ve aile için $19,80'dir. Sezon 11 Nisan 2027'ye kadar sürer; havuz bir sörf etkinliği nedeniyle 11 ile 23 Mart 2027 arasında yüzmeye kapalıdır.",
+            "Küçük çocuklar için sakin su mu istiyorsunuz? Yarımadaya giden liman yolundaki Macandrew Bay'i deneyin: kısa, korunaklı ve sığ."
+          ],
+          "tips": [
+            "Cankurtaranlar: St Clair ve St Kilda",
+            "Tuzlu su havuzu: 28°C",
+            "Küçükler için Macandrew Bay"
+          ]
+        },
+        {
+          "heading": "Hava durumu, ne kadar kalınır ve nasıl gidilir",
+          "body": [
+            "Üç gece planlayın ve serin akşamlara göre hazırlanın. Dunedin'in yazı ılımandır: Ocak'ta ortalama en yüksek 18,9°C ve en düşük 11,6°C, Şubat'ta 18,7°C ve 11,5°C, Mart'ta 17,6°C ve 10,2°C olur; ayda 54 ile 71 mm yağış düşer. Nisan'da sıcaklık 15,4°C ve 8,2°C'ye iner. Elektriksiz kamp yapanlar sıcak bir uyku tulumu isteyecektir.",
+            "Christchurch'ten arabayla yaklaşık 360 km ve 5 saattir, karavanla daha uzun sürer; Christchurch'ten Dunedin'e rehberimizde duraklar var. Batıya devam ediyorsanız <a data-guide=\"dunedin-to-queenstown-drive-guide\">Dunedin'den Queenstown'a rehberini</a>, güneye gidiyorsanız Catlins üzerinden Southern Scenic Route'u kullanın."
+          ],
+          "tips": [
+            "Üç gece",
+            "Şubat'ta sıcak katmanlar",
+            "Christchurch'ten yaklaşık 5 saat"
+          ]
+        },
+        {
+          "heading": "KiwiCamping'de Dunedin planı",
+          "body": [
+            "KiwiCamping, Dunedin çevresindeki tatil parklarını ve <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanlarını</a> haritalar; olanakları ve karavan erişimi için filtreleri gösterir. Aralarındaki mesafeyi ve her biri için hava tahminini görmek üzere Dunedin üssünüzü ve sonraki geceyi bir gezide durak olarak ekleyin.",
+            "Rezervasyon almaz ve belediye yönetmeliklerini göstermez; bu yüzden parkta ya da DOC'ta rezerve edin ve <a data-guide=\"freedom-camping-new-zealand-guide\">serbest kamp</a> için tabelalara bakın. Bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Duraklar sürüş sırasına göre",
+            "Her durakta hava tahmini",
+            "Parkta rezerve edin"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Dunedin'de kamp yapmak için en iyi yer neresi?",
+          "Şehir ve plaj için St Kilda'daki Dunedin Holiday Park. Yaban hayatı ve daha sessiz bir gece için Otago Peninsula'daki Portobello Village Tourist Park. Şehre yakın, daha ucuz bir plaj konaklaması için yaklaşık 40 dakika kuzeydeki Waikouaiti Beach Motor Camp."
+        ],
+        [
+          "Dunedin'de kamp ne kadar tutar?",
+          "İki yetişkin için Dunedin Holiday Park, 16 Şubat 2027 için elektriksiz alanda $57, elektrikli alanda $69 idi. Portobello elektriksiz $50 ve elektrikli $56, Waikouaiti ise elektriksiz $35 ve elektrikli $37 listeler. DOC'un Trotters Gorge alanı $30'dir."
+        ],
+        [
+          "Dunedin'de serbest kamp yapılabilir mi?",
+          "Evet, ancak sınırlarla. Sertifikalı, kendi kendine yeterli araçlar çoğu asfalt ya da çakıllı belediye park alanında en çok iki gece kalabilir. Çadırlar yalnızca Warrington Domain'deki işaretli alanda serbest kamp yapabilir ve kendi kendine yeterli olmayan araçların üç belediye alanı vardır."
+        ],
+        [
+          "Dunedin'de kaç güne ihtiyacınız var?",
+          "Çoğu kişiye üç gece uyar: bir gün şehir, bir gün Otago Peninsula, bir gün de Tunnel Beach ve kıyı için. Sonuncusunu atlarsanız iki gece de yeterlidir."
+        ],
+        [
+          "Dunedin'de köpeklere uygun bir kamp alanı var mı?",
+          "Evet. Portobello Village Tourist Park tasmalı köpekleri kabul eder. Dunedin Holiday Park evcil hayvanları yalnızca önceden anlaşmayla alır ve hayvanlar aracınızda uyur. Lake Waihola, rezervasyon yaparken parka haber verirseniz terbiyeli köpekleri kabul eder."
+        ],
+        [
+          "Dunedin'i ziyaret etmek için en iyi zaman ne zaman?",
+          "En sıcak hava için Aralık'tan Mart'a kadar. Şubat günlerinde ortalama sıcaklık yaklaşık 19°C olduğundan yazın bile sıcak katmanlar getirin."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Dunedin Holiday Park: online rezervasyon"
+        },
+        {
+          "label": "Dunedin Holiday Park: şartlar ve koşullar"
+        },
+        {
+          "label": "Portobello Village Tourist Park: konaklama ve fiyatlar"
+        },
+        {
+          "label": "Portobello Village Tourist Park: sık sorulan sorular"
+        },
+        {
+          "label": "Waikouaiti Beach Motor Camp: konaklama ve fiyatlar"
+        },
+        {
+          "label": "Lake Waihola Holiday Park: fiyatlar"
+        },
+        {
+          "label": "DOC: Trotters Gorge Campsite"
+        },
+        {
+          "label": "Dunedin City Council: serbest kamp"
+        },
+        {
+          "label": "Dunedin City Council: Dunedin'de nerede kamp yapabilirim (broşür)"
+        },
+        {
+          "label": "Dunedin City Council: Dunedin çevresindeki plajlar"
+        },
+        {
+          "label": "Dunedin City Council: St Clair Hot Salt Water Pool"
+        },
+        {
+          "label": "DOC: Tunnel Beach Walk"
+        },
+        {
+          "label": "DOC: bir New Zealand sea lion görürseniz ne yapmalısınız"
+        },
+        {
+          "label": "Royal Albatross Centre: Albatross Classic"
+        },
+        {
+          "label": "Larnach Castle: fiyatlar"
+        },
+        {
+          "label": "Toitū Otago Settlers Museum: ziyaretinizi planlayın"
+        },
+        {
+          "label": "Tūhura Otago Museum: yabancı ziyaretçi fiyatları"
+        },
+        {
+          "label": "NIWA: iklim ortalamaları 1991 ile 2020"
+        },
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesabı (23 Aralık 2026'da hesaplandı)"
+        }
+      ]
+    },
+    "rotorua-to-taupo-drive-guide": {
+      "title": "Rotorua'dan Taupō'ya Yol 2027: 83 km, Süre, Duraklar ve Kamp",
+      "description": "Rotorua'dan Taupō'ya SH5 üzerinden arabayla yaklaşık 83 km ve 1 saat 10 dakika. Wai-O-Tapu, Waikite Valley, Orakei Korako ve Huka Falls, bilet fiyatları ve iki kişilik kamp alanlarıyla.",
+      "region": "Orta Kuzey Ada",
+      "imageAlt": "Taupō yakınında Waikato River üzerindeki Huka Falls: yerli çalılık ve ağaç eğreltileriyle çevrili bir kaya çıkıntısının yanından akan geniş, açık mavi bir su akıntısı",
+      "intro": "Rotorua'dan Taupō'ya State Highway 5 üzerinden arabayla yaklaşık 83 km ve 1 saat 10 dakika sürer; günün geri kalanını yolda geçirecek kadar kısadır. Hepsini değil, tek bir büyük jeotermal alanda durun, sonra Huka Falls'ta bitirin. Bir geceniz varsa Waikite Valley'de kamp yapın; sıcak havuzlar kapınızın önünde olur.",
+      "sections": [
+        {
+          "heading": "Güzergâh, mesafe ve sürüş süresi",
+          "body": [
+            "Rotorua'dan güneye State Highway 5'e girin: Waimangu sapağından, Wai-O-Tapu'dan ve Waikite Valley yolundan geçer, Wairakei üzerinden Taupō'ya ulaşır. Bir harita uygulaması sizi bunun yerine State Highway 30 ve State Highway 1 üzerinden yönlendirebilir; bu yol yaklaşık 81 km ve birkaç dakika daha hızlıdır ama bu durakları kaçırır.",
+            "Aşağıdaki süreler duraksız arabayla verilmiştir, bu yüzden karavanla daha uzun hesaplayın. Yola çıkmadan önce yol çalışmaları için NZTA'nın Journey Planner'ına bakın."
+          ],
+          "tips": [
+            "Duraklar için SH5",
+            "Yaklaşık 83 km",
+            "Karavanla daha uzun"
+          ],
+          "table": {
+            "caption": "Yol üzerindeki ve yakınındaki duraklar, arabayla. Giriş ücretleri bir yetişkin içindir, 23 Aralık 2026'da okunmuştur. Ücretler sezona göre değişebilir.",
+            "head": [
+              "Durak",
+              "Mesafe ve süre",
+              "Yetişkin ücreti"
+            ],
+            "rows": [
+              [
+                "Waimangu Volcanic Valley",
+                "Rotorua'dan 26 km, 30 dk",
+                "$135'ten itibaren"
+              ],
+              [
+                "Te Ranga (Kerosene Creek)",
+                "Rotorua'dan 30 km, 40 dk",
+                "Ücret belirtilmemiş"
+              ],
+              [
+                "Wai-O-Tapu",
+                "Rotorua'dan 31 km, 30 dk",
+                "$51,56"
+              ],
+              [
+                "Waikite Valley sıcak havuzları",
+                "Rotorua'dan 35 km, 35 dk",
+                "$27,50"
+              ],
+              [
+                "Orakei Korako (yan güzergâh)",
+                "Rotorua'dan 68 km, 1 saat",
+                "$63"
+              ],
+              [
+                "Craters of the Moon",
+                "Taupō'dan 7 km, 10 dk",
+                "$16,78"
+              ],
+              [
+                "Huka Falls",
+                "Taupō'dan 7 km, 10 dk",
+                "Ücretsiz"
+              ],
+              [
+                "Aratiatia Rapids",
+                "Taupō'dan 13 km, 15 dk",
+                "Ücretsiz"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wai-O-Tapu mu Waimangu mu",
+          "body": [
+            "Renkler ve gayzer için Wai-O-Tapu'yu, daha uzun bir yürüyüş ve göl turu için Waimangu'yu seçin. Wai-O-Tapu 08.30 ile 16.30 arası açıktır, son giriş 15.00'tedir; yetişkin başına $51,56 ücretle, 5 ile 15 yaş arası çocuk için $18,94 ve aile için $126,26. Lady Knox Geyser 10.15'te tetiklenir, bu yüzden 09.45'e kadar varın. Yürüyüş yollarında gölge az ve su yoktur, bu yüzden önceden bir şişe doldurun.",
+            "Waimangu'nun tam yürüyüşü ve göl turu üç saat ya da daha fazla sürer, $135'ten başlar ve 08.30'dan itibaren açılır; son giriş 13.30'dadır. Yerler sınırlı olduğundan önceden rezerve edin. İkisinden biri için de Rotorua'dan erken çıkarsanız öğleden sonra Taupō için vaktiniz kalır."
+          ],
+          "tips": [
+            "Gayzer: 10.15",
+            "Waimangu: rezerve edin, 3 saat ayırın",
+            "Su şişenizi doldurun"
+          ]
+        },
+        {
+          "heading": "Yolda sıcak havuz keyfi",
+          "body": [
+            "Ücretli sıcak havuz için seçilecek yer Waikite Valley'dir; State Highway 5'ten ayrılır ve Wai-O-Tapu'ya yaklaşık 9 km uzaklıktadır. Havuzları 10.30 ile 20.00 arasında açıktır, son giriş 19.00'dadır. Ücretler yetişkin için $27,50, çocuk için $14,20, iki yetişkin ile iki çocuk için ise $73,50'dir. 25 ve 26 Aralık'ta ve 9 ile 23 Şubat 2027 arasında bakım nedeniyle kapalıdır.",
+            "Ücretsiz olan Te Ranga'dır, Kerosene Creek adıyla daha çok bilinir; tuvaletleri ve otoparkı olan, doğal olarak ılık bir deredir. Suya girmeden önce sıcaklığı kontrol edin. Taupō'da Spa Thermal Park, Otumuheke Stream sıcak havuzlarına erişim sağlar ve araç kapıları 20.00 ile 07.00 arası kilitlidir.",
+            "Herhangi bir jeotermal suda başınızı su üstünde tutun. Health New Zealand bunun, sıcak havuzlarda yaşayan bir amibin neden olduğu amipli menenjitten sizi koruyacağını söyler. <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">Sıcak havuzlar ve kaplıcalar rehberimizde</a> daha fazla sıcak havuz var."
+          ],
+          "tips": [
+            "Waikite: yetişkin $27,50",
+            "Kerosene Creek: sıcaklığı kontrol edin",
+            "Baş su üstünde"
+          ]
+        },
+        {
+          "heading": "Orakei Korako sapması",
+          "body": [
+            "Ana yoldan uzakta gayzerler, kaplıcalar, çamur havuzları ve bir mağara istiyorsanız Orakei Korako buna değer. Golden Springs'in 3 km güneyinde Tutukau Road'a sapın; Rotorua'dan Taupō'ya bu güzergâh toplam yaklaşık 104 km ve 1 saat 30 dakikalık sürüş tutar.",
+            "Giriş yetişkin için $63, çocuk için $25 ve aile için $152; göl boyunca kısa feribot yolculuğu dahildir. Feribot 08.00'den itibaren talep üzerine çalışır, karşıya son sefer 16.00'dadır ve rezervasyon gerekmez. Orakei Korako köpekleri kabul eder."
+          ],
+          "tips": [
+            "Toplamda yaklaşık 104 km",
+            "Feribot dahil, son sefer 16.00",
+            "Köpekler kabul edilir"
+          ]
+        },
+        {
+          "heading": "Taupō'ya varmadan önce: akıntılar, şelale ve kraterler",
+          "body": [
+            "Mümkünse varışınızı Aratiatia Rapids'e göre ayarlayın. Mercury, Ekim'den Mart'a kadar 10.00, 12.00, 14.00 ve 16.00'da, Nisan'dan Eylül'e kadar 16.00 seferi olmadan barajı açar ve kuru bir kanyon köpüklü suyla dolar. Seyir noktalarından izleyin ve akıntılardan her zaman uzak durun.",
+            "Huka Falls kolay olanıdır: seyir noktasına 10 dakikalık, 167 m'lik bir yürüyüş; köpekler kontrol altında olmak koşuluyla serbesttir. Craters of the Moon, buharlı arazide 45 dakikalık bir ahşap yürüyüş yoludur; 09.30 ile 17.00 arası açıktır, son giriş 16.00'dadır ve yetişkin başına $16,78."
+          ],
+          "tips": [
+            "Aratiatia: 10.00, 12.00, 14.00 ve 16.00",
+            "Huka Falls: ücretsiz",
+            "Craters: son giriş 16.00"
+          ]
+        },
+        {
+          "heading": "Yol boyunca ve Taupō'da nerede kamp yapılır",
+          "body": [
+            "Havuzlar ve sessizlik için Waikite Valley'de, dükkânlara ve göle yakın olmak için Taupō'da kamp yapın. Waikite'nin olanakları basittir ve telefon çekimi sınırlıdır; ücreti 20.00'ye kadar havuzları ve sabah erken sıcak havuz keyfini kapsar.",
+            "Taupō, Noel'den Ocak sonuna kadar dolar, bu yüzden rezerve edin. Rotorua'dan başlayıp önce orada bir gece geçirecekseniz, <a data-guide=\"camping-in-rotorua\">Rotorua'da kamp rehberimiz</a> parkları karşılaştırır, Taupō'da kamp rehberimiz ise göl ucunu kapsar."
+          ],
+          "tips": [
+            "Waikite: havuzlar dahil",
+            "Taupō'yu önceden rezerve edin",
+            "DeBretts: elektrikli alanlar"
+          ],
+          "table": {
+            "caption": "Fiyatlar iki yetişkin için geceliktir. Taupō fiyatları, her rezervasyon sayfasının 16 Şubat 2027 için 23 Aralık 2026'da gösterdiği fiyatlardır; Taupō TOP 10 o tarih için iki gece istiyordu. Waikite'nin fiyatları listelenen başlangıç fiyatlarıdır ve 9 ile 23 Şubat arasındaki kapanış döneminde geçerli değildir.",
+            "head": [
+              "Kamp",
+              "Elektriksiz",
+              "Elektrikli"
+            ],
+            "rows": [
+              [
+                "Waikite Valley (havuzlar dahil)",
+                "$65'ten itibaren",
+                "$76'dan itibaren"
+              ],
+              [
+                "Lake Taupō Holiday Resort",
+                "$53 ile $63 arası",
+                "$71 ile $74 arası"
+              ],
+              [
+                "Taupō TOP 10 Holiday Park",
+                "$55 ile $61 arası",
+                "$66 ile $74 arası"
+              ],
+              [
+                "Taupō DeBretts Spa Resort",
+                "Parka sorun",
+                "$90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Taupō yakınında serbest kamp",
+          "body": [
+            "<a data-guide=\"self-contained-campervan-green-warrant\">Sertifikalı kendi kendine yeterli</a> araçlar, Taupō District Council arazisinin çoğunda geceleyebilir; ancak kampa izin verilmeyen rezervlerde ve Ferry Road'da geceleyemez. Sertifikasız araçlar üç belediye alanıyla sınırlıdır ve kasabaya yakın olanı, Reid's Farm olarak bilinen Hipapatua Recreation Reserve'dür. Diğerleri Mangakino ve Whakamaru'dadır.",
+            "Herkes üç geceden sonra ayrılmak zorundadır ve ihlal $400'a mal olabilir. Vardığınızda tabelaları okuyun; ayrıntılar için <a data-guide=\"freedom-camping-taupo\">Taupō'da serbest kamp rehberimize</a> bakın."
+          ],
+          "tips": [
+            "En fazla üç gece",
+            "Diğer araçlar için Reid's Farm",
+            "$400 ceza"
+          ]
+        },
+        {
+          "heading": "KiwiCamping ile Rotorua'dan Taupō'ya planlama",
+          "body": [
+            "KiwiCamping, Rotorua ile Taupō arasındaki tatil parklarını, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanlarını</a> ve atık boşaltma istasyonlarını haritalar. Durakları sırayla ekleyin; yolculuk her iki durak arasındaki mesafeyi ve her biri için bir hava tahminini gösterir.",
+            "Bilet satmaz ve kapanışları takip etmez, bu yüzden parkları ve kamp alanlarını doğrudan rezerve edin ve Waikite'nin tarihlerini kontrol edin. Bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Sürüş sırasına göre duraklar",
+            "Her durakta hava tahmini",
+            "Doğrudan rezerve edin"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Rotorua'dan Taupō'ya arabayla ne kadar sürer?",
+          "Duraksız arabayla yaklaşık 1 saat 10 dakika; State Highway 5 üzerinde yaklaşık 83 km. Karavanla daha uzun hesaplayın; iki jeotermal durak istiyorsanız günün büyük kısmını ayırın."
+        ],
+        [
+          "Rotorua ile Taupō arasında neler görülür?",
+          "Waimangu Volcanic Valley, Wai-O-Tapu, Te Ranga'daki (Kerosene Creek) ılık dere, Waikite Valley sıcak havuzları ve bir sapmayla Orakei Korako. Taupō ucunda Aratiatia Rapids, Huka Falls ve Craters of the Moon vardır."
+        ],
+        [
+          "Rotorua'dan Taupō'ya otobüs var mı?",
+          "Evet. InterCity günlük seferler yapar; yaklaşık 1 saat 15 dakika sürer ve Rotorua'da 1167 Fenton Street'ten Taupō'da 30 Tongariro Street'teki i-SITE'ın önüne gider."
+        ],
+        [
+          "Rotorua ile Taupō arasında kamp yapılabilir mi?",
+          "Evet. Waikite Valley'de sıcak havuzlarının dahil olduğu bir kamp alanı vardır; iki kişi için geceliği $65'ten başlar. 9 ile 23 Şubat 2027 arasında bakım nedeniyle kapanır."
+        ],
+        [
+          "Rotorua'da mı Taupō'da mı kalmak daha iyi?",
+          "Jeotermal alanlar ve orman patikaları için Rotorua'da, göl ve güneye erken başlangıç için Taupō'da kalın. İki geceniz varsa ikisinde de birer gece geçirin."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesabı (23 Aralık 2026'da hesaplandı)"
+        },
+        {
+          "label": "Wai-O-Tapu: keşif ve biletler"
+        },
+        {
+          "label": "Waimangu: Full Waimangu Experience"
+        },
+        {
+          "label": "Waikite Valley: sıcak havuzlar"
+        },
+        {
+          "label": "Waikite Valley: kamp alanı"
+        },
+        {
+          "label": "Orakei Korako: ziyaret"
+        },
+        {
+          "label": "Craters of the Moon"
+        },
+        {
+          "label": "Mercury: Aratiatia hidroelektrik santrali"
+        },
+        {
+          "label": "DOC: Aratiatia Rapids seyir noktası yürüyüşü"
+        },
+        {
+          "label": "DOC: Huka Falls seyir noktası yürüyüşü"
+        },
+        {
+          "label": "DOC: Maunga Kākaramea döngüsü, Te Ranga (Kerosene Creek) ile birlikte"
+        },
+        {
+          "label": "Taupō District Council: Spa Thermal Park"
+        },
+        {
+          "label": "Health New Zealand: su etkinlikleri"
+        },
+        {
+          "label": "Taupō District Council: serbest kamp"
+        },
+        {
+          "label": "Lake Taupō Holiday Resort: rezervasyonlar"
+        },
+        {
+          "label": "Taupō TOP 10 Holiday Park: rezervasyonlar"
+        },
+        {
+          "label": "Taupō DeBretts Spa Resort: çevrimiçi rezervasyon"
+        },
+        {
+          "label": "InterCity: Rotorua'dan Taupō'ya otobüs"
         }
       ]
     }

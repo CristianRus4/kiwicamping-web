@@ -322,7 +322,9 @@
     "camping-in-nelson": "ネルソン周辺で浜辺、谷、湖の夜を組み合わせるなら、<a>KiwiCampingアプリ</a>が便利です。ホリデーパーク、DOCのキャンプ場、汚水廃棄場を1つの地図に表示し、立ち寄り先どうしの距離も確認できます。",
     "camping-in-whangarei": "Whangāreiのどちら側にするか決める前に、<a>KiwiCampingアプリ</a>でTutukaka Coast、Bream Bay、市内のキャンプ場を1つの地図で比べてみましょう。",
     "camping-in-te-anau": "町のパーク、マナポウリ、ミルフォード・ロード沿いのキャンプ場から選ぶなら、<a>KiwiCampingアプリ</a>ですべて地図に表示し、各地から次のフィヨルドランドの立ち寄り先までの運転距離も確認できます。",
-    "camping-in-twizel": "Ruataniwhaの湖畔サイトとWhite Horse Hillでの1泊を比べるなら、<a>KiwiCampingアプリ</a>で両方を1枚の地図に表示でき、Twizelでの立ち寄り先の間の移動も確認できます。"
+    "camping-in-twizel": "Ruataniwhaの湖畔サイトとWhite Horse Hillでの1泊を比べるなら、<a>KiwiCampingアプリ</a>で両方を1枚の地図に表示でき、Twizelでの立ち寄り先の間の移動も確認できます。",
+    "camping-in-dunedin": "海辺、半島、市外のどれにするか迷っても、<a>KiwiCampingアプリ</a>ならダニーデンの1枚の地図で各キャンプ場を見比べられます。",
+    "rotorua-to-taupo-drive-guide": "地熱スポットとタウポの宿泊先を<a>KiwiCampingアプリ</a>で順に並べると、各区間と到着先の天気予報が確認できます。"
   },
   "pages": {
     "support": {
@@ -46550,6 +46552,524 @@
         },
         {
           "label": "OpenStreetMapのOSRMによる経路（2026年12月23日に算出）"
+        }
+      ]
+    },
+    "camping-in-dunedin": {
+      "title": "ダニーデンのキャンプ2027：ホリデーパーク、半島のサイト、料金",
+      "description": "2027年のダニーデンのキャンプ。2人用テントサイトはオタゴ半島で50NZドルから、St Kildaのビーチ沿いで57NZドル、Waikouaitiは35NZドルから。DOC、フリーダムキャンプ、犬連れも解説。",
+      "region": "オタゴ",
+      "imageAlt": "オタゴ半島の丘から見た、オタゴ湾上流越しのダニーデン。手前に松の木、澄んだ空",
+      "intro": "街とサーフビーチを選ぶならSt KildaのDunedin Holiday Park、オタゴ半島の野生動物が目当てならPortobello Village Tourist Parkがおすすめです。大人2人のテントサイトは、2月の1泊でSt Kildaが57NZドル、Portobelloが50NZドルです。約40分北のWaikouaitiは、さらに安い35NZドルです。",
+      "sections": [
+        {
+          "heading": "ダニーデンのキャンプ場の選び方",
+          "body": [
+            "利便性ならSt Kilda、野生動物と静けさなら半島、料金を抑えるなら市外がおすすめです。Dunedin City Councilによると、市街地に<a data-guide=\"doc-campsites-new-zealand-guide\">DOCのキャンプ場</a>はないため、DOCを選ぶなら北へ車で向かうことになります。",
+            "以下の料金は大人2人の1泊分です。Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>は2027年2月16日の料金で、ほかは2026年12月23日に各パークまたはDOCが掲載していた料金です。変更される場合があります。所要時間はOctagonから車で走った場合です。"
+          ],
+          "tips": [
+            "St Kilda：街とビーチ",
+            "Portobello：半島の野生動物",
+            "Waikouaiti：海辺で安い"
+          ],
+          "table": {
+            "caption": "ダニーデンと周辺のキャンプ場。料金は大人2人の1泊分です。Lake Waiholaは1人あたりの料金のため、大人2人分を合計した金額です。",
+            "head": [
+              "キャンプ場",
+              "電源付き",
+              "電源なし",
+              "車で",
+              "犬"
+            ],
+            "rows": [
+              [
+                "Dunedin Holiday Park, St Kilda",
+                "69NZドル",
+                "57NZドル",
+                "約5km、車で10分",
+                "要事前相談"
+              ],
+              [
+                "Portobello Village Tourist Park",
+                "56NZドル",
+                "50NZドル",
+                "約19km、車で25分",
+                "リード着用で可"
+              ],
+              [
+                "Waikouaiti Beach Motor Camp",
+                "37NZドル",
+                "35NZドル",
+                "約43km、車で40分",
+                "キャンプ場に要確認"
+              ],
+              [
+                "Lake Waihola Holiday Park",
+                "50NZドル",
+                "48NZドル",
+                "約41km、車で35分",
+                "予約時に連絡"
+              ],
+              [
+                "DOC Trotters Gorge, Moeraki",
+                "なし",
+                "30NZドル",
+                "約66km、車で1時間",
+                "リード着用で可"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dunedin Holiday Park, St Kilda",
+          "body": [
+            "41 Victoria RoadのDunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>は、初めての訪問なら選びやすい1軒です。St Kilda Beachのそばで、Octagonから約5km、門の外にバス停があります。電源付きサイトと電源なしサイト、キャビン、ユニット、モーテル、共用キッチン、コインランドリー、無料のバーベキュー、汚水廃棄場（Dump Station）があります。",
+            "2027年2月16日の料金は、電源付きサイトが69NZドル、電源なしサイトが57NZドルで、2人用の小さなキャビンが112NZドル、テレビ付きキャビンが123NZドルでした。祝日は最低2泊からで、キャンセルはどの場合も30NZドルの手数料がかかります。",
+            "ペットは事前の相談があった場合のみ可です。客室や建物には入れず、自分の車かトレーラーの中で寝かせる決まりのため、犬連れなら到着前に電話しましょう。"
+          ],
+          "tips": [
+            "St Kilda Beachのすぐそば",
+            "門の前からバスで市内へ",
+            "祝日は最低2泊"
+          ]
+        },
+        {
+          "heading": "オタゴ半島のキャンプ",
+          "body": [
+            "Portobello Village Tourist Parkは、半島で計画の軸になるキャンプ場で、Portobello村のHereweka Street 27にある小さなパークです。電源付きサイトは最初の大人が34NZドル、追加の大人は1人22NZドルです。電源なしサイトは最初の大人が30NZドル、追加の大人は20NZドルです。子ども（5〜15歳）は電源付きが15NZドル、電源なしが13NZドルです。キャビンは2人用で110NZドルです。シャワーは料金に含まれ、キッチン、コインランドリー、汚水廃棄場もあります。",
+            "予約は早めにしましょう。パークは予約時に全額の支払いを求め、14日以内のキャンセルは1泊分がかかります。10月から3月のチェックインは午後1時から午後9時までです。夜のペンギンツアーに行くなら、通りがかりにチェックインしましょう。",
+            "Taiaroa HeadのRoyal Albatross Centreは、さらに約12km先です。1時間のAlbatross Classicツアーは大人は71.55NZドルから、子ども（5〜17歳）は15.78NZドルからで、予約しておくのがおすすめです。この辺りでは<a data-guide=\"freedom-camping-new-zealand-guide\">フリーダムキャンプ</a>を当てにしないでください。自治体が半島に区域を設けており、キャンプできるのは認可を受けたホリデーパークだけです。"
+          ],
+          "tips": [
+            "Portobello：予約と支払いは事前に",
+            "アホウドリのツアーは71.55NZドルから",
+            "半島にはキャンプ禁止区域あり"
+          ]
+        },
+        {
+          "heading": "北と南にある安いキャンプ場",
+          "body": [
+            "Waikouaiti Beach Motor Campはお得な選択肢です。電源付きサイトは2人で37NZドル、電源なしは35NZドル、キャビンは73NZドルからです。Waikouaitiの Beach Streetの突き当たりにあり、白い砂浜まで徒歩5分、キッチン、コインランドリー、遊び場、<a data-guide=\"camping-wastewater-rubbish-new-zealand\">汚水廃棄場</a>があります。予約はウェブサイトのフォームから送ると、キャンプ場が料金を返信してくれます。クライストチャーチから南下して、翌朝に街を訪ねたい人に向いています。",
+            "市の南、空港の先にあるLake Waihola <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>は、電源付きサイトが1人25NZドル、電源なしが24NZドル、キャビンは90NZドルからです。早朝便の前の最後の夜や、南へ向かう道中に向いています。犬は登録とワクチン接種が必要で、証明も求められます。キャビンには入れません。",
+            "DOCのTrotters Gorge Campsiteは、Moerakiの南にあり、自然林に囲まれたテントサイトが10か所と、川沿いの遊歩道が2本あります。料金は大人1人15NZドル、子ども1人7.50NZドルで、予約が必要です。焚き火は禁止で、冬は車両用のゲートが閉まります。自治体はBrighton、Taieri Mouth、Middlemarchのキャンプ場とMosgielのキャラバンパークも挙げているため、料金は電話で確認しましょう。"
+          ],
+          "tips": [
+            "Waikouaiti：電源なしで2人35NZドル",
+            "Waihola：空港に近くて便利",
+            "Trotters Gorge：先に予約"
+          ]
+        },
+        {
+          "heading": "ダニーデンのフリーダムキャンプ",
+          "body": [
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">フリーダムキャンプ</a>が合法なのは、適した車両か適した場所の場合だけです。トイレと給排水タンクを備えた、セルフコンテインド認証の車両なら、自治体の砂利敷きまたは舗装の駐車用地の大半で、同じ場所に2泊まで泊まれ、午前8時30分までに出発します。認証がない場合は、Warrington Domain、Ocean View Recreation Reserve、そして11月1日から4月30日まではThomas Burns Streetの駐車場の3か所です。テントが認められるのはWarringtonだけで、正午までに出発します。",
+            "到着したら標識を確認し、埋まりやすいので第2候補も考えておきましょう。自治体は最大800NZドルの罰金を警告しています。詳しくは<a data-guide=\"freedom-camping-dunedin-2026\">ダニーデンのフリーダムキャンプ</a>のガイドで解説しています。"
+          ],
+          "tips": [
+            "同じ場所は2泊まで",
+            "テントはWarringtonのみ",
+            "焚き火禁止"
+          ]
+        },
+        {
+          "heading": "キャンプ場から行くダニーデンの見どころ",
+          "body": [
+            "まずは無料の博物館から。Toitū Otago Settlers Museumは毎日午前10時から午後5時まで開いており、入場無料です。Tūhura Otago Museumはニュージーランド居住者は無料で、18歳以上の海外からの訪問者は展示室が20NZドルからです。",
+            "Tunnel Beachは歩いておきたい散策路で、往復2.6km、所要約1時間、急な坂道と掘られたトンネルを抜けて小さな浜に出ます。駐車場は街から15分、キャンピングカーは無料で、9月から3月は午前8時から午後9時まで開き、夏は混みます。犬は不可です。アシカには、その場でも半島のビーチでも20m以上離れましょう。",
+            "Portobelloから約9kmのLarnach Castleは、城と庭園で大人50NZドル、庭園だけなら25NZドルです。1日ごとの詳しい順序は<a data-guide=\"dunedin-3-days-campervan\">ダニーデン3日間</a>のガイドで紹介しています。"
+          ],
+          "tips": [
+            "Toitū：無料",
+            "Tunnel Beach：所要1時間",
+            "アシカから20m"
+          ]
+        },
+        {
+          "heading": "ビーチと海水浴",
+          "body": [
+            "St ClairかSt Kildaでは、旗の間で泳ぎましょう。自治体によると、夏のあいだライフガードが見守っています。南西のBrightonと北のWarringtonも、混雑期か夏にライフガードがいます。TomahawkとSmaillsは、家族の海水浴よりも散策や野生動物の観察に向いています。",
+            "海が冷たすぎるなら、ビーチ南端のSt Clair Hot Salt Water Poolが28℃に温められています。料金は大人9.20NZドル、子ども4.30NZドル、家族19.80NZドルです。シーズンは2027年4月11日までで、サーフィン大会のため2027年3月11日から23日は遊泳できません。",
+            "小さな子ども連れで穏やかな水辺なら、半島へ向かう湾沿いの道にあるMacandrew Bayがおすすめです。小さく、風を避けられ、浅い入り江です。"
+          ],
+          "tips": [
+            "ライフガード：St ClairとSt Kilda",
+            "海水プール：28℃",
+            "小さな子どもにはMacandrew Bay"
+          ]
+        },
+        {
+          "heading": "天気、滞在日数、アクセス",
+          "body": [
+            "3泊を計画し、夜の冷え込みに備えましょう。ダニーデンの夏は穏やかで、平均の最高気温と最低気温は、1月が18.9℃と11.6℃、2月が18.7℃と11.5℃、3月が17.6℃と10.2℃で、降水量は月54〜71mmです。4月は15.4℃と8.2℃に下がります。電源なしサイトで泊まるなら、暖かい寝袋があると安心です。",
+            "クライストチャーチから車で約360km、5時間で、キャンピングカーならもっとかかります。立ち寄り先はクライストチャーチからダニーデンのガイドで紹介しています。西へ進むなら<a data-guide=\"dunedin-to-queenstown-drive-guide\">ダニーデンからクイーンズタウンのガイド</a>、南へ進むならカトリンズを抜けるSouthern Scenic Routeを使いましょう。"
+          ],
+          "tips": [
+            "3泊",
+            "2月も暖かい重ね着",
+            "クライストチャーチから約5時間"
+          ]
+        },
+        {
+          "heading": "KiwiCampingでダニーデンを計画",
+          "body": [
+            "KiwiCampingは、ダニーデン周辺のホリデーパークと<a data-guide=\"doc-campsites-new-zealand-guide\">DOCのキャンプ場</a>を地図に表示し、設備とキャンピングカー向けのフィルターもあります。ダニーデンの拠点と次の夜を旅行の立ち寄り先に加えると、その間の距離と各地の天気予報が分かります。",
+            "予約の受付や自治体の条例の表示はしません。予約はパークかDOCに直接しましょう。<a data-guide=\"freedom-camping-new-zealand-guide\">フリーダムキャンプ</a>は標識を確認してください。iPhone向けのアプリです。"
+          ],
+          "tips": [
+            "走る順に立ち寄り先",
+            "立ち寄り先ごとの天気予報",
+            "予約はパークへ"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "ダニーデンでキャンプするならどこがいい？",
+          "街とビーチならSt KildaのDunedin Holiday Parkです。野生動物と静かな夜ならオタゴ半島のPortobello Village Tourist Park。街に出やすく、ビーチ沿いで安く泊まるなら、約40分北のWaikouaiti Beach Motor Campです。"
+        ],
+        [
+          "ダニーデンのキャンプ料金は？",
+          "大人2人で、Dunedin Holiday Parkは2027年2月16日の料金が電源なし57NZドル、電源付き69NZドルでした。Portobelloは電源なし50NZドル、電源付き56NZドル、Waikouaitiは電源なし35NZドル、電源付き37NZドルです。DOCのTrotters Gorgeは30NZドルです。"
+        ],
+        [
+          "ダニーデンでフリーダムキャンプはできますか？",
+          "はい、ただし条件があります。セルフコンテインド認証車は、自治体の舗装または砂利敷きの駐車用地の大半で、最長2泊できます。テントのフリーダムキャンプはWarrington Domainの指定区域だけで、認証のない車両は自治体の3か所が使えます。"
+        ],
+        [
+          "ダニーデンには何日必要ですか？",
+          "ほとんどの人には3泊が合います。1日目は街、2日目はオタゴ半島、3日目はTunnel Beachと海岸です。最後の日を省けば2泊でも回れます。"
+        ],
+        [
+          "ダニーデンに犬連れで泊まれるキャンプ場はありますか？",
+          "はい。Portobello Village Tourist Parkは、リードをつけた犬を受け入れています。Dunedin Holiday Parkは事前の相談があるときだけペットを受け入れ、犬は自分の車で寝かせます。Lake Waiholaは、予約時にパークへ伝えれば、しつけのできた犬を受け入れます。"
+        ],
+        [
+          "ダニーデンはいつ行くのがいい？",
+          "12月から3月がいちばん暖かい時期です。2月の日中は平均約19℃なので、夏でも暖かい重ね着を持っていきましょう。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Dunedin Holiday Park：オンライン予約"
+        },
+        {
+          "label": "Dunedin Holiday Park：利用規約"
+        },
+        {
+          "label": "Portobello Village Tourist Park：宿泊と料金"
+        },
+        {
+          "label": "Portobello Village Tourist Park：FAQ"
+        },
+        {
+          "label": "Waikouaiti Beach Motor Camp：宿泊と料金"
+        },
+        {
+          "label": "Lake Waihola Holiday Park：料金"
+        },
+        {
+          "label": "DOC：Trotters Gorge Campsite"
+        },
+        {
+          "label": "Dunedin City Council：フリーダムキャンプ"
+        },
+        {
+          "label": "Dunedin City Council：ダニーデンでキャンプできる場所（パンフレット）"
+        },
+        {
+          "label": "Dunedin City Council：ダニーデン周辺のビーチ"
+        },
+        {
+          "label": "Dunedin City Council：St Clair Hot Salt Water Pool"
+        },
+        {
+          "label": "DOC：Tunnel Beach Walk"
+        },
+        {
+          "label": "DOC：ニュージーランドアシカを見かけたときの対応"
+        },
+        {
+          "label": "Royal Albatross Centre：Albatross Classic"
+        },
+        {
+          "label": "Larnach Castle：料金"
+        },
+        {
+          "label": "Toitū Otago Settlers Museum：訪問プラン"
+        },
+        {
+          "label": "Tūhura Otago Museum：海外からの訪問者の料金"
+        },
+        {
+          "label": "NIWA：1991〜2020年の気候平年値"
+        },
+        {
+          "label": "OpenStreetMapデータに基づくOSRMのルート計算（2026年12月23日算出）"
+        }
+      ]
+    },
+    "rotorua-to-taupo-drive-guide": {
+      "title": "ロトルアからタウポへのドライブ2027：83km、所要時間、立ち寄り先とキャンプ",
+      "description": "ロトルアからタウポまでは国道5号線で約83km、車で1時間10分ほどです。Wai-O-Tapu、Waikite Valley、Orakei Korako、Huka Fallsの入場料と、2人で泊まれるキャンプ場も紹介します。",
+      "region": "北島中部",
+      "imageAlt": "タウポ近郊のワイカト川にかかるHuka Falls。突き出た岩の脇を淡いブルーの水が幅広く勢いよく流れ、上には原生林とシダが茂る",
+      "intro": "ロトルアからタウポ（Taupō）までは国道5号線で約83km、車で1時間10分ほどです。道中で1日を過ごせるほど短い距離なので、地熱パークは全部ではなく1か所に絞り、最後にHuka Fallsへ向かいましょう。1泊できるなら、Waikite Valleyでキャンプすれば温泉プールがすぐそばです。",
+      "sections": [
+        {
+          "heading": "ルートと距離、運転時間",
+          "body": [
+            "ロトルアから国道5号線を南へ進みます。Waimanguへの分岐、Wai-O-Tapu、Waikite Valleyへの道を通り、Wairakeiを抜けてタウポに入ります。地図アプリは国道30号線と国道1号線を案内する場合があり、距離は約81kmで数分早いものの、これらの立ち寄り先は通りません。",
+            "下の時間は立ち寄りなしで車を運転した場合なので、キャンピングカーではもう少し長めに見込みましょう。出発前にNZTA（NZ交通局）のJourney Plannerで道路工事を確認しておくと安心です。"
+          ],
+          "tips": [
+            "立ち寄りは国道5号線で",
+            "約83km",
+            "キャンピングカーならさらに長め"
+          ],
+          "table": {
+            "caption": "道沿いと近くの立ち寄り先（車の場合）。入場料は大人1人分で、2026年12月23日時点です。料金は季節によって変わる場合があります。",
+            "head": [
+              "立ち寄り先",
+              "距離と時間",
+              "大人料金"
+            ],
+            "rows": [
+              [
+                "Waimangu Volcanic Valley",
+                "ロトルアから26km、30分",
+                "135NZドルから"
+              ],
+              [
+                "Te Ranga（Kerosene Creek）",
+                "ロトルアから30km、40分",
+                "料金の記載なし"
+              ],
+              [
+                "Wai-O-Tapu",
+                "ロトルアから31km、30分",
+                "51.56NZドル"
+              ],
+              [
+                "Waikite Valleyの温泉プール",
+                "ロトルアから35km、35分",
+                "27.50NZドル"
+              ],
+              [
+                "Orakei Korako（寄り道）",
+                "ロトルアから68km、1時間",
+                "63NZドル"
+              ],
+              [
+                "Craters of the Moon",
+                "タウポから7km、10分",
+                "16.78NZドル"
+              ],
+              [
+                "Huka Falls",
+                "タウポから7km、10分",
+                "無料"
+              ],
+              [
+                "Aratiatia Rapids",
+                "タウポから13km、15分",
+                "無料"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wai-O-TapuかWaimangu",
+          "body": [
+            "色彩と間欠泉ならWai-O-Tapu、長く歩いて湖のクルーズも楽しむならWaimanguがおすすめです。Wai-O-Tapuの営業時間は午前8時30分から午後4時30分、最終入場は午後3時で、大人は51.56NZドル、子ども（5〜15歳）は18.94NZドル、ファミリーは126.26NZドルです。Lady Knox Geyserは午前10時15分に噴出するので、午前9時45分までに着きましょう。日陰が少なく、遊歩道に水場もないため、先にボトルに水を入れておくのがおすすめです。",
+            "Waimanguのフルコースは散策とクルーズで3時間以上かかり、料金は135NZドルからです。午前8時30分から入場でき、最終入場は午後1時30分です。定員があるため、事前に予約しましょう。どちらもロトルアを早めに出れば、午後はタウポに充てられます。"
+          ],
+          "tips": [
+            "間欠泉：午前10時15分",
+            "Waimangu：要予約、所要3時間",
+            "水筒に水を入れておく"
+          ]
+        },
+        {
+          "heading": "道中の温泉",
+          "body": [
+            "有料で入るならWaikite Valleyがおすすめです。国道5号線から入り、Wai-O-Tapuから約9kmです。プールは午前10時30分から午後8時まで、最終入場は午後7時で、大人27.50NZドル、子ども14.20NZドル、大人2人と子ども2人で73.50NZドルです。12月25日と26日は休みで、2027年2月9日から23日はメンテナンスのため閉まります。",
+            "無料で入れるのは、Kerosene Creekの名で知られるTe Rangaです。自然に温まった小川で、トイレと駐車場があります。入る前に温度を確認しましょう。タウポではSpa Thermal ParkからOtumuheke Streamの温泉プールに入れ、車両用ゲートは午後8時から午前7時まで施錠されます。",
+            "地熱の湯では、頭を水面より上に出しておきましょう。Health New Zealand（ニュージーランド保健省）によると、そうすれば温泉に生息するアメーバが原因のアメーバ性髄膜炎を防げます。ほかの温泉は<a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">温泉プールとホットスプリングのガイド</a>で紹介しています。"
+          ],
+          "tips": [
+            "Waikite：大人27.50NZドル",
+            "Kerosene Creek：温度を確認",
+            "頭は水面の上に"
+          ]
+        },
+        {
+          "heading": "Orakei Korakoへの寄り道",
+          "body": [
+            "間欠泉、温泉、泥のプール、洞窟を幹線道路から離れて楽しみたいなら、Orakei Korakoは寄る価値があります。Golden Springsの3km南でTutukau Roadに入ります。ロトルアからタウポまで通して走ると約104km、運転時間は1時間30分ほどです。",
+            "入場料は大人63NZドル、子ども25NZドル、ファミリー152NZドルで、湖を渡る短いフェリーも含まれます。フェリーは需要に応じて午前8時から運航し、最終便は午後4時で、予約は不要です。犬も入園できます。"
+          ],
+          "tips": [
+            "合計で約104km",
+            "フェリー込み、最終便は午後4時",
+            "犬もOK"
+          ]
+        },
+        {
+          "heading": "タウポの手前：急流、滝、クレーター",
+          "body": [
+            "できればAratiatia Rapidsの放流に合わせて着きましょう。Mercuryは、10月から3月は午前10時、正午、午後2時、午後4時にダムを開け、4月から9月は午後4時の放流がありません。乾いていた峡谷が白い急流で満たされます。展望台から見学し、急流には常に近づかないでください。",
+            "Huka Fallsは手軽で、展望台まで167m、徒歩10分です。犬はコントロールできれば連れて入れます。Craters of the Moonは蒸気の立ちのぼる地面を歩く板張りの遊歩道で45分、午前9時30分から午後5時まで、最終入場は午後4時、大人16.78NZドルです。"
+          ],
+          "tips": [
+            "Aratiatia：午前10時、正午、午後2時、午後4時",
+            "Huka Falls：無料",
+            "Craters：最終入場は午後4時"
+          ]
+        },
+        {
+          "heading": "道沿いとタウポのキャンプ場",
+          "body": [
+            "温泉と静けさならWaikite Valley、店や湖に近いのはタウポで、それぞれキャンプできます。Waikiteは設備が基本的で、携帯電話の電波も限られます。料金には午後8時までのプール利用と、朝一番の入浴が含まれます。",
+            "タウポはクリスマスから1月末まで混み合うので、予約しましょう。ロトルアで先に1泊するなら、<a data-guide=\"camping-in-rotorua\">ロトルアのキャンプガイド</a>でホリデーパークを比べられます。湖側については、タウポのキャンプガイドで紹介しています。"
+          ],
+          "tips": [
+            "Waikite：プール込み",
+            "タウポは早めに予約",
+            "DeBretts：電源付きサイト"
+          ],
+          "table": {
+            "caption": "料金は2人1泊分です。タウポの料金は、2027年2月16日の宿泊について2026年12月23日に各予約ページで表示された額で、Taupō TOP 10は2泊からの条件でした。Waikiteは掲載されている最低料金で、2月9日から23日の休業期間には適用されません。",
+            "head": [
+              "キャンプ場",
+              "電源なし",
+              "電源付き"
+            ],
+            "rows": [
+              [
+                "Waikite Valley（プール込み）",
+                "65NZドルから",
+                "76NZドルから"
+              ],
+              [
+                "Lake Taupō Holiday Resort",
+                "53NZドル〜63NZドル",
+                "71NZドル〜74NZドル"
+              ],
+              [
+                "Taupō TOP 10 Holiday Park",
+                "55NZドル〜61NZドル",
+                "66NZドル〜74NZドル"
+              ],
+              [
+                "Taupō DeBretts Spa Resort",
+                "パークに要問い合わせ",
+                "90NZドル"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "タウポ近郊のフリーダムキャンプ",
+          "body": [
+            "<a data-guide=\"self-contained-campervan-green-warrant\">セルフコンテインド認証</a>の車両は、Taupō District Councilの土地の大半で一晩過ごせますが、保護区とFerry Roadではキャンプが認められていません。認証のない車両は自治体の3か所に限られ、町に近いのはReid's Farmの名で知られるHipapatua Recreation Reserveです。残りはMangakinoとWhakamaruにあります。",
+            "3泊したら全員が移動する決まりで、違反すると400NZドルの罰金になる場合があります。到着したら標識を確認し、詳しくは<a data-guide=\"freedom-camping-taupo\">タウポのフリーダムキャンプのガイド</a>をご覧ください。"
+          ],
+          "tips": [
+            "最長3泊",
+            "認証のない車両はReid's Farm",
+            "罰金400NZドル"
+          ]
+        },
+        {
+          "heading": "KiwiCampingでロトルアからタウポを計画",
+          "body": [
+            "KiwiCampingには、ロトルアとタウポの間のホリデーパーク、<a data-guide=\"doc-campsites-new-zealand-guide\">DOCのキャンプ場</a>、汚水廃棄場（Dump Station）が載っています。立ち寄り先を順に追加すると、各区間の距離と、それぞれの天気予報が表示されます。",
+            "チケットの販売や閉鎖情報の追跡はしないので、ホリデーパークとキャンプ場は直接予約し、Waikiteの日程も確認しましょう。iPhone向けのアプリです。"
+          ],
+          "tips": [
+            "立ち寄り先を走る順に",
+            "各立ち寄り先の天気予報",
+            "直接予約"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "ロトルアからタウポまで車でどのくらいかかりますか？",
+          "立ち寄りなしで1時間10分ほどで、国道5号線の約83kmです。キャンピングカーならもっとかかり、地熱スポットを2か所回るなら1日の大半を見込みましょう。"
+        ],
+        [
+          "ロトルアとタウポの間には何がありますか？",
+          "Waimangu Volcanic Valley、Wai-O-Tapu、Te Ranga（Kerosene Creek）の温かい小川、Waikite Valleyの温泉プールがあり、寄り道ならOrakei Korakoもあります。タウポ側にはAratiatia Rapids、Huka Falls、Craters of the Moonがあります。"
+        ],
+        [
+          "ロトルアからタウポへバスはありますか？",
+          "はい、InterCityが毎日運行していて、所要は約1時間15分です。ロトルアのFenton Street 1167から、タウポのTongariro Street 30にあるi-SITE（観光案内所）の前まで走ります。"
+        ],
+        [
+          "ロトルアとタウポの間でキャンプできますか？",
+          "はい。Waikite Valleyにはキャンプ場があり、温泉プール付きで2人1泊65NZドルからです。2027年2月9日から23日はメンテナンスで休業します。"
+        ],
+        [
+          "ロトルアとタウポ、どちらに泊まるのがよいですか？",
+          "地熱パークや森の遊歩道ならロトルア、湖と南への早い出発ならタウポがおすすめです。2泊できるなら、1泊ずつ泊まりましょう。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMapのデータを使ったOSRMのルート検索（2026年12月23日に計算）"
+        },
+        {
+          "label": "Wai-O-Tapu：見どころとチケット"
+        },
+        {
+          "label": "Waimangu：Full Waimangu Experience"
+        },
+        {
+          "label": "Waikite Valley：温泉プール"
+        },
+        {
+          "label": "Waikite Valley：キャンプ場"
+        },
+        {
+          "label": "Orakei Korako：訪問案内"
+        },
+        {
+          "label": "Craters of the Moon"
+        },
+        {
+          "label": "Mercury：Aratiatia水力発電所"
+        },
+        {
+          "label": "DOC：Aratiatia Rapids Lookout Walk"
+        },
+        {
+          "label": "DOC：Huka Falls Lookout Walk"
+        },
+        {
+          "label": "DOC：Maunga Kākaramea周回コース、Te Ranga（Kerosene Creek）を含む"
+        },
+        {
+          "label": "Taupō District Council：Spa Thermal Park"
+        },
+        {
+          "label": "Health New Zealand：水のアクティビティ"
+        },
+        {
+          "label": "Taupō District Council：フリーダムキャンプ"
+        },
+        {
+          "label": "Lake Taupō Holiday Resort：予約"
+        },
+        {
+          "label": "Taupō TOP 10 Holiday Park：予約"
+        },
+        {
+          "label": "Taupō DeBretts Spa Resort：オンライン予約"
+        },
+        {
+          "label": "InterCity：ロトルアからタウポへのバス"
         }
       ]
     }

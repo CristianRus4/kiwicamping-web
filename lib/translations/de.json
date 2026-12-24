@@ -351,7 +351,9 @@
     "camping-in-nelson": "Um eine Nacht am Strand, im Tal oder am See rund um Nelson einzuplanen, zeigt dir die <a>KiwiCamping-App</a> Holiday Parks, DOC-Campingplätze und Entsorgungsstationen auf einer Karte, mit der Entfernung zwischen deinen Stopps.",
     "camping-in-whangarei": "Vergleiche die Camps an der Tutukaka Coast, an der Bream Bay und in der Stadt auf einer Karte in der <a>KiwiCamping App</a>, bevor du dich für eine Seite von Whangārei entscheidest.",
     "camping-in-te-anau": "Um zwischen einem Park im Ort, Manapouri und einem Camp an der Milford Road zu wählen, zeigt die <a>KiwiCamping-App</a> alle auf der Karte, mit der Fahrt von jedem zu deinem nächsten Stopp in Fiordland.",
-    "camping-in-twizel": "Um einen Platz am See bei Ruataniwha gegen eine Nacht am White Horse Hill abzuwägen, zeigt die <a>KiwiCamping-App</a> beide auf einer Karte, samt der Fahrt zwischen deinen Stopps in Twizel."
+    "camping-in-twizel": "Um einen Platz am See bei Ruataniwha gegen eine Nacht am White Horse Hill abzuwägen, zeigt die <a>KiwiCamping-App</a> beide auf einer Karte, samt der Fahrt zwischen deinen Stopps in Twizel.",
+    "camping-in-dunedin": "Die Wahl zwischen einer Nacht am Strand, auf der Halbinsel oder außerhalb der Stadt fällt leichter, wenn die <a>KiwiCamping-App</a> jeden Platz auf einer Karte von Dunedin zeigt.",
+    "rotorua-to-taupo-drive-guide": "Bring deinen geothermischen Stopp und deine Nacht in Taupō in der <a>KiwiCamping App</a> in die richtige Reihenfolge, um jede Etappe und die Vorhersage am Ziel zu sehen."
   },
   "pages": {
     "support": {
@@ -46579,6 +46581,524 @@
         },
         {
           "label": "OSRM-Routenberechnung auf OpenStreetMap (berechnet am 23. Dezember 2026)"
+        }
+      ]
+    },
+    "camping-in-dunedin": {
+      "title": "Camping in Dunedin 2027: Holiday Parks, Otago Peninsula, Preise",
+      "description": "Camping in Dunedin 2027: Zeltplätze für zwei ab 50 NZD auf der Otago Peninsula und 57 NZD am Strand von St Kilda, Waikouaiti ab 35 NZD, DOC, Freedom Camping und Hunde.",
+      "region": "Otago",
+      "imageAlt": "Dunedin, vom Hügel der Otago Peninsula über den oberen Otago Harbour gesehen, mit Kiefern im Vordergrund und klarem Himmel",
+      "intro": "Campe im Dunedin Holiday Park in St Kilda, wenn du die Stadt und einen Surfstrand willst, und im Portobello Village Tourist Park, wenn die Tierwelt der Otago Peninsula der Grund deiner Reise ist. Für zwei Erwachsene kostet ein Zeltplatz in St Kilda in einer Februarnacht 57 NZD und in Portobello 50 NZD. Waikouaiti, etwa 40 Minuten nördlich, ist mit 35 NZD noch günstiger.",
+      "sections": [
+        {
+          "heading": "Welchen Campingplatz in Dunedin wählen",
+          "body": [
+            "Übernachte in St Kilda für die Nähe zur Stadt, auf der Halbinsel für Tierwelt und Ruhe und außerhalb der Stadt für einen niedrigeren Preis. Laut Dunedin City Council gibt es im Stadtgebiet keine <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-Campingplätze</a> (DOC ist das Department of Conservation, Neuseelands Naturschutzbehörde), die DOC-Option liegt also eine Fahrt weiter nördlich.",
+            "Die Preise unten gelten für zwei Erwachsene pro Nacht. Beim Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> gelten sie für den 16. Februar 2027, bei den anderen sind es die Preise, die der jeweilige Park oder DOC am 23. Dezember 2026 angegeben hat, und sie können sich ändern. Die Fahrten sind mit dem Auto ab dem Octagon gerechnet."
+          ],
+          "tips": [
+            "St Kilda: Stadt und Strand",
+            "Portobello: Tierwelt der Halbinsel",
+            "Waikouaiti: günstiger, am Meer"
+          ],
+          "table": {
+            "caption": "Campingplätze in und um Dunedin, Preise für zwei Erwachsene pro Nacht. Lake Waihola berechnet pro Person, die Beträge sind deshalb zwei zusammengerechnete Erwachsene.",
+            "head": [
+              "Campingplatz",
+              "Mit Strom",
+              "Ohne Strom",
+              "Fahrt",
+              "Hunde"
+            ],
+            "rows": [
+              [
+                "Dunedin Holiday Park, St Kilda",
+                "69 NZD",
+                "57 NZD",
+                "Etwa 5 km, 10 Min.",
+                "Vorher absprechen"
+              ],
+              [
+                "Portobello Village Tourist Park",
+                "56 NZD",
+                "50 NZD",
+                "Etwa 19 km, 25 Min.",
+                "An der Leine"
+              ],
+              [
+                "Waikouaiti Beach Motor Camp",
+                "37 NZD",
+                "35 NZD",
+                "Etwa 43 km, 40 Min.",
+                "Beim Platz nachfragen"
+              ],
+              [
+                "Lake Waihola Holiday Park",
+                "50 NZD",
+                "48 NZD",
+                "Etwa 41 km, 35 Min.",
+                "Beim Buchen angeben"
+              ],
+              [
+                "DOC Trotters Gorge, Moeraki",
+                "Keine",
+                "30 NZD",
+                "Etwa 66 km, 1 Std.",
+                "An der Leine"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dunedin Holiday Park, St Kilda",
+          "body": [
+            "Der Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> an der 41 Victoria Road ist die einfache Wahl für den ersten Besuch: direkt am St Kilda Beach, etwa 5 km vom Octagon entfernt, mit einer Bushaltestelle vor dem Tor. Es gibt Stellplätze mit und ohne Strom, Cabins, Units und Motels, Gemeinschaftsküchen, eine Münzwäscherei, kostenlose Grillplätze und eine Entsorgungsstation.",
+            "Für den 16. Februar 2027 wurden ein Stellplatz mit Strom für 69 NZD, ein Stellplatz ohne Strom für 57 NZD, ein kleines Cabin für zwei für 112 NZD und ein Cabin mit TV für 123 NZD angezeigt. An Feiertagen gilt ein Mindestaufenthalt von zwei Nächten, und jede Stornierung kostet 30 NZD.",
+            "Haustiere sind nur nach Absprache erlaubt. Sie dürfen in keinen Raum und kein Gebäude und müssen in deinem Fahrzeug oder Anhänger schlafen, ruf also an, bevor du mit einem Hund ankommst."
+          ],
+          "tips": [
+            "Direkt am St Kilda Beach",
+            "Bus in die Stadt ab Tor",
+            "An Feiertagen mindestens zwei Nächte"
+          ]
+        },
+        {
+          "heading": "Camping auf der Otago Peninsula",
+          "body": [
+            "Der Portobello Village Tourist Park, ein kleiner Park an der 27 Hereweka Street im Dorf Portobello, ist der Campingplatz der Halbinsel, um den du planen solltest. Ein Stellplatz mit Strom kostet 34 NZD für den ersten Erwachsenen und 22 NZD für jeden weiteren, ein Stellplatz ohne Strom 30 NZD und 20 NZD, Kinder von 5 bis 15 Jahren zahlen 15 NZD mit Strom und 13 NZD ohne, ein Cabin für zwei kostet 110 NZD. Duschen sind inklusive, dazu gibt es eine Küche, eine Münzwäscherei und eine Entsorgungsstation.",
+            "Buch früh: Der Park verlangt bei der Buchung die volle Zahlung, und eine Stornierung innerhalb von 14 Tagen kostet eine Nacht. Von Oktober bis März ist der Check-in von 13 bis 21 Uhr möglich. Du willst zu einer Pinguintour am Abend? Check auf dem Weg dorthin ein.",
+            "Das Royal Albatross Centre am Taiaroa Head liegt etwa 12 km weiter draußen. Die einstündige Albatross Classic Tour kostet ab 71,55 NZD für Erwachsene und 15,78 NZD für Kinder von 5 bis 17 Jahren, und es lohnt sich zu buchen. Verlass dich hier nicht auf <a data-guide=\"freedom-camping-new-zealand-guide\">Freedom Camping</a> (kostenloses Übernachten außerhalb von Campingplätzen): Die Stadtverwaltung hat auf der Halbinsel Zonen ausgewiesen, in denen Campen nur auf lizenzierten Holiday Parks erlaubt ist."
+          ],
+          "tips": [
+            "Portobello: vorab buchen und zahlen",
+            "Albatross-Tour ab 71,55 NZD",
+            "Halbinsel mit Camping-Verbotszonen"
+          ]
+        },
+        {
+          "heading": "Günstigere Plätze im Norden und Süden",
+          "body": [
+            "Der Waikouaiti Beach Motor Camp ist die preiswerte Wahl: 37 NZD für zwei auf einem Stellplatz mit Strom und 35 NZD ohne Strom, dazu Cabins ab 73 NZD. Er liegt am Ende der Beach Street in Waikouaiti, fünf Gehminuten von einem weißen Sandstrand, mit Küche, Münzwäscherei, Spielplatz und <a data-guide=\"camping-wastewater-rubbish-new-zealand\">Entsorgungsstation</a>. Du buchst über ein Formular auf der Website, und der Platz bestätigt den Preis. Komm hierher, wenn du von Christchurch herunterfährst und am nächsten Morgen die Stadt besuchen willst.",
+            "Der Lake Waihola <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> südlich der Stadt hinter dem Flughafen kostet 25 NZD pro Person mit Strom und 24 NZD ohne Strom, Cabins gibt es ab 90 NZD. Er passt für eine letzte Nacht vor einem frühen Flug oder vor der Weiterfahrt nach Süden. Hunde müssen registriert und geimpft sein, mit Nachweis, und sind in den Cabins nicht erlaubt.",
+            "Der Trotters Gorge Campsite von DOC südlich von Moeraki hat 10 Zeltplätze im Busch mit zwei Wanderwegen am Fluss. Er kostet 15 NZD für Erwachsene und 7,50 NZD für Kinder, und du musst buchen. Lagerfeuer sind verboten, und das Fahrzeugtor ist im Winter geschlossen. Die Stadtverwaltung führt außerdem Campingplätze in Brighton, Taieri Mouth und Middlemarch und einen Caravanpark in Mosgiel auf: Ruf dort wegen der Preise an."
+          ],
+          "tips": [
+            "Waikouaiti: 35 NZD für zwei, ohne Strom",
+            "Waihola: praktisch für den Flughafen",
+            "Trotters Gorge: zuerst buchen"
+          ]
+        },
+        {
+          "heading": "Freedom Camping in Dunedin",
+          "body": [
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">Freedom Camping</a> ist hier nur mit dem richtigen Fahrzeug oder am richtigen Ort erlaubt. Ein zertifiziertes Self-contained-Fahrzeug (zertifiziert autark, mit fest eingebauter Toilette sowie Frisch- und Abwassertank) darf auf den meisten geschotterten oder asphaltierten städtischen Parkflächen zwei Nächte an einem Ort bleiben und muss bis 8:30 Uhr weg. Ohne Zertifikat hast du drei Plätze: Warrington Domain, Ocean View Recreation Reserve und vom 1. November bis 30. April den Parkplatz an der Thomas Burns Street. Zelte sind nur in Warrington erlaubt, dort musst du bis 12 Uhr weg.",
+            "Lies bei der Ankunft die Schilder und überleg dir einen zweiten Platz, denn diese Plätze füllen sich. Die Stadtverwaltung warnt vor Bußgeldern bis 800 NZD. Mehr dazu steht in unserem Ratgeber <a data-guide=\"freedom-camping-dunedin-2026\">Freedom Camping in Dunedin</a>."
+          ],
+          "tips": [
+            "Zwei Nächte an einem Ort",
+            "Zelte: nur Warrington",
+            "Kein Feuer"
+          ]
+        },
+        {
+          "heading": "Ausflüge in Dunedin vom Campingplatz aus",
+          "body": [
+            "Fang mit dem kostenlosen Museum auf der Liste an: Das Toitū Otago Settlers Museum ist täglich von 10 bis 17 Uhr geöffnet, der Eintritt ist frei. Das Tūhura Otago Museum ist für Einwohner Neuseelands kostenlos, internationale Besucher ab 18 Jahren zahlen für die Galerien ab 20 NZD.",
+            "Der Tunnel Beach ist die Wanderung, die du machen solltest: 2,6 km hin und zurück, etwa eine Stunde, über einen steilen Pfad und durch einen in den Fels gehauenen Tunnel zu einem kleinen Strand. Der Parkplatz liegt 15 Minuten von der Stadt entfernt, ist für Campervans kostenlos, von September bis März von 8 bis 21 Uhr geöffnet und im Sommer voll. Keine Hunde. Halte mindestens 20 m Abstand zu jedem Seelöwen, dort wie an den Stränden der Halbinsel.",
+            "Larnach Castle, etwa 9 km von Portobello entfernt, kostet 50 NZD für Erwachsene für Schloss und Gärten oder 25 NZD nur für die Gärten. Den Ablauf Tag für Tag findest du in unserem Ratgeber <a data-guide=\"dunedin-3-days-campervan\">Dunedin in 3 Tagen</a>."
+          ],
+          "tips": [
+            "Toitū: kostenlos",
+            "Tunnel Beach: eine Stunde einplanen",
+            "20 m Abstand zu Seelöwen"
+          ]
+        },
+        {
+          "heading": "Strände und Schwimmen",
+          "body": [
+            "Schwimm zwischen den Flaggen in St Clair oder St Kilda, wo laut Stadtverwaltung im Sommer Rettungsschwimmer Dienst tun. Auch Brighton im Südwesten und Warrington im Norden werden zu Stoßzeiten oder im Sommer überwacht. Tomahawk und Smaills sind zum Spazieren und zum Beobachten von Tieren da, nicht für ein Bad mit der Familie.",
+            "Wenn das Meer zu kalt ist: Am Südende des Strands liegt der St Clair Hot Salt Water Pool, auf 28 °C beheizt, für 9,20 NZD pro Erwachsenen, 4,30 NZD pro Kind und 19,80 NZD pro Familie. Die Saison dauert bis 11. April 2027, vom 11. bis 23. März 2027 ist das Becken wegen einer Surfveranstaltung zum Schwimmen geschlossen.",
+            "Du suchst ruhiges Wasser für kleine Kinder? Probier die Macandrew Bay an der Uferstraße zur Halbinsel: kurz, geschützt und flach."
+          ],
+          "tips": [
+            "Rettungsschwimmer: St Clair und St Kilda",
+            "Salzwasserbecken: 28 °C",
+            "Macandrew Bay für die Kleinen"
+          ]
+        },
+        {
+          "heading": "Wetter, Aufenthaltsdauer und Anreise",
+          "body": [
+            "Plane drei Nächte ein und pack für kühle Abende ein. Der Sommer in Dunedin ist mild: Im Januar liegt der Durchschnitt bei 18,9 °C Höchst- und 11,6 °C Tiefsttemperatur, im Februar bei 18,7 °C und 11,5 °C und im März bei 17,6 °C und 10,2 °C, bei 54 bis 71 mm Regen im Monat. Im April sinken die Werte auf 15,4 °C und 8,2 °C. Wer auf einem Stellplatz ohne Strom campt, braucht einen warmen Schlafsack.",
+            "Von Christchurch sind es etwa 360 km und 5 Stunden mit dem Auto, im Campervan länger, und unser Ratgeber von Christchurch nach Dunedin nennt die Stopps. Für die Weiterfahrt nach Westen hilft der <a data-guide=\"dunedin-to-queenstown-drive-guide\">Ratgeber von Dunedin nach Queenstown</a>, für die Fahrt nach Süden die Southern Scenic Route durch die Catlins."
+          ],
+          "tips": [
+            "Drei Nächte",
+            "Warme Schichten im Februar",
+            "Etwa 5 Stunden ab Christchurch"
+          ]
+        },
+        {
+          "heading": "Dunedin in KiwiCamping planen",
+          "body": [
+            "KiwiCamping zeigt Holiday Parks und <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-Campingplätze</a> rund um Dunedin auf der Karte, mit Ausstattung und Filtern für den Zugang mit Campervans. Füge deine Basis in Dunedin und die nächste Nacht als Stopps zu einer Reise hinzu, dann siehst du die Entfernung dazwischen und eine Vorhersage für jeden Stopp.",
+            "Die App nimmt keine Buchungen an und zeigt keine Satzungen der Stadtverwaltung, also buch beim Park oder bei DOC und achte bei <a data-guide=\"freedom-camping-new-zealand-guide\">Freedom Camping</a> auf die Schilder. Es ist eine iPhone-App."
+          ],
+          "tips": [
+            "Stopps in Fahrtreihenfolge",
+            "Vorhersage an jedem Stopp",
+            "Beim Park buchen"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Wo campt man am besten in Dunedin?",
+          "Für die Stadt und den Strand: Dunedin Holiday Park in St Kilda. Für Tierwelt und eine ruhigere Nacht: Portobello Village Tourist Park auf der Otago Peninsula. Für einen günstigeren Aufenthalt am Strand mit der Stadt in Reichweite: Waikouaiti Beach Motor Camp, etwa 40 Minuten nördlich."
+        ],
+        [
+          "Was kostet Camping in Dunedin?",
+          "Für zwei Erwachsene kostete der Dunedin Holiday Park am 16. Februar 2027 ohne Strom 57 NZD und mit Strom 69 NZD. Portobello führt 50 NZD ohne Strom und 56 NZD mit Strom auf, Waikouaiti 35 NZD und 37 NZD. Trotters Gorge von DOC kostet 30 NZD."
+        ],
+        [
+          "Ist Freedom Camping in Dunedin erlaubt?",
+          "Ja, mit Einschränkungen. Zertifizierte Self-contained-Fahrzeuge dürfen auf den meisten asphaltierten oder geschotterten städtischen Parkflächen bis zu zwei Nächte bleiben. Zelte dürfen nur im markierten Bereich der Warrington Domain frei campen, und Fahrzeuge ohne Self-contained-Zertifikat haben drei städtische Plätze."
+        ],
+        [
+          "Wie viele Tage braucht man in Dunedin?",
+          "Drei Nächte passen für die meisten: ein Tag für die Stadt, einer für die Otago Peninsula und einer für Tunnel Beach und die Küste. Zwei Nächte gehen auch, wenn du die letzte streichst."
+        ],
+        [
+          "Gibt es in Dunedin einen Campingplatz für Hunde?",
+          "Ja. Der Portobello Village Tourist Park erlaubt Hunde an der Leine. Der Dunedin Holiday Park nimmt Haustiere nur nach vorheriger Absprache, und sie schlafen in deinem Fahrzeug. Lake Waihola nimmt gut erzogene Hunde, wenn du dem Park beim Buchen Bescheid gibst."
+        ],
+        [
+          "Wann reist man am besten nach Dunedin?",
+          "Von Dezember bis März ist das Wetter am wärmsten. Im Februar liegen die Tageswerte im Schnitt bei etwa 19 °C, pack also auch im Sommer warme Schichten ein."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Dunedin Holiday Park: online buchen"
+        },
+        {
+          "label": "Dunedin Holiday Park: Geschäftsbedingungen"
+        },
+        {
+          "label": "Portobello Village Tourist Park: Unterkünfte und Preise"
+        },
+        {
+          "label": "Portobello Village Tourist Park: FAQ"
+        },
+        {
+          "label": "Waikouaiti Beach Motor Camp: Unterkünfte und Preise"
+        },
+        {
+          "label": "Lake Waihola Holiday Park: Preise"
+        },
+        {
+          "label": "DOC: Trotters Gorge Campsite"
+        },
+        {
+          "label": "Dunedin City Council: Freedom Camping"
+        },
+        {
+          "label": "Dunedin City Council: Wo kann ich in Dunedin campen (Broschüre)"
+        },
+        {
+          "label": "Dunedin City Council: Strände rund um Dunedin"
+        },
+        {
+          "label": "Dunedin City Council: St Clair Hot Salt Water Pool"
+        },
+        {
+          "label": "DOC: Wanderung zum Tunnel Beach"
+        },
+        {
+          "label": "DOC: Was tun, wenn du einen Neuseeländischen Seelöwen siehst"
+        },
+        {
+          "label": "Royal Albatross Centre: Albatross Classic"
+        },
+        {
+          "label": "Larnach Castle: Preise"
+        },
+        {
+          "label": "Toitū Otago Settlers Museum: Besuch planen"
+        },
+        {
+          "label": "Tūhura Otago Museum: Preise für internationale Besucher"
+        },
+        {
+          "label": "NIWA: Klimadurchschnitte 1991 bis 2020"
+        },
+        {
+          "label": "OSRM-Routing auf Basis von OpenStreetMap-Daten (berechnet am 23. Dezember 2026)"
+        }
+      ]
+    },
+    "rotorua-to-taupo-drive-guide": {
+      "title": "Rotorua nach Taupō 2027: 83 km, Fahrzeit, Stopps und Camping",
+      "description": "Rotorua nach Taupō sind etwa 83 km und 1 Std. 10 Min. Fahrt auf dem SH5. Wai-O-Tapu, Waikite Valley, Orakei Korako und Huka Falls, mit Ticketpreisen und Campingplätzen für zwei.",
+      "region": "Zentrale Nordinsel",
+      "imageAlt": "Die Huka Falls am Waikato River bei Taupō: Ein breiter Strom hellblauen Wassers rauscht an einem Felsvorsprung vorbei, darüber Urwald und Baumfarne",
+      "intro": "Rotorua nach Taupō sind etwa 83 km und 1 Std. 10 Min. Fahrt auf dem State Highway 5, kurz genug, um den Rest des Tages unterwegs zu verbringen. Halte an einem großen Geothermalpark, nicht an allen, und fahr dann weiter zu den Huka Falls. Wenn du eine Nacht übrig hast, campe im Waikite Valley, dann hast du die heißen Pools direkt vor der Tür.",
+      "sections": [
+        {
+          "heading": "Die Route, Entfernung und Fahrzeit",
+          "body": [
+            "Nimm ab Rotorua den State Highway 5 nach Süden: Er führt an der Abzweigung nach Waimangu, an Wai-O-Tapu und an der Straße zum Waikite Valley vorbei und erreicht Taupō über Wairakei. Eine Karten-App schickt dich vielleicht stattdessen über den State Highway 30 und den State Highway 1, etwa 81 km und ein paar Minuten schneller, dann verpasst du diese Stopps.",
+            "Die Zeiten unten gelten für das Auto ohne Stopps, im Campervan plane also mehr ein. Schau vor der Abfahrt im Journey Planner von NZTA nach Straßenarbeiten."
+          ],
+          "tips": [
+            "SH5 für die Stopps",
+            "Etwa 83 km",
+            "Im Campervan länger"
+          ],
+          "table": {
+            "caption": "Stopps an und nahe der Straße, mit dem Auto. Die Eintrittspreise gelten für einen Erwachsenen, Stand 23. Dezember 2026. Die Preise können sich je nach Saison ändern.",
+            "head": [
+              "Stopp",
+              "Entfernung und Zeit",
+              "Preis Erwachsene"
+            ],
+            "rows": [
+              [
+                "Waimangu Volcanic Valley",
+                "26 km, 30 Min. ab Rotorua",
+                "ab 135 NZD"
+              ],
+              [
+                "Te Ranga (Kerosene Creek)",
+                "30 km, 40 Min. ab Rotorua",
+                "Keine Gebühr angegeben"
+              ],
+              [
+                "Wai-O-Tapu",
+                "31 km, 30 Min. ab Rotorua",
+                "51,56 NZD"
+              ],
+              [
+                "Heiße Pools im Waikite Valley",
+                "35 km, 35 Min. ab Rotorua",
+                "27,50 NZD"
+              ],
+              [
+                "Orakei Korako (Abstecher)",
+                "68 km, 1 Std. ab Rotorua",
+                "63 NZD"
+              ],
+              [
+                "Craters of the Moon",
+                "7 km, 10 Min. ab Taupō",
+                "16,78 NZD"
+              ],
+              [
+                "Huka Falls",
+                "7 km, 10 Min. ab Taupō",
+                "Kostenlos"
+              ],
+              [
+                "Aratiatia Rapids",
+                "13 km, 15 Min. ab Taupō",
+                "Kostenlos"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wai-O-Tapu oder Waimangu",
+          "body": [
+            "Wähle Wai-O-Tapu für die Farben und den Geysir, Waimangu für eine längere Wanderung und eine Bootsfahrt auf dem See. Wai-O-Tapu ist von 8:30 bis 16:30 Uhr geöffnet, letzter Einlass ist um 15 Uhr. Der Eintritt kostet 51,56 NZD für Erwachsene und 18,94 NZD für Kinder von 5 bis 15 Jahren, eine Familie zahlt 126,26 NZD. Der Lady Knox Geyser wird um 10:15 Uhr ausgelöst, sei also bis 9:45 Uhr da. Auf den Wegen gibt es kaum Schatten und kein Wasser, fülle deshalb vorher eine Flasche auf.",
+            "Der komplette Rundgang in Waimangu mit Bootsfahrt dauert drei Stunden oder länger, kostet ab 135 NZD und beginnt ab 8:30 Uhr, letzter Einlass ist um 13:30 Uhr. Buch vorab, denn die Plätze sind begrenzt. Fahr für beide früh in Rotorua los, dann bleibt dir der Nachmittag für Taupō."
+          ],
+          "tips": [
+            "Geysir: 10:15 Uhr",
+            "Waimangu: buchen, 3 Stunden einplanen",
+            "Wasserflasche auffüllen"
+          ]
+        },
+        {
+          "heading": "Heiße Bäder unterwegs",
+          "body": [
+            "Das Waikite Valley ist die kostenpflichtige Wahl zum Baden im heißen Wasser, etwa 9 km von Wai-O-Tapu abseits des State Highway 5. Die Pools sind von 10:30 bis 20 Uhr geöffnet, letzter Einlass ist um 19 Uhr. Der Eintritt kostet 27,50 NZD pro Erwachsenem, ein Kind zahlt 14,20 NZD, und für zwei Erwachsene mit zwei Kindern gelten 73,50 NZD. Am 25. und 26. Dezember sowie wegen Wartungsarbeiten vom 9. bis 23. Februar 2027 ist geschlossen.",
+            "Die kostenlose Möglichkeit ist Te Ranga, besser bekannt als Kerosene Creek, ein natürlich warmer Bach mit Toiletten und einem Parkplatz. Prüf die Temperatur, bevor du hineingehst. In Taupō bietet der Spa Thermal Park Zugang zu den heißen Pools am Otumuheke Stream, die Tore für Fahrzeuge sind dort von 20 bis 7 Uhr verschlossen.",
+            "Halte in jedem geothermischen Wasser den Kopf darüber. Health New Zealand sagt, dass dich das vor der Amöben-Meningitis schützt, die von einer Amöbe ausgelöst wird, die in heißen Pools lebt. In unserem <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">Ratgeber zu heißen Pools und heißen Quellen</a> findest du weitere Orte zum Baden."
+          ],
+          "tips": [
+            "Waikite: 27,50 NZD pro Erwachsenem",
+            "Kerosene Creek: Temperatur prüfen",
+            "Kopf über Wasser"
+          ]
+        },
+        {
+          "heading": "Der Abstecher nach Orakei Korako",
+          "body": [
+            "Orakei Korako lohnt sich, wenn du Geysire, heiße Quellen, Schlammbecken und eine Höhle abseits der Hauptstraße sehen willst. Biege 3 km südlich von Golden Springs auf die Tutukau Road ab; die Strecke von Rotorua bis Taupō kommt so auf etwa 104 km und 1 Std. 30 Min. Fahrzeit.",
+            "Der Eintritt kostet 63 NZD pro Erwachsenem und 25 NZD pro Kind, eine Familie zahlt 152 NZD, die kurze Fährüberfahrt über den See ist inklusive. Die Fähre fährt auf Anfrage ab 8 Uhr, die letzte Überfahrt ist um 16 Uhr, und du musst nicht buchen. Hunde sind im Park willkommen."
+          ],
+          "tips": [
+            "Insgesamt etwa 104 km",
+            "Fähre inklusive, letzte Überfahrt 16 Uhr",
+            "Hunde willkommen"
+          ]
+        },
+        {
+          "heading": "Vor Taupō: Stromschnellen, Wasserfälle und Krater",
+          "body": [
+            "Plane die Ankunft möglichst zu den Aratiatia Rapids ein. Mercury öffnet den Damm von Oktober bis März um 10, 12, 14 und 16 Uhr, von April bis September ohne die Öffnung um 16 Uhr, und eine trockene Schlucht füllt sich mit weißem Wasser. Schau von den Aussichtspunkten zu und halte jederzeit Abstand zu den Stromschnellen.",
+            "Die Huka Falls sind der einfache Stopp: ein Weg von 10 Minuten und 167 m zum Aussichtspunkt, Hunde sind erlaubt, wenn du sie unter Kontrolle hast. Craters of the Moon ist ein Holzsteg von 45 Minuten durch dampfenden Boden, geöffnet von 9:30 bis 17 Uhr, letzter Einlass ist um 16 Uhr, für 16,78 NZD pro Erwachsenem."
+          ],
+          "tips": [
+            "Aratiatia: 10, 12, 14 und 16 Uhr",
+            "Huka Falls: kostenlos",
+            "Craters: letzter Einlass 16 Uhr"
+          ]
+        },
+        {
+          "heading": "Wo du an der Strecke und in Taupō campst",
+          "body": [
+            "Campe im Waikite Valley wegen der Pools und der Ruhe oder in Taupō, um nah an Läden und See zu sein. Das Waikite Valley hat einfache Einrichtungen und eingeschränkten Handyempfang, und die Gebühr schließt die Pools bis 20 Uhr und ein frühes Bad am Morgen ein.",
+            "Taupō ist von Weihnachten bis Ende Januar voll, also buch rechtzeitig. Wenn du in Rotorua startest und dort zuerst eine Nacht bleibst, vergleicht unser <a data-guide=\"camping-in-rotorua\">Ratgeber zum Camping in Rotorua</a> die Parks, und unser Ratgeber zum Camping in Taupō deckt das Ende am See ab."
+          ],
+          "tips": [
+            "Waikite: Pools inklusive",
+            "Taupō vorab buchen",
+            "DeBretts: Stellplätze mit Strom"
+          ],
+          "table": {
+            "caption": "Preise für zwei Erwachsene pro Nacht. Die Preise für Taupō zeigte die jeweilige Buchungsseite am 23. Dezember 2026 für den 16. Februar 2027 an, als Taupō TOP 10 zwei Nächte verlangte. Die Preise für Waikite sind die angegebenen Startpreise und gelten nicht während der Schließung vom 9. bis 23. Februar.",
+            "head": [
+              "Campingplatz",
+              "Ohne Strom",
+              "Mit Strom"
+            ],
+            "rows": [
+              [
+                "Waikite Valley (Pools inklusive)",
+                "ab 65 NZD",
+                "ab 76 NZD"
+              ],
+              [
+                "Lake Taupō Holiday Resort",
+                "53 NZD bis 63 NZD",
+                "71 NZD bis 74 NZD"
+              ],
+              [
+                "Taupō TOP 10 Holiday Park",
+                "55 NZD bis 61 NZD",
+                "66 NZD bis 74 NZD"
+              ],
+              [
+                "Taupō DeBretts Spa Resort",
+                "Beim Park erfragen",
+                "90 NZD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Freedom Camping bei Taupō",
+          "body": [
+            "<a data-guide=\"self-contained-campervan-green-warrant\">Zertifiziert self-contained</a> Fahrzeuge dürfen auf den meisten Flächen des Taupō District Council übernachten, nicht aber in Reservaten oder an der Ferry Road, wo Camping nicht erlaubt ist. Fahrzeuge ohne Zertifikat sind auf drei Flächen der Gemeinde beschränkt, und die in der Nähe der Stadt ist das Hipapatua Recreation Reserve, bekannt als Reid's Farm. Die anderen liegen in Mangakino und Whakamaru.",
+            "Nach drei Nächten muss jeder weiterziehen, und ein Verstoß kann 400 NZD kosten. Lies bei der Ankunft die Schilder, und schau für die Einzelheiten in unseren <a data-guide=\"freedom-camping-taupo\">Ratgeber zum Freedom Camping in Taupō</a>."
+          ],
+          "tips": [
+            "Höchstens drei Nächte",
+            "Reid's Farm für andere Fahrzeuge",
+            "400 NZD Bußgeld"
+          ]
+        },
+        {
+          "heading": "Rotorua nach Taupō planen in KiwiCamping",
+          "body": [
+            "KiwiCamping zeigt auf der Karte die Holiday Parks, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-Campingplätze</a> und Entsorgungsstationen zwischen Rotorua und Taupō. Füg die Stopps der Reihe nach hinzu, dann zeigt die Reise die Entfernung zwischen je zwei Stopps und eine Vorhersage für jeden.",
+            "Tickets verkauft die App nicht, und Sperrungen verfolgt sie nicht, buch Parks und Campingplätze also direkt und prüf die Termine von Waikite. Es ist eine iPhone-App."
+          ],
+          "tips": [
+            "Stopps in Fahrtreihenfolge",
+            "Vorhersage an jedem Stopp",
+            "Direkt buchen"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Wie lange dauert die Fahrt von Rotorua nach Taupō?",
+          "Etwa 1 Std. 10 Min. mit dem Auto ohne Stopps, bei rund 83 km auf dem State Highway 5. Im Campervan dauert es länger, und für zwei geothermische Stopps brauchst du fast einen ganzen Tag."
+        ],
+        [
+          "Was gibt es zwischen Rotorua und Taupō zu sehen?",
+          "Waimangu Volcanic Valley, Wai-O-Tapu, den warmen Bach bei Te Ranga (Kerosene Creek), die heißen Pools im Waikite Valley und, als Abstecher, Orakei Korako. Am Ende bei Taupō liegen die Aratiatia Rapids, die Huka Falls und Craters of the Moon."
+        ],
+        [
+          "Gibt es einen Bus von Rotorua nach Taupō?",
+          "Ja. InterCity fährt täglich, die Fahrt dauert etwa 1 Std. 15 Min., von der 1167 Fenton Street in Rotorua bis vor das i-SITE in der 30 Tongariro Street in Taupō."
+        ],
+        [
+          "Kann man zwischen Rotorua und Taupō campen?",
+          "Ja. Das Waikite Valley hat einen Campingplatz, die heißen Pools sind inklusive, ab 65 NZD pro Nacht für zwei. Vom 9. bis 23. Februar 2027 ist er wegen Wartungsarbeiten geschlossen."
+        ],
+        [
+          "Ist es besser, in Rotorua oder in Taupō zu übernachten?",
+          "Bleib in Rotorua wegen der Geothermalparks und der Waldwege und in Taupō wegen des Sees und eines frühen Starts nach Süden. Hast du zwei Nächte übrig, schlaf je eine an beiden Orten."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-Routenberechnung auf OpenStreetMap-Daten (berechnet am 23. Dezember 2026)"
+        },
+        {
+          "label": "Wai-O-Tapu: Entdecken und Tickets"
+        },
+        {
+          "label": "Waimangu: Full Waimangu Experience"
+        },
+        {
+          "label": "Waikite Valley: heiße Pools"
+        },
+        {
+          "label": "Waikite Valley: Campingplatz"
+        },
+        {
+          "label": "Orakei Korako: Besuch"
+        },
+        {
+          "label": "Craters of the Moon"
+        },
+        {
+          "label": "Mercury: Wasserkraftwerk Aratiatia"
+        },
+        {
+          "label": "DOC: Aussichtsweg zu den Aratiatia Rapids"
+        },
+        {
+          "label": "DOC: Aussichtsweg zu den Huka Falls"
+        },
+        {
+          "label": "DOC: Rundweg Maunga Kākaramea, mit Te Ranga (Kerosene Creek)"
+        },
+        {
+          "label": "Taupō District Council: Spa Thermal Park"
+        },
+        {
+          "label": "Health New Zealand: Aktivitäten im Wasser"
+        },
+        {
+          "label": "Taupō District Council: Freedom Camping"
+        },
+        {
+          "label": "Lake Taupō Holiday Resort: Buchungen"
+        },
+        {
+          "label": "Taupō TOP 10 Holiday Park: Buchungen"
+        },
+        {
+          "label": "Taupō DeBretts Spa Resort: online buchen"
+        },
+        {
+          "label": "InterCity: Bus von Rotorua nach Taupō"
         }
       ]
     }

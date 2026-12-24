@@ -322,7 +322,9 @@
     "camping-in-nelson": "넬슨 일대에서 해변, 계곡, 호수 하룻밤을 짜 보려면 <a>KiwiCamping 앱</a>이 홀리데이 파크, DOC 캠핑장, 덤프 스테이션을 한 지도에 보여 주고 경유지 사이 거리도 알려 줘요.",
     "camping-in-whangarei": "<a>KiwiCamping 앱</a>에서 Tutukaka Coast, Bream Bay, 시내의 캠핑장을 지도 한 장으로 비교한 뒤 Whangārei의 어느 쪽에 머물지 정하세요.",
     "camping-in-te-anau": "테아나우의 시내 파크, Manapouri, 밀포드 로드 캠핑장 중에서 고르려면 <a>KiwiCamping 앱</a>에서 모두 지도로 보고, 각 곳에서 다음 피오르드랜드 경유지까지의 이동 거리를 확인하세요.",
-    "camping-in-twizel": "Ruataniwha 호숫가 사이트와 White Horse Hill의 하룻밤을 비교하려면 <a>KiwiCamping 앱</a>에서 두 곳을 한 지도에 놓고 Twizel 경유지 사이의 이동 거리를 확인하세요."
+    "camping-in-twizel": "Ruataniwha 호숫가 사이트와 White Horse Hill의 하룻밤을 비교하려면 <a>KiwiCamping 앱</a>에서 두 곳을 한 지도에 놓고 Twizel 경유지 사이의 이동 거리를 확인하세요.",
+    "camping-in-dunedin": "해변, 반도, 시 외곽 중 어디서 하룻밤 머물지 고르기가 <a>KiwiCamping 앱</a>으로 더 쉬워져요. 더니든 지도 한 장에 각 캠핑장이 모두 보여요.",
+    "rotorua-to-taupo-drive-guide": "지열 경유지와 타우포 숙박을 <a>KiwiCamping 앱</a>에서 순서대로 놓으면 각 구간과 도착지의 날씨 예보를 볼 수 있어요."
   },
   "pages": {
     "support": {
@@ -46496,6 +46498,524 @@
         },
         {
           "label": "OpenStreetMap 기반 OSRM 경로 계산(2026년 12월 23일 산출)"
+        }
+      ]
+    },
+    "camping-in-dunedin": {
+      "title": "더니든 캠핑 2027: 홀리데이 파크, 반도 캠핑장, 요금",
+      "description": "2027년 더니든 캠핑: 오타고 반도 텐트 사이트 2인 $50부터, St Kilda 해변 옆 $57, Waikouaiti $35부터. DOC, 프리덤 캠핑, 반려견 정보까지 담았어요.",
+      "region": "오타고",
+      "imageAlt": "오타고 반도의 언덕에서 오타고 하버 상류 너머로 내려다본 더니든, 앞쪽의 소나무와 맑은 하늘",
+      "intro": "도시와 서프 비치를 원하면 St Kilda의 Dunedin Holiday Park에, 오타고 반도의 야생동물을 보러 왔다면 Portobello Village Tourist Park에 머무세요. 성인 2명 기준 텐트 사이트는 2월 하룻밤에 St Kilda가 $57, Portobello가 $50예요. 북쪽으로 약 40분 거리의 Waikouaiti는 $35로 더 저렴해요.",
+      "sections": [
+        {
+          "heading": "더니든 캠핑장 고르기",
+          "body": [
+            "편리함은 St Kilda, 야생동물과 조용한 밤은 반도, 더 낮은 가격은 시 외곽에서 찾으세요. Dunedin City Council에 따르면 시 구역 안에는 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 캠핑장</a>이 없어서, DOC를 이용하려면 북쪽으로 차를 몰아야 해요.",
+            "아래 요금은 성인 2명 1박 기준이에요. Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>은 2027년 2월 16일 요금이고, 나머지는 2026년 12월 23일에 각 파크나 DOC가 안내한 요금이라 바뀔 수 있어요. 이동 거리는 Octagon에서 차로 가는 기준이에요."
+          ],
+          "tips": [
+            "St Kilda: 도시와 해변",
+            "Portobello: 반도의 야생동물",
+            "Waikouaiti: 더 저렴하고 바다 옆"
+          ],
+          "table": {
+            "caption": "더니든과 주변 캠핑장의 성인 2명 1박 요금이에요. Lake Waihola는 1인 기준으로 받기 때문에 표의 금액은 성인 2명 합계예요.",
+            "head": [
+              "캠핑장",
+              "전기 사이트",
+              "전기 없는 사이트",
+              "이동",
+              "반려견"
+            ],
+            "rows": [
+              [
+                "Dunedin Holiday Park, St Kilda",
+                "$69",
+                "$57",
+                "약 5 km, 10분",
+                "사전 협의"
+              ],
+              [
+                "Portobello Village Tourist Park",
+                "$56",
+                "$50",
+                "약 19 km, 25분",
+                "목줄 착용 시 가능"
+              ],
+              [
+                "Waikouaiti Beach Motor Camp",
+                "$37",
+                "$35",
+                "약 43 km, 40분",
+                "캠프에 문의"
+              ],
+              [
+                "Lake Waihola Holiday Park",
+                "$50",
+                "$48",
+                "약 41 km, 35분",
+                "예약할 때 알리기"
+              ],
+              [
+                "DOC Trotters Gorge, Moeraki",
+                "없음",
+                "$30",
+                "약 66 km, 1시간",
+                "목줄 착용 시 가능"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dunedin Holiday Park, St Kilda",
+          "body": [
+            "41 Victoria Road의 Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>은 처음 가는 사람에게 편한 선택이에요. St Kilda Beach 바로 옆이고 Octagon에서 약 5 km 떨어져 있으며, 입구 앞에 버스 정류장이 있어요. 전기 사이트와 전기 없는 사이트, 캐빈, 유닛, 모텔, 공용 주방, 동전 세탁실, 무료 바비큐, 덤프 스테이션(오수 처리장)을 갖췄어요.",
+            "2027년 2월 16일 기준으로 전기 사이트는 $69이고 전기 없는 사이트는 $57이에요. 2인용 소형 캐빈은 $112이고 TV 캐빈은 $123으로 나왔어요. 공휴일에는 최소 2박이고 취소하면 어떤 경우든 수수료 $30이 들어요.",
+            "반려동물은 사전 협의가 있어야만 받아요. 객실이나 건물에는 들어갈 수 없고 차량이나 트레일러에서 재워야 하니, 개와 함께 가기 전에 꼭 전화하세요."
+          ],
+          "tips": [
+            "St Kilda Beach 바로 옆",
+            "입구에서 시내행 버스",
+            "공휴일 최소 2박"
+          ]
+        },
+        {
+          "heading": "오타고 반도에서 캠핑",
+          "body": [
+            "Portobello Village Tourist Park는 반도에서 일정의 중심으로 삼을 만한 캠핑장이에요. Portobello 마을 27 Hereweka Street에 있는 작은 파크예요. 전기 사이트는 첫 번째 성인이 $34이고 추가 성인은 1명당 $22, 전기 없는 사이트는 각각 $30와 $20이에요. 5세부터 15세 어린이는 전기 사이트 $15, 전기 없는 사이트 $13이고, 2인용 캐빈은 $110이에요. 샤워는 요금에 포함이고 주방, 동전 세탁실, 덤프 스테이션이 있어요.",
+            "미리 예약하세요. 예약할 때 전액을 결제해야 하고, 14일 이내에 취소하면 1박 요금이 들어요. 10월부터 3월까지 체크인은 오후 1시부터 9시까지예요. 밤 펭귄 투어에 간다면 가는 길에 체크인하세요.",
+            "Taiaroa Head의 Royal Albatross Centre는 여기서 약 12 km 더 가야 해요. 1시간짜리 Albatross Classic 투어는 성인 $71.55부터, 5세부터 17세 어린이는 $15.78이고, 예약해 둘 만해요. 이 일대에서 <a data-guide=\"freedom-camping-new-zealand-guide\">프리덤 캠핑</a>은 기대하지 마세요. 지자체가 반도에 구역을 지정해 두었고, 그곳에서는 허가받은 홀리데이 파크에서만 캠핑할 수 있어요."
+          ],
+          "tips": [
+            "Portobello: 미리 예약하고 결제",
+            "알바트로스 투어 $71.55부터",
+            "반도에는 캠핑 금지 구역이 있어요"
+          ]
+        },
+        {
+          "heading": "남북의 더 저렴한 캠핑장",
+          "body": [
+            "Waikouaiti Beach Motor Camp는 가격 면에서 눈에 띄는 곳이에요. 2인 기준 전기 사이트 $37, 전기 없는 사이트 $35, 캐빈은 $73부터예요. Waikouaiti의 Beach Street 끝에 있어서 흰 모래 해변까지 걸어서 5분이고, 주방, 동전 세탁실, 놀이터, <a data-guide=\"camping-wastewater-rubbish-new-zealand\">덤프 스테이션</a>이 있어요. 웹사이트의 양식으로 예약하면 캠프가 요금을 확정해 줘요. 크라이스트처치에서 내려오며 다음 날 아침 도시를 둘러보려면 이곳이 좋아요.",
+            "도시 남쪽, 공항을 지나 있는 Lake Waihola <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>은 전기 사이트가 1인 $25, 전기 없는 사이트가 $24이고 캐빈은 $90부터예요. 이른 비행 전날 마지막 밤이나 남쪽으로 가는 길에 맞아요. 개는 등록과 예방접종을 마치고 증명서를 보여 줘야 하며, 캐빈에는 들어갈 수 없어요.",
+            "DOC의 Trotters Gorge Campsite는 Moeraki 남쪽에 있고, 숲속에 텐트 사이트 10곳과 강가 산책로 2개가 있어요. 성인 $15, 어린이 $7.50이고 꼭 예약해야 해요. 불 피우기는 금지이고, 겨울에는 차량 출입문이 닫혀요. 지자체는 Brighton, Taieri Mouth, Middlemarch의 캠핑장과 Mosgiel의 캐러밴 파크도 안내하니, 요금은 전화로 물어보세요."
+          ],
+          "tips": [
+            "Waikouaiti: 전기 없는 사이트 2인 $35",
+            "Waihola: 공항과 가까워요",
+            "Trotters Gorge: 먼저 예약"
+          ]
+        },
+        {
+          "heading": "더니든 프리덤 캠핑",
+          "body": [
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">프리덤 캠핑</a>은 알맞은 차량이나 알맞은 장소에서만 합법이에요. 인증받은 셀프 컨테인드(자체 화장실과 물탱크를 갖춘 인증) 차량은 자갈이나 포장 처리된 지자체 주차 부지 대부분에서 한 장소에 2박까지 머물 수 있고, 오전 8시 30분까지 떠나야 해요. 인증이 없으면 Warrington Domain, Ocean View Recreation Reserve, 그리고 11월 1일부터 4월 30일까지 Thomas Burns Street 주차장, 이렇게 세 곳이에요. 텐트는 Warrington에서만 가능하고 정오까지 나가야 해요.",
+            "도착하면 표지판을 읽고, 이 자리들은 금방 차니 두 번째 후보도 생각해 두세요. 지자체는 최대 $800의 벌금을 경고해요. 자세한 내용은 <a data-guide=\"freedom-camping-dunedin-2026\">더니든 프리덤 캠핑</a> 가이드에서 확인하세요."
+          ],
+          "tips": [
+            "한 곳에서 최대 2박",
+            "텐트: Warrington만",
+            "불 피우기 금지"
+          ]
+        },
+        {
+          "heading": "캠핑장에서 가는 더니든 즐길 거리",
+          "body": [
+            "무료 박물관부터 시작하세요. Toitū Otago Settlers Museum은 매일 오전 10시부터 오후 5시까지 열고 입장이 무료예요. Tūhura Otago Museum은 뉴질랜드 거주자는 무료이고, 18세 이상 해외 방문객은 전시관 $20부터 내요.",
+            "Tunnel Beach는 꼭 걸어 볼 만한 곳이에요. 왕복 2.6 km, 약 1시간 걸리고, 가파른 길과 깎아 만든 터널을 지나 작은 해변에 닿아요. 주차장은 시내에서 15분 거리이고, 캠퍼밴은 무료이며, 9월부터 3월까지 오전 8시부터 오후 9시까지 열어요. 여름에는 붐벼요. 반려견은 안 돼요. 이곳이든 반도 해변이든 바다사자에게서 최소 20 m 떨어지세요.",
+            "Portobello에서 약 9 km 떨어진 Larnach Castle은 성과 정원이 성인 $50, 정원만 보면 $25예요. 하루씩 짠 일정은 <a data-guide=\"dunedin-3-days-campervan\">더니든 3일</a> 가이드를 보세요."
+          ],
+          "tips": [
+            "Toitū: 무료",
+            "Tunnel Beach: 1시간 잡기",
+            "바다사자와 20 m"
+          ]
+        },
+        {
+          "heading": "해변과 수영",
+          "body": [
+            "수영은 St Clair나 St Kilda의 깃발 사이에서 하세요. 지자체에 따르면 두 곳은 여름 내내 인명구조대가 감시해요. 남서쪽의 Brighton과 북쪽의 Warrington도 붐비는 때나 여름에 감시해요. Tomahawk와 Smaills는 가족 수영보다는 산책과 야생동물 관찰에 어울려요.",
+            "바다가 너무 차면 해변 남쪽 끝의 St Clair Hot Salt Water Pool이 있어요. 28°C로 데우고, 성인 $9.20, 어린이 $4.30, 가족 $19.80이에요. 시즌은 2027년 4월 11일까지이고, 서핑 행사 때문에 2027년 3월 11일부터 23일까지는 수영을 할 수 없어요.",
+            "어린아이와 잔잔한 물에서 놀고 싶다면 반도로 가는 하버 쪽 길의 Macandrew Bay가 좋아요. 짧고 아늑하고 얕아요."
+          ],
+          "tips": [
+            "인명구조대: St Clair와 St Kilda",
+            "해수 풀: 28°C",
+            "아이와는 Macandrew Bay"
+          ]
+        },
+        {
+          "heading": "날씨, 머무는 기간, 가는 길",
+          "body": [
+            "3박을 계획하고 서늘한 저녁에 대비하세요. 더니든의 여름은 온화해요. 1월은 평균 최고 18.9°C에 최저 11.6°C, 2월은 18.7°C와 11.5°C, 3월은 17.6°C와 10.2°C이고, 월 강수량은 54에서 71 mm예요. 4월에는 15.4°C와 8.2°C로 내려가요. 전기 없는 사이트에서 캠핑한다면 따뜻한 침낭이 필요해요.",
+            "크라이스트처치에서는 차로 약 360 km, 5시간 걸리고 캠퍼밴은 더 걸려요. 경유지는 크라이스트처치에서 더니든 가이드에 정리해 두었어요. 서쪽으로 계속 간다면 <a data-guide=\"dunedin-to-queenstown-drive-guide\">더니든에서 퀸스타운 가이드</a>를, 남쪽으로 간다면 Catlins를 지나는 Southern Scenic Route를 이용하세요."
+          ],
+          "tips": [
+            "3박",
+            "2월에도 따뜻한 겹옷",
+            "크라이스트처치에서 약 5시간"
+          ]
+        },
+        {
+          "heading": "KiwiCamping으로 더니든 계획하기",
+          "body": [
+            "KiwiCamping은 더니든 주변의 홀리데이 파크와 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 캠핑장</a>을 지도에 보여 주고, 시설과 캠퍼밴 진입 필터도 있어요. 더니든 거점과 다음 날 밤을 여행의 경유지로 추가하면 둘 사이의 거리와 각각의 일기예보를 볼 수 있어요.",
+            "예약을 받지 않고 지자체 조례도 보여 주지 않아요. 예약은 파크나 DOC에 직접 하고, <a data-guide=\"freedom-camping-new-zealand-guide\">프리덤 캠핑</a>은 표지판을 확인하세요. iPhone 앱이에요."
+          ],
+          "tips": [
+            "운전 순서대로 경유지",
+            "경유지별 일기예보",
+            "파크에 직접 예약"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "더니든에서 캠핑하기 좋은 곳은 어디인가요?",
+          "도시와 해변을 원하면 St Kilda의 Dunedin Holiday Park, 야생동물과 더 조용한 밤을 원하면 오타고 반도의 Portobello Village Tourist Park예요. 도시와 가까우면서 더 저렴한 해변 숙박은 북쪽으로 약 40분 거리의 Waikouaiti Beach Motor Camp가 맞아요."
+        ],
+        [
+          "더니든에서 캠핑하는 데 얼마나 드나요?",
+          "성인 2명 기준 Dunedin Holiday Park는 2027년 2월 16일에 전기 없는 사이트 $57, 전기 사이트 $69였어요. Portobello는 전기 없는 사이트 $50, 전기 사이트 $56이고, Waikouaiti는 $35와 $37이에요. DOC의 Trotters Gorge는 $30이에요."
+        ],
+        [
+          "더니든에서 프리덤 캠핑을 할 수 있나요?",
+          "네, 제한이 있어요. 인증받은 셀프 컨테인드 차량은 포장되었거나 자갈이 깔린 지자체 주차 부지 대부분에서 최대 2박까지 머물 수 있어요. 텐트는 Warrington Domain의 표시된 구역에서만 프리덤 캠핑이 가능하고, 셀프 컨테인드가 아닌 차량은 지자체 지정 3곳을 이용해요."
+        ],
+        [
+          "더니든에는 며칠이 필요한가요?",
+          "대부분은 3박이 맞아요. 하루는 시내, 하루는 오타고 반도, 하루는 Tunnel Beach와 해안을 둘러보세요. 마지막 하루를 빼면 2박도 가능해요."
+        ],
+        [
+          "더니든에 반려견과 갈 수 있는 캠핑장이 있나요?",
+          "네. Portobello Village Tourist Park는 목줄을 한 개를 받아요. Dunedin Holiday Park는 사전 협의가 있어야만 반려동물을 받고, 차량에서 재워야 해요. Lake Waihola는 예약할 때 파크에 알리면 얌전한 개를 받아요."
+        ],
+        [
+          "더니든은 언제 가는 것이 좋나요?",
+          "날씨가 가장 따뜻한 12월부터 3월까지예요. 2월 낮 기온이 평균 약 19°C라서 여름에도 따뜻한 겹옷을 챙기세요."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Dunedin Holiday Park: 온라인 예약"
+        },
+        {
+          "label": "Dunedin Holiday Park: 이용 약관"
+        },
+        {
+          "label": "Portobello Village Tourist Park: 숙소와 요금"
+        },
+        {
+          "label": "Portobello Village Tourist Park: 자주 묻는 질문"
+        },
+        {
+          "label": "Waikouaiti Beach Motor Camp: 숙소와 요금"
+        },
+        {
+          "label": "Lake Waihola Holiday Park: 요금"
+        },
+        {
+          "label": "DOC: Trotters Gorge Campsite"
+        },
+        {
+          "label": "Dunedin City Council: 프리덤 캠핑"
+        },
+        {
+          "label": "Dunedin City Council: 더니든에서 캠핑할 수 있는 곳(브로슈어)"
+        },
+        {
+          "label": "Dunedin City Council: 더니든 주변 해변"
+        },
+        {
+          "label": "Dunedin City Council: St Clair Hot Salt Water Pool"
+        },
+        {
+          "label": "DOC: Tunnel Beach Walk"
+        },
+        {
+          "label": "DOC: 뉴질랜드 바다사자를 만났을 때 할 일"
+        },
+        {
+          "label": "Royal Albatross Centre: Albatross Classic"
+        },
+        {
+          "label": "Larnach Castle: 요금"
+        },
+        {
+          "label": "Toitū Otago Settlers Museum: 방문 계획"
+        },
+        {
+          "label": "Tūhura Otago Museum: 해외 방문객 요금"
+        },
+        {
+          "label": "NIWA: 1991년부터 2020년까지 기후 평균"
+        },
+        {
+          "label": "OpenStreetMap 데이터 기반 OSRM 경로(2026년 12월 23일 계산)"
+        }
+      ]
+    },
+    "rotorua-to-taupo-drive-guide": {
+      "title": "로토루아(Rotorua)에서 타우포(Taupō)까지 드라이브 2027: 83 km, 시간, 경유지, 캠핑",
+      "description": "로토루아에서 타우포까지는 SH5로 약 83 km, 차로 1시간 10분이에요. Wai-O-Tapu, Waikite Valley, Orakei Korako, Huka Falls의 입장료와 2인 기준 캠핑장 요금을 담았어요.",
+      "region": "북섬 중부",
+      "imageAlt": "타우포 근처 Waikato River의 Huka Falls, 바위 돌출부를 지나 쏟아지는 연한 푸른빛 물줄기와 그 위의 토착 수풀과 나무고사리",
+      "intro": "로토루아에서 타우포까지는 State Highway 5로 약 83 km, 차로 1시간 10분이에요. 짧은 거리라 가는 길에서 하루를 보내기 좋아요. 지열 관광지는 전부 말고 큰 곳 한 곳만 들르고, Huka Falls에서 마무리하세요. 하룻밤 여유가 있다면 Waikite Valley에서 캠핑하며 바로 앞에서 온천 풀을 즐기세요.",
+      "sections": [
+        {
+          "heading": "경로, 거리, 운전 시간",
+          "body": [
+            "로토루아에서 State Highway 5를 타고 남쪽으로 가세요. Waimangu 갈림길, Wai-O-Tapu, Waikite Valley로 가는 길을 지나 Wairakei를 거쳐 타우포로 들어가요. 지도 앱은 State Highway 30과 State Highway 1 경로를 안내할 수 있는데, 약 81 km로 몇 분 빠르지만 이 경유지를 모두 놓쳐요.",
+            "아래 시간은 경유지 없이 승용차로 달린 기준이라 캠퍼밴은 더 걸려요. 출발 전에 NZTA의 Journey Planner에서 도로 공사를 확인하세요."
+          ],
+          "tips": [
+            "경유지는 SH5로",
+            "약 83 km",
+            "캠퍼밴은 더 걸림"
+          ],
+          "table": {
+            "caption": "도로 위와 근처 경유지예요(승용차 기준). 입장료는 성인 1인 기준이고 2026년 12월 23일에 확인했어요. 요금은 시즌에 따라 바뀔 수 있어요.",
+            "head": [
+              "경유지",
+              "거리와 시간",
+              "성인 요금"
+            ],
+            "rows": [
+              [
+                "Waimangu Volcanic Valley",
+                "로토루아에서 26 km, 30분",
+                "$135부터"
+              ],
+              [
+                "Te Ranga (Kerosene Creek)",
+                "로토루아에서 30 km, 40분",
+                "요금 표기 없음"
+              ],
+              [
+                "Wai-O-Tapu",
+                "로토루아에서 31 km, 30분",
+                "$51.56"
+              ],
+              [
+                "Waikite Valley 온천 풀",
+                "로토루아에서 35 km, 35분",
+                "$27.50"
+              ],
+              [
+                "Orakei Korako (우회)",
+                "로토루아에서 68 km, 1시간",
+                "$63"
+              ],
+              [
+                "Craters of the Moon",
+                "타우포에서 7 km, 10분",
+                "$16.78"
+              ],
+              [
+                "Huka Falls",
+                "타우포에서 7 km, 10분",
+                "무료"
+              ],
+              [
+                "Aratiatia Rapids",
+                "타우포에서 13 km, 15분",
+                "무료"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wai-O-Tapu와 Waimangu 중 선택",
+          "body": [
+            "색감과 간헐천을 보려면 Wai-O-Tapu, 더 긴 산책과 호수 크루즈를 원하면 Waimangu를 고르세요. Wai-O-Tapu는 오전 8시 30분부터 오후 4시 30분까지 열고 입장 마감은 오후 3시예요. 요금은 성인 $51.56이고 만 5세부터 15세까지 어린이는 $18.94이며 가족은 $126.26이에요. Lady Knox Geyser는 오전 10시 15분에 분출시키니 오전 9시 45분까지 도착하세요. 산책로에는 그늘이 적고 물을 구할 곳이 없으니 미리 물병을 채우세요.",
+            "Waimangu 전체 코스는 걷기와 크루즈를 합쳐 3시간 이상 걸리고 $135부터이며, 오전 8시 30분부터 열어요. 마지막 입장은 오후 1시 30분이에요. 자리가 한정되어 있으니 미리 예약하세요. 어느 쪽이든 로토루아를 일찍 출발하면 오후에 타우포를 즐길 수 있어요."
+          ],
+          "tips": [
+            "간헐천: 오전 10시 15분",
+            "Waimangu: 예약, 3시간 잡기",
+            "물병 채우기"
+          ]
+        },
+        {
+          "heading": "가는 길의 온천욕",
+          "body": [
+            "유료 온천욕은 Waikite Valley를 고르세요. State Highway 5에서 빠져 Wai-O-Tapu에서 약 9 km 거리예요. 풀은 오전 10시 30분부터 오후 8시까지 열고 입장 마감은 오후 7시예요. 요금은 성인 $27.50이고 어린이는 $14.20이며 성인 2명과 어린이 2명은 $73.50이에요. 12월 25일과 26일에는 쉬고, 2027년 2월 9일부터 23일까지는 정비로 문을 닫아요.",
+            "무료로 즐길 곳은 Kerosene Creek으로 더 알려진 Te Ranga예요. 자연 그대로 따뜻한 개울이고 화장실과 주차장이 있어요. 들어가기 전에 수온을 확인하세요. 타우포의 Spa Thermal Park에서는 Otumuheke Stream 온천 풀에 갈 수 있고, 차량 출입문은 오후 8시부터 오전 7시까지 잠겨요.",
+            "지열 물에서는 머리를 물 위에 두세요. Health New Zealand에 따르면 이렇게 하면 온천 풀에 사는 아메바가 일으키는 아메바성 수막염을 막을 수 있어요. 더 많은 온천욕 장소는 <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">온천 풀과 온천 가이드</a>에서 확인하세요."
+          ],
+          "tips": [
+            "Waikite: 성인 $27.50",
+            "Kerosene Creek: 수온 확인",
+            "머리는 물 위로"
+          ]
+        },
+        {
+          "heading": "Orakei Korako 우회로",
+          "body": [
+            "간헐천, 온천, 진흙 웅덩이, 동굴을 큰길에서 벗어나 보고 싶다면 Orakei Korako가 갈 만해요. Golden Springs에서 남쪽으로 3 km 지점에서 Tutukau Road로 빠지세요. 로토루아에서 타우포까지 이 길로 가면 운전 거리는 약 104 km, 시간은 1시간 30분이에요.",
+            "입장료는 성인 $63, 어린이 $25이고 가족은 $152예요. 호수를 건너는 짧은 페리가 포함돼요. 페리는 오전 8시부터 수시로 운행하고 건너가는 마지막 편은 오후 4시이며 예약은 필요 없어요. 반려견도 들어갈 수 있어요."
+          ],
+          "tips": [
+            "총 약 104 km",
+            "페리 포함, 마지막 편 오후 4시",
+            "반려견 가능"
+          ]
+        },
+        {
+          "heading": "타우포 도착 전: 급류, 폭포, 분화구",
+          "body": [
+            "가능하면 Aratiatia Rapids에 맞춰 도착하세요. Mercury가 10월부터 3월까지 오전 10시, 정오, 오후 2시, 오후 4시에 댐을 열고, 4월부터 9월까지는 오후 4시 방류가 없어요. 말라 있던 협곡이 거센 물살로 차올라요. 전망대에서 구경하고 급류에는 항상 가까이 가지 마세요.",
+            "Huka Falls는 전망대까지 10분, 167 m만 걸으면 되는 쉬운 곳이에요. 반려견은 통제하에 허용돼요. Craters of the Moon은 김이 오르는 땅 위를 걷는 45분 보드워크로, 오전 9시 30분부터 오후 5시까지 열고 입장 마감은 오후 4시예요. 성인 요금은 $16.78이에요."
+          ],
+          "tips": [
+            "Aratiatia: 10시, 12시, 2시, 4시",
+            "Huka Falls: 무료",
+            "Craters: 마지막 입장 오후 4시"
+          ]
+        },
+        {
+          "heading": "길 위와 타우포에서 캠핑할 곳",
+          "body": [
+            "온천 풀과 고요함을 원하면 Waikite Valley, 상점과 호수가 가까운 곳을 원하면 타우포에서 캠핑하세요. Waikite는 시설이 기본적이고 휴대전화 신호가 약해요. 요금에는 오후 8시까지의 풀 이용과 아침 일찍 즐기는 온천욕이 포함돼요.",
+            "타우포는 크리스마스부터 1월 말까지 붐비니 꼭 예약하세요. 로토루아에서 하룻밤을 먼저 보내고 출발한다면 <a data-guide=\"camping-in-rotorua\">로토루아 캠핑 가이드</a>에서 파크를 비교해 보고, 호수 쪽은 타우포 캠핑 가이드를 참고하세요."
+          ],
+          "tips": [
+            "Waikite: 풀 이용 포함",
+            "타우포는 미리 예약",
+            "DeBretts: 전기 사이트"
+          ],
+          "table": {
+            "caption": "2인 1박 기준 요금이에요. 타우포 요금은 2026년 12월 23일에 각 예약 페이지에 표시된 2027년 2월 16일 기준이고, 이날 Taupō TOP 10은 2박을 요구했어요. Waikite는 표기된 시작 요금이며 2월 9일부터 23일까지의 휴장 기간에는 적용되지 않아요.",
+            "head": [
+              "캠핑장",
+              "전기 없는 사이트",
+              "전기 사이트"
+            ],
+            "rows": [
+              [
+                "Waikite Valley(풀 이용 포함)",
+                "$65부터",
+                "$76부터"
+              ],
+              [
+                "Lake Taupō Holiday Resort",
+                "$53–$63",
+                "$71–$74"
+              ],
+              [
+                "Taupō TOP 10 Holiday Park",
+                "$55–$61",
+                "$66–$74"
+              ],
+              [
+                "Taupō DeBretts Spa Resort",
+                "파크에 문의",
+                "$90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "타우포 근처 프리덤 캠핑",
+          "body": [
+            "<a data-guide=\"self-contained-campervan-green-warrant\">셀프 컨테인드 인증</a> 차량은 Taupō District Council 소유지 대부분에서 하룻밤 머물 수 있어요. 다만 보호구역과 Ferry Road에서는 캠핑이 허용되지 않아요. 인증이 없는 차량은 지자체 구역 세 곳으로 제한되고, 시내와 가까운 곳은 Reid's Farm으로 알려진 Hipapatua Recreation Reserve예요. 나머지는 Mangakino와 Whakamaru에 있어요.",
+            "3박이 지나면 모두 이동해야 하고, 위반하면 $400의 벌금이 나올 수 있어요. 도착하면 표지판을 읽고, 자세한 내용은 <a data-guide=\"freedom-camping-taupo\">타우포 프리덤 캠핑 가이드</a>를 보세요."
+          ],
+          "tips": [
+            "최대 3박",
+            "다른 차량은 Reid's Farm",
+            "벌금 $400"
+          ]
+        },
+        {
+          "heading": "KiwiCamping으로 로토루아에서 타우포 여행 계획하기",
+          "body": [
+            "KiwiCamping은 로토루아와 타우포 사이의 홀리데이 파크, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 캠핑장</a>, 덤프 스테이션(오수 처리장)을 지도에 보여 줘요. 경유지를 순서대로 추가하면 여행에서 각 구간의 거리와 각 경유지의 날씨 예보를 볼 수 있어요.",
+            "입장권을 팔거나 폐쇄 정보를 추적하지는 않아요. 파크와 캠핑장은 직접 예약하고 Waikite의 휴장 날짜를 확인하세요. iPhone 앱이에요."
+          ],
+          "tips": [
+            "운전 순서대로 경유지",
+            "경유지별 예보",
+            "직접 예약"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "로토루아에서 타우포까지 운전하면 얼마나 걸리나요?",
+          "경유지 없이 차로 약 1시간 10분이고, State Highway 5로 약 83 km예요. 캠퍼밴은 더 걸리고, 지열 명소를 두 곳 들르려면 하루 대부분이 필요해요."
+        ],
+        [
+          "로토루아와 타우포 사이에는 볼거리가 뭐가 있나요?",
+          "Waimangu Volcanic Valley, Wai-O-Tapu, Te Ranga(Kerosene Creek)의 따뜻한 개울, Waikite Valley 온천 풀이 있고, 우회하면 Orakei Korako도 갈 수 있어요. 타우포 쪽에는 Aratiatia Rapids, Huka Falls, Craters of the Moon이 있어요."
+        ],
+        [
+          "로토루아에서 타우포로 가는 버스가 있나요?",
+          "네. InterCity가 매일 운행하고 약 1시간 15분 걸려요. 로토루아의 1167 Fenton Street에서 출발해 타우포 30 Tongariro Street의 i-SITE 앞에 도착해요."
+        ],
+        [
+          "로토루아와 타우포 사이에서 캠핑할 수 있나요?",
+          "네. Waikite Valley에 온천 풀 이용이 포함된 캠핑장이 있고 2인 1박 $65부터예요. 2027년 2월 9일부터 23일까지는 정비로 문을 닫아요."
+        ],
+        [
+          "로토루아와 타우포 중 어디에 머무는 게 좋나요?",
+          "지열 관광지와 숲길을 즐기려면 로토루아, 호수를 보고 남쪽으로 일찍 출발하려면 타우포에 머무세요. 이틀 여유가 있다면 하룻밤씩 보내세요."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap 데이터 기반 OSRM 경로 계산(2026년 12월 23일 계산)"
+        },
+        {
+          "label": "Wai-O-Tapu: 둘러보기와 입장권"
+        },
+        {
+          "label": "Waimangu: Full Waimangu Experience"
+        },
+        {
+          "label": "Waikite Valley: 온천 풀"
+        },
+        {
+          "label": "Waikite Valley: 캠핑장"
+        },
+        {
+          "label": "Orakei Korako: 방문 안내"
+        },
+        {
+          "label": "Craters of the Moon"
+        },
+        {
+          "label": "Mercury: Aratiatia 수력 발전소"
+        },
+        {
+          "label": "DOC: Aratiatia Rapids 전망대 산책로"
+        },
+        {
+          "label": "DOC: Huka Falls 전망대 산책로"
+        },
+        {
+          "label": "DOC: Maunga Kākaramea 순환 트랙, Te Ranga(Kerosene Creek) 포함"
+        },
+        {
+          "label": "Taupō District Council: Spa Thermal Park"
+        },
+        {
+          "label": "Health New Zealand: 물놀이 안내"
+        },
+        {
+          "label": "Taupō District Council: 프리덤 캠핑"
+        },
+        {
+          "label": "Lake Taupō Holiday Resort: 예약"
+        },
+        {
+          "label": "Taupō TOP 10 Holiday Park: 예약"
+        },
+        {
+          "label": "Taupō DeBretts Spa Resort: 온라인 예약"
+        },
+        {
+          "label": "InterCity: 로토루아에서 타우포로 가는 버스"
         }
       ]
     }

@@ -327,7 +327,9 @@
     "camping-in-nelson": "Để sắp xếp một đêm ở bãi biển, thung lũng hay hồ quanh Nelson, <a>ứng dụng KiwiCamping</a> hiển thị holiday park, khu cắm trại DOC và trạm xả thải trên một bản đồ, cùng khoảng cách giữa các điểm dừng của bạn.",
     "camping-in-whangarei": "So sánh các điểm cắm trại ở Tutukaka Coast, Bream Bay và trong thị trấn trên một bản đồ trong <a>ứng dụng KiwiCamping</a> trước khi bạn chọn một phía của Whangārei.",
     "camping-in-te-anau": "Để chọn giữa một khu nghỉ trong thị trấn, Manapouri và một trại trên Milford Road, <a>ứng dụng KiwiCamping</a> hiển thị tất cả trên bản đồ cùng quãng đường lái xe từ mỗi nơi đến điểm dừng Fiordland tiếp theo của bạn.",
-    "camping-in-twizel": "Để cân nhắc một chỗ bên hồ ở Ruataniwha với một đêm ở White Horse Hill, <a>ứng dụng KiwiCamping</a> hiển thị cả hai trên một bản đồ cùng quãng lái xe giữa các điểm dừng của bạn ở Twizel."
+    "camping-in-twizel": "Để cân nhắc một chỗ bên hồ ở Ruataniwha với một đêm ở White Horse Hill, <a>ứng dụng KiwiCamping</a> hiển thị cả hai trên một bản đồ cùng quãng lái xe giữa các điểm dừng của bạn ở Twizel.",
+    "camping-in-dunedin": "Việc chọn giữa một đêm ở bãi biển, trên bán đảo hay ngoài thành phố sẽ dễ hơn khi <a>ứng dụng KiwiCamping</a> hiển thị từng điểm cắm trại trên một bản đồ Dunedin.",
+    "rotorua-to-taupo-drive-guide": "Hãy sắp xếp điểm dừng địa nhiệt và đêm ở Taupō theo thứ tự trong <a>ứng dụng KiwiCamping</a> để xem từng chặng và dự báo thời tiết ở điểm cuối."
   },
   "pages": {
     "support": {
@@ -46818,6 +46820,524 @@
         },
         {
           "label": "Định tuyến OSRM trên OpenStreetMap (tính ngày 23 tháng 12 năm 2026)"
+        }
+      ]
+    },
+    "camping-in-dunedin": {
+      "title": "Cắm trại ở Dunedin 2027: Holiday Park, Otago Peninsula và giá",
+      "description": "Cắm trại ở Dunedin năm 2027: chỗ dựng lều cho hai người từ $50 ở Otago Peninsula và $57 cạnh bãi biển St Kilda, Waikouaiti từ $35, DOC, cắm trại tự do và chó.",
+      "region": "Otago",
+      "imageAlt": "Dunedin nhìn qua phần thượng của Otago Harbour từ những ngọn đồi của Otago Peninsula, với những cây thông ở tiền cảnh và bầu trời quang đãng",
+      "intro": "Hãy cắm trại ở Dunedin Holiday Park tại St Kilda nếu bạn muốn ở gần thành phố và có một bãi biển lướt sóng, và ở Portobello Village Tourist Park nếu động vật hoang dã ở Otago Peninsula là lý do bạn đến. Với hai người lớn, một chỗ dựng lều giá $57 ở St Kilda cho một đêm tháng 2 và $50 ở Portobello. Waikouaiti, cách khoảng 40 phút về phía bắc, còn rẻ hơn nữa với giá $35.",
+      "sections": [
+        {
+          "heading": "Chọn khu cắm trại nào ở Dunedin",
+          "body": [
+            "Hãy ở St Kilda cho tiện, ở bán đảo để ngắm động vật hoang dã và yên tĩnh, và ở ngoài thành phố để có giá thấp hơn. Dunedin City Council cho biết không có <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> nào trong khu vực thành phố, nên lựa chọn của DOC phải lái xe về phía bắc.",
+            "Giá bên dưới tính cho hai người lớn một đêm. Giá của <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> Dunedin áp dụng cho ngày 16 tháng 2 năm 2027; các mức còn lại là giá mà mỗi khu nghỉ hoặc DOC đã niêm yết ngày 23 tháng 12 năm 2026, và có thể thay đổi. Quãng đường tính bằng xe ô tô từ Octagon."
+          ],
+          "tips": [
+            "St Kilda: thành phố và bãi biển",
+            "Portobello: động vật hoang dã trên bán đảo",
+            "Waikouaiti: rẻ hơn, bên bờ biển"
+          ],
+          "table": {
+            "caption": "Các khu cắm trại trong và quanh Dunedin, giá cho hai người lớn một đêm. Lake Waihola tính theo đầu người, nên các con số của nơi này là giá của hai người lớn cộng lại.",
+            "head": [
+              "Khu cắm trại",
+              "Có điện",
+              "Không điện",
+              "Lái xe",
+              "Chó"
+            ],
+            "rows": [
+              [
+                "Dunedin Holiday Park, St Kilda",
+                "$69",
+                "$57",
+                "Khoảng 5 km, 10 phút",
+                "Thỏa thuận trước"
+              ],
+              [
+                "Portobello Village Tourist Park",
+                "$56",
+                "$50",
+                "Khoảng 19 km, 25 phút",
+                "Phải có dây xích dắt"
+              ],
+              [
+                "Waikouaiti Beach Motor Camp",
+                "$37",
+                "$35",
+                "Khoảng 43 km, 40 phút",
+                "Hỏi khu nghỉ"
+              ],
+              [
+                "Lake Waihola Holiday Park",
+                "$50",
+                "$48",
+                "Khoảng 41 km, 35 phút",
+                "Báo khi đặt chỗ"
+              ],
+              [
+                "DOC Trotters Gorge, Moeraki",
+                "Không",
+                "$30",
+                "Khoảng 66 km, 1 giờ",
+                "Phải có dây xích dắt"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dunedin Holiday Park, St Kilda",
+          "body": [
+            "<a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> Dunedin ở số 41 Victoria Road là lựa chọn dễ dàng cho lần đến đầu tiên: ngay cạnh St Kilda Beach, cách Octagon khoảng 5 km, với một trạm xe buýt ngay ngoài cổng. Khu nghỉ có các chỗ có điện và không điện, nhà gỗ, căn hộ và motel, bếp chung, máy giặt bỏ xu, bếp nướng miễn phí và một trạm xả thải.",
+            "Cho ngày 16 tháng 2 năm 2027, park niêm yết chỗ có điện giá $69 và chỗ không điện giá $57, còn một nhà gỗ nhỏ cho hai người giá $112 và một nhà gỗ có TV giá $123. Các ngày lễ có quy định tối thiểu hai đêm, và mọi lần hủy đều bị thu phí $30.",
+            "Thú cưng chỉ được nhận khi đã thỏa thuận trước. Chúng không được vào bất kỳ phòng hay tòa nhà nào và phải ngủ trong xe hoặc rơ moóc của bạn, nên hãy gọi điện trước khi đến cùng một chú chó."
+          ],
+          "tips": [
+            "Ngay cạnh St Kilda Beach",
+            "Xe buýt vào thành phố ngay trước cổng",
+            "Tối thiểu hai đêm vào ngày lễ"
+          ]
+        },
+        {
+          "heading": "Cắm trại ở Otago Peninsula",
+          "body": [
+            "Portobello Village Tourist Park là khu cắm trại của bán đảo mà bạn nên lấy làm mốc lên kế hoạch, một khu nghỉ nhỏ ở số 27 Hereweka Street trong làng Portobello. Khu nghỉ niêm yết chỗ có điện giá $34 cho người lớn đầu tiên và $22 cho mỗi người lớn thêm, chỗ không điện giá $30 và $20 theo cách tính tương tự, trẻ em từ 5 đến 15 tuổi giá $15 ở chỗ có điện và $13 ở chỗ không điện, và một nhà gỗ cho hai người giá $110. Đã bao gồm vòi sen, và khu nghỉ có bếp, máy giặt bỏ xu và một điểm xả thải.",
+            "Hãy đặt trước: khu nghỉ yêu cầu thanh toán toàn bộ khi bạn đặt chỗ, và hủy trong vòng 14 ngày sẽ mất phí một đêm. Từ tháng 10 đến tháng 3, giờ nhận chỗ từ 1 giờ chiều đến 9 giờ tối. Định đi tour xem chim cánh cụt ban đêm? Hãy nhận chỗ khi bạn đi ngang qua.",
+            "Royal Albatross Centre ở Taiaroa Head nằm xa hơn khoảng 12 km. Tour Albatross Classic dài một giờ của trung tâm có giá từ $71,55 cho người lớn và $15,78 cho trẻ em từ 5 đến 17 tuổi, và nên đặt chỗ trước. Đừng trông cậy vào việc <a data-guide=\"freedom-camping-new-zealand-guide\">cắm trại tự do</a> ở vùng này: hội đồng đã đánh dấu các khu vực trên bán đảo mà ở đó hình thức cắm trại duy nhất được phép là trong các holiday park có giấy phép."
+          ],
+          "tips": [
+            "Portobello: đặt chỗ và trả tiền trước",
+            "Tour chim hải âu từ $71,55",
+            "Bán đảo có khu cấm cắm trại"
+          ]
+        },
+        {
+          "heading": "Những chỗ cắm trại rẻ hơn ở phía bắc và phía nam",
+          "body": [
+            "Waikouaiti Beach Motor Camp là lựa chọn đáng tiền nhất: $37 cho hai người ở chỗ có điện và $35 ở chỗ không điện, còn nhà gỗ từ $73. Khu nghỉ nằm ở cuối Beach Street ở Waikouaiti, cách một bãi cát trắng năm phút đi bộ, có bếp, máy giặt bỏ xu, một sân chơi và một <a data-guide=\"camping-wastewater-rubbish-new-zealand\">trạm xả thải</a>. Bạn đặt chỗ qua một biểu mẫu trên website của khu nghỉ và khu nghỉ sẽ xác nhận mức giá. Hãy đến đây nếu bạn lái xe xuống từ Christchurch và muốn tham quan thành phố vào sáng hôm sau.",
+            "Lake Waihola <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, nằm ở phía nam thành phố, qua khỏi sân bay, tính $25 mỗi người ở chỗ có điện và $24 ở chỗ không điện, còn nhà gỗ từ $90. Nơi này hợp cho đêm cuối trước chuyến bay sớm hoặc trước khi đi tiếp về phía nam. Chó phải được đăng ký và tiêm phòng, có giấy tờ chứng minh, và không được vào nhà gỗ.",
+            "Trotters Gorge Campsite của DOC, ở phía nam Moeraki, có 10 chỗ dựng lều trong khung cảnh rừng cây với hai đường đi bộ ven sông, giá $15 cho người lớn và $7,50 cho trẻ em, và bạn phải đặt chỗ. Cấm đốt lửa, và cổng cho xe được đóng vào mùa đông. Hội đồng cũng liệt kê các khu cắm trại ở Brighton, Taieri Mouth và Middlemarch và một bãi caravan ở Mosgiel: hãy gọi điện hỏi giá."
+          ],
+          "tips": [
+            "Waikouaiti: $35 cho hai người, không điện",
+            "Waihola: tiện cho sân bay",
+            "Trotters Gorge: đặt chỗ trước"
+          ]
+        },
+        {
+          "heading": "Cắm trại tự do ở Dunedin",
+          "body": [
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">Cắm trại tự do</a> ở đây chỉ hợp pháp nếu bạn dùng đúng loại xe hoặc đúng địa điểm. Một xe tự túc có chứng nhận có thể ở lại hai đêm tại cùng một địa điểm trên hầu hết các bãi đỗ xe rải sỏi hoặc trải nhựa thuộc hội đồng, và phải rời đi trước 8 giờ 30 sáng. Nếu không có chứng nhận, bạn có ba địa điểm: Warrington Domain, Ocean View Recreation Reserve và, từ ngày 1 tháng 11 đến ngày 30 tháng 4, bãi đỗ xe ở Thomas Burns Street. Lều chỉ được phép ở Warrington, nơi bạn phải rời đi trước 12 giờ trưa.",
+            "Hãy đọc biển báo khi đến nơi và chuẩn bị sẵn một địa điểm thứ hai, vì các nơi này nhanh đầy. Hội đồng cảnh báo mức phạt lên đến $800. Hướng dẫn <a data-guide=\"freedom-camping-dunedin-2026\">cắm trại tự do ở Dunedin</a> của chúng tôi có đầy đủ chi tiết."
+          ],
+          "tips": [
+            "Hai đêm tại bất kỳ một địa điểm nào",
+            "Lều: chỉ ở Warrington",
+            "Không đốt lửa"
+          ]
+        },
+        {
+          "heading": "Những việc nên làm ở Dunedin từ chỗ cắm trại của bạn",
+          "body": [
+            "Hãy bắt đầu với bảo tàng miễn phí trong danh sách: Toitū Otago Settlers Museum mở cửa từ 10 giờ sáng đến 5 giờ chiều mỗi ngày và miễn phí vào cửa. Tūhura Otago Museum miễn phí cho cư dân New Zealand, còn du khách quốc tế từ 18 tuổi trở lên trả từ $20 để vào các phòng trưng bày.",
+            "Tunnel Beach là đường đi bộ nên thử: khứ hồi 2,6 km, mất khoảng một giờ, đi xuống một lối dốc và qua một đường hầm đục trong đá để ra một bãi biển nhỏ. Bãi đỗ xe cách thị trấn 15 phút, miễn phí cho campervan, mở cửa từ 8 giờ sáng đến 9 giờ tối từ tháng 9 đến tháng 3, và đông vào mùa hè. Không cho chó. Hãy giữ khoảng cách ít nhất 20 m với bất kỳ con sư tử biển nào, ở đó hay trên các bãi biển của bán đảo.",
+            "Larnach Castle, cách Portobello khoảng 9 km, có giá $50 cho người lớn vào lâu đài và các khu vườn hoặc $25 chỉ để vào vườn. Để có lịch trình đầy đủ theo từng ngày, hãy xem hướng dẫn <a data-guide=\"dunedin-3-days-campervan\">Dunedin trong 3 ngày</a> của chúng tôi."
+          ],
+          "tips": [
+            "Toitū: miễn phí",
+            "Tunnel Beach: dành một giờ",
+            "Cách sư tử biển 20 m"
+          ]
+        },
+        {
+          "heading": "Bãi biển và bơi lội",
+          "body": [
+            "Hãy bơi giữa hai hàng cờ ở St Clair hoặc St Kilda, nơi hội đồng cho biết có đội cứu hộ tuần tra trên sóng suốt mùa hè. Brighton, ở phía tây nam, và Warrington, ở phía bắc, cũng có tuần tra, vào những lúc đông người hoặc vào mùa hè. Tomahawk và Smaills phù hợp để đi bộ và ngắm động vật hoang dã chứ không phải để cả gia đình bơi.",
+            "Nếu biển quá lạnh, St Clair Hot Salt Water Pool nằm ở đầu phía nam của bãi biển, được làm nóng đến 28°C, với giá $9,20 cho người lớn, $4,30 cho trẻ em và $19,80 cho một gia đình. Mùa mở cửa kéo dài đến ngày 11 tháng 4 năm 2027, và hồ đóng cửa không cho bơi từ ngày 11 đến ngày 23 tháng 3 năm 2027 để tổ chức một sự kiện lướt sóng.",
+            "Muốn vùng nước êm cho trẻ nhỏ? Hãy thử Macandrew Bay trên con đường ven cảng đi ra bán đảo, một bãi ngắn, kín gió và nước nông."
+          ],
+          "tips": [
+            "Cứu hộ tuần tra: St Clair và St Kilda",
+            "Hồ nước mặn: 28°C",
+            "Macandrew Bay cho trẻ nhỏ"
+          ]
+        },
+        {
+          "heading": "Thời tiết, nên ở bao lâu và cách đến",
+          "body": [
+            "Hãy dự tính ba đêm và mang đồ cho những buổi tối se lạnh. Mùa hè ở Dunedin ôn hòa: tháng 1 trung bình cao nhất 18,9°C và thấp nhất 11,6°C, tháng 2 là 18,7°C và 11,5°C, và tháng 3 là 17,6°C và 10,2°C, với lượng mưa từ 54 đến 71 mm mỗi tháng. Sang tháng 4 giảm xuống 15,4°C và 8,2°C. Những người cắm trại ở chỗ không điện nên mang một chiếc túi ngủ ấm.",
+            "Từ Christchurch đến đây khoảng 360 km và 5 giờ đi ô tô, lâu hơn nếu đi campervan, và hướng dẫn Christchurch đến Dunedin của chúng tôi có các điểm dừng. Nếu đi tiếp về phía tây, hãy dùng <a data-guide=\"dunedin-to-queenstown-drive-guide\">hướng dẫn Dunedin đến Queenstown</a>, còn nếu đi về phía nam thì có Southern Scenic Route qua Catlins."
+          ],
+          "tips": [
+            "Ba đêm",
+            "Mang áo ấm vào tháng 2",
+            "Khoảng 5 giờ từ Christchurch"
+          ]
+        },
+        {
+          "heading": "Lên kế hoạch cho Dunedin trong KiwiCamping",
+          "body": [
+            "KiwiCamping đánh dấu các holiday park và <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> quanh Dunedin trên bản đồ, kèm tiện nghi và bộ lọc lối vào cho campervan. Hãy thêm điểm lưu trú ở Dunedin và đêm tiếp theo làm các điểm dừng trong một chuyến đi để xem khoảng cách giữa chúng và dự báo thời tiết cho từng nơi.",
+            "Ứng dụng không nhận đặt chỗ và không hiển thị quy định của hội đồng, nên hãy đặt chỗ với khu nghỉ hoặc DOC và xem biển báo về <a data-guide=\"freedom-camping-new-zealand-guide\">cắm trại tự do</a>. Đây là ứng dụng dành cho iPhone."
+          ],
+          "tips": [
+            "Các điểm dừng theo thứ tự lái xe",
+            "Dự báo thời tiết tại mỗi điểm dừng",
+            "Đặt chỗ với khu nghỉ"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Nơi nào tốt nhất để cắm trại ở Dunedin?",
+          "Nếu muốn ở gần thành phố và bãi biển, hãy chọn Dunedin Holiday Park ở St Kilda. Nếu muốn ngắm động vật hoang dã và có một đêm yên tĩnh hơn, hãy chọn Portobello Village Tourist Park trên Otago Peninsula. Nếu muốn ở bãi biển với giá rẻ hơn mà vẫn gần thành phố, hãy chọn Waikouaiti Beach Motor Camp, cách khoảng 40 phút về phía bắc."
+        ],
+        [
+          "Cắm trại ở Dunedin tốn bao nhiêu tiền?",
+          "Với hai người lớn, Dunedin Holiday Park giá $57 cho chỗ không điện và $69 cho chỗ có điện vào ngày 16 tháng 2 năm 2027. Portobello niêm yết $50 cho chỗ không điện và $56 cho chỗ có điện, còn Waikouaiti là $35 và $37. Trotters Gorge của DOC giá $30."
+        ],
+        [
+          "Có thể cắm trại tự do ở Dunedin không?",
+          "Có, nhưng có giới hạn. Xe tự túc có chứng nhận có thể ở tối đa hai đêm trên hầu hết các bãi đỗ xe trải nhựa hoặc rải sỏi thuộc hội đồng. Lều chỉ được cắm trại tự do trong khu vực đã đánh dấu ở Warrington Domain, và các xe không tự túc có ba địa điểm của hội đồng."
+        ],
+        [
+          "Bạn cần bao nhiêu ngày ở Dunedin?",
+          "Ba đêm phù hợp với hầu hết mọi người: một ngày cho thành phố, một ngày cho Otago Peninsula và một ngày cho Tunnel Beach và bờ biển. Hai đêm vẫn được nếu bạn bỏ ngày cuối."
+        ],
+        [
+          "Có khu cắm trại nào ở Dunedin cho phép mang chó không?",
+          "Có. Portobello Village Tourist Park chào đón chó có dây xích dắt. Dunedin Holiday Park chỉ nhận thú cưng khi đã thỏa thuận trước, và chúng ngủ trong xe của bạn. Lake Waihola nhận những chú chó ngoan nếu bạn báo cho khu nghỉ khi đặt chỗ."
+        ],
+        [
+          "Thời điểm nào tốt nhất để đến Dunedin?",
+          "Từ tháng 12 đến tháng 3 là lúc thời tiết ấm nhất. Các ngày tháng 2 trung bình khoảng 19°C, nên hãy mang áo ấm ngay cả vào mùa hè."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Dunedin Holiday Park: đặt chỗ trực tuyến"
+        },
+        {
+          "label": "Dunedin Holiday Park: điều khoản và điều kiện"
+        },
+        {
+          "label": "Portobello Village Tourist Park: chỗ ở và giá"
+        },
+        {
+          "label": "Portobello Village Tourist Park: câu hỏi thường gặp"
+        },
+        {
+          "label": "Waikouaiti Beach Motor Camp: chỗ ở và giá"
+        },
+        {
+          "label": "Lake Waihola Holiday Park: giá"
+        },
+        {
+          "label": "DOC: Trotters Gorge Campsite"
+        },
+        {
+          "label": "Dunedin City Council: cắm trại tự do"
+        },
+        {
+          "label": "Dunedin City Council: tôi có thể cắm trại ở đâu tại Dunedin (tờ rơi)"
+        },
+        {
+          "label": "Dunedin City Council: các bãi biển quanh Dunedin"
+        },
+        {
+          "label": "Dunedin City Council: St Clair Hot Salt Water Pool"
+        },
+        {
+          "label": "DOC: đường đi bộ Tunnel Beach Walk"
+        },
+        {
+          "label": "DOC: nên làm gì nếu bạn gặp sư tử biển New Zealand"
+        },
+        {
+          "label": "Royal Albatross Centre: Albatross Classic"
+        },
+        {
+          "label": "Larnach Castle: giá vé"
+        },
+        {
+          "label": "Toitū Otago Settlers Museum: lên kế hoạch tham quan"
+        },
+        {
+          "label": "Tūhura Otago Museum: giá cho khách quốc tế"
+        },
+        {
+          "label": "NIWA: trung bình khí hậu 1991 đến 2020"
+        },
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 23 tháng 12 năm 2026)"
+        }
+      ]
+    },
+    "rotorua-to-taupo-drive-guide": {
+      "title": "Lái xe từ Rotorua đến Taupō 2027: 83 km, thời gian, điểm dừng và cắm trại",
+      "description": "Rotorua đến Taupō dài khoảng 83 km, lái xe khoảng 1 giờ 10 phút trên SH5. Wai-O-Tapu, Waikite Valley, Orakei Korako và Huka Falls, kèm giá vé và chỗ cắm trại cho hai người.",
+      "region": "Trung tâm Đảo Bắc",
+      "imageAlt": "Huka Falls trên sông Waikato gần Taupō, một dòng nước xanh nhạt rộng cuồn cuộn đổ qua một khối đá nhô ra, phía trên là rừng bản địa và dương xỉ cây",
+      "intro": "Rotorua đến Taupō dài khoảng 83 km, lái xe khoảng 1 giờ 10 phút trên State Highway 5, đủ ngắn để bạn dành phần còn lại của ngày cho các điểm dừng trên đường. Hãy dừng ở một công viên địa nhiệt lớn, đừng ghé tất cả, rồi kết thúc ở Huka Falls. Nếu có thừa một đêm, hãy cắm trại ở Waikite Valley để các hồ nước nóng ngay trước cửa.",
+      "sections": [
+        {
+          "heading": "Lộ trình, quãng đường và thời gian lái xe",
+          "body": [
+            "Đi State Highway 5 về phía nam từ Rotorua: tuyến này đi qua đường rẽ vào Waimangu, Wai-O-Tapu và đường đến Waikite Valley, rồi vào Taupō qua Wairakei. Ứng dụng bản đồ có thể dẫn bạn đi State Highway 30 và State Highway 1, dài khoảng 81 km và nhanh hơn vài phút, nhưng sẽ bỏ lỡ các điểm dừng đó.",
+            "Thời gian dưới đây là đi ô tô không dừng, nên hãy tính lâu hơn nếu đi campervan. Hãy xem Journey Planner của NZTA để biết các đoạn đang thi công trước khi khởi hành."
+          ],
+          "tips": [
+            "SH5 để ghé các điểm dừng",
+            "Khoảng 83 km",
+            "Lâu hơn nếu đi campervan"
+          ],
+          "table": {
+            "caption": "Các điểm dừng trên đường và gần đường, đi bằng ô tô. Giá vào cửa tính cho một người lớn, xem ngày 23 tháng 12 năm 2026. Giá có thể thay đổi theo mùa.",
+            "head": [
+              "Điểm dừng",
+              "Quãng đường và thời gian",
+              "Giá người lớn"
+            ],
+            "rows": [
+              [
+                "Waimangu Volcanic Valley",
+                "26 km, 30 phút từ Rotorua",
+                "Từ $135"
+              ],
+              [
+                "Te Ranga (Kerosene Creek)",
+                "30 km, 40 phút từ Rotorua",
+                "Không thấy ghi phí"
+              ],
+              [
+                "Wai-O-Tapu",
+                "31 km, 30 phút từ Rotorua",
+                "$51,56"
+              ],
+              [
+                "Hồ nước nóng Waikite Valley",
+                "35 km, 35 phút từ Rotorua",
+                "$27,50"
+              ],
+              [
+                "Orakei Korako (đường vòng)",
+                "68 km, 1 giờ từ Rotorua",
+                "$63"
+              ],
+              [
+                "Craters of the Moon",
+                "7 km, 10 phút từ Taupō",
+                "$16,78"
+              ],
+              [
+                "Huka Falls",
+                "7 km, 10 phút từ Taupō",
+                "Miễn phí"
+              ],
+              [
+                "Aratiatia Rapids",
+                "13 km, 15 phút từ Taupō",
+                "Miễn phí"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wai-O-Tapu hay Waimangu",
+          "body": [
+            "Hãy chọn Wai-O-Tapu nếu thích màu sắc và mạch nước phun, và Waimangu nếu muốn đi bộ lâu hơn và đi thuyền trên hồ. Wai-O-Tapu mở cửa từ 8:30 sáng đến 4:30 chiều, vào cửa muộn nhất lúc 3 giờ chiều, giá $51,56 cho người lớn, $18,94 cho trẻ em từ 5 đến 15 tuổi và $126,26 cho một gia đình. Mạch nước phun Lady Knox được kích hoạt lúc 10:15 sáng, nên hãy đến trước 9:45 sáng. Trên đường đi bộ có ít bóng râm và không có nước, nên hãy đổ đầy một chai nước trước khi vào.",
+            "Chuyến đi bộ đầy đủ và đi thuyền ở Waimangu mất ba giờ trở lên, giá từ $135 và mở cửa từ 8:30 sáng, vào cửa muộn nhất lúc 1:30 chiều. Hãy đặt trước vì số chỗ có hạn. Nếu rời Rotorua sớm để đến một trong hai nơi, bạn vẫn còn buổi chiều cho Taupō."
+          ],
+          "tips": [
+            "Mạch nước phun: 10:15 sáng",
+            "Waimangu: đặt trước, dành 3 giờ",
+            "Đổ đầy chai nước"
+          ]
+        },
+        {
+          "heading": "Ngâm nước nóng trên đường",
+          "body": [
+            "Waikite Valley là nơi ngâm nước nóng có thu phí nên chọn, rẽ khỏi State Highway 5 cách Wai-O-Tapu khoảng 9 km. Các hồ mở cửa từ 10:30 sáng đến 8 giờ tối, vào cửa muộn nhất lúc 7 giờ tối, giá $27,50 cho người lớn, $14,20 cho trẻ em và $73,50 cho hai người lớn và hai trẻ em. Nơi này đóng cửa vào ngày 25 và 26 tháng 12 và để bảo trì từ ngày 9 đến ngày 23 tháng 2 năm 2027.",
+            "Nơi miễn phí là Te Ranga, thường được biết đến là Kerosene Creek, một con suối ấm tự nhiên có nhà vệ sinh và bãi đỗ xe. Hãy kiểm tra nhiệt độ trước khi xuống nước. Ở Taupō, Spa Thermal Park cho phép vào các hồ nước nóng ở Otumuheke Stream, và cổng cho xe được khóa từ 8 giờ tối đến 7 giờ sáng.",
+            "Ở bất kỳ nguồn nước địa nhiệt nào, hãy giữ đầu trên mặt nước. Health New Zealand cho biết cách đó sẽ bảo vệ bạn khỏi viêm màng não do amip, một bệnh do loài amip sống trong các hồ nước nóng gây ra. <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">Hướng dẫn về hồ nước nóng và suối nước nóng</a> của chúng tôi có thêm nhiều nơi để ngâm mình."
+          ],
+          "tips": [
+            "Waikite: $27,50 người lớn",
+            "Kerosene Creek: kiểm tra nhiệt độ",
+            "Giữ đầu trên mặt nước"
+          ]
+        },
+        {
+          "heading": "Đường vòng đến Orakei Korako",
+          "body": [
+            "Orakei Korako đáng ghé nếu bạn muốn xem mạch nước phun, suối nước nóng, hồ bùn và một hang động nằm xa đường chính. Hãy rẽ ở cách Golden Springs 3 km về phía nam vào Tutukau Road; lộ trình từ Rotorua qua đến Taupō dài khoảng 104 km và lái xe khoảng 1 giờ 30 phút.",
+            "Vé vào cửa là $63 cho người lớn và $25 cho trẻ em, hoặc $152 cho một gia đình, đã gồm chuyến phà ngắn qua hồ. Phà chạy theo nhu cầu từ 8 giờ sáng, chuyến sang cuối cùng lúc 4 giờ chiều và bạn không cần đặt trước. Công viên này chào đón chó."
+          ],
+          "tips": [
+            "Tổng cộng khoảng 104 km",
+            "Đã gồm phà, chuyến cuối 4 giờ chiều",
+            "Chào đón chó"
+          ]
+        },
+        {
+          "heading": "Trước khi đến Taupō: thác ghềnh, thác nước và miệng núi lửa",
+          "body": [
+            "Nếu có thể, hãy tính giờ đến đúng lúc ở Aratiatia Rapids. Mercury mở đập vào lúc 10 giờ sáng, 12 giờ trưa, 2 giờ chiều và 4 giờ chiều từ tháng 10 đến tháng 3, và không có lần 4 giờ chiều từ tháng 4 đến tháng 9, khi đó một hẻm núi khô sẽ đầy nước trắng xóa. Hãy xem từ các đài quan sát và luôn tránh xa ghềnh thác.",
+            "Huka Falls là nơi dễ nhất, đi bộ 10 phút, 167 m đến đài quan sát, chó được phép nếu được kiểm soát. Craters of the Moon là một lối đi ván dài 45 phút xuyên qua vùng đất đang bốc hơi, mở cửa từ 9:30 sáng đến 5 giờ chiều, vào cửa muộn nhất lúc 4 giờ chiều, giá $16,78 cho người lớn."
+          ],
+          "tips": [
+            "Aratiatia: 10 giờ, 12 giờ, 2 giờ và 4 giờ",
+            "Huka Falls: miễn phí",
+            "Craters: vào cửa muộn nhất 4 giờ chiều"
+          ]
+        },
+        {
+          "heading": "Nên cắm trại ở đâu dọc đường và ở Taupō",
+          "body": [
+            "Hãy cắm trại ở Waikite Valley để có các hồ nước nóng và sự yên tĩnh, hoặc ở Taupō để gần cửa hàng và hồ. Waikite có tiện nghi cơ bản và sóng điện thoại hạn chế, và phí đã gồm các hồ đến 8 giờ tối và một lần ngâm sớm vào buổi sáng.",
+            "Taupō kín chỗ từ Giáng sinh đến cuối tháng 1, nên hãy đặt trước. Nếu bạn xuất phát từ Rotorua và ở đó một đêm trước, <a data-guide=\"camping-in-rotorua\">hướng dẫn cắm trại ở Rotorua</a> của chúng tôi so sánh các khu nghỉ, và hướng dẫn cắm trại ở Taupō của chúng tôi nói về đầu phía hồ."
+          ],
+          "tips": [
+            "Waikite: đã gồm các hồ",
+            "Đặt trước ở Taupō",
+            "DeBretts: các chỗ có điện"
+          ],
+          "table": {
+            "caption": "Giá cho hai người lớn một đêm. Giá ở Taupō là giá hiển thị trên trang đặt chỗ của từng nơi vào ngày 23 tháng 12 năm 2026 cho ngày 16 tháng 2 năm 2027, khi Taupō TOP 10 yêu cầu hai đêm. Giá ở Waikite là giá khởi điểm được niêm yết và không áp dụng trong thời gian đóng cửa từ ngày 9 đến ngày 23 tháng 2.",
+            "head": [
+              "Chỗ cắm trại",
+              "Không có điện",
+              "Có điện"
+            ],
+            "rows": [
+              [
+                "Waikite Valley (đã gồm các hồ)",
+                "Từ $65",
+                "Từ $76"
+              ],
+              [
+                "Lake Taupō Holiday Resort",
+                "$53 đến $63",
+                "$71 đến $74"
+              ],
+              [
+                "Taupō TOP 10 Holiday Park",
+                "$55 đến $61",
+                "$66 đến $74"
+              ],
+              [
+                "Taupō DeBretts Spa Resort",
+                "Hỏi khu nghỉ",
+                "$90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Cắm trại tự do gần Taupō",
+          "body": [
+            "Các xe <a data-guide=\"self-contained-campervan-green-warrant\">có chứng nhận tự trang bị đầy đủ</a> được phép qua đêm trên hầu hết đất của Taupō District Council, nhưng không được ở các khu bảo tồn hay Ferry Road, nơi không cho phép cắm trại. Các xe không có chứng nhận bị giới hạn ở ba khu của hội đồng, và khu gần thị trấn là Hipapatua Recreation Reserve, thường gọi là Reid's Farm. Hai khu còn lại ở Mangakino và Whakamaru.",
+            "Mọi người phải rời đi sau ba đêm, và vi phạm có thể bị phạt $400. Hãy đọc các biển báo khi đến nơi, và xem <a data-guide=\"freedom-camping-taupo\">hướng dẫn cắm trại tự do ở Taupō</a> của chúng tôi để biết chi tiết."
+          ],
+          "tips": [
+            "Tối đa ba đêm",
+            "Reid's Farm cho các xe khác",
+            "Phạt $400"
+          ]
+        },
+        {
+          "heading": "Lên kế hoạch Rotorua đến Taupō trong KiwiCamping",
+          "body": [
+            "KiwiCamping hiển thị trên bản đồ các holiday park, <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> và trạm xả thải giữa Rotorua và Taupō. Hãy thêm các điểm dừng theo thứ tự và chuyến đi sẽ cho thấy quãng đường giữa từng cặp điểm và dự báo thời tiết cho từng nơi.",
+            "Ứng dụng không bán vé hay theo dõi các đợt đóng cửa, nên hãy đặt khu nghỉ và khu cắm trại trực tiếp và kiểm tra ngày đóng cửa của Waikite. Đây là ứng dụng dành cho iPhone."
+          ],
+          "tips": [
+            "Các điểm dừng theo thứ tự lái xe",
+            "Dự báo thời tiết ở từng điểm dừng",
+            "Đặt trực tiếp"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Lái xe từ Rotorua đến Taupō mất bao lâu?",
+          "Khoảng 1 giờ 10 phút lái ô tô không dừng, quãng đường khoảng 83 km trên State Highway 5. Hãy tính lâu hơn nếu đi campervan, và gần cả ngày nếu bạn muốn ghé hai điểm địa nhiệt."
+        ],
+        [
+          "Giữa Rotorua và Taupō có gì để xem?",
+          "Waimangu Volcanic Valley, Wai-O-Tapu, con suối ấm ở Te Ranga (Kerosene Creek), các hồ nước nóng Waikite Valley và, nếu đi đường vòng, Orakei Korako. Ở đầu Taupō có Aratiatia Rapids, Huka Falls và Craters of the Moon."
+        ],
+        [
+          "Có xe buýt từ Rotorua đến Taupō không?",
+          "Có. InterCity chạy các chuyến hằng ngày mất khoảng 1 giờ 15 phút, từ 1167 Fenton Street ở Rotorua đến trước i-SITE ở 30 Tongariro Street tại Taupō."
+        ],
+        [
+          "Có thể cắm trại giữa Rotorua và Taupō không?",
+          "Có. Waikite Valley có một khu cắm trại đã gồm các hồ nước nóng, từ $65 một đêm cho hai người. Nơi này đóng cửa để bảo trì từ ngày 9 đến ngày 23 tháng 2 năm 2027."
+        ],
+        [
+          "Nên ở Rotorua hay Taupō thì tốt hơn?",
+          "Hãy ở Rotorua nếu muốn xem các công viên địa nhiệt và đi các đường mòn trong rừng, và ở Taupō nếu muốn gần hồ và xuất phát sớm về phía nam. Nếu có thừa hai đêm, hãy ở mỗi nơi một đêm."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 23 tháng 12 năm 2026)"
+        },
+        {
+          "label": "Wai-O-Tapu: khám phá và vé"
+        },
+        {
+          "label": "Waimangu: Full Waimangu Experience"
+        },
+        {
+          "label": "Waikite Valley: hồ nước nóng"
+        },
+        {
+          "label": "Waikite Valley: khu cắm trại"
+        },
+        {
+          "label": "Orakei Korako: tham quan"
+        },
+        {
+          "label": "Craters of the Moon"
+        },
+        {
+          "label": "Mercury: trạm thủy điện Aratiatia"
+        },
+        {
+          "label": "DOC: Aratiatia Rapids Lookout Walk"
+        },
+        {
+          "label": "DOC: Huka Falls Lookout Walk"
+        },
+        {
+          "label": "DOC: vòng đi bộ Maunga Kākaramea, với Te Ranga (Kerosene Creek)"
+        },
+        {
+          "label": "Taupō District Council: Spa Thermal Park"
+        },
+        {
+          "label": "Health New Zealand: hoạt động dưới nước"
+        },
+        {
+          "label": "Taupō District Council: cắm trại tự do"
+        },
+        {
+          "label": "Lake Taupō Holiday Resort: đặt chỗ"
+        },
+        {
+          "label": "Taupō TOP 10 Holiday Park: đặt chỗ"
+        },
+        {
+          "label": "Taupō DeBretts Spa Resort: đặt chỗ trực tuyến"
+        },
+        {
+          "label": "InterCity: xe buýt từ Rotorua đến Taupō"
         }
       ]
     }

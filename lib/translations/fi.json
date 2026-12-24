@@ -327,7 +327,9 @@
     "camping-in-nelson": "Jos haluat sovittaa rannan, laakson tai järven yön Nelsonin ympärille, <a>KiwiCamping-sovellus</a> näyttää lomapuistot, DOC:n leirintäalueet ja tyhjennyspisteet yhdellä kartalla ja pysäkkiesi välisen etäisyyden.",
     "camping-in-whangarei": "Vertaile Tutukaka Coastin, Bream Bayn ja kaupungin leirejä yhdellä kartalla <a>KiwiCamping-sovelluksessa</a>, ennen kuin päätät, mihin Whangāreissa leiriydyt.",
     "camping-in-te-anau": "Jos haluat valita kaupungin puiston, Manapourin ja Milford Roadin leirin väliltä, <a>KiwiCamping-sovellus</a> näyttää ne kaikki kartalla sekä ajomatkan kustakin seuraavalle Fiordlandin pysähdyspaikallesi.",
-    "camping-in-twizel": "Jos haluat verrata Ruataniwhan järvipaikkaa yöhön White Horse Hillillä, <a>KiwiCamping-sovellus</a> näyttää molemmat samalla kartalla ja Twizelin pysäkkiesi välisen ajomatkan."
+    "camping-in-twizel": "Jos haluat verrata Ruataniwhan järvipaikkaa yöhön White Horse Hillillä, <a>KiwiCamping-sovellus</a> näyttää molemmat samalla kartalla ja Twizelin pysäkkiesi välisen ajomatkan.",
+    "camping-in-dunedin": "Rannan, niemimaan tai kaupungin ulkopuolisen yön valinta helpottuu, kun <a>KiwiCamping-sovellus</a> näyttää jokaisen leirintäpaikan yhdellä Dunedinin kartalla.",
+    "rotorua-to-taupo-drive-guide": "Järjestä geoterminen pysähdyksesi ja Taupōn yösi <a>KiwiCamping-sovelluksessa</a>, niin näet jokaisen osuuden ja sääennusteen päätepisteessä."
   },
   "pages": {
     "support": {
@@ -46818,6 +46820,524 @@
         },
         {
           "label": "OSRM-reititys OpenStreetMapilla (laskettu 23. joulukuuta 2026)"
+        }
+      ]
+    },
+    "camping-in-dunedin": {
+      "title": "Leirintä Dunedinissa 2027: lomapuistot, niemimaan paikat ja hinnat",
+      "description": "Leirintä Dunedinissa 2027: telttapaikka kahdelle alkaen 50 $ Otago Peninsulalla ja 57 $ St Kilda Beachin lähellä, Waikouaitissa alkaen 35 $, DOC, vapaa leiriytyminen ja koirat.",
+      "region": "Otago",
+      "imageAlt": "Dunedin näkyy Otago Harbourin yläosan yli Otago Peninsulan kukkuloilta: etualalla mäntyjä ja kirkas taivas",
+      "intro": "Leiriydy Dunedin Holiday Parkiin St Kildassa, jos haluat kaupungin ja surffirannan, ja Portobello Village Tourist Parkiin, jos Otago Peninsulan eläimistö on syy tulla. Kahdelle aikuiselle telttapaikka maksaa St Kildassa helmikuun yönä 57 $ ja Portobellossa 50 $. Noin 40 minuutin päässä pohjoisessa oleva Waikouaiti on vielä edullisempi: 35 $.",
+      "sections": [
+        {
+          "heading": "Minkä Dunedinin leirintäalueen valita",
+          "body": [
+            "Leiriydy St Kildassa, jos haluat helppoutta, niemimaalla, jos haluat eläimiä ja rauhaa, ja kaupungin ulkopuolella, jos haluat alhaisemman hinnan. Dunedin City Councilin mukaan kaupunkialueella ei ole <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueita</a>, joten DOC-vaihtoehto on ajomatkan päässä pohjoisessa.",
+            "Alla olevat hinnat ovat kahdelle aikuiselle yöltä. Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Parkin</a> hinnat ovat 16. helmikuuta 2027 ajalle, ja muiden puistojen tai DOC:n hinnat ovat ne, jotka ne ilmoittivat 23. joulukuuta 2026, ja ne voivat muuttua. Ajomatkat ovat autolla Octagonilta."
+          ],
+          "tips": [
+            "St Kilda: kaupunki ja ranta",
+            "Portobello: niemimaan eläimistö",
+            "Waikouaiti: edullisempi, meren äärellä"
+          ],
+          "table": {
+            "caption": "Dunedinin ja sen ympäristön leirintäalueet, hinnat kahdelle aikuiselle yöltä. Lake Waihola veloittaa henkilöltä, joten sen luvut ovat kahden aikuisen yhteissumma.",
+            "head": [
+              "Leirintäalue",
+              "Sähköllinen",
+              "Sähkötön",
+              "Ajomatka",
+              "Koirat"
+            ],
+            "rows": [
+              [
+                "Dunedin Holiday Park, St Kilda",
+                "69 $",
+                "57 $",
+                "Noin 5 km, 10 min",
+                "Sovittava etukäteen"
+              ],
+              [
+                "Portobello Village Tourist Park",
+                "56 $",
+                "50 $",
+                "Noin 19 km, 25 min",
+                "Hihnassa"
+              ],
+              [
+                "Waikouaiti Beach Motor Camp",
+                "37 $",
+                "35 $",
+                "Noin 43 km, 40 min",
+                "Kysy leirintäalueelta"
+              ],
+              [
+                "Lake Waihola Holiday Park",
+                "50 $",
+                "48 $",
+                "Noin 41 km, 35 min",
+                "Kerro varatessa"
+              ],
+              [
+                "DOC Trotters Gorge, Moeraki",
+                "Ei ole",
+                "30 $",
+                "Noin 66 km, 1 h",
+                "Hihnassa"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dunedin Holiday Park, St Kilda",
+          "body": [
+            "Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> osoitteessa 41 Victoria Road on helppo valinta ensimmäiselle vierailulle: St Kilda Beachin vieressä, noin 5 km:n päässä Octagonilta, ja bussipysäkki on portin ulkopuolella. Siellä on sähköllisiä ja sähköttömiä paikkoja, mökkejä, huoneistoja ja motellihuoneita, yhteiskeittiöt, kolikkopyykkitupa, ilmaisia grillejä ja tyhjennyspiste.",
+            "16. helmikuuta 2027 sähköpaikka maksoi 69 $, sähkötön paikka 57 $, pieni mökki kahdelle 112 $ ja tv:llä varustettu mökki 123 $. Juhlapyhinä vähimmäisvaraus on kaksi yötä, ja jokaisesta peruutuksesta peritään 30 $:n maksu.",
+            "Lemmikit sallitaan vain sopimuksen mukaan. Ne eivät saa mennä mihinkään huoneeseen tai rakennukseen, ja niiden on nukuttava ajoneuvossasi tai perävaunussasi, joten soita ennen kuin saavut koiran kanssa."
+          ],
+          "tips": [
+            "St Kilda Beachin vieressä",
+            "Bussi kaupunkiin portilta",
+            "Juhlapyhinä vähintään kaksi yötä"
+          ]
+        },
+        {
+          "heading": "Leirintä Otago Peninsulalla",
+          "body": [
+            "Portobello Village Tourist Park on niemimaan leirintäalue, jonka ympärille kannattaa suunnitella: pieni puisto osoitteessa 27 Hereweka Street Portobellon kylässä. Sähköpaikat maksavat 34 $ ensimmäiseltä aikuiselta ja 22 $ jokaiselta lisäaikuiselta, sähköttömät paikat 30 $ ja 20 $. Lapsilta, jotka ovat 5–15-vuotiaita, peritään 15 $ sähköpaikalta ja 13 $ sähköttömältä paikalta. Mökki kahdelle maksaa 110 $. Suihkut sisältyvät hintaan, ja siellä on keittiö, kolikkopyykkitupa ja tyhjennyspiste.",
+            "Varaa etukäteen: puisto pyytää koko maksun varattaessa, ja peruutus alle 14 päivää ennen saapumista maksaa yhden yön. Lokakuusta maaliskuuhun sisäänkirjautuminen on klo 13–21. Menossa yöllä järjestettävälle pingviinikierrokselle? Kirjaudu sisään matkan varrella.",
+            "Royal Albatross Centre Taiaroa Headilla on noin 12 km kauempana. Sen tunnin mittainen Albatross Classic -kierros maksaa alkaen 71,55 $ aikuiselta ja 15,78 $ 5–17-vuotiaalta lapselta, ja se kannattaa varata. Älä luota täällä <a data-guide=\"freedom-camping-new-zealand-guide\">vapaaseen leiriytymiseen</a>: kunta on merkinnyt niemimaalle alueita, joilla ainoa sallittu leiriytyminen on luvanvaraisissa lomapuistoissa."
+          ],
+          "tips": [
+            "Portobello: varaa ja maksa etukäteen",
+            "Albatrossikierros alkaen 71,55 $",
+            "Niemimaalla on leiriytymiskieltoalueita"
+          ]
+        },
+        {
+          "heading": "Edullisempia leirejä pohjoisessa ja etelässä",
+          "body": [
+            "Waikouaiti Beach Motor Camp on edullisin valinta: 37 $ kahdelle sähköpaikalla, 35 $ ilman sähköä ja mökit alkaen 73 $. Se sijaitsee Beach Streetin päässä Waikouaitissa, viiden minuutin kävelymatkan päässä valkohiekkaisesta rannasta, ja siellä on keittiö, kolikkopyykkitupa, leikkipaikka ja <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tyhjennyspiste</a>. Varaat sivuston lomakkeella, ja leiri vahvistaa hinnan. Tule tänne, jos ajat etelään Christchurchista ja haluat tutustua kaupunkiin seuraavana aamuna.",
+            "Lake Waihola <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, kaupungin eteläpuolella lentokentän takana, veloittaa 25 $ henkilöltä sähköpaikalla ja 24 $ ilman sähköä, ja mökit alkaen 90 $. Se sopii viimeiseksi yöksi ennen aikaista lentoa tai matkaa etelään. Koirien on oltava rekisteröityjä ja rokotettuja, todisteen kanssa, eivätkä ne saa olla mökeissä.",
+            "DOC:n Trotters Gorgen leirintäalueella Moerakin eteläpuolella on 10 telttapaikkaa luonnonmetsän keskellä ja kaksi jokivarren polkua. Hinta on 15 $ aikuiselta ja 7,50 $ lapselta, ja paikka on varattava. Tulenteko on kielletty, ja ajoneuvoportti on suljettu talvella. Kunta listaa lisäksi leirintäalueita Brightonissa, Taieri Mouthissa ja Middlemarchissa sekä asuntovaunupuiston Mosgielissa: soita niihin hintojen selvittämiseksi."
+          ],
+          "tips": [
+            "Waikouaiti: 35 $ kahdelle, ilman sähköä",
+            "Waihola: kätevä lentokentän lähellä",
+            "Trotters Gorge: varaa ensin"
+          ]
+        },
+        {
+          "heading": "Vapaa leiriytyminen Dunedinissa",
+          "body": [
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">Vapaa leiriytyminen</a> on täällä laillista vain oikealla ajoneuvolla tai oikeassa paikassa. Sertifioitu omavarainen ajoneuvo saa yöpyä useimmilla sorapintaisilla tai päällystetyillä kunnan pysäköintialueilla kaksi yötä samassa paikassa, ja sieltä on lähdettävä klo 8.30 mennessä. Ilman sertifikaattia sinulla on kolme paikkaa: Warrington Domain, Ocean View Recreation Reserve ja 1. marraskuuta ja 30. huhtikuuta välillä Thomas Burns Streetin pysäköintialue. Teltat ovat sallittuja vain Warringtonissa, josta lähdetään klo 12 mennessä.",
+            "Lue kyltit saapuessasi ja pidä mielessä toinen paikka, sillä nämä täyttyvät. Kunta varoittaa jopa 800 $:n sakoista. Oppaassamme <a data-guide=\"freedom-camping-dunedin-2026\">vapaasta leiriytymisestä Dunedinissa</a> on yksityiskohdat."
+          ],
+          "tips": [
+            "Kaksi yötä samassa paikassa",
+            "Teltat: vain Warringtonissa",
+            "Tulenteko kielletty"
+          ]
+        },
+        {
+          "heading": "Mitä tehdä Dunedinissa leiripaikastasi käsin",
+          "body": [
+            "Aloita listan ilmaisesta museosta: Toitū Otago Settlers Museum on auki joka päivä klo 10–17, ja sisäänpääsy on ilmainen. Tūhura Otago Museum on ilmainen Uuden-Seelannin asukkaille, kun taas 18 vuotta täyttäneet ulkomaiset vieraat maksavat gallerioista alkaen 20 $.",
+            "Tunnel Beachin kävelyreitti kannattaa tehdä: 2,6 km edestakaisin, noin tunti, jyrkkää polkua pitkin ja kaiverretun tunnelin läpi pienelle rannalle. Pysäköintialue on 15 minuutin päässä kaupungista, ilmainen matkailuautoille, auki klo 8–21 syyskuusta maaliskuuhun ja kesällä vilkas. Koirat eivät ole sallittuja. Pysy vähintään 20 m:n päässä merileijonista, sekä täällä että niemimaan rannoilla.",
+            "Larnach Castle, noin 9 km:n päässä Portobellosta, maksaa 50 $ aikuiselta linnasta ja puutarhoista tai 25 $ pelkistä puutarhoista. Päivä päivältä etenevän järjestyksen löydät oppaastamme <a data-guide=\"dunedin-3-days-campervan\">Dunedin kolmessa päivässä</a>."
+          ],
+          "tips": [
+            "Toitū: ilmainen",
+            "Tunnel Beach: varaa tunti",
+            "20 m merileijonista"
+          ]
+        },
+        {
+          "heading": "Rannat ja uiminen",
+          "body": [
+            "Uida kannattaa lippujen välissä St Clairilla tai St Kildalla, joilla kunnan mukaan on hengenpelastajien valvonta kesän ajan. Brightonin rannalla lounaassa ja Warringtonin rannalla pohjoisessa on myös valvonta, vilkkaina aikoina tai kesällä. Tomahawk ja Smaills sopivat kävelyyn ja eläinten katseluun pikemmin kuin perheen uintiin.",
+            "Jos meri on liian kylmä, St Clair Hot Salt Water Pool sijaitsee rannan eteläpäässä, lämmitettynä 28 °C:een, hinnoin aikuiselta 9,20 $, lapselta 4,30 $ ja perheeltä 19,80 $. Kausi päättyy 11. huhtikuuta 2027, ja allas on suljettu uinnilta 11. maaliskuuta alkaen 23. maaliskuuta 2027 asti surffitapahtuman vuoksi.",
+            "Haluatko tyyntä vettä pienille lapsille? Kokeile Macandrew Baytä niemimaan satamatien varrella: lyhyt, suojaisa ja matala."
+          ],
+          "tips": [
+            "Valvonta: St Clair ja St Kilda",
+            "Suolavesiallas: 28 °C",
+            "Macandrew Bay pienille"
+          ]
+        },
+        {
+          "heading": "Sää, oleskelun pituus ja perille pääsy",
+          "body": [
+            "Suunnittele kolme yötä ja varaa mukaan vaatteita viileisiin iltoihin. Dunedinin kesä on leuto: tammikuun keskimääräinen ylin lämpötila on 18,9 °C ja alin 11,6 °C, helmikuun 18,7 °C ja 11,5 °C ja maaliskuun 17,6 °C ja 10,2 °C, ja sadetta tulee 54–71 mm kuukaudessa. Huhtikuussa luvut laskevat 15,4 °C:een ja 8,2 °C:een. Sähköttömillä paikoilla leiriytyvät tarvitsevat lämpimän makuupussin.",
+            "Christchurchista matkaa on noin 360 km ja 5 tuntia autolla, matkailuautolla kauemmin, ja Christchurchista Dunediniin -oppaassamme on pysähdyspaikat. Jos jatkat länteen, käytä <a data-guide=\"dunedin-to-queenstown-drive-guide\">Dunedinista Queenstowniin -opasta</a>, ja etelään mentäessä Southern Scenic Routea Catlinsin kautta."
+          ],
+          "tips": [
+            "Kolme yötä",
+            "Lämpimiä kerroksia helmikuussa",
+            "Noin 5 tuntia Christchurchista"
+          ]
+        },
+        {
+          "heading": "Dunedinin suunnittelu KiwiCamping-sovelluksella",
+          "body": [
+            "KiwiCamping kartoittaa lomapuistot ja <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a> Dunedinin ympärillä, mukana palvelut ja suodattimet matkailuauton pääsylle. Lisää Dunedinin tukikohtasi ja seuraava yösi pysäkeiksi matkaan, niin näet niiden välisen etäisyyden ja sääennusteen kullekin.",
+            "Se ei ota varauksia eikä näytä kunnan järjestyssääntöjä, joten varaa suoraan puistosta tai DOC:lta ja tarkista kyltit <a data-guide=\"freedom-camping-new-zealand-guide\">vapaata leiriytymistä</a> varten. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Pysäkit ajojärjestyksessä",
+            "Sääennuste jokaiselle pysäkille",
+            "Varaa suoraan puistosta"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Missä on paras paikka leiriytyä Dunedinissa?",
+          "Kaupunkia ja rantaa varten: Dunedin Holiday Park St Kildassa. Eläimistöä ja rauhallisempaa yötä varten: Portobello Village Tourist Park Otago Peninsulalla. Edullisempaan rantayöhön, kun kaupunki on lähellä: Waikouaiti Beach Motor Camp, noin 40 minuutin päässä pohjoisessa."
+        ],
+        [
+          "Paljonko leirintä Dunedinissa maksaa?",
+          "Kahdelle aikuiselle Dunedin Holiday Park maksoi 16. helmikuuta 2027 ilman sähköä 57 $ ja sähköllä 69 $. Portobellossa hinnat ovat 50 $ ilman sähköä ja 56 $ sähköllä, ja Waikouaitissa 35 $ ja 37 $. DOC:n Trotters Gorge maksaa 30 $."
+        ],
+        [
+          "Voiko Dunedinissa leiriytyä vapaasti?",
+          "Kyllä, rajoituksin. Sertifioidut omavaraiset ajoneuvot saavat yöpyä enintään kaksi yötä useimmilla päällystetyillä tai sorapintaisilla kunnan pysäköintialueilla. Teltoilla saa leiriytyä vapaasti vain Warrington Domainin merkityllä alueella, ja ajoneuvoilla, jotka eivät ole omavaraisia, on kolme kunnan paikkaa."
+        ],
+        [
+          "Montako päivää Dunedinissa tarvitsee?",
+          "Kolme yötä sopii useimmille: yksi päivä kaupungille, yksi Otago Peninsulalle ja yksi Tunnel Beachille ja rannikolle. Kaksi yötä riittää, jos jätät viimeisen väliin."
+        ],
+        [
+          "Onko Dunedinissa koiraystävällistä leirintäaluetta?",
+          "Kyllä. Portobello Village Tourist Park ottaa koirat vastaan hihnassa. Dunedin Holiday Park ottaa lemmikit vain etukäteen sovittaessa, ja ne nukkuvat ajoneuvossasi. Lake Waihola ottaa hyväkäytöksiset koirat, jos kerrot puistolle varatessasi."
+        ],
+        [
+          "Milloin Dunediniin kannattaa matkustaa?",
+          "Joulukuusta maaliskuuhun lämpimimmän sään vuoksi. Helmikuun päivälämpötila on keskimäärin noin 19 °C, joten ota lämpimiä kerroksia mukaan kesälläkin."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Dunedin Holiday Park: varaa verkossa"
+        },
+        {
+          "label": "Dunedin Holiday Park: käyttöehdot"
+        },
+        {
+          "label": "Portobello Village Tourist Park: majoitus ja hinnat"
+        },
+        {
+          "label": "Portobello Village Tourist Park: usein kysytyt kysymykset"
+        },
+        {
+          "label": "Waikouaiti Beach Motor Camp: majoitus ja hinnat"
+        },
+        {
+          "label": "Lake Waihola Holiday Park: hinnat"
+        },
+        {
+          "label": "DOC: Trotters Gorgen leirintäalue"
+        },
+        {
+          "label": "Dunedin City Council: vapaa leiriytyminen"
+        },
+        {
+          "label": "Dunedin City Council: missä Dunedinissa voi leiriytyä (esite)"
+        },
+        {
+          "label": "Dunedin City Council: Dunedinin ympäristön rannat"
+        },
+        {
+          "label": "Dunedin City Council: St Clair Hot Salt Water Pool"
+        },
+        {
+          "label": "DOC: Tunnel Beachin kävelyreitti"
+        },
+        {
+          "label": "DOC: mitä tehdä, jos näet Uuden-Seelannin merileijonan"
+        },
+        {
+          "label": "Royal Albatross Centre: Albatross Classic"
+        },
+        {
+          "label": "Larnach Castle: hinnat"
+        },
+        {
+          "label": "Toitū Otago Settlers Museum: suunnittele vierailusi"
+        },
+        {
+          "label": "Tūhura Otago Museum: kansainvälisten vieraiden hinnat"
+        },
+        {
+          "label": "NIWA: ilmaston keskiarvot 1991–2020"
+        },
+        {
+          "label": "OSRM-reititys OpenStreetMapin dataan perustuen (laskettu 23. joulukuuta 2026)"
+        }
+      ]
+    },
+    "rotorua-to-taupo-drive-guide": {
+      "title": "Rotoruasta Taupōhon 2027: 83 km, ajoaika, pysähdykset ja leirintä",
+      "description": "Rotoruasta Taupōhon on noin 83 km ja 1 h 10 autolla SH5-tietä. Wai-O-Tapu, Waikite Valley, Orakei Korako ja Huka Falls, pääsylippujen hinnat ja leirintäpaikat kahdelle.",
+      "region": "Pohjoissaaren keskiosa",
+      "imageAlt": "Huka Falls Waikato-joella lähellä Taupōa: leveä vaaleansininen vesimassa syöksyy kalliokielekkeen ohi, ja yllä kasvaa alkuperäistä pensaikkoa ja puuvarpuja",
+      "intro": "Rotoruasta Taupōhon on noin 83 km ja 1 h 10 autolla State Highway 5 -tietä, niin lyhyt matka, että loppupäivän ehtii käyttää matkan varrella. Pysähdy yhdelle isolle geotermiselle alueelle, älä kaikille, ja päätä päivä Huka Fallsiin. Jos sinulla on yö varalla, leiriydy Waikite Valleyssa, jolloin kuumat altaat ovat heti vieressä.",
+      "sections": [
+        {
+          "heading": "Reitti, matka ja ajoaika",
+          "body": [
+            "Aja State Highway 5 -tietä etelään Rotoruasta: tie kulkee Waimangun risteyksen, Wai-O-Tapun ja Waikite Valleyn tien ohi ja jatkuu Wairakein kautta Taupōhon. Karttasovellus voi ohjata sinut sen sijaan State Highway 30 -tietä ja State Highway 1 -tietä, noin 81 km ja muutaman minuutin nopeammin, mutta silloin ohitat nämä pysähdyspaikat.",
+            "Alla olevat ajat ovat autolla ilman pysähdyksiä, joten matkailuautolla varaa enemmän aikaa. Tarkista NZTA:n Journey Planner -palvelusta tietyöt ennen lähtöä."
+          ],
+          "tips": [
+            "SH5 pysähdysten takia",
+            "Noin 83 km",
+            "Matkailuautolla pidempi"
+          ],
+          "table": {
+            "caption": "Pysähdyspaikat tien varrella ja sen lähellä, autolla. Pääsymaksut ovat yhdelle aikuiselle, luettu 23. joulukuuta 2026. Hinnat voivat vaihdella vuodenajan mukaan.",
+            "head": [
+              "Kohde",
+              "Matka ja aika",
+              "Aikuisen hinta"
+            ],
+            "rows": [
+              [
+                "Waimangu Volcanic Valley",
+                "26 km, 30 min Rotoruasta",
+                "Alkaen 135 $"
+              ],
+              [
+                "Te Ranga (Kerosene Creek)",
+                "30 km, 40 min Rotoruasta",
+                "Maksua ei ilmoitettu"
+              ],
+              [
+                "Wai-O-Tapu",
+                "31 km, 30 min Rotoruasta",
+                "51,56 $"
+              ],
+              [
+                "Waikite Valleyn kuumat altaat",
+                "35 km, 35 min Rotoruasta",
+                "27,50 $"
+              ],
+              [
+                "Orakei Korako (kiertotie)",
+                "68 km, 1 h Rotoruasta",
+                "63 $"
+              ],
+              [
+                "Craters of the Moon",
+                "7 km, 10 min Taupōsta",
+                "16,78 $"
+              ],
+              [
+                "Huka Falls",
+                "7 km, 10 min Taupōsta",
+                "Ilmainen"
+              ],
+              [
+                "Aratiatia Rapids",
+                "13 km, 15 min Taupōsta",
+                "Ilmainen"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wai-O-Tapu vai Waimangu",
+          "body": [
+            "Valitse Wai-O-Tapu värien ja geysirin takia ja Waimangu pidemmän kävelyn ja järviristeilyn takia. Wai-O-Tapu on auki klo 8.30 alkaen klo 16.30 asti, ja viimeinen sisäänpääsy on klo 15. Aikuisen lippu maksaa 51,56 $ sekä 5–15-vuotiaan lapsen 18,94 $ ja perheen 126,26 $. Lady Knox Geyser laukaistaan klo 10.15, joten ole paikalla klo 9.45 mennessä. Kävelyreiteillä on vähän varjoa eikä lainkaan vettä, joten täytä pullo etukäteen.",
+            "Waimangun täysi kävely ja risteily kestää kolme tuntia tai enemmän, maksaa alkaen 135 $ ja avautuu klo 8.30, ja viimeinen sisäänpääsy on klo 13.30. Varaa etukäteen, sillä paikkoja on rajoitetusti. Lähde Rotoruasta aikaisin kumpaankin kohteeseen, niin iltapäivä jää vielä Taupōlle."
+          ],
+          "tips": [
+            "Geysir: klo 10.15",
+            "Waimangu: varaa, varaa 3 tuntia",
+            "Täytä vesipullo"
+          ]
+        },
+        {
+          "heading": "Kuumat kylvyt matkan varrella",
+          "body": [
+            "Waikite Valley on maksullinen kylpypaikka, jonka kannattaa valita. Se sijaitsee State Highway 5 -tien varrella noin 9 km:n päässä Wai-O-Tapusta. Altaat ovat auki klo 10.30 alkaen klo 20 asti, ja viimeinen sisäänpääsy on klo 19. Aikuisen lippu maksaa 27,50 $, lapsen 14,20 $ ja kahden aikuisen ja kahden lapsen lippu 73,50 $. Paikka on suljettu 25. ja 26. joulukuuta sekä huoltotöiden vuoksi 9. helmikuuta alkaen 23. helmikuuta 2027 asti.",
+            "Ilmainen vaihtoehto on Te Ranga, paremmin tunnettu nimellä Kerosene Creek, luonnostaan lämmin puro, jonka luona on vessat ja parkkipaikka. Tarkista lämpötila ennen kuin menet veteen. Taupōssa Spa Thermal Park antaa pääsyn Otumuheke Streamin kuumille altaille, ja sen ajoportit ovat lukittuina klo 20 alkaen klo 7 asti.",
+            "Pidä pääsi aina veden yläpuolella geotermisessä vedessä. Health New Zealandin mukaan se suojaa sinua amebameningiitiltä, jonka aiheuttaa kuumissa altaissa elävä ameeba. <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">Kuumien altaiden ja kuumien lähteiden oppaassamme</a> on lisää kylpypaikkoja."
+          ],
+          "tips": [
+            "Waikite: aikuinen 27,50 $",
+            "Kerosene Creek: tarkista lämpötila",
+            "Pää veden yläpuolella"
+          ]
+        },
+        {
+          "heading": "Kiertotie Orakei Korakoon",
+          "body": [
+            "Orakei Korako kannattaa, jos haluat nähdä geysireitä, kuumia lähteitä, mutaporeita ja luolan poissa pääreitiltä. Käänny Golden Springsistä 3 km etelään Tutukau Roadille. Reitti Rotoruasta Taupōhon tämän kautta on noin 104 km ja 1 h 30 ajoa.",
+            "Pääsymaksu on aikuiselta 63 $, lapselta 25 $ ja perheeltä 152 $, ja hintaan kuuluu lyhyt lauttamatka järven yli. Lautta kulkee tarpeen mukaan klo 8 alkaen, viimeinen menomatka on klo 16, eikä paikkaa tarvitse varata. Alue toivottaa koirat tervetulleiksi."
+          ],
+          "tips": [
+            "Yhteensä noin 104 km",
+            "Lautta hinnassa, viimeinen vuoro klo 16",
+            "Koirat tervetulleita"
+          ]
+        },
+        {
+          "heading": "Ennen Taupōa: koskia, putouksia ja kraattereita",
+          "body": [
+            "Aja Aratiatia Rapidsille sopivaan aikaan, jos mahdollista. Mercury avaa padon klo 10, 12, 14 ja 16 lokakuusta maaliskuuhun, huhtikuusta syyskuuhun ilman klo 16 avausta, ja kuiva rotko täyttyy valkoisesta vaahtovedestä. Katso näköalapaikoilta ja pysy aina erossa koskesta.",
+            "Huka Falls on helppo kohde: 10 minuutin, 167 m:n kävely näköalapaikalle, ja koirat ovat sallittuja hallinnassa pidettyinä. Craters of the Moon on 45 minuutin pituinen lankkupolku höyryävän maan halki, auki klo 9.30 alkaen klo 17 asti, viimeinen sisäänpääsy klo 16, aikuisen lippu 16,78 $."
+          ],
+          "tips": [
+            "Aratiatia: klo 10, 12, 14 ja 16",
+            "Huka Falls: ilmainen",
+            "Craters: viimeinen sisäänpääsy klo 16"
+          ]
+        },
+        {
+          "heading": "Missä leiriytyä tien varrella ja Taupōssa",
+          "body": [
+            "Leiriydy Waikite Valleyssa altaiden ja rauhan takia tai Taupōssa lähellä kauppoja ja järveä. Waikitessa on vain perusmukavuudet ja puhelinyhteys on rajallinen, ja sen maksuun kuuluvat altaat klo 20 asti sekä aikainen aamukylpy.",
+            "Taupō täyttyy joulusta tammikuun loppuun, joten varaa ajoissa. Jos aloitat Rotoruasta ja yövyt siellä ensin, <a data-guide=\"camping-in-rotorua\">Rotoruan leirintäoppaassamme</a> vertaillaan lomapuistoja, ja Taupōn leirintäoppaassamme käsitellään järven puolta."
+          ],
+          "tips": [
+            "Waikite: altaat hinnassa",
+            "Varaa Taupōssa ajoissa",
+            "DeBretts: sähköpaikkoja"
+          ],
+          "table": {
+            "caption": "Hinnat kahdelle aikuiselle yöltä. Taupōn hinnat ovat ne, jotka kukin varaussivu näytti 23. joulukuuta 2026 päivälle 16. helmikuuta 2027, jolloin Taupō TOP 10 vaati kaksi yötä. Waikiten hinnat ovat sen ilmoittamat alkuhinnat, eivätkä ne päde 9. helmikuuta alkavan ja 23. helmikuuta päättyvän sulkuajan aikana.",
+            "head": [
+              "Leirintäpaikka",
+              "Sähköttömät",
+              "Sähköpaikat"
+            ],
+            "rows": [
+              [
+                "Waikite Valley (altaat hinnassa)",
+                "Alkaen 65 $",
+                "Alkaen 76 $"
+              ],
+              [
+                "Lake Taupō Holiday Resort",
+                "53 $:sta 63 $:iin",
+                "71 $:sta 74 $:iin"
+              ],
+              [
+                "Taupō TOP 10 Holiday Park",
+                "55 $:sta 61 $:iin",
+                "66 $:sta 74 $:iin"
+              ],
+              [
+                "Taupō DeBretts Spa Resort",
+                "Kysy puistosta",
+                "90 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Vapaa leiriytyminen Taupōn lähellä",
+          "body": [
+            "<a data-guide=\"self-contained-campervan-green-warrant\">Sertifioidut omavaraiset</a> ajoneuvot saavat yöpyä useimmilla Taupō District Councilin mailla, mutta eivät suojelualueilla eivätkä Ferry Roadilla, jossa leiriytyminen ei ole sallittua. Ilman sertifikaattia olevat ajoneuvot saavat leiriytyä vain kolmella kunnan alueella, ja kaupungin lähellä oleva on Hipapatua Recreation Reserve, joka tunnetaan nimellä Reid's Farm. Muut ovat Mangakinossa ja Whakamarussa.",
+            "Kaikkien on jatkettava matkaa kolmen yön jälkeen, ja rikkomus voi maksaa 400 $. Lue kyltit perille tultuasi, ja katso lisätiedot <a data-guide=\"freedom-camping-taupo\">Taupōn vapaan leiriytymisen oppaastamme</a>."
+          ],
+          "tips": [
+            "Enintään kolme yötä",
+            "Reid's Farm muille ajoneuvoille",
+            "Sakko 400 $"
+          ]
+        },
+        {
+          "heading": "Rotoruasta Taupōhon -matkan suunnittelu KiwiCampingissa",
+          "body": [
+            "KiwiCamping kartoittaa lomapuistot, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a> ja tyhjennyspisteet Rotoruan ja Taupōn välillä. Lisää pysähdykset järjestyksessä, niin matka näyttää jokaisen väliparin etäisyyden ja sääennusteen jokaiselle pysähdykselle.",
+            "Se ei myy lippuja eikä seuraa sulkuja, joten varaa lomapuistot ja leirintäpaikat suoraan ja tarkista Waikiten päivämäärät. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Pysähdykset ajojärjestyksessä",
+            "Sääennuste jokaiselle pysähdykselle",
+            "Varaa suoraan"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kuinka kauan Rotoruasta Taupōhon ajaa?",
+          "Noin 1 h 10 autolla ilman pysähdyksiä, matkaa on noin 83 km State Highway 5 -tietä. Matkailuautolla varaa enemmän aikaa, ja jos haluat pysähtyä kahdelle geotermiselle alueelle, siihen kuluu suurin osa päivästä."
+        ],
+        [
+          "Mitä Rotoruan ja Taupōn välillä on nähtävää?",
+          "Waimangu Volcanic Valley, Wai-O-Tapu, lämmin puro Te Rangassa (Kerosene Creek), Waikite Valleyn kuumat altaat ja kiertotien päässä Orakei Korako. Taupōn päässä ovat Aratiatia Rapids, Huka Falls ja Craters of the Moon."
+        ],
+        [
+          "Kulkeeko Rotoruasta Taupōhon bussi?",
+          "Kyllä. InterCity ajaa päivittäin vuoroja, joiden matka-aika on noin 1 h 15, Rotoruan Fenton Street 1167:stä Taupōn Tongariro Street 30:ssä olevan i-SITEn eteen."
+        ],
+        [
+          "Voiko Rotoruan ja Taupōn välillä leiriytyä?",
+          "Kyllä. Waikite Valleyssa on leirintäalue, jonka hintaan kuuluvat kuumat altaat, alkaen 65 $ yöltä kahdelle. Se on suljettu huoltotöiden vuoksi 9. helmikuuta alkaen 23. helmikuuta 2027 asti."
+        ],
+        [
+          "Kannattaako yöpyä Rotoruassa vai Taupōssa?",
+          "Yövy Rotoruassa geotermisten alueiden ja metsäpolkujen takia ja Taupōssa järven ja aikaisen etelään lähdön takia. Jos sinulla on kaksi yötä, yövy kerran kummassakin."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-datalla (laskettu 23. joulukuuta 2026)"
+        },
+        {
+          "label": "Wai-O-Tapu: tutustu ja liput"
+        },
+        {
+          "label": "Waimangu: Full Waimangu Experience"
+        },
+        {
+          "label": "Waikite Valley: kuumat altaat"
+        },
+        {
+          "label": "Waikite Valley: leirintäalue"
+        },
+        {
+          "label": "Orakei Korako: vierailu"
+        },
+        {
+          "label": "Craters of the Moon"
+        },
+        {
+          "label": "Mercury: Aratiatia-vesivoimala"
+        },
+        {
+          "label": "DOC: Aratiatia Rapids -näköalareitti"
+        },
+        {
+          "label": "DOC: Huka Falls -näköalareitti"
+        },
+        {
+          "label": "DOC: Maunga Kākaramea -kierros ja Te Ranga (Kerosene Creek)"
+        },
+        {
+          "label": "Taupō District Council: Spa Thermal Park"
+        },
+        {
+          "label": "Health New Zealand: vesiaktiviteetit"
+        },
+        {
+          "label": "Taupō District Council: vapaa leiriytyminen"
+        },
+        {
+          "label": "Lake Taupō Holiday Resort: varaukset"
+        },
+        {
+          "label": "Taupō TOP 10 Holiday Park: varaukset"
+        },
+        {
+          "label": "Taupō DeBretts Spa Resort: varaa verkossa"
+        },
+        {
+          "label": "InterCity: bussi Rotoruasta Taupōhon"
         }
       ]
     }

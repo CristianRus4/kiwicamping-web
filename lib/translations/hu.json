@@ -327,7 +327,9 @@
     "camping-in-nelson": "Ha strandos, völgyi vagy tavi éjszakát szeretnél beilleszteni Nelson körül, a <a>KiwiCamping app</a> egy térképen mutatja a nyaralóparkokat, a DOC-kempingeket és az ürítőállomásokat, a megállóid közötti távolsággal.",
     "camping-in-whangarei": "Hasonlítsd össze a Tutukaka Coast, a Bream Bay és a város kempingjeit egy térképen a <a>KiwiCamping appban</a>, mielőtt kiválasztod, Whangārei melyik oldalát választod.",
     "camping-in-te-anau": "Ha városi park, Manapouri és Milford Road menti kemping között választanál, a <a>KiwiCamping alkalmazás</a> mindet feltérképezi, és megmutatja az utat mindegyiktől a következő Fiordland-megállódig.",
-    "camping-in-twizel": "Ha a Ruataniwha melletti tóparti helyet egy White Horse Hill-i éjszakával akarod összevetni, a <a>KiwiCamping alkalmazás</a> mindkettőt egy térképen mutatja, a twizeli megállóid közötti úttal."
+    "camping-in-twizel": "Ha a Ruataniwha melletti tóparti helyet egy White Horse Hill-i éjszakával akarod összevetni, a <a>KiwiCamping alkalmazás</a> mindkettőt egy térképen mutatja, a twizeli megállóid közötti úttal.",
+    "camping-in-dunedin": "Ha a <a>KiwiCamping alkalmazás</a> egy Dunedin-térképen mutatja az összes kempinget, könnyebb választani egy strand, a félsziget vagy a városon kívüli éjszaka között.",
+    "rotorua-to-taupo-drive-guide": "Rendezd sorba a geotermikus megállódat és a taupōi éjszakádat a <a>KiwiCamping alkalmazásban</a>, hogy lásd az egyes szakaszokat és a végponti előrejelzést."
   },
   "pages": {
     "support": {
@@ -46818,6 +46820,524 @@
         },
         {
           "label": "OSRM útvonaltervezés az OpenStreetMapen (számítva 2026. december 23-án)"
+        }
+      ]
+    },
+    "camping-in-dunedin": {
+      "title": "Dunedin kemping 2027: nyaralóparkok, félszigeti helyek és árak",
+      "description": "Kemping Dunedinben 2027: sátorhely két főre $50-tól az Otago Peninsulán, $57 a St Kilda strandnál, Waikouaiti $35-tól, DOC, szabad kempingezés és kutyák.",
+      "region": "Otago",
+      "imageAlt": "Dunedin az Otago Harbour felső szakaszán túlról, az Otago Peninsula dombjairól nézve, előtérben fenyőfákkal és tiszta égbolttal",
+      "intro": "A Dunedin Holiday Parkban kempingezz St Kildában, ha a várost és egy szörfstrandot szeretnél, a Portobello Village Tourist Parkban pedig, ha az Otago Peninsula vadvilága miatt jöttél. Két felnőttnek a sátorhely februári éjszakára $57 St Kildában és $50 Portobellóban. Waikouaiti, nagyjából 40 percre északra, még olcsóbb: $35.",
+      "sections": [
+        {
+          "heading": "Melyik dunedini kempinget válaszd",
+          "body": [
+            "St Kildában a kényelemért szállj meg, a félszigeten a vadvilágért és a csendért, a városon kívül pedig az alacsonyabb árért. A Dunedin City Council szerint a városi területen belül nincs <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kemping</a>, ezért a DOC-lehetőséghez északra kell autózni.",
+            "Az alábbi árak két felnőttre vonatkoznak éjszakánként. A Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> árai 2027. február 16-ra szólnak, a többi az az ár, amelyet az adott park vagy a DOC 2026. december 23-án közölt, és változhatnak. Az autóutak az Octagontól számítanak."
+          ],
+          "tips": [
+            "St Kilda: város és strand",
+            "Portobello: a félsziget vadvilága",
+            "Waikouaiti: olcsóbb, a tenger mellett"
+          ],
+          "table": {
+            "caption": "Kempingek Dunedinben és környékén, árak két felnőttre éjszakánként. A Lake Waihola személyenként számláz, így az itt szereplő összegek két felnőtt összesített árai.",
+            "head": [
+              "Kemping",
+              "Áramos",
+              "Áram nélkül",
+              "Autóút",
+              "Kutya"
+            ],
+            "rows": [
+              [
+                "Dunedin Holiday Park, St Kilda",
+                "$69",
+                "$57",
+                "Kb. 5 km, 10 perc",
+                "Előzetes egyeztetéssel"
+              ],
+              [
+                "Portobello Village Tourist Park",
+                "$56",
+                "$50",
+                "Kb. 19 km, 25 perc",
+                "Pórázon"
+              ],
+              [
+                "Waikouaiti Beach Motor Camp",
+                "$37",
+                "$35",
+                "Kb. 43 km, 40 perc",
+                "Kérdezd meg a kempinget"
+              ],
+              [
+                "Lake Waihola Holiday Park",
+                "$50",
+                "$48",
+                "Kb. 41 km, 35 perc",
+                "Foglaláskor jelezni kell"
+              ],
+              [
+                "DOC Trotters Gorge, Moeraki",
+                "Nincs",
+                "$30",
+                "Kb. 66 km, 1 óra",
+                "Pórázon"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dunedin Holiday Park, St Kilda",
+          "body": [
+            "A Victoria Road 41. alatti Dunedin <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> az egyszerű választás első látogatásra: a St Kilda Beach mellett van, nagyjából 5 km-re az Octagontól, a kapu előtt buszmegállóval. Van áramos és áram nélküli hely, faház, apartman és motel, közös konyha, pénzérmés mosoda, ingyenes grillező és ürítőállomás.",
+            "2027. február 16-ra az áramos hely $69, az áram nélküli hely $57, egy kis kétszemélyes faház $112, egy tévés faház pedig $123 volt. Ünnepnapokon minimum két éjszaka van, és minden lemondás $30 díjjal jár.",
+            "Háziállatot csak előzetes egyeztetéssel lehet hozni. Nem mehet be egyetlen szobába vagy épületbe sem, és a járművedben vagy az utánfutódban kell aludnia, ezért telefonálj, mielőtt kutyával megjelennél."
+          ],
+          "tips": [
+            "A St Kilda Beach mellett",
+            "A kaputól busz megy a városba",
+            "Ünnepnapokon minimum két éjszaka"
+          ]
+        },
+        {
+          "heading": "Kempingezés az Otago Peninsulán",
+          "body": [
+            "A Portobello Village Tourist Park a félsziget kempingje, amely köré érdemes tervezni: kis park a Hereweka Street 27. alatt, Portobello falujában. Az áramos helyek az első felnőttnek $34, minden további felnőttnek $22, az áram nélküli helyek $30 és $20, az 5 és 15 év közötti gyerekeknek áramos helyen $15, áram nélkülin $13, a kétszemélyes faház pedig $110. A zuhany benne van az árban, és van konyha, pénzérmés mosoda és ürítőpont.",
+            "Foglalj előre: a park foglaláskor a teljes összeg kifizetését kéri, a 14 napon belüli lemondás egy éjszaka díjába kerül. Októbertől márciusig a bejelentkezés 13:00 és 21:00 között lehetséges. Éjszakai pingvintúrára mész? Menet közben jelentkezz be.",
+            "A Taiaroa Headen lévő Royal Albatross Centre nagyjából 12 km-rel messzebb van. Az egyórás Albatross Classic túra $71,55-tól indul felnőttnek, gyereknek pedig $15,78 az 5 és 17 év közöttiek számára, és érdemes előre lefoglalni. Ne számíts itt <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezésre</a>: az önkormányzat a félszigeten olyan zónákat jelölt ki, ahol csak engedélyezett nyaralóparkokban szabad kempingezni."
+          ],
+          "tips": [
+            "Portobello: foglalj és fizess előre",
+            "Albatroszos túra $71,55-tól",
+            "A félszigeten kempingezési tilalmi zónák vannak"
+          ]
+        },
+        {
+          "heading": "Olcsóbb kempingek északon és délen",
+          "body": [
+            "A Waikouaiti Beach Motor Camp a legjobb ár-érték választás: áramos helyen $37 két főre, áram nélkül $35, a faházak pedig $73-tól. A Beach Street végén van Waikouaitiban, öt perc sétára egy fehér homokos strandtól, konyhával, pénzérmés mosodával, játszótérrel és <a data-guide=\"camping-wastewater-rubbish-new-zealand\">ürítőállomással</a>. A weboldalán űrlapon keresztül foglalsz, és ők visszaigazolják az árat. Ide gyere, ha Christchurchből jössz lefelé, és másnap reggel meglátogatnád a várost.",
+            "A várostól délre, a repülőtéren túl fekvő Lake Waihola <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> áramos helyen személyenként $25-t kér, áram nélkül $24-t, a faházak pedig $90-tól indulnak. Jó választás egy korai repülés vagy a déli út előtti utolsó éjszakára. A kutyákat be kell jegyeztetni és be kell oltatni, igazolással, faházba pedig nem vihetők be.",
+            "A DOC Trotters Gorge kempingje Moerakitól délre 10 sátorhelyet kínál erdős környezetben, két folyóparti ösvénnyel, felnőttenként $15, gyerekenként $7,50, és foglalni kell. Tüzet gyújtani tilos, a járműkaput télen zárva tartják. Az önkormányzat kempingeket is felsorol Brightonban, Taieri Mouthban és Middlemarchban, valamint egy lakókocsiparkot Mosgielben: az árakért telefonálj hozzájuk."
+          ],
+          "tips": [
+            "Waikouaiti: $35 két főre, áram nélkül",
+            "Waihola: kéznél van a repülőtérhez",
+            "Trotters Gorge: előbb foglalj"
+          ]
+        },
+        {
+          "heading": "Szabad kempingezés Dunedinben",
+          "body": [
+            "A <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezés</a> itt csak megfelelő járművel vagy megfelelő helyen törvényes. Egy tanúsított önellátó jármű a legtöbb kavicsos vagy burkolt önkormányzati parkolóterületen két éjszakát tölthet egy helyen, és 8:30-ig el kell indulnia. Tanúsítvány nélkül három helyed van: a Warrington Domain, az Ocean View Recreation Reserve, valamint november 1. és április 30. között a Thomas Burns Street parkolója. Sátor csak Warringtonban engedélyezett, onnan délig kell távozni.",
+            "Érkezéskor olvasd el a táblákat, és legyen egy második helyed is kéznél, mert ezek megtelnek. Az önkormányzat $800-ig terjedő bírságra figyelmeztet. A <a data-guide=\"freedom-camping-dunedin-2026\">szabad kempingezés Dunedinben</a> útmutatónk részletesen leírja."
+          ],
+          "tips": [
+            "Két éjszaka egy helyen",
+            "Sátor: csak Warringtonban",
+            "Tűzgyújtás tilos"
+          ]
+        },
+        {
+          "heading": "Programok Dunedinben a kempingedből",
+          "body": [
+            "Kezdd az ingyenes múzeummal: a Toitū Otago Settlers Museum naponta 10:00 és 17:00 között nyitva van, a belépés ingyenes. A Tūhura Otago Museum új-zélandi lakosoknak ingyenes, a 18 éves és idősebb külföldi látogatók a kiállításokért $20-tól fizetnek.",
+            "A Tunnel Beach az a séta, amelyet érdemes megtenni: oda-vissza 2,6 km, nagyjából egy óra, meredek ösvényen és egy kivájt alagúton át egy kis strandra. A parkoló 15 percre van a várostól, lakóautóknak ingyenes, szeptembertől márciusig 8:00 és 21:00 között nyitva, és nyáron zsúfolt. Kutya nem vihető. Tarts legalább 20 m távolságot minden tengeri oroszlántól, itt és a félsziget strandjain is.",
+            "A Portobellótól nagyjából 9 km-re lévő Larnach Castle belépője a kastélyra és a kertekre felnőttnek $50, csak a kertekre $25. A napról napra haladó teljes sorrendért lásd a <a data-guide=\"dunedin-3-days-campervan\">Dunedin 3 nap alatt</a> útmutatónkat."
+          ],
+          "tips": [
+            "Toitū: ingyenes",
+            "Tunnel Beach: számolj egy órával",
+            "20 m a tengeri oroszlánoktól"
+          ]
+        },
+        {
+          "heading": "Strandok és fürdés",
+          "body": [
+            "Fürödj a zászlók között St Clairben vagy St Kildában, ahol az önkormányzat szerint nyáron végig van életmentő őrjárat. Brightonban, délnyugatra, és Warringtonban, északra, szintén van őrjárat, forgalmas időszakban vagy nyáron. A Tomahawk és a Smaills inkább sétára és vadvilág-megfigyelésre való, nem családi fürdésre.",
+            "Ha a tenger túl hideg, a St Clair Hot Salt Water Pool a strand déli végén található, 28°C-ra fűtve, felnőtteknek $9,20, gyerekeknek $4,30, családnak $19,80. Az idény 2027. április 11-ig tart, a medence 2027. március 11. és 23. között egy szörfesemény miatt úszásra zárva van.",
+            "Nyugodt vízre vágysz kisgyerekekkel? Próbáld a Macandrew Bayt a félszigetre vezető kikötő menti úton: rövid, védett és sekély."
+          ],
+          "tips": [
+            "Őrzött strandok: St Clair és St Kilda",
+            "Sósvizes medence: 28°C",
+            "Macandrew Bay a kicsiknek"
+          ]
+        },
+        {
+          "heading": "Időjárás, mennyi ideig maradj, és hogyan juss oda",
+          "body": [
+            "Tervezz három éjszakát, és hűvös estékre pakolj. Dunedin nyara enyhe: januárban a napi csúcs átlagosan 18,9°C, a minimum 11,6°C, februárban 18,7°C és 11,5°C, márciusban 17,6°C és 10,2°C, havi 54 és 71 mm csapadékkal. Áprilisban 15,4°C és 8,2°C-ra csökken. Az áram nélküli helyen kempingezők meleg hálózsákot akarnak majd.",
+            "Christchurchből nagyjából 360 km és 5 óra autóval, lakóautóval hosszabb, a megállókat a Christchurchtől Dunediniig útmutatónk tartalmazza. Nyugatra tovább a <a data-guide=\"dunedin-to-queenstown-drive-guide\">Dunedintől Queenstownig</a> útmutatót használd, délre pedig a Southern Scenic Route-ot a Catlinsen át."
+          ],
+          "tips": [
+            "Három éjszaka",
+            "Meleg rétegek februárban",
+            "Christchurchtől kb. 5 óra"
+          ]
+        },
+        {
+          "heading": "Dunedin tervezése a KiwiCamping alkalmazásban",
+          "body": [
+            "A KiwiCamping térképen mutatja a Dunedin környéki nyaralóparkokat és <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kempingeket</a>, a szolgáltatásokkal és a lakóautós megközelíthetőség szűrőivel. Add hozzá a dunedini bázisodat és a következő éjszakát megállóként egy úthoz, és látod a köztük lévő távolságot, valamint az előrejelzést mindkettőhöz.",
+            "Nem fogad foglalásokat, és nem mutatja az önkormányzati rendeleteket, ezért foglalj a parkban vagy a DOC-nál, a <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezéshez</a> pedig nézd meg a táblákat. iPhone-alkalmazás."
+          ],
+          "tips": [
+            "Megállók autózási sorrendben",
+            "Előrejelzés minden megállónál",
+            "Foglalj a parkban"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hol a legjobb kempingezni Dunedinben?",
+          "A városhoz és a strandhoz a St Kildában lévő Dunedin Holiday Park. A vadvilághoz és egy csendesebb éjszakához a Portobello Village Tourist Park az Otago Peninsulán. Olcsóbb tengerparti szálláshoz, a várost elérhető közelségben tudva, a Waikouaiti Beach Motor Camp, nagyjából 40 perccel északra."
+        ],
+        [
+          "Mennyibe kerül a kempingezés Dunedinben?",
+          "Két felnőttnek a Dunedin Holiday Park 2027. február 16-ra áram nélkül $57, árammal $69 volt. A Portobello áram nélkül $50, árammal $56, Waikouaiti áram nélkül $35, árammal $37. A DOC Trotters Gorge kempingje $30."
+        ],
+        [
+          "Lehet szabadon kempingezni Dunedinben?",
+          "Igen, korlátokkal. A tanúsított önellátó járművek legfeljebb két éjszakát tölthetnek a legtöbb burkolt vagy kavicsos önkormányzati parkolóterületen. Sátorral csak a Warrington Domain kijelölt területén szabad szabadon kempingezni, a nem önellátó járműveknek pedig három önkormányzati helyük van."
+        ],
+        [
+          "Hány nap kell Dunedinben?",
+          "A legtöbbeknek három éjszaka megfelelő: egy nap a városra, egy az Otago Peninsulára, egy pedig a Tunnel Beachre és a partvidékre. Két éjszaka is jó, ha az utolsót kihagyod."
+        ],
+        [
+          "Van kutyabarát kemping Dunedinben?",
+          "Igen. A Portobello Village Tourist Park pórázon várja a kutyákat. A Dunedin Holiday Park háziállatot csak előzetes egyeztetéssel fogad, és ők a járművedben alszanak. A Lake Waihola a jól nevelt kutyákat fogadja, ha foglaláskor szólsz a parknak."
+        ],
+        [
+          "Mikor érdemes Dunedinbe látogatni?",
+          "Decembertől márciusig a legmelegebb az idő. A februári napok átlagosan 19°C körüliek, ezért még nyáron is hozz meleg rétegeket."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Dunedin Holiday Park: online foglalás"
+        },
+        {
+          "label": "Dunedin Holiday Park: általános szerződési feltételek"
+        },
+        {
+          "label": "Portobello Village Tourist Park: szállás és árak"
+        },
+        {
+          "label": "Portobello Village Tourist Park: gyakori kérdések"
+        },
+        {
+          "label": "Waikouaiti Beach Motor Camp: szállás és árak"
+        },
+        {
+          "label": "Lake Waihola Holiday Park: árak"
+        },
+        {
+          "label": "DOC: Trotters Gorge kemping"
+        },
+        {
+          "label": "Dunedin City Council: szabad kempingezés"
+        },
+        {
+          "label": "Dunedin City Council: hol kempingezhetek Dunedinben (füzet)"
+        },
+        {
+          "label": "Dunedin City Council: strandok Dunedin körül"
+        },
+        {
+          "label": "Dunedin City Council: St Clair Hot Salt Water Pool"
+        },
+        {
+          "label": "DOC: Tunnel Beach sétaútja"
+        },
+        {
+          "label": "DOC: mit tegyél, ha új-zélandi tengeri oroszlánt látsz"
+        },
+        {
+          "label": "Royal Albatross Centre: Albatross Classic"
+        },
+        {
+          "label": "Larnach Castle: árak"
+        },
+        {
+          "label": "Toitū Otago Settlers Museum: tervezd meg a látogatást"
+        },
+        {
+          "label": "Tūhura Otago Museum: nemzetközi árak"
+        },
+        {
+          "label": "NIWA: éghajlati átlagok 1991 és 2020 között"
+        },
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (számítva 2026. december 23-án)"
+        }
+      ]
+    },
+    "rotorua-to-taupo-drive-guide": {
+      "title": "Rotorua és Taupō közötti autóút 2027: 83 km, idő, megállók, kemping",
+      "description": "Rotorua és Taupō között kb. 83 km, autóval 1 óra 10 perc az SH5-ön. Wai-O-Tapu, Waikite Valley, Orakei Korako és Huka Falls, jegyárakkal és kempingekkel két főre.",
+      "region": "Az Északi-sziget közepe",
+      "imageAlt": "A Huka Falls a Waikato folyón Taupō közelében: széles sugárban zúduló halványkék víz egy sziklakiszögellés mellett, fölötte őshonos erdő és fapáfrányok",
+      "intro": "Rotorua és Taupō között kb. 83 km, autóval 1 óra 10 perc a State Highway 5-ön, annyira rövid, hogy a nap hátralévő részét az úton töltheted. Egyetlen nagy geotermikus parknál állj meg, ne mindegyiknél, a végén pedig a Huka Falls következzen. Ha jut egy plusz éjszakára, kempingezz Waikite Valleyben, és a forró medencék karnyújtásnyira lesznek.",
+      "sections": [
+        {
+          "heading": "Az útvonal, a távolság és a menetidő",
+          "body": [
+            "A State Highway 5-ön haladj dél felé Rotoruából: elhalad a Waimangu elágazás, a Wai-O-Tapu és a Waikite Valley felé vezető út mellett, és Wairakein át fut be Taupōba. Egy térképalkalmazás a State Highway 30-ra és a State Highway 1-re terelhet, ami kb. 81 km és néhány perccel gyorsabb, de így kimaradnak ezek a megállók.",
+            "Az alábbi idők megállók nélkül, autóval értendők, lakóautóval számolj hosszabb idővel. Indulás előtt nézd meg az NZTA Journey Plannerét az útfelújítások miatt."
+          ],
+          "tips": [
+            "SH5 a megállók miatt",
+            "Kb. 83 km",
+            "Lakóautóval hosszabb"
+          ],
+          "table": {
+            "caption": "Megállók az úton és a közelében, autóval. A belépők egy felnőttre vonatkoznak, a 2026. december 23-i állapot szerint. Az árak szezononként változhatnak.",
+            "head": [
+              "Megálló",
+              "Távolság és idő",
+              "Felnőttjegy ára"
+            ],
+            "rows": [
+              [
+                "Waimangu Volcanic Valley",
+                "26 km, 30 perc Rotoruától",
+                "$135-tól"
+              ],
+              [
+                "Te Ranga (Kerosene Creek)",
+                "30 km, 40 perc Rotoruától",
+                "Nincs megadott díj"
+              ],
+              [
+                "Wai-O-Tapu",
+                "31 km, 30 perc Rotoruától",
+                "$51,56"
+              ],
+              [
+                "Waikite Valley hot pools",
+                "35 km, 35 perc Rotoruától",
+                "$27,50"
+              ],
+              [
+                "Orakei Korako (kitérő)",
+                "68 km, 1 óra Rotoruától",
+                "$63"
+              ],
+              [
+                "Craters of the Moon",
+                "7 km, 10 perc Taupōtól",
+                "$16,78"
+              ],
+              [
+                "Huka Falls",
+                "7 km, 10 perc Taupōtól",
+                "Ingyenes"
+              ],
+              [
+                "Aratiatia Rapids",
+                "13 km, 15 perc Taupōtól",
+                "Ingyenes"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wai-O-Tapu vagy Waimangu",
+          "body": [
+            "A Wai-O-Tapu a színekért és a gejzírért érdemes, a Waimangu hosszabb sétához és tavi hajókázáshoz. A Wai-O-Tapu 8:30 és 16:30 között tart nyitva, az utolsó belépés 15:00-kor van, a jegy felnőttnek $51,56, gyermeknek (5 és 15 év között) $18,94, családnak $126,26. A Lady Knox Geyser 10:15-kor indul, ezért érkezz 9:45-ig. Kevés az árnyék, és a sétaútvonalakon nincs víz, ezért előtte tölts meg egy palackot.",
+            "A Waimangu teljes sétája és hajókázása három óra vagy több, $135-tól kezdődik, 8:30-tól nyit, az utolsó belépés 13:30-kor van. Foglalj előre, mert korlátozott a létszám. Bármelyikhez indulj korán Rotoruából, és még marad a délután Taupōra."
+          ],
+          "tips": [
+            "Gejzír: 10:15",
+            "Waimangu: foglalj, számolj 3 órával",
+            "Tölts vizet a palackba"
+          ]
+        },
+        {
+          "heading": "Forró fürdő az úton",
+          "body": [
+            "Fizetős forró fürdőnek a Waikite Valley a legjobb választás, a State Highway 5-ről letérve kb. 9 km-re a Wai-O-Tapu-tól. Medencéi 10:30 és 20:00 között tartanak nyitva, az utolsó belépés 19:00-kor van, a jegy felnőttnek $27,50, gyermeknek $14,20, két felnőttnek és két gyermeknek $73,50. December 25-én és 26-án zárva tart, valamint 2027. február 9. és 23. között karbantartás miatt.",
+            "Az ingyenes a Te Ranga, jobban ismert nevén Kerosene Creek, természetesen meleg patak mosdókkal és parkolóval. Belépés előtt ellenőrizd a hőmérsékletet. Taupōban a Spa Thermal Park az Otumuheke Stream forró medencéihez ad hozzáférést, járműkapuit 20:00 és 7:00 között zárják.",
+            "Bármilyen geotermikus vízben tartsd a fejed a víz felett. A Health New Zealand szerint ez véd az amőbás agyhártyagyulladás ellen, amelyet a forró medencékben élő amőba okoz. A <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">forró medencékről és hőforrásokról szóló útmutatónkban</a> további fürdőhelyeket találsz."
+          ],
+          "tips": [
+            "Waikite: $27,50 felnőttnek",
+            "Kerosene Creek: nézd a hőmérsékletet",
+            "Fej a víz felett"
+          ]
+        },
+        {
+          "heading": "Az Orakei Korako kitérő",
+          "body": [
+            "Az Orakei Korako megér egy kitérőt, ha gejzírekre, hőforrásokra, iszapmedencékre és barlangra vágysz a főúttól távol. Golden Springstől 3 km-re délre térj le a Tutukau Roadra; a Rotoruából Taupōba vezető út így kb. 104 km és 1 óra 30 perc vezetés.",
+            "A belépő felnőttnek $63, gyermeknek $25, családnak $152, és benne van a tavon átvezető rövid kompút. A komp igény szerint jár 8:00-tól, az utolsó átkelés 16:00-kor van, és nem kell előre foglalni. A park szívesen látja a kutyákat."
+          ],
+          "tips": [
+            "Összesen kb. 104 km",
+            "Komp az árban, utolsó út 16:00",
+            "Kutyák jöhetnek"
+          ]
+        },
+        {
+          "heading": "Taupō előtt: zuhatagok, vízesés és kráterek",
+          "body": [
+            "Ha tudod, az Aratiatia Rapids-hoz időzítsd az érkezést. A Mercury októbertől márciusig 10:00, 12:00, 14:00 és 16:00 órakor nyitja meg a gátat, áprilistól szeptemberig a 16:00-s nélkül, és a kiszáradt szurdok megtelik fehér vízzel. Nézd a kilátókból, és mindig tartsd távol magad a zuhatagtól.",
+            "A Huka Falls a könnyebb: 10 perces, 167 m-es séta a kilátóig, a kutyák megengedettek, ha az irányításod alatt vannak. A Craters of the Moon 45 perces fa sétány gőzölgő talajon át, 9:30 és 17:00 között tart nyitva, az utolsó belépés 16:00-kor van, a jegy felnőttnek $16,78."
+          ],
+          "tips": [
+            "Aratiatia: 10:00, 12:00, 14:00, 16:00",
+            "Huka Falls: ingyenes",
+            "Craters: utolsó belépés 16:00"
+          ]
+        },
+        {
+          "heading": "Hol kempingezz az út mentén és Taupōban",
+          "body": [
+            "Kempingezz Waikite Valleyben a medencék és a csend miatt, vagy Taupōban, ha közel akarsz lenni a boltokhoz és a tóhoz. Waikite alapvető felszereltségű, a telefonjel korlátozott, a díjban 20:00-ig a medencék és egy kora reggeli fürdő benne van.",
+            "Taupō karácsonytól január végéig megtelik, ezért foglalj. Ha Rotoruából indulsz, és előtte ott töltesz egy éjszakát, a <a data-guide=\"camping-in-rotorua\">Rotorua kempingezési útmutatónk</a> összeveti a parkokat, a taupōi kempingezésről szóló útmutatónk pedig a tó végét tárgyalja."
+          ],
+          "tips": [
+            "Waikite: medencék az árban",
+            "Foglalj előre Taupōban",
+            "DeBretts: áramos helyek"
+          ],
+          "table": {
+            "caption": "Az árak két felnőttre vonatkoznak éjszakánként. A taupōi árak azok, amelyeket az egyes foglalási oldalak 2026. december 23-án mutattak 2027. február 16-ra, amikor a Taupō TOP 10 két éjszakát kért. A Waikite árai a közölt kezdőárak, és nem érvényesek a február 9. és 23. közötti zárás idején.",
+            "head": [
+              "Kemping",
+              "Áram nélkül",
+              "Áramos"
+            ],
+            "rows": [
+              [
+                "Waikite Valley (medencékkel)",
+                "$65-tól",
+                "$76-tól"
+              ],
+              [
+                "Lake Taupō Holiday Resort",
+                "$53 és $63 között",
+                "$71 és $74 között"
+              ],
+              [
+                "Taupō TOP 10 Holiday Park",
+                "$55 és $61 között",
+                "$66 és $74 között"
+              ],
+              [
+                "Taupō DeBretts Spa Resort",
+                "Kérdezd a parktól",
+                "$90"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Szabad kempingezés Taupō közelében",
+          "body": [
+            "A <a data-guide=\"self-contained-campervan-green-warrant\">tanúsítvánnyal rendelkező önellátó</a> járművek a legtöbb Taupō District Council terület közterületén tölthetik az éjszakát, a rezervátumokban és a Ferry Roadon viszont nem, ott a kempingezés tilos. A tanúsítvány nélküli járművek három önkormányzati területre korlátozódnak, a városhoz közeli a Hipapatua Recreation Reserve, más néven Reid's Farm. A többi Mangakino és Whakamaru településen van.",
+            "Három éjszaka után mindenkinek tovább kell állnia, a szabálysértés $400-ba kerülhet. Érkezéskor olvasd el a táblákat, a részletekért pedig nézd meg a <a data-guide=\"freedom-camping-taupo\">taupōi szabad kempingezésről szóló útmutatónkat</a>."
+          ],
+          "tips": [
+            "Legfeljebb három éjszaka",
+            "Reid's Farm a többi járműnek",
+            "$400 bírság"
+          ]
+        },
+        {
+          "heading": "Rotorua és Taupō közötti út tervezése a KiwiCamping alkalmazásban",
+          "body": [
+            "A KiwiCamping feltérképezi a Rotorua és Taupō közötti nyaralóparkokat, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kempingeket</a> és ürítőállomásokat. Add hozzá sorrendben a megállókat, és az út megmutatja az egyes párok közti távolságot, mindegyikhez pedig előrejelzést.",
+            "Jegyeket nem árul, és a lezárásokat sem követi, ezért a parkokat és kempingeket közvetlenül foglald, és ellenőrizd Waikite nyitvatartási dátumait. iPhone-alkalmazás."
+          ],
+          "tips": [
+            "Megállók autózási sorrendben",
+            "Előrejelzés minden megállónál",
+            "Foglalj közvetlenül"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Mennyi idő autóval Rotoruából Taupōba?",
+          "Megállók nélkül autóval kb. 1 óra 10 perc, a State Highway 5-ön kb. 83 km. Lakóautóval számolj hosszabb idővel, ha pedig két geotermikus megállót akarsz, a nap nagy része rámegy."
+        ],
+        [
+          "Mit érdemes megnézni Rotorua és Taupō között?",
+          "A Waimangu Volcanic Valleyt, a Wai-O-Tapu-t, a Te Ranga (Kerosene Creek) meleg patakját, a Waikite Valley forró medencéit, kitérővel pedig az Orakei Korakót. A Taupō felőli végen az Aratiatia Rapids, a Huka Falls és a Craters of the Moon vár."
+        ],
+        [
+          "Van busz Rotoruából Taupōba?",
+          "Igen. Az InterCity naponta közlekedik, kb. 1 óra 15 perc alatt ér oda, a Rotorua-beli 1167 Fenton Streettől a taupōi 30 Tongariro Street melletti i-SITE elé."
+        ],
+        [
+          "Lehet kempingezni Rotorua és Taupō között?",
+          "Igen. A Waikite Valleyben van kemping, a forró medencék az árban, két főre $65-tól éjszakánként. 2027. február 9. és 23. között karbantartás miatt zárva tart."
+        ],
+        [
+          "Jobb Rotoruában vagy Taupōban megszállni?",
+          "Rotoruában maradj a geotermikus parkok és az erdei ösvények miatt, Taupōban a tó és a déli irányú korai indulás miatt. Ha két éjszaka is jut, aludj egyet-egyet mindkettőben."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap adatokon (számítva 2026. december 23-án)"
+        },
+        {
+          "label": "Wai-O-Tapu: felfedezés és jegyek"
+        },
+        {
+          "label": "Waimangu: Full Waimangu Experience"
+        },
+        {
+          "label": "Waikite Valley: forró medencék"
+        },
+        {
+          "label": "Waikite Valley: kemping"
+        },
+        {
+          "label": "Orakei Korako: látogatás"
+        },
+        {
+          "label": "Craters of the Moon"
+        },
+        {
+          "label": "Mercury: Aratiatia vízerőmű"
+        },
+        {
+          "label": "DOC: Aratiatia Rapids kilátóséta"
+        },
+        {
+          "label": "DOC: Huka Falls kilátóséta"
+        },
+        {
+          "label": "DOC: Maunga Kākaramea körséta, a Te Ranga (Kerosene Creek) patakkal"
+        },
+        {
+          "label": "Taupō District Council: Spa Thermal Park"
+        },
+        {
+          "label": "Health New Zealand: vízi tevékenységek"
+        },
+        {
+          "label": "Taupō District Council: szabad kempingezés"
+        },
+        {
+          "label": "Lake Taupō Holiday Resort: foglalás"
+        },
+        {
+          "label": "Taupō TOP 10 Holiday Park: foglalás"
+        },
+        {
+          "label": "Taupō DeBretts Spa Resort: online foglalás"
+        },
+        {
+          "label": "InterCity: busz Rotoruából Taupōba"
         }
       ]
     }
