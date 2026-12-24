@@ -332,7 +332,9 @@
     "queen-charlotte-track-camping": "Markera båtens avlämningsplats och varje campingplats som stopp i <a>KiwiCamping-appen</a>, med bokningsnumren i anteckningarna, innan du åker från Picton med båt.",
     "fishing-licence-camping-new-zealand": "Hitta en campingplats vid ditt öringvatten eller din strand med bränningar på kartan i <a>KiwiCamping-appen</a>, och spara den med dina licensdatum i anteckningarna.",
     "car-hire-new-zealand": "När bilen är bokad visar <a>KiwiCamping-appen</a> DOC-campingplatser och holiday parks längs rutten, så du vet var tältet ska stå varje natt.",
-    "esim-sim-card-phone-coverage-new-zealand-camping": "Spara dina nästa campingplatser i <a>KiwiCamping-appen</a> innan signalen försvinner, så går grunduppgifterna att läsa utan täckning."
+    "esim-sim-card-phone-coverage-new-zealand-camping": "Spara dina nästa campingplatser i <a>KiwiCamping-appen</a> innan signalen försvinner, så går grunduppgifterna att läsa utan täckning.",
+    "holiday-park-cabins-new-zealand": "Innan du bokar tak över huvudet för natten visar <a>KiwiCamping-appen</a> vilka holiday parks som ligger längs rutten och vad mer du kan bo på i närheten.",
+    "otago-central-rail-trail-camping": "Innan du lastar packväskorna kan du i <a>KiwiCamping-appen</a> markera campingplatserna nära varje kvällsstopp och se prognosen för var och en."
   },
   "pages": {
     "support": {
@@ -49767,6 +49769,549 @@
         },
         {
           "label": "DOC: Peel Forest Campground"
+        }
+      ]
+    },
+    "holiday-park-cabins-new-zealand": {
+      "title": "Holiday park-stugor i Nya Zeeland 2027: typer, priser, packning",
+      "description": "En enkel stuga för två kostade 97 NZD till 215 NZD per natt på höstdatum 2027 på sex holiday parks i Nya Zeeland. Köksstugor, stugor med eget badrum, sängkläder, hundar och avbokning.",
+      "region": "Nya Zeeland",
+      "imageAlt": "En rad med tre små olivgröna stugor med delad veranda, utomhusstolar och grusuppfart vid Reefton Motor Camp, framför höga mörka barrträd",
+      "intro": "En enkel stuga på en holiday park i Nya Zeeland är ett privat rum med sängar, gemensamt kök och gemensamma duschar. För två vuxna en vardagskväll på hösten 2027 kostade den från 97 NZD på Taupō DeBretts till ungefär 215 NZD i Wānaka och Tekapō. Betala mer för en köksstuga om du vill laga mat inomhus, eller för eget badrum om du vill slippa nattpromenaden till toalettbyggnaden. Nedan finns daterade priser från sju orter, vad varje stugtyp innehåller, vad du packar och reglerna för hundar, rökning och avbokning.",
+      "sections": [
+        {
+          "heading": "Vilken typ av stuga du ska boka",
+          "body": [
+            "Boka en standardstuga för en billig natt under tak, en köksstuga för familjen eller en längre vistelse, och en stuga med eget badrum eller ett motellrum om någon kommer att gå upp på natten. Parkerna använder namnen slarvigt, så läs listan under namnet innan du betalar.",
+            "En standardstuga eller enkel stuga har sängar och oftast ett element, ibland med kylskåp, vattenkokare och brödrost. Du lagar mat i campingköket och duschar i det gemensamma duschhuset. Storleken varierar mycket: standardstugan på Taupō DeBretts har en enkelsäng och en våningssäng, medan Rotorua Thermal <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> har enkla stugor som rymmer upp till sex personer.",
+            "En köksstuga ger dig ett eget matlagningshörn men använder fortfarande det gemensamma badrummet. En stuga med eget badrum har dusch och toalett. Över dessa finns rum och motell, som har både badrum och kök eller pentry och kostar närmare ett motell än en campingplats."
+          ],
+          "tips": [
+            "Standard: sängar, gemensamt kök och badrum",
+            "Kök: köksutrustning, gemensamt badrum",
+            "Stuga med eget badrum eller motellrum: eget badrum"
+          ]
+        },
+        {
+          "heading": "Vad en stuga kostar för två",
+          "body": [
+            "Räkna med ungefär 100 NZD till 215 NZD för en enkel stuga för två i mellansäsongen, och mer för kök eller badrum. Tabellen jämför en park i vardera av sju orter, så använd den för att bedöma en offert och inte som ett riksgenomsnitt.",
+            "Se grundpriset på en parks stugsida som en startpunkt. Rotorua Thermal anger sin timmerstuga med eget badrum och pentry från ett grundpris på 150 NZD, men bokningssidan begärde 235 NZD för 16 mars 2027. Fler än två personer betalar oftast extra, och ett TOP 10 Club-kort, som kostar 55 NZD för två år, ger 10 % rabatt på boende på TOP 10-parker."
+          ],
+          "tips": [
+            "Kolla priset för just ditt datum",
+            "Extra gäster kostar oftast mer",
+            "Högsommaren kostar mer"
+          ],
+          "table": {
+            "caption": "En natt för två vuxna tisdag 16 mars 2027 enligt varje parks bokningssida, avläst 23 december 2026. För Rotorua visas grundpriserna från parkens stugsidor, och för Tekapō visas tisdag 18 maj 2027. Priserna ändras med datum och efterfrågan.",
+            "head": [
+              "Holiday park och ort",
+              "Enkel stuga",
+              "Köksstuga",
+              "Eget badrum"
+            ],
+            "rows": [
+              [
+                "Taupō DeBretts, Taupō",
+                "97 NZD",
+                "150 NZD",
+                "Motellrum med ett sovrum 280 NZD"
+              ],
+              [
+                "Rotorua Thermal, Rotorua",
+                "110 NZD till 145 NZD",
+                "130 NZD",
+                "Stuga med eget badrum 150 NZD till 185 NZD"
+              ],
+              [
+                "Tāhuna Beach, Nelson",
+                "135 NZD till 146 NZD",
+                "192 NZD",
+                "Motellrum, prissatta separat"
+              ],
+              [
+                "Kaikōura TOP 10, Kaikōura",
+                "150 NZD till 155 NZD",
+                "Pris anges inte här",
+                "Standardrum 207 NZD"
+              ],
+              [
+                "Tasman, Wānaka",
+                "175 NZD till 215 NZD",
+                "Pris anges inte här",
+                "Self-contained-studio 401 NZD"
+              ],
+              [
+                "Tasman, Hāhei Beach",
+                "Pris anges inte här",
+                "200 NZD, sover fyra",
+                "Villor från 470 NZD"
+              ],
+              [
+                "Lakes Edge, Tekapō",
+                "214 NZD",
+                "Pris anges inte här",
+                "Stuga med eget badrum 345 NZD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Där du får mest för pengarna",
+          "body": [
+            "Taupō och Rotorua hade de billigaste nätterna under tak här, och Wānaka och Tekapō de dyraste enkla stugorna. Två personer som reser med liten budget klarar sig bäst med standardstugan för 97 NZD på Taupō DeBretts, som dessutom ger rabatt på inträdet till DeBretts varma källor. I Tekapō bör du kolla priset på en plats med el eller en tältplats innan du bestämmer dig för en stuga.",
+            "För en familj slår en köksstuga ofta två motellrum. Köksstugan på Rotorua Thermal rymmer fyra med sängkläder och handdukar, och parken har gratis varma bad. Tāhuna Beach i Nelson har en för fem personer nära Tāhunanui Beach, och köksstugan vid kusten i Hāhei på Coromandel rymmer fyra. Vår guide till holiday parks för familjer jämför lekplatser och pooler, och <a data-guide=\"holiday-park-prices-new-zealand-2026\">guiden till priser på holiday parks</a> går igenom tält- och elplatser om en stuga är mer än du behöver."
+          ],
+          "tips": [
+            "Billigast här: Taupō och Rotorua",
+            "Familjer: köksstugor",
+            "Tekapō: räkna med mer"
+          ]
+        },
+        {
+          "heading": "Sängkläder, handdukar och vad du tar med",
+          "body": [
+            "Ta med en egen handduk och kolla om stugan har kastruller, för det är de två sakerna som skiljer sig mest. Lakan och täcken ingår ofta, men Hampshire <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Parks</a> varnar för att en del av boendena inte har sängkläder, och hyr ut extra.",
+            "På Lakes Edge i Tekapō har standardstugorna lakan, täcken, handdukar, enkel bestickuppsättning, porslin, kastruller och stekpannor, plus två gratis grillar. Glendhu Bay nära Wānaka har sängkläder men inte handdukar, som kostar 5 NZD styck, och hyr ut en låda med köksutrustning för 10 NZD för två personer eller 20 NZD för fyra. De enkla stugorna på Tāhuna Beach har sängkläder och handdukar, men du tar med egna köks- och matredskap eller ber receptionen om ett kökspaket.",
+            "Takapuna Beach Holiday Park i Auckland uppger att deras mysiga stuga för två personer har sängkläder och handdukar, och att du själv står för matlagnings- och matutrustning. Lägg till badtofflor för duschhuset, en ficklampa för promenaden, en påse för blöta kläder och en egen diskhandduk. En sovsäck är bra att ha som reserv när annonsen inte säger att sängkläder ingår."
+          ],
+          "tips": [
+            "Handduk om den inte ingår i annonsen",
+            "Kastruller och bestick eller en hyrd köksbox",
+            "Badtofflor och ficklampa"
+          ]
+        },
+        {
+          "heading": "Matlagning, värme och ordningsregler",
+          "body": [
+            "Laga mat i campingköket eller på stugans egna apparater, och ha ditt gaskök utomhus. WorkSafe säger att campingapparater ska användas utomhus när det går och aldrig i trånga utrymmen, eftersom stormkök och lampor utan ventilation kan avge kolmonoxid, som saknar lukt.",
+            "Utgå från att alla stugor är rök- och vapefria. Hampshire <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Parks</a> tar ut en städavgift på minst 200 NZD om de hittar spår av rökning, eller av husdjur där husdjur inte är tillåtna. Tāhuna Beach ber dessutom gäster att inte laga mycket starkt luktande mat i sina rum eller gemensamma kök.",
+            "Incheckningen är oftast från kl. 14.00 och utcheckningen senast kl. 10.00, vilket är regeln på Tāhuna Beach och på de flesta Hampshire holiday parks, där Queenstown och Taupō börjar kl. 15.00. Tāhuna Beach kräver också att varje bokning görs av någon som är 18 år eller äldre."
+          ],
+          "tips": [
+            "Gaskök hör hemma utomhus",
+            "Ingen rökning eller vaping inomhus",
+            "Incheckning från kl. 14.00, utcheckning senast kl. 10.00"
+          ]
+        },
+        {
+          "heading": "Hundar och stugor",
+          "body": [
+            "Räkna med att hunden inte får vara i stugan. Lakes Edge i Tekapō tillåter inga hundar i boendena, säger att de inte heller får vara kvar i bilen, och tar inte emot hundar alls från 15 december till 15 januari. Creeksyde i Queenstown välkomnar husdjur på sina campingplatser efter ledningens bedömning men inte i något rum, med en saneringsavgift på 150 NZD om ett djur tar sig in.",
+            "Tāhuna Beach tar emot husdjur från 1 februari till 19 december på sina elplatser i Green Zone och i vissa namngivna motellrum, inte i stugor, och Taupō DeBretts tillåter dem på campingplatserna utanför högsäsong och helgdagar. Ring innan du bokar, och läs vår guide till <a data-guide=\"dogs-camping-new-zealand\">camping med hund</a> för de bredare reglerna."
+          ],
+          "tips": [
+            "Hundar får sällan vara inomhus",
+            "Förbud på sommaren är vanliga",
+            "Ring din holiday park först"
+          ]
+        },
+        {
+          "heading": "Bokning och avbokning",
+          "body": [
+            "Boka stugor för sommar, långhelger och skollov månader i förväg, och läs avbokningsreglerna innan du betalar handpenningen. Hösten är inte heller någon säker sak: den 23 december 2026 visade Lakes Edge redan ingen ledig stuga för 16 mars 2027.",
+            "Vissa stugor har krav på minsta antal nätter, som de två nätter Lakes Edge kräver för sina nyare stugor vissa datum. Reglerna nedan är ett urval av hur olika parker hanterar ändrade planer, och en bokning via tredje part kan ha egna villkor."
+          ],
+          "tips": [
+            "Boka högsäsongsdatum tidigt",
+            "Leta efter minsta antal nätter",
+            "Notera sista dag för gratis avbokning"
+          ],
+          "table": {
+            "caption": "Avbokningsvillkor från varje parks webbplats, lästa 23 december 2026.",
+            "head": [
+              "Holiday park",
+              "Gratis eller billigt fram till",
+              "Sen avbokning"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach, Nelson, 26 december till 9 januari",
+                "30 dagar innan",
+                "Avgift för en natt"
+              ],
+              [
+                "Tāhuna Beach, övriga datum",
+                "3 dagar innan",
+                "Avgift för en natt"
+              ],
+              [
+                "Lakes Edge, Tekapō",
+                "48 timmar innan",
+                "100 % av bokningen"
+              ],
+              [
+                "Hampshire holiday parks, hög- och toppsäsong",
+                "15 dagar innan, minus 25 NZD",
+                "Full taxa inom 14 dagar"
+              ],
+              [
+                "Hampshire holiday parks, låg- och mellansäsong",
+                "6 dagar innan, minus 25 NZD",
+                "Full taxa inom 5 dagar"
+              ],
+              [
+                "Creeksyde, Queenstown",
+                "14 dagar innan, minus 50 NZD",
+                "Första natten, eller hela beloppet inom 72 timmar"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Stuga, motell, DOC-stuga eller tält",
+          "body": [
+            "Välj en stuga på en <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> när prognosen är blöt, tältet är dyngsurt eller du reser utan tält, och ett motell när eget badrum väger tyngre än priset. Under en lång regnperiod är en natt i stuga för att torka utrustningen ofta det som räddar resan, som vår guide till camping i regnväder tar upp.",
+            "DOC (Department of Conservation, Nya Zeelands naturvårdsmyndighet) har också privata lodges, stugor och små fritidshus på natursköna platser, som nås med bil, båt eller en kort promenad och som passar familjer och grupper som vill ha lugn mer än ett campingkök. För en bredare jämförelse av hostel, motell och hotell, se vår <a data-guide=\"accommodation-costs-new-zealand-2026\">guide till boendekostnader</a>."
+          ],
+          "tips": [
+            "Stuga för en blöt natt",
+            "Motell för eget badrum",
+            "DOC-stugor för lugn och grupper"
+          ]
+        },
+        {
+          "heading": "Planera stugnätter i KiwiCamping",
+          "body": [
+            "KiwiCamping visar holiday parks bredvid <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingplatser</a> och stugor, så att du ser vilka orter längs rutten som har en park med stugor och vad mer som finns i närheten. Spara en park för de nätter du tror att du vill ha tak över huvudet, lägg till den i en resa med datum och anteckningar, och kolla prognosen vid varje stopp innan du väljer mellan stuga och tält.",
+            "Priser och tillgänglighet för stugor ändras varje dag, så bekräfta båda med parken när du bokar. Det är en iPhone-app."
+          ],
+          "tips": [
+            "Spara en reservstuga per region",
+            "Kolla prognosen vid varje stopp",
+            "Boka hos din holiday park"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Vad kostar en stuga på en holiday park i Nya Zeeland?",
+          "För två vuxna en vardagskväll på hösten 2027 kostade enkla stugor på parkerna ovan från 97 NZD på Taupō DeBretts till 215 NZD på Tasman i Wānaka. Köksstugor kostade 130 NZD till 200 NZD och stugor med eget badrum 150 NZD till 345 NZD. Sommar, helger och skollov kan kosta mer."
+        ],
+        [
+          "Vad är en köksstuga?",
+          "En stuga med eget matlagningshörn, oftast med kylskåp, kokplatta, vattenkokare, brödrost och köksredskap, medan dusch och toalett fortfarande finns i parkens gemensamma byggnad. Kolla annonsen, för vad som finns i köket skiljer sig mellan parkerna."
+        ],
+        [
+          "Ingår sängkläder och handdukar i stugorna på holiday parks?",
+          "Många har lakan och täcken, men handdukar varierar. Lakes Edge i Tekapō och Tāhuna Beach i Nelson har handdukar i stugorna som beskrivs ovan, medan Glendhu Bay nära Wānaka har sängkläder och hyr ut handdukar för 5 NZD styck."
+        ],
+        [
+          "Kan jag ta med hunden in i en stuga på en holiday park?",
+          "Räkna med nej. Lakes Edge och Creeksyde i Queenstown tillåter inte hundar inne i sina boenden, och Tāhuna Beach begränsar husdjur till vissa elplatser och motellrum från 1 februari till 19 december."
+        ],
+        [
+          "Vad är skillnaden mellan en stuga och ett motellrum?",
+          "En enkel stuga har sängar och hänvisar dig till gemensamt kök och badrum. Ett motellrum har eget badrum och oftast kök eller pentry, och kostar mer: på Taupō DeBretts kostade en standardstuga 97 NZD och ett motell med ett sovrum 280 NZD samma natt."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Taupō DeBretts: stugor och onlinebokning"
+        },
+        {
+          "label": "Rotorua Thermal Holiday Park: köksstugor"
+        },
+        {
+          "label": "Rotorua Thermal Holiday Park: enkla stugor"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: stugor"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: villkor"
+        },
+        {
+          "label": "Kaikōura TOP 10: onlinebokning"
+        },
+        {
+          "label": "Hampshire Holiday Parks: villkor"
+        },
+        {
+          "label": "Tasman Holiday Parks, Wānaka: onlinebokning"
+        },
+        {
+          "label": "Tasman Holiday Parks, Hāhei Beach: onlinebokning"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapō: standardstugor"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapō: onlinebokning"
+        },
+        {
+          "label": "Glendhu Bay Hampshire Holiday Park"
+        },
+        {
+          "label": "Takapuna Beach Holiday Park: mysig stuga"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde: boende"
+        },
+        {
+          "label": "WorkSafe: campingapparater"
+        },
+        {
+          "label": "DOC: övernatta i en lodge, stuga eller ett litet fritidshus"
+        }
+      ]
+    },
+    "otago-central-rail-trail-camping": {
+      "title": "Camping längs Otago Central Rail Trail 2027: campingplatser, priser och tältplan",
+      "description": "Du kan campa längs Otago Central Rail Trail: två enkla platser vid leden och campingplatser i fem orter. Priser för tält och stuga, avstånd och en plan på 4 dagar för 152 km.",
+      "region": "Otago",
+      "imageAlt": "Poolburn Viaduct på Otago Central Rail Trail, en lång röd stålfackverksbro på höga stenpelare över en stenig ravin under blå himmel med vita moln",
+      "intro": "Du kan campa hela vägen längs Otago Central Rail Trail, på campingplatser i Clyde, Alexandra, Omakau, Ranfurly och Middlemarch och på två enkla platser vid leden nära Waipiata och Daisybank. Leden är 152 km lång från Clyde till Middlemarch, det kostar inget att cykla den, och de flesta cyklister tar 3 till 5 dagar. Det som du framför allt behöver planera runt är de 55 km mellan Omakau och Ranfurly, där ledkartan visar boenden men ingen campingplats.",
+      "sections": [
+        {
+          "heading": "Var du kan campa längs leden",
+          "body": [
+            "Campa i någon av de fem orterna vid leden om du vill ha dusch och kök, eller på en av de två enkla platserna om du vill ha leden för dig själv på natten. DOC (Department of Conservation, Nya Zeelands naturvårdsmyndighet) beskriver båda enkla platserna som platser med toaletter: den ena ligger mellan Waipiata och Kokonga, den andra mellan Daisybank och Tiroiti.",
+            "Se platserna vid leden som camping där du bär allt själv. Trail Trust säger att de är till för cyklister och vandrare och inte går att nå med fordon, så du kan inte köra dit utrustningen med bil. Fyll flaskorna i byn, ta med eget toalettpapper, bär ut skräpet och tänd inga öppna eldar."
+          ],
+          "tips": [
+            "Orterna: duschar och kök",
+            "Platserna vid leden: toaletter, ingen åtkomst med fordon",
+            "Inga öppna eldar på leden"
+          ]
+        },
+        {
+          "heading": "Campingplatser och priser",
+          "body": [
+            "Räkna med ungefär 20 till 45 NZD för en tältplats och 55 till 75 NZD för en enkel stuga för två där priserna är publicerade. Clyde och Middlemarch lämnar pris på förfrågan.",
+            "Sängkläder är haken för dig som reser lätt. Stugorna i Ranfurly hyr ut sängkläder och handdukar för 15 NZD per person och natt, Clyde har bara underlakan och kudde, och standardstugorna på Alexandra Tourist Park har varken sängkläder, handdukar eller köksutrustning. Middlemarch uppger att stugorna har sängkläder och handdukar.",
+            "I Alexandra finns även den betydligt större Alexandra <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> med tältplatser, platser med el och stugor, så fråga efter pris där om Tourist Park är fullbokad eller stängd."
+          ],
+          "tips": [
+            "Tält för två: ungefär 20 till 45 NZD",
+            "Kolla sängkläderna innan du bokar",
+            "Alexandra Tourist Park stänger i maj och juni"
+          ],
+          "table": {
+            "caption": "Priser för två om inget annat anges, enligt varje campingplats webbplats eller bokningssida, lästa den 23 december 2026. Ranfurly visar tisdag 16 mars 2027. Bekräfta innan du cyklar.",
+            "head": [
+              "Campingplats",
+              "Tältplats",
+              "Stuga",
+              "Bra att veta"
+            ],
+            "rows": [
+              [
+                "Clyde Holiday Park",
+                "Mejla för pris",
+                "Enkla stugor, mejla för pris",
+                "Dusch 2 NZD, inga husdjur"
+              ],
+              [
+                "Alexandra Tourist Park",
+                "44 NZD (22 NZD per vuxen)",
+                "Standardstuga 60 NZD",
+                "250 m från leden, stängd i maj och juni"
+              ],
+              [
+                "Omakau Domain Camping Ground",
+                "Från 20 NZD, fråga om det gäller per person",
+                "Från 55 NZD, fråga om det gäller per person",
+                "300 m från leden, dusch från 3 NZD"
+              ],
+              [
+                "Ranfurly Holiday Park",
+                "40 NZD",
+                "75 NZD",
+                "500 m från centrum"
+              ],
+              [
+                "Middlemarch Holiday Park",
+                "Fråga campingen",
+                "Fråga campingen",
+                "Stugorna har sängkläder och handdukar"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Avstånd mellan campingorterna",
+          "body": [
+            "Lägg upp nätterna kring Omakau och Ranfurly, för sträckan mellan dem är den längsta utan campingplats. Tiderna nedan är Trusts uppskattningar vid ungefär 10 km i timmen på cykel och 4 till 6 km i timmen till fots, så räkna med extra tid för foton, tunnlar och motvind.",
+            "Som vandrare hinner du inte bekvämt från Omakau till Ranfurly på en dag. Dela upp sträckan vid Lauder, Oturehua eller Wedderburn, där det finns boende, och boka det, eller ordna skjuts till och från en campingplats."
+          ],
+          "tips": [
+            "Längsta sträckan: Omakau till Ranfurly",
+            "Cykel ungefär 10 km i timmen",
+            "Vandrare: räkna med minst 6 dagar"
+          ],
+          "table": {
+            "caption": "Ledavsnitt sammanställda från Otago Central Rail Trail Trusts sida om avstånd och tid.",
+            "head": [
+              "Sträcka",
+              "Avstånd",
+              "Med cykel",
+              "Till fots"
+            ],
+            "rows": [
+              [
+                "Clyde–Alexandra",
+                "8 km",
+                "50 min",
+                "1 h 40"
+              ],
+              [
+                "Alexandra–Omakau",
+                "29 km",
+                "2 h 55",
+                "5 h 50"
+              ],
+              [
+                "Omakau–Ranfurly",
+                "55 km",
+                "4 h 35",
+                "9 h 10"
+              ],
+              [
+                "Ranfurly–Middlemarch",
+                "60 km",
+                "6 h 5",
+                "12 h 10"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "En tältplan på fyra dagar",
+          "body": [
+            "Cykla från Clyde till Middlemarch på fyra dagar med nätter i Omakau, Ranfurly och Daisybank. Det är ett rimligt sätt att dela upp leden, och du kan köra den åt andra hållet om prognosen ger dig vind i ryggen åt det hållet.",
+            "Dag ett går från Clyde till Omakau, 37 km, med tid i Alexandra för mat. Dag två är den stora, 55 km genom tunnlarna och över viadukterna i Poolburn Gorge och över ledens högsta punkt nära Wedderburn till Ranfurly. Dag tre är kort, ungefär 26 km förbi Waipiata och Kokonga till den enkla platsen bortom Daisybank. Dag fyra är de sista cirka 34 km genom tunneln vid Prices Creek och förbi Hyde till Middlemarch.",
+            "Om 55 km med lastad cykel blir för mycket kan du skicka campingutrustningen i förväg med en bagagetransport eller sova en natt i säng i Lauder eller Oturehua. Trail Trust har en lista över skjutsföretag som tar både bagage och cyklister."
+          ],
+          "tips": [
+            "Nätter: Omakau, Ranfurly, Daisybank",
+            "Dag två är 55 km",
+            "Bagagetransport gör lasten lättare"
+          ]
+        },
+        {
+          "heading": "Med husbil eller bil",
+          "body": [
+            "Bo på en ort vid leden och ta skjuts så att du kan cykla en väg tillbaka till fordonet. Alexandra, Omakau och Ranfurly passar för det, och det finns bilparkering vid många stationsområden, på egen risk.",
+            "På väg är det ungefär 84 km och 1 h 10 från Queenstown till Clyde, ungefär 78 km och 1 h 5 från Dunedin till Middlemarch, och de två ändarna ligger ungefär 150 km och 2 h från varandra, allt med bil. Räkna med längre tid i husbil. Vår <a data-guide=\"dunedin-to-queenstown-drive-guide\">guide Dunedin till Queenstown</a> tar upp vägen genom trakterna kring leden.",
+            "Två avstickare passar bra för en vilonatt. Naseby Holiday Park ligger ungefär 14 km från Ranfurly, med platser med el från 44 NZD, platser utan el från 40 NZD och stugor från 75 NZD för två. DOC:s campingplats St Bathans Domain, ungefär 34 km från Omakau, är gratis, med 9 tältplatser, ingen bokning och eld förbjuden hela året. På andra ställen gäller kommunens regler: se vår <a data-guide=\"freedom-camping-tent-new-zealand\">guide till freedom camping med tält</a>."
+          ],
+          "tips": [
+            "Cykla en väg, ta skjuts tillbaka",
+            "Naseby: 14 km från Ranfurly",
+            "St Bathans: gratis och enkelt"
+          ]
+        },
+        {
+          "heading": "Vad du ska ha med",
+          "body": [
+            "Ta med vatten, solskydd, ett varmt lager, en regnjacka, en ficklampa till tunnlarna och verktyg för cykelreparationer. Det finns kranar vid stationsområdena i Ranfurly och Oturehua och vid picknickbordet i Hyde, och vissa orter begränsar vattnet på sommaren.",
+            "Mobiltäckningen är bra på stora delar av leden men svag eller saknas genom Poolburn Gorge och mellan Daisybank och Hyde, nära campingområdet vid Daisybank. Berätta för någon om din plan och spara kartan innan du ger dig av. Det finns inga butiker eller boenden mellan Hyde och Middlemarch, så köp middag och frukost innan sista natten vid leden.",
+            "Packlistan för tältnätter bör också ha en sovsäck som tål frost, ett liggunderlag och ett kök. Resten finns i vår <a data-guide=\"new-zealand-camping-packing-list\">packlista för camping i Nya Zeeland</a>."
+          ],
+          "tips": [
+            "Fyll flaskorna i varje ort",
+            "Ficklampa till tunnlarna",
+            "Köp mat före den tysta sträckan"
+          ]
+        },
+        {
+          "heading": "Väder och när du ska åka",
+          "body": [
+            "Räkna med varma dagar och svala nätter på sommaren, och frost utanför sommaren. DOC säger att temperaturen kan nå 30 grader, att stora delar av leden har lite skydd och att det kan blåsa kraftigt när som helst på året.",
+            "Central Otago är torrt och halvtorrt, men Trust noterar att frosten kan sträcka sig in på våren och börja igen sent på hösten. Cyklar du i februari och mars bör du packa för både värme och ett kallt tält. På vintern ska du kolla att din campingplats och dina matställen har öppet innan du ger dig av."
+          ],
+          "tips": [
+            "Upp till 30 grader på sommaren",
+            "Frost på våren och sent på hösten",
+            "Kolla om något är stängt på vintern"
+          ]
+        },
+        {
+          "heading": "Planera nätterna längs leden i KiwiCamping",
+          "body": [
+            "KiwiCamping visar holiday parks, campingplatser och områden för <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> runt Central Otago, så att du ser vad som finns nära varje kvällsstopp. Spara de campingplatser du vill ha, lägg dem i en resa i den ordning du cyklar med datum och anteckningar, och kolla prognosen för var och en. Avstånden mellan stoppen i appen är inte avstånd längs leden, så använd tabellen ovan för cykelturen.",
+            "Ledens underlag, avstängningar och campingpriser ändras, så kolla Trail Trusts sida om ledförhållanden och bekräfta med varje camping. Det är en iPhone-app."
+          ],
+          "tips": [
+            "Stopp i den ordning du cyklar",
+            "Prognos för varje natt",
+            "Kolla ledförhållandena"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Får man campa längs Otago Central Rail Trail?",
+          "Ja. DOC listar två enkla campingplatser med toaletter längs leden, en mellan Daisybank och Tiroiti och en mellan Waipiata och Kokonga, plus campingplatser i Middlemarch, Ranfurly, Omakau, Alexandra och Clyde. De två platserna vid leden går inte att nå med fordon."
+        ],
+        [
+          "Hur lång är Otago Central Rail Trail?",
+          "152 km mellan Clyde och Middlemarch, enligt Trusts avstånd för de olika avsnitten. De flesta cyklister tar 3 till 5 dagar, och som vandrare bör du räkna med minst 6."
+        ],
+        [
+          "Var börjar och slutar Otago Rail Trail?",
+          "Vid Clyde och Middlemarch, och du kan cykla den åt endera hållet eller ta ett enda avsnitt. Starten i Clyde ligger vid hörnet av Springvale Road och huvudvägen, och den i Middlemarch ligger 400 m norr om järnvägsstationen."
+        ],
+        [
+          "Är hundar tillåtna på Otago Rail Trail?",
+          "Ja, kopplade och under kontroll, eftersom stora delar av leden går över betesmark. Campingplatserna har egna regler: Clyde Holiday Park tar inga husdjur, och Omakau Domain tillåter kopplade hundar på området men inte i stugorna."
+        ],
+        [
+          "Är Otago Rail Trail svår?",
+          "Det är en lätt tur på packat grus med järnvägens lutningar, även om avståndet, solen och vinden gör vissa dagar långa. Elassisterade cyklar på upp till 300 watt är tillåtna."
+        ],
+        [
+          "När är det bäst att cykla den?",
+          "De flesta cyklar mellan september och maj. Leden är öppen hela året, men vintrarna är kalla och en del verksamheter längs leden stänger de månaderna."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Otago Central Rail Trail"
+        },
+        {
+          "label": "Rail Trail Trust: vanliga frågor"
+        },
+        {
+          "label": "Rail Trail Trust: avstånd och tid"
+        },
+        {
+          "label": "Rail Trail Trust: väder och ledförhållanden"
+        },
+        {
+          "label": "Rail Trail Trust: ledkarta"
+        },
+        {
+          "label": "Rail Trail Trust: transport och andra tjänster"
+        },
+        {
+          "label": "Clyde Holiday Park"
+        },
+        {
+          "label": "Alexandra Tourist Park: boende och priser"
+        },
+        {
+          "label": "Alexandra Holiday Park"
+        },
+        {
+          "label": "Omakau Domain Camping Ground: bokning"
+        },
+        {
+          "label": "Ranfurly Holiday Park: bokning online"
+        },
+        {
+          "label": "Middlemarch Holiday Park: faciliteter"
+        },
+        {
+          "label": "Naseby Holiday Park: boende"
+        },
+        {
+          "label": "DOC: campingplatsen St Bathans Domain"
+        },
+        {
+          "label": "OSRM-rutter på OpenStreetMap-data (beräknade 23 december 2026)"
         }
       ]
     }

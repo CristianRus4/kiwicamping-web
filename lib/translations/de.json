@@ -361,7 +361,9 @@
     "queen-charlotte-track-camping": "Markiere vor der Abfahrt in Picton dein Boot und jeden Campingplatz als Stopps in der <a>KiwiCamping-App</a>, mit den Buchungsnummern in den Notizen.",
     "fishing-licence-camping-new-zealand": "Finde auf der Karte in der <a>KiwiCamping-App</a> einen Campingplatz an deinem Forellengewässer oder Brandungsstrand und speichere ihn mit den Terminen deines Scheins in den Notizen.",
     "car-hire-new-zealand": "Sobald das Auto gebucht ist, zeigt dir die <a>KiwiCamping-App</a> DOC-Campingplätze und Holiday Parks entlang deiner Route, damit du weißt, wo jede Nacht das Zelt steht.",
-    "esim-sim-card-phone-coverage-new-zealand-camping": "Speichere deine nächsten Camps in der <a>KiwiCamping-App</a>, bevor das Signal abbricht, damit die wichtigsten Angaben auch ohne Empfang lesbar bleiben."
+    "esim-sim-card-phone-coverage-new-zealand-camping": "Speichere deine nächsten Camps in der <a>KiwiCamping-App</a>, bevor das Signal abbricht, damit die wichtigsten Angaben auch ohne Empfang lesbar bleiben.",
+    "holiday-park-cabins-new-zealand": "Bevor du ein Dach für die Nacht buchst, zeigt dir die <a>KiwiCamping-App</a>, welche Holiday Parks an deiner Route liegen und wo du sonst in der Nähe übernachten kannst.",
+    "otago-central-rail-trail-camping": "Bevor du die Packtaschen belädst, kannst du mit der <a>KiwiCamping-App</a> die Campingplätze nahe dem Stopp jeder Nacht markieren und an jedem die Vorhersage sehen."
   },
   "pages": {
     "support": {
@@ -49533,6 +49535,549 @@
         },
         {
           "label": "DOC: Campingplatz Peel Forest"
+        }
+      ]
+    },
+    "holiday-park-cabins-new-zealand": {
+      "title": "Cabins im Holiday Park in Neuseeland 2027: Arten, Preise, Packliste",
+      "description": "Eine einfache Cabin im Holiday Park für zwei kostete im Herbst 2027 an sechs Parks in Neuseeland 97 NZD bis 215 NZD pro Nacht. Cabins mit Küche oder eigenem Bad, Bettwäsche, Hunde und Stornierung.",
+      "region": "Neuseeland",
+      "imageAlt": "Eine Reihe aus drei kleinen olivgrünen Cabins mit gemeinsamer Veranda, Gartenstühlen und Kiesauffahrt im Reefton Motor Camp, vor hohen dunklen Nadelbäumen",
+      "intro": "Eine einfache Cabin im Holiday Park in Neuseeland ist ein privater Raum mit Betten, Gemeinschaftsküche und Gemeinschaftsduschen. Für zwei Erwachsene kostete sie an einem Wochentag im Herbst 2027 von 97 NZD im Taupō DeBretts bis etwa 215 NZD in Wānaka und Tekapō. Mehr zahlst du für eine Cabin mit Küche, wenn du drinnen kochen willst, oder für eine mit eigenem Bad, wenn du nachts nicht zum Sanitärgebäude laufen willst. Unten findest du Preise mit Datum aus sieben Orten, was jede Cabin-Art enthält, was du einpacken solltest und die Regeln zu Hunden, Rauchen und Stornieren.",
+      "sections": [
+        {
+          "heading": "Welche Cabin du buchen solltest",
+          "body": [
+            "Buch eine Standard-Cabin für eine günstige, trockene Nacht, eine Cabin mit Küche für Familien oder längere Aufenthalte und eine Cabin oder Unit mit eigenem Bad, wenn nachts jemand rausmuss. Die Parks verwenden diese Bezeichnungen nicht einheitlich, lies also die Ausstattungsliste unter dem Namen, bevor du zahlst.",
+            "Eine Standard- oder Basic-Cabin hat Betten und meist eine Heizung, manchmal auch Kühlschrank, Wasserkocher und Toaster. Du kochst in der Campingküche und duschst im Sanitärgebäude. Die Größen unterscheiden sich stark: Die Standard-Cabin im Taupō DeBretts hat ein Einzelbett und ein Etagenbett, während der Rotorua Thermal <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> einfache Cabins für bis zu sechs Personen hat.",
+            "Eine Cabin mit Küche bietet zusätzlich eine eigene Kochecke, nutzt aber weiter das Gemeinschaftsbad. Eine Cabin mit eigenem Bad hat zusätzlich Dusche und Toilette. Darüber liegen Units und Motels mit Bad und Küche oder Kochnische, deren Preise eher bei einem Motel als bei einem Campingplatz liegen."
+          ],
+          "tips": [
+            "Standard: Betten, Gemeinschaftsküche und -bad",
+            "Küche: Kochutensilien, Gemeinschaftsbad",
+            "Cabin mit Bad oder Unit: eigenes Bad"
+          ]
+        },
+        {
+          "heading": "Was eine Cabin für zwei kostet",
+          "body": [
+            "Rechne in der Zwischensaison mit etwa 100 NZD bis 215 NZD für eine einfache Cabin für zwei, mit Küche oder Bad mehr. Die Tabelle vergleicht je einen Park in sieben Orten. Nutze sie also, um ein Angebot einzuordnen, nicht als Landesdurchschnitt.",
+            "Sieh den Grundpreis auf der Cabin-Seite eines Parks als Ausgangspunkt. Rotorua Thermal führt die Blockhaus-Cabin mit eigenem Bad und Kochnische ab einem Grundpreis von 150 NZD, auf der Buchungsseite standen für den 16. März 2027 aber 235 NZD. Für mehr als zwei Personen kommt meist ein Aufpreis dazu, und mit einer TOP 10 Club Karte (55 NZD für zwei Jahre) gibt es 10 % Rabatt auf Unterkünfte in TOP 10 Parks."
+          ],
+          "tips": [
+            "Preis für das eigene Datum prüfen",
+            "Zusätzliche Gäste kosten meist extra",
+            "Im Hochsommer kostet es mehr"
+          ],
+          "table": {
+            "caption": "Preis pro Nacht für zwei Erwachsene am Dienstag, 16. März 2027, laut Buchungsseite des jeweiligen Parks, abgerufen am 23. Dezember 2026. Für Rotorua sind die Grundpreise von den Cabin-Seiten des Parks angegeben, für Tekapō gilt Dienstag, 18. Mai 2027. Die Preise ändern sich mit Datum und Nachfrage.",
+            "head": [
+              "Holiday Park und Ort",
+              "Einfache Cabin",
+              "Cabin mit Küche",
+              "Eigenes Bad"
+            ],
+            "rows": [
+              [
+                "Taupō DeBretts, Taupō",
+                "97 NZD",
+                "150 NZD",
+                "Motel mit einem Schlafzimmer 280 NZD"
+              ],
+              [
+                "Rotorua Thermal, Rotorua",
+                "110 NZD bis 145 NZD",
+                "130 NZD",
+                "Cabin mit eigenem Bad 150 NZD bis 185 NZD"
+              ],
+              [
+                "Tāhuna Beach, Nelson",
+                "135 NZD bis 146 NZD",
+                "192 NZD",
+                "Motel-Units, separat bepreist"
+              ],
+              [
+                "Kaikōura TOP 10, Kaikōura",
+                "150 NZD bis 155 NZD",
+                "Hier ohne Preis",
+                "Standard-Unit 207 NZD"
+              ],
+              [
+                "Tasman, Wānaka",
+                "175 NZD bis 215 NZD",
+                "Hier ohne Preis",
+                "Self-contained-Studio 401 NZD"
+              ],
+              [
+                "Tasman, Hāhei Beach",
+                "Hier ohne Preis",
+                "200 NZD, für 4 Personen",
+                "Villen ab 470 NZD"
+              ],
+              [
+                "Lakes Edge, Tekapō",
+                "214 NZD",
+                "Hier ohne Preis",
+                "Cabin mit eigenem Bad 345 NZD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wo sich das Geld lohnt",
+          "body": [
+            "In Taupō und Rotorua waren die Nächte unter festem Dach hier am günstigsten, in Wānaka und Tekapō die einfachen Cabins am teuersten. Ein Paar mit kleinem Budget fährt am besten mit der Standard-Cabin im Taupō DeBretts für 97 NZD, dazu gibt es ermäßigten Eintritt in die DeBretts Hot Pools. In Tekapō vergleichst du besser den Preis eines Stellplatzes mit Strom oder eines Zeltplatzes, bevor du dich für eine Cabin entscheidest.",
+            "Für Familien ist eine Cabin mit Küche oft besser als zwei Motelzimmer. Die Cabin im Rotorua Thermal schläft vier, mit Bettwäsche und Handtüchern, und der Park hat kostenlose heiße Becken. Tāhuna Beach in Nelson hat eine für fünf nahe dem Tāhunanui Beach, und die Küstencabin mit Küche in Hāhei (Coromandel) schläft vier. Unser Ratgeber zu Holiday Parks für Familien vergleicht Spielplätze und Pools, und der <a data-guide=\"holiday-park-prices-new-zealand-2026\">Ratgeber zu Holiday-Park-Preisen</a> behandelt Zelt- und Stellplätze mit Strom, falls eine Cabin mehr ist, als du brauchst."
+          ],
+          "tips": [
+            "Am günstigsten hier: Taupō und Rotorua",
+            "Familien: Cabins mit Küche",
+            "Tekapō: mehr Budget einplanen"
+          ]
+        },
+        {
+          "heading": "Bettwäsche, Handtücher und was du mitbringen solltest",
+          "body": [
+            "Bring ein eigenes Handtuch mit und prüf, ob die Cabin Töpfe hat, denn in diesen beiden Punkten unterscheiden sich die Cabins am meisten. Laken und Bettdecken sind oft dabei, aber Hampshire <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Parks</a> weist darauf hin, dass bei manchen Unterkünften keine Bettwäsche enthalten ist, und vermietet sie zusätzlich.",
+            "Im Lakes Edge in Tekapō gehören zu den Standard-Cabins Laken, Bettdecken, Handtücher, einfaches Besteck, Geschirr, Töpfe und Pfannen sowie zwei kostenlose Grills. Glendhu Bay bei Wānaka enthält Bettwäsche, aber keine Handtücher. Diese kosten je 5 NZD. Dazu vermietet der Park eine Box mit Küchenausrüstung für 10 NZD für zwei Personen oder 20 NZD für vier. Die einfachen Cabins in Tāhuna Beach enthalten Bettwäsche und Handtücher, Koch- und Essgeschirr bringst du aber selbst mit oder fragst an der Rezeption nach einem Küchenpaket.",
+            "Takapuna Beach Holiday Park in Auckland gibt an, dass die gemütliche Cabin für zwei Personen Bettwäsche und Handtücher hat, Koch- und Essgeschirr bringst du selbst mit. Pack Flip-Flops für das Duschhaus, eine Taschenlampe für den Weg, eine Tüte für nasse Kleidung und ein eigenes Geschirrtuch ein. Ein Schlafsack ist ein nützlicher Ersatz, wenn das Angebot nicht sagt, dass Bettwäsche enthalten ist."
+          ],
+          "tips": [
+            "Handtuch, wenn nicht im Angebot enthalten",
+            "Töpfe und Besteck oder eine gemietete Küchenbox",
+            "Flip-Flops und Taschenlampe"
+          ]
+        },
+        {
+          "heading": "Kochen, Heizen und Hausregeln",
+          "body": [
+            "Koch in der Campingküche oder mit den Geräten der Cabin und lass den Gaskocher draußen. WorkSafe empfiehlt, Campinggeräte möglichst im Freien und nie in engen Räumen zu benutzen, weil Kocher und Lampen ohne Lüftung Kohlenmonoxid abgeben können, das geruchlos ist.",
+            "Geh davon aus, dass in jeder Cabin Rauchen und Dampfen verboten ist. Hampshire <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Parks</a> berechnet mindestens 200 NZD Reinigungsgebühr, wenn Spuren von Rauch oder von einem Haustier gefunden werden, wo Haustiere nicht erlaubt sind. Tāhuna Beach bittet Gäste außerdem, in den Units und Gemeinschaftsküchen keine stark riechenden Speisen zu kochen.",
+            "Der Check-in ist meist ab 14 Uhr und der Check-out bis 10 Uhr. So gilt es in Tāhuna Beach und in den meisten Hampshire Parks, wo er in Queenstown und Taupō erst um 15 Uhr beginnt. Tāhuna Beach verlangt außerdem, dass jede Buchung von einer Person ab 18 Jahren gemacht wird."
+          ],
+          "tips": [
+            "Gaskocher bleiben draußen",
+            "Drinnen nicht rauchen oder dampfen",
+            "Check-in ab 14 Uhr, Check-out bis 10 Uhr"
+          ]
+        },
+        {
+          "heading": "Hunde und Cabins",
+          "body": [
+            "Plane ein, den Hund nicht in der Cabin unterzubringen. Lakes Edge in Tekapō erlaubt keine Hunde in den Unterkünften, sagt, dass sie auch nicht im Auto bleiben dürfen, und nimmt vom 15. Dezember bis 15. Januar gar keine Hunde auf. Creeksyde in Queenstown heißt Haustiere auf den Stellplätzen nach Ermessen der Leitung willkommen, aber in keiner Unit, mit 150 NZD Dekontaminationsgebühr, falls doch eines hineinkommt.",
+            "Tāhuna Beach nimmt Haustiere vom 1. Februar bis 19. Dezember auf den Stellplätzen mit Strom in der Green Zone und in bestimmten Motel-Units auf, nicht in Cabins, und Taupō DeBretts erlaubt sie auf Stellplätzen außerhalb der Hochsaison und der Feiertage. Ruf vor der Buchung an und lies unseren Ratgeber zum <a data-guide=\"dogs-camping-new-zealand\">Camping mit Hund</a> für die allgemeinen Regeln."
+          ],
+          "tips": [
+            "Drinnen selten erlaubt",
+            "Sommerverbote sind häufig",
+            "Vorher im Holiday Park anrufen"
+          ]
+        },
+        {
+          "heading": "Buchen und stornieren",
+          "body": [
+            "Buch Cabins für Sommer, lange Wochenenden und Schulferien schon Monate im Voraus und lies die Stornoregeln, bevor du die Anzahlung leistest. Auch der Herbst ist keine sichere Sache: Am 23. Dezember 2026 zeigte Lakes Edge für den 16. März 2027 schon keine freie Cabin mehr.",
+            "Manche Cabins haben einen Mindestaufenthalt, etwa die zwei Nächte, die Lakes Edge für die neueren Hütten an manchen Terminen verlangt. Die Regeln unten zeigen beispielhaft, wie unterschiedlich Parks mit Planänderungen umgehen, und bei einer Buchung über Dritte können eigene Bedingungen gelten."
+          ],
+          "tips": [
+            "Hochsaison-Termine früh buchen",
+            "Auf Mindestaufenthalte achten",
+            "Letzten Tag der kostenlosen Stornierung notieren"
+          ],
+          "table": {
+            "caption": "Stornobedingungen auf der Website des jeweiligen Parks, abgerufen am 23. Dezember 2026.",
+            "head": [
+              "Holiday Park",
+              "Kostenlos oder günstig bis",
+              "Späte Stornierung"
+            ],
+            "rows": [
+              [
+                "Tāhuna Beach, Nelson, 26. Dezember bis 9. Januar",
+                "30 Tage vorher",
+                "Gebühr für eine Nacht"
+              ],
+              [
+                "Tāhuna Beach, andere Termine",
+                "3 Tage vorher",
+                "Gebühr für eine Nacht"
+              ],
+              [
+                "Lakes Edge, Tekapō",
+                "48 Stunden vorher",
+                "100 % der Buchung"
+              ],
+              [
+                "Hampshire Holiday Parks, Hoch- und Spitzensaison",
+                "15 Tage vorher, abzüglich 25 NZD",
+                "Voller Tarif innerhalb von 14 Tagen"
+              ],
+              [
+                "Hampshire Holiday Parks, Nebensaison und Zwischensaison",
+                "6 Tage vorher, abzüglich 25 NZD",
+                "Voller Tarif innerhalb von 5 Tagen"
+              ],
+              [
+                "Creeksyde, Queenstown",
+                "14 Tage vorher, abzüglich 50 NZD",
+                "Erste Nacht, oder der gesamte Betrag innerhalb von 72 Stunden"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Cabin, Motel, DOC-Cabin oder Zelt",
+          "body": [
+            "Wähl eine Cabin im <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, wenn der Wetterbericht nass ist, das Zelt durchnässt ist oder du ohne Zelt reist, und ein Motel, wenn ein eigenes Bad wichtiger ist als der Preis. Bei langem Regen rettet oft eine Cabin-Nacht zum Trocknen der Ausrüstung die Reise, wie unser Ratgeber zum Camping bei Regen erklärt.",
+            "DOC (Department of Conservation, Neuseelands Naturschutzbehörde) hat an schönen Orten auch private Lodges, Cabins und Ferienhäuschen, erreichbar mit dem Fahrzeug, per Boot oder zu Fuß auf kurzem Weg. Sie passen zu Familien und Gruppen, die Ruhe wichtiger finden als eine Campingküche. Einen breiteren Vergleich von Hostels, Motels und Hotels findest du in unserem <a data-guide=\"accommodation-costs-new-zealand-2026\">Ratgeber zu Unterkunftskosten</a>."
+          ],
+          "tips": [
+            "Cabin für eine nasse Nacht",
+            "Motel für ein eigenes Bad",
+            "DOC-Cabins für Ruhe und Gruppen"
+          ]
+        },
+        {
+          "heading": "Cabin-Nächte in KiwiCamping planen",
+          "body": [
+            "KiwiCamping zeigt Holiday Parks neben <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-Campingplätzen</a> und Hütten auf der Karte, so siehst du, welche Orte auf deiner Route einen Park mit Cabins haben und was es sonst in der Nähe gibt. Speichere einen Park für die Nächte, in denen du wahrscheinlich ein Dach willst, füge ihn einer Reise mit Datum und Notizen hinzu und prüf an jedem Stopp den Wetterbericht, bevor du dich zwischen Cabin und Zelt entscheidest.",
+            "Preise und Verfügbarkeit von Cabins ändern sich täglich, bestätige beides deshalb beim Buchen direkt beim Park. Es ist eine iPhone-App."
+          ],
+          "tips": [
+            "Pro Region eine Cabin als Reserve speichern",
+            "An jedem Stopp den Wetterbericht prüfen",
+            "Beim Holiday Park buchen"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Was kostet eine Cabin im Holiday Park in Neuseeland?",
+          "Für zwei Erwachsene an einem Wochentag im Herbst 2027 kosteten einfache Cabins in den genannten Parks von 97 NZD im Taupō DeBretts bis 215 NZD bei Tasman in Wānaka. Cabins mit Küche kosteten 130 NZD bis 200 NZD und Cabins mit eigenem Bad 150 NZD bis 345 NZD. Im Sommer, an Wochenenden und in den Schulferien kann es mehr kosten."
+        ],
+        [
+          "Was ist eine Cabin mit Küche?",
+          "Eine Cabin mit eigener Kochecke, meist mit Kühlschrank, Kochplatte, Wasserkocher, Toaster und Utensilien, während Dusche und Toilette weiter im Gemeinschaftsgebäude des Parks liegen. Lies das Angebot genau, denn die Ausstattung der Küche ist von Park zu Park verschieden."
+        ],
+        [
+          "Haben Cabins im Holiday Park Bettwäsche und Handtücher?",
+          "Viele enthalten Laken und Bettdecken, bei den Handtüchern gibt es Unterschiede. Lakes Edge in Tekapō und Tāhuna Beach in Nelson enthalten in den oben beschriebenen Cabins Handtücher, während Glendhu Bay bei Wānaka Bettwäsche enthält und Handtücher für je 5 NZD vermietet."
+        ],
+        [
+          "Darf ich meinen Hund in eine Cabin im Holiday Park mitnehmen?",
+          "Plane besser ohne Hund. Lakes Edge und Creeksyde in Queenstown erlauben keine Hunde in den Unterkünften, und Tāhuna Beach beschränkt Haustiere vom 1. Februar bis 19. Dezember auf bestimmte Stellplätze mit Strom und Motel-Units."
+        ],
+        [
+          "Was ist der Unterschied zwischen einer Cabin und einer Motel-Unit?",
+          "Eine einfache Cabin hat Betten und schickt dich zu Gemeinschaftsküche und -bad. Eine Motel-Unit hat ein eigenes Bad und meist Küche oder Kochnische und kostet mehr: Im Taupō DeBretts kostete eine Standard-Cabin in derselben Nacht 97 NZD und ein Motel mit einem Schlafzimmer 280 NZD."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Taupō DeBretts: Cabins und Onlinebuchung"
+        },
+        {
+          "label": "Rotorua Thermal Holiday Park: Cabins mit Küche"
+        },
+        {
+          "label": "Rotorua Thermal Holiday Park: einfache Cabins"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: Cabins"
+        },
+        {
+          "label": "Tāhuna Beach Holiday Park: Geschäftsbedingungen"
+        },
+        {
+          "label": "Kaikōura TOP 10: Onlinebuchung"
+        },
+        {
+          "label": "Hampshire Holiday Parks: Geschäftsbedingungen"
+        },
+        {
+          "label": "Tasman Holiday Parks, Wānaka: Onlinebuchung"
+        },
+        {
+          "label": "Tasman Holiday Parks, Hāhei Beach: Onlinebuchung"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapō: Standard-Cabins"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapō: Onlinebuchung"
+        },
+        {
+          "label": "Glendhu Bay Hampshire Holiday Park"
+        },
+        {
+          "label": "Takapuna Beach Holiday Park: gemütliche Cabin"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde: Unterkünfte"
+        },
+        {
+          "label": "WorkSafe: Campinggeräte"
+        },
+        {
+          "label": "DOC: in einer Lodge, Cabin oder einem Ferienhäuschen übernachten"
+        }
+      ]
+    },
+    "otago-central-rail-trail-camping": {
+      "title": "Otago Central Rail Trail Camping 2027: Campingplätze, Preise, Zeltplan",
+      "description": "Auf dem Otago Central Rail Trail kannst du campen: zwei einfache Plätze am Weg und Campingplätze in fünf Orten. Preise für Zelt und Ferienhäuschen, Distanzen und ein 4-Tage-Plan für 152 km.",
+      "region": "Otago",
+      "imageAlt": "Der Poolburn Viaduct auf dem Otago Central Rail Trail, eine lange rote Stahlfachwerkbrücke auf hohen Steinpfeilern über einer felsigen Schlucht unter blauem Himmel mit weißen Wolken",
+      "intro": "Du kannst die ganze Strecke über den Otago Central Rail Trail campen: auf Campingplätzen in Clyde, Alexandra, Omakau, Ranfurly und Middlemarch und an zwei einfachen Plätzen am Weg bei Waipiata und Daisybank. Der Trail ist 152 km lang und führt von Clyde nach Middlemarch, die Fahrt ist kostenlos, und die meisten Radfahrer brauchen 3 bis 5 Tage. Besonders planen musst du die 55 km zwischen Omakau und Ranfurly: Auf der Trail-Karte stehen dort Unterkünfte, aber kein Campingplatz.",
+      "sections": [
+        {
+          "heading": "Wo du am Trail campen kannst",
+          "body": [
+            "Campe in einem der fünf Orte am Trail, wenn du Dusche und Küche willst, oder an einem der beiden einfachen Plätze, wenn du nachts den Trail für dich haben willst. DOC (Department of Conservation, Neuseelands Naturschutzbehörde) beschreibt beide einfachen Plätze mit Toiletten: Einer liegt zwischen Waipiata und Kokonga, der andere zwischen Daisybank und Tiroiti.",
+            "Die Plätze am Weg bedeuten Camping, bei dem du alles selbst trägst. Laut Trail Trust sind sie für Radfahrer und Wanderer gedacht und mit dem Fahrzeug nicht erreichbar, du kannst dein Gepäck also nicht mit dem Auto hinbringen. Flaschen in der Stadt füllen, eigenes Toilettenpapier mitbringen, Müll wieder mitnehmen und kein offenes Feuer machen."
+          ],
+          "tips": [
+            "Orte: Duschen und Küchen",
+            "Plätze am Weg: Toiletten, keine Zufahrt mit Fahrzeug",
+            "Kein offenes Feuer auf dem Trail"
+          ]
+        },
+        {
+          "heading": "Campingplätze und Preise",
+          "body": [
+            "Rechne mit etwa 20 NZD bis 45 NZD für einen Zeltplatz und 55 NZD bis 75 NZD für ein einfaches Ferienhäuschen für zwei, wo Preise veröffentlicht sind. Clyde und Middlemarch nennen Preise auf Anfrage.",
+            "Die Bettwäsche ist der Haken für alle, die mit leichtem Gepäck fahren. In Ranfurly kannst du Bettwäsche und Handtücher für 15 NZD pro Person und Nacht mieten, Clyde stellt nur ein Unterlaken und ein Kissen, und die Standard-Ferienhäuschen im Alexandra Tourist Park haben weder Bettwäsche noch Handtücher noch Kochausrüstung. Middlemarch gibt an, dass die Ferienhäuschen komplett mit Bettwäsche und Handtüchern ausgestattet sind.",
+            "In Alexandra hat auch der viel größere Alexandra <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> Zeltplätze, Stellplätze mit Strom und Ferienhäuschen. Frag dort nach dem Preis, wenn der Tourist Park voll oder geschlossen ist."
+          ],
+          "tips": [
+            "Zelt für zwei: etwa 20 NZD bis 45 NZD",
+            "Bettwäsche vor dem Buchen prüfen",
+            "Alexandra Tourist Park ist im Mai und Juni geschlossen"
+          ],
+          "table": {
+            "caption": "Preise für zwei, sofern nicht anders angegeben, laut Website oder Buchungsseite des jeweiligen Campingplatzes, abgerufen am 23. Dezember 2026. Für Ranfurly gilt Dienstag, 16. März 2027. Vor der Fahrt bestätigen lassen.",
+            "head": [
+              "Campingplatz",
+              "Zeltplatz",
+              "Ferienhäuschen",
+              "Gut zu wissen"
+            ],
+            "rows": [
+              [
+                "Clyde Holiday Park",
+                "Preis auf Anfrage per E-Mail",
+                "Einfache Ferienhäuschen, Preis auf Anfrage per E-Mail",
+                "Duschen 2 NZD, keine Haustiere"
+              ],
+              [
+                "Alexandra Tourist Park",
+                "44 NZD (22 NZD pro Erwachsener)",
+                "Standard-Ferienhäuschen 60 NZD",
+                "250 m vom Trail, im Mai und Juni geschlossen"
+              ],
+              [
+                "Omakau Domain Camping Ground",
+                "Ab 20 NZD, nachfragen, ob pro Person",
+                "Ab 55 NZD, nachfragen, ob pro Person",
+                "300 m vom Trail, Duschen ab 3 NZD"
+              ],
+              [
+                "Ranfurly Holiday Park",
+                "40 NZD",
+                "75 NZD",
+                "500 m vom Ortszentrum"
+              ],
+              [
+                "Middlemarch Holiday Park",
+                "Beim Park nachfragen",
+                "Beim Park nachfragen",
+                "Ferienhäuschen mit Bettwäsche und Handtüchern"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Distanzen zwischen den Orten mit Camping",
+          "body": [
+            "Plane die Nächte rund um Omakau und Ranfurly, denn die Lücke dazwischen ist der längste Abschnitt ohne Campingplatz. Die Zeiten unten sind Schätzungen des Trust bei etwa 10 km pro Stunde mit dem Rad und 4 bis 6 km pro Stunde zu Fuß, rechne also Zeit für Fotos, Tunnel und Gegenwind dazu.",
+            "Wanderer schaffen Omakau bis Ranfurly nicht bequem an einem Tag. Teile die Strecke in Lauder, Oturehua oder Wedderburn, wo es Unterkünfte gibt, und buche dort eine Unterkunft, oder organisiere einen Shuttle von und zu einem Campingplatz."
+          ],
+          "tips": [
+            "Längste Lücke: Omakau bis Ranfurly",
+            "Rad: etwa 10 km pro Stunde",
+            "Wanderer: mindestens 6 Tage einplanen"
+          ],
+          "table": {
+            "caption": "Trail-Abschnitte aus der Seite des Otago Central Rail Trail Trust zu Distanz und Zeit übernommen.",
+            "head": [
+              "Abschnitt",
+              "Distanz",
+              "Mit dem Rad",
+              "Zu Fuß"
+            ],
+            "rows": [
+              [
+                "Clyde–Alexandra",
+                "8 km",
+                "50 min",
+                "1 h 40"
+              ],
+              [
+                "Alexandra–Omakau",
+                "29 km",
+                "2 h 55",
+                "5 h 50"
+              ],
+              [
+                "Omakau–Ranfurly",
+                "55 km",
+                "4 h 35",
+                "9 h 10"
+              ],
+              [
+                "Ranfurly–Middlemarch",
+                "60 km",
+                "6 h 5",
+                "12 h 10"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ein Vier-Tage-Plan fürs Zelt",
+          "body": [
+            "Fahre in vier Tagen von Clyde nach Middlemarch, mit Übernachtungen in Omakau, Ranfurly und Daisybank. So lässt sich der Trail sinnvoll aufteilen, und du kannst die Richtung umdrehen, wenn die Vorhersage Rückenwind in der Gegenrichtung zeigt.",
+            "Tag eins führt von Clyde nach Omakau, 37 km, mit Zeit in Alexandra zum Essen. Tag zwei ist der große: 55 km durch die Tunnel und über die Viadukte der Poolburn Gorge und über den höchsten Punkt des Trails bei Wedderburn nach Ranfurly. Tag drei ist kurz, etwa 26 km an Waipiata und Kokonga vorbei bis zum einfachen Platz hinter Daisybank. Tag vier sind die letzten rund 34 km durch den Prices Creek Tunnel und über Hyde nach Middlemarch.",
+            "Wenn 55 km mit beladenem Rad zu viel sind, schick das Campingzeug per Gepäcktransfer voraus oder schlaf eine Nacht in einem Bett in Lauder oder Oturehua. Der Trail Trust listet Shuttle-Anbieter auf, die Gepäck und Radfahrer befördern."
+          ],
+          "tips": [
+            "Nächte: Omakau, Ranfurly, Daisybank",
+            "Tag zwei hat 55 km",
+            "Gepäcktransfer erleichtert die Last"
+          ]
+        },
+        {
+          "heading": "Mit Campervan oder Auto",
+          "body": [
+            "Nimm dir einen Ort am Trail als Basis, radle eine Strecke und lass dich per Shuttle zurück zu deinem Fahrzeug bringen. Alexandra, Omakau und Ranfurly eignen sich dafür, und an vielen Bahnhofsstandorten gibt es Parkplätze, auf eigenes Risiko.",
+            "Auf der Straße ist Clyde etwa 84 km und 1 h 10 von Queenstown entfernt, Middlemarch etwa 78 km und 1 h 5 von Dunedin, und die beiden Enden liegen etwa 150 km und 2 h auseinander, jeweils mit dem Auto. Plane im Campervan mehr Zeit ein. Unser <a data-guide=\"dunedin-to-queenstown-drive-guide\">Ratgeber Dunedin–Queenstown</a> beschreibt die Straße durch das Trail-Gebiet.",
+            "Zwei Abstecher eignen sich gut für Ruhenächte. Der Naseby Holiday Park liegt etwa 14 km von Ranfurly entfernt, mit Stellplätzen mit Strom ab 44 NZD, Stellplätzen ohne Strom ab 40 NZD und Ferienhäuschen ab 75 NZD für zwei. Der DOC-Campingplatz St Bathans Domain, etwa 34 km von Omakau, ist kostenlos, mit 9 Zeltplätzen, ohne Buchung und mit Feuerverbot zu jeder Zeit. Anderswo gelten die Regeln der Gemeinde: siehe unseren <a data-guide=\"freedom-camping-tent-new-zealand\">Ratgeber zum Freedom Camping mit Zelt</a>."
+          ],
+          "tips": [
+            "Eine Richtung radeln, per Shuttle zurück",
+            "Naseby: 14 km von Ranfurly",
+            "St Bathans: kostenlos und einfach"
+          ]
+        },
+        {
+          "heading": "Was du mitnehmen solltest",
+          "body": [
+            "Nimm Wasser, Sonnenschutz, eine warme Schicht, eine Regenjacke, eine Taschenlampe für die Tunnel und ein Reparaturset fürs Rad mit. Wasserhähne gibt es an den Bahnhofsstandorten in Ranfurly und Oturehua und am Picknicktisch in Hyde, und in manchen Orten wird das Wasser im Sommer eingeschränkt.",
+            "Der Handyempfang ist auf großen Teilen des Trails gut, aber schwach oder fehlt in der Poolburn Gorge und zwischen Daisybank und Hyde, nahe dem Zeltbereich bei Daisybank. Sag jemandem Bescheid, was du vorhast, und speichere die Karte vor dem Start. Zwischen Hyde und Middlemarch gibt es weder Läden noch Unterkünfte, kauf also Abendessen und Frühstück vor der letzten Nacht am Weg.",
+            "Für die Zeltnächte gehören auch ein frostfester Schlafsack, eine Matte und ein Kocher auf die Packliste. Alles Weitere steht in unserer <a data-guide=\"new-zealand-camping-packing-list\">Packliste fürs Camping in Neuseeland</a>."
+          ],
+          "tips": [
+            "In jedem Ort Flaschen füllen",
+            "Taschenlampe für die Tunnel",
+            "Essen vor dem ruhigen Abschnitt kaufen"
+          ]
+        },
+        {
+          "heading": "Wetter und beste Reisezeit",
+          "body": [
+            "Im Sommer sind heiße Tage und kühle Nächte zu erwarten, außerhalb davon Frost. Laut DOC können die Temperaturen 30 Grad erreichen, an großen Teilen des Trails gibt es kaum Schutz, und starker Wind kann zu jeder Jahreszeit aufkommen.",
+            "Central Otago ist trocken und halbtrocken, doch laut Trust kann Frost bis in den Frühling reichen und im späten Herbst wieder einsetzen. Wer im Februar und März fährt, sollte sich auf Hitze und ein kaltes Zelt einstellen. Prüfe im Winter vor dem Start, ob Campingplatz und Verpflegungsstopps geöffnet sind."
+          ],
+          "tips": [
+            "Bis zu 30 Grad im Sommer",
+            "Frost im Frühling und späten Herbst",
+            "Auf Wintersperren achten"
+          ]
+        },
+        {
+          "heading": "Die Nächte am Rail Trail in KiwiCamping planen",
+          "body": [
+            "KiwiCamping zeigt Holiday Parks, Campingplätze und Gebiete für <a data-guide=\"freedom-camping-new-zealand-guide\">Freedom Camping</a> rund um Central Otago, damit du siehst, was nahe dem Stopp jeder Nacht liegt. Speichere die gewünschten Campingplätze, leg sie in der Reihenfolge der Fahrt mit Daten und Notizen in einer Reise ab und prüf an jedem die Vorhersage. Die Distanzen zwischen den Stopps in der App sind keine Trail-Distanzen, nutze für die Fahrt also die Tabelle oben.",
+            "Trail-Zustand, Sperrungen und Preise der Campingplätze ändern sich, schau also auf die Seite des Trail Trust zu den Trail-Bedingungen und bestätige alles beim jeweiligen Park. Es handelt sich um eine iPhone-App."
+          ],
+          "tips": [
+            "Stopps in Fahrtreihenfolge",
+            "Vorhersage für jede Nacht",
+            "Trail-Bedingungen prüfen"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kann man auf dem Otago Central Rail Trail campen?",
+          "Ja. DOC führt zwei einfache Campingbereiche mit Toiletten am Trail auf, einen zwischen Daisybank und Tiroiti und einen zwischen Waipiata und Kokonga, dazu Campingplätze in Middlemarch, Ranfurly, Omakau, Alexandra und Clyde. Die beiden Plätze am Weg sind mit dem Fahrzeug nicht erreichbar."
+        ],
+        [
+          "Wie lang ist der Otago Central Rail Trail?",
+          "152 km zwischen Clyde und Middlemarch, nach den Abschnittsdistanzen des Trail Trust. Die meisten Radfahrer brauchen 3 bis 5 Tage, Wanderer sollten mindestens 6 einplanen."
+        ],
+        [
+          "Wo beginnt und endet der Otago Rail Trail?",
+          "In Clyde und Middlemarch, und du kannst ihn in beiden Richtungen fahren oder nur einen Abschnitt machen. Der Start in Clyde liegt an der Ecke Springvale Road und Highway, der in Middlemarch 400 m nördlich vom Bahnhof."
+        ],
+        [
+          "Sind Hunde auf dem Otago Rail Trail erlaubt?",
+          "Ja, an der Leine und unter Kontrolle, weil der Trail großteils über Weideland führt. Die Campingplätze haben eigene Regeln: Im Clyde Holiday Park sind keine Haustiere erlaubt, und auf der Omakau Domain sind Hunde an der Leine auf dem Gelände erlaubt, aber nicht in den Ferienhäuschen."
+        ],
+        [
+          "Ist der Otago Rail Trail schwer?",
+          "Es ist eine leichte Fahrt auf verdichtetem Schotter mit Eisenbahnsteigungen, auch wenn Distanz, Sonne und Wind manche Tage lang machen. Fahrräder mit Motorunterstützung bis 300 Watt sind erlaubt."
+        ],
+        [
+          "Wann ist die beste Reisezeit?",
+          "Die meisten fahren zwischen September und Mai. Der Trail ist ganzjährig offen, aber die Winter sind kalt, und einige Betriebe am Weg schließen in dieser Zeit."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Otago Central Rail Trail"
+        },
+        {
+          "label": "Rail Trail Trust: häufig gestellte Fragen"
+        },
+        {
+          "label": "Rail Trail Trust: Distanz und Zeit"
+        },
+        {
+          "label": "Rail Trail Trust: Wetter und Trail-Bedingungen"
+        },
+        {
+          "label": "Rail Trail Trust: Trail-Karte"
+        },
+        {
+          "label": "Rail Trail Trust: Transport und weitere Services"
+        },
+        {
+          "label": "Clyde Holiday Park"
+        },
+        {
+          "label": "Alexandra Tourist Park: Unterkünfte und Preise"
+        },
+        {
+          "label": "Alexandra Holiday Park"
+        },
+        {
+          "label": "Omakau Domain Camping Ground: Buchung"
+        },
+        {
+          "label": "Ranfurly Holiday Park: Online-Buchung"
+        },
+        {
+          "label": "Middlemarch Holiday Park: Ausstattung"
+        },
+        {
+          "label": "Naseby Holiday Park: Unterkünfte"
+        },
+        {
+          "label": "DOC: Campingplatz St Bathans Domain"
+        },
+        {
+          "label": "OSRM-Routenberechnung auf Basis von OpenStreetMap-Daten (berechnet am 23. Dezember 2026)"
         }
       ]
     }
