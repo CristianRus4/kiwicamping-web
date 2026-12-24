@@ -20,7 +20,7 @@ import { article as tekapoWanaka, faq as faqTekapoWanaka } from "@/lib/content/g
 import { article as rotoruaWellington, faq as faqRotoruaWellington } from "@/lib/content/gaps-rotorua-to-wellington-drive-guide";
 import { article as queenstownTeAnau, faq as faqQueenstownTeAnau } from "@/lib/content/gaps-queenstown-to-te-anau-drive-guide";
 
-const withFaq = (item: Article, faq: readonly (readonly [string, string])[]): Article => ({ ...item, faq: item.faq ?? faq });
+const withFaq = (item: Article, faq: Article["faq"]): Article => ({ ...item, faq: item.faq ?? faq });
 
 /**
  * Guides added from the gaps research of 22 December 2026, in publishing order:
