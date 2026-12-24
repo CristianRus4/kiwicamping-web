@@ -11,7 +11,7 @@ const s = (heading: string, body: string[], tips?: string[], table?: ArticleTabl
 export const faq = [
   ["Where is the best place to camp in Te Anau?", "To walk to the shops, Te Anau Top 10 or Tasman Holiday Parks, both within 500 m of the town centre. For the lake just across the road and a lower price, Te Anau Lakeview. For space and mountain views, Fiordland Great Views. For a quieter lake, Manapouri Holiday Park, about 20 minutes away."],
   ["How much does it cost to camp in Te Anau?", "For two adults on 16 February 2027, powered sites were $75 to $95 and unpowered sites $70 to $80 in town. Manapouri Holiday Park was $58 powered and $52 unpowered, DOC's Henry Creek is $36 and Lake Monowai is free."],
-  ["Is there free camping in Te Anau?", "No. The town and the DOC land beside it are closed to freedom camping. The nearest free DOC campsite in our table is at Lake Monowai, about 70 km away. Our freedom camping in Te Anau guide has the rules."],
+  ["Is there free camping in Te Anau?", "No. The town and the DOC land beside it are closed to freedom camping. The nearest free DOC campsite in our table is at Lake Monowai, about 70 km away."],
   ["Can you camp in Te Anau with a dog?", "Yes, with limits. Tasman Holiday Parks takes dogs on sites, Te Anau Top 10 takes them by arrangement outside blackout dates, and Te Anau Lakeview has a dog area but bans dogs from 20 December to 14 January. Dogs are not allowed at the Fiordland National Park campsites."],
   ["How many days do you need in Te Anau?", "Two or three nights. Give one full day to Milford Sound, one to the lake with the bird sanctuary, the glowworm caves or a Kepler Track day walk, and a third if you want Doubtful Sound from Manapouri."],
   ["Should you stay in Te Anau or Queenstown for Milford Sound?", "Te Anau. It is about 120 km from Milford Sound, against about 290 km from Queenstown, so you start the drive earlier and finish it less tired."],
@@ -87,8 +87,7 @@ export const article = a({
       ],
     }),
     s("Planning Te Anau camping in KiwiCamping", [
-      "KiwiCamping maps holiday parks, DOC campsites and dump stations around Te Anau, Manapouri and the Milford Road. Add your nights to a trip in order and it shows the distance between each pair and a forecast for each stop.",
-      "The app does not hold council freedom camping rules, so check the council's page and the signs before you park. It is an iPhone app.",
+      "KiwiCamping maps holiday parks, DOC campsites and dump stations around Te Anau, Manapouri and the Milford Road. Add your nights to a trip in order and it shows the distance between each pair and a forecast for each stop. The app does not hold council freedom camping rules, so check the council's page and the signs before you park. It is an iPhone app.",
     ], ["Stops in driving order", "Forecast at each stop", "Book with the park or DOC"], undefined, true),
   ],
   faq,
