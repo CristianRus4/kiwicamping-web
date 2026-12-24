@@ -341,7 +341,9 @@
     "holiday-park-cabins-new-zealand": "Ennen kuin varaat katon yöksi, <a>KiwiCamping-sovellus</a> näyttää, mitkä lomapuistot ovat reitin varrella ja missä muualla lähistöllä voisit yöpyä.",
     "otago-central-rail-trail-camping": "Ennen kuin lastaat pyörän laukut, <a>KiwiCamping-sovelluksella</a> voit merkitä kunkin yön pysähdyspaikan lähellä olevat leirintäalueet ja nähdä sääennusteen jokaisessa.",
     "queenstown-to-invercargill-drive-guide": "Valitse yö Lumsdenissa, Invercargillissa tai Bluffissa ennen kuin lähdet Queenstownista, ja katso välimatkat <a>KiwiCamping-sovelluksesta</a>.",
-    "lord-of-the-rings-locations-campervan-route": "Tallenna kunkin kuvauspaikan lähin leiri <a>KiwiCamping-sovellukseen</a> ja järjestä ne ajojärjestykseen ennen kuin lähdet Aucklandista."
+    "lord-of-the-rings-locations-campervan-route": "Tallenna kunkin kuvauspaikan lähin leiri <a>KiwiCamping-sovellukseen</a> ja järjestä ne ajojärjestykseen ennen kuin lähdet Aucklandista.",
+    "new-zealand-and-australia-one-trip": "Uuden-Seelannin osuutta varten <a>KiwiCamping-sovellus</a> järjestää DOC:n leirintäalueet ja lomapuistot ajojärjestykseen, valmiina lentojesi ympärille Tasmanin yli.",
+    "travel-new-zealand-without-a-car": "Kun matkustat bussilla tai junalla, <a>KiwiCamping-sovellus</a> auttaa valitsemaan telttapaikat kunkin pysäkin läheltä, ennen kuin joudut kävelemään sinne reppu selässä."
   },
   "pages": {
     "support": {
@@ -50847,6 +50849,550 @@
         },
         {
           "label": "OSRM-reititys OpenStreetMapin datalla (laskettu 23. joulukuuta 2026)"
+        }
+      ]
+    },
+    "new-zealand-and-australia-one-trip": {
+      "title": "Uusi-Seelanti ja Australia yhdellä matkalla 2027: järjestys, päivät, viisumit ja lennot",
+      "description": "Molemmat maat yhdellä matkalla: Aucklandista Sydneyyn lennetään noin 3 h 35 min. Kumpi ensin, montako päivää kumpaankin, NZeTA ja Australian maahantulosäännöt, biosuojaus ja ajoneuvot.",
+      "region": "Uusi-Seelanti",
+      "imageAlt": "Aallot vyöryvät Piha Beachille Tasmanin merellä, ja Lion Rock seisoo veden ja mustan hiekan välissä sinisen taivaan alla",
+      "intro": "Kyllä, Uuden-Seelannin ja Australian voi nähdä yhdellä matkalla: Aucklandista Sydneyyn lennetään noin 3 tuntia 35 minuuttia, ja kolme viikkoa riittää kohtuulliseen siivuun kumpaakin. Matkailijoita kompastuttavat eivät lennot vaan kahdet maahantulosäännöt, kaksi biosuojarajaa ja erillinen ajoneuvo kummallakin puolella. Näin matkan kokoaa Uuden-Seelannin päästä käsin.",
+      "sections": [
+        {
+          "heading": "Onnistuuko molemmat yhdellä matkalla?",
+          "body": [
+            "Onnistuu, kunhan ajattelet sitä kahtena autoretkenä, joita yhdistää lento. Tasmanin yli ei kulje tietä eikä autolauttaa, joten Uudessa-Seelannissa vuokraamasi ajoneuvo jää tänne, ja laskeuduttuasi noudat jonkin toisen. Se ei ole huono asia: pieni auto kaupunkiin ja matkailuauto aavoille seuduille voivat olla kaksi eri valintaa.",
+            "Se, mikä ei toimi, on yritys nähdä kokonainen maa. Uusi-Seelanti koostuu kahdesta pääsaaresta, joiden välillä on merimatka, ja Australia on manner. Valitse täältä yksi saari tai yksi reitti ja sieltä yksi rannikon osuus tai yksi seutu. Jos aikaa on yhteensä kaksi viikkoa, tee yksi maa kunnolla ja anna toiselle korkeintaan muutama päivä yhdessä kaupungissa."
+          ],
+          "tips": [
+            "Kaksi autoretkeä, joita yhdistää lento",
+            "Erillinen ajoneuvo kummassakin maassa",
+            "Kaksi viikkoa riittää yhteen maahan, ei kahteen"
+          ]
+        },
+        {
+          "heading": "Montako päivää kummassakin maassa",
+          "body": [
+            "Varaa Uudelle-Seelannille vähintään 10 päivää ja jaa pidempi matka suunnilleen tasan. Taulukko on lähtökohta kahdelle, jotka haluavat ajaa ja leiriytyä, ei sääntö.",
+            "Meidän 1 viikon reittimme pysyy Pohjoissaarella, 10 päivän ja 3 viikon reitit näyttävät, kuinka pitkälle pääsee, kun aikaa on enemmän, ja <a data-guide=\"new-zealand-campervan-4-to-6-weeks-itinerary\">4–6 viikon reitti</a> kattaa molemmat saaret rauhallisella tahdilla. Laske lentopäivä menetetyksi molemmin puolin: kun olet palauttanut ajoneuvon, tehnyt lähtöselvityksen, laskeutunut, selvittänyt rajan ja noutanut seuraavan, päivästä ei jää paljon jäljelle."
+          ],
+          "tips": [
+            "Jaa pitkä matka suunnilleen tasan",
+            "Menetä kokonainen päivä kumpaankin lentoon",
+            "Vähemmän siirtymiä voittaa useammat paikat"
+          ],
+          "table": {
+            "caption": "Ehdotettuja jakoja yhdelle molemmat maat kattavalle matkalle, kotiin ja kotoa suuntautuvia pitkiä lentoja laskematta.",
+            "head": [
+              "Matka yhteensä",
+              "Uusi-Seelanti",
+              "Australia",
+              "Mihin sopii"
+            ],
+            "rows": [
+              [
+                "2 viikkoa",
+                "10 päivää, yksi saari",
+                "4 päivää, yksi kaupunki",
+                "Maistiainen toisesta maasta"
+              ],
+              [
+                "3 viikkoa",
+                "11 päivää, yksi saari",
+                "10 päivää, yksi reitti",
+                "Kunnon autoretki kummassakin"
+              ],
+              [
+                "4 viikkoa",
+                "2 viikkoa, molemmat saaret",
+                "2 viikkoa, yksi seutu",
+                "Klassinen tasajako"
+              ],
+              [
+                "6 viikkoa",
+                "3 viikkoa, molemmat saaret",
+                "3 viikkoa, yksi tai kaksi seutua",
+                "Tilaa lepopäiville ja säälle"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kumpi maa ensin ja milloin",
+          "body": [
+            "Aseta kuukausi ensin ja järjestys toiseksi. Kesä osuu samoille kuukausille Uudessa-Seelannissa ja Etelä-Australiassa, mutta Pohjois-Australia noudattaa eri kelloa: Bureau of Meteorology ilmoittaa sen sadekaudeksi lokakuusta huhtikuuhun, ja virallinen trooppisten pyörremyrskyjen kausi alkaa 1. marraskuuta ja päättyy 30. huhtikuuta. Jos haluat Darwiniin, Cairnsiin tai Kimberleyyn, matkusta toukokuun ja syyskuun välillä, ja varaudu siihen, että Uudessa-Seelannissa on silloin kylmät kuukaudet.",
+            "Jos Uusi-Seelanti on matkan pääkohde, mieti, missä olet väsynyt. Pohjoiselta pallonpuoliskolta saapuessa jotkut haluavat purkaa lennon rasituksen kaupungissa Tasmanin toisella puolella ja päättää matkan täällä tiellä; toiset ajavat Uuden-Seelannin virkeinä ja päätyvät lämpimään paikkaan. Tärkeämpiä ovat varaukset. Joulun ja uudenvuoden aikaan täkäläiset leirintäalueet täyttyvät aikaisin, joten laita suunnittelussa ensin se osuus, jonka päivät ovat kiinteät, ja sovita toinen sen ympärille."
+          ],
+          "tips": [
+            "Pohjois-Australia: toukokuusta syyskuuhun",
+            "Eteläinen kesä: Uusi-Seelanti ja Etelä-Australia",
+            "Varaa kiinteiden päivien osuus ensin"
+          ]
+        },
+        {
+          "heading": "Viisumit ja maahantulosäännöt molemmilla puolilla",
+          "body": [
+            "Kummankin maan säännöt on täytettävä erikseen. Useimmat viisumivapaiden maiden matkailijat hakevat sähköisen NZeTA-matkustusluvan, jonka hinta on vähintään 17 NZ$, ja maksavat samalla 100 NZ$ International Visitor Conservation and Tourism Levy -maksun. Lupa on voimassa useimmille matkailijoille 2 vuotta ja sallii enintään 3 kuukauden vierailut kerrallaan, Ison-Britannian passeilla 6 kuukautta, joten yksi lupa riittää, jos käyt Tasmanin toisella puolella ja palaat.",
+            "Australiaan kelpoiset passit hakevat Electronic Travel Authority -luvan (subclass 601) virallisessa ETA-sovelluksessa 20 AU$ palvelumaksulla, ja monet Euroopan maiden passit voivat käyttää sen sijaan ilmaista eVisitoria (subclass 651). Molemmat sallivat toistuvat käynnit 12 kuukauden aikana, kukin enintään 3 kuukautta. Uuden-Seelannin kansalaisten ei tarvitse hakea lupaa ennen matkaa, ja heille harkitaan Special Category -viisumia saapuessa. Kahdelle aikuiselle, jotka tarvitsevat NZeTA-luvan ja ETA-sovelluksen, maahantulomaksut alkavat noin 234 NZ$ sekä 40 AU$.",
+            "Huomaa jatkolipun sääntö. Lentoyhtiöiden on nähtävä, että poistut Uudesta-Seelannista, ja Immigration New Zealandin mukaan lipun on oltava maksettu ja johdettava maahan, johon sinulla on oikeus tulla. Jos poistumisesi on lento Australiaan, selvitä lupa tulla Australiaan ennen kuin teet lähtöselvityksen lennolle täällä."
+          ],
+          "tips": [
+            "Yksi NZeTA kattaa paluukäynnin",
+            "Hoida Australian viisumi ennen lentoa Uuteen-Seelantiin",
+            "Passisi ratkaisee viisumin: tarkista molemmat sivustot"
+          ],
+          "table": {
+            "caption": "Maahantulolupa lomamatkalle kahden maahanmuuttoviranomaisen mukaan, luettu 23. joulukuuta 2026. Muilla passeilla ja viisumityypeillä on omat sääntönsä.",
+            "head": [
+              "Passisi",
+              "Uuteen-Seelantiin",
+              "Australiaan"
+            ],
+            "rows": [
+              [
+                "Uusi-Seelanti",
+                "Viisumia ei tarvita",
+                "Ei viisumia ennen matkaa; Special Category -viisumi saapuessa"
+              ],
+              [
+                "Australia",
+                "Viisumia tai NZeTA-lupaa ei tarvita",
+                "Viisumia ei tarvita"
+              ],
+              [
+                "Viisumivapaa tai ETA-kelpoinen",
+                "NZeTA vähintään 17 NZ$ ja lisäksi 100 NZ$ maksu",
+                "ETA, sovelluksen maksu 20 AU$"
+              ],
+              [
+                "Monet Euroopan maiden passit",
+                "NZeTA vähintään 17 NZ$ ja 100 NZ$ maksu, jos viisumivapaa",
+                "eVisitor, ilmainen"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Lento Tasmanin yli",
+          "body": [
+            "Lennot ovat lyhyitä. Air New Zealandin mukaan Aucklandista Sydneyyn lennetään noin 3 tuntia 35 minuuttia ja Wellingtonista tai Christchurchista noin 3 tuntia 40 minuuttia, ja se lentää myös suoraan Queenstownista Sydneyyn. Muut kaupungit Tasmanin toisella puolella ja muut lentoyhtiöt laajentavat valikoimaa.",
+            "Osta mahdollisuuksien mukaan lippu, jossa saavut yhteen kaupunkiin ja lähdet toisesta, esimerkiksi Aucklandiin sisään, Christchurchista Australiaan ja sieltä kotiin. Se säästää ajamasta takaisin lähtöpisteeseen ja kahden saaren matkalla toiselta lauttamatkalta. Vertaa yhdensuuntaisen ajoneuvon maksua tähän säästöön. Koska molemmat kellot ovat tärkeitä, tarkista saapumisajat paikallista aikaa: Uudessa-Seelannissa kello on yleensä 2 tuntia enemmän kuin Sydneyssä."
+          ],
+          "tips": [
+            "Saavu yhteen kaupunkiin, lähde toisesta",
+            "Vertaa yhdensuuntaisia vuokramaksuja",
+            "Uudessa-Seelannissa kello on yleensä 2 tuntia enemmän kuin Sydneyssä"
+          ]
+        },
+        {
+          "heading": "Biosuojaus ja leirintävarusteet molemmilla rajoilla",
+          "body": [
+            "Puhdista varusteesi ennen jokaista lentoa ja ilmoita ne jokaisella rajalla. Uusi-Seelanti vaatii kaikkia täyttämään New Zealand Traveller Declaration -ilmoituksen, ja käytetyt välineet, myös vaelluskengät, teltat ja leirintävarusteet, on ilmoitettava. Riskituotteiden ilmoittamatta jättämisestä, vaikka vahingossa, voi seurata heti annettava 400 NZ$ sakko.",
+            "Australia tarkastaa myös saapuvat matkustajat, ja sen maatalousministeriö pyytää ilmoittamaan leirintävarusteet ja puhdistamaan ne perusteellisesti ennen matkaa. Makeassa vedessä olleet varusteet, kuten kahluuhousut tai kajakki, on oltava puhtaita ja täysin kuivia. Tee siivous edellisenä iltana ennen lähtöä kummastakin maasta, kun teltalla on vielä aikaa kuivua, ja jätä ruoka tänne sen sijaan että arvailisit, mikä on sallittua.",
+            "Myös keittimet vaativat ajattelua. Air New Zealandin mukaan retkikeittimet ja polttoainesäiliöt on puhdistettava täysin ja niissä ei saa olla polttoainehöyryjä, ja polttoaineelta haisevat tavarat voidaan hylätä. Älä pakkaa kaasukartusseja: osta ne laskeuduttuasi. Meidän <a data-guide=\"new-zealand-biosecurity-camping-gear\">biosuojausoppaamme</a> käy läpi, mitä pitää kuurata."
+          ],
+          "tips": [
+            "Ilmoita kengät ja teltat molempiin suuntiin",
+            "Puhdista ja kuivaa varusteet edellisenä iltana",
+            "Osta kaasu laskeuduttuasi"
+          ]
+        },
+        {
+          "heading": "Ajaminen ja matkailuautot kahdessa maassa",
+          "body": [
+            "Kummassakin ajetaan vasemmalla, mikä helpottaa toista osuutta. Tarkista ajokorttisi kummankin maan säännöistä: <a data-guide=\"overseas-driver-licence-new-zealand\">ulkomaista ajokorttia</a> käsittelevä oppaamme kattaa Uuden-Seelannin, ja Austroadsin mukaan Australiassa vierailevat voivat yleensä ajaa voimassa olevalla ulkomaisella ajokortilla, ja rajoitukset ovat 3 kuukautta Northern Territoryssa ja 6 kuukautta New South Walesissa ja Victoriassa.",
+            "Vuokraa erikseen kummallakin puolella ja lue molemmat sopimukset, sillä tierajoitukset, omavastuu ja yhdensuuntaismaksut vaihtelevat yritysten ja maiden välillä. Myös leirintäsäännöt eroavat. Täällä <a data-guide=\"freedom-camping-new-zealand-guide\">vapaa leiriytyminen</a> riippuu kuntien ja DOC:n säännöistä ja vaatii usein sertifioidun omavaraisen ajoneuvon, joten älä oleta, että Tasmanin toisella puolella tekemäsi on sallittua täällä. Matkailuauton vuokrauksen hintaoppaamme kertoo Uuden-Seelannin nykyiset hinnat."
+          ],
+          "tips": [
+            "Vasemmanpuoleinen liikenne kummassakin",
+            "Lue jokainen vuokrasopimus",
+            "Leirintäsäännöt eivät siirry maasta toiseen"
+          ]
+        },
+        {
+          "heading": "Sairausturva, vakuutus ja raha",
+          "body": [
+            "Osta yksi matkavakuutus, jossa mainitaan molemmat maat. Uuden-Seelannin ACC-järjestelmä korvaa kaikille täällä onnettomuudessa loukkaantuneille, kävijät mukaan lukien, mutta ACC:n mukaan tarvitset silti matkavakuutuksen, koska se ei kata sairautta, peruuntuneita suunnitelmia tai hätämatkaa kotiin.",
+            "Tasmanin toisella puolella Australiassa vierailevat Uuden-Seelannin kansalaiset ja pysyvät asukkaat saavat ilmaista kiireellistä hoitoa julkisissa sairaaloissa vastavuoroisen sopimuksen nojalla, mutta joistakin palveluista, kuten ambulanssikuljetuksesta, voi tulla maksuja. Muiden kävijöiden kannattaa tarkistaa, onko heidän omalla maallaan sopimus. Rahan osalta kaksi dollaria ovat eri valuuttoja, joten aseta korttisi maksamaan paikallisessa ja budjetoi kumpikin osuus erikseen <a data-guide=\"new-zealand-travel-cost-2026\">Uuden-Seelannin matkakustannusoppaamme</a> avulla."
+          ],
+          "tips": [
+            "Yksi vakuutus, joka mainitsee molemmat maat",
+            "ACC kattaa onnettomuudet, ei sairautta",
+            "Budjetoi kumpikin maa omassa dollarissaan"
+          ]
+        },
+        {
+          "heading": "Uuden-Seelannin puoliskon suunnittelu KiwiCampingissa",
+          "body": [
+            "Käytä sovellusta osuudella, jossa leiriydyt Uudessa-Seelannissa. KiwiCamping näyttää kartalla <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a>, majat, lomapuistot ja tyhjennyspisteet molemmilla pääsaarilla, ja matka, jossa pysähdykset ja päivät on järjestetty, näyttää niiden välisen reittimatkan.",
+            "Tallenna haluamasi leiripaikat ennen kotoa lähtöä, lisää lentopäiväsi kiinteiksi päätepisteiksi ja tarkista kunkin pysähdyksen sääennuste lähempänä ajankohtaa. Varaukset ja lomapuiston säännöt tulevat silti lomapuistolta tai DOC:lta, ei sovellukselta. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Tallenna leiripaikat ennen lähtöä",
+            "Laita pysähdykset ajojärjestykseen",
+            "Vahvista varaukset palveluntarjoajalta"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Voiko Uuden-Seelannin ja Australian nähdä yhdellä matkalla?",
+          "Kyllä. Lennä maiden välillä, Aucklandista Sydneyyn noin 3 tuntia 35 minuuttia, ja vuokraa erillinen ajoneuvo kummassakin maassa. Kolme viikkoa on järkevä vähimmäisaika, jos haluat nähdä kummassakin enemmän kuin kaupungin tai kaksi."
+        ],
+        [
+          "Kumpaan kannattaa mennä ensin, Uuteen-Seelantiin vai Australiaan?",
+          "Anna kuukauden ratkaista. Jos haluat Australian trooppiseen pohjoiseen, mene sinne kuivalla kaudella, suunnilleen toukokuusta syyskuuhun. Eteläisenä kesänä ota Uusi-Seelanti ja Etelä-Australia ja jätä pohjoinen toiseen kertaan. Muulloin laita ensin maa, jonka varaukset ovat kiinteät."
+        ],
+        [
+          "Tarvitsenko viisumin sekä Australiaan että Uuteen-Seelantiin?",
+          "Kummallakin maalla on omat maahantulosääntönsä, eikä toinen kata toista. Uuden-Seelannin kansalaiset eivät tarvitse viisumia ennen matkaa Australiaan, Australian kansalaiset eivät tarvitse viisumia tai NZeTA-lupaa Uuteen-Seelantiin, ja useimmat muut kävijät tarvitsevat luvan kumpaankin, joten tarkista molemmat valtion sivustot passisi kanssa."
+        ],
+        [
+          "Voiko Uudesta-Seelannista matkustaa Australiaan laivalla tai autolla?",
+          "Sinne ei voi ajaa, eikä Tasmanin yli kulje autolauttaa. Ellet ole risteilyllä, lennät."
+        ],
+        [
+          "Onko Australian ja Uuden-Seelannin välillä aikaeroa?",
+          "On. Uudessa-Seelannissa kello on yleensä 2 tuntia enemmän kuin Sydneyssä. Ero on 3 tuntia yhden viikon joka kevät, koska Uusi-Seelanti aloittaa kesäajan viikkoa aiemmin, ja muissa osavaltioissa on eri aika, joten tarkista kaupunki, johon lennät."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Immigration New Zealand: NZeTA"
+        },
+        {
+          "label": "MBIE: kävijämaksun tiedot matkailijoille"
+        },
+        {
+          "label": "Home Affairs: Uuden-Seelannin kansalaiset"
+        },
+        {
+          "label": "Home Affairs: Electronic Travel Authority (subclass 601)"
+        },
+        {
+          "label": "Home Affairs: eVisitor (subclass 651)"
+        },
+        {
+          "label": "MPI: näin ilmoitat tavarat saapuessasi Uuteen-Seelantiin"
+        },
+        {
+          "label": "Department of Agriculture, Fisheries and Forestry: ohjeita matkustajille"
+        },
+        {
+          "label": "Air New Zealand: rajoitetut tuotteet"
+        },
+        {
+          "label": "Air New Zealand: lennot Sydneyyn"
+        },
+        {
+          "label": "Bureau of Meteorology: monsuuni"
+        },
+        {
+          "label": "Bureau of Meteorology: trooppisten pyörremyrskyjen kausi"
+        },
+        {
+          "label": "Austroads: Australiassa vierailevat kuljettajat"
+        },
+        {
+          "label": "ACC: Uudessa-Seelannissa loukkaantuneet kävijät"
+        },
+        {
+          "label": "MFAT: terveys uusiseelantilaisille"
+        },
+        {
+          "label": "New Zealand Government: kesäaika"
+        },
+        {
+          "label": "NSW Government: kesäaika"
+        }
+      ]
+    },
+    "travel-new-zealand-without-a-car": {
+      "title": "Uusi-Seelanti ilman autoa 2027: bussi, juna, lautta ja leirintä",
+      "description": "Kyllä, Uuden-Seelannin voi kiertää ilman autoa: InterCityn passit alkavat hinnasta 140 $ 10 tunnilta. Junapäivät ja hinnat, lautta jalan ja leirintäalueet pysäkkien lähellä.",
+      "region": "Uusi-Seelanti",
+      "imageAlt": "TranzAlpine-juna ylittää jokisillan Cassin ja Cora Lynnin välillä, taustalla tuppoheinäkukkuloita ja Southern Alpsin huippuja sinisen taivaan alla",
+      "intro": "Kyllä, Uudessa-Seelannissa voi matkustaa ilman autoa: bussit yhdistävät suuret kaupungit, kolme maisemajunaa kattaa pitkiä osuuksia molemmilla saarilla ja Cook Straitin lautta ottaa kyytiin jalankulkijamatkustajia. Haittapuolena on, että liikenne pysähtyy kaupunkeihin, joten leirimatka onnistuu, kun jokainen yö valitaan sen mukaan, kuinka lähellä pysäkki on. Tässä näet, mitä kulkee, mitä se maksaa ja missä voit pystyttää teltan.",
+      "sections": [
+        {
+          "heading": "Onko autoton kiertomatka käytännöllinen?",
+          "body": [
+            "Se on käytännöllistä pääreiteillä ja hankalaa niiden ulkopuolella. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> kuvailee itseään maan suurimmaksi liikenneverkoksi: sillä on yli 100 päivittäistä vuoroa yli 600 kaupunkiin, kuntaan ja yhteisöön, joten Auckland, Rotorua, Wellington, Christchurch, Tekapō, Queenstown ja Te Anau ovat kaikki helposti tavoitettavissa.",
+            "Luovut viimeisistä kilometreistä. Monille DOC:n leirintäalueille, rannoille ja polkujen päihin ei kulje bussia, eikä vapaan leiriytymisen paikkaan pääse reppu selässä ja aikataulun varassa. Jos listallasi on enimmäkseen tällaisia paikkoja, vuokraa auto osaksi matkaa. <a data-guide=\"car-hire-new-zealand\">Autonvuokrausoppaassamme</a> on päivähinnat ja ikärajat."
+          ],
+          "tips": [
+            "Hyvä: kaupungit ja kuuluisat nähtävyydet",
+            "Vaikea: syrjäiset leirintäalueet ja polkujen päät",
+            "Lisää mukaan muutama vuokra-autopäivä tarvittaessa"
+          ]
+        },
+        {
+          "heading": "Liikkuminen bussilla",
+          "body": [
+            "Bussi on autottoman matkan selkäranka. Voit ostaa yksittäisiä lippuja tai <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCityn</a> FlexiPassin, joka myydään matkustustunneittain, on voimassa 12 kuukautta ja jonka avulla voit varata bussin tai muuttaa varausta jopa 2 tuntia ennen lähtöä. Se kattaa myös Interislander-lautan. Toinen vaihtoehto on TravelPass, jossa on kiinteä reitti, jota seuraat omaan tahtiisi.",
+            "Tuntien hahmottamiseksi: InterCity ilmoittaa Aoraki/Mount Cook Villagesta Queenstowniin noin 4 tuntia, Queenstownista Te Anauun 2 tuntia 30 minuuttia ja Tekapōsta kylään 1 tunnin 20 minuuttia. Kaksi henkilöä, jotka ostavat kumpikin 20 tuntia, maksavat 450 $. Vertaa tätä yksittäisten lippujen hintoihin omille päivämäärillesi, sillä lyhyt matka, jossa on kaksi tai kolme osuutta, voi tulla halvemmaksi ilman passia."
+          ],
+          "tips": [
+            "Passi voimassa 12 kuukautta",
+            "Muuta varauksia jopa 2 tuntia ennen lähtöä",
+            "Katso myös yksittäisten lippujen hinnat"
+          ],
+          "table": {
+            "caption": "InterCityn FlexiPassin hinnat henkilöä kohden, luettu 23. joulukuuta 2026. Myynnissä on lisää kokoja, aina 80 tuntiin asti.",
+            "head": [
+              "Matkustustunnit",
+              "Hinta henkilöltä"
+            ],
+            "rows": [
+              [
+                "10 tuntia",
+                "140 $"
+              ],
+              [
+                "15 tuntia",
+                "199 $"
+              ],
+              [
+                "20 tuntia",
+                "225 $"
+              ],
+              [
+                "35 tuntia",
+                "314 $"
+              ],
+              [
+                "60 tuntia",
+                "518 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Voiko Uudessa-Seelannissa matkustaa junalla?",
+          "body": [
+            "Junalla voi kattaa pitkiä osuuksia, mutta ei koko maata. Great Journeys New Zealand liikennöi Northern Explorerilla Aucklandin ja Wellingtonin välillä, Coastal Pacificilla Christchurchin ja Pictonin välillä sekä TranzAlpinella Christchurchin ja Greymouthin välillä. Nämä ovat maisemajunia, joilla on yksi lähtö kumpaankin suuntaan liikennepäivänä, joten lyö junapäivät lukkoon ensin ja sovita bussit niiden ympärille.",
+            "Etelään Northern Explorer lähtee Aucklandista klo 7.40 maanantaisin, torstaisin ja lauantaisin ja saapuu Wellingtoniin klo 18.20, ja liput alkavat hinnasta 249 NZ$. Pohjoiseen se kulkee perjantaisin, sunnuntaisin ja keskiviikkoisin. Coastal Pacific, hinnasta 259 NZ$ alkaen, lähtee Christchurchista klo 7 ja Pictonista klo 13.40, päivittäin vain 1. syyskuuta alkaen 30. huhtikuuta saakka, ei joulupäivänä. TranzAlpine, hinnasta 249 NZ$ alkaen, lähtee Christchurchista päivittäin klo 8.15, saapuu Arthur's Passiin klo 10.40 ja Greymouthiin klo 13.10, ja se pitää joitakin taukoja, muun muassa pääsiäisenä 26. maaliskuuta alkaen 29. maaliskuuta 2027 saakka, sekä 22. toukokuuta alkaen 28. toukokuuta saakka ja 25. syyskuuta alkaen 28. syyskuuta saakka."
+          ],
+          "tips": [
+            "Northern Explorer: kolme päivää viikossa kumpaankin suuntaan",
+            "Coastal Pacific: tauko toukokuusta elokuuhun",
+            "Tarkista TranzAlpinen päivät ennen varaamista"
+          ]
+        },
+        {
+          "heading": "Cook Straitin ylitys jalan",
+          "body": [
+            "Kävele kyytiin: se on autottoman matkan helpoin osuus. Interislander pyytää jalankulkijamatkustajia kirjautumaan sisään vähintään 60 minuuttia ennen lähtöä, ottaa isot laukkusi ja reppusi, sallii kaksi laukkua, kumpikin enintään 23 kg, ja ilmoittaa ylityksen kestoksi noin 3,5 tuntia. Wellingtonissa ilmainen sukkulabussi kulkee terminaaliin rautatieaseman laiturilta 10, ja Pictonissa terminaali on lyhyen kävelymatkan päässä keskustasta.",
+            "Junamatkan toimivuuden ratkaiseva vaihto on Pictonissa. Wellingtonista klo 8.30 lähtevä lautta saapuu noin keskipäivällä, ennen klo 13.40 lähtevää Coastal Pacificia, jonka lähtöselvitys on samassa terminaalissa. Myös Bluebridge liikennöi salmessa, ja <a data-guide=\"bus-ferry-train-costs-new-zealand\">bussi-, lautta- ja junakustannusoppaassamme</a> on hintahaarukat."
+          ],
+          "tips": [
+            "Lähtöselvitys 60 minuuttia etukäteen",
+            "Kaksi laukkua, enintään 23 kg kumpikin",
+            "Valitse aamulähtö etelään menevää junaa varten"
+          ]
+        },
+        {
+          "heading": "Missä leiriytyä bussin ja junan lähellä",
+          "body": [
+            "Valitse leirintäalueet sen mukaan, kuinka pitkä kävelymatka pysäkiltä on. Näistä neljästä löytyy telttapaikka julkisen liikenteen ulottuvilta. Pictonin Alexanders <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> on noin 20 minuutin kävelymatkan päässä asemalta, ja DOC:n Avalanche Creek -leirintäalue sijaitsee Arthur's Passin kylässä muutaman minuutin päässä junasta. Se on enimmäkseen parkkipaikkaa, jossa on pieni nurmialue, yöllä siellä on meluisaa ja paikka on tunnettu kea-papukaijoista, joten pidä varusteesi piilossa.",
+            "Etelässä White Horse Hill on DOC:n leirintäalue 2,5 km Aoraki/Mount Cook Villagen jälkeen Hooker Valley Roadin päässä, ja siellä on juomavettä ja ruoanlaittokatos mutta ei sähköä eikä suihkuja. Kuumat suihkut ovat kylän yleisessä katoksessa. Te Anau Top 10 on kaupungissa, noin 1 km:n päässä Miro Streetin bussipysäkiltä."
+          ],
+          "tips": [
+            "Laske kävelymatka täysi reppu selässä",
+            "Varaa DOC:n paikat: ilman varausta saapuville ei pidetä paikkoja",
+            "Kesäyöt täyttyvät aikaisin"
+          ],
+          "table": {
+            "caption": "Sähkötön paikka tai telttapaikka kahdelle aikuiselle yhdeksi yöksi, kunkin lomapuiston tai DOC:n omalta sivulta, luettu 23. joulukuuta 2026. Lomapuistojen hinnat vaihtelevat päivämäärän mukaan.",
+            "head": [
+              "Leirintäalue",
+              "Lähin pysäkki",
+              "Kaksi aikuista"
+            ],
+            "rows": [
+              [
+                "Alexanders Holiday Park, Picton",
+                "Pictonin asema, noin 1,5 km",
+                "50 $ (yö 23. joulukuuta 2026)"
+              ],
+              [
+                "Avalanche Creek, Arthur's Pass (DOC)",
+                "Arthur's Passin asema, noin 450 m",
+                "36 $"
+              ],
+              [
+                "White Horse Hill, Aoraki/Mount Cook (DOC)",
+                "Mount Cook Village, 2,5 km",
+                "40 $"
+              ],
+              [
+                "Te Anau Top 10",
+                "Miro Street, noin 1 km",
+                "73 $ (yö 16. maaliskuuta 2027)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mitä pakata bussiin ja junaan",
+          "body": [
+            "Pakkaa kevyesti äläkä ota polttoainetta mukaan. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> sallii useimmissa vuoroissa kaksi ruumaan menevää laukkua, kumpikin enintään 25 kg, mutta kaksikerroksisissa busseissa vain yhden, enintään 20 kg, ja laukun pituus, leveys ja korkeus eivät saa yhteensä ylittää 158 cm. Se kieltää syttyvät nesteet ja polttoaineen, myös kaasupullot, mikä muuttaa ruoanlaittoa: valitse lomapuistoja, joissa on keittiö, tai suunnittele ateriat, joihin ei tarvita keitintä.",
+            "Junissa tilaa on vähemmän. Scenic-luokan lippuun kuuluu yksi suuri ruumaan menevä laukku, enintään 23 kg, ja 7 kg:n käsimatkatavara, ja ylimääräinen laukku maksaa 35 $. Pyörä maksaa junassa 35 $, ja se on lisättävä varattaessa. Bussissa pyörä, jonka molemmat pyörät on irrotettu ja joka mahtuu 158 cm:n sisään, lasketaan yhdeksi ruumaan menevistä laukuistasi, eikä tilaa taata, joten kysy ennen matkaa."
+          ],
+          "tips": [
+            "Ei kaasupulloja InterCityssä",
+            "Bussi: 25 kg laukkua kohden useimmissa vuoroissa",
+            "Juna: 23 kg ja pieni käsimatkatavara"
+          ]
+        },
+        {
+          "heading": "Kahden viikon autoton reitti",
+          "body": [
+            "Kulje reitti pohjoisesta etelään ja anna junien määrätä päivät. Tämä hahmotelma alkaa Aucklandista junapäivänä ja päättyy Queenstowniin, ja varapäiviä on paikoissa, joissa toinen yö kannattaa. Se toimii, kun Coastal Pacific liikennöi. Talvella ota sen sijaan bussi Pictonista Christchurchiin.",
+            "Jos sinulla on alle kaksi viikkoa, valitse yksi saari. Eteläsaari ilman autoa on parempi valinta, jos haluat nähdä maisemia istuimelta: TranzAlpine kulkee päiväretkenä Christchurchista ja takaisin, ja busseja on Tekapōon, Aoraki/Mount Cookiin, Queenstowniin ja Te Anauun."
+          ],
+          "tips": [
+            "Aloita maanantaina, torstaina tai lauantaina",
+            "Pidä yksi varapäivä säälle",
+            "Yksi saari, jos aikaa on vähän"
+          ],
+          "table": {
+            "caption": "Hahmotelma, ei aikataulu. Tarkista kunkin liikennöitsijän ajat omille päivämäärillesi ennen varaamista.",
+            "head": [
+              "Päivät",
+              "Osuus",
+              "Kulkuneuvo"
+            ],
+            "rows": [
+              [
+                "1–2",
+                "Auckland–Wellington",
+                "Northern Explorer päivänä 1"
+              ],
+              [
+                "3",
+                "Wellington–Picton",
+                "Interislander, aamulähtö"
+              ],
+              [
+                "4–5",
+                "Picton–Christchurch",
+                "Coastal Pacific"
+              ],
+              [
+                "6",
+                "Arthur's Pass ja takaisin tai West Coast",
+                "TranzAlpine"
+              ],
+              [
+                "7–9",
+                "Christchurch–Tekapō ja Aoraki/Mount Cook",
+                "InterCity"
+              ],
+              [
+                "10–12",
+                "Aoraki/Mount Cook–Queenstown ja Te Anau",
+                "InterCity"
+              ],
+              [
+                "13–14",
+                "Milford Sound ja sitten takaisin Queenstowniin",
+                "InterCity"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mitä jää näkemättä ja miten aukon voi paikata",
+          "body": [
+            "Pysäkkien väliin jäävät paikat jäävät näkemättä, ja osan niistä voi saada takaisin rahalla. Suuremmista kaupungeista lähtevät päiväretket ulottuvat moniin nähtävyyksiin. Vaellusta varten selvitä, miten pääset polun alkuun, ennen kuin varaat majan tai leirintäpaikan. Kotimaanlennot säästävät pitkältä bussipäivältä, ja <a data-guide=\"domestic-flight-costs-new-zealand-2026\">kotimaanlentojen oppaassamme</a> kerrotaan, mitä hintaan kannattaa lisätä.",
+            "Matkatavarasäilytys auttaa kävelyretkellä: <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> mainostaa sitä hinnasta 8 NZ$ laukulta päivässä Aucklandissa, Rotoruassa, Wellingtonissa, Christchurchissa ja Queenstownissa. Muutama päivä vuokra-autolla toisessa päässä matkaa voi kannattaa yhden syrjäisen alueen vuoksi."
+          ],
+          "tips": [
+            "Päiväretket täyttävät joitakin aukkoja",
+            "Jätä ylimääräiset laukut kaupunkiin",
+            "Vuokraa auto yhtä syrjäistä aluetta varten"
+          ]
+        },
+        {
+          "heading": "Autottoman matkan suunnittelu KiwiCampingissa",
+          "body": [
+            "Etsi kartalta yöpymispaikka läheltä jokaista pysäkkiä. KiwiCamping näyttää <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a>, majat ja lomapuistot palveluineen ja maksuineen, joten näet, missä on keittiö tai suihkut, ennen kuin kävelet sinne reppu selässä.",
+            "Tallenna lyhytlistallesi valitsemasi leirintäpaikat, laita ne matkaksi matkustusjärjestykseen ja tarkista kunkin sääennuste. Se ei näytä bussi- tai junaaikoja, joten pidä ne lippujesi kanssa. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Suodata telttapaikat kaupunkien läheltä",
+            "Tallenna yksi varavaihtoehto jokaista pysäkkiä kohden",
+            "Liput ja aikataulut hoituvat liikennöitsijän kanssa"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Voiko Uudessa-Seelannissa matkustaa ilman autoa?",
+          "Kyllä, suuriin kaupunkeihin ja tunnetuimpiin paikkoihin. InterCityn bussit ulottuvat yli 600 kohteeseen, kolme maisemajunaa kulkee kiinteitä reittejä ja Cook Straitin lautat ottavat jalankulkijamatkustajia. Syrjäiset leirintäalueet ja polkujen alut jäävät tavoittamatta."
+        ],
+        [
+          "Onko Aucklandista Christchurchiin junaa?",
+          "Ei yhtenä vuorona. Otat Northern Explorerin Aucklandista Wellingtoniin, lautan Pictoniin ja sen jälkeen Coastal Pacificin Christchurchiin. Coastal Pacific kulkee vain 1. syyskuuta alkaen 30. huhtikuuta saakka."
+        ],
+        [
+          "Paljonko bussipassi maksaa Uudessa-Seelannissa?",
+          "InterCity myy FlexiPass-passia matkustustunneittain henkilöä kohden: 10 tunnin passi maksaa 140 $ ja 20 tunnin passi 225 $. Lisäksi 35 tunnin passi maksaa 314 $ ja 60 tunnin passi 518 $. Passi on voimassa 12 kuukautta, ja se kattaa Interislander-lautan."
+        ],
+        [
+          "Voiko Uudessa-Seelannissa leiriytyä ilman autoa?",
+          "Kyllä, lomapuistoissa ja DOC:n leirintäalueilla bussipysäkin tai aseman lähellä, esimerkiksi Pictonissa, Te Anaussa, Arthur's Passissa ja Aoraki/Mount Cookissa. Suunnittele jokainen yö pysäkin ympärille ja varaa kesällä."
+        ],
+        [
+          "Voinko ottaa retkikaasua bussiin?",
+          "Et. InterCity kieltää polttoaineen, myös kaasupullot, kaikissa vuoroissaan. Käytä lomapuiston keittiötä tai osta kaasu paikasta, jossa käytät sen, ja jätä se sinne."
+        ],
+        [
+          "Pääseekö Milford Soundiin ilman autoa?",
+          "Kyllä. InterCity ajaa päivittäin busseja Te Anausta Milford Soundiin, noin 3 tuntia suuntaansa, ja myy päiväretken, jossa on risteily vuonolla."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "InterCity: FlexiPass"
+        },
+        {
+          "label": "InterCity: FlexiPassin hinnat"
+        },
+        {
+          "label": "InterCity: TravelPass"
+        },
+        {
+          "label": "InterCity: matkatavarat"
+        },
+        {
+          "label": "InterCity: Aoraki/Mount Cook–Queenstown"
+        },
+        {
+          "label": "InterCity: Te Anau–Milford Sound"
+        },
+        {
+          "label": "Great Journeys New Zealand: junien aikataulut"
+        },
+        {
+          "label": "Great Journeys New Zealand: lähtöselvitys ja matkatavarat"
+        },
+        {
+          "label": "Interislander: jalankulkijamatkustajien lähtöselvitys"
+        },
+        {
+          "label": "DOC: Avalanche Creek Shelter -leirintäalue"
+        },
+        {
+          "label": "DOC: White Horse Hill -leirintäalue"
+        },
+        {
+          "label": "Alexanders Holiday Park, Picton: varaukset"
+        },
+        {
+          "label": "Te Anau Top 10: varaukset"
         }
       ]
     }

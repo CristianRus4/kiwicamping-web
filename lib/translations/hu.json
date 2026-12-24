@@ -341,7 +341,9 @@
     "holiday-park-cabins-new-zealand": "Mielőtt tetőt foglalsz az éjszakára, a <a>KiwiCamping alkalmazás</a> megmutatja, mely nyaralóparkok vannak az útvonalad mentén, és hol szállhatsz meg még a közelben.",
     "otago-central-rail-trail-camping": "Mielőtt megpakolod a táskákat, a <a>KiwiCamping alkalmazásban</a> megjelölheted az egyes éjszakai megállók közelében lévő kempingeket, és mindegyiknél láthatod az előrejelzést.",
     "queenstown-to-invercargill-drive-guide": "Válassz egy lumsdeni, invercargilli vagy bluffi éjszakát, mielőtt elhagyod Queenstownt, a <a>KiwiCamping alkalmazás</a> pedig mutatja a köztük lévő távolságot.",
-    "lord-of-the-rings-locations-campervan-route": "Mentsd el a <a>KiwiCamping alkalmazásban</a> az egyes filmes helyszínekhez legközelebbi kempinget, és tedd őket vezetési sorrendbe, mielőtt elindulsz Aucklandből."
+    "lord-of-the-rings-locations-campervan-route": "Mentsd el a <a>KiwiCamping alkalmazásban</a> az egyes filmes helyszínekhez legközelebbi kempinget, és tedd őket vezetési sorrendbe, mielőtt elindulsz Aucklandből.",
+    "new-zealand-and-australia-one-trip": "Az új-zélandi félhez a <a>KiwiCamping alkalmazás</a> autózási sorrendbe rendezi a DOC-kempingeket és a nyaralóparkokat, a Tasman-tengeren átívelő járataid köré igazítva.",
+    "travel-new-zealand-without-a-car": "Ha busszal vagy vonattal utazol, a <a>KiwiCamping alkalmazás</a> segít sátorhelyet választani az egyes megállók közelében, mielőtt csomaggal a hátadon odagyalogolnál."
   },
   "pages": {
     "support": {
@@ -50847,6 +50849,550 @@
         },
         {
           "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (számolva 2026. december 23.)"
+        }
+      ]
+    },
+    "new-zealand-and-australia-one-trip": {
+      "title": "Új-Zéland és Ausztrália egy úton 2027: sorrend, napok, vízum, járatok",
+      "description": "Mindkét ország egy úton: Auckland és Sydney között kb. 3 óra 35 perc a repülés. Melyiket látogasd előbb, hány nap jut mindegyikre, NZeTA és ausztráliai belépési szabályok, biológiai biztonság, járművek.",
+      "region": "Új-Zéland",
+      "imageAlt": "Hullámok gördülnek a Piha Beachre a Tasman-tengeren, a Lion Rock a víz és a fekete homok között áll a kék ég alatt",
+      "intro": "Igen, egy úton megnézheted Új-Zélandot és Ausztráliát: Aucklandből Sydneybe kb. 3 óra 35 perc a repülés, és három hét elég mindkét ország jó szeletének bejárására. Az utazókat nem a járatok akasztják meg, hanem a két belépési szabályrendszer, a két biológiai biztonsági határ és az, hogy mindkét oldalon külön jármű kell. Így állítsd össze az útitervet új-zélandi oldalról nézve.",
+      "sections": [
+        {
+          "heading": "Megoldható mindkettő egy úton?",
+          "body": [
+            "Megoldható, ha két, repülőúttal összekötött autós útként kezeled. A Tasman-tengeren nincs út és nincs autókomp, ezért amit Új-Zélandon béreltél, az itt marad, leszállás után pedig másik járművet veszel át. Ez nem baj: a városban lehet kis autó, a nyílt vidékre pedig lakóautó, vagyis két különböző döntés.",
+            "Az nem működik, ha bármelyik országot teljes egészében meg akarod nézni. Új-Zéland két fő sziget, köztük tengeri átkeléssel, Ausztrália pedig kontinens. Itt válassz egy szigetet vagy egy útvonalat, ott egy tengerparti szakaszt vagy egy régiót. Összesen két hétre egy országot nézz meg rendesen, a másikra pedig legfeljebb néhány napot szánj egy városra."
+          ],
+          "tips": [
+            "Két autós út, repülővel összekötve",
+            "Mindkét országban külön jármű",
+            "Két hét egy országra elég, kettőre nem"
+          ]
+        },
+        {
+          "heading": "Hány nap melyik országban",
+          "body": [
+            "Új-Zélandra adj legalább 10 napot, hosszabb útnál pedig nagyjából fele-fele arányban oszd el az időt. A táblázat kiindulópont két embernek, akik autóznának és kempingeznének, nem szabály.",
+            "Az 1 hetes útitervünk a North Islanden marad, a 10 napos és a 3 hetes útvonal megmutatja, meddig jutsz el több idővel, a <a data-guide=\"new-zealand-campervan-4-to-6-weeks-itinerary\">4 és 6 hét közötti útiterv</a> pedig mindkét szigetet bejárja kényelmes tempóban. A repülés napját számítsd elveszettnek mindkét oldalon: mire leadod a járművet, becsekkolsz, leszállsz, átmész a határon és átveszed a következőt, alig marad valami."
+          ],
+          "tips": [
+            "Hosszú utat oszd el nagyjából egyenlően",
+            "Minden repülés egy teljes napot elvisz",
+            "Kevesebb költözés többet ér, mint több hely"
+          ],
+          "table": {
+            "caption": "Javasolt felosztás a két országot érintő úthoz, az oda- és hazaútra szóló hosszú távú járatok nélkül.",
+            "head": [
+              "Teljes út",
+              "Új-Zéland",
+              "Ausztrália",
+              "Kinek jó"
+            ],
+            "rows": [
+              [
+                "2 hét",
+                "10 nap, egy sziget",
+                "4 nap, egy város",
+                "Ízelítő a második országból"
+              ],
+              [
+                "3 hét",
+                "11 nap, egy sziget",
+                "10 nap, egy útvonal",
+                "Valódi autós út mindkét országban"
+              ],
+              [
+                "4 hét",
+                "2 hét, mindkét sziget",
+                "2 hét, egy régió",
+                "A klasszikus fele-fele felosztás"
+              ],
+              [
+                "6 hét",
+                "3 hét, mindkét sziget",
+                "3 hét, egy-két régió",
+                "Hely a pihenőnapoknak és az időjárásnak"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Melyik ország legyen az első, és mikor",
+          "body": [
+            "Előbb a hónapot válaszd ki, aztán a sorrendet. A nyár Új-Zélandon és Ausztrália déli részén ugyanazokra a hónapokra esik, Ausztrália északi része azonban más ritmusban él: a Bureau of Meteorology szerint az esős évszak októbertől áprilisig tart, a hivatalos trópusi ciklonszezon pedig november 1-jétől április 30-ig. Ha Darwint, Cairnst vagy a Kimberleyt szeretnéd, május és szeptember között menj, és számíts rá, hogy Új-Zélandon ilyenkor hideg hónapok vannak.",
+            "Ha Új-Zéland a fő úti cél, gondold végig, hol leszel fáradt. Az északi féltekéről érkezve van, aki a Tasman-tengeren túli városban pihenné ki a repülést, és itt autózva fejezné be az utat, mások frissen járják be Új-Zélandot, és valahol melegen zárnak. Fontosabb a foglalás. Karácsonykor és újévkor a kempingeink korán megtelnek, ezért a rögzített időpontú szakaszt tervezd előre, és a másikat igazítsd hozzá."
+          ],
+          "tips": [
+            "Ausztrália északi része: májustól szeptemberig",
+            "Déli nyár: Új-Zéland és Ausztrália déli része",
+            "Foglald le először a rögzített időpontú szakaszt"
+          ]
+        },
+        {
+          "heading": "Vízum és belépési szabályok mindkét oldalon",
+          "body": [
+            "Mindkét ország szabályainak külön kell megfelelned. A vízummentes országok legtöbb látogatója új-zélandi elektronikus utazási engedélyt (NZeTA) kér, amely NZ$17-től kezdődik, és mellette fizetik a NZ$100 összegű nemzetközi látogatói természetvédelmi és turisztikai illetéket. A legtöbb utazónál 2 évig érvényes, egyszerre legfeljebb 3 hónapos tartózkodást engedélyez, brit útlevéllel 6 hónapot, így egy is elég, ha átrepülsz a Tasman-tengeren, és visszajössz.",
+            "Ausztráliához a jogosult útlevelek tulajdonosai Electronic Travel Authorityt (601-es alosztály) kérnek a hivatalos ETA alkalmazásban AU$20 szolgáltatási díj ellenében, sok európai útlevéllel pedig helyette a díjmentes eVisitor (651-es alosztály) használható. Mindkettő ismételt belépést enged 12 hónapos időszakon belül, alkalmanként legfeljebb 3 hónapra. Az új-zélandi állampolgárok utazás előtt nem kérnek engedélyt, és érkezéskor Special Category vízumra jogosultként bírálják el őket. Két felnőttnek, akiknek NZeTA és ETA alkalmazás kell, a belépési díjak nagyjából NZ$234 plusz AU$40 összegnél kezdődnek.",
+            "Figyelj a továbbutazási jegy szabályára. A légitársaságoknak látniuk kell, hogy elhagyod Új-Zélandot, és az Immigration New Zealand szerint a jegynek kifizetettnek kell lennie, és olyan országba kell szólnia, ahová jogod van belépni. Ha a kiutad egy Ausztráliába tartó járat, még az innenső járatra való becsekkolás előtt rendezd az ausztráliai belépési engedélyedet."
+          ],
+          "tips": [
+            "Egy NZeTA fedezi a visszatérést",
+            "Az ausztráliai vízumot intézd el, mielőtt Új-Zélandra repülsz",
+            "Az útleveled dönti el, melyik vízum kell: mindkét oldalt nézd meg"
+          ],
+          "table": {
+            "caption": "Belépési engedély nyaraláshoz a két bevándorlási hivatal oldalai alapján, 2026. december 23-án olvasva. Más útleveleknek és vízumtípusoknak saját szabályaik vannak.",
+            "head": [
+              "Az útleveled",
+              "Belépés Új-Zélandra",
+              "Belépés Ausztráliába"
+            ],
+            "rows": [
+              [
+                "Új-Zéland",
+                "Nem kell vízum",
+                "Utazás előtt nem kell vízum; érkezéskor Special Category vízum"
+              ],
+              [
+                "Ausztrália",
+                "Nem kell vízum vagy NZeTA",
+                "Nem kell vízum"
+              ],
+              [
+                "Vízummentes vagy ETA-ra jogosult",
+                "NZeTA NZ$17-től plusz NZ$100 illeték",
+                "ETA AU$20 alkalmazásdíjjal"
+              ],
+              [
+                "Sok európai útlevél",
+                "NZeTA NZ$17-től plusz NZ$100 illeték vízummentesség esetén",
+                "eVisitor, díjmentes"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Repülés a Tasman-tengeren át",
+          "body": [
+            "A járatok rövidek. Az Air New Zealand szerint Aucklandből Sydneybe kb. 3 óra 35 perc, Wellingtonból vagy Christchurchből kb. 3 óra 40 perc a repülés, és Queenstownból is közvetlenül repül Sydneybe. A Tasman-tengeren túli más városok és más légitársaságok szélesebb választékot adnak.",
+            "Ha lehet, vegyél olyan jegyet, ahol az érkezési és az indulási város különbözik: érkezz egy városba, indulj egy másikból, például Aucklandbe érkezel, Christchurchből mész Ausztráliába, onnan pedig haza. Megspórolja a visszautat oda, ahol kezdtél, és kétszigetes útnál a második kompátkelést. Mérd össze az egyirányú járműdíjat ezzel a megtakarítással. Mivel mindkét óra számít, az érkezési időket helyi időben ellenőrizd: Új-Zéland általában 2 órával előrébb jár Sydneynél."
+          ],
+          "tips": [
+            "Érkezz egy városba, indulj egy másikból",
+            "Hasonlítsd össze az egyirányú bérlési díjakat",
+            "Új-Zéland általában 2 órával előrébb jár Sydneynél"
+          ]
+        },
+        {
+          "heading": "Biológiai biztonság és kempingfelszerelés mindkét határon",
+          "body": [
+            "Minden repülés előtt tisztítsd meg a felszerelést, és minden határon jelentsd be. Új-Zéland mindenkitől New Zealand Traveller Declaration kitöltését várja el, a használt felszerelést, köztük a túrabakancsot, a sátrat és a kempingfelszerelést be kell jelenteni. Ha a kockázatos árukat akár csak véletlenül is elmulasztod bejelenteni, az azonnali NZ$400 bírsággal járhat.",
+            "Ausztrália is ellenőrzi az érkező utazókat, és a mezőgazdasági minisztériuma kéri, hogy jelentsd be a kempingfelszerelést, és utazás előtt alaposan tisztítsd meg. Az édesvízben járt felszerelésnek, például a gázlóruhának vagy a kajaknak tisztának és teljesen szárazon kell lennie. A tisztítást az indulás előtti este végezd el mindkét országban, amíg a sátornak van ideje megszáradni, az ételt pedig inkább hagyd itt, ahelyett, hogy találgatnád, mi engedélyezett.",
+            "A főzők is megfontolást igényelnek. Az Air New Zealand szerint a kempingfőzőket és az üzemanyagtartályokat teljesen meg kell tisztítani, és üzemanyaggőztől mentesnek kell lenniük, az üzemanyagszagú tárgyakat pedig visszautasíthatják. Ne pakolj gázpalackot: leszállás után vedd meg. <a data-guide=\"new-zealand-biosecurity-camping-gear\">Biológiai biztonsági</a> útmutatónk végigmegy azon, mit kell sikálni."
+          ],
+          "tips": [
+            "Bakancsot és sátrat mindkét irányban jelents be",
+            "Tiszta, száraz felszerelés az előző estétől",
+            "Gázt leszállás után vegyél"
+          ]
+        },
+        {
+          "heading": "Vezetés és lakóautók két országban",
+          "body": [
+            "Mindkét országban bal oldalon vezetnek, ami megkönnyíti a második szakaszt. Vesd össze a jogosítványodat az egyes szabályokkal: <a data-guide=\"overseas-driver-licence-new-zealand\">külföldi jogosítványról szóló</a> útmutatónk Új-Zélandot tárgyalja, az Austroads szerint pedig az Ausztráliába látogatók általában érvényes külföldi jogosítvánnyal vezethetnek, a Northern Territoryban 3, New South Walesben és Victoriában 6 hónapos korláttal.",
+            "Mindkét oldalon külön bérelj, és olvasd el mindkét szerződést, mert az útkorlátozások, az önrész és az egyirányú díjak cégenként és országonként eltérnek. A kempingezési szabályok is mások. Itt a <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezés</a> az önkormányzati és a DOC-szabályoktól függ, és gyakran tanúsított önellátó jármű kell hozzá, ezért ne feltételezd, hogy ami a Tasman-tengeren túl megengedett volt, az itt is az. Lakóautó-bérlési költségeket bemutató útmutatónk a jelenlegi új-zélandi díjakat adja."
+          ],
+          "tips": [
+            "Mindkét országban balra hajtanak",
+            "Mindegyik bérleti szerződést olvasd el",
+            "A kempingezési szabályok nem vihetők át"
+          ]
+        },
+        {
+          "heading": "Egészségbiztosítás, biztosítás és pénz",
+          "body": [
+            "Köss egyetlen utasbiztosítást, amely mindkét országot megnevezi. Az új-zélandi ACC-rendszer mindenkit fedez, aki itt balesetben megsérül, a látogatókat is, de az ACC szerint így is kell utasbiztosítás, mert nem fedezi a betegséget, a felborult terveket és a vészhelyzeti hazautazást.",
+            "A Tasman-tengeren túl az Ausztráliába látogató új-zélandi állampolgárok és állandó lakosok kölcsönös egyezmény alapján ingyenes sürgősségi ellátást kaphatnak az állami kórházakban, egyes szolgáltatásokért, például a mentőszállításért azonban díjat kérhetnek. Más látogatók nézzék meg, van-e hazájuknak egyezménye. A pénz kérdésében a két dollár különböző valuta, ezért állítsd a kártyádat helyi valutában fizetésre, és mindkét szakasz költségvetését külön tervezd az <a data-guide=\"new-zealand-travel-cost-2026\">új-zélandi utazási költségekről szóló útmutatónkkal</a>."
+          ],
+          "tips": [
+            "Egy biztosítás, amely mindkét országot megnevezi",
+            "Az ACC a baleseteket fedezi, a betegséget nem",
+            "Mindkét országot a saját dollárjában tervezd"
+          ]
+        },
+        {
+          "heading": "Az új-zélandi fél tervezése a KiwiCampingben",
+          "body": [
+            "Használd az alkalmazást arra a szakaszra, ahol Új-Zélandon kempingezel. A KiwiCamping feltérképezi a <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kempingeket</a>, a kunyhókat, a nyaralóparkokat és az ürítőállomásokat mindkét fő szigeten, a sorrendbe állított megállókkal és dátumokkal készült út pedig megmutatja köztük az útvonal távolságát.",
+            "Mentsd el a kempingeket, amelyeket szeretnél, még indulás előtt, vedd fel a repülésnapjaidat rögzített végpontként, és a megállók előrejelzését nézd meg, ahogy közeledsz. A foglalás és a nyaralóparkok szabályai továbbra is a nyaralóparktól vagy a DOC-tól származnak, nem az alkalmazástól. Ez egy iPhone-alkalmazás."
+          ],
+          "tips": [
+            "Indulás előtt mentsd el a kempingeket",
+            "Rakd a megállókat autózási sorrendbe",
+            "Erősítsd meg a foglalásokat az üzemeltetőnél"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Megoldható Új-Zéland és Ausztrália egy úton?",
+          "Igen. Repülj köztük, Aucklandből Sydneybe kb. 3 óra 35 perc, és mindkét országban külön járművet bérelj. Három hét értelmes minimum, ha mindkét országban többet akarsz látni egy-két városnál."
+        ],
+        [
+          "Új-Zélandot vagy Ausztráliát látogassam előbb?",
+          "A hónap döntsön. Ha Ausztrália trópusi északi részét akarod, menj oda a száraz évszakban, nagyjából májustól szeptemberig. A déli nyárban Új-Zélandot és Ausztrália déli részét válaszd, az északit hagyd egy másik alkalomra. Ezeken kívül a rögzített foglalásokkal rendelkező ország legyen az első."
+        ],
+        [
+          "Kell vízum Ausztráliába és Új-Zélandra is?",
+          "Mindkét országnak megvannak a saját belépési szabályai, és az egyik nem fedezi a másikat. Az új-zélandi állampolgároknak Ausztráliába utazás előtt nem kell vízum, az ausztrál állampolgároknak Új-Zélandhoz nem kell vízum vagy NZeTA, a legtöbb más látogatónak viszont mindkettőhöz engedély kell, ezért az útleveleddel nézd meg mindkét kormányzati oldalt."
+        ],
+        [
+          "Eljuthatsz Új-Zélandról Ausztráliába hajóval vagy autóval?",
+          "Autóval nem, és a Tasman-tengeren nincs autókomp. Ha nem hajóúton vagy, repülsz."
+        ],
+        [
+          "Van időeltolódás Ausztrália és Új-Zéland között?",
+          "Igen. Új-Zéland általában 2 órával előrébb jár Sydneynél. A különbség minden tavasszal egy hétig 3 óra, mert Új-Zéland egy héttel korábban vált nyári időszámításra, más államok pedig más időt tartanak, ezért nézd meg azt a várost, ahová repülsz."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Immigration New Zealand: NZeTA"
+        },
+        {
+          "label": "MBIE: tájékoztató a látogatói illetékről"
+        },
+        {
+          "label": "Home Affairs: új-zélandi állampolgárok"
+        },
+        {
+          "label": "Home Affairs: Electronic Travel Authority (601-es alosztály)"
+        },
+        {
+          "label": "Home Affairs: eVisitor (651-es alosztály)"
+        },
+        {
+          "label": "MPI: hogyan jelentsd be a tárgyakat Új-Zélandra érkezéskor"
+        },
+        {
+          "label": "Department of Agriculture, Fisheries and Forestry: tanácsok utazóknak"
+        },
+        {
+          "label": "Air New Zealand: korlátozott tárgyak"
+        },
+        {
+          "label": "Air New Zealand: járatok Sydneybe"
+        },
+        {
+          "label": "Bureau of Meteorology: a monszun"
+        },
+        {
+          "label": "Bureau of Meteorology: a trópusi ciklonszezon"
+        },
+        {
+          "label": "Austroads: Ausztráliába látogató sofőrök"
+        },
+        {
+          "label": "ACC: Új-Zélandon megsérült látogatók"
+        },
+        {
+          "label": "MFAT: egészségügy új-zélandiaknak"
+        },
+        {
+          "label": "New Zealand Government: nyári időszámítás"
+        },
+        {
+          "label": "NSW Government: nyári időszámítás"
+        }
+      ]
+    },
+    "travel-new-zealand-without-a-car": {
+      "title": "Új-Zéland autó nélkül 2027: busz, vonat, komp és kempingezés",
+      "description": "Igen, autó nélkül is bejárhatod Új-Zélandot: az InterCity bérletek $140-tól indulnak 10 órára. Vonatnapok és jegyárak, komp gyalogosan és kempingek a megállók közelében.",
+      "region": "Új-Zéland",
+      "imageAlt": "A TranzAlpine vonat egy folyami hídon halad át Cass és Cora Lynn között, mögötte tussockfüves dombok és a Southern Alps csúcsai kék ég alatt",
+      "intro": "Igen, autó nélkül is utazhatsz Új-Zélandon: buszok kötik össze a nagyobb városokat, három festői vonat szeli át mindkét sziget hosszú szakaszait, a Cook Strait komp pedig gyalogos utasokat is szállít. A bökkenő az, hogy a közlekedés a városokban áll meg, ezért egy kempinges út akkor működik, ha minden éjszakát aszerint választasz, milyen közel van egy megállóhoz. Itt van, mi közlekedik, mennyibe kerül, és hol verhetsz sátrat.",
+      "sections": [
+        {
+          "heading": "Van értelme autó nélkül körutazni?",
+          "body": [
+            "A főbb útvonalakon van értelme, azokon kívül nehéz. Az <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> saját bevallása szerint az ország legnagyobb közlekedési hálózata, naponta több mint 100 járattal több mint 600 városba, városkába és településre, így Auckland, Rotorua, Wellington, Christchurch, Tekapō, Queenstown és Te Anau egyaránt könnyen elérhető.",
+            "Amiről lemondasz, az az utolsó néhány kilométer. Sok DOC-kempinghez, strandhoz és ösvényvéghez nem jár busz, és hátizsákkal meg menetrenddel nem jutsz el egy szabad kempingezésre alkalmas helyre. Ha a listád nagyrészt ilyenekből áll, bérelj autót az út egy részére, a <a data-guide=\"car-hire-new-zealand\">autóbérlési útmutatónkban</a> napi árakat és életkori szabályokat találsz."
+          ],
+          "tips": [
+            "Jó: városok és híres látnivalók",
+            "Nehéz: eldugott kempingek és ösvények kiindulópontjai",
+            "Ha kell, keverj bele néhány napnyi autóbérlést"
+          ]
+        },
+        {
+          "heading": "Közlekedés busszal",
+          "body": [
+            "A busz az autó nélküli út gerince. Vehetsz egyszeri jegyeket, vagy az <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> FlexiPass bérletét, amelyet utazási órákra árusítanak, 12 hónapig érvényes, és indulás előtt legfeljebb 2 órával még foglalhatsz vagy módosíthatsz vele buszjegyet. Az Interislander komp is benne van. A másik lehetőség a TravelPass, rögzített útvonallal, amelyet a saját tempódban követhetsz.",
+            "Az órák érzékeltetésére: az InterCity nagyjából 4 órát ad meg Aoraki/Mount Cook Village és Queenstown között, 2 óra 30 percet Queenstown és Te Anau között, és 1 óra 20 percet Tekapō és a falu között. Ha ketten fejenként 20 órát vesztek, együtt $450-et fizettek. Vesd ezt össze az egyszeri jegyek árával a saját dátumaidra, mert egy rövid, két-három szakaszos útnál bérlet nélkül olcsóbb lehet."
+          ],
+          "tips": [
+            "A bérlet 12 hónapig érvényes",
+            "A foglalás módosítható indulás előtt 2 óráig",
+            "Nézd meg az egyszeri jegyek árát is"
+          ],
+          "table": {
+            "caption": "Az InterCity FlexiPass személyenkénti árai, 2026. december 23-i állapot szerint. Több méretet is árusítanak, egészen 80 óráig.",
+            "head": [
+              "Utazási órák",
+              "Ár személyenként"
+            ],
+            "rows": [
+              [
+                "10 óra",
+                "$140"
+              ],
+              [
+                "15 óra",
+                "$199"
+              ],
+              [
+                "20 óra",
+                "$225"
+              ],
+              [
+                "35 óra",
+                "$314"
+              ],
+              [
+                "60 óra",
+                "$518"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Be lehet utazni Új-Zélandot vonattal?",
+          "body": [
+            "Hosszú szakaszokat megtehetsz vonattal, de az egész országot nem. A Great Journeys New Zealand üzemelteti a Northern Explorert Auckland és Wellington között, a Coastal Pacificet Christchurch és Picton között, valamint a TranzAlpine-t Christchurch és Greymouth között. Ezek festői járatok, közlekedési napokon irányonként egy indulással, ezért először a vonatnapokat rögzítsd, és a buszokat illeszd köréjük.",
+            "Dél felé a Northern Explorer hétfőn, csütörtökön és szombaton 7.40-kor indul Aucklandből, és 18.20-kor ér Wellingtonba, a jegyek NZ$249-től kaphatók. Észak felé pénteken, vasárnap és szerdán közlekedik. A Coastal Pacific (jegyek NZ$259-től) reggel 7.00-kor indul Christchurchből, és 13.40-kor Pictonból, csak szeptember 1. és április 30. között naponta, karácsony napján pedig nem. A TranzAlpine (jegyek NZ$249-től) naponta 8.15-kor indul Christchurchből, 10.40-kor ér Arthur's Passba és 13.10-kor Greymouthba, és néhány szünetet tart, például húsvétkor 2027. március 26. és 29. között, május 22. és 28. között, valamint szeptember 25. és 28. között."
+          ],
+          "tips": [
+            "Northern Explorer: hetente három nap irányonként",
+            "Coastal Pacific: májustól augusztusig nem közlekedik",
+            "Foglalás előtt nézd meg a TranzAlpine dátumait"
+          ]
+        },
+        {
+          "heading": "A Cook Strait átkelés gyalogosan",
+          "body": [
+            "Gyalogosként felszállni az autó nélküli út legegyszerűbb része. Az Interislander arra kéri a gyalogos utasokat, hogy az indulás előtt legalább 60 perccel jelentkezzenek be, felveszi a nagy csomagokat és hátizsákokat, két, egyenként legfeljebb 23 kg-os táskát enged, az átkelést pedig nagyjából 3 és fél órásnak adja meg. Wellingtonban ingyenes transzfer jár a vasútállomás 10. peronjától a terminálig, Pictonban a terminál rövid sétára van a városközponttól.",
+            "A vonatút szempontjából a kulcsfontosságú csatlakozás Pictonban van. A Wellingtonból 8.30-kor induló hajó dél körül ér be, a 13.40-es Coastal Pacific előtt, amelynek bejelentkezése ugyanabban a terminálban van. A Bluebridge is jár a szorosban, a <a data-guide=\"bus-ferry-train-costs-new-zealand\">buszos, komp- és vonatköltségekről szóló útmutatónk</a> megadja a díjsávokat."
+          ],
+          "tips": [
+            "Jelentkezz be 60 perccel előtte",
+            "Két táska, egyenként legfeljebb 23 kg",
+            "Dél felé induló vonathoz a reggeli hajót válaszd"
+          ]
+        },
+        {
+          "heading": "Hol kempingezz a busz és a vonat közelében",
+          "body": [
+            "A kempingeket a megállótól vett séta alapján válaszd. Ez a négy olyan hely, ahol tömegközlekedéssel elérhető távolságban sátrazhatsz. Pictonban az Alexanders <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> nagyjából 20 perc sétára van az állomástól, a DOC Avalanche Creek kempingje pedig Arthur's Pass faluban áll, pár percre a vonattól. Nagyrészt parkoló, kis füves területtel, éjszaka zajos, és a keákról híres, ezért pakold el a felszerelésedet.",
+            "Délen a White Horse Hill a DOC kempingje, 2,5 km-re az Aoraki/Mount Cook Village-en túl, a Hooker Valley Road végén, ivóvízzel és főzőhelyiséggel, de áram és zuhany nélkül. Forró zuhany a falu nyilvános menedékében van. A Te Anau Top 10 a városban található, nagyjából 1 km-re a Miro Street buszmegállótól."
+          ],
+          "tips": [
+            "Számolj a sétával teli hátizsákkal",
+            "A DOC-helyeket foglald le: gyalogosan érkezőknek nem tartanak fenn helyet",
+            "A nyári éjszakákra korán megtelnek a helyek"
+          ],
+          "table": {
+            "caption": "Áram nélküli hely vagy sátras kempingezés két felnőttnek egy éjszakára, az egyes parkok vagy a DOC saját oldala alapján, 2026. december 23-i állapot szerint. A nyaralóparkok árai a dátumtól függően változnak.",
+            "head": [
+              "Kemping",
+              "Legközelebbi megálló",
+              "Két felnőtt"
+            ],
+            "rows": [
+              [
+                "Alexanders Holiday Park, Picton",
+                "Picton állomás, kb. 1,5 km",
+                "$50 (2026. december 23-i éjszaka)"
+              ],
+              [
+                "Avalanche Creek, Arthur's Pass (DOC)",
+                "Arthur's Pass állomás, kb. 450 m",
+                "$36"
+              ],
+              [
+                "White Horse Hill, Aoraki/Mount Cook (DOC)",
+                "Mount Cook Village, 2,5 km",
+                "$40"
+              ],
+              [
+                "Te Anau Top 10",
+                "Miro Street, kb. 1 km",
+                "$73 (2027. március 16-i éjszaka)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mit vigyél buszra és vonatra",
+          "body": [
+            "Keveset pakolj, és az üzemanyagot hagyd otthon. Az <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> a legtöbb járaton két feladott táskát enged, egyenként legfeljebb 25 kg-ot, az emeletes buszokon viszont csak egyet, legfeljebb 20 kg-ot, és egy táska hosszának, szélességének és magasságának összege nem haladhatja meg a 158 cm-t. Tilos a gyúlékony folyadék és az üzemanyag, a gázpalackokat is beleértve, ami megváltoztatja a főzést: válassz konyhás nyaralóparkot, vagy olyan ételeket tervezz, amelyekhez nem kell tűzhely.",
+            "A vonatokon szigorúbbak a szabályok. A Scenic osztályú jegy egy nagy, legfeljebb 23 kg-os feladott táskát és egy 7 kg-os kézipoggyászt tartalmaz, egy további táska $35-ba kerül. A kerékpár a vonaton $35, és foglaláskor kell hozzáadni. A buszon a mindkét kerekétől megfosztott, 158 cm-en belüli kerékpár az egyik feladott táskádnak számít, a hely pedig nem garantált, ezért az utazás előtt kérdezz rá."
+          ],
+          "tips": [
+            "Az InterCity járatain nincs gázpalack",
+            "Busz: táskánként 25 kg a legtöbb járaton",
+            "Vonat: 23 kg és egy kis kézipoggyász"
+          ]
+        },
+        {
+          "heading": "Kéthetes autó nélküli útvonal",
+          "body": [
+            "Északról délre haladj, és a vonatok szabják meg a dátumokat. Ez a vázlat Aucklandben indul egy vonatnapon, és Queenstownban ér véget, tartaléknapokkal ott, ahol megéri a második éjszaka. Addig működik, amíg a Coastal Pacific közlekedik; télen inkább busszal menj Pictonból Christchurchbe.",
+            "Ha két hétnél kevesebb időd van, egyetlen szigetet járj be. Autó nélkül a Déli-sziget a jobb választás, ha az ülésből látható tájat nézed: a TranzAlpine egynapos oda-vissza útként Christchurchből, buszokkal Tekapōba, Aoraki/Mount Cookhoz, Queenstownba és Te Anauba."
+          ],
+          "tips": [
+            "Hétfőn, csütörtökön vagy szombaton indulj",
+            "Tarts egy tartaléknapot az időjárásra",
+            "Egy sziget, ha kevés az idő"
+          ],
+          "table": {
+            "caption": "Vázlat, nem menetrend. Foglalás előtt nézd meg az egyes szolgáltatók időpontjait a saját dátumaidra.",
+            "head": [
+              "Napok",
+              "Szakasz",
+              "Hogyan"
+            ],
+            "rows": [
+              [
+                "1–2",
+                "Auckland–Wellington",
+                "Northern Explorer az 1. napon"
+              ],
+              [
+                "3",
+                "Wellington–Picton",
+                "Interislander, reggeli hajó"
+              ],
+              [
+                "4–5",
+                "Picton–Christchurch",
+                "Coastal Pacific"
+              ],
+              [
+                "6",
+                "Arthur's Pass és vissza, vagy a West Coast",
+                "TranzAlpine"
+              ],
+              [
+                "7–9",
+                "Christchurch–Tekapō és Aoraki/Mount Cook",
+                "InterCity"
+              ],
+              [
+                "10–12",
+                "Aoraki/Mount Cook–Queenstown és Te Anau",
+                "InterCity"
+              ],
+              [
+                "13–14",
+                "Milford Sound, majd vissza Queenstownba",
+                "InterCity"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mi marad ki, és hogyan pótolhatod",
+          "body": [
+            "A megállók közötti helyek kimaradnak, de egy részüket visszavásárolhatod. A nagyobb városokból indított egynapos túrák sok látnivalót elérnek. Gyalogtúra előtt gondold végig, hogyan jutsz el az ösvény kezdetéig, mielőtt kunyhót vagy kempinget foglalsz. A belföldi járatok megspórolnak egy hosszú buszos napot, a <a data-guide=\"domestic-flight-costs-new-zealand-2026\">belföldi repülőjegyekről szóló útmutatónk</a> pedig elmagyarázza, mit kell hozzászámolni a jegyárhoz.",
+            "A csomagmegőrző jól jön gyalogtúrán: az <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> Aucklandben, Rotoruában, Wellingtonban, Christchurchben és Queenstownban NZ$8-tól hirdeti táskánként és naponta. Néhány nap autóbérlés az egyik végponton megérhet egyetlen eldugott vidék kedvéért."
+          ],
+          "tips": [
+            "Az egynapos túrák kitöltenek néhány űrt",
+            "A felesleges táskákat hagyd a városban",
+            "Egyetlen eldugott vidékre bérelj autót"
+          ]
+        },
+        {
+          "heading": "Autó nélküli út tervezése a KiwiCampingben",
+          "body": [
+            "A térkép segítségével keress alvóhelyet minden megálló közelében. A KiwiCamping <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kempingeket</a>, menedékházakat és nyaralóparkokat mutat a felszereltségükkel és a díjaikkal, így még azelőtt látod, melyiken van konyha vagy zuhany, hogy csomaggal a hátadon odagyalogolnál.",
+            "Mentsd el a kiszemelt kempingeket, tedd őket útitervbe utazási sorrendben, és nézd meg mindegyikre az előrejelzést. Busz- vagy vonatidőpontokat nem mutat, ezeket tartsd a jegyeiddel. Ez egy iPhone-alkalmazás."
+          ],
+          "tips": [
+            "Szűrj a városhoz közeli sátorhelyekre",
+            "Ments el megállónként egy tartalékot",
+            "A jegyeket és az időpontokat tartsd a szolgáltatónál"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Utazhatsz Új-Zélandon autó nélkül?",
+          "Igen, a nagyobb városokba és a legismertebb helyekre. Az InterCity buszai több mint 600 úti célt érnek el, három festői vonat közlekedik kijelölt útvonalakon, a Cook Strait kompok pedig gyalogos utasokat is szállítanak. A eldugott kempingek és ösvénykezdetek maradnak ki."
+        ],
+        [
+          "Van vonat Auckland és Christchurch között?",
+          "Nem egyetlen járatként. A Northern Explorerrel mész Aucklandből Wellingtonba, kompal Pictonba, onnan pedig a Coastal Pacifickel Christchurchbe. A Coastal Pacific csak szeptember 1. és április 30. között közlekedik."
+        ],
+        [
+          "Mennyibe kerül egy buszbérlet Új-Zélandon?",
+          "Az InterCity FlexiPass utazási órákra szól: $140 a 10 órás, $225 a 20 órás, $314 a 35 órás és $518 a 60 órás, személyenként, 12 hónapig érvényes. Az Interislander komp is benne van."
+        ],
+        [
+          "Lehet kempingezni Új-Zélandon autó nélkül?",
+          "Igen, buszmegállóhoz vagy állomáshoz közeli nyaralóparkokban és DOC-kempingekben, például Pictonban, Te Anauban, Arthur's Passban és Aoraki/Mount Cooknál. Minden éjszakát egy megálló köré tervezz, és nyáron foglalj előre."
+        ],
+        [
+          "Vihetek kempinggázt a buszra?",
+          "Nem. Az InterCity egyetlen járatán sem engedi az üzemanyagot, a gázpalackokat is beleértve. Használd egy nyaralópark konyháját, vagy vegyél gázt ott, ahol használni fogod, és hagyd ott."
+        ],
+        [
+          "El lehet jutni Milford Soundra autó nélkül?",
+          "Igen. Az InterCity naponta indít buszt Te Anauból Milford Soundra, irányonként nagyjából 3 órás úttal, és fjordhajózással egybekötött egynapos túrát is árul."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "InterCity: FlexiPass"
+        },
+        {
+          "label": "InterCity: FlexiPass árak"
+        },
+        {
+          "label": "InterCity: TravelPass"
+        },
+        {
+          "label": "InterCity: poggyász"
+        },
+        {
+          "label": "InterCity: Aoraki/Mount Cook–Queenstown"
+        },
+        {
+          "label": "InterCity: Te Anau–Milford Sound"
+        },
+        {
+          "label": "Great Journeys New Zealand: vonatmenetrendek"
+        },
+        {
+          "label": "Great Journeys New Zealand: bejelentkezés és poggyász"
+        },
+        {
+          "label": "Interislander: gyalogos utasok bejelentkezése"
+        },
+        {
+          "label": "DOC: Avalanche Creek Shelter kemping"
+        },
+        {
+          "label": "DOC: White Horse Hill kemping"
+        },
+        {
+          "label": "Alexanders Holiday Park, Picton: foglalás"
+        },
+        {
+          "label": "Te Anau Top 10: foglalás"
         }
       ]
     }

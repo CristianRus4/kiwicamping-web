@@ -336,7 +336,9 @@
     "holiday-park-cabins-new-zealand": "Innan du bokar tak över huvudet för natten visar <a>KiwiCamping-appen</a> vilka holiday parks som ligger längs rutten och vad mer du kan bo på i närheten.",
     "otago-central-rail-trail-camping": "Innan du lastar packväskorna kan du i <a>KiwiCamping-appen</a> markera campingplatserna nära varje kvällsstopp och se prognosen för var och en.",
     "queenstown-to-invercargill-drive-guide": "Välj en natt i Lumsden, Invercargill eller Bluff innan du lämnar Queenstown, med <a>KiwiCamping-appen</a> som visar avståndet mellan dem.",
-    "lord-of-the-rings-locations-campervan-route": "Spara campingplatsen närmast varje inspelningsplats i <a>KiwiCamping-appen</a> och lägg dem i körordning innan du lämnar Auckland."
+    "lord-of-the-rings-locations-campervan-route": "Spara campingplatsen närmast varje inspelningsplats i <a>KiwiCamping-appen</a> och lägg dem i körordning innan du lämnar Auckland.",
+    "new-zealand-and-australia-one-trip": "För Nya Zeeland-delen lägger <a>KiwiCamping-appen</a> upp DOC-campingplatser och holiday parks i körordning, redo att passa dina flyg över Tasmanhavet.",
+    "travel-new-zealand-without-a-car": "Åker du buss eller tåg hjälper <a>KiwiCamping-appen</a> dig att välja tältplatser nära varje hållplats, innan du måste gå dit med packning."
   },
   "pages": {
     "support": {
@@ -50842,6 +50844,550 @@
         },
         {
           "label": "OSRM-ruttberäkning på OpenStreetMap-data (beräknad 23 december 2026)"
+        }
+      ]
+    },
+    "new-zealand-and-australia-one-trip": {
+      "title": "Nya Zeeland och Australien på en resa 2027: ordning, dagar, visum och flyg",
+      "description": "Båda länderna på en resa: Auckland till Sydney tar cirka 3 timmar 35 minuter med flyg. Vilket land först, hur många dagar var, NZeTA och inreseregler för Australien, biosäkerhet och fordon.",
+      "region": "Nya Zeeland",
+      "imageAlt": "Vågor rullar in mot Piha Beach vid Tasmanhavet, med Lion Rock mellan vattnet och den svarta sanden under blå himmel",
+      "intro": "Ja, du kan se Nya Zeeland och Australien på en och samma resa: Auckland till Sydney tar cirka 3 timmar 35 minuter med flyg, och tre veckor räcker för en hyfsad bit av vartdera landet. Det som brukar skapa problem är inte flygen utan två uppsättningar inreseregler, två gränser med biosäkerhetskontroll och ett separat fordon i varje land. Så här lägger du upp resan från Nya Zeelands sida.",
+      "sections": [
+        {
+          "heading": "Går det att göra båda på en resa?",
+          "body": [
+            "Det går, så länge du ser det som två roadtrips som binds ihop av ett flyg. Det finns ingen väg eller bilfärja över Tasmanhavet, så det du hyr på Nya Zeeland stannar här, och du hämtar något annat när du landar. Det är inget dåligt: en liten bil i staden och en campervan för landsbygden kan vara två olika val.",
+            "Det som inte fungerar är att försöka se hela något av länderna. Nya Zeeland är två huvudöar med en sjöfärd emellan, och Australien är en kontinent. Välj en ö eller en rutt här och en kuststräcka eller en region där. Har du två veckor totalt gör du ett land ordentligt och ger det andra några dagar i högst en stad."
+          ],
+          "tips": [
+            "Två roadtrips som binds ihop av ett flyg",
+            "Ett separat fordon i varje land",
+            "Två veckor passar ett land, inte två"
+          ]
+        },
+        {
+          "heading": "Hur många dagar i varje land",
+          "body": [
+            "Ge Nya Zeeland minst 10 dagar, och dela en längre resa ungefär lika. Tabellen är en startpunkt för två personer som vill köra och campa, inte en regel.",
+            "Vår resplan för 1 vecka håller sig på North Island (Nordön), resplanerna för 10 dagar och 3 veckor visar hur långt du hinner med mer tid, och <a data-guide=\"new-zealand-campervan-4-to-6-weeks-itinerary\">resplanen för 4 till 6 veckor</a> täcker båda öarna i lugn takt. Räkna flygdagen som förlorad på båda sidor: när du har lämnat tillbaka ett fordon, checkat in, landat, tagit dig genom gränskontrollen och hämtat nästa finns det inte mycket kvar."
+          ],
+          "tips": [
+            "Dela en lång resa ungefär lika",
+            "Räkna bort en hel dag för varje flyg",
+            "Färre förflyttningar slår fler platser"
+          ],
+          "table": {
+            "caption": "Förslag på uppdelning för en resa som täcker båda länderna, utan långflygen till och från hemmet.",
+            "head": [
+              "Hela resan",
+              "Nya Zeeland",
+              "Australien",
+              "Passar för"
+            ],
+            "rows": [
+              [
+                "2 veckor",
+                "10 dagar, en ö",
+                "4 dagar, en stad",
+                "En försmak av det andra landet"
+              ],
+              [
+                "3 veckor",
+                "11 dagar, en ö",
+                "10 dagar, en rutt",
+                "En riktig roadtrip i vartdera"
+              ],
+              [
+                "4 veckor",
+                "2 veckor, båda öarna",
+                "2 veckor, en region",
+                "Den klassiska jämna fördelningen"
+              ],
+              [
+                "6 veckor",
+                "3 veckor, båda öarna",
+                "3 veckor, en eller två regioner",
+                "Utrymme för vilodagar och väder"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Vilket land först, och när",
+          "body": [
+            "Välj månad först och ordning sedan. Sommaren infaller samma månader på Nya Zeeland och i södra Australien, men norra Australien går efter en annan klocka: Bureau of Meteorology anger regntiden som oktober till april, med den officiella cyklonsäsongen från 1 november till 30 april. Vill du till Darwin, Cairns eller Kimberley, åk mellan maj och september, och räkna med att Nya Zeeland då har sina kalla månader.",
+            "Om Nya Zeeland är huvudresan, fundera på var du kommer att vara trött. När du kommer från norra halvklotet vill en del skaka av sig flyget i en stad på andra sidan Tasmanhavet och avsluta här på vägen; andra kör Nya Zeeland utvilade och slutar någonstans varmt. Viktigare är bokningarna. Över jul och nyår blir campingplatserna här fullbokade tidigt, så lägg etappen med fasta datum först i planeringen och passa in den andra runt den."
+          ],
+          "tips": [
+            "Norra Australien: maj till september",
+            "Sydlig sommar: Nya Zeeland och södra Australien",
+            "Boka etappen med fasta datum först"
+          ]
+        },
+        {
+          "heading": "Visum och inreseregler i båda länderna",
+          "body": [
+            "Du måste uppfylla varje lands regler för sig. De flesta besökare från länder med visumfrihet ansöker om en New Zealand Electronic Travel Authority (NZeTA), som kostar från 17 NZD, och betalar samtidigt avgiften International Visitor Conservation and Tourism Levy på 100 NZD. Den gäller i 2 år för de flesta resenärer och tillåter vistelser på upp till 3 månader åt gången, eller 6 månader för brittiska pass, så en räcker om du åker över Tasmanhavet och tillbaka.",
+            "För Australien ansöker pass som är berättigade om en Electronic Travel Authority (subclass 601) i den officiella ETA-appen mot en serviceavgift på 20 AUD, och många europeiska pass kan i stället använda gratis eVisitor (subclass 651). Båda tillåter upprepade besök under en period på 12 månader, upp till 3 månader per gång. Nyzeeländska medborgare ansöker inte före resan och prövas för ett Special Category-visum vid ankomsten. För två vuxna som behöver NZeTA och ETA-appen börjar inreseavgifterna på cirka 234 NZD plus 40 AUD.",
+            "Se upp med regeln om vidareresebiljett. Flygbolagen måste kunna se att du lämnar Nya Zeeland, och Immigration New Zealand säger att biljetten ska vara betald och gå till ett land du har rätt att resa in i. Om din väg ut är ett flyg till Australien, ordna tillståndet att resa in i Australien innan du checkar in på flyget härifrån."
+          ],
+          "tips": [
+            "En NZeTA gäller även för ett återbesök",
+            "Ordna visumet till Australien innan du flyger till Nya Zeeland",
+            "Ditt pass avgör vilket visum: kolla båda webbplatserna"
+          ],
+          "table": {
+            "caption": "Inreisetillstånd för semester, från de två migrationsmyndigheterna, läst 23 december 2026. Andra pass och visumtyper har egna regler.",
+            "head": [
+              "Ditt pass",
+              "Inresa till Nya Zeeland",
+              "Inresa till Australien"
+            ],
+            "rows": [
+              [
+                "Nya Zeeland",
+                "Inget visum behövs",
+                "Inget visum före resan; Special Category-visum vid ankomsten"
+              ],
+              [
+                "Australien",
+                "Inget visum eller NZeTA behövs",
+                "Inget visum behövs"
+              ],
+              [
+                "Visumfrihet eller rätt till ETA",
+                "NZeTA från 17 NZD plus avgift på 100 NZD",
+                "ETA med appavgift på 20 AUD"
+              ],
+              [
+                "Många europeiska pass",
+                "NZeTA från 17 NZD plus avgift på 100 NZD vid visumfrihet",
+                "eVisitor, gratis"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Flyga över Tasmanhavet",
+          "body": [
+            "Flygen är korta. Air New Zealand anger cirka 3 timmar 35 minuter från Auckland till Sydney och cirka 3 timmar 40 minuter från Wellington eller Christchurch, och bolaget flyger också direkt till Sydney från Queenstown. Andra städer på andra sidan Tasmanhavet och andra flygbolag ger fler val.",
+            "Köp en biljett där du landar i en stad och reser hem från en annan om du kan: till exempel in till Auckland, ut från Christchurch till Australien och hem därifrån. Då slipper du köra tillbaka dit du började och, på en resa över två öar, en andra färjeöverfart. Jämför avgiften för enkelriktad hyra med den besparingen. Eftersom båda tidszonerna spelar roll, kolla ankomsttiderna i lokal tid: Nya Zeeland ligger oftast 2 timmar före Sydney."
+          ],
+          "tips": [
+            "Landa i en stad, res hem från en annan",
+            "Jämför avgifter för enkelriktad hyra",
+            "Nya Zeeland ligger oftast 2 timmar före Sydney"
+          ]
+        },
+        {
+          "heading": "Biosäkerhet och campingutrustning vid båda gränserna",
+          "body": [
+            "Rengör utrustningen före varje flyg och deklarera den vid varje gräns. Nya Zeeland kräver att alla fyller i en New Zealand Traveller Declaration, och använd utrustning, inklusive vandringskängor, tält och campingutrustning, måste deklareras. Om du inte deklarerar riskvaror, även av misstag, kan det ge ett omedelbart bötesbelopp på 400 NZD.",
+            "Australien kontrollerar också ankommande resenärer, och jordbruksdepartementet ber dig deklarera campingutrustning och rengöra den noga före resan. Utrustning som har varit i sötvatten, som vadarbyxor eller en kajak, ska vara ren och helt torr. Gör rent kvällen innan du lämnar varje land, medan tältet hinner torka, och lämna maten kvar i stället för att gissa vad som är tillåtet.",
+            "Även campingkök kräver eftertanke. Air New Zealand säger att campingkök och bränslebehållare måste vara helt rengjorda och fria från bränsleångor, och saker som luktar bränsle kan nekas. Packa inte gasolflaskor: köp dem när du har landat. Vår guide om <a data-guide=\"new-zealand-biosecurity-camping-gear\">biosäkerhet</a> går igenom vad du ska skrubba."
+          ],
+          "tips": [
+            "Deklarera kängor och tält åt båda hållen",
+            "Rengör och torka utrustningen kvällen innan",
+            "Köp gas när du har landat"
+          ]
+        },
+        {
+          "heading": "Köra och hyra husbil i två länder",
+          "body": [
+            "Du kör på vänster sida i båda länderna, vilket gör den andra etappen enklare. Kontrollera ditt körkort mot varje lands regler: vår guide om <a data-guide=\"overseas-driver-licence-new-zealand\">utländskt körkort</a> gäller Nya Zeeland, och Austroads uppger att besökare i Australien i allmänhet får köra på ett giltigt utländskt körkort, med gränser på 3 månader i Northern Territory och 6 månader i New South Wales och Victoria.",
+            "Hyr separat i varje land och läs båda avtalen, eftersom vägbegränsningar, självrisk och avgifter för enkelriktad hyra skiljer sig mellan företag och länder. Campingreglerna skiljer sig också. Här beror <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> på kommunens regler och på DOC:s (Department of Conservation, Nya Zeelands naturvårdsmyndighet) regler och kräver ofta ett certifierat self-contained-fordon, så utgå inte från att det du gjorde på andra sidan Tasmanhavet är tillåtet här. Vår guide om kostnader för husbilshyra visar aktuella priser för Nya Zeeland."
+          ],
+          "tips": [
+            "Vänstertrafik i båda länderna",
+            "Läs varje hyresavtal",
+            "Campingreglerna gäller inte i båda länderna"
+          ]
+        },
+        {
+          "heading": "Sjukvård, försäkring och pengar",
+          "body": [
+            "Teckna en reseförsäkring som nämner båda länderna. ACC-systemet på Nya Zeeland täcker alla som skadas i en olycka här, besökare inklusive, men ACC säger att du ändå behöver reseförsäkring eftersom den inte täcker sjukdom, störda planer eller nödhemresa.",
+            "På andra sidan Tasmanhavet kan nyzeeländska medborgare och permanent bosatta som besöker Australien få gratis akutvård på offentliga sjukhus enligt ett ömsesidigt avtal, men vissa tjänster, som ambulanstransport, kan kosta pengar. Andra besökare bör kolla om det egna landet har ett avtal. När det gäller pengar är de två dollarna olika valutor, så ställ in kortet på att betala i lokal valuta och budgetera varje etapp för sig med vår <a data-guide=\"new-zealand-travel-cost-2026\">guide om reskostnader på Nya Zeeland</a>."
+          ],
+          "tips": [
+            "En försäkring som nämner båda länderna",
+            "ACC täcker olyckor, inte sjukdom",
+            "Budgetera varje land i sin egen dollar"
+          ]
+        },
+        {
+          "heading": "Planera Nya Zeeland-delen i KiwiCamping",
+          "body": [
+            "Använd appen för etappen där du campar på Nya Zeeland. KiwiCamping visar <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingplatser</a>, stugor, holiday parks och tömningsstationer på båda huvudöarna, och en resa med stopp i rätt ordning och datum visar körsträckan mellan dem.",
+            "Spara de campingplatser du vill ha innan du åker hemifrån, lägg in flygdagarna som fasta ändpunkter och kolla prognosen för varje stopp när det närmar sig. Bokning och regler för platserna kommer fortfarande från respektive holiday park eller DOC, inte från appen. Det är en iPhone-app."
+          ],
+          "tips": [
+            "Spara campingplatser innan du åker",
+            "Lägg stoppen i körordning",
+            "Bekräfta bokningar hos den som driver platsen"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Går det att göra Nya Zeeland och Australien på en resa?",
+          "Ja. Flyg mellan dem, cirka 3 timmar 35 minuter från Auckland till Sydney, och hyr ett separat fordon i varje land. Tre veckor är ett rimligt minimum om du vill se mer än en stad eller två i vartdera."
+        ],
+        [
+          "Ska jag besöka Nya Zeeland eller Australien först?",
+          "Låt månaden avgöra. Vill du till det tropiska norra Australien, åk dit under torrsäsongen, ungefär maj till september. Under den södra sommaren tar du Nya Zeeland och södra Australien och sparar norr till en annan gång. Utanför de perioderna lägger du landet med de fasta bokningarna först."
+        ],
+        [
+          "Behöver jag visum för både Australien och Nya Zeeland?",
+          "Varje land har egna inreseregler och det ena täcker inte det andra. Nyzeeländska medborgare behöver inget visum före resa till Australien, australiska medborgare behöver inget visum eller NZeTA för Nya Zeeland, och de flesta andra besökare behöver tillstånd för båda, så kolla båda myndigheternas webbplatser med ditt pass."
+        ],
+        [
+          "Kan man åka från Nya Zeeland till Australien med båt eller bil?",
+          "Du kan inte köra dit, och det finns ingen bilfärja över Tasmanhavet. Om du inte åker på kryssning flyger du."
+        ],
+        [
+          "Är det tidsskillnad mellan Australien och Nya Zeeland?",
+          "Ja. Nya Zeeland ligger oftast 2 timmar före Sydney. Skillnaden är 3 timmar under en vecka varje vår, eftersom Nya Zeeland börjar med sommartid en vecka tidigare, och andra delstater har annan tid, så kolla staden du flyger till."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Immigration New Zealand: NZeTA"
+        },
+        {
+          "label": "MBIE: information om besöksavgiften för besökare"
+        },
+        {
+          "label": "Home Affairs: nyzeeländska medborgare"
+        },
+        {
+          "label": "Home Affairs: Electronic Travel Authority (subclass 601)"
+        },
+        {
+          "label": "Home Affairs: eVisitor (subclass 651)"
+        },
+        {
+          "label": "MPI: så deklarerar du varor vid ankomst till Nya Zeeland"
+        },
+        {
+          "label": "Department of Agriculture, Fisheries and Forestry: råd till resenärer"
+        },
+        {
+          "label": "Air New Zealand: begränsade föremål"
+        },
+        {
+          "label": "Air New Zealand: flyg till Sydney"
+        },
+        {
+          "label": "Bureau of Meteorology: monsunen"
+        },
+        {
+          "label": "Bureau of Meteorology: cyklonsäsongen"
+        },
+        {
+          "label": "Austroads: förare som besöker Australien"
+        },
+        {
+          "label": "ACC: besökare som skadas på Nya Zeeland"
+        },
+        {
+          "label": "MFAT: hälsa för nyzeeländare"
+        },
+        {
+          "label": "New Zealand Government: sommartid"
+        },
+        {
+          "label": "NSW Government: sommartid"
+        }
+      ]
+    },
+    "travel-new-zealand-without-a-car": {
+      "title": "Nya Zeeland utan bil 2027: buss, tåg, färja och camping",
+      "description": "Ja, du kan resa runt i Nya Zeeland utan bil: InterCity-pass från 140 NZD för 10 timmar. Tågdagar och priser, färjan till fots och campingplatser nära hållplatserna.",
+      "region": "Nya Zeeland",
+      "imageAlt": "TranzAlpine-tåget korsar en flodbro mellan Cass och Cora Lynn, med kullar av tussockgräs och toppar i Sydalperna bakom under blå himmel",
+      "intro": "Ja, du kan resa i Nya Zeeland utan bil: bussar förbinder de större städerna, tre natursköna tåg täcker långa sträckor på båda öarna, och färjan över Cooksundet tar passagerare utan bil. Haken är att kollektivtrafiken stannar i orterna, så en campingresa fungerar när du väljer varje natt efter hur nära en hållplats den ligger. Här är vad som går, vad det kostar och var du kan slå upp ett tält.",
+      "sections": [
+        {
+          "heading": "Går det att åka runt utan bil?",
+          "body": [
+            "Det går bra på de stora rutterna och är svårt utanför dem. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> beskriver sig som landets största transportnätverk, med över 100 dagliga avgångar till fler än 600 städer, orter och samhällen, så Auckland, Rotorua, Wellington, Christchurch, Tekapō, Queenstown och Te Anau är alla lätta att nå.",
+            "Det du går miste om är de sista kilometrarna. Många DOC-campingplatser (DOC är Department of Conservation, Nya Zeelands naturvårdsmyndighet), stränder och ledslut saknar buss, och du når inte en freedom camping-plats med ryggsäck och tidtabell. Består din lista mest av sådana ställen kan du hyra bil under en del av resan, och i vår <a data-guide=\"car-hire-new-zealand\">guide till biluthyrning</a> finns dagspriser och åldersregler."
+          ],
+          "tips": [
+            "Bra: städer och kända sevärdheter",
+            "Svårt: avlägsna campingplatser och ledslut",
+            "Blanda in några dagar med hyrbil om du behöver"
+          ]
+        },
+        {
+          "heading": "Så tar du dig runt med buss",
+          "body": [
+            "Bussen är ryggraden i en resa utan bil. Du kan köpa enkelbiljetter eller FlexiPass från <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a>, som säljs per restimme, gäller i 12 månader och låter dig boka eller ändra en bussresa upp till 2 timmar före avgång. Passet gäller också på färjan Interislander. TravelPass är det andra alternativet, med en fast resplan som du följer i egen takt.",
+            "Så här många timmar kan det handla om: InterCity anger ca 4 timmar från Aoraki/Mount Cook Village till Queenstown, 2 timmar 30 minuter från Queenstown till Te Anau och 1 timme 20 minuter från Tekapō till byn. Två personer som köper 20 timmar var betalar 450 NZD. Jämför med enkelbiljetter för dina egna datum, för en kort resa med två eller tre etapper kan bli billigare utan pass."
+          ],
+          "tips": [
+            "Passet gäller i 12 månader",
+            "Ändra bokningar upp till 2 timmar före avgång",
+            "Kolla priset på enkelbiljetter också"
+          ],
+          "table": {
+            "caption": "Priser för InterCity FlexiPass per person, avlästa 23 december 2026. Fler storlekar säljs, upp till 80 timmar.",
+            "head": [
+              "Restimmar",
+              "Pris per person"
+            ],
+            "rows": [
+              [
+                "10 timmar",
+                "140 NZD"
+              ],
+              [
+                "15 timmar",
+                "199 NZD"
+              ],
+              [
+                "20 timmar",
+                "225 NZD"
+              ],
+              [
+                "35 timmar",
+                "314 NZD"
+              ],
+              [
+                "60 timmar",
+                "518 NZD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Går det att åka tåg i Nya Zeeland?",
+          "body": [
+            "Du kan ta tåget långa sträckor, men inte i hela landet. Great Journeys New Zealand kör Northern Explorer mellan Auckland och Wellington, Coastal Pacific mellan Christchurch och Picton och TranzAlpine mellan Christchurch och Greymouth. Det är turisttåg med en avgång åt varje håll de dagar de går, så bestäm tågdagarna först och lägg bussarna runt dem.",
+            "Söderut avgår Northern Explorer från Auckland kl. 7.40 på måndag, torsdag och lördag och är framme i Wellington kl. 18.20, med priser från 249 NZD. Norrut går den på fredag, söndag och onsdag. Coastal Pacific, från 259 NZD, lämnar Christchurch kl. 7.00 och Picton kl. 13.40 och går bara dagligen från 1 september till 30 april, och inte på juldagen. TranzAlpine, från 249 NZD, lämnar Christchurch dagligen kl. 8.15, är i Arthur's Pass kl. 10.40 och i Greymouth kl. 13.10, och har vissa uppehåll, bland annat påsk 26–29 mars 2027, 22–28 maj och 25–28 september."
+          ],
+          "tips": [
+            "Northern Explorer: tre dagar i veckan åt varje håll",
+            "Coastal Pacific: går inte från maj till augusti",
+            "Kontrollera datumen för TranzAlpine innan du bokar"
+          ]
+        },
+        {
+          "heading": "Över Cooksundet till fots",
+          "body": [
+            "Gå ombord till fots: det är den enklaste delen av en resa utan bil. Interislander vill att passagerare utan bil checkar in minst 60 minuter före avgång, tar emot stora väskor och ryggsäckar, tillåter två väskor på upp till 23 kg vardera och anger överfarten till ca 3 och en halv timme. I Wellington går en gratis skyttelbuss till terminalen från Platform 10 vid järnvägsstationen, och i Picton ligger terminalen en kort promenad från centrum.",
+            "Anslutningen som får tågresan att fungera finns i Picton. Avgången kl. 8.30 från Wellington är framme runt kl. 12, före Coastal Pacific kl. 13.40, vars incheckning sker vid samma terminal. Bluebridge kör också över sundet, och i vår <a data-guide=\"bus-ferry-train-costs-new-zealand\">guide till kostnader för buss, färja och tåg</a> finns prisspannen."
+          ],
+          "tips": [
+            "Checka in 60 minuter före avgång",
+            "Två väskor på upp till 23 kg vardera",
+            "Ta morgonavgången för tåget söderut"
+          ]
+        },
+        {
+          "heading": "Var du campar nära buss och tåg",
+          "body": [
+            "Välj campingplats efter hur långt du måste gå från hållplatsen. De här fyra har tältplatser som går att nå med kollektivtrafik. Alexanders <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> i Picton ligger ungefär 20 minuters promenad från stationen (en holiday park är en större camping med kök, ungefär som en svensk familjecamping), och DOC-campingplatsen Avalanche Creek ligger i byn Arthur's Pass, några minuter från tåget. Den är mest parkering med en liten gräsyta, bullrig på natten och känd för kea, så stuva undan utrustningen.",
+            "I söder är White Horse Hill DOC:s campingplats 2,5 km bortom Aoraki/Mount Cook Village, i slutet av Hooker Valley Road, med dricksvatten och ett kokskjul men utan el eller duschar. Varma duschar finns i det allmänna skjulet i byn. Te Anau Top 10 ligger i staden, ca 1 km från busshållplatsen vid Miro Street."
+          ],
+          "tips": [
+            "Räkna med promenaden med full packning",
+            "Boka DOC-platserna: inga platser hålls för den som kommer utan bokning",
+            "Sommarnätter blir fullbokade tidigt"
+          ],
+          "table": {
+            "caption": "Plats utan el eller tältcamping för två vuxna en natt, enligt varje holiday parks eller DOC:s egen sida, avläst 23 december 2026. Priserna på holiday parks ändras med datumet.",
+            "head": [
+              "Campingplats",
+              "Närmaste hållplats",
+              "Två vuxna"
+            ],
+            "rows": [
+              [
+                "Alexanders Holiday Park, Picton",
+                "Stationen i Picton, ca 1,5 km",
+                "50 NZD (natten 23 december 2026)"
+              ],
+              [
+                "Avalanche Creek, Arthur's Pass (DOC)",
+                "Stationen i Arthur's Pass, ca 450 m",
+                "36 NZD"
+              ],
+              [
+                "White Horse Hill, Aoraki/Mount Cook (DOC)",
+                "Mount Cook Village, 2,5 km",
+                "40 NZD"
+              ],
+              [
+                "Te Anau Top 10",
+                "Miro Street, ca 1 km",
+                "73 NZD (natten 16 mars 2027)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Vad du kan ta med på buss och tåg",
+          "body": [
+            "Packa lätt och lämna bränslet hemma. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> tillåter två incheckade väskor på upp till 25 kg vardera på de flesta linjer, men bara en på upp till 20 kg på dubbeldäckare, och en väskas längd, bredd och höjd får tillsammans inte vara mer än 158 cm. Brandfarliga vätskor och bränsle, inklusive gasflaskor, är förbjudna, vilket påverkar hur du lagar mat: välj holiday parks med kök eller planera måltider som inte kräver stormkök.",
+            "Tågen är strängare. En biljett i Scenic class inkluderar en stor incheckad väska på upp till 23 kg och en handbagageväska på 7 kg, och en extra väska kostar 35 NZD. En cykel kostar 35 NZD på tåget och måste läggas till när du bokar. På bussen räknas en cykel med båda hjulen demonterade som ryms inom 158 cm som en av dina incheckade väskor, och plats är inte garanterad, så fråga innan du reser."
+          ],
+          "tips": [
+            "Inga gasflaskor på InterCity",
+            "Buss: 25 kg per väska på de flesta linjer",
+            "Tåg: 23 kg plus en liten handbagageväska"
+          ]
+        },
+        {
+          "heading": "En tvåveckorsrutt utan bil",
+          "body": [
+            "Åk den från norr till söder och låt tågen bestämma datumen. Rutten börjar i Auckland en tågdag och slutar i Queenstown, med reservdagar på de ställen där en andra natt lönar sig. Den fungerar medan Coastal Pacific går; på vintern tar du bussen från Picton till Christchurch i stället.",
+            "Har du mindre än två veckor, välj en ö. South Island (Sydön) utan bil är det bättre valet för utsikt från sätet, med TranzAlpine som dagsresa tur och retur från Christchurch och bussar till Tekapō, Aoraki/Mount Cook, Queenstown och Te Anau."
+          ],
+          "tips": [
+            "Starta en måndag, torsdag eller lördag",
+            "Spara en reservdag för vädret",
+            "En ö om tiden är knapp"
+          ],
+          "table": {
+            "caption": "En skiss, inte en tidtabell. Kontrollera varje operatörs tider för dina datum innan du bokar.",
+            "head": [
+              "Dagar",
+              "Etapp",
+              "Hur"
+            ],
+            "rows": [
+              [
+                "1–2",
+                "Auckland–Wellington",
+                "Northern Explorer dag 1"
+              ],
+              [
+                "3",
+                "Wellington–Picton",
+                "Interislander, morgonavgång"
+              ],
+              [
+                "4–5",
+                "Picton–Christchurch",
+                "Coastal Pacific"
+              ],
+              [
+                "6",
+                "Arthur's Pass tur och retur, eller West Coast",
+                "TranzAlpine"
+              ],
+              [
+                "7–9",
+                "Christchurch–Tekapō och Aoraki/Mount Cook",
+                "InterCity"
+              ],
+              [
+                "10–12",
+                "Aoraki/Mount Cook–Queenstown och Te Anau",
+                "InterCity"
+              ],
+              [
+                "13–14",
+                "Milford Sound, sedan tillbaka till Queenstown",
+                "InterCity"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Det du går miste om, och hur du fyller luckan",
+          "body": [
+            "Du går miste om platserna mellan hållplatserna, och en del av dem kan du köpa tillbaka. Dagsturer från de större städerna når många sevärdheter. För en vandring (tramping): räkna ut hur du tar dig till ledens start innan du bokar en stuga eller campingplats. Inrikesflyg hoppar över en lång bussdag, och i vår <a data-guide=\"domestic-flight-costs-new-zealand-2026\">guide till inrikesflyg</a> förklaras vad du ska lägga till på biljettpriset.",
+            "Bagageförvaring underlättar på en vandring: <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> annonserar den från 8 NZD per väska och dag i Auckland, Rotorua, Wellington, Christchurch och Queenstown. Några dagar med hyrbil i ena änden kan vara värt det för en enda avlägsen region."
+          ],
+          "tips": [
+            "Dagsturer fyller en del luckor",
+            "Lämna extra väskor i stan",
+            "Hyr bil för en avlägsen region"
+          ]
+        },
+        {
+          "heading": "Planera en resa utan bil i KiwiCamping",
+          "body": [
+            "Använd kartan för att hitta ett ställe att övernatta nära varje hållplats. KiwiCamping visar <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingplatser</a>, stugor och holiday parks med faciliteter och avgifter, så att du ser vilka som har kök eller duschar innan du går dit med packning.",
+            "Spara de campingplatser du överväger, lägg dem i en resa i den ordning du reser och kolla prognosen för var och en. Appen visar inte buss- eller tågtider, så ha dem med dina biljetter. Det är en iPhone-app."
+          ],
+          "tips": [
+            "Filtrera på tältplatser nära tätorten",
+            "Spara en reserv per stopp",
+            "Ha biljetter och tider hos operatören"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Går det att resa i Nya Zeeland utan bil?",
+          "Ja, till de större städerna och de mest kända platserna. InterCity-bussar når fler än 600 destinationer, tre natursköna tåg går på fasta rutter och färjorna över Cooksundet tar passagerare utan bil. Avlägsna campingplatser och ledstarter är det du går miste om."
+        ],
+        [
+          "Finns det tåg från Auckland till Christchurch?",
+          "Inte som en enda linje. Du tar Northern Explorer från Auckland till Wellington, färjan till Picton och sedan Coastal Pacific till Christchurch. Coastal Pacific går bara från 1 september till 30 april."
+        ],
+        [
+          "Vad kostar ett bussbiljettpass i Nya Zeeland?",
+          "FlexiPass från InterCity säljs per restimme: 140 NZD för 10 timmar, 225 NZD för 20 timmar, 314 NZD för 35 timmar och 518 NZD för 60 timmar, per person och giltigt i 12 månader. Det gäller också på färjan Interislander."
+        ],
+        [
+          "Går det att campa i Nya Zeeland utan bil?",
+          "Ja, på holiday parks och DOC-campingplatser nära en busshållplats eller station, till exempel i Picton, Te Anau, Arthur's Pass och Aoraki/Mount Cook. Planera varje natt kring en hållplats och boka på sommaren."
+        ],
+        [
+          "Kan jag ta med campinggas på bussen?",
+          "Nej. InterCity förbjuder bränsle, inklusive gasflaskor, på alla linjer. Använd köket på en holiday park, eller köp gas där du ska använda den och lämna den kvar."
+        ],
+        [
+          "Går det att ta sig till Milford Sound utan bil?",
+          "Ja. InterCity kör dagliga bussar från Te Anau till Milford Sound, ca 3 timmar enkel väg, och säljer en dagstur med kryssning på fjorden."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "InterCity: FlexiPass"
+        },
+        {
+          "label": "InterCity: priser för FlexiPass"
+        },
+        {
+          "label": "InterCity: TravelPass"
+        },
+        {
+          "label": "InterCity: bagage"
+        },
+        {
+          "label": "InterCity: Aoraki/Mount Cook till Queenstown"
+        },
+        {
+          "label": "InterCity: Te Anau till Milford Sound"
+        },
+        {
+          "label": "Great Journeys New Zealand: tågtidtabeller"
+        },
+        {
+          "label": "Great Journeys New Zealand: incheckning och bagage"
+        },
+        {
+          "label": "Interislander: incheckning för passagerare utan bil"
+        },
+        {
+          "label": "DOC: campingplatsen Avalanche Creek Shelter"
+        },
+        {
+          "label": "DOC: campingplatsen White Horse Hill"
+        },
+        {
+          "label": "Alexanders Holiday Park, Picton: bokning"
+        },
+        {
+          "label": "Te Anau Top 10: bokning"
         }
       ]
     }

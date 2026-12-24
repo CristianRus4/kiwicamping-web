@@ -341,7 +341,9 @@
     "holiday-park-cabins-new-zealand": "Sebelum Anda memesan tempat beratap untuk semalam, <a>aplikasi KiwiCamping</a> menunjukkan holiday park mana yang ada di sepanjang rute Anda dan apa lagi yang bisa Anda pilih untuk menginap di dekatnya.",
     "otago-central-rail-trail-camping": "Sebelum memuat pannier, <a>aplikasi KiwiCamping</a> memungkinkan Anda menandai area perkemahan di dekat setiap pemberhentian malam dan melihat prakiraan cuaca di masing-masing tempat.",
     "queenstown-to-invercargill-drive-guide": "Pilih malam di Lumsden, Invercargill, atau Bluff sebelum meninggalkan Queenstown, dengan <a>aplikasi KiwiCamping</a> yang menampilkan jarak di antara semuanya.",
-    "lord-of-the-rings-locations-campervan-route": "Simpan kemah terdekat dari setiap lokasi film di <a>aplikasi KiwiCamping</a> dan susun sesuai urutan berkendara sebelum Anda berangkat dari Auckland."
+    "lord-of-the-rings-locations-campervan-route": "Simpan kemah terdekat dari setiap lokasi film di <a>aplikasi KiwiCamping</a> dan susun sesuai urutan berkendara sebelum Anda berangkat dari Auckland.",
+    "new-zealand-and-australia-one-trip": "Untuk separuh perjalanan di Selandia Baru, <a>aplikasi KiwiCamping</a> menata area perkemahan DOC dan holiday park sesuai urutan berkendara, siap disesuaikan dengan penerbangan Anda menyeberangi Tasman.",
+    "travel-new-zealand-without-a-car": "Jika bepergian dengan bus atau kereta, <a>aplikasi KiwiCamping</a> membantu Anda memilih lokasi tenda dekat setiap pemberhentian sebelum Anda harus berjalan ke sana dengan ransel."
   },
   "pages": {
     "support": {
@@ -50847,6 +50849,550 @@
         },
         {
           "label": "Rute OSRM pada data OpenStreetMap (dihitung 23 Desember 2026)"
+        }
+      ]
+    },
+    "new-zealand-and-australia-one-trip": {
+      "title": "Selandia Baru dan Australia dalam Satu Perjalanan 2027: Urutan, Hari, Visa, Penerbangan",
+      "description": "Kedua negara dalam satu perjalanan: Auckland ke Sydney sekitar 3 jam 35 menit dengan pesawat. Mana yang dikunjungi dulu, berapa hari masing-masing, NZeTA dan aturan masuk Australia, biosekuriti, dan kendaraan.",
+      "region": "Selandia Baru",
+      "imageAlt": "Ombak bergulung ke Piha Beach di Laut Tasman, dengan Lion Rock berdiri di antara air dan pasir hitam di bawah langit biru",
+      "intro": "Ya, Anda bisa melihat Selandia Baru dan Australia dalam satu perjalanan: Auckland ke Sydney sekitar 3 jam 35 menit dengan pesawat, dan tiga minggu cukup untuk menjelajahi sebagian yang lumayan besar dari masing-masing negara. Yang membuat orang tersandung bukan penerbangannya, melainkan dua perangkat aturan masuk, dua perbatasan biosekuriti, dan kendaraan terpisah di tiap sisi. Beginilah cara menyusunnya dari sisi Selandia Baru.",
+      "sections": [
+        {
+          "heading": "Bisakah melakukan keduanya dalam satu perjalanan?",
+          "body": [
+            "Bisa, asalkan Anda menganggapnya sebagai dua road trip yang disambung penerbangan. Tidak ada jalan atau feri mobil yang menyeberangi Tasman, jadi apa pun yang Anda sewa di Selandia Baru tetap di sini, dan Anda mengambil kendaraan lain saat mendarat. Itu bukan hal buruk: mobil kecil di kota dan campervan untuk daerah terbuka bisa menjadi dua pilihan yang berbeda.",
+            "Yang tidak berhasil adalah mencoba melihat seluruh negara mana pun. Selandia Baru terdiri dari dua pulau utama dengan penyeberangan laut di antaranya, dan Australia adalah sebuah benua. Pilih satu pulau atau satu rute di sini dan satu bentangan pantai atau satu wilayah di sana. Dengan total dua minggu, jelajahi satu negara dengan benar dan beri negara lainnya paling banyak beberapa hari di satu kota."
+          ],
+          "tips": [
+            "Dua road trip yang disambung penerbangan",
+            "Kendaraan terpisah di tiap negara",
+            "Dua minggu cocok untuk satu negara, bukan dua"
+          ]
+        },
+        {
+          "heading": "Berapa hari di tiap negara",
+          "body": [
+            "Beri Selandia Baru setidaknya 10 hari, dan bagi perjalanan yang lebih panjang kurang lebih sama rata. Tabel ini adalah titik awal bagi dua orang yang ingin berkendara dan berkemah, bukan aturan.",
+            "Rencana perjalanan 1 minggu kami tetap di North Island, rute 10 hari dan 3 minggu menunjukkan sejauh mana Anda bisa pergi dengan lebih banyak waktu, dan <a data-guide=\"new-zealand-campervan-4-to-6-weeks-itinerary\">rencana perjalanan 4 sampai 6 minggu</a> mencakup kedua pulau dengan santai. Anggap hari Anda terbang sebagai hari yang hilang di kedua sisi: pada saat Anda mengembalikan kendaraan, check-in, mendarat, melewati perbatasan, dan mengambil kendaraan berikutnya, hampir tidak ada waktu tersisa."
+          ],
+          "tips": [
+            "Bagi perjalanan panjang kurang lebih sama rata",
+            "Satu hari penuh hilang untuk tiap penerbangan",
+            "Lebih sedikit perpindahan lebih baik daripada lebih banyak tempat"
+          ],
+          "table": {
+            "caption": "Pembagian yang disarankan untuk satu perjalanan yang mencakup kedua negara, tidak termasuk penerbangan jarak jauh dari dan ke negara asal.",
+            "head": [
+              "Total perjalanan",
+              "Selandia Baru",
+              "Australia",
+              "Cocok untuk"
+            ],
+            "rows": [
+              [
+                "2 minggu",
+                "10 hari, satu pulau",
+                "4 hari, satu kota",
+                "Cicipan negara kedua"
+              ],
+              [
+                "3 minggu",
+                "11 hari, satu pulau",
+                "10 hari, satu rute",
+                "Road trip sungguhan di masing-masing negara"
+              ],
+              [
+                "4 minggu",
+                "2 minggu, kedua pulau",
+                "2 minggu, satu wilayah",
+                "Pembagian sama rata yang klasik"
+              ],
+              [
+                "6 minggu",
+                "3 minggu, kedua pulau",
+                "3 minggu, satu atau dua wilayah",
+                "Ada ruang untuk hari istirahat dan cuaca"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Negara mana dulu, dan kapan",
+          "body": [
+            "Tentukan bulan dulu, baru urutannya. Musim panas jatuh pada bulan yang sama di Selandia Baru dan Australia bagian selatan, tetapi Australia bagian utara mengikuti kalender yang berbeda: Bureau of Meteorology menyebut musim hujannya Oktober sampai April, dengan musim siklon tropis resmi dari 1 November sampai 30 April. Jika Anda ingin ke Darwin, Cairns, atau Kimberley, pergilah antara Mei dan September, dan perkirakan Selandia Baru sedang berada di bulan-bulan dingin saat itu.",
+            "Jika Selandia Baru adalah perjalanan utama, pikirkan di mana Anda akan merasa lelah. Bagi yang tiba dari belahan bumi utara, sebagian orang suka mengusir lelah penerbangan di kota seberang Tasman dan mengakhiri perjalanan di sini di jalan; yang lain berkendara di Selandia Baru dalam keadaan segar dan berakhir di tempat yang hangat. Yang lebih penting adalah pemesanan. Saat Natal dan Tahun Baru area perkemahan kami cepat penuh, jadi dahulukan etape yang tanggalnya tetap dalam perencanaan Anda dan sesuaikan etape lainnya di sekitarnya."
+          ],
+          "tips": [
+            "Australia bagian utara: Mei sampai September",
+            "Musim panas selatan: Selandia Baru dan Australia bagian selatan",
+            "Pesan dulu etape yang tanggalnya tetap"
+          ]
+        },
+        {
+          "heading": "Visa dan aturan masuk di kedua sisi",
+          "body": [
+            "Anda harus memenuhi aturan tiap negara secara terpisah. Kebanyakan pengunjung dari negara bebas visa mengajukan New Zealand Electronic Travel Authority (NZeTA), yang biayanya mulai dari NZ$17, dan membayar International Visitor Conservation and Tourism Levy sebesar NZ$100 bersamaan dengannya. NZeTA berlaku 2 tahun bagi kebanyakan pelancong dan mengizinkan kunjungan hingga 3 bulan sekali masuk, atau 6 bulan untuk paspor Britania Raya, jadi satu NZeTA sudah mencakup Anda jika menyeberang ke Australia lalu kembali.",
+            "Untuk Australia, pemegang paspor yang memenuhi syarat mengajukan Electronic Travel Authority (subclass 601) di aplikasi ETA resmi dengan biaya layanan AU$20, dan banyak paspor Eropa bisa memakai eVisitor (subclass 651) yang gratis. Keduanya mengizinkan kunjungan berulang dalam periode 12 bulan, masing-masing hingga 3 bulan. Warga negara Selandia Baru tidak mengajukan visa sebelum bepergian dan dipertimbangkan untuk visa Special Category saat tiba. Untuk dua orang dewasa yang membutuhkan NZeTA dan aplikasi ETA, biaya masuk mulai dari sekitar NZ$234 ditambah AU$40.",
+            "Perhatikan aturan tiket lanjutan. Maskapai harus melihat bahwa Anda akan meninggalkan Selandia Baru, dan Immigration New Zealand menyatakan tiketnya harus sudah dibayar dan menuju negara yang berhak Anda masuki. Jika jalan keluar Anda adalah penerbangan ke Australia, pastikan izin masuk Australia sudah beres sebelum Anda check-in untuk penerbangan di sini."
+          ],
+          "tips": [
+            "Satu NZeTA mencakup kunjungan kembali",
+            "Urus visa Australia sebelum terbang ke Selandia Baru",
+            "Paspor Anda menentukan visa: periksa kedua situs"
+          ],
+          "table": {
+            "caption": "Izin masuk untuk liburan, dari kedua departemen imigrasi, dibaca pada 23 Desember 2026. Paspor dan jenis visa lain punya aturan sendiri.",
+            "head": [
+              "Paspor Anda",
+              "Masuk ke Selandia Baru",
+              "Masuk ke Australia"
+            ],
+            "rows": [
+              [
+                "Selandia Baru",
+                "Tidak perlu visa",
+                "Tanpa visa sebelum bepergian; visa Special Category saat tiba"
+              ],
+              [
+                "Australia",
+                "Tidak perlu visa atau NZeTA",
+                "Tidak perlu visa"
+              ],
+              [
+                "Memenuhi syarat bebas visa atau ETA",
+                "NZeTA mulai dari NZ$17 plus pungutan NZ$100",
+                "ETA dengan biaya aplikasi AU$20"
+              ],
+              [
+                "Banyak paspor Eropa",
+                "NZeTA mulai dari NZ$17 plus pungutan NZ$100 jika bebas visa",
+                "eVisitor, gratis"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Terbang menyeberangi Tasman",
+          "body": [
+            "Penerbangannya singkat. Air New Zealand menyebut sekitar 3 jam 35 menit dari Auckland ke Sydney dan sekitar 3 jam 40 menit dari Wellington atau Christchurch, dan juga terbang langsung ke Sydney dari Queenstown. Kota lain di seberang Tasman dan maskapai lain memperluas pilihan.",
+            "Belilah tiket yang masuk di satu kota dan keluar dari kota lain jika bisa, misalnya masuk ke Auckland, keluar dari Christchurch ke Australia, dan pulang dari sana. Cara ini menghemat perjalanan kembali ke titik awal dan, pada perjalanan dua pulau, penyeberangan feri kedua. Bandingkan biaya kendaraan sekali jalan dengan penghematan itu. Karena kedua jam sama-sama penting, periksa jam kedatangan dalam waktu setempat: Selandia Baru biasanya 2 jam lebih maju daripada Sydney."
+          ],
+          "tips": [
+            "Tiba di satu kota, berangkat dari kota lain",
+            "Bandingkan biaya sewa sekali jalan",
+            "Selandia Baru biasanya 2 jam lebih maju daripada Sydney"
+          ]
+        },
+        {
+          "heading": "Biosekuriti dan perlengkapan berkemah di kedua perbatasan",
+          "body": [
+            "Bersihkan perlengkapan Anda sebelum setiap penerbangan dan deklarasikan di setiap perbatasan. Selandia Baru mewajibkan setiap orang mengisi New Zealand Traveller Declaration, dan peralatan bekas, termasuk sepatu tramping, tenda, dan perlengkapan berkemah, harus dideklarasikan. Tidak mendeklarasikan barang berisiko, bahkan tanpa sengaja, bisa berujung denda langsung sebesar NZ$400.",
+            "Australia juga menyaring pelancong yang tiba, dan departemen pertaniannya meminta Anda mendeklarasikan peralatan berkemah dan membersihkannya dengan saksama sebelum bepergian. Perlengkapan yang pernah terkena air tawar, seperti wader atau kayak, harus bersih dan benar-benar kering. Lakukan pembersihan pada malam sebelum Anda meninggalkan tiap negara, selagi masih ada waktu agar tenda kering, dan tinggalkan makanan daripada menebak apa yang diizinkan.",
+            "Kompor juga perlu dipikirkan. Air New Zealand menyatakan kompor berkemah dan wadah bahan bakar harus dibersihkan sepenuhnya dan bebas dari uap bahan bakar, dan barang yang berbau bahan bakar bisa ditolak. Jangan membawa tabung gas: belilah setelah mendarat. Panduan <a data-guide=\"new-zealand-biosecurity-camping-gear\">biosekuriti</a> kami menjelaskan apa saja yang harus dibersihkan."
+          ],
+          "tips": [
+            "Deklarasikan sepatu dan tenda di kedua arah",
+            "Bersihkan dan keringkan perlengkapan pada malam sebelumnya",
+            "Beli gas setelah mendarat"
+          ]
+        },
+        {
+          "heading": "Berkendara dan campervan di dua negara",
+          "body": [
+            "Anda berkendara di sisi kiri jalan di keduanya, sehingga etape kedua lebih mudah. Periksa SIM Anda terhadap aturan masing-masing negara: panduan <a data-guide=\"overseas-driver-licence-new-zealand\">SIM luar negeri</a> kami membahas Selandia Baru, dan Austroads menyatakan pengunjung Australia umumnya boleh mengemudi dengan SIM luar negeri yang masih berlaku, dengan batas 3 bulan di Northern Territory dan 6 bulan di New South Wales dan Victoria.",
+            "Sewalah secara terpisah di tiap sisi dan baca kedua perjanjian sewa, karena pembatasan jalan, biaya tanggungan sendiri asuransi, dan biaya sekali jalan berbeda antarperusahaan dan antarnegara. Aturan berkemah juga berbeda. Di sini, <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> bergantung pada aturan dewan setempat dan DOC serta sering memerlukan kendaraan mandiri bersertifikat, jadi jangan berasumsi bahwa apa yang Anda lakukan di seberang Tasman diizinkan di sini. Panduan biaya sewa campervan kami memberi tarif terkini di Selandia Baru."
+          ],
+          "tips": [
+            "Lalu lintas sisi kiri di keduanya",
+            "Baca setiap perjanjian sewa",
+            "Aturan berkemah tidak berlaku lintas negara"
+          ]
+        },
+        {
+          "heading": "Perlindungan kesehatan, asuransi, dan uang",
+          "body": [
+            "Beli satu polis asuransi perjalanan yang menyebut kedua negara. Skema ACC Selandia Baru menanggung semua orang yang cedera dalam kecelakaan di sini, termasuk pengunjung, tetapi ACC menyatakan Anda tetap memerlukan asuransi perjalanan karena ACC tidak menanggung penyakit, rencana yang terganggu, atau perjalanan pulang darurat.",
+            "Di seberang Tasman, warga negara dan penduduk tetap Selandia Baru yang mengunjungi Australia bisa mendapat perawatan darurat gratis di rumah sakit umum berdasarkan perjanjian timbal balik, tetapi bisa ada biaya untuk beberapa layanan, seperti transportasi ambulans. Pengunjung lain sebaiknya memeriksa apakah negara mereka punya perjanjian. Soal uang, kedua dolar adalah mata uang yang berbeda, jadi atur kartu Anda untuk membayar dalam mata uang setempat dan anggarkan tiap etape sendiri-sendiri dengan <a data-guide=\"new-zealand-travel-cost-2026\">panduan biaya perjalanan Selandia Baru</a> kami."
+          ],
+          "tips": [
+            "Satu polis yang menyebut kedua negara",
+            "ACC menanggung kecelakaan, bukan penyakit",
+            "Anggarkan tiap negara dalam dolarnya sendiri"
+          ]
+        },
+        {
+          "heading": "Merencanakan separuh Selandia Baru di KiwiCamping",
+          "body": [
+            "Gunakan aplikasi untuk etape tempat Anda berkemah di Selandia Baru. KiwiCamping memetakan <a data-guide=\"doc-campsites-new-zealand-guide\">area perkemahan DOC</a>, hut, holiday park, dan dump station di kedua pulau utama, dan perjalanan dengan perhentian serta tanggal yang berurutan menampilkan jarak rute di antaranya.",
+            "Simpan tempat berkemah yang Anda inginkan sebelum berangkat dari rumah, tambahkan hari penerbangan sebagai ujung yang tetap, dan periksa prakiraan cuaca tiap perhentian saat sudah dekat. Pemesanan dan aturan holiday park tetap berasal dari holiday park atau DOC, bukan dari aplikasi. Ini adalah aplikasi iPhone."
+          ],
+          "tips": [
+            "Simpan tempat berkemah sebelum berangkat",
+            "Susun perhentian sesuai urutan berkendara",
+            "Konfirmasi pemesanan dengan operator"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Bisakah ke Selandia Baru dan Australia dalam satu perjalanan?",
+          "Bisa. Terbanglah di antara keduanya, sekitar 3 jam 35 menit dari Auckland ke Sydney, dan sewa kendaraan terpisah di tiap negara. Tiga minggu adalah minimum yang masuk akal jika Anda ingin melihat lebih dari satu atau dua kota di masing-masing negara."
+        ],
+        [
+          "Sebaiknya ke Selandia Baru atau Australia dulu?",
+          "Biarkan bulan yang menentukan. Jika Anda ingin ke Australia utara yang tropis, pergilah di musim kemarau, kira-kira Mei sampai September. Di musim panas belahan selatan, pilih Selandia Baru dan Australia bagian selatan, lalu simpan bagian utara untuk lain waktu. Di luar itu, dahulukan negara yang pemesanannya sudah tetap."
+        ],
+        [
+          "Apakah saya perlu visa untuk Australia dan Selandia Baru?",
+          "Setiap negara punya aturan masuk sendiri dan yang satu tidak mencakup yang lain. Warga negara Selandia Baru tidak perlu visa sebelum bepergian ke Australia, warga negara Australia tidak perlu visa atau NZeTA untuk Selandia Baru, dan kebanyakan pengunjung lain membutuhkan izin untuk masing-masing negara, jadi periksa kedua situs pemerintah dengan paspor Anda."
+        ],
+        [
+          "Bisakah bepergian dari Selandia Baru ke Australia dengan kapal atau mobil?",
+          "Anda tidak bisa mengemudikannya, dan tidak ada feri mobil yang menyeberangi Tasman. Kecuali Anda naik kapal pesiar, Anda terbang."
+        ],
+        [
+          "Apakah ada perbedaan waktu antara Australia dan Selandia Baru?",
+          "Ya. Selandia Baru biasanya 2 jam lebih maju daripada Sydney. Selisihnya 3 jam selama satu minggu setiap musim semi, karena Selandia Baru memulai waktu musim panas seminggu lebih awal, dan negara bagian lain memakai waktu yang berbeda, jadi periksa kota tujuan penerbangan Anda."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Immigration New Zealand: NZeTA"
+        },
+        {
+          "label": "MBIE: informasi pungutan pengunjung untuk wisatawan"
+        },
+        {
+          "label": "Home Affairs: warga negara Selandia Baru"
+        },
+        {
+          "label": "Home Affairs: Electronic Travel Authority (subclass 601)"
+        },
+        {
+          "label": "Home Affairs: eVisitor (subclass 651)"
+        },
+        {
+          "label": "MPI: cara mendeklarasikan barang saat tiba di Selandia Baru"
+        },
+        {
+          "label": "Department of Agriculture, Fisheries and Forestry: saran untuk pelancong"
+        },
+        {
+          "label": "Air New Zealand: barang terbatas"
+        },
+        {
+          "label": "Air New Zealand: penerbangan ke Sydney"
+        },
+        {
+          "label": "Bureau of Meteorology: monsun"
+        },
+        {
+          "label": "Bureau of Meteorology: musim siklon tropis"
+        },
+        {
+          "label": "Austroads: pengemudi yang mengunjungi Australia"
+        },
+        {
+          "label": "ACC: pengunjung yang cedera di Selandia Baru"
+        },
+        {
+          "label": "MFAT: kesehatan bagi warga Selandia Baru"
+        },
+        {
+          "label": "New Zealand Government: waktu musim panas"
+        },
+        {
+          "label": "NSW Government: waktu musim panas"
+        }
+      ]
+    },
+    "travel-new-zealand-without-a-car": {
+      "title": "Selandia Baru Tanpa Mobil 2027: Bus, Kereta, Feri, dan Berkemah",
+      "description": "Ya, Anda bisa keliling Selandia Baru tanpa mobil: pass InterCity mulai $140 untuk 10 jam. Hari dan tarif kereta, feri untuk pejalan kaki, dan area berkemah dekat pemberhentian.",
+      "region": "Selandia Baru",
+      "imageAlt": "Kereta TranzAlpine melintasi jembatan sungai antara Cass dan Cora Lynn, dengan bukit rumput tussock dan puncak Southern Alps di belakangnya di bawah langit biru",
+      "intro": "Ya, Anda bisa bepergian di Selandia Baru tanpa mobil: bus menghubungkan kota-kota utama, tiga kereta wisata melayani rute panjang di kedua pulau, dan feri Cook Strait menerima penumpang pejalan kaki. Kendalanya, transportasi berhenti di kota, jadi perjalanan berkemah bisa berjalan jika setiap malam dipilih berdasarkan kedekatannya dengan pemberhentian. Berikut yang beroperasi, biayanya, dan tempat Anda bisa mendirikan tenda.",
+      "sections": [
+        {
+          "heading": "Apakah praktis berkeliling tanpa mobil?",
+          "body": [
+            "Praktis di rute-rute utama dan sulit di luar itu. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> menyebut dirinya jaringan transportasi terbesar di negara ini, dengan lebih dari 100 layanan harian ke lebih dari 600 kota, kota besar, dan komunitas, sehingga Auckland, Rotorua, Wellington, Christchurch, Tekapō, Queenstown, dan Te Anau semuanya mudah dijangkau.",
+            "Yang Anda korbankan adalah beberapa kilometer terakhir. Banyak area perkemahan DOC, pantai, dan ujung jalur tidak punya bus, dan Anda tidak bisa mencapai lokasi freedom camping hanya dengan ransel dan jadwal. Jika daftar Anda sebagian besar berisi tempat seperti itu, sewalah mobil untuk sebagian perjalanan, dan <a data-guide=\"car-hire-new-zealand\">panduan sewa mobil</a> kami memuat harga harian dan aturan usia."
+          ],
+          "tips": [
+            "Bagus: kota dan tempat wisata terkenal",
+            "Sulit: area berkemah terpencil dan ujung jalur",
+            "Selingi beberapa hari sewa mobil jika perlu"
+          ]
+        },
+        {
+          "heading": "Berkeliling dengan bus",
+          "body": [
+            "Bus adalah tulang punggung perjalanan tanpa mobil. Anda bisa membeli tiket sekali jalan, atau FlexiPass dari <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a>, yang dijual per jam perjalanan, berlaku 12 bulan, dan memungkinkan Anda memesan atau mengubah bus hingga 2 jam sebelum berangkat. Pass ini juga mencakup feri Interislander. TravelPass adalah pilihan lain, dengan itinerari tetap yang Anda jalani sesuai kecepatan sendiri.",
+            "Sebagai gambaran jam: InterCity mencantumkan sekitar 4 jam dari Aoraki/Mount Cook Village ke Queenstown, 2 jam 30 menit dari Queenstown ke Te Anau, dan 1 jam 20 menit dari Tekapō ke desa tersebut. Dua orang yang masing-masing membeli 20 jam membayar $450. Bandingkan dengan tiket sekali jalan untuk tanggal Anda sendiri, karena perjalanan singkat dengan dua atau tiga etape bisa lebih murah tanpa pass."
+          ],
+          "tips": [
+            "Pass berlaku 12 bulan",
+            "Ubah pemesanan hingga 2 jam sebelumnya",
+            "Cek juga harga tiket sekali jalan"
+          ],
+          "table": {
+            "caption": "Harga FlexiPass InterCity per orang, dibaca pada 23 Desember 2026. Ukuran lain juga dijual, hingga 80 jam.",
+            "head": [
+              "Jam perjalanan",
+              "Harga per orang"
+            ],
+            "rows": [
+              [
+                "10 jam",
+                "$140"
+              ],
+              [
+                "15 jam",
+                "$199"
+              ],
+              [
+                "20 jam",
+                "$225"
+              ],
+              [
+                "35 jam",
+                "$314"
+              ],
+              [
+                "60 jam",
+                "$518"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Bisakah bepergian di Selandia Baru dengan kereta?",
+          "body": [
+            "Anda bisa menempuh rute panjang dengan kereta, tetapi tidak ke seluruh negeri. Great Journeys New Zealand mengoperasikan Northern Explorer antara Auckland dan Wellington, Coastal Pacific antara Christchurch dan Picton, serta TranzAlpine antara Christchurch dan Greymouth. Ini adalah layanan wisata dengan satu keberangkatan di setiap arah pada hari operasi, jadi tentukan dulu hari kereta lalu sesuaikan bus di sekitarnya.",
+            "Ke arah selatan, Northern Explorer berangkat dari Auckland pukul 7.40 pada hari Senin, Kamis, dan Sabtu dan tiba di Wellington pukul 18.20, dengan tarif mulai NZ$249. Ke arah utara kereta ini berjalan pada hari Jumat, Minggu, dan Rabu. Coastal Pacific, mulai NZ$259, berangkat dari Christchurch pukul 7.00 dan dari Picton pukul 13.40, setiap hari hanya dari 1 September sampai 30 April, dan tidak pada hari Natal. TranzAlpine, mulai NZ$249, berangkat dari Christchurch setiap hari pukul 8.15, tiba di Arthur's Pass pukul 10.40 dan di Greymouth pukul 13.10, dan berhenti beroperasi pada beberapa periode, di antaranya Paskah 26 sampai 29 Maret 2027, 22 sampai 28 Mei, dan 25 sampai 28 September."
+          ],
+          "tips": [
+            "Northern Explorer: tiga hari seminggu setiap arah",
+            "Coastal Pacific: berhenti dari Mei sampai Agustus",
+            "Periksa tanggal TranzAlpine sebelum memesan"
+          ]
+        },
+        {
+          "heading": "Menyeberangi Cook Strait dengan berjalan kaki",
+          "body": [
+            "Naik sebagai pejalan kaki: ini bagian paling sederhana dari perjalanan tanpa mobil. Interislander meminta penumpang pejalan kaki check-in setidaknya 60 menit sebelum berlayar, menerima tas besar dan ransel Anda, mengizinkan dua tas masing-masing hingga 23 kg, dan mencantumkan penyeberangan sekitar 3 setengah jam. Di Wellington, shuttle gratis berjalan ke terminal dari Platform 10 di stasiun kereta, dan di Picton terminalnya berjarak jalan kaki singkat dari pusat kota.",
+            "Sambungan yang membuat perjalanan kereta berhasil ada di Picton. Pelayaran pukul 8.30 dari Wellington tiba sekitar tengah hari, sebelum Coastal Pacific pukul 13.40, yang check-in-nya di terminal yang sama. Bluebridge juga melayani selat ini, dan <a data-guide=\"bus-ferry-train-costs-new-zealand\">panduan biaya bus, feri, dan kereta</a> kami memuat kisaran tarifnya."
+          ],
+          "tips": [
+            "Check-in 60 menit sebelumnya",
+            "Dua tas masing-masing hingga 23 kg",
+            "Ambil pelayaran pagi untuk kereta ke arah selatan"
+          ]
+        },
+        {
+          "heading": "Tempat berkemah dekat bus dan kereta",
+          "body": [
+            "Pilih area berkemah berdasarkan jarak jalan kaki dari pemberhentian. Keempat tempat ini punya pilihan untuk tenda yang terjangkau dari transportasi umum. <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> Alexanders di Picton berjarak sekitar 20 menit jalan kaki dari stasiun, dan area perkemahan DOC Avalanche Creek berada di desa Arthur's Pass, beberapa menit dari kereta. Tempat ini sebagian besar berupa tempat parkir dengan sedikit area berumput, bising pada malam hari, dan dikenal karena kea, jadi simpan perlengkapan Anda.",
+            "Di selatan, White Horse Hill adalah area perkemahan DOC 2,5 km setelah Aoraki/Mount Cook Village di ujung Hooker Valley Road, dengan air minum dan tempat memasak beratap tetapi tanpa listrik atau pancuran. Pancuran air panas ada di shelter umum di village. Te Anau Top 10 berada di kota, sekitar 1 km dari halte bus Miro Street."
+          ],
+          "tips": [
+            "Hitung jalan kaki dengan ransel penuh",
+            "Pesan lokasi DOC: tidak ada tempat yang disisihkan untuk pengunjung tanpa reservasi",
+            "Malam musim panas cepat penuh"
+          ],
+          "table": {
+            "caption": "Berkemah tanpa listrik atau dengan tenda untuk dua orang dewasa semalam, dari halaman masing-masing park atau DOC, dibaca pada 23 Desember 2026. Harga holiday park berubah sesuai tanggal.",
+            "head": [
+              "Area berkemah",
+              "Pemberhentian terdekat",
+              "Dua orang dewasa"
+            ],
+            "rows": [
+              [
+                "Alexanders Holiday Park, Picton",
+                "Stasiun Picton, sekitar 1,5 km",
+                "$50 (malam 23 Desember 2026)"
+              ],
+              [
+                "Avalanche Creek, Arthur's Pass (DOC)",
+                "Stasiun Arthur's Pass, sekitar 450 m",
+                "$36"
+              ],
+              [
+                "White Horse Hill, Aoraki/Mount Cook (DOC)",
+                "Mount Cook Village, 2,5 km",
+                "$40"
+              ],
+              [
+                "Te Anau Top 10",
+                "Miro Street, sekitar 1 km",
+                "$73 (malam 16 Maret 2027)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Apa yang dibawa di bus dan kereta",
+          "body": [
+            "Berkemaslah ringan dan jangan bawa bahan bakar. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> mengizinkan dua tas bagasi masing-masing hingga 25 kg di sebagian besar layanan, tetapi hanya satu hingga 20 kg di bus tingkat, dan jumlah panjang, lebar, dan tinggi sebuah tas tidak boleh melebihi 158 cm. InterCity melarang cairan mudah terbakar dan bahan bakar, termasuk tabung gas, yang mengubah cara Anda memasak: pilih holiday park dengan dapur, atau rencanakan makanan yang tidak butuh kompor.",
+            "Kereta lebih ketat. Tarif kelas Scenic mencakup satu tas bagasi besar hingga 23 kg dan tas kabin 7 kg, dan tas tambahan berharga $35. Sepeda berharga $35 di kereta dan harus ditambahkan saat Anda memesan. Di bus, sepeda dengan kedua rodanya dilepas yang muat dalam 158 cm dihitung sebagai salah satu tas bagasi Anda, dan tempat tidak dijamin, jadi tanyakan sebelum berangkat."
+          ],
+          "tips": [
+            "Tidak boleh membawa tabung gas di InterCity",
+            "Bus: 25 kg per tas di sebagian besar layanan",
+            "Kereta: 23 kg plus satu tas kabin kecil"
+          ]
+        },
+        {
+          "heading": "Rute dua minggu tanpa mobil",
+          "body": [
+            "Tempuhlah dari utara ke selatan dan biarkan kereta menentukan tanggalnya. Garis besar ini dimulai di Auckland pada hari kereta dan berakhir di Queenstown, dengan hari cadangan di tempat yang layak untuk semalam lagi. Rute ini berjalan selama Coastal Pacific beroperasi; pada musim dingin, naik bus dari Picton ke Christchurch.",
+            "Jika waktu Anda kurang dari dua minggu, pilih satu pulau. Pulau Selatan tanpa mobil adalah pilihan lebih baik untuk pemandangan dari kursi, dengan TranzAlpine pulang pergi dalam sehari dari Christchurch dan bus ke Tekapō, Aoraki/Mount Cook, Queenstown, dan Te Anau."
+          ],
+          "tips": [
+            "Mulai pada hari Senin, Kamis, atau Sabtu",
+            "Sisakan satu hari cadangan untuk cuaca",
+            "Satu pulau jika waktu terbatas"
+          ],
+          "table": {
+            "caption": "Sebuah garis besar, bukan jadwal. Periksa jam masing-masing operator untuk tanggal Anda sebelum memesan.",
+            "head": [
+              "Hari",
+              "Etape",
+              "Cara"
+            ],
+            "rows": [
+              [
+                "1 sampai 2",
+                "Auckland–Wellington",
+                "Northern Explorer pada hari ke-1"
+              ],
+              [
+                "3",
+                "Wellington–Picton",
+                "Interislander, pelayaran pagi"
+              ],
+              [
+                "4 sampai 5",
+                "Picton–Christchurch",
+                "Coastal Pacific"
+              ],
+              [
+                "6",
+                "Arthur's Pass pulang pergi, atau West Coast",
+                "TranzAlpine"
+              ],
+              [
+                "7 sampai 9",
+                "Christchurch–Tekapō dan Aoraki/Mount Cook",
+                "InterCity"
+              ],
+              [
+                "10 sampai 12",
+                "Aoraki/Mount Cook–Queenstown dan Te Anau",
+                "InterCity"
+              ],
+              [
+                "13 sampai 14",
+                "Milford Sound, lalu kembali ke Queenstown",
+                "InterCity"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Yang akan terlewat, dan cara mengisi celahnya",
+          "body": [
+            "Anda akan melewatkan tempat-tempat di antara pemberhentian, dan sebagian bisa Anda tebus. Tur harian dari kota-kota besar menjangkau banyak tempat wisata. Untuk tramping, pikirkan bagaimana Anda akan sampai ke awal jalur sebelum memesan hut atau area berkemah. Penerbangan domestik melewati satu hari panjang di bus, dan <a data-guide=\"domestic-flight-costs-new-zealand-2026\">panduan penerbangan domestik</a> kami menjelaskan apa yang perlu ditambahkan ke tarif.",
+            "Penitipan bagasi membantu saat berjalan kaki: <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> menawarkannya mulai NZ$8 per tas per hari di Auckland, Rotorua, Wellington, Christchurch, dan Queenstown. Beberapa hari dengan mobil sewaan di salah satu ujung bisa sepadan untuk satu wilayah terpencil."
+          ],
+          "tips": [
+            "Tur harian mengisi sebagian celah",
+            "Tinggalkan tas cadangan di kota",
+            "Sewa mobil untuk satu wilayah terpencil"
+          ]
+        },
+        {
+          "heading": "Merencanakan perjalanan tanpa mobil di KiwiCamping",
+          "body": [
+            "Gunakan peta untuk menemukan tempat tidur dekat setiap pemberhentian. KiwiCamping menampilkan <a data-guide=\"doc-campsites-new-zealand-guide\">area perkemahan DOC</a>, hut, dan holiday park beserta fasilitas dan biayanya, sehingga Anda bisa melihat mana yang punya dapur atau pancuran sebelum berjalan ke sana dengan ransel.",
+            "Simpan tempat berkemah yang masuk daftar pendek, susun dalam satu perjalanan sesuai urutan rute, dan periksa prakiraan cuaca untuk masing-masing. Aplikasi ini tidak menampilkan jam bus atau kereta, jadi simpan jadwal itu bersama tiket Anda. Aplikasi ini untuk iPhone."
+          ],
+          "tips": [
+            "Filter lokasi tenda dekat kota",
+            "Simpan satu cadangan untuk setiap pemberhentian",
+            "Simpan tiket dan jam di operator"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Bisakah bepergian di Selandia Baru tanpa mobil?",
+          "Ya, untuk kota-kota utama dan tempat-tempat paling terkenal. Bus InterCity menjangkau lebih dari 600 tujuan, tiga kereta wisata berjalan di rute tetap, dan feri Cook Strait menerima penumpang pejalan kaki. Area berkemah terpencil dan awal jalur adalah bagian yang akan terlewat."
+        ],
+        [
+          "Adakah kereta dari Auckland ke Christchurch?",
+          "Bukan sebagai satu layanan. Anda naik Northern Explorer dari Auckland ke Wellington, feri ke Picton, lalu Coastal Pacific ke Christchurch. Coastal Pacific hanya beroperasi dari 1 September sampai 30 April."
+        ],
+        [
+          "Berapa harga bus pass di Selandia Baru?",
+          "FlexiPass InterCity dijual per jam perjalanan: $140 untuk 10 jam, $225 untuk 20 jam, $314 untuk 35 jam, dan $518 untuk 60 jam, per orang, berlaku 12 bulan. Pass ini mencakup feri Interislander."
+        ],
+        [
+          "Bisakah berkemah di Selandia Baru tanpa mobil?",
+          "Bisa, di holiday park dan area perkemahan DOC yang dekat dengan halte bus atau stasiun, seperti Picton, Te Anau, Arthur's Pass, dan Aoraki/Mount Cook. Rencanakan setiap malam di sekitar sebuah pemberhentian, dan pesan lebih awal di musim panas."
+        ],
+        [
+          "Bolehkah membawa gas berkemah di bus?",
+          "Tidak. InterCity melarang bahan bakar, termasuk tabung gas, di semua layanannya. Gunakan dapur holiday park, atau beli gas di tempat Anda akan memakainya dan tinggalkan di sana."
+        ],
+        [
+          "Bisakah ke Milford Sound tanpa mobil?",
+          "Bisa. InterCity menjalankan bus harian dari Te Anau ke Milford Sound, sekitar 3 jam sekali jalan, dan menjual tur harian dengan pelayaran di fiord."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "InterCity: FlexiPass"
+        },
+        {
+          "label": "InterCity: harga FlexiPass"
+        },
+        {
+          "label": "InterCity: TravelPass"
+        },
+        {
+          "label": "InterCity: bagasi"
+        },
+        {
+          "label": "InterCity: Aoraki/Mount Cook ke Queenstown"
+        },
+        {
+          "label": "InterCity: Te Anau ke Milford Sound"
+        },
+        {
+          "label": "Great Journeys New Zealand: jadwal kereta"
+        },
+        {
+          "label": "Great Journeys New Zealand: check-in dan bagasi"
+        },
+        {
+          "label": "Interislander: check-in penumpang pejalan kaki"
+        },
+        {
+          "label": "DOC: area perkemahan Avalanche Creek Shelter"
+        },
+        {
+          "label": "DOC: area perkemahan White Horse Hill"
+        },
+        {
+          "label": "Alexanders Holiday Park, Picton: pemesanan"
+        },
+        {
+          "label": "Te Anau Top 10: pemesanan"
         }
       ]
     }

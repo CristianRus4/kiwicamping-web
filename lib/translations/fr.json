@@ -365,7 +365,9 @@
     "holiday-park-cabins-new-zealand": "Avant de réserver un toit pour la nuit, l’<a>app KiwiCamping</a> montre quels holiday parks se trouvent sur votre route et où dormir d’autre à proximité.",
     "otago-central-rail-trail-camping": "Avant de charger les sacoches, l’<a>app KiwiCamping</a> vous permet de repérer les campings proches de l’étape de chaque nuit et de voir la météo de chacun.",
     "queenstown-to-invercargill-drive-guide": "Choisissez une nuit à Lumsden, à Invercargill ou à Bluff avant de quitter Queenstown, avec l’<a>app KiwiCamping</a> qui affiche la distance entre elles.",
-    "lord-of-the-rings-locations-campervan-route": "Enregistrez le camp le plus proche de chaque lieu de tournage dans l’<a>app KiwiCamping</a> et classez-les dans l’ordre du trajet avant de quitter Auckland."
+    "lord-of-the-rings-locations-campervan-route": "Enregistrez le camp le plus proche de chaque lieu de tournage dans l’<a>app KiwiCamping</a> et classez-les dans l’ordre du trajet avant de quitter Auckland.",
+    "new-zealand-and-australia-one-trip": "Pour la partie néo-zélandaise, l’<a>app KiwiCamping</a> aligne les campings du DOC et les holiday parks dans l’ordre de la route, prête autour de vos vols à travers la mer de Tasman.",
+    "travel-new-zealand-without-a-car": "En bus ou en train, l’<a>app KiwiCamping</a> vous aide à choisir des emplacements pour tente près de chaque arrêt avant de marcher jusque-là avec un sac."
   },
   "pages": {
     "support": {
@@ -50608,6 +50610,550 @@
         },
         {
           "label": "Calcul d’itinéraire OSRM sur les données OpenStreetMap (calculé le 23 décembre 2026)"
+        }
+      ]
+    },
+    "new-zealand-and-australia-one-trip": {
+      "title": "Nouvelle-Zélande et Australie en un seul voyage 2027 : ordre, durée, visas et vols",
+      "description": "Les deux pays en un voyage : d’Auckland à Sydney, environ 3 h 35 en avion. Quel pays d’abord, combien de jours chacun, NZeTA, formalités pour l’Australie, biosécurité et véhicules.",
+      "region": "Nouvelle-Zélande",
+      "imageAlt": "Les vagues déferlent sur Piha Beach, en mer de Tasman, avec Lion Rock entre l’eau et le sable noir sous un ciel bleu",
+      "intro": "Oui, vous pouvez voir la Nouvelle-Zélande et l’Australie en un seul voyage : d’Auckland à Sydney, le vol dure environ 3 heures 35, et trois semaines suffisent pour parcourir une bonne partie de chaque pays. Ce qui complique les choses, ce ne sont pas les vols, mais les deux régimes d’entrée, les deux frontières de biosécurité et un véhicule distinct de chaque côté. Voici comment organiser le voyage depuis la Nouvelle-Zélande.",
+      "sections": [
+        {
+          "heading": "Peut-on faire les deux en un seul voyage ?",
+          "body": [
+            "Oui, à condition d’y voir deux road trips reliés par un vol. Il n’y a ni route ni ferry pour voitures à travers la mer de Tasman : ce que vous louez en Nouvelle-Zélande y reste, et vous prenez un autre véhicule à l’atterrissage. Ce n’est pas un mal : une petite voiture en ville et un van pour la campagne peuvent être deux choix distincts.",
+            "Ce qui ne marche pas, c’est de vouloir tout voir dans l’un ou l’autre pays. La Nouvelle-Zélande compte deux grandes îles séparées par une traversée en mer, et l’Australie est un continent. Choisissez ici une île ou un itinéraire, là-bas un bout de côte ou une région. Avec deux semaines au total, faites un pays correctement et consacrez à l’autre quelques jours dans une seule ville, au plus."
+          ],
+          "tips": [
+            "Deux road trips reliés par un vol",
+            "Un véhicule distinct dans chaque pays",
+            "Deux semaines pour un pays, pas pour deux"
+          ]
+        },
+        {
+          "heading": "Combien de jours dans chaque pays",
+          "body": [
+            "Prévoyez au moins 10 jours en Nouvelle-Zélande, et répartissez un voyage plus long à peu près à égalité. Le tableau sert de point de départ pour deux personnes qui veulent rouler et camper, pas de règle.",
+            "Notre itinéraire d’une semaine reste dans la North Island, ceux de 10 jours et de 3 semaines montrent jusqu’où aller avec plus de temps, et l’<a data-guide=\"new-zealand-campervan-4-to-6-weeks-itinerary\">itinéraire de 4 à 6 semaines</a> couvre les deux îles à un rythme tranquille. Comptez le jour du vol comme perdu de chaque côté : entre la restitution du véhicule, l’enregistrement, l’atterrissage, le passage de la frontière et la prise du véhicule suivant, il ne reste pas grand-chose."
+          ],
+          "tips": [
+            "Répartir un long voyage à peu près à égalité",
+            "Perdre une journée entière à chaque vol",
+            "Mieux vaut moins de déplacements que plus de lieux"
+          ],
+          "table": {
+            "caption": "Répartitions suggérées pour un voyage couvrant les deux pays, sans compter les vols long-courriers aller et retour depuis chez vous.",
+            "head": [
+              "Durée totale",
+              "Nouvelle-Zélande",
+              "Australie",
+              "Convient pour"
+            ],
+            "rows": [
+              [
+                "2 semaines",
+                "10 jours, une île",
+                "4 jours, une ville",
+                "Un aperçu du second pays"
+              ],
+              [
+                "3 semaines",
+                "11 jours, une île",
+                "10 jours, un itinéraire",
+                "Un vrai road trip dans chaque pays"
+              ],
+              [
+                "4 semaines",
+                "2 semaines, les deux îles",
+                "2 semaines, une région",
+                "Le partage classique à égalité"
+              ],
+              [
+                "6 semaines",
+                "3 semaines, les deux îles",
+                "3 semaines, une ou deux régions",
+                "De la place pour les jours de repos et la météo"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Quel pays d’abord, et quand",
+          "body": [
+            "Choisissez d’abord le mois, ensuite l’ordre. L’été tombe aux mêmes mois en Nouvelle-Zélande et dans le sud de l’Australie, mais le nord de l’Australie suit un autre calendrier : le Bureau of Meteorology (service météorologique australien) situe sa saison des pluies d’octobre à avril, avec la saison officielle des cyclones tropicaux du 1er novembre au 30 avril. Si vous visez Darwin, Cairns ou le Kimberley, partez entre mai et septembre, et attendez-vous à ce que ce soit alors la saison froide en Nouvelle-Zélande.",
+            "Si la Nouvelle-Zélande est le cœur du voyage, pensez au moment où la fatigue se fera sentir. En arrivant de l’hémisphère nord, certains préfèrent se remettre du vol dans une ville de l’autre côté de la mer de Tasman et finir ici sur la route ; d’autres parcourent d’abord la Nouvelle-Zélande en pleine forme et terminent dans un endroit chaud. Les réservations comptent davantage. À Noël et au Nouvel An, nos campings se remplissent tôt : placez en premier dans votre planning l’étape aux dates fixes et organisez l’autre autour."
+          ],
+          "tips": [
+            "Nord de l’Australie : de mai à septembre",
+            "Été austral : Nouvelle-Zélande et sud de l’Australie",
+            "Réservez d’abord l’étape aux dates fixes"
+          ]
+        },
+        {
+          "heading": "Visas et formalités d’entrée dans les deux pays",
+          "body": [
+            "Vous devez remplir les conditions de chaque pays séparément. La plupart des visiteurs de pays exemptés de visa demandent une New Zealand Electronic Travel Authority (NZeTA), à partir de 17 $ NZ, et règlent avec elle la taxe International Visitor Conservation and Tourism Levy de 100 $ NZ. Elle est valable 2 ans pour la plupart des voyageurs et autorise des séjours de 3 mois maximum à la fois, ou 6 mois pour les passeports britanniques, si bien qu’une seule couvre l’aller-retour de l’autre côté de la mer de Tasman.",
+            "Pour l’Australie, les passeports éligibles demandent une Electronic Travel Authority (sous-classe 601) dans l’app officielle ETA, pour 20 $ AU de frais de service, et de nombreux passeports européens peuvent utiliser à la place l’eVisitor (sous-classe 651), gratuit. Les deux autorisent des séjours répétés sur une période de 12 mois, de 3 mois chacun au maximum. Les citoyens néo-zélandais n’ont aucune demande à faire avant le départ et sont étudiés pour un Special Category visa à l’arrivée. Pour deux adultes qui ont besoin de la NZeTA et de l’app ETA, les frais d’entrée commencent à environ 234 $ NZ plus 40 $ AU.",
+            "Attention à la règle du billet de sortie. Les compagnies aériennes doivent constater que vous quitterez la Nouvelle-Zélande, et Immigration New Zealand précise que le billet doit être payé et mener vers un pays où vous avez le droit d’entrer. Si votre sortie est un vol vers l’Australie, faites régler votre autorisation d’entrée en Australie avant d’enregistrer pour le vol d’ici."
+          ],
+          "tips": [
+            "Une NZeTA couvre un retour",
+            "Réglez le visa pour l’Australie avant de partir pour la Nouvelle-Zélande",
+            "Votre passeport décide du visa : consultez les deux sites"
+          ],
+          "table": {
+            "caption": "Autorisation d’entrée pour des vacances, d’après les deux services d’immigration, consultée le 23 décembre 2026. Les autres passeports et types de visa ont leurs propres règles.",
+            "head": [
+              "Votre passeport",
+              "Entrée en Nouvelle-Zélande",
+              "Entrée en Australie"
+            ],
+            "rows": [
+              [
+                "Nouvelle-Zélande",
+                "Aucun visa nécessaire",
+                "Pas de visa avant le départ ; Special Category visa à l’arrivée"
+              ],
+              [
+                "Australie",
+                "Ni visa ni NZeTA nécessaires",
+                "Aucun visa nécessaire"
+              ],
+              [
+                "Pays exempté de visa ou éligible à l’ETA",
+                "NZeTA à partir de 17 $ NZ plus taxe de 100 $ NZ",
+                "ETA avec 20 $ AU de frais d’app"
+              ],
+              [
+                "Nombreux passeports européens",
+                "NZeTA à partir de 17 $ NZ plus taxe de 100 $ NZ en cas d’exemption de visa",
+                "eVisitor, gratuit"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Traverser la mer de Tasman en avion",
+          "body": [
+            "Les vols sont courts. Air New Zealand annonce environ 3 heures 35 d’Auckland à Sydney et environ 3 heures 40 depuis Wellington ou Christchurch, et elle propose aussi un vol direct vers Sydney depuis Queenstown. D’autres villes de l’autre côté de la mer de Tasman et d’autres compagnies élargissent le choix.",
+            "Prenez si possible un billet avec arrivée et départ dans des villes différentes : par exemple arrivée à Auckland, départ de Christchurch vers l’Australie, puis retour chez vous de là. Cela évite de revenir au point de départ et, sur un voyage sur deux îles, une seconde traversée en ferry. Comparez les frais d’aller simple du véhicule à cette économie. Comme les deux fuseaux comptent, vérifiez les heures d’arrivée en heure locale : la Nouvelle-Zélande a généralement 2 heures d’avance sur Sydney."
+          ],
+          "tips": [
+            "Arrivez dans une ville, repartez d’une autre",
+            "Comparez les frais de location en aller simple",
+            "La Nouvelle-Zélande a généralement 2 heures d’avance sur Sydney"
+          ]
+        },
+        {
+          "heading": "Biosécurité et matériel de camping aux deux frontières",
+          "body": [
+            "Nettoyez votre matériel avant chaque vol et déclarez-le à chaque frontière. La Nouvelle-Zélande exige de chacun une New Zealand Traveller Declaration, et le matériel usagé, y compris chaussures de randonnée, tentes et équipement de camping, doit être déclaré. Ne pas déclarer des articles à risque, même par erreur, peut valoir une amende immédiate de 400 $ NZ.",
+            "L’Australie contrôle aussi les voyageurs à l’arrivée, et son ministère de l’Agriculture demande de déclarer le matériel de camping et de le nettoyer à fond avant le voyage. Le matériel qui a été en eau douce, comme des cuissardes ou un kayak, doit être propre et parfaitement sec. Faites le nettoyage la veille du départ de chaque pays, tant qu’une tente a le temps de sécher, et laissez la nourriture plutôt que de deviner ce qui est autorisé.",
+            "Les réchauds demandent aussi de l’attention. Air New Zealand indique que les réchauds de camping et les bidons de carburant doivent être entièrement nettoyés et exempts de vapeurs de carburant, et que les articles qui sentent le carburant peuvent être refusés. Ne mettez pas de cartouches de gaz dans vos bagages : achetez-en après l’atterrissage. Notre guide sur la <a data-guide=\"new-zealand-biosecurity-camping-gear\">biosécurité</a> détaille ce qu’il faut frotter."
+          ],
+          "tips": [
+            "Déclarez chaussures et tentes dans les deux sens",
+            "Matériel propre et sec la veille",
+            "Achetez le gaz après l’atterrissage"
+          ]
+        },
+        {
+          "heading": "Conduite et vans dans deux pays",
+          "body": [
+            "Vous roulez à gauche dans les deux, ce qui facilite la seconde étape. Vérifiez votre permis au regard de chaque réglementation : notre guide sur le <a data-guide=\"overseas-driver-licence-new-zealand\">permis étranger</a> couvre la Nouvelle-Zélande, et Austroads indique que les visiteurs en Australie peuvent en général conduire avec un permis étranger valide, avec des limites de 3 mois dans le Northern Territory et de 6 mois en New South Wales et dans le Victoria.",
+            "Louez séparément de chaque côté et lisez les deux contrats, car les restrictions de route, la franchise d’assurance et les frais d’aller simple diffèrent selon les loueurs et les pays. Les règles de camping aussi. Ici, le <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> (camping libre) dépend des règles des municipalités et du DOC (Department of Conservation, l’organisme public qui gère les espaces naturels protégés) et exige souvent un véhicule certifié self-contained, donc ne supposez pas que ce que vous avez fait de l’autre côté de la mer de Tasman est permis ici. Notre guide du coût de location de van donne les tarifs actuels en Nouvelle-Zélande."
+          ],
+          "tips": [
+            "Conduite à gauche dans les deux",
+            "Lisez chaque contrat de location",
+            "Les règles de camping ne se transposent pas"
+          ]
+        },
+        {
+          "heading": "Couverture santé, assurance et argent",
+          "body": [
+            "Souscrivez une seule assurance voyage qui cite les deux pays. Le régime ACC (indemnisation publique des accidents en Nouvelle-Zélande) couvre toute personne blessée dans un accident ici, visiteurs compris, mais l’ACC précise que vous avez quand même besoin d’une assurance voyage, car il ne couvre ni la maladie, ni les projets perturbés, ni le retour d’urgence.",
+            "De l’autre côté de la mer de Tasman, les citoyens et résidents permanents néo-zélandais qui visitent l’Australie peuvent recevoir des soins d’urgence gratuits dans les hôpitaux publics grâce à un accord de réciprocité, mais certains services, comme le transport en ambulance, peuvent être facturés. Les autres visiteurs doivent vérifier si leur pays a conclu un accord. Côté argent, les deux dollars sont des monnaies différentes : réglez avec votre carte dans la monnaie locale et budgétez chaque étape séparément avec notre <a data-guide=\"new-zealand-travel-cost-2026\">guide du coût d’un voyage en Nouvelle-Zélande</a>."
+          ],
+          "tips": [
+            "Une seule assurance citant les deux pays",
+            "L’ACC couvre les accidents, pas la maladie",
+            "Budgétez chaque pays dans son propre dollar"
+          ]
+        },
+        {
+          "heading": "Préparer la partie néo-zélandaise dans KiwiCamping",
+          "body": [
+            "Utilisez l’app pour l’étape où vous campez en Nouvelle-Zélande. KiwiCamping cartographie les <a data-guide=\"doc-campsites-new-zealand-guide\">campings du DOC</a>, les refuges, les holiday parks (campings privés tout équipés) et les aires de vidange sur les deux grandes îles, et un voyage avec des étapes et des dates ordonnées affiche la distance de route entre elles.",
+            "Enregistrez les lieux où camper avant de quitter la maison, ajoutez vos jours de vol comme points fixes, et consultez la météo de chaque étape à l’approche. Les réservations et les règles des holiday parks viennent toujours du holiday park ou du DOC, pas de l’app. C’est une app pour iPhone."
+          ],
+          "tips": [
+            "Enregistrez les camps avant le départ",
+            "Classez les étapes dans l’ordre de la route",
+            "Confirmez les réservations auprès de l’exploitant"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Peut-on faire la Nouvelle-Zélande et l’Australie en un seul voyage ?",
+          "Oui. Prenez l’avion entre les deux, environ 3 heures 35 d’Auckland à Sydney, et louez un véhicule distinct dans chaque pays. Trois semaines sont un minimum raisonnable si vous voulez voir plus qu’une ville ou deux dans chacun."
+        ],
+        [
+          "Faut-il visiter la Nouvelle-Zélande ou l’Australie en premier ?",
+          "Laissez le mois décider. Si vous voulez le nord tropical de l’Australie, allez-y en saison sèche, en gros de mai à septembre. En été austral, prenez la Nouvelle-Zélande et le sud de l’Australie et gardez le nord pour une autre fois. Hors de ces périodes, placez en premier le pays où les réservations sont fixées."
+        ],
+        [
+          "Faut-il un visa pour l’Australie et pour la Nouvelle-Zélande ?",
+          "Chaque pays a ses propres règles d’entrée et l’une ne vaut pas pour l’autre. Les citoyens néo-zélandais n’ont pas besoin de visa avant de se rendre en Australie, les citoyens australiens n’ont besoin ni de visa ni de NZeTA pour la Nouvelle-Zélande, et la plupart des autres visiteurs ont besoin d’une autorisation pour chacun, donc consultez les deux sites gouvernementaux avec votre passeport."
+        ],
+        [
+          "Peut-on aller de Nouvelle-Zélande en Australie en bateau ou en voiture ?",
+          "Impossible d’y aller en voiture, et il n’y a pas de ferry pour voitures à travers la mer de Tasman. Sauf en croisière, vous prenez l’avion."
+        ],
+        [
+          "Y a-t-il un décalage horaire entre l’Australie et la Nouvelle-Zélande ?",
+          "Oui. La Nouvelle-Zélande a généralement 2 heures d’avance sur Sydney. L’écart est de 3 heures pendant une semaine chaque printemps, car la Nouvelle-Zélande passe à l’heure d’été une semaine plus tôt, et d’autres États ont une heure différente, donc vérifiez la ville où vous atterrissez."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Immigration New Zealand : NZeTA"
+        },
+        {
+          "label": "MBIE : informations sur la taxe pour les visiteurs"
+        },
+        {
+          "label": "Home Affairs : citoyens néo-zélandais"
+        },
+        {
+          "label": "Home Affairs : Electronic Travel Authority (sous-classe 601)"
+        },
+        {
+          "label": "Home Affairs : eVisitor (sous-classe 651)"
+        },
+        {
+          "label": "MPI : comment déclarer des articles à l’arrivée en Nouvelle-Zélande"
+        },
+        {
+          "label": "Department of Agriculture, Fisheries and Forestry : conseils aux voyageurs"
+        },
+        {
+          "label": "Air New Zealand : articles réglementés"
+        },
+        {
+          "label": "Air New Zealand : vols vers Sydney"
+        },
+        {
+          "label": "Bureau of Meteorology : la mousson"
+        },
+        {
+          "label": "Bureau of Meteorology : saison des cyclones tropicaux"
+        },
+        {
+          "label": "Austroads : conducteurs en visite en Australie"
+        },
+        {
+          "label": "ACC : visiteurs blessés en Nouvelle-Zélande"
+        },
+        {
+          "label": "MFAT : santé pour les Néo-Zélandais"
+        },
+        {
+          "label": "New Zealand Government : heure d’été"
+        },
+        {
+          "label": "NSW Government : heure d’été"
+        }
+      ]
+    },
+    "travel-new-zealand-without-a-car": {
+      "title": "Nouvelle-Zélande sans voiture 2027 : bus, train, ferry, camping",
+      "description": "Oui, la Nouvelle-Zélande se fait sans voiture : pass InterCity dès 140 $ les 10 heures. Jours et tarifs des trains, ferry à pied, campings près des arrêts.",
+      "region": "Nouvelle-Zélande",
+      "imageAlt": "Le train TranzAlpine franchissant un pont au-dessus d’une rivière entre Cass et Cora Lynn, avec des collines de tussock et les sommets des Southern Alps derrière lui sous un ciel bleu",
+      "intro": "Oui, vous pouvez parcourir la Nouvelle-Zélande sans voiture : les bus relient les principales villes, trois trains panoramiques couvrent de longs trajets sur les deux îles, et le ferry du détroit de Cook (Cook Strait) accepte les passagers à pied. Le hic, c’est que les transports s’arrêtent en ville : un voyage en camping fonctionne si vous choisissez chaque nuit selon la proximité d’un arrêt. Voici ce qui circule, ce que cela coûte et où planter une tente.",
+      "sections": [
+        {
+          "heading": "Peut-on voyager sans voiture ?",
+          "body": [
+            "C’est faisable sur les grands axes, et difficile en dehors. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> se présente comme le plus grand réseau de transport du pays, avec plus de 100 services par jour vers plus de 600 villes, villages et communautés : Auckland, Rotorua, Wellington, Christchurch, Tekapō, Queenstown et Te Anau sont donc faciles à rejoindre.",
+            "Ce que vous perdez, ce sont les derniers kilomètres. Beaucoup de campings du DOC (Department of Conservation, l’organisme public qui gère les espaces naturels protégés), de plages et de bouts de sentier n’ont pas de bus, et on ne rejoint pas un lieu de freedom camping (camping libre, sur terrain public, hors camping aménagé) avec un sac à dos et un horaire. Si votre liste est surtout faite de ces endroits, louez une voiture pour une partie du voyage : notre <a data-guide=\"car-hire-new-zealand\">guide de la location de voiture</a> donne les prix par jour et les règles d’âge."
+          ],
+          "tips": [
+            "Facile : villes et sites célèbres",
+            "Difficile : campings isolés et bouts de sentier",
+            "Ajoutez quelques jours de location au besoin"
+          ]
+        },
+        {
+          "heading": "Se déplacer en bus",
+          "body": [
+            "Le bus est la colonne vertébrale d’un voyage sans voiture. Vous pouvez acheter des billets à l’unité, ou le FlexiPass d’<a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a>, vendu par heures de trajet, valable 12 mois, qui permet de réserver ou de modifier un bus jusqu’à 2 h avant le départ. Il couvre aussi le ferry Interislander. Le TravelPass est l’autre option, avec un itinéraire fixe que vous suivez à votre rythme.",
+            "Pour vous donner une idée des durées : InterCity annonce environ 4 h d’Aoraki/Mount Cook Village à Queenstown, 2 h 30 de Queenstown à Te Anau et 1 h 20 de Tekapō au village. Deux personnes qui achètent 20 heures chacune paient 450 $. Comparez avec les billets à l’unité pour vos dates, car un court voyage de deux ou trois tronçons peut coûter moins cher sans pass."
+          ],
+          "tips": [
+            "Pass valable 12 mois",
+            "Modifiez vos réservations jusqu’à 2 h avant",
+            "Comparez aussi avec les billets à l’unité"
+          ],
+          "table": {
+            "caption": "InterCity FlexiPass : prix par personne, relevés le 23 décembre 2026. D’autres formules existent, jusqu’à 80 heures.",
+            "head": [
+              "Heures de trajet",
+              "Prix par personne"
+            ],
+            "rows": [
+              [
+                "10 heures",
+                "140 $"
+              ],
+              [
+                "15 heures",
+                "199 $"
+              ],
+              [
+                "20 heures",
+                "225 $"
+              ],
+              [
+                "35 heures",
+                "314 $"
+              ],
+              [
+                "60 heures",
+                "518 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Peut-on voyager en train en Nouvelle-Zélande ?",
+          "body": [
+            "Le train couvre de longs tronçons, mais pas tout le pays. Great Journeys New Zealand exploite le Northern Explorer entre Auckland et Wellington, le Coastal Pacific entre Christchurch et Picton, et le TranzAlpine entre Christchurch et Greymouth. Ce sont des trains panoramiques avec un seul départ dans chaque sens les jours de circulation : fixez d’abord les jours de train, puis calez les bus autour.",
+            "Vers le sud, le Northern Explorer part d’Auckland à 7 h 40 le lundi, le jeudi et le samedi et arrive à Wellington à 18 h 20, avec des billets dès 249 $ NZ. Vers le nord, il circule le vendredi, le dimanche et le mercredi. Le Coastal Pacific, dès 259 $ NZ, part de Christchurch à 7 h et de Picton à 13 h 40, tous les jours du 1er septembre au 30 avril seulement, et pas le jour de Noël. Le TranzAlpine, dès 249 $ NZ, part de Christchurch tous les jours à 8 h 15, arrive à Arthur's Pass à 10 h 40 et à Greymouth à 13 h 10, et connaît quelques interruptions, dont Pâques du 26 au 29 mars 2027, du 22 au 28 mai et du 25 au 28 septembre."
+          ],
+          "tips": [
+            "Northern Explorer : trois jours par semaine dans chaque sens",
+            "Coastal Pacific : arrêt de mai à août",
+            "Vérifiez les dates du TranzAlpine avant de réserver"
+          ]
+        },
+        {
+          "heading": "Traverser le détroit de Cook à pied",
+          "body": [
+            "Embarquez à pied : c’est la partie la plus simple d’un voyage sans voiture. Interislander demande aux passagers à pied de se présenter à l’enregistrement au moins 60 minutes avant l’appareillage, accepte vos gros bagages et sacs à dos, autorise deux bagages de 23 kg maximum chacun et annonce une traversée d’environ 3 h 30. À Wellington, une navette gratuite dessert le terminal depuis le quai 10 de la gare, et à Picton le terminal est à quelques pas du centre-ville.",
+            "La correspondance qui rend le voyage en train possible se joue à Picton. Le départ de 8 h 30 de Wellington arrive vers midi, avant le Coastal Pacific de 13 h 40, dont l’enregistrement se fait au même terminal. Bluebridge traverse aussi le détroit, et notre <a data-guide=\"bus-ferry-train-costs-new-zealand\">guide des coûts du bus, du ferry et du train</a> donne les fourchettes de tarifs."
+          ],
+          "tips": [
+            "Enregistrez-vous 60 minutes avant",
+            "Deux bagages de 23 kg maximum chacun",
+            "Prenez la traversée du matin pour le train vers le sud"
+          ]
+        },
+        {
+          "heading": "Où camper près du bus et du train",
+          "body": [
+            "Choisissez les campings selon la marche depuis l’arrêt. Ces quatre-là proposent un emplacement pour tente à portée des transports en commun. L’Alexanders <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> de Picton est à environ 20 minutes à pied de la gare, et le camping du DOC d’Avalanche Creek se trouve dans le village d’Arthur's Pass, à quelques minutes du train. C’est surtout un parking avec une petite zone herbeuse, bruyant la nuit et connu pour ses kea : rangez votre matériel.",
+            "Dans le sud, White Horse Hill est le camping du DOC situé à 2,5 km après Aoraki/Mount Cook Village, au bout de Hooker Valley Road, avec eau potable et abri de cuisine, mais sans électricité ni douches. Les douches chaudes se trouvent à l’abri public du village. Te Anau Top 10 est en ville, à environ 1 km de l’arrêt de bus de Miro Street."
+          ],
+          "tips": [
+            "Comptez la marche avec un sac plein",
+            "Réservez les campings du DOC : aucune place n’est gardée pour ceux qui arrivent sans réservation",
+            "Les nuits d’été se remplissent vite"
+          ],
+          "table": {
+            "caption": "Emplacement sans électricité ou pour tente, pour deux adultes, une nuit, d’après la page de chaque holiday park (camping privé tout équipé) ou du DOC, relevée le 23 décembre 2026. Les prix des holiday parks varient selon la date.",
+            "head": [
+              "Camping",
+              "Arrêt le plus proche",
+              "Deux adultes"
+            ],
+            "rows": [
+              [
+                "Alexanders Holiday Park, Picton",
+                "Gare de Picton, à environ 1,5 km",
+                "50 $ (nuit du 23 décembre 2026)"
+              ],
+              [
+                "Avalanche Creek, Arthur's Pass (DOC)",
+                "Gare d’Arthur's Pass, à environ 450 m",
+                "36 $"
+              ],
+              [
+                "White Horse Hill, Aoraki/Mount Cook (DOC)",
+                "Mount Cook Village, à 2,5 km",
+                "40 $"
+              ],
+              [
+                "Te Anau Top 10",
+                "Miro Street, à environ 1 km",
+                "73 $ (nuit du 16 mars 2027)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Quoi emporter dans les bus et les trains",
+          "body": [
+            "Voyagez léger et laissez le carburant de côté. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> autorise deux bagages en soute de 25 kg maximum chacun sur la plupart des services, mais un seul de 20 kg maximum dans les bus à deux étages, et la somme de la longueur, de la largeur et de la hauteur d’un bagage ne doit pas dépasser 158 cm. Les liquides inflammables et les carburants, bouteilles de gaz comprises, sont interdits, ce qui change votre façon de cuisiner : choisissez des holiday parks avec cuisine, ou prévoyez des repas sans réchaud.",
+            "Les trains sont plus stricts. Un billet en classe Scenic comprend un gros bagage en soute de 23 kg maximum et un bagage cabine de 7 kg, et un bagage supplémentaire coûte 35 $. Un vélo coûte 35 $ dans le train et doit être ajouté à la réservation. Dans le bus, un vélo dont les deux roues sont démontées et qui tient dans 158 cm compte comme l’un de vos bagages en soute, sans garantie de place : renseignez-vous avant le départ."
+          ],
+          "tips": [
+            "Pas de bouteilles de gaz avec InterCity",
+            "Bus : 25 kg par bagage sur la plupart des services",
+            "Train : 23 kg plus un petit bagage cabine"
+          ]
+        },
+        {
+          "heading": "Un itinéraire de deux semaines sans voiture",
+          "body": [
+            "Faites-le du nord au sud et laissez les trains fixer les dates. Cet itinéraire commence à Auckland un jour de train et se termine à Queenstown, avec des jours de réserve dans les étapes où une deuxième nuit vaut la peine. Il fonctionne tant que le Coastal Pacific circule ; en hiver, prenez plutôt le bus de Picton à Christchurch.",
+            "Si vous avez moins de deux semaines, ne faites qu’une île. L’île du Sud sans voiture est le meilleur choix pour les paysages vus depuis la fenêtre, avec le TranzAlpine en aller-retour dans la journée depuis Christchurch et des bus vers Tekapō, Aoraki/Mount Cook, Queenstown et Te Anau."
+          ],
+          "tips": [
+            "Partez un lundi, un jeudi ou un samedi",
+            "Gardez un jour de réserve pour la météo",
+            "Une seule île si le temps manque"
+          ],
+          "table": {
+            "caption": "Un canevas, pas un horaire. Vérifiez les horaires de chaque opérateur pour vos dates avant de réserver.",
+            "head": [
+              "Jours",
+              "Tronçon",
+              "Comment"
+            ],
+            "rows": [
+              [
+                "1 à 2",
+                "Auckland – Wellington",
+                "Northern Explorer le jour 1"
+              ],
+              [
+                "3",
+                "Wellington – Picton",
+                "Interislander, traversée du matin"
+              ],
+              [
+                "4 à 5",
+                "Picton – Christchurch",
+                "Coastal Pacific"
+              ],
+              [
+                "6",
+                "Arthur's Pass aller-retour, ou la West Coast",
+                "TranzAlpine"
+              ],
+              [
+                "7 à 9",
+                "Christchurch – Tekapō et Aoraki/Mount Cook",
+                "InterCity"
+              ],
+              [
+                "10 à 12",
+                "Aoraki/Mount Cook – Queenstown et Te Anau",
+                "InterCity"
+              ],
+              [
+                "13 à 14",
+                "Milford Sound, puis retour à Queenstown",
+                "InterCity"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ce que vous manquerez, et comment combler les vides",
+          "body": [
+            "Vous manquerez les lieux entre les arrêts, et vous pouvez en rattraper certains. Les excursions d’une journée depuis les grandes villes desservent de nombreux sites. Pour une randonnée, voyez comment rejoindre le départ du sentier avant de réserver un refuge ou un camping. Les vols intérieurs évitent une longue journée de bus, et notre <a data-guide=\"domestic-flight-costs-new-zealand-2026\">guide des vols intérieurs</a> indique ce qu’il faut ajouter au tarif.",
+            "La consigne à bagages aide pour une randonnée : <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> en propose dès 8 $ NZ par bagage et par jour à Auckland, Rotorua, Wellington, Christchurch et Queenstown. Quelques jours avec une voiture de location à un bout du trajet peuvent valoir le coup pour une seule région isolée."
+          ],
+          "tips": [
+            "Les excursions d’une journée comblent certains vides",
+            "Laissez vos bagages en trop en ville",
+            "Louez une voiture pour une région isolée"
+          ]
+        },
+        {
+          "heading": "Préparer un voyage sans voiture dans KiwiCamping",
+          "body": [
+            "Utilisez la carte pour trouver où dormir près de chaque arrêt. KiwiCamping affiche les <a data-guide=\"doc-campsites-new-zealand-guide\">campings du DOC</a>, les refuges et les holiday parks avec leurs équipements et leurs tarifs : vous voyez lesquels ont une cuisine ou des douches avant de marcher jusque-là avec un sac.",
+            "Enregistrez les campings présélectionnés, rangez-les dans un voyage selon l’ordre du trajet et consultez la météo de chacun. L’app n’affiche pas les horaires de bus ni de train : gardez-les avec vos billets. C’est une app pour iPhone."
+          ],
+          "tips": [
+            "Filtrez les emplacements pour tente près des villes",
+            "Enregistrez un camping de secours par étape",
+            "Gardez billets et horaires auprès de l’opérateur"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Peut-on voyager en Nouvelle-Zélande sans voiture ?",
+          "Oui, pour les principales villes et les lieux les plus connus. Les bus InterCity desservent plus de 600 destinations, trois trains panoramiques circulent sur des itinéraires fixes et les ferries du détroit de Cook acceptent les passagers à pied. Ce sont les campings isolés et les départs de sentiers que vous manquerez."
+        ],
+        [
+          "Existe-t-il un train d’Auckland à Christchurch ?",
+          "Pas en un seul service. Vous prenez le Northern Explorer d’Auckland à Wellington, le ferry jusqu’à Picton, puis le Coastal Pacific jusqu’à Christchurch. Le Coastal Pacific ne circule que du 1er septembre au 30 avril."
+        ],
+        [
+          "Combien coûte un pass bus en Nouvelle-Zélande ?",
+          "Le FlexiPass d’InterCity se vend par heures de trajet : 140 $ pour 10 heures, puis 225 $ pour 20 heures, 314 $ pour 35 heures et 518 $ pour 60 heures, par personne, valable 12 mois. Il inclut le ferry Interislander."
+        ],
+        [
+          "Peut-on camper en Nouvelle-Zélande sans voiture ?",
+          "Oui, dans les holiday parks et les campings du DOC proches d’un arrêt de bus ou d’une gare, comme à Picton, Te Anau, Arthur's Pass et Aoraki/Mount Cook. Organisez chaque nuit autour d’un arrêt, et réservez en été."
+        ],
+        [
+          "Puis-je emporter du gaz de camping dans le bus ?",
+          "Non. InterCity interdit les carburants, bouteilles de gaz comprises, sur tous ses services. Utilisez la cuisine d’un holiday park, ou achetez le gaz là où vous vous en servirez et laissez-le en partant."
+        ],
+        [
+          "Peut-on rejoindre Milford Sound sans voiture ?",
+          "Oui. InterCity assure des bus quotidiens de Te Anau à Milford Sound, d’environ 3 h dans chaque sens, et vend une excursion d’une journée avec croisière sur le fjord."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "InterCity : FlexiPass"
+        },
+        {
+          "label": "InterCity : prix du FlexiPass"
+        },
+        {
+          "label": "InterCity : TravelPass"
+        },
+        {
+          "label": "InterCity : bagages"
+        },
+        {
+          "label": "InterCity : d’Aoraki/Mount Cook à Queenstown"
+        },
+        {
+          "label": "InterCity : de Te Anau à Milford Sound"
+        },
+        {
+          "label": "Great Journeys New Zealand : horaires des trains"
+        },
+        {
+          "label": "Great Journeys New Zealand : enregistrement et bagages"
+        },
+        {
+          "label": "Interislander : enregistrement des passagers à pied"
+        },
+        {
+          "label": "DOC : camping d’Avalanche Creek Shelter"
+        },
+        {
+          "label": "DOC : camping de White Horse Hill"
+        },
+        {
+          "label": "Alexanders Holiday Park, Picton : réservations"
+        },
+        {
+          "label": "Te Anau Top 10 : réservations"
         }
       ]
     }

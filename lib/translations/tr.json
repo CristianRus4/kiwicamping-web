@@ -341,7 +341,9 @@
     "holiday-park-cabins-new-zealand": "Geceliğine bir çatı rezerve etmeden önce <a>KiwiCamping uygulaması</a> rotanız boyunca hangi tatil parklarının bulunduğunu ve yakında başka nerede kalabileceğinizi gösterir.",
     "otago-central-rail-trail-camping": "Çantaları yüklemeden önce <a>KiwiCamping uygulaması</a> her gecenin durağı yakınındaki kamp alanlarını işaretlemenizi ve her birindeki hava tahminini görmenizi sağlar.",
     "queenstown-to-invercargill-drive-guide": "Queenstown'dan ayrılmadan önce bir Lumsden, Invercargill ya da Bluff gecesi seçin; <a>KiwiCamping uygulaması</a> aralarındaki mesafeyi gösterir.",
-    "lord-of-the-rings-locations-campervan-route": "Her film mekânına en yakın kampı <a>KiwiCamping uygulamasında</a> kaydedin ve Auckland'dan ayrılmadan önce sürüş sırasına koyun."
+    "lord-of-the-rings-locations-campervan-route": "Her film mekânına en yakın kampı <a>KiwiCamping uygulamasında</a> kaydedin ve Auckland'dan ayrılmadan önce sürüş sırasına koyun.",
+    "new-zealand-and-australia-one-trip": "Yeni Zelanda yarısında <a>KiwiCamping uygulaması</a> DOC kamp alanlarını ve tatil parklarını sürüş sırasına dizer ve Tasman'ın karşısına yapacağınız uçuşlara göre hazır tutar.",
+    "travel-new-zealand-without-a-car": "Otobüs ya da trenle gidiyorsanız <a>KiwiCamping uygulaması</a>, sırt çantasıyla yürümeden önce her durağa yakın çadır alanları seçmenize yardımcı olur."
   },
   "pages": {
     "support": {
@@ -50847,6 +50849,550 @@
         },
         {
           "label": "OpenStreetMap verileri üzerinde OSRM rota hesaplaması (23 Aralık 2026'da hesaplandı)"
+        }
+      ]
+    },
+    "new-zealand-and-australia-one-trip": {
+      "title": "Yeni Zelanda ve Avustralya Tek Gezide 2027: Sıra, Gün, Vize ve Uçuş",
+      "description": "Tek gezide iki ülke: Auckland ile Sydney arası uçakla yaklaşık 3 sa 35 dk. Önce hangisi, her birine kaç gün, NZeTA ve Avustralya giriş kuralları, biyogüvenlik ve araçlar.",
+      "region": "Yeni Zelanda",
+      "imageAlt": "Tasman Sea'de Piha Beach'e yuvarlanan dalgalar: mavi gökyüzünün altında su ile siyah kum arasında duran Lion Rock",
+      "intro": "Evet, Yeni Zelanda'yı ve Avustralya'yı tek gezide görebilirsiniz: Auckland ile Sydney arası uçakla yaklaşık 3 saat 35 dakikadır ve üç hafta her birinden hatırı sayılır bir dilimi görmeye yeter. İnsanları zorlayan şey uçuşlar değil, iki ayrı giriş kuralı seti, iki biyogüvenlik sınırı ve her iki tarafta ayrı bir araçtır. Gezi, Yeni Zelanda tarafından başlayarak şöyle planlanır.",
+      "sections": [
+        {
+          "heading": "İkisini tek gezide yapabilir misiniz?",
+          "body": [
+            "Yapabilirsiniz, yeter ki bunu bir uçuşla birleşen iki karayolu gezisi olarak görün. Tasman'ı geçen bir yol ya da araç feribotu yoktur; bu yüzden Yeni Zelanda'da kiraladığınız araç burada kalır ve indiğinizde başka bir araç alırsınız. Bunun kötü bir yanı yok: şehirde küçük bir araba, açık araziler için bir karavan iki ayrı tercih olabilir.",
+            "İşe yaramayan şey, ülkelerden birinin tamamını görmeye çalışmaktır. Yeni Zelanda, aralarında deniz geçişi olan iki ana adadır; Avustralya ise bir kıtadır. Burada bir ada ya da bir güzergah, orada bir kıyı şeridi ya da bir bölge seçin. Toplam iki haftanız varsa bir ülkeyi düzgünce yapın, diğerine en fazla bir şehirde birkaç gün ayırın."
+          ],
+          "tips": [
+            "Uçuşla birleşen iki karayolu gezisi",
+            "Her ülkede ayrı bir araç",
+            "İki hafta bir ülkeye yeter, ikiye değil"
+          ]
+        },
+        {
+          "heading": "Her ülkede kaç gün",
+          "body": [
+            "Yeni Zelanda'ya en az 10 gün ayırın ve daha uzun bir geziyi yaklaşık eşit bölün. Tablo, sürüp kamp yapmak isteyen iki kişi için bir başlangıç noktasıdır, kural değildir.",
+            "1 haftalık güzergahımız North Island'da kalır, 10 günlük ve 3 haftalık rotalar daha fazla zamanla ne kadar uzağa gidebileceğinizi gösterir, <a data-guide=\"new-zealand-campervan-4-to-6-weeks-itinerary\">4 ila 6 haftalık güzergah</a> ise iki adayı da rahat bir tempoda kapsar. Uçtuğunuz günü iki tarafta da kayıp sayın: bir aracı iade edip uçuşa kayıt yaptırdığınızda, indiğinizde, sınırı geçip bir sonrakini aldığınızda geriye pek bir şey kalmaz."
+          ],
+          "tips": [
+            "Uzun bir geziyi yaklaşık eşit bölün",
+            "Her uçuşa tam bir gün kaybedin",
+            "Daha az taşınma, daha çok yerden iyidir"
+          ],
+          "table": {
+            "caption": "Eve gidiş geliş uzun mesafe uçuşları sayılmadan, iki ülkeyi kapsayan tek bir gezi için önerilen dağılımlar.",
+            "head": [
+              "Toplam gezi",
+              "Yeni Zelanda",
+              "Avustralya",
+              "Kime uygun"
+            ],
+            "rows": [
+              [
+                "2 hafta",
+                "10 gün, tek ada",
+                "4 gün, tek şehir",
+                "İkinci ülkeden bir tadımlık"
+              ],
+              [
+                "3 hafta",
+                "11 gün, tek ada",
+                "10 gün, tek güzergah",
+                "Her ikisinde gerçek bir karayolu gezisi"
+              ],
+              [
+                "4 hafta",
+                "2 hafta, iki ada",
+                "2 hafta, tek bölge",
+                "Klasik eşit bölüşüm"
+              ],
+              [
+                "6 hafta",
+                "3 hafta, iki ada",
+                "3 hafta, bir ya da iki bölge",
+                "Dinlenme günleri ve hava için pay"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Önce hangi ülke ve ne zaman",
+          "body": [
+            "Önce ayı, sonra sırayı belirleyin. Yaz, Yeni Zelanda'da ve güney Avustralya'da aynı aylara denk gelir, ancak kuzey Avustralya farklı bir saatle işler: Bureau of Meteorology yağışlı mevsimini Ekim'den Nisan'a verir; resmi tropikal siklon mevsimi ise 1 Kasım'dan 30 Nisan'a kadardır. Darwin, Cairns ya da Kimberley'i istiyorsanız Mayıs ile Eylül arasında gidin ve o sırada Yeni Zelanda'nın soğuk aylarında olacağını bilin.",
+            "Asıl gezi Yeni Zelanda ise nerede yorgun olacağınızı düşünün. Kuzey yarımküreden gelirken bazı kişiler uçuşun yorgunluğunu Tasman'ın karşısındaki bir şehirde atıp burada yolda bitirmeyi sever; bazıları Yeni Zelanda'yı dinç sürer ve sıcak bir yerde bitirir. Daha önemlisi rezervasyonlardır. Noel ve Yılbaşı'nda kamp alanlarımız erken dolar; bu yüzden planınızda tarihleri sabit olan ayağı öne alın ve diğerini onun çevresine yerleştirin."
+          ],
+          "tips": [
+            "Kuzey Avustralya: Mayıs ile Eylül arası",
+            "Güney yazı: Yeni Zelanda ve güney Avustralya",
+            "Tarihi sabit ayağı önce rezerve edin"
+          ]
+        },
+        {
+          "heading": "Her iki tarafta vizeler ve giriş kuralları",
+          "body": [
+            "Her ülkenin kurallarını ayrı ayrı karşılamanız gerekir. Vizeden muaf ülkelerin çoğu ziyaretçisi NZ$17'den başlayan bir Yeni Zelanda Elektronik Seyahat İzni (NZeTA) talep eder ve onunla birlikte NZ$100 tutarındaki Uluslararası Ziyaretçi Koruma ve Turizm Harcı'nı öder. Çoğu yolcu için 2 yıl geçerlidir ve her seferinde 3 aya kadar, İngiltere pasaportları için 6 aya kadar ziyarete izin verir; bu yüzden Tasman'ı geçip dönerseniz bir tanesi sizi kapsar.",
+            "Avustralya için uygun pasaportlar resmi ETA uygulamasında AU$20 hizmet bedeliyle Elektronik Seyahat İzni (alt sınıf 601) başvurusu yapar; birçok Avrupa pasaportu bunun yerine ücretsiz eVisitor (alt sınıf 651) kullanabilir. İkisi de 12 aylık dönemde, her biri en fazla 3 ay olmak üzere tekrar ziyarete izin verir. Yeni Zelanda vatandaşları seyahatten önce başvurmaz ve varışta Özel Kategori vizesi için değerlendirilir. NZeTA ve ETA uygulaması gereken iki yetişkin için giriş ücretleri yaklaşık NZ$234 artı AU$40 tutarından başlar.",
+            "İleri bilet kuralına dikkat edin. Havayolları Yeni Zelanda'dan ayrılacağınızı görmek zorundadır ve Immigration New Zealand biletin ödenmiş olması ve girme hakkınız olan bir ülkeye gitmesi gerektiğini söyler. Çıkış yolunuz Avustralya'ya bir uçuşsa buradaki uçuşa kayıt yaptırmadan önce Avustralya'ya giriş izninizi halledin."
+          ],
+          "tips": [
+            "Bir NZeTA dönüş ziyaretini kapsar",
+            "Yeni Zelanda'ya uçmadan önce Avustralya vizesini halledin",
+            "Pasaportunuz hangi vizeyi belirler: iki siteye de bakın"
+          ],
+          "table": {
+            "caption": "Tatil için giriş izni, iki göçmenlik dairesinden, 23 Aralık 2026'da okundu. Diğer pasaportların ve vize türlerinin kendi kuralları vardır.",
+            "head": [
+              "Pasaportunuz",
+              "Yeni Zelanda'ya giriş",
+              "Avustralya'ya giriş"
+            ],
+            "rows": [
+              [
+                "Yeni Zelanda",
+                "Vize gerekmez",
+                "Seyahat öncesi vize yok; varışta Özel Kategori vizesi"
+              ],
+              [
+                "Avustralya",
+                "Vize ya da NZeTA gerekmez",
+                "Vize gerekmez"
+              ],
+              [
+                "Vizeden muaf ya da ETA için uygun",
+                "NZ$17'den başlayan NZeTA artı NZ$100 harç",
+                "AU$20 uygulama ücretli ETA"
+              ],
+              [
+                "Birçok Avrupa pasaportu",
+                "Vizeden muafsa NZ$17'den başlayan NZeTA artı NZ$100 harç",
+                "eVisitor, ücretsiz"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tasman'ı uçakla geçmek",
+          "body": [
+            "Uçuşlar kısadır. Air New Zealand, Auckland'dan Sydney'e yaklaşık 3 saat 35 dakika, Wellington ya da Christchurch'ten yaklaşık 3 saat 40 dakika verir ve Queenstown'dan Sydney'e aktarmasız da uçar. Tasman'ın karşısındaki diğer şehirler ve diğer havayolları seçenekleri genişletir.",
+            "Mümkünse gidişi ve dönüşü farklı şehirlerden olan bir bilet alın: bir şehre varıp başka birinden ayrılın; örneğin Auckland'a gelip Christchurch'ten Avustralya'ya çıkın ve oradan eve dönün. Bu, başladığınız yere geri sürmekten ve iki adalı bir gezide ikinci bir feribot geçişinden kurtarır. Tek yönlü araç ücretini bu tasarrufla karşılaştırın. İki ülkenin saati de önemli olduğundan varış saatlerini yerel saatle kontrol edin: Yeni Zelanda genellikle Sydney'den 2 saat ileridedir."
+          ],
+          "tips": [
+            "Bir şehre varın, başka birinden ayrılın",
+            "Tek yönlü kiralama ücretlerini karşılaştırın",
+            "Yeni Zelanda genellikle Sydney'den 2 saat ileridedir"
+          ]
+        },
+        {
+          "heading": "İki sınırda biyogüvenlik ve kamp malzemesi",
+          "body": [
+            "Malzemenizi her uçuştan önce temizleyin ve her sınırda beyan edin. Yeni Zelanda herkesin Yeni Zelanda Yolcu Beyanı'nı doldurmasını ister; yürüyüş botları, çadırlar ve kamp malzemeleri dahil kullanılmış ekipman beyan edilmelidir. Riskli eşyaları, tesadüfen bile olsa, beyan etmemek anında NZ$400 para cezasına yol açabilir.",
+            "Avustralya da gelen yolcuları denetler ve tarım dairesi kamp ekipmanını beyan etmenizi ve seyahatten önce iyice temizlemenizi ister. Balıkçı tulumu ya da kayak gibi tatlı suda bulunmuş malzeme temiz ve tamamen kuru olmalıdır. Temizliği her ülkeden ayrılmadan önceki gece, çadırın kuruması için hâlâ zaman varken yapın ve neye izin verildiğini tahmin etmek yerine yiyecekleri geride bırakın.",
+            "Ocaklar da düşünmeyi gerektirir. Air New Zealand, kamp ocaklarının ve yakıt kaplarının tamamen temizlenmiş ve yakıt buharından arınmış olması gerektiğini, yakıt kokan eşyaların reddedilebileceğini söyler. Gaz tüpü paketlemeyin: indikten sonra satın alın. Nelerin ovulması gerektiğini <a data-guide=\"new-zealand-biosecurity-camping-gear\">biyogüvenlik</a> rehberimiz anlatır."
+          ],
+          "tips": [
+            "Botları ve çadırları iki yönde de beyan edin",
+            "Malzemeyi önceki gece temizleyip kurutun",
+            "Gazı indikten sonra alın"
+          ]
+        },
+        {
+          "heading": "İki ülkede sürüş ve karavanlar",
+          "body": [
+            "İkisinde de solda sürersiniz, bu da ikinci ayağı kolaylaştırır. Ehliyetinizi her kural setiyle karşılaştırın: <a data-guide=\"overseas-driver-licence-new-zealand\">yurt dışı ehliyet</a> rehberimiz Yeni Zelanda'yı kapsar; Austroads ise Avustralya'ya gelen ziyaretçilerin genel olarak geçerli bir yabancı ehliyetle sürebileceğini, Northern Territory'de 3 ay, New South Wales ve Victoria'da 6 ay sınırı olduğunu söyler.",
+            "Her tarafta ayrı kiralayın ve iki sözleşmeyi de okuyun; çünkü yol kısıtlamaları, sigorta muafiyeti ve tek yönlü ücretler firmalara ve ülkelere göre değişir. Kamp kuralları da farklıdır. Burada <a data-guide=\"freedom-camping-new-zealand-guide\">serbest kamp</a> belediye ve DOC kurallarına bağlıdır ve çoğu zaman sertifikalı, kendi kendine yeten bir araç gerekir; bu yüzden Tasman'ın karşısında yaptığınızın burada serbest olduğunu varsaymayın. Karavan kiralama maliyeti rehberimiz güncel Yeni Zelanda ücretlerini verir."
+          ],
+          "tips": [
+            "İkisinde de soldan trafik",
+            "Her kiralama sözleşmesini okuyun",
+            "Kamp kuralları ülkeler arasında geçmez"
+          ]
+        },
+        {
+          "heading": "Sağlık güvencesi, sigorta ve para",
+          "body": [
+            "İki ülkeyi de adıyla anan tek bir seyahat sigortası poliçesi alın. Yeni Zelanda'nın ACC programı burada kazada yaralanan herkesi, ziyaretçiler dahil, kapsar; ancak ACC hastalığı, bozulan planları ve acil eve dönüşü kapsamadığı için yine de seyahat sigortası gerektiğini söyler.",
+            "Tasman'ın karşısında, Avustralya'yı ziyaret eden Yeni Zelanda vatandaşları ve daimi sakinleri karşılıklı bir anlaşma uyarınca devlet hastanelerinde ücretsiz acil tedavi alabilir, ancak ambulans taşımacılığı gibi bazı hizmetler için ücret olabilir. Diğer ziyaretçiler kendi ülkelerinin bir anlaşması olup olmadığına bakmalıdır. Para konusunda iki dolar farklı para birimleridir; bu yüzden kartınızı yerel birimle ödeyecek şekilde ayarlayın ve her ayağın bütçesini <a data-guide=\"new-zealand-travel-cost-2026\">Yeni Zelanda seyahat maliyeti rehberimizle</a> ayrı ayrı yapın."
+          ],
+          "tips": [
+            "İki ülkeyi de adıyla anan tek poliçe",
+            "ACC kazaları kapsar, hastalığı değil",
+            "Her ülkenin bütçesini kendi dolarıyla yapın"
+          ]
+        },
+        {
+          "heading": "Yeni Zelanda yarısını KiwiCamping'de planlamak",
+          "body": [
+            "Uygulamayı Yeni Zelanda'da kamp yaptığınız ayak için kullanın. KiwiCamping iki ana adada <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanlarını</a>, kulübeleri, tatil parklarını ve atık boşaltma istasyonlarını haritalar; sıralı duraklar ve tarihlerle bir gezi aralarındaki güzergah mesafesini gösterir.",
+            "İstediğiniz kamp yerlerini evden çıkmadan önce kaydedin, uçuş günlerinizi sabit uçlar olarak ekleyin ve yaklaştıkça her durağın hava tahminine bakın. Rezervasyon ve park kuralları yine uygulamadan değil, tatil parkından ya da DOC'tan gelir. Bu bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Kamp yerlerini ayrılmadan önce kaydedin",
+            "Durakları sürüş sırasına koyun",
+            "Rezervasyonları işletmeciyle doğrulayın"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Yeni Zelanda ve Avustralya tek gezide yapılır mı?",
+          "Evet. Aralarında uçun: Auckland'dan Sydney'e yaklaşık 3 saat 35 dakika sürer. Her ülkede ayrı bir araç kiralayın. Her birinde bir iki şehirden fazlasını görmek istiyorsanız üç hafta makul bir asgaridir."
+        ],
+        [
+          "Önce Yeni Zelanda'yı mı Avustralya'yı mı ziyaret etmeliyim?",
+          "Karar ayı versin. Avustralya'nın tropikal kuzeyini istiyorsanız oraya kuru mevsimde, kabaca Mayıs ile Eylül arasında gidin. Güney yazında Yeni Zelanda'yı ve güney Avustralya'yı seçin, kuzeyi başka bir zamana bırakın. Bunların dışında, rezervasyonları sabit olan ülkeyi öne koyun."
+        ],
+        [
+          "Hem Avustralya hem Yeni Zelanda için vize gerekir mi?",
+          "Her ülkenin kendi giriş kuralları vardır ve biri diğerini kapsamaz. Yeni Zelanda vatandaşları Avustralya'ya seyahat etmeden önce vize gerektirmez, Avustralya vatandaşları Yeni Zelanda için vize ya da NZeTA gerektirmez ve diğer ziyaretçilerin çoğu her biri için izin almalıdır; bu yüzden pasaportunuzla iki hükümet sitesine de bakın."
+        ],
+        [
+          "Yeni Zelanda'dan Avustralya'ya tekneyle ya da arabayla gidilir mi?",
+          "Arabayla gidemezsiniz ve Tasman'ı geçen bir araç feribotu yoktur. Bir gemi turunda değilseniz uçarsınız."
+        ],
+        [
+          "Avustralya ile Yeni Zelanda arasında saat farkı var mı?",
+          "Evet. Yeni Zelanda genellikle Sydney'den 2 saat ileridedir. Fark her ilkbaharda bir hafta boyunca 3 saattir, çünkü Yeni Zelanda yaz saatine bir hafta önce geçer ve diğer eyaletler farklı saat kullanır; bu yüzden uçtuğunuz şehre bakın."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Immigration New Zealand: NZeTA"
+        },
+        {
+          "label": "MBIE: ziyaretçiler için ziyaretçi harcı bilgileri"
+        },
+        {
+          "label": "Home Affairs: Yeni Zelanda vatandaşları"
+        },
+        {
+          "label": "Home Affairs: Elektronik Seyahat İzni (alt sınıf 601)"
+        },
+        {
+          "label": "Home Affairs: eVisitor (alt sınıf 651)"
+        },
+        {
+          "label": "MPI: Yeni Zelanda'ya varışta eşyalar nasıl beyan edilir"
+        },
+        {
+          "label": "Department of Agriculture, Fisheries and Forestry: yolculara tavsiyeler"
+        },
+        {
+          "label": "Air New Zealand: kısıtlı eşyalar"
+        },
+        {
+          "label": "Air New Zealand: Sydney uçuşları"
+        },
+        {
+          "label": "Bureau of Meteorology: muson"
+        },
+        {
+          "label": "Bureau of Meteorology: tropikal siklon mevsimi"
+        },
+        {
+          "label": "Austroads: Avustralya'yı ziyaret eden sürücüler"
+        },
+        {
+          "label": "ACC: Yeni Zelanda'da yaralanan ziyaretçiler"
+        },
+        {
+          "label": "MFAT: Yeni Zelandalılar için sağlık"
+        },
+        {
+          "label": "New Zealand Government: yaz saati uygulaması"
+        },
+        {
+          "label": "NSW Government: yaz saati uygulaması"
+        }
+      ]
+    },
+    "travel-new-zealand-without-a-car": {
+      "title": "Arabasız Yeni Zelanda 2027: Otobüs, Tren, Feribot ve Kamp",
+      "description": "Evet, Yeni Zelanda'yı arabasız gezebilirsiniz: InterCity paketleri 10 saat için $140'tan başlar. Tren günleri ve ücretleri, yaya feribot ve duraklara yakın kamp alanları.",
+      "region": "Yeni Zelanda",
+      "imageAlt": "TranzAlpine treni Cass ile Cora Lynn arasındaki bir nehir köprüsünden geçerken; arkada tussock otlu tepeler ve mavi gökyüzü altında Southern Alps zirveleri",
+      "intro": "Evet, Yeni Zelanda'da arabasız seyahat edebilirsiniz: otobüsler ana kasabaları birbirine bağlar, üç manzaralı tren iki adanın uzun kesimlerini kapsar ve Cook Strait feribotu yaya yolcu alır. Tek sorun, ulaşımın kasabalarda durmasıdır; bu yüzden her geceyi bir durağa ne kadar yakın olduğuna göre seçerseniz kamp gezisi işler. İşte nelerin çalıştığı, maliyeti ve nerede çadır kurabileceğiniz.",
+      "sections": [
+        {
+          "heading": "Arabasız gezmek pratik mi?",
+          "body": [
+            "Ana güzergâhlarda pratiktir, dışında zordur. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> kendini ülkenin en büyük ulaşım ağı olarak tanımlar; 600'den fazla kasaba, şehir ve yerleşime günde 100'ün üzerinde seferi vardır, bu yüzden Auckland, Rotorua, Wellington, Christchurch, Tekapō, Queenstown ve Te Anau'ya ulaşmak kolaydır.",
+            "Vazgeçtiğiniz şey son birkaç kilometredir. Birçok DOC kamp alanında, plajda ve patika ucunda otobüs yoktur; sırt çantası ve tarifeyle serbest kamp yapılan bir noktaya da ulaşamazsınız. Listeniz çoğunlukla bunlardan oluşuyorsa gezinin bir kısmı için araba kiralayın; <a data-guide=\"car-hire-new-zealand\">araba kiralama rehberimizde</a> günlük fiyatlar ve yaş kuralları var."
+          ],
+          "tips": [
+            "İyi: kasabalar ve ünlü yerler",
+            "Zor: uzak kamp alanları ve patika uçları",
+            "Gerekirse birkaç günlük kiralama ekleyin"
+          ]
+        },
+        {
+          "heading": "Otobüsle ulaşım",
+          "body": [
+            "Otobüs, arabasız bir gezinin omurgasıdır. Tek yön bilet alabilir ya da <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> FlexiPass'i seçebilirsiniz; seyahat saatine göre satılır, 12 ay geçerlidir ve otobüsü kalkıştan 2 saat öncesine kadar rezerve etmenizi ya da değiştirmenizi sağlar. Interislander feribotunu da kapsar. Diğer seçenek TravelPass'tir; kendi hızınızda izlediğiniz sabit bir güzergâhı vardır.",
+            "Saat konusunda fikir vermesi için: InterCity, Aoraki/Mount Cook Village'dan Queenstown'a yaklaşık 4 saat, Queenstown'dan Te Anau'ya 2 saat 30 dakika ve Tekapō'dan köye 1 saat 20 dakika veriyor. Her biri 20 saatlik paket alan iki kişi toplam $450 öder. Bunu kendi tarihleriniz için tek yön biletlerle karşılaştırın, çünkü iki ya da üç etaplı kısa bir gezi paketsiz daha ucuz olabilir."
+          ],
+          "tips": [
+            "Paket 12 ay geçerli",
+            "Rezervasyonları 2 saat öncesine kadar değiştirin",
+            "Tek yön biletlerin de fiyatına bakın"
+          ],
+          "table": {
+            "caption": "InterCity FlexiPass kişi başı fiyatları, 23 Aralık 2026'da alındı. Daha fazla seçenek satılır, 80 saate kadar.",
+            "head": [
+              "Seyahat saati",
+              "Kişi başı fiyat"
+            ],
+            "rows": [
+              [
+                "10 saat",
+                "$140"
+              ],
+              [
+                "15 saat",
+                "$199"
+              ],
+              [
+                "20 saat",
+                "$225"
+              ],
+              [
+                "35 saat",
+                "$314"
+              ],
+              [
+                "60 saat",
+                "$518"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Yeni Zelanda'da trenle seyahat edilir mi?",
+          "body": [
+            "Uzun kesimleri trenle kat edebilirsiniz ama ülkenin tamamını değil. Great Journeys New Zealand, Auckland ile Wellington arasında Northern Explorer'ı, Christchurch ile Picton arasında Coastal Pacific'i ve Christchurch ile Greymouth arasında TranzAlpine'i işletir. Bunlar, çalıştıkları günlerde her yönde tek kalkışı olan manzaralı seferlerdir; bu yüzden önce tren günlerini sabitleyin, otobüsleri bunların etrafına yerleştirin.",
+            "Güneye giderken Northern Explorer Pazartesi, Perşembe ve Cumartesi günleri 07.40'ta Auckland'dan kalkar ve 18.20'de Wellington'a varır; ücretler NZ$249'dan başlar. Kuzeye giderken Cuma, Pazar ve Çarşamba günleri çalışır. Coastal Pacific, ücretler NZ$259'dan başlar, Christchurch'ten 07.00'de ve Picton'dan 13.40'ta kalkar; yalnızca 1 Eylül ile 30 Nisan arasında her gün çalışır ve Noel Günü çalışmaz. TranzAlpine, ücretler NZ$249'dan başlar, her gün 08.15'te Christchurch'ten kalkar, 10.40'ta Arthur's Pass'a ve 13.10'da Greymouth'a varır; bazı aralar verir, aralarında 26 ile 29 Mart 2027 arasındaki Paskalya, 22 ile 28 Mayıs arası ve 25 ile 28 Eylül arası vardır."
+          ],
+          "tips": [
+            "Northern Explorer: haftada üç gün her yönde",
+            "Coastal Pacific: Mayıs'tan Ağustos'a kadar çalışmaz",
+            "Rezerve etmeden önce TranzAlpine tarihlerine bakın"
+          ]
+        },
+        {
+          "heading": "Cook Strait'i yaya geçmek",
+          "body": [
+            "Yürüyerek binin: arabasız bir gezinin en basit kısmıdır. Interislander, yaya yolcuların kalkıştan en az 60 dakika önce giriş yapmasını ister, büyük çantaları ve sırt çantalarını alır, her biri en fazla 23 kg olan iki çantaya izin verir ve geçişi yaklaşık 3,5 saat olarak gösterir. Wellington'da tren istasyonundaki 10. peronden terminale ücretsiz bir servis çalışır, Picton'da ise terminal şehir merkezine kısa bir yürüyüş mesafesindedir.",
+            "Bir tren gezisini mümkün kılan bağlantı Picton'dadır. Wellington'dan 08.30'da kalkan sefer öğlen sularında varır, yani giriş işlemi aynı terminalde yapılan 13.40 Coastal Pacific'ten öncedir. Bluebridge de Cook Strait'i geçer ve <a data-guide=\"bus-ferry-train-costs-new-zealand\">otobüs, feribot ve tren maliyetleri rehberimiz</a> ücret aralıklarını verir."
+          ],
+          "tips": [
+            "60 dakika önce giriş yapın",
+            "Her biri en fazla 23 kg olan iki çanta",
+            "Güneye giden tren için sabah seferini alın"
+          ]
+        },
+        {
+          "heading": "Otobüse ve trene yakın nerede kamp yapılır",
+          "body": [
+            "Kamp alanlarını duraktan yürüme mesafesine göre seçin. Bu dördünün toplu taşımaya yakın bir çadır seçeneği vardır. Picton'daki Alexanders <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> istasyondan yaklaşık 20 dakikalık yürüyüş mesafesindedir ve DOC'un Avalanche Creek kamp alanı, trenden birkaç dakika uzaklıkta, Arthur's Pass köyündedir. Çoğunlukla otoparktır, küçük bir çimenlik alanı vardır, geceleri gürültülüdür ve kea ile bilinir; bu yüzden eşyalarınızı kaldırın.",
+            "Güneyde White Horse Hill, Hooker Valley Road'un sonunda Aoraki/Mount Cook Village'ın 2,5 km ötesindeki DOC kamp alanıdır; içme suyu ve yemek barınağı vardır ama elektrik ya da duş yoktur. Sıcak duşlar köydeki halka açık barınaktadır. Te Anau Top 10 kasabadadır ve Miro Street otobüs durağına yaklaşık 1 km uzaklıktadır."
+          ],
+          "tips": [
+            "Yürüyüşü dolu sırt çantasıyla hesaplayın",
+            "DOC alanlarını rezerve edin: yürüyerek gelenler için yer ayrılmaz",
+            "Yaz geceleri erken dolar"
+          ],
+          "table": {
+            "caption": "İki yetişkin için bir gece elektriksiz ya da çadır kampı, her tatil parkının ya da DOC'un kendi sayfasından, 23 Aralık 2026'da alındı. Tatil parkı fiyatları tarihe göre değişir.",
+            "head": [
+              "Kamp alanı",
+              "En yakın durak",
+              "İki yetişkin"
+            ],
+            "rows": [
+              [
+                "Alexanders Holiday Park, Picton",
+                "Picton istasyonu, yaklaşık 1,5 km",
+                "$50 (23 Aralık 2026 gecesi)"
+              ],
+              [
+                "Avalanche Creek, Arthur's Pass (DOC)",
+                "Arthur's Pass istasyonu, yaklaşık 450 m",
+                "$36"
+              ],
+              [
+                "White Horse Hill, Aoraki/Mount Cook (DOC)",
+                "Mount Cook Village, 2,5 km",
+                "$40"
+              ],
+              [
+                "Te Anau Top 10",
+                "Miro Street, yaklaşık 1 km",
+                "$73 (16 Mart 2027 gecesi)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Otobüste ve trende neler taşınır",
+          "body": [
+            "Hafif toplayın ve yakıtı bırakın. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> çoğu seferde her biri en fazla 25 kg olan iki bagaja izin verir, ancak çift katlı otobüslerde yalnızca en fazla 20 kg olan bir bagaja izin verir; bir bagajın uzunluk, genişlik ve yüksekliği toplamı 158 cm'yi aşmamalıdır. Gaz tüpleri dahil yanıcı sıvıları ve yakıtı yasaklar; bu da yemek pişirme şeklinizi değiştirir: mutfaklı tatil parkları seçin ya da ocak gerektirmeyen öğünler planlayın.",
+            "Trenlerde kurallar daha sıkıdır. Scenic class bileti en fazla 23 kg olan bir büyük bagajı ve 7 kg olan bir kabin çantasını içerir; ek çanta $35'tir. Trende bisiklet $35'tir ve rezerve ederken eklenmelidir. Otobüste iki tekeri de çıkarılmış ve 158 cm'ye sığan bir bisiklet bagaj hakkınızdan biri sayılır; yer garanti değildir, bu yüzden yolculuktan önce sorun."
+          ],
+          "tips": [
+            "InterCity'de gaz tüpü taşınmaz",
+            "Otobüs: çoğu seferde çanta başı 25 kg",
+            "Tren: 23 kg artı küçük bir kabin çantası"
+          ]
+        },
+        {
+          "heading": "İki haftalık arabasız güzergâh",
+          "body": [
+            "Kuzeyden güneye gidin ve tarihleri trenlerin belirlemesine izin verin. Bu taslak Auckland'da bir tren gününde başlar ve Queenstown'da biter; ikinci bir gecenin işe yaradığı yerlerde yedek günler vardır. Coastal Pacific çalıştığı sürece işler; kışın bunun yerine Picton'dan Christchurch'e otobüse binin.",
+            "İki haftadan azınız varsa tek bir ada yapın. Arabasız South Island, koltuktan manzara için daha iyi seçimdir: Christchurch'ten günübirlik gidiş dönüş TranzAlpine ve Tekapō, Aoraki/Mount Cook, Queenstown ile Te Anau'ya otobüsler vardır."
+          ],
+          "tips": [
+            "Pazartesi, Perşembe ya da Cumartesi başlayın",
+            "Hava durumu için yedek bir gün ayırın",
+            "Zaman kısaysa tek ada"
+          ],
+          "table": {
+            "caption": "Bir taslaktır, tarife değil. Rezerve etmeden önce tarihleriniz için her işletmecinin saatlerine bakın.",
+            "head": [
+              "Günler",
+              "Etap",
+              "Nasıl"
+            ],
+            "rows": [
+              [
+                "1-2",
+                "Auckland-Wellington",
+                "1. günde Northern Explorer"
+              ],
+              [
+                "3",
+                "Wellington-Picton",
+                "Interislander, sabah seferi"
+              ],
+              [
+                "4-5",
+                "Picton-Christchurch",
+                "Coastal Pacific"
+              ],
+              [
+                "6",
+                "Arthur's Pass ve dönüş ya da West Coast",
+                "TranzAlpine"
+              ],
+              [
+                "7-9",
+                "Christchurch-Tekapō ve Aoraki/Mount Cook",
+                "InterCity"
+              ],
+              [
+                "10-12",
+                "Aoraki/Mount Cook-Queenstown ve Te Anau",
+                "InterCity"
+              ],
+              [
+                "13-14",
+                "Milford Sound, sonra Queenstown'a dönüş",
+                "InterCity"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Kaçıracaklarınız ve boşluğu nasıl doldurursunuz",
+          "body": [
+            "Duraklar arasındaki yerleri kaçıracaksınız, ama bazılarını geri satın alabilirsiniz. Büyük kasabalardan çıkan günübirlik turlar birçok görülecek yere ulaşır. Uzun bir yürüyüş için kulübe ya da kamp alanı rezerve etmeden önce patikanın başlangıcına nasıl ulaşacağınızı hesaplayın. İç hat uçuşları uzun bir otobüs gününü atlamanızı sağlar; <a data-guide=\"domestic-flight-costs-new-zealand-2026\">iç hat uçuşları rehberimiz</a> ücrete nelerin ekleneceğini açıklar.",
+            "Bagaj emaneti yürüyüşte işe yarar: <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> bunu Auckland, Rotorua, Wellington, Christchurch ve Queenstown'da çanta başına günlük NZ$8'den başlayan fiyatla duyurur. Bir ucunda kiralık arabayla geçirilen birkaç gün, tek bir uzak bölge için buna değebilir."
+          ],
+          "tips": [
+            "Günübirlik turlar bazı boşlukları doldurur",
+            "Yedek çantaları şehirde bırakın",
+            "Uzak bir bölge için araba kiralayın"
+          ]
+        },
+        {
+          "heading": "KiwiCamping ile arabasız gezi planlamak",
+          "body": [
+            "Haritayı kullanarak her durağa yakın bir konaklama yeri bulun. KiwiCamping, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanlarını</a>, kulübeleri ve tatil parklarını olanakları ve ücretleriyle gösterir; böylece sırt çantasıyla yürümeden önce hangisinde mutfak ya da duş olduğunu görebilirsiniz.",
+            "Kısa listeye aldığınız kamp alanlarını kaydedin, onları seyahat sırasına göre bir geziye koyun ve her biri için hava tahminine bakın. Otobüs ya da tren saatlerini göstermez, bunları biletlerinizin yanında tutun. Bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Kasaba yakınındaki çadır alanlarını filtreleyin",
+            "Her durak için bir yedek kaydedin",
+            "Biletleri ve saatleri işletmecinin kendisinden takip edin"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Yeni Zelanda'da arabasız seyahat edilir mi?",
+          "Evet, ana kasabalar ve en bilinen yerler için. InterCity otobüsleri 600'den fazla varış noktasına ulaşır, üç manzaralı tren belirli güzergâhlarda çalışır ve Cook Strait feribotları yaya yolcu alır. Kaçıracağınız kısım uzak kamp alanları ve patika başlangıçlarıdır."
+        ],
+        [
+          "Auckland'dan Christchurch'e tren var mı?",
+          "Tek bir sefer olarak yok. Auckland'dan Wellington'a Northern Explorer'a, Picton'a feribota, sonra Christchurch'e Coastal Pacific'e binersiniz. Coastal Pacific yalnızca 1 Eylül ile 30 Nisan arasında çalışır."
+        ],
+        [
+          "Yeni Zelanda'da otobüs paketi ne kadar?",
+          "InterCity FlexiPass seyahat saatine göre satılır: kişi başı 10 saat için $140; 20 saat için $225; 35 saat için $314 ve 60 saat için $518; 12 ay geçerlidir. Interislander feribotunu da kapsar."
+        ],
+        [
+          "Yeni Zelanda'da arabasız kamp yapılır mı?",
+          "Evet, Picton, Te Anau, Arthur's Pass ve Aoraki/Mount Cook gibi otobüs durağına ya da istasyona yakın tatil parklarında ve DOC kamp alanlarında. Her geceyi bir durağa göre planlayın ve yazın rezerve edin."
+        ],
+        [
+          "Otobüse kamp gazı alabilir miyim?",
+          "Hayır. InterCity hiçbir seferinde gaz tüpleri dahil yakıta izin vermez. Bir tatil parkı mutfağını kullanın ya da gazı kullanacağınız yerde alın ve işiniz bitince orada bırakın."
+        ],
+        [
+          "Arabasız Milford Sound'a gidilir mi?",
+          "Evet. InterCity, Te Anau'dan Milford Sound'a her gün otobüs işletir, her yön yaklaşık 3 saat sürer, ve fiyortta tekne gezisi içeren bir günübirlik tur satar."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "InterCity: FlexiPass"
+        },
+        {
+          "label": "InterCity: FlexiPass fiyatları"
+        },
+        {
+          "label": "InterCity: TravelPass"
+        },
+        {
+          "label": "InterCity: bagaj"
+        },
+        {
+          "label": "InterCity: Aoraki/Mount Cook-Queenstown"
+        },
+        {
+          "label": "InterCity: Te Anau-Milford Sound"
+        },
+        {
+          "label": "Great Journeys New Zealand: tren tarifeleri"
+        },
+        {
+          "label": "Great Journeys New Zealand: giriş işlemi ve bagaj"
+        },
+        {
+          "label": "Interislander: yaya yolcu girişi"
+        },
+        {
+          "label": "DOC: Avalanche Creek Shelter kamp alanı"
+        },
+        {
+          "label": "DOC: White Horse Hill kamp alanı"
+        },
+        {
+          "label": "Alexanders Holiday Park, Picton: rezervasyonlar"
+        },
+        {
+          "label": "Te Anau Top 10: rezervasyonlar"
         }
       ]
     }

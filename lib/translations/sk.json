@@ -341,7 +341,9 @@
     "holiday-park-cabins-new-zealand": "Skôr než si rezervujete strechu nad hlavou na noc, <a>aplikácia KiwiCamping</a> ukáže, ktoré prázdninové parky ležia na vašej trase a kde ešte môžete v okolí prenocovať.",
     "otago-central-rail-trail-camping": "Skôr než naložíte brašne, <a>aplikácia KiwiCamping</a> vám umožní označiť kempy pri zastávke každej noci a vidieť pri každom predpoveď.",
     "queenstown-to-invercargill-drive-guide": "Vyberte si noc v Lumsden, Invercargill alebo Bluff ešte pred odchodom z Queenstown, s <a>aplikáciou KiwiCamping</a>, ktorá ukazuje vzdialenosť medzi nimi.",
-    "lord-of-the-rings-locations-campervan-route": "Uložte si v <a>aplikácii KiwiCamping</a> kemp najbližší ku každej filmovej lokalite a pred odchodom z Auckland ich zoraďte v poradí jazdy."
+    "lord-of-the-rings-locations-campervan-route": "Uložte si v <a>aplikácii KiwiCamping</a> kemp najbližší ku každej filmovej lokalite a pred odchodom z Auckland ich zoraďte v poradí jazdy.",
+    "new-zealand-and-australia-one-trip": "Pre novozélandskú polovicu cesty <a>aplikácia KiwiCamping</a> zoradí kempy DOC a prázdninové parky v poradí jazdy, pripravené okolo vašich letov cez Tasmanovo more.",
+    "travel-new-zealand-without-a-car": "Ak cestujete autobusom alebo vlakom, <a>aplikácia KiwiCamping</a> vám pomôže vybrať miesta pre stany blízko každej zastávky skôr, než tam pôjdete pešo s batohom."
   },
   "pages": {
     "support": {
@@ -50847,6 +50849,550 @@
         },
         {
           "label": "Trasovanie OSRM na dátach OpenStreetMap (vypočítané 23. decembra 2026)"
+        }
+      ]
+    },
+    "new-zealand-and-australia-one-trip": {
+      "title": "Nový Zéland a Austrália na jednej ceste 2027: poradie, dni, víza a lety",
+      "description": "Obe krajiny na jednej ceste: let medzi Auckland a Sydney trvá asi 3 h 35. Ktorú navštíviť prvú, koľko dní v každej, NZeTA a vstupné pravidlá pre Austráliu, biologická bezpečnosť a vozidlá.",
+      "region": "Nový Zéland",
+      "imageAlt": "Príboj valiaci sa na pláž Piha Beach pri Tasmanovom mori, s Lion Rock medzi vodou a čiernym pieskom pod modrou oblohou",
+      "intro": "Áno, Nový Zéland aj Austráliu môžete vidieť na jednej ceste: let medzi Auckland a Sydney trvá asi 3 hodiny 35 minút a tri týždne stačia na slušný kus z každej krajiny. Problémom nie sú lety, ale dvoje vstupných pravidiel, dve hranice biologickej bezpečnosti a samostatné vozidlo v každej krajine. Takto to poskladáte z novozélandskej strany.",
+      "sections": [
+        {
+          "heading": "Dajú sa obe krajiny na jednej ceste?",
+          "body": [
+            "Dá sa to, ak to budete brať ako dve cesty autom spojené letom. Cez Tasmanovo more nevedie cesta ani trajekt pre autá, takže všetko, čo si prenajmete na Novom Zélande, tu zostane, a po pristátí si vyzdvihnete niečo iné. To nie je na škodu: malé auto v meste a kempervan do voľnej krajiny môžu byť dve rôzne voľby.",
+            "Nefunguje pokus vidieť celú ktorúkoľvek z krajín. Nový Zéland tvoria dva hlavné ostrovy s prechodom cez more medzi nimi a Austrália je kontinent. Vyberte si tu jeden ostrov alebo jednu trasu a tam jeden úsek pobrežia alebo jeden región. Pri dvoch týždňoch celkom prejdite poriadne jednu krajinu a druhej dajte najviac pár dní v jednom meste."
+          ],
+          "tips": [
+            "Dve cesty autom spojené letom",
+            "Samostatné vozidlo v každej krajine",
+            "Dva týždne stačia na jednu krajinu, nie na dve"
+          ]
+        },
+        {
+          "heading": "Koľko dní v ktorej krajine",
+          "body": [
+            "Novému Zélandu dajte aspoň 10 dní a dlhšiu cestu rozdeľte približne rovným dielom. Tabuľka je východisko pre dvoch ľudí, ktorí chcú jazdiť a kempovať, nie pravidlo.",
+            "Náš itinerár na 1 týždeň zostáva na Severnom ostrove, trasy na 10 dní a 3 týždne ukazujú, ako ďaleko sa dostanete s viac časom, a <a data-guide=\"new-zealand-campervan-4-to-6-weeks-itinerary\">itinerár na 4 až 6 týždňov</a> pokrýva oba ostrovy v pokojnom tempe. Deň letu počítajte na oboch stranách ako stratený: kým vrátite vozidlo, odbavíte sa, pristanete, prejdete hranicou a prevezmete ďalšie, veľa dňa nezostane."
+          ],
+          "tips": [
+            "Dlhú cestu rozdeľte približne rovným dielom",
+            "Každý let stojí celý deň",
+            "Menej presunov je lepšie ako viac miest"
+          ],
+          "table": {
+            "caption": "Navrhované rozdelenie jednej cesty cez obe krajiny, bez dlhých letov z domova a domov.",
+            "head": [
+              "Cesta spolu",
+              "Nový Zéland",
+              "Austrália",
+              "Na čo sa hodí"
+            ],
+            "rows": [
+              [
+                "2 týždne",
+                "10 dní, jeden ostrov",
+                "4 dni, jedno mesto",
+                "Ochutnávka druhej krajiny"
+              ],
+              [
+                "3 týždne",
+                "11 dní, jeden ostrov",
+                "10 dní, jedna trasa",
+                "Skutočná cesta autom v každej"
+              ],
+              [
+                "4 týždne",
+                "2 týždne, oba ostrovy",
+                "2 týždne, jeden región",
+                "Klasické rovnaké rozdelenie"
+              ],
+              [
+                "6 týždňov",
+                "3 týždne, oba ostrovy",
+                "3 týždne, jeden alebo dva regióny",
+                "Priestor na oddychové dni a počasie"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ktorá krajina prvá a kedy",
+          "body": [
+            "Najprv mesiac, potom poradie. Leto pripadá na rovnaké mesiace na Novom Zélande a v južnej Austrálii, ale severná Austrália ide podľa iných hodín: Bureau of Meteorology uvádza obdobie dažďov od októbra do apríla a oficiálnu sezónu tropických cyklón od 1. novembra do 30. apríla. Ak chcete Darwin, Cairns alebo Kimberley, choďte medzi májom a septembrom a počítajte s tým, že na Novom Zélande budú vtedy chladné mesiace.",
+            "Ak je hlavnou cestou Nový Zéland, zvážte, kde budete unavení. Keď prídete zo severnej pologule, niektorí ľudia radi zo seba zhodia let v meste za Tasmanovým morom a skončia tu na ceste; iní prejdú Nový Zéland oddýchnutí a skončia niekde v teple. Dôležitejšie sú rezervácie. Cez Vianoce a Nový rok sa naše kempy plnia skoro, preto do plánu dajte najprv úsek s pevnými termínmi a druhý prispôsobte okolo neho."
+          ],
+          "tips": [
+            "Severná Austrália: od mája do septembra",
+            "Južné leto: Nový Zéland a južná Austrália",
+            "Úsek s pevným termínom rezervujte ako prvý"
+          ]
+        },
+        {
+          "heading": "Víza a vstupné pravidlá v oboch krajinách",
+          "body": [
+            "Pravidlá každej krajiny musíte splniť osobitne. Väčšina návštevníkov z krajín s bezvízovým stykom žiada o New Zealand Electronic Travel Authority (NZeTA), ktoré stojí od 17 NZ$, a spolu s ním platí 100 NZ$ za International Visitor Conservation and Tourism Levy. Pre väčšinu cestovateľov platí 2 roky a umožňuje pobyty do 3 mesiacov naraz, pri britských pasoch do 6 mesiacov, takže jedno pokryje aj cestu cez Tasmanovo more a späť.",
+            "Pre Austráliu oprávnené pasy žiadajú o Electronic Travel Authority (subclass 601) v oficiálnej aplikácii ETA za servisný poplatok 20 AU$ a mnohé európske pasy môžu namiesto toho použiť bezplatné eVisitor (subclass 651). Obe umožňujú opakované návštevy v 12-mesačnom období, každú do 3 mesiacov. Občania Nového Zélandu o nič nežiadajú pred cestou a pri príchode sa im posudzuje vízum Special Category. Pre dvoch dospelých, ktorí potrebujú NZeTA a aplikáciu ETA, začínajú vstupné poplatky na asi 234 NZ$ plus 40 AU$.",
+            "Pozor na pravidlo o lístku na ďalšiu cestu. Letecké spoločnosti musia vidieť, že z Nového Zélandu odídete, a Immigration New Zealand uvádza, že lístok musí byť zaplatený a viesť do krajiny, do ktorej máte právo vstúpiť. Ak je vaším odchodom let do Austrálie, majte povolenie na vstup do Austrálie vybavené ešte pred odbavením na let odtiaľto."
+          ],
+          "tips": [
+            "Jedno NZeTA pokryje aj spiatočnú návštevu",
+            "Vízum do Austrálie vybavte pred letom na Nový Zéland",
+            "Víza určuje váš pas: skontrolujte oba weby"
+          ],
+          "table": {
+            "caption": "Povolenie na vstup na dovolenku podľa oboch imigračných úradov, stav z 23. decembra 2026. Iné pasy a typy víz majú vlastné pravidlá.",
+            "head": [
+              "Váš pas",
+              "Vstup na Nový Zéland",
+              "Vstup do Austrálie"
+            ],
+            "rows": [
+              [
+                "Nový Zéland",
+                "Víza netreba",
+                "Bez víz pred cestou; vízum Special Category pri príchode"
+              ],
+              [
+                "Austrália",
+                "Netreba víza ani NZeTA",
+                "Víza netreba"
+              ],
+              [
+                "Bezvízový styk alebo nárok na ETA",
+                "NZeTA od 17 NZ$ plus poplatok 100 NZ$",
+                "ETA s poplatkom 20 AU$ za aplikáciu"
+              ],
+              [
+                "Mnohé európske pasy",
+                "NZeTA od 17 NZ$ plus poplatok 100 NZ$ pri bezvízovom styku",
+                "eVisitor, bezplatne"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Let cez Tasmanovo more",
+          "body": [
+            "Lety sú krátke. Air New Zealand uvádza pre let medzi Auckland a Sydney asi 3 hodiny 35 minút a pre lety z Wellington alebo Christchurch asi 3 hodiny 40 minút a lieta aj bez medzipristátia do Sydney z Queenstown. Ďalšie mestá za Tasmanovým morom a iné letecké spoločnosti rozširujú výber.",
+            "Ak sa dá, kúpte si lístok s rôznym miestom príletu a odletu: pricestujte do jedného mesta a odleťte z iného, napríklad do Auckland, z Christchurch do Austrálie a odtiaľ domov. Ušetrí to cestu späť na začiatok a pri ceste cez oba ostrovy aj druhý prechod trajektom. Porovnajte poplatok za jednosmerné vozidlo s touto úsporou. Keďže záleží na oboch časoch, skontrolujte časy príletov v miestnom čase: Nový Zéland je zvyčajne o 2 hodiny pred Sydney."
+          ],
+          "tips": [
+            "Pricestujte do jedného mesta, odleťte z iného",
+            "Porovnajte poplatky za jednosmerný prenájom",
+            "Nový Zéland je zvyčajne o 2 hodiny pred Sydney"
+          ]
+        },
+        {
+          "heading": "Biologická bezpečnosť a kempingová výbava na oboch hraniciach",
+          "body": [
+            "Výbavu čistite pred každým letom a na každej hranici ju deklarujte. Nový Zéland vyžaduje, aby každý vyplnil New Zealand Traveller Declaration, a použité vybavenie vrátane turistických topánok, stanov a kempingovej výbavy sa musí deklarovať. Nedeklarovanie rizikového tovaru, aj omylom, môže znamenať okamžitú pokutu 400 NZ$.",
+            "Austrália kontroluje prichádzajúcich cestujúcich tiež a jej rezort poľnohospodárstva žiada, aby ste kempingové vybavenie deklarovali a pred cestou ho dôkladne vyčistili. Výbava, ktorá bola v sladkej vode, napríklad brodiace nohavice alebo kajak, musí byť čistá a úplne suchá. Čistite večer pred odchodom z každej krajiny, kým je ešte čas, aby stan oschol, a jedlo radšej nechajte tu, než aby ste hádali, čo je povolené.",
+            "Pozor aj na variče. Air New Zealand uvádza, že kempingové variče a nádoby na palivo musia byť úplne vyčistené a bez výparov paliva a veci, ktoré voňajú po palive, môžu odmietnuť. Nebaľte plynové kartuše: kúpte ich po pristátí. Náš sprievodca <a data-guide=\"new-zealand-biosecurity-camping-gear\">biologickou bezpečnosťou</a> prechádza, čo treba vydrhnúť."
+          ],
+          "tips": [
+            "Topánky a stany deklarujte pri oboch cestách",
+            "Čistú a suchú výbavu večer predtým",
+            "Plyn kúpte po pristátí"
+          ]
+        },
+        {
+          "heading": "Jazda a kempervany v dvoch krajinách",
+          "body": [
+            "V oboch krajinách sa jazdí vľavo, čo druhý úsek uľahčuje. Skontrolujte si vodičský preukaz podľa pravidiel každej krajiny: náš sprievodca <a data-guide=\"overseas-driver-licence-new-zealand\">zahraničným preukazom</a> pokrýva Nový Zéland a Austroads uvádza, že návštevníci Austrálie môžu vo všeobecnosti jazdiť s platným zahraničným preukazom, s limitmi 3 mesiace v Northern Territory a 6 mesiacov v New South Wales a Victoria.",
+            "Prenajímajte si osobitne v každej krajine a prečítajte si obe zmluvy, pretože obmedzenia na cestách, spoluúčasť pri poistení a poplatky za jednosmerný prenájom sa líšia medzi firmami aj krajinami. Líšia sa aj pravidlá kempovania. Tu <a data-guide=\"freedom-camping-new-zealand-guide\">voľné kempovanie</a> závisí od pravidiel samosprávy a DOC a často vyžaduje certifikované sebestačné vozidlo, takže nepredpokladajte, že to, čo ste robili za Tasmanovým morom, je povolené aj tu. Náš sprievodca nákladmi na prenájom kempervanu uvádza aktuálne ceny na Novom Zélande."
+          ],
+          "tips": [
+            "Ľavostranná premávka v oboch krajinách",
+            "Prečítajte si každú zmluvu o prenájme",
+            "Pravidlá kempovania sa neprenášajú"
+          ]
+        },
+        {
+          "heading": "Zdravotné krytie, poistenie a peniaze",
+          "body": [
+            "Kúpte jedno cestovné poistenie, ktoré uvádza obe krajiny. Novozélandský systém ACC kryje každého, kto sa tu zraní pri nehode, vrátane návštevníkov, ale ACC uvádza, že cestovné poistenie stále potrebujete, pretože nekryje chorobu, narušené plány ani núdzovú cestu domov.",
+            "Za Tasmanovým morom môžu novozélandskí občania a osoby s trvalým pobytom, ktoré navštívia Austráliu, dostať bezplatné pohotovostné ošetrenie vo verejných nemocniciach na základe vzájomnej dohody, ale niektoré služby, napríklad prevoz sanitkou, môžu byť spoplatnené. Ostatní návštevníci by si mali overiť, či ich krajina má dohodu. Čo sa týka peňazí, oba doláre sú rôzne meny, preto nastavte kartu na platbu v miestnej mene a rozpočet každého úseku plánujte osobitne podľa nášho <a data-guide=\"new-zealand-travel-cost-2026\">sprievodcu cestovnými nákladmi na Novom Zélande</a>."
+          ],
+          "tips": [
+            "Jedno poistenie pre obe krajiny",
+            "ACC kryje nehody, nie choroby",
+            "Rozpočet každej krajiny vo vlastnom dolári"
+          ]
+        },
+        {
+          "heading": "Plánovanie novozélandskej polovice v KiwiCamping",
+          "body": [
+            "Aplikáciu použite na úsek, kde kempujete na Novom Zélande. KiwiCamping zobrazuje na mape <a data-guide=\"doc-campsites-new-zealand-guide\">kempy DOC</a>, chaty, prázdninové parky a vypúšťacie stanice na oboch hlavných ostrovoch a cesta s usporiadanými zastávkami a dátumami ukazuje vzdialenosť trasy medzi nimi.",
+            "Kempy, ktoré chcete, si uložte ešte doma, dni letov pridajte ako pevné konce a prognózu každej zastávky skontrolujte, keď sa priblížite. Rezervácie a pravidlá prázdninového parku stále vychádzajú od parku alebo DOC, nie z aplikácie. Je to aplikácia pre iPhone."
+          ],
+          "tips": [
+            "Uložte si kempy pred odchodom",
+            "Zastávky zoraďte v poradí jazdy",
+            "Rezervácie potvrďte u prevádzkovateľa"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Dá sa Nový Zéland a Austrália spojiť na jednej ceste?",
+          "Áno. Medzi nimi sa letí, asi 3 hodiny 35 minút z Auckland do Sydney, a v každej krajine si prenajmete osobitné vozidlo. Tri týždne sú rozumné minimum, ak chcete vidieť viac než jedno či dve mestá v každej."
+        ],
+        [
+          "Mám najprv navštíviť Nový Zéland alebo Austráliu?",
+          "Rozhodnite podľa mesiaca. Ak chcete tropický sever Austrálie, choďte tam v období sucha, zhruba od mája do septembra. V južnom lete si vezmite Nový Zéland a južnú Austráliu a sever nechajte na inokedy. Mimo týchto období dajte na prvé miesto krajinu s pevnými rezerváciami."
+        ],
+        [
+          "Potrebujem víza do Austrálie aj na Nový Zéland?",
+          "Každá krajina má vlastné vstupné pravidlá a jedna nekryje druhú. Občania Nového Zélandu nepotrebujú pred cestou do Austrálie víza, občania Austrálie nepotrebujú na Nový Zéland víza ani NZeTA a väčšina ostatných návštevníkov potrebuje povolenie pre každú, preto si na oboch vládnych weboch skontrolujte svoj pas."
+        ],
+        [
+          "Dá sa z Nového Zélandu do Austrálie ísť loďou alebo autom?",
+          "Autom sa to nedá a cez Tasmanovo more nepláva trajekt pre autá. Ak nejdete na výletnej lodi, letíte."
+        ],
+        [
+          "Je medzi Austráliou a Novým Zélandom časový rozdiel?",
+          "Áno. Nový Zéland je zvyčajne o 2 hodiny pred Sydney. Rozdiel je 3 hodiny jeden týždeň každú jar, pretože Nový Zéland začína letný čas o týždeň skôr, a iné štáty majú iný čas, preto si overte mesto, do ktorého letíte."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Immigration New Zealand: NZeTA"
+        },
+        {
+          "label": "MBIE: informácie o poplatku pre návštevníkov"
+        },
+        {
+          "label": "Home Affairs: občania Nového Zélandu"
+        },
+        {
+          "label": "Home Affairs: Electronic Travel Authority (subclass 601)"
+        },
+        {
+          "label": "Home Affairs: eVisitor (subclass 651)"
+        },
+        {
+          "label": "MPI: ako deklarovať veci pri príchode na Nový Zéland"
+        },
+        {
+          "label": "Department of Agriculture, Fisheries and Forestry: rady pre cestujúcich"
+        },
+        {
+          "label": "Air New Zealand: obmedzené predmety"
+        },
+        {
+          "label": "Air New Zealand: lety do Sydney"
+        },
+        {
+          "label": "Bureau of Meteorology: monzún"
+        },
+        {
+          "label": "Bureau of Meteorology: sezóna tropických cyklón"
+        },
+        {
+          "label": "Austroads: vodiči na návšteve Austrálie"
+        },
+        {
+          "label": "ACC: návštevníci zranení na Novom Zélande"
+        },
+        {
+          "label": "MFAT: zdravie pre Novozélanďanov"
+        },
+        {
+          "label": "New Zealand Government: letný čas"
+        },
+        {
+          "label": "NSW Government: letný čas"
+        }
+      ]
+    },
+    "travel-new-zealand-without-a-car": {
+      "title": "Nový Zéland bez auta 2027: autobus, vlak, trajekt a kempovanie",
+      "description": "Áno, Nový Zéland môžete precestovať bez auta: pasy InterCity začínajú na 140 $ za 10 hodín. Dni vlakov a cestovné, trajekt pešo a kempy pri zastávkach.",
+      "region": "Nový Zéland",
+      "imageAlt": "Vlak TranzAlpine prechádza cez riečny most medzi Cass a Cora Lynn, za ním kopce s trsovitou trávou a vrcholy Southern Alps pod modrou oblohou",
+      "intro": "Áno, po Novom Zélande sa dá cestovať bez auta: autobusy spájajú väčšie mestá, tri vyhliadkové vlaky pokrývajú dlhé úseky oboch ostrovov a trajekt cez Cook Strait berie pešo cestujúcich. Háčik je v tom, že doprava končí v mestách, takže kempovanie bez auta funguje, keď každú noc vyberiete podľa vzdialenosti od zastávky. Tu je, čo premáva, koľko to stojí a kde môžete postaviť stan.",
+      "sections": [
+        {
+          "heading": "Je cestovanie bez auta praktické?",
+          "body": [
+            "Na hlavných trasách je to praktické a mimo nich ťažké. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> o sebe tvrdí, že je najväčšou dopravnou sieťou v krajine, s viac ako 100 denných spojov do viac ako 600 mestečiek, miest a obcí, takže Auckland, Rotorua, Wellington, Christchurch, Tekapō, Queenstown a Te Anau sa dajú ľahko dosiahnuť.",
+            "Vzdáte sa posledných kilometrov. Mnohé kempy DOC, pláže a konce chodníkov nemajú autobus a na miesto na voľné kempovanie sa s batohom a cestovným poriadkom nedostanete. Ak je váš zoznam väčšinou takýto, požičajte si na časť cesty auto. Náš <a data-guide=\"car-hire-new-zealand\">sprievodca požičaním auta</a> obsahuje denné ceny a vekové pravidlá."
+          ],
+          "tips": [
+            "Dobré: mestá a slávne miesta",
+            "Ťažké: odľahlé kempy a konce chodníkov",
+            "V prípade potreby pridajte pár dní s požičaným autom"
+          ]
+        },
+        {
+          "heading": "Cestovanie autobusom",
+          "body": [
+            "Autobus je chrbtovou kosťou cesty bez auta. Môžete si kúpiť jednotlivé lístky alebo FlexiPass od <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a>, ktorý sa predáva podľa hodín jazdy, platí 12 mesiacov a umožňuje vám rezervovať alebo zmeniť autobus až 2 hodiny pred odchodom. Zahŕňa aj trajekt Interislander. Druhou možnosťou je TravelPass s pevným itinerárom, ktorý prejdete vlastným tempom.",
+            "Pre predstavu o hodinách: InterCity uvádza asi 4 hodiny z Aoraki/Mount Cook Village do Queenstown, 2 hodiny 30 minút z Queenstown do Te Anau a 1 hodinu 20 minút z Tekapō do dediny. Dvaja ľudia, ktorí si kúpia po 20 hodín, zaplatia 450 $. Porovnajte to s jednotlivými lístkami na vaše dátumy, pretože krátka cesta s dvoma alebo tromi úsekmi môže vyjsť lacnejšie bez pasu."
+          ],
+          "tips": [
+            "Pas platí 12 mesiacov",
+            "Zmena rezervácie až 2 hodiny vopred",
+            "Porovnajte aj jednotlivé lístky"
+          ],
+          "table": {
+            "caption": "Ceny InterCity FlexiPass na osobu podľa stavu z 23. decembra 2026. Predávajú sa aj ďalšie veľkosti, až do 80 hodín.",
+            "head": [
+              "Hodiny jazdy",
+              "Cena na osobu"
+            ],
+            "rows": [
+              [
+                "10 hodín",
+                "140 $"
+              ],
+              [
+                "15 hodín",
+                "199 $"
+              ],
+              [
+                "20 hodín",
+                "225 $"
+              ],
+              [
+                "35 hodín",
+                "314 $"
+              ],
+              [
+                "60 hodín",
+                "518 $"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dá sa po Novom Zélande cestovať vlakom?",
+          "body": [
+            "Dlhé úseky môžete prejsť vlakom, ale nie celú krajinu. Great Journeys New Zealand prevádzkuje Northern Explorer medzi Auckland a Wellington, Coastal Pacific medzi Christchurch a Picton a TranzAlpine medzi Christchurch a Greymouth. Sú to vyhliadkové spoje s jedným odchodom v každom smere v prevádzkový deň, preto si najprv určite dni vlakov a autobusy prispôsobte im.",
+            "Smerom na juh Northern Explorer odchádza z Auckland v pondelok, štvrtok a sobotu o 7:40 a do Wellington prichádza o 18:20, s cestovným od 249 NZ$. Smerom na sever premáva v piatok, nedeľu a stredu. Coastal Pacific, od 259 NZ$, odchádza z Christchurch o 7:00 a z Picton o 13:40, denne iba od 1. septembra do 30. apríla a nie na Boží hod vianočný. TranzAlpine, od 249 NZ$, odchádza z Christchurch denne o 8:15, do Arthur's Pass prichádza o 10:40 a do Greymouth o 13:10 a má niektoré prestávky, medzi nimi Veľkú noc od 26. do 29. marca 2027, od 22. do 28. mája a od 25. do 28. septembra."
+          ],
+          "tips": [
+            "Northern Explorer: tri dni v týždni v každom smere",
+            "Coastal Pacific: od mája do augusta nepremáva",
+            "Skôr než rezervujete, overte dátumy TranzAlpine"
+          ]
+        },
+        {
+          "heading": "Cez Cook Strait pešo",
+          "body": [
+            "Nastúpiť pešo je najjednoduchšia časť cesty bez auta. Interislander žiada pešo cestujúcich, aby sa odbavili aspoň 60 minút pred plavbou, prijíma vaše veľké tašky a batohy, povoľuje dve tašky do 23 kg každá a plavbu uvádza na asi 3 a pol hodiny. Vo Wellington premáva bezplatný kyvadlový autobus na terminál z nástupišťa 10 na železničnej stanici a v Picton je terminál kúsok pešo od centra mesta.",
+            "Spojenie, vďaka ktorému cesta vlakom funguje, je v Picton. Plavba z Wellington o 8:30 pristáva okolo poludnia, pred Coastal Pacific o 13:40, ktorého odbavenie je na tom istom termináli. Cez Cook Strait premáva aj Bluebridge a náš <a data-guide=\"bus-ferry-train-costs-new-zealand\">sprievodca cenami autobusov, trajektov a vlakov</a> uvádza rozpätia cestovného."
+          ],
+          "tips": [
+            "Odbavte sa 60 minút vopred",
+            "Dve tašky do 23 kg každá",
+            "Pre vlak smerom na juh si vyberte ranú plavbu"
+          ]
+        },
+        {
+          "heading": "Kde kempovať pri autobuse a vlaku",
+          "body": [
+            "Kempy vyberajte podľa cesty pešo od zastávky. Tieto štyri majú možnosť pre stan v dosahu verejnej dopravy. Alexanders <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> v Picton je asi 20 minút pešo od stanice a kemp DOC Avalanche Creek leží v dedine Arthur's Pass, pár minút od vlaku. Je to väčšinou parkovisko s malou trávnatou plochou, v noci hlučné a známe papagájmi kea, preto si veci uschovajte.",
+            "Na juhu je White Horse Hill kemp DOC 2,5 km za Aoraki/Mount Cook Village na konci Hooker Valley Road, s pitnou vodou a prístreškom na varenie, ale bez elektriny a sprch. Teplé sprchy sú vo verejnom prístrešku v dedine. Te Anau Top 10 je v meste, asi 1 km od autobusovej zastávky Miro Street."
+          ],
+          "tips": [
+            "Počítajte s chôdzou s plným batohom",
+            "Rezervujte si miesta DOC: pre ľudí bez rezervácie sa nič nedrží",
+            "Letné noci sa plnia skoro"
+          ],
+          "table": {
+            "caption": "Kempovanie bez elektriny alebo so stanom pre dvoch dospelých na jednu noc podľa stránky každého parku alebo DOC, stav z 23. decembra 2026. Ceny prázdninových parkov sa menia podľa dátumu.",
+            "head": [
+              "Kemp",
+              "Najbližšia zastávka",
+              "Dvaja dospelí"
+            ],
+            "rows": [
+              [
+                "Alexanders Holiday Park, Picton",
+                "Stanica Picton, asi 1,5 km",
+                "50 $ (noc 23. decembra 2026)"
+              ],
+              [
+                "Avalanche Creek, Arthur's Pass (DOC)",
+                "Stanica Arthur's Pass, asi 450 m",
+                "36 $"
+              ],
+              [
+                "White Horse Hill, Aoraki/Mount Cook (DOC)",
+                "Mount Cook Village, 2,5 km",
+                "40 $"
+              ],
+              [
+                "Te Anau Top 10",
+                "Miro Street, asi 1 km",
+                "73 $ (noc 16. marca 2027)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Čo nosiť v autobusoch a vlakoch",
+          "body": [
+            "Balte ľahko a palivo nechajte doma. <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> povoľuje dve odovzdané tašky do 25 kg každá na väčšine spojov, ale len jednu do 20 kg v poschodových autobusoch, a súčet dĺžky, šírky a výšky tašky nesmie presiahnuť 158 cm. Zakazuje horľavé kvapaliny a palivo vrátane plynových bômb, čo mení spôsob varenia: vyberajte prázdninové parky s kuchyňami alebo plánujte jedlá, ktoré nepotrebujú varič.",
+            "Vo vlakoch je to prísnejšie. Cestovné triedy Scenic zahŕňa jednu veľkú odovzdanú tašku do 23 kg a príručnú tašku 7 kg a ďalšia taška stojí 35 $. Bicykel vo vlaku stojí 35 $ a musíte ho pridať pri rezervácii. V autobuse sa bicykel bez oboch kolies, ktorý sa zmestí do 158 cm, počíta ako jedna z vašich odovzdaných tašiek a miesto nie je zaručené, preto sa opýtajte pred cestou."
+          ],
+          "tips": [
+            "Plynové bomby v InterCity nie sú povolené",
+            "Autobus: 25 kg na tašku na väčšine spojov",
+            "Vlak: 23 kg plus malá príručná taška"
+          ]
+        },
+        {
+          "heading": "Dvojtýždňová trasa bez auta",
+          "body": [
+            "Prejdite ju zo severu na juh a nechajte dni vlakov určiť dátumy. Tento náčrt začína v Auckland v deň, keď ide vlak, a končí v Queenstown, s rezervnými dňami na miestach, kde sa druhá noc oplatí. Funguje, keď premáva Coastal Pacific; v zime namiesto toho choďte autobusom z Picton do Christchurch.",
+            "Ak máte menej ako dva týždne, vyberte si jeden ostrov. Južný ostrov bez auta je lepšia voľba, ak chcete výhľady zo sedadla, s vlakom TranzAlpine ako jednodňovým výletom tam a späť z Christchurch a autobusmi do Tekapō, Aoraki/Mount Cook, Queenstown a Te Anau."
+          ],
+          "tips": [
+            "Začnite v pondelok, štvrtok alebo sobotu",
+            "Nechajte si rezervný deň na počasie",
+            "Jeden ostrov, ak je času málo"
+          ],
+          "table": {
+            "caption": "Náčrt, nie cestovný poriadok. Skôr než rezervujete, overte si časy každého dopravcu na vaše dátumy.",
+            "head": [
+              "Dni",
+              "Úsek",
+              "Ako"
+            ],
+            "rows": [
+              [
+                "1 až 2",
+                "Auckland – Wellington",
+                "Northern Explorer v 1. deň"
+              ],
+              [
+                "3",
+                "Wellington – Picton",
+                "Interislander, ranná plavba"
+              ],
+              [
+                "4 až 5",
+                "Picton – Christchurch",
+                "Coastal Pacific"
+              ],
+              [
+                "6",
+                "Arthur's Pass a späť, alebo West Coast",
+                "TranzAlpine"
+              ],
+              [
+                "7 až 9",
+                "Christchurch – Tekapō a Aoraki/Mount Cook",
+                "InterCity"
+              ],
+              [
+                "10 až 12",
+                "Aoraki/Mount Cook – Queenstown a Te Anau",
+                "InterCity"
+              ],
+              [
+                "13 až 14",
+                "Milford Sound, potom späť do Queenstown",
+                "InterCity"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Čo vám unikne a ako vyplniť medzeru",
+          "body": [
+            "Unikne vám miesta medzi zastávkami a niektoré z nich si môžete dokúpiť späť. Jednodňové zájazdy z väčších miest sa dostanú k mnohým pamiatkam. Pri viacdňovej túre zistite, ako sa dostanete na začiatok chodníka, skôr než si rezervujete chatu alebo kemp. Vnútroštátne lety preskočia dlhý deň v autobuse a náš <a data-guide=\"domestic-flight-costs-new-zealand-2026\">sprievodca vnútroštátnymi letmi</a> vysvetľuje, čo k cene pripočítať.",
+            "Úschovňa batožiny pomáha pri túre: <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> ju ponúka od 8 NZ$ za tašku na deň v Auckland, Rotorua, Wellington, Christchurch a Queenstown. Pár dní s požičaným autom na jednom konci sa môže oplatiť pre jeden odľahlý región."
+          ],
+          "tips": [
+            "Jednodňové zájazdy vyplnia niektoré medzery",
+            "Voľné tašky nechajte v meste",
+            "Požičajte si auto pre jeden odľahlý región"
+          ]
+        },
+        {
+          "heading": "Plánovanie cesty bez auta v KiwiCamping",
+          "body": [
+            "Pomocou mapy nájdite miesto na prenocovanie blízko každej zastávky. KiwiCamping zobrazuje <a data-guide=\"doc-campsites-new-zealand-guide\">kempy DOC</a>, chaty a prázdninové parky s ich vybavením a poplatkami, takže uvidíte, ktoré majú kuchyňu alebo sprchy, skôr než tam pôjdete pešo s batohom.",
+            "Uložte si kempy z užšieho výberu, zaraďte ich do cesty v poradí, v akom pôjdete, a pozrite si predpoveď pre každý. Nezobrazuje časy autobusov ani vlakov, tie si nechajte pri lístkoch. Je to aplikácia pre iPhone."
+          ],
+          "tips": [
+            "Filtrujte miesta pre stany blízko mesta",
+            "Uložte si jednu záložnú možnosť pre každú zastávku",
+            "Lístky a časy nechajte u dopravcu"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Dá sa cestovať po Novom Zélande bez auta?",
+          "Áno, po väčších mestách a najznámejších miestach. Autobusy InterCity premávajú do viac ako 600 destinácií, tri vyhliadkové vlaky jazdia po pevných trasách a trajekty cez Cook Strait berú pešo cestujúcich. Odľahlé kempy a začiatky chodníkov sú to, čo vám unikne."
+        ],
+        [
+          "Ide vlak z Auckland do Christchurch?",
+          "Nie ako jeden spoj. Northern Explorer idete z Auckland do Wellington, trajektom do Picton a potom vlakom Coastal Pacific do Christchurch. Coastal Pacific premáva iba od 1. septembra do 30. apríla."
+        ],
+        [
+          "Koľko stojí autobusový pas na Novom Zélande?",
+          "FlexiPass od InterCity sa predáva podľa hodín jazdy: 140 $ za 10 hodín, 225 $ za 20 hodín, 314 $ za 35 hodín a 518 $ za 60 hodín na osobu, s platnosťou 12 mesiacov. Zahŕňa trajekt Interislander."
+        ],
+        [
+          "Dá sa na Novom Zélande kempovať bez auta?",
+          "Áno, v prázdninových parkoch a kempoch DOC blízko autobusovej zastávky alebo stanice, napríklad v Picton, Te Anau, Arthur's Pass a Aoraki/Mount Cook. Plánujte každú noc podľa zastávky a v lete si rezervujte miesto."
+        ],
+        [
+          "Môžem vziať kempingový plyn do autobusa?",
+          "Nie. InterCity zakazuje palivo vrátane plynových bômb na všetkých svojich spojoch. Použite kuchyňu prázdninového parku alebo kúpte plyn tam, kde ho použijete, a potom ho tam nechajte."
+        ],
+        [
+          "Dá sa dostať do Milford Sound bez auta?",
+          "Áno. InterCity premáva denné autobusy z Te Anau do Milford Sound, asi 3 hodiny jedným smerom, a predáva jednodňový zájazd s plavbou po fjorde."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "InterCity: FlexiPass"
+        },
+        {
+          "label": "InterCity: ceny FlexiPass"
+        },
+        {
+          "label": "InterCity: TravelPass"
+        },
+        {
+          "label": "InterCity: batožina"
+        },
+        {
+          "label": "InterCity: Aoraki/Mount Cook – Queenstown"
+        },
+        {
+          "label": "InterCity: Te Anau – Milford Sound"
+        },
+        {
+          "label": "Great Journeys New Zealand: cestovné poriadky vlakov"
+        },
+        {
+          "label": "Great Journeys New Zealand: odbavenie a batožina"
+        },
+        {
+          "label": "Interislander: odbavenie pešo cestujúcich"
+        },
+        {
+          "label": "DOC: kemp Avalanche Creek Shelter"
+        },
+        {
+          "label": "DOC: kemp White Horse Hill"
+        },
+        {
+          "label": "Alexanders Holiday Park, Picton: rezervácie"
+        },
+        {
+          "label": "Te Anau Top 10: rezervácie"
         }
       ]
     }
