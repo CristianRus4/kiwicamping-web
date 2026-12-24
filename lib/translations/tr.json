@@ -339,7 +339,9 @@
     "car-hire-new-zealand": "Araba rezerve edildikten sonra <a>KiwiCamping uygulaması</a> güzergâhınız boyunca DOC kamp alanlarını ve tatil parklarını gösterir; böylece çadırın her gece nereye kurulacağını bilirsiniz.",
     "esim-sim-card-phone-coverage-new-zealand-camping": "Sinyal kesilmeden önce sonraki kamplarınızı <a>KiwiCamping uygulamasına</a> kaydedin; temel bilgileri sinyal olmadan da okunabilir kalır.",
     "holiday-park-cabins-new-zealand": "Geceliğine bir çatı rezerve etmeden önce <a>KiwiCamping uygulaması</a> rotanız boyunca hangi tatil parklarının bulunduğunu ve yakında başka nerede kalabileceğinizi gösterir.",
-    "otago-central-rail-trail-camping": "Çantaları yüklemeden önce <a>KiwiCamping uygulaması</a> her gecenin durağı yakınındaki kamp alanlarını işaretlemenizi ve her birindeki hava tahminini görmenizi sağlar."
+    "otago-central-rail-trail-camping": "Çantaları yüklemeden önce <a>KiwiCamping uygulaması</a> her gecenin durağı yakınındaki kamp alanlarını işaretlemenizi ve her birindeki hava tahminini görmenizi sağlar.",
+    "queenstown-to-invercargill-drive-guide": "Queenstown'dan ayrılmadan önce bir Lumsden, Invercargill ya da Bluff gecesi seçin; <a>KiwiCamping uygulaması</a> aralarındaki mesafeyi gösterir.",
+    "lord-of-the-rings-locations-campervan-route": "Her film mekânına en yakın kampı <a>KiwiCamping uygulamasında</a> kaydedin ve Auckland'dan ayrılmadan önce sürüş sırasına koyun."
   },
   "pages": {
     "support": {
@@ -50314,6 +50316,534 @@
         },
         {
           "label": "DOC: St Bathans Domain kamp alanı"
+        },
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesaplaması (23 Aralık 2026'da hesaplandı)"
+        }
+      ]
+    },
+    "queenstown-to-invercargill-drive-guide": {
+      "title": "Queenstown'dan Invercargill'e Yol 2027: 187 km, Otobüs ve Kamp",
+      "description": "Queenstown'dan Invercargill'e State Highway 6 üzerinden araçla yaklaşık 187 km ve 2 saat 35 dakika. Sürüş süreleri, $85 otobüs, ücretsiz alanlar ve Invercargill tatil parkı fiyatları.",
+      "region": "Southland",
+      "imageAlt": "Ağır gri bir gökyüzü altında metal tankı ve kubbeli başlığıyla kırmızı tuğlalı Invercargill Water Tower, dibinde ağaçlar",
+      "intro": "Queenstown'dan Invercargill'e araçla yaklaşık 187 km ve 2 saat 35 dakika, baştan sona State Highway 6 üzerinden. Kolay bir yarım gündür: kahvaltıdan sonra yola çıkarsanız öğleden sonra ortasında bir tatil parkında ya da Bluff sahilinde olabilirsiniz. Karavanla 3 saat ya da daha fazlasını hesaba katın. Otobüs yetişkin için $85 tutar; yol üzerindeki ücretsiz belediye alanları Lumsden, Dipton ve Winton'dadır.",
+      "sections": [
+        {
+          "heading": "Queenstown'dan Invercargill'e mesafe ve sürüş süresi",
+          "body": [
+            "State Highway 6'yı izleyin: yaklaşık 187 km ile en kısa güzergâhtır ve bir yeri özellikle görmek istemiyorsanız başka yoldan gitmek için sebep yoktur. Yol Queenstown'dan Frankton'ı geçerek ayrılır, Lake Wakatipu kıyısını Kingston'a kadar izler, çiftlik arazilerinden Five Rivers ve Lumsden'e geçer, sonra Dipton ve Winton üzerinden güneye, Invercargill'e uzanır.",
+            "İlk üçte bir yavaş, kıvrımlı göl yoludur; son üçte ikilik kısım ise açık Southland ovalarıdır, bu yüzden Kingston'dan sonra daha hızlı ilerlersiniz. <a data-guide=\"queenstown-to-te-anau-drive-guide\">Queenstown'dan Te Anau'ya sürüş rehberimiz</a>, Kingston ve Athol durakları dahil Five Rivers'a kadar ortak bölümü anlatır."
+          ],
+          "tips": [
+            "Baştan sona SH6",
+            "Karavanla üç saat ya da daha fazla",
+            "En yavaş bölüm göl kıyısı"
+          ],
+          "table": {
+            "caption": "Queenstown merkezinden duraksız araçla; OpenStreetMap verileri üzerinden OSRM rota hesaplamasıyla 23 Aralık 2026'da hesaplandı, yuvarlanmış.",
+            "head": [
+              "Yer",
+              "Queenstown'dan",
+              "Sürüş süresi"
+            ],
+            "rows": [
+              [
+                "Five Rivers",
+                "94 km",
+                "1 sa 15 dk"
+              ],
+              [
+                "Lumsden",
+                "107 km",
+                "1 sa 25 dk"
+              ],
+              [
+                "Dipton",
+                "127 km",
+                "1 sa 40 dk"
+              ],
+              [
+                "Winton",
+                "156 km",
+                "2 sa 5 dk"
+              ],
+              [
+                "Invercargill",
+                "187 km",
+                "2 sa 35 dk"
+              ],
+              [
+                "Bluff",
+                "213 km",
+                "2 sa 55 dk"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hangi yoldan gidilir: SH6, Gore ya da Te Anau",
+          "body": [
+            "Gidişte State Highway 6'yı kullanın, boş günleriniz varsa daha uzun yolları dönüş için saklayın. Gore üzerinden gitmek yaklaşık 232 km ve üç saatin biraz üzerindedir; yalnızca planınız Gore ya da doğudaki yolsa değer.",
+            "Te Anau üzerinden geçip Riverton aracılığıyla batı kıyısından inmek yaklaşık 356 km ve beş saate yakın sürüştür; yani kestirme değil, Te Anau'da bir geceyle iki günlük bir gezidir. Bu yol Southern Scenic Route'un bir parçasıdır ve Southern Scenic Route kamp rehberimiz üzerinde nerede durulacağını anlatır. South Island'ın doğu yakasının tamamını Christchurch'e kadar geri çıkmak isterseniz <a data-guide=\"christchurch-to-invercargill-drive-guide\">Christchurch'ten Invercargill'e sürüş rehberi</a> bu gezinin bittiği yerde başlar."
+          ],
+          "tips": [
+            "Gore: 232 km, üç saatin üzerinde",
+            "Te Anau üzerinden: 356 km, iki gün",
+            "SH6 doğrudan yoldur"
+          ]
+        },
+        {
+          "heading": "Lumsden, Dipton ve Winton",
+          "body": [
+            "Yolu yarıdan biraz sonra Lumsden'de bölün, geriye yalnızca 80 km kalır. Umumi tuvaletleri ve bilgi merkezinin yanında bir <a data-guide=\"freedom-camping-new-zealand-guide\">serbest kamp</a> alanı vardır; bu da bacaklarınızı açmak ya da Queenstown'dan geç çıktıysanız geceyi geçirmek için en uygun yer olmasını sağlar.",
+            "Dipton ve Winton, ana yol üzerindeki sonraki iki kasabadır. Winton, Invercargill'e yaklaşık yarım saat uzaklıktadır; bu yüzden şehirden önce yemek ve kahve için son kolay duraktır.",
+            "Yakıtı istediğiniz yerde bulmayı ummak yerine yola çıkmadan önce Queenstown'da ya da Frankton'da depoyu doldurun; kiralık aracı yeni aldıysanız önce soldan sürüş rehberimizi okuyun. Kışın göl kenarındaki gölgeli virajlarda buz olabilir, bu yüzden o gün NZTA Journey Planner'a bakın."
+          ],
+          "tips": [
+            "Lumsden yolun yarısını biraz geçince",
+            "Winton, Invercargill'e 30 dakika",
+            "Yola çıkmadan depoyu doldurun"
+          ]
+        },
+        {
+          "heading": "Queenstown ile Invercargill arasında ücretsiz kamp",
+          "body": [
+            "Çadırda ya da arabada uyuyorsanız Lumsden doğru seçimdir; çünkü bilgi merkezinin yanındaki yeşil alan karavanların yanı sıra bunlara da izin verir, her 30 günde en fazla yedi gün. Çevresindeki kasaba alanı yalnızca kendi kendine yeten araçlar içindir, her 30 günde en fazla üç gece; bu yüzden belediye haritasındaki renge göre park edin. İki alan ve her birinde ne kadar kalabileceğiniz için <a data-guide=\"freedom-camping-lumsden\">Lumsden'de serbest kamp</a> rehberimize bakın.",
+            "Dipton ve Winton yalnızca sertifikalı kendi kendine yeten araçlar içindir; camda geçerli bir sertifika bulunmalı, her 30 günde en fazla yedi gün. Winton'da ayrıca üç geceyle sınırlı bir alan da vardır ve üçünde de köpekler tasmalı olmalıdır. Southland District Council 20 Kasım 2026'dan itibaren yeni bir yönetmelik için görüş alıyordu, bu yüzden vardığınızda tabelayı okuyun. <a data-guide=\"freedom-camping-southland-2026\">Southland'de serbest kamp</a> rehberimiz bölgenin diğer alanlarını sıralar.",
+            "Invercargill, ilçeden ayrı kendi belediyesi olan bir şehirdir; bu yüzden o kuralların orada geçerli olduğunu varsaymayın. Herhangi bir şehir otoparkında uyumadan önce belediyeye danışın ya da tabelalara bakın, ya da bir <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parkı</a> rezerve edip bu soruyu atlayın."
+          ],
+          "tips": [
+            "Lumsden: çadırlara izin var",
+            "Dipton ve Winton: yalnızca kendi kendine yeten araçlar",
+            "Invercargill'de belediye ayrıdır"
+          ]
+        },
+        {
+          "heading": "Invercargill ve Bluff'ta nerede kamp yapılır",
+          "body": [
+            "Plaj tarafı için Beach Road <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, kasabaya yürümek için Central City Camping Park, hastaneye yakın sakin bir yarı kırsal kenar için Amble On Inn'i seçin. South Island'ın en altında uyanmak ya da Stewart Island feribotuna yetişmek istiyorsanız Bluff Camping Ground doğru yerdir.",
+            "Beach Road, Sandy Point Domain içinde, Oreti Beach'e yaklaşık 1,7 km mesafededir; elektrikli ve çadır alanları, bungalovları ve bir <a data-guide=\"camping-wastewater-rubbish-new-zealand\">atık boşaltma istasyonu</a> vardır, evcil hayvanlara tesis içinde izin verir ama odalarda vermez. 209 Tweed Street adresindeki Central City Camping Park şehir merkezine birkaç yüz metre uzaklıktadır; 25 elektrikli alanı, çadır alanları ve banyolu üniteler dahil bungalovları vardır. Amble On Inn merkeze yaklaşık 10 dakika uzaklıktadır, hayvan dostu olduğunu söyler ve bir atık boşaltma istasyonu vardır.",
+            "Bluff'ta Gregory Street üzerindeki kamp alanının her biri kendi suyuna sahip 17 elektrikli alanı, bir mutfağı, duşları, bir çamaşırhanesi ve bir atık boşaltma istasyonu vardır. Evcil hayvanlar için izin gerekir, bu yüzden yanınızda biri varsa gelmeden önce arayın. State Highway 1'in bittiği Stirling Point'e 1,5 km uzaklıktadır."
+          ],
+          "tips": [
+            "Beach Road: Oreti Beach yakınında",
+            "Central City: kasabaya yürüyüş",
+            "Bluff: Stirling Point'e 1,5 km"
+          ],
+          "table": {
+            "caption": "İki yetişkin için standart elektrikli ve elektriksiz alan ücretleri, her tatil parkının kendi sitesinden ya da rezervasyon sayfasından, 23 Aralık 2026. Tarihleriniz için fiyatı kontrol edin.",
+            "head": [
+              "Tatil parkı",
+              "İki kişilik elektrikli alan",
+              "İki kişilik elektriksiz alan ya da çadır"
+            ],
+            "rows": [
+              [
+                "Central City Camping Park",
+                "$45",
+                "$42"
+              ],
+              [
+                "Beach Road Holiday Park",
+                "$50'den",
+                "$40'tan"
+              ],
+              [
+                "Amble On Inn",
+                "$55'ten",
+                "$55'ten"
+              ],
+              [
+                "Bluff Camping Ground",
+                "Kamp alanına sorun",
+                "Kamp alanına sorun"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Queenstown'dan Invercargill'e otobüsle",
+          "body": [
+            "Aracınız yoksa otobüse binin: Catch a Bus South, State Highway 6 üzerinde çalışır ve Queenstown merkezinden Invercargill merkezine yetişkin için $85 alır; ücretler yaşa ve biniş noktasına göre değişir. Güvenli ve yasal noktalardan yolcu alır, Queenstown merkezinde ise Athol Street otobüs durağından.",
+            "Şirket, yoğun trafiğin seferi sık sık geciktirdiğini söylüyor; bu yüzden sonrasına sıkışık bir uçuş ya da feribot bağlantısı rezerve etmeyin ve rezervasyon yaptırırken bağlantıyı onlara bildirin. Invercargill Airport, Christchurch ve Auckland'a Air New Zealand seferlerini listeler; geziyi tek yön yapıyorsanız Southland'den ayrılmak için işe yarar bir yoldur."
+          ],
+          "tips": [
+            "Yetişkin ücreti $85",
+            "Merkezde Athol Street durağı",
+            "Gecikmeler için pay bırakın"
+          ]
+        },
+        {
+          "heading": "Öbür uçta yapılacaklar",
+          "body": [
+            "Invercargill'e bir öğleden sonra, Bluff'a yarım gün ayırın. Invercargill'deki kırmızı tuğlalı su kulesi fotoğrafı hak eder ve Queens Park yürüyüş için doğru yerdir. Şehirden Bluff'a 27 km ve yaklaşık 20 dakikadır; orada Stirling Point tabelası State Highway 1'in sonunu gösterir ve patikalar Motupōhue Bluff Hill'e, bir manzara platformuna tırmanır.",
+            "Bluff istiridyeleri Mart'tan Ağustos'a kadar sezondadır, bu aylar dışında mavi morinayı deneyin. Sıradaki durak Stewart Island ise feribot Bluff'tan kalkar ve <a data-guide=\"rakiura-stewart-island-camping-guide\">Rakiura Stewart Island kamp rehberimiz</a> yanınıza ne alacağınızı anlatır. Bunun yerine batıya giderseniz Riverton ve Fiordland kıyısı Southern Scenic Route üzerindedir."
+          ],
+          "tips": [
+            "Su kulesi ve Queens Park",
+            "Bluff'ta Stirling Point",
+            "İstiridye Mart'tan Ağustos'a"
+          ]
+        },
+        {
+          "heading": "KiwiCamping ile sürüşü planlama",
+          "body": [
+            "KiwiCamping, Southland genelindeki <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parklarını</a>, kamp alanlarını, dağ kulübelerini ve atık boşaltma istasyonlarını haritada gösterir. Queenstown başlangıcınızı, bir Lumsden durağını ve Invercargill ya da Bluff'taki yatağınızı bir geziye ekleyin; her çift arasındaki mesafeyi ve her biri için hava tahminini gösterir.",
+            "Yol kapanmalarını ya da <a data-guide=\"camping-rules-local-councils-new-zealand\">belediye yönetmeliklerini</a> izlemez, bu yüzden o gün NZTA'ya ve tabelalara bakın. Bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Duraklar sürüş sırasıyla",
+            "Her durak için hava tahmini",
+            "Kuralları tabeladan kontrol edin"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Queenstown'dan Invercargill'e araçla ne kadar sürer?",
+          "Duraksız 187 km için araçla yaklaşık 2 saat 35 dakika. Karavanla ve yaz trafiğinde 3 saat ya da daha fazlasını hesaba katın."
+        ],
+        [
+          "Queenstown'dan Invercargill'e otobüs var mı?",
+          "Evet. Catch a Bus South, State Highway 6 üzerinde kapıdan kapıya tarzı bir hizmet işletir; Queenstown merkezinden Invercargill merkezine yetişkin için $85. Önceden rezerve edin."
+        ],
+        [
+          "Queenstown'dan Invercargill'e uçulabilir mi?",
+          "Tarifeli bir Air New Zealand seferiyle doğrudan değil: Invercargill Airport Christchurch ve Auckland'ı listeler. İkisi arasındaki olağan yol karayoludur."
+        ],
+        [
+          "Invercargill'de nerede kamp yapılabilir?",
+          "Sandy Point'teki Beach Road Holiday Park, Amble On Inn ve Central City Camping Park karavan ve çadır kabul eder. İki kişilik elektrikli alan geceliği $45 ile $55 arasındadır. Bluff Camping Ground 27 km daha güneydedir."
+        ],
+        [
+          "Bluff, Queenstown'a ne kadar uzak?",
+          "Araçla yaklaşık 213 km ve üç saatin biraz altında; bu, Invercargill artı State Highway 1 üzerinde 27 km daha demektir."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesaplaması (23 Aralık 2026'da hesaplandı)"
+        },
+        {
+          "label": "Southland District Council: Lumsden'de serbest kamp"
+        },
+        {
+          "label": "Southland District Council: Dipton'da serbest kamp"
+        },
+        {
+          "label": "Southland District Council: Winton'da serbest kamp"
+        },
+        {
+          "label": "Southland District Council: serbest kamp yerleri"
+        },
+        {
+          "label": "Beach Road Holiday Park"
+        },
+        {
+          "label": "Central City Camping Park"
+        },
+        {
+          "label": "Amble On Inn"
+        },
+        {
+          "label": "Bluff Camping Ground"
+        },
+        {
+          "label": "Catch a Bus South: Queenstown'dan Invercargill'e"
+        },
+        {
+          "label": "Invercargill Airport: uçuş bilgileri"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "lord-of-the-rings-locations-campervan-route": {
+      "title": "Karavanla Yüzüklerin Efendisi Mekânları 2027: Rota ve Kamplar",
+      "description": "Yeni Zelanda'da karavanla Yüzüklerin Efendisi mekânları: Hobbiton, Mordor, Rivendell, Edoras ve Glenorchy, sürüş etapları, yetişkin başına $10'dan başlayan DOC kampları ve nelerin rezerve edileceği.",
+      "region": "Yeni Zelanda",
+      "imageAlt": "Rangitata vadisinde Edoras olarak kullanılan kayalık, altın rengi bir tepe olan Mount Sunday ve arkasında uzanan çıplak bir dağ silsilesi",
+      "intro": "En bilinen Yüzüklerin Efendisi mekânlarına yaklaşık iki haftalık tek bir karavan yolculuğuyla ulaşabilirsiniz: Matamata yakınında Hobbiton, Mount Ruapehu çevresinde Mordor, Wellington yakınında Rivendell ve Isengard, Mount Sunday'de Edoras ile Queenstown, Glenorchy ve Mavora Lakes manzaraları. Hobbiton ve Pelennor Fields için tur gerekir. Geri kalanların çoğu kamu koruma arazisinde, parklarda ya da yol kenarı seyir noktalarındadır ve yakınlarında ucuz DOC kamp alanları vardır.",
+      "sections": [
+        {
+          "heading": "Rota: Yüzüklerin Efendisi mekânları kuzeyden güneye",
+          "body": [
+            "Kuzeyden güneye, Auckland'dan Te Anau'ya doğru sürün ve ortada Wellington'dan Picton'a feribota binin. Yan geziler hariç arabayla yaklaşık 1.830 km sürüş eder, bu direksiyon başında neredeyse 25 saat demektir; bu yüzden iki hafta ayırın, yürüyüş yapmak istiyorsanız daha uzun. Karavanla her etaba ek süre koyun.",
+            "Günleriniz az mı? Tek bir ada yapın. North Island size Hobbiton, Mordor ve Wellington mekânlarını yaklaşık beş günde, South Island ise çoğu kişinin hayal ettiği Edoras'ı ve dağ manzaralarını yaklaşık bir haftada verir. <a data-guide=\"cook-strait-ferry-campervan-guide\">Cook Strait feribotu karavan rehberimiz</a> geçişi rezerve etmeyi anlatır; yazın bunu erken yapmalısınız."
+          ],
+          "tips": [
+            "Yaklaşık 1.830 km artı yan geziler",
+            "İki ada için iki hafta",
+            "Feribotu erken rezerve edin"
+          ],
+          "table": {
+            "caption": "Duraksız arabayla ana sürüş etapları, 23 Aralık 2026'da hesaplanan OpenStreetMap verileri üzerinde OSRM rota hesaplamasından, yuvarlanmış değerler. Feribot geçişi dahil değildir.",
+            "head": [
+              "Etap",
+              "Mesafe",
+              "Sürüş süresi",
+              "Neler görülür"
+            ],
+            "rows": [
+              [
+                "Auckland - Hobbiton",
+                "165 km",
+                "2 sa",
+                "The Shire"
+              ],
+              [
+                "Hobbiton - Ohakune",
+                "242 km",
+                "3 sa 15 dk",
+                "Mordor ve Ithilien"
+              ],
+              [
+                "Ohakune - Kaitoke",
+                "287 km",
+                "3 sa 55 dk",
+                "Rivendell"
+              ],
+              [
+                "Kaitoke - Wellington",
+                "42 km",
+                "40 dk",
+                "Isengard, Mount Victoria"
+              ],
+              [
+                "Picton - Mount Sunday",
+                "488 km",
+                "6 sa 45 dk",
+                "Edoras"
+              ],
+              [
+                "Mount Sunday - Twizel",
+                "236 km",
+                "3 sa 20 dk",
+                "Pelennor Fields"
+              ],
+              [
+                "Twizel - Queenstown",
+                "199 km",
+                "2 sa 35 dk",
+                "Argonath, Arrowtown"
+              ],
+              [
+                "Queenstown - Te Anau",
+                "171 km",
+                "2 sa 15 dk",
+                "Fangorn, Anduin"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hobbiton ve Shire",
+          "body": [
+            "İçinde yürüyebileceğiniz kalıcı bir set olan Hobbiton'la başlayın ve önce onu rezerve edin. Yalnızca rehberli turla açıktır; tur 501 Buckland Road, Matamata adresindeki The Shire's Rest'ten kalkar, yaklaşık 2,5 saat sürer ve sete giden otobüsü kapsar. 20 dakika erken gelin.",
+            "Signature Tour yetişkin başına $130 tutar. 11 ile 17 yaş arası için $65, iki yetişkin ve iki gençten oluşan aile için $332 tutar; 11 yaşından küçükler ücretsizdir ancak yine de bilet gerekir. İki yetişkin $260 öder. Günleri buna göre planlamadan önce rezerve edin, özellikle yaz boyunca. Waitomo'nun eklendiği Auckland çıkışlı sürüş için <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">Auckland - Waitomo ve Hobbiton sürüş rehberimize</a> bakın."
+          ],
+          "tips": [
+            "Yalnızca rehberli turlar",
+            "Yetişkin başına $130",
+            "20 dakika erken gelin"
+          ]
+        },
+        {
+          "heading": "Mount Ruapehu çevresinde Mordor ve Ithilien",
+          "body": [
+            "Mordor için Tongariro National Park'a gidin: Mount Ngāuruhoe, Mount Doom'u yaratmak için dijital olarak değiştirildi; Ruapehu'daki Whakapapa ve Tūkino kayak alanları ise Emyn Muil ve Mordor Kapıları olarak kullanıldı. Yasak Havuz olarak bilinen Tawhai Falls, Whakapapa Village'a yaklaşık 4 km uzaklıktaki bir otoparktan yaklaşık 10 dakikalık yürüyüştür. Ohakune yakınında Mangawhero River, Ithilien'de Gollum'un balık tuttuğu sahne için kullanıldı ve Ohakune Mountain Road'dan ulaşılır.",
+            "İki <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanı</a> iyi birer üs olur; ikisi de yetişkin başına $18 ve çocuk başına $9 tutar, rezervasyon gerekir ve köpek kabul edilmez. Mangawhero, Mountain Road üzerinde Ohakune'ye 2 km uzaklıktadır; 12 alanı vardır ve 6'sı karavan kabul eder. Mangahuia, State Highway 47 üzerinde National Park köyünün 6 km doğusundadır; 21 alanı vardır ve 15'i karavan kabul eder. Küçük alanlar çabuk dolar, bu yüzden gelmeden önce rezerve edin.",
+            "Bir kayak alanı yoluna çıkmadan önce kiralama sözleşmenizi okuyun: örneğin Britz, karavanlarının 1 Haziran ile 31 Ekim arasında kayak alanı erişim yollarına girmesine izin vermez."
+          ],
+          "tips": [
+            "Ngāuruhoe, Mount Doom'dur",
+            "Mangawhero ya da Mangahuia'yı rezerve edin",
+            "Milli parkta köpekler yasak"
+          ]
+        },
+        {
+          "heading": "Rivendell, Isengard ve Wellington mekânları",
+          "body": [
+            "Wellington rotadaki en yoğun duraktır, bu yüzden iki gece ayırın. Şehrin yaklaşık 45 dakika kuzeyindeki Kaitoke Regional Park, Rivendell idi; çekim alanı otoparktan köprünün hemen karşısındadır. Upper Hutt'taki Harcourt Park, Isengard bahçeleri oldu, Moonshine ile Tōtara Park arasındaki Hutt River, Anduin idi ve şehir merkezine yürüme mesafesindeki Mount Victoria ormanı, hobbitlerin Kara Süvariler'den saklandığı yerdi.",
+            "Kaitoke'de ayrıca bir kamp alanı vardır: elektriksiz alanlar yetişkin başına gecelik $12, altı elektrikli alan ise gecelik $24 tutar; ödeme varışta makinelerden yapılır ve rezervasyon alınmaz. Köpekler kontrol altında tutulmak koşuluyla kabul edilir ve <a data-guide=\"camping-wastewater-rubbish-new-zealand\">atık boşaltma istasyonu</a> yoktur. Film hayranları ayrıca Miramar'daki Wētā Workshop'u da ziyaret eder; 90 dakikalık tur çevrimiçi $63'tan başlar.",
+            "Wairarapa'daki Putangirua Pinnacles için bir gün ekleyin: Ölülerin Yolları'na giden Dimholt Road olan ürpertici kayalık sivri kuleler. Wellington'dan yaklaşık iki saatlik sürüş uzaklığındadır; rezervin yanındaki DOC kamp alanı yetişkin başına $10 tutar, önceden rezerve edilir ve 50 elektriksiz alanı vardır. Oradaki musluk suyu içmek için güvenli değildir ve her zaman akmaz, bu yüzden kendi suyunuzu taşıyın."
+          ],
+          "tips": [
+            "Kaitoke, Rivendell'dir",
+            "Wētā Workshop $63'tan başlar",
+            "Putangirua için kendi suyunuz gerekir"
+          ]
+        },
+        {
+          "heading": "Edoras, Pelennor Fields ve South Island",
+          "body": [
+            "Mount Sunday, South Island etabının en önemli noktasıdır: Edoras oydu ve inşa edilmiş hiçbir şey kalmadı, yalnızca çevresi dağlarla çevrili geniş bir vadide tepe var. Patika Hakatere Potts Road üzerinde, Mount Somers'ın yaklaşık 48 km batısında başlar ve her yönde 1,5 km ile yaklaşık 30 dakikadır. Orta zorlukta derecelendirilmiştir ve köpeklere izin verilmez. Yakındaki Lake Clearwater'da tekne rampasının yanında tuvaletleri, bir güvene dayalı ödeme kutusu ve kaynatılması gereken suyu olan bir kamp alanı vardır; orada da köpek yasaktır.",
+            "Twizel yakınında Pelennor Fields savaşı özel arazide çekildi, bu yüzden bir kapı aramak yerine Twizel'de rezerve edilmiş bir turla gidin. <a data-guide=\"camping-in-twizel\">Twizel'de kamp rehberimizde</a> uyunacak yerler var.",
+            "Adanın kuzeyinde fazladan günleriniz varsa, Nelson'ın batısındaki Tākaka Hill, Chetwood Forest idi; filmlerin yüzüklerini yapan kuyumcu Nelson'daki Jens Hansen ise orijinallerden birini sergiler."
+          ],
+          "tips": [
+            "Mount Sunday'de park edin ve yürüyün",
+            "Pelennor özel arazidir: tura katılın",
+            "Lake Clearwater'da suyu kaynatın"
+          ]
+        },
+        {
+          "heading": "Queenstown, Glenorchy ve Mavora Lakes",
+          "body": [
+            "Queenstown'ın 12 km batısındaki Twelve Mile Delta'yı üs yapın: Sam'in tavşan pişirdiği Ithilien kampıydı, yetişkin başına $18 ve çocuk başına $9 ücretle 100 elektriksiz alanı vardır ve rezervasyon almaz. Köpekler tasmalı kalmalıdır. Queenstown'dan, Chard Road üzerindeki Kawarau Suspension Bridge, sütunların bilgisayarla eklendiği Argonath idi ve Arrowtown'da Arrow River üzerindeki Bruinen Geçidi'ne giden bir yürüyüş vardır.",
+            "Mount Earnslaw yamaçları ve Paradise'a giden yolda Lothlórien'i canlandıran kayın ormanı için Glenorchy'ye sürün; Isengard yakındaki Dan's Paddock'ta çekildi. Queenstown - Glenorchy kamp rehberimiz bu yol boyunca uzanan kampları kapsar. Geçitteki sel Skippers Canyon'da çekildi; Britz gibi şirketlerin kiralık karavanlarının kullanamayabileceği bir yoldur, bu yüzden orayı atlayın ya da turla gidin.",
+            "Queenstown'ın güneyinde Mavora Lakes, Nen Hithoel idi ve Yüzük Kardeşliği'nin Lothlórien'den ayrılışının bir bölümüydü. <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanı</a> yetişkin başına $10 ücretle 60 çadır ve elektriksiz alana sahiptir, önceden rezerve edilir ve State Highway 94'ten itibaren 39 km çakıllı yoldadır. Önce kiralama şirketinize sorun, çünkü bazıları uzun asfaltsız yollar için izin ister. Te Anau çevresinde Takaro Road, Fangorn Forest idi ve Waiau River, Anduin'i oynadı. Te Anau'da kamp rehberimiz rotanın sonunda nerede uyunacağını kapsar."
+          ],
+          "tips": [
+            "Twelve Mile Delta: rezervasyon yok",
+            "Kiralık karavanla Skippers'ı atlayın",
+            "Mavora çakıl yolundan önce sorun"
+          ]
+        },
+        {
+          "heading": "İki kişi için kamplar ve maliyetler",
+          "body": [
+            "Turlar için birkaç yüz dolar, DOC kampları için ise çok az bütçe ayırın. İki yetişkin Hobbiton ve Wētā Workshop için birlikte $386'dan başlayan ücret öder. Yukarıdaki alanların çoğunda bir gece iki kişi için $20 ile $48 arasındadır ve Lake Clearwater güvene dayalı ödeme kutusuyla ödenir.",
+            "Bu kampların çoğu temeldir, bu yüzden duş, atık boşaltma ve su doldurmayı yol üzerindeki <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parkları</a> çevresinde planlayın. Yaz geceleri rezervasyon alan DOC alanlarında yerler dolabilir; Twelve Mile Delta rezervasyon almaz, bu yüzden öğleden sonranın ortasına kadar varın."
+          ],
+          "tips": [
+            "İki tur için $386'dan",
+            "DOC geceleri iki kişi için $20'den",
+            "Duş için tatil parklarını araya katın"
+          ],
+          "table": {
+            "caption": "Aksi belirtilmedikçe elektriksiz alanda iki yetişkin için gecelik fiyat; DOC, Greater Wellington ve Ashburton District sayfalarından, 23 Aralık 2026'da okundu.",
+            "head": [
+              "Kamp",
+              "Yakını",
+              "İki kişi için maliyet",
+              "Rezervasyon"
+            ],
+            "rows": [
+              [
+                "Mangawhero",
+                "Ohakune",
+                "$36",
+                "Gerekli"
+              ],
+              [
+                "Mangahuia",
+                "National Park",
+                "$36",
+                "Gerekli"
+              ],
+              [
+                "Kaitoke",
+                "Rivendell",
+                "$24, elektrikli $48",
+                "Yok"
+              ],
+              [
+                "Putangirua Pinnacles",
+                "Dimholt Road",
+                "$20",
+                "Gerekli"
+              ],
+              [
+                "Lake Clearwater",
+                "Edoras",
+                "Güvene dayalı ödeme kutusu",
+                "Belirtilmemiş"
+              ],
+              [
+                "Twelve Mile Delta",
+                "Queenstown",
+                "$36",
+                "Yok"
+              ],
+              [
+                "Mavora Lakes",
+                "Nen Hithoel",
+                "$20",
+                "Gerekli"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "KiwiCamping'de Yüzüklerin Efendisi gezinizi planlama",
+          "body": [
+            "KiwiCamping her iki adadaki <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanlarını</a>, tatil parklarını, dağ kulübelerini ve atık boşaltma istasyonlarını haritalar. Her mekânın en yakın kampını kaydedin, sürüş sırasına göre bir geziye ekleyin; uygulama her çift arasındaki mesafeyi ve her biri için hava tahminini gösterir, bu da Mount Sunday yürüyüşünden önce işe yarar.",
+            "Uygulama film mekânlarını işaretlemez, rezervasyon almaz ve kapanmaları izlemez; bu yüzden DOC mekân listesini ve NZTA'nın Journey Planner aracını da açık tutun. Bir iPhone uygulamasıdır."
+          ],
+          "tips": [
+            "Kampları sırayla kaydedin",
+            "Her durakta hava tahmini",
+            "Kapanmaları o gün kontrol edin"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hobbiton'u tursuz ziyaret edebilir misiniz?",
+          "Hayır. Matamata yakınındaki Hobbiton Movie Set yalnızca rehberli turlara açıktır. Signature Tour yaklaşık 2,5 saat için yetişkin başına $130'dır, bu yüzden oraya sürmeden önce rezerve edin."
+        ],
+        [
+          "Edoras Yeni Zelanda'da nerede?",
+          "Canterbury yüksek bölgesindeki Rangitata vadisinde Mount Sunday. Mount Somers'ın yaklaşık 48 km batısındaki Hakatere Potts Road üzerinde park edin ve patikada yürüyün, her yön yaklaşık 30 dakika. Köpekler yasak."
+        ],
+        [
+          "Queenstown'dan Yüzüklerin Efendisi mekânlarını görebilir misiniz?",
+          "Evet. Kawarau Suspension Bridge'deki Argonath mekânı, Arrowtown'daki Bruinen Geçidi, Twelve Mile Delta ve Lake Wakatipu'nun Glenorchy ucu, hepsi kasabadan bir günlük mesafe içindedir."
+        ],
+        [
+          "Wellington yakınında hangi Yüzüklerin Efendisi mekânları var?",
+          "Hobbiton ormanları için Mount Victoria, Isengard bahçeleri için Harcourt Park, Anduin için Hutt River ve Rivendell için Kaitoke Regional Park. Wairarapa'daki Putangirua Pinnacles ise Dimholt Road idi."
+        ],
+        [
+          "Yüzüklerin Efendisi yol gezisi için kaç gün gerekir?",
+          "Her iki ada için yaklaşık iki hafta; yaklaşık 1.830 km sürüş, artı yan geziler ve bir Cook Strait feribotu. Bir haftanız varsa tek bir ada seçin."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Yüzüklerin Efendisi mekânları"
+        },
+        {
+          "label": "Tourism New Zealand: Yüzüklerin Efendisi çekim mekânları"
+        },
+        {
+          "label": "DOC: Tongariro National Park tarihi"
+        },
+        {
+          "label": "Hobbiton Movie Set: Signature Tour"
+        },
+        {
+          "label": "Wētā Workshop: Wellington turu"
+        },
+        {
+          "label": "DOC: Mangawhero kamp alanı"
+        },
+        {
+          "label": "DOC: Mangahuia kamp alanı"
+        },
+        {
+          "label": "Greater Wellington: Kaitoke Regional Park"
+        },
+        {
+          "label": "DOC: Putangirua Pinnacles kamp alanı"
+        },
+        {
+          "label": "DOC: Mount Sunday patikası"
+        },
+        {
+          "label": "Ashburton District Council: Lake Camp ve Clearwater"
+        },
+        {
+          "label": "DOC: Twelve Mile Delta kamp alanı"
+        },
+        {
+          "label": "DOC: Mavora Lakes kamp alanı"
+        },
+        {
+          "label": "Britz: Yeni Zelanda'da yol kısıtlamaları"
         },
         {
           "label": "OpenStreetMap verileri üzerinde OSRM rota hesaplaması (23 Aralık 2026'da hesaplandı)"

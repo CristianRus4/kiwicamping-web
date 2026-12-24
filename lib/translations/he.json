@@ -339,7 +339,9 @@
     "car-hire-new-zealand": "אחרי שהרכב הוזמן, <a>אפליקציית KiwiCamping</a> מציגה אתרי קמפינג של DOC וחניוני נופש לאורך המסלול, כך שתדעו איפה האוהל בכל לילה.",
     "esim-sim-card-phone-coverage-new-zealand-camping": "לפני שהקליטה נופלת, שמרו את אתרי הקמפינג הבאים שלכם ב<a>אפליקציית KiwiCamping</a>, שבה הפרטים העיקריים שלהם נשארים קריאים בלי קליטה.",
     "holiday-park-cabins-new-zealand": "לפני שמזמינים קורת גג ללילה, <a>אפליקציית KiwiCamping</a> מראה אילו חניוני נופש נמצאים לאורך המסלול שלכם ואיפה עוד אפשר ללון בסביבה.",
-    "otago-central-rail-trail-camping": "לפני שמעמיסים את התיקים על האופניים, <a>אפליקציית KiwiCamping</a> מאפשרת לסמן את חניוני הקמפינג ליד תחנת כל לילה ולראות את התחזית בכל אחד מהם."
+    "otago-central-rail-trail-camping": "לפני שמעמיסים את התיקים על האופניים, <a>אפליקציית KiwiCamping</a> מאפשרת לסמן את חניוני הקמפינג ליד תחנת כל לילה ולראות את התחזית בכל אחד מהם.",
+    "queenstown-to-invercargill-drive-guide": "בחרו לילה ב-Lumsden, ב-Invercargill או ב-Bluff לפני שאתם יוצאים מ-Queenstown, עם <a>אפליקציית KiwiCamping</a> שמציגה את המרחק ביניהם.",
+    "lord-of-the-rings-locations-campervan-route": "שמרו את אתר הקמפינג הקרוב ביותר לכל אתר צילום ב<a>אפליקציית KiwiCamping</a> וסדרו אותם לפי סדר הנסיעה לפני שאתם יוצאים מ-Auckland."
   },
   "pages": {
     "support": {
@@ -50314,6 +50316,534 @@
         },
         {
           "label": "DOC: אתר הקמפינג St Bathans Domain"
+        },
+        {
+          "label": "ניתוב OSRM על נתוני OpenStreetMap (חושב ב-23 בדצמבר 2026)"
+        }
+      ]
+    },
+    "queenstown-to-invercargill-drive-guide": {
+      "title": "נסיעה מ-Queenstown ל-Invercargill 2027: 187 ק\"מ, אוטובוס וקמפינג",
+      "description": "Queenstown ל-Invercargill הם כ-187 ק\"מ ו-2 שעות ו-35 דקות ברכב בכביש State Highway 6. זמני נסיעה, אוטובוס ב-$85, אתרים חינם ומחירי חניוני נופש ב-Invercargill.",
+      "region": "Southland",
+      "imageAlt": "מגדל המים מלבנים אדומות ב-Invercargill, עם מיכל מתכת וכיפה מעוגלת, מתחת לשמיים אפורים כבדים, ועצים למרגלותיו",
+      "intro": "Queenstown ל-Invercargill הם כ-187 ק\"מ ו-2 שעות ו-35 דקות ברכב, כל הדרך בכביש State Highway 6. זה חצי יום קל, ולכן אם יוצאים אחרי ארוחת הבוקר אפשר להגיע לחניון נופש או לחוף של Bluff עד אמצע אחר הצהריים. בקמפרוואן כדאי לתכנן 3 שעות או יותר. האוטובוס עולה $85 למבוגר, ואתרי המועצה החינמיים בדרך נמצאים ב-Lumsden, ב-Dipton וב-Winton.",
+      "sections": [
+        {
+          "heading": "המרחק וזמן הנסיעה מ-Queenstown ל-Invercargill",
+          "body": [
+            "סעו ב-State Highway 6: זו הדרך הקצרה ביותר, כ-187 ק\"מ, ואין סיבה לנסוע בדרך אחרת אלא אם רוצים לראות מקום מסוים בכוונה. הכביש יוצא מ-Queenstown על פני Frankton, עוקב אחרי Lake Wakatipu עד Kingston, חוצה שדות חקלאיים עד Five Rivers ו-Lumsden, ואז ממשיך דרומה דרך Dipton ו-Winton אל תוך Invercargill.",
+            "השליש הראשון הוא כביש אגם איטי ומתפתל, ושני השליש האחרונים הם מישורי Southland פתוחים, ולכן מתקדמים מהר יותר אחרי Kingston. <a data-guide=\"queenstown-to-te-anau-drive-guide\">מדריך הנסיעה מ-Queenstown ל-Te Anau</a> שלנו עובר על הקטע המשותף עד Five Rivers, עם העצירות ב-Kingston וב-Athol."
+          ],
+          "tips": [
+            "SH6 כל הדרך",
+            "שלוש שעות או יותר בקמפרוואן",
+            "החלק האיטי ביותר הוא לאורך האגם"
+          ],
+          "table": {
+            "caption": "ברכב מהמרכז של Queenstown בלי עצירות, מתכנון מסלולים של OSRM על נתוני OpenStreetMap שחושב ב-23 בדצמבר 2026, במספרים מעוגלים.",
+            "head": [
+              "מקום",
+              "מ-Queenstown",
+              "זמן נסיעה"
+            ],
+            "rows": [
+              [
+                "Five Rivers",
+                "94 ק\"מ",
+                "שעה ו-15 דקות"
+              ],
+              [
+                "Lumsden",
+                "107 ק\"מ",
+                "שעה ו-25 דקות"
+              ],
+              [
+                "Dipton",
+                "127 ק\"מ",
+                "שעה ו-40 דקות"
+              ],
+              [
+                "Winton",
+                "156 ק\"מ",
+                "שעתיים ו-5 דקות"
+              ],
+              [
+                "Invercargill",
+                "187 ק\"מ",
+                "שעתיים ו-35 דקות"
+              ],
+              [
+                "Bluff",
+                "213 ק\"מ",
+                "שעתיים ו-55 דקות"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "איזו דרך לנסוע: SH6, Gore או Te Anau",
+          "body": [
+            "סעו ב-State Highway 6 בכיוון אחד ושמרו את הדרכים הארוכות יותר לדרך חזרה אם יש לכם ימים פנויים. דרך Gore זה כ-232 ק\"מ וקצת יותר מ-3 שעות, וזה שווה רק אם Gore או הדרך מזרחה הן התוכנית שלכם.",
+            "דרך Te Anau ומטה לאורך החוף המערבי דרך Riverton זה כ-356 ק\"מ וקרוב ל-5 שעות נסיעה, ולכן זה טיול של יומיים עם לילה ב-Te Anau, לא קיצור דרך. הדרך הזו היא חלק מה-Southern Scenic Route, והמדריך שלנו לקמפינג ב-Southern Scenic Route מסביר איפה לעצור בה. אם רוצים את כל הצד המזרחי של האי הדרומי בדרך חזרה צפונה עד Christchurch, <a data-guide=\"christchurch-to-invercargill-drive-guide\">מדריך הנסיעה מ-Christchurch ל-Invercargill</a> מתחיל במקום שבו הטיול הזה מסתיים."
+          ],
+          "tips": [
+            "Gore: 232 ק\"מ, יותר מ-3 שעות",
+            "דרך Te Anau: 356 ק\"מ, יומיים",
+            "SH6 היא הדרך הישירה"
+          ]
+        },
+        {
+          "heading": "Lumsden, Dipton ו-Winton",
+          "body": [
+            "עצרו באמצע הנסיעה ב-Lumsden, מעט אחרי החצי, ויישארו לכם רק 80 ק\"מ. יש שם שירותים ציבוריים ואזור ל<a data-guide=\"freedom-camping-new-zealand-guide\">קמפינג חופשי</a> ליד מרכז המידע, וזה המקום המתבקש להתמתח קצת או ללון אם יצאתם מאוחר מ-Queenstown.",
+            "Dipton ו-Winton הן שתי העיירות הבאות על הכביש. Winton נמצאת כחצי שעה מ-Invercargill, ולכן זו העצירה הקלה האחרונה לאוכל ולקפה לפני העיר.",
+            "מלאו מיכל ב-Queenstown או ב-Frankton לפני שיוצאים, ולא תסמכו על מציאת דלק איפה שתרצו, ואם בדיוק קיבלתם רכב שכור, קראו קודם את מדריך הנהיגה בצד שמאל שלנו. בחורף הסיבובים המוצלים ליד האגם יכולים להיות קפואים, ולכן בדקו את Journey Planner של NZTA ביום עצמו."
+          ],
+          "tips": [
+            "Lumsden נמצאת מעט אחרי חצי הדרך",
+            "Winton נמצאת 30 דקות מ-Invercargill",
+            "תדלקו לפני שיוצאים"
+          ]
+        },
+        {
+          "heading": "קמפינג חופשי בין Queenstown ל-Invercargill",
+          "body": [
+            "Lumsden היא הבחירה אם ישנים באוהל או ברכב, כי האזור הירוק ליד מרכז המידע מתיר אותם וגם קמפרוואנים, עד שבעה ימים בכל 30 יום. אזור העיירה שסביבו מיועד רק לרכבים עצמאיים, עד שלושה לילות בכל 30 יום, ולכן חנו לפי הצבע במפת המועצה. לשני האזורים ולכמה זמן אפשר להישאר בכל אחד מהם, ראו המדריך שלנו ל<a data-guide=\"freedom-camping-lumsden\">קמפינג חופשי ב-Lumsden</a>.",
+            "Dipton ו-Winton מיועדות רק לרכבים עצמאיים מאושרים, עם אישור תקף בחלון, עד שבעה ימים בכל 30 יום. ב-Winton יש גם אזור שמוגבל לשלושה לילות, ובכל שלושת המקומות כלבים חייבים להיות על רצועה. Southland District Council קיימה התייעצות על תקנה חדשה מ-20 בנובמבר 2026, ולכן קראו את השלט כשאתם מגיעים. המדריך שלנו ל<a data-guide=\"freedom-camping-southland-2026\">קמפינג חופשי ב-Southland</a> מפרט את שאר האתרים במחוז.",
+            "Invercargill היא עיר עם מועצה משלה, נפרדת מהמחוז, ולכן אל תניחו שהכללים האלה חלים שם. בדקו מול המועצה או לפי השלטים לפני שאתם ישנים בכל מגרש חניה עירוני, או הזמינו <a data-guide=\"holiday-parks-new-zealand-guide\">חניון נופש</a> ותוותרו על השאלה."
+          ],
+          "tips": [
+            "Lumsden: אוהלים מותרים",
+            "Dipton ו-Winton: רק רכבים עצמאיים",
+            "ל-Invercargill יש מועצה משלה"
+          ]
+        },
+        {
+          "heading": "איפה לעשות קמפינג ב-Invercargill וב-Bluff",
+          "body": [
+            "בחרו ב-Beach Road <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> לצד של החוף, ב-Central City Camping Park כדי ללכת אל העיר, וב-Amble On Inn לקצה כפרי-למחצה שקט ליד בית החולים. Bluff Camping Ground הוא המקום אם רוצים להתעורר בקצה התחתון של האי הדרומי או לתפוס את המעבורת ל-Stewart Island.",
+            "Beach Road נמצא ב-Sandy Point Domain, כ-1.7 ק\"מ מ-Oreti Beach, עם אתרים עם חשמל ואתרי אוהלים, בקתות ו<a data-guide=\"camping-wastewater-rubbish-new-zealand\">תחנת ריקון</a>, ומתיר חיות מחמד בשטח אבל לא בחדרים. Central City Camping Park, ב-209 Tweed Street, נמצא כמה מאות מטרים מהמרכז ויש בו 25 אתרים עם חשמל, אתרי אוהלים ובקתות, כולל יחידות עם חדר רחצה צמוד. Amble On Inn נמצא כ-10 דקות מהמרכז, מגדיר את עצמו ידידותי לחיות ויש בו תחנת ריקון.",
+            "ב-Bluff, לאתר הקמפינג ב-Gregory Street יש 17 אתרים עם חשמל, לכל אחד מים משלו, וכן מטבח, מקלחות, מכבסה ותחנת ריקון. חיות מחמד דורשות אישור, ולכן התקשרו לפני שאתם מגיעים עם אחת. זה 1.5 ק\"מ מ-Stirling Point, שם נגמר State Highway 1."
+          ],
+          "tips": [
+            "Beach Road: ליד Oreti Beach",
+            "Central City: הליכה אל העיר",
+            "Bluff: 1.5 ק\"מ מ-Stirling Point"
+          ],
+          "table": {
+            "caption": "מחירי אתרים רגילים עם חשמל וללא חשמל לשני מבוגרים, מאתר החניון או מדף ההזמנות של כל חניון ב-23 בדצמבר 2026. בדקו את המחיר לתאריכים שלכם.",
+            "head": [
+              "חניון",
+              "אתר עם חשמל לשניים",
+              "אתר ללא חשמל או אוהל לשניים"
+            ],
+            "rows": [
+              [
+                "Central City Camping Park",
+                "$45",
+                "$42"
+              ],
+              [
+                "Beach Road Holiday Park",
+                "מ-$50",
+                "מ-$40"
+              ],
+              [
+                "Amble On Inn",
+                "מ-$55",
+                "מ-$55"
+              ],
+              [
+                "Bluff Camping Ground",
+                "יש לשאול את החניון",
+                "יש לשאול את החניון"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "מ-Queenstown ל-Invercargill באוטובוס",
+          "body": [
+            "קחו אוטובוס אם אין לכם רכב: Catch a Bus South פועל ב-State Highway 6 וגובה $85 ממבוגר מהמרכז של Queenstown למרכז של Invercargill, והמחיר משתנה לפי גיל ונקודת האיסוף. הוא אוסף ממקומות בטוחים וחוקיים, ובמרכז של Queenstown מתחנת האוטובוס ב-Athol Street.",
+            "המפעיל אומר שעומס תנועה מעכב את השירות לעיתים קרובות, ולכן אל תזמינו אחריו קשר הדוק של טיסה או מעבורת, וספרו להם על כל קשר כזה כשאתם מזמינים. Invercargill Airport מפרסם טיסות של Air New Zealand ל-Christchurch ול-Auckland, וזו דרך שימושית לעזוב את Southland אם עושים את הטיול בכיוון אחד."
+          ],
+          "tips": [
+            "מחיר למבוגר: $85",
+            "תחנת Athol Street במרכז",
+            "השאירו מרווח לעיכובים"
+          ]
+        },
+        {
+          "heading": "מה עושים בצד השני",
+          "body": [
+            "תנו ל-Invercargill אחר צהריים ול-Bluff חצי יום. מגדל המים מלבנים אדומות ב-Invercargill שווה צילום, ו-Queens Park הוא המקום להליכה. מהעיר זה 27 ק\"מ וכ-20 דקות עד Bluff, שם השלט ב-Stirling Point מסמן את סוף State Highway 1 ושבילים עולים על Motupōhue Bluff Hill עד נקודת תצפית.",
+            "עונת הצדפות של Bluff נמשכת ממרץ עד אוגוסט, ולכן מחוץ לחודשים האלה כדאי לנסות את הבקלה הכחולה. אם Stewart Island היא התחנה הבאה, המעבורת יוצאת מ-Bluff, ו<a data-guide=\"rakiura-stewart-island-camping-guide\">המדריך שלנו לקמפינג ב-Rakiura Stewart Island</a> מסביר מה לקחת לשם. ואם פונים מערבה במקום זאת, Riverton וחוף Fiordland נמצאים על ה-Southern Scenic Route."
+          ],
+          "tips": [
+            "מגדל המים ו-Queens Park",
+            "Stirling Point ב-Bluff",
+            "צדפות ממרץ עד אוגוסט"
+          ]
+        },
+        {
+          "heading": "תכנון הנסיעה ב-KiwiCamping",
+          "body": [
+            "KiwiCamping ממפה <a data-guide=\"holiday-parks-new-zealand-guide\">חניוני נופש</a>, אתרי קמפינג, בקתות הרים ותחנות ריקון בכל Southland. הוסיפו לטיול את נקודת ההתחלה ב-Queenstown, עצירה ב-Lumsden ואת הלילה ב-Invercargill או ב-Bluff, והוא יציג את המרחק בין כל זוג ותחזית לכל אחד.",
+            "הוא לא עוקב אחר סגירות כבישים או <a data-guide=\"camping-rules-local-councils-new-zealand\">תקנות המועצות</a>, ולכן בדקו את NZTA ואת השלטים ביום עצמו. זו אפליקציה ל-iPhone."
+          ],
+          "tips": [
+            "עצירות לפי סדר הנסיעה",
+            "תחזית בכל עצירה",
+            "בדקו את הכללים בשלט"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "כמה זמן לוקחת הנסיעה מ-Queenstown ל-Invercargill?",
+          "כ-2 שעות ו-35 דקות ברכב על פני 187 ק\"מ בלי עצירות. בקמפרוואן ובתנועת הקיץ כדאי לתכנן 3 שעות או יותר."
+        ],
+        [
+          "האם יש אוטובוס מ-Queenstown ל-Invercargill?",
+          "כן. Catch a Bus South מפעיל שירות בסגנון מדלת לדלת ב-State Highway 6, ב-$85 למבוגר מהמרכז של Queenstown למרכז של Invercargill. הזמינו מראש."
+        ],
+        [
+          "אפשר לטוס מ-Queenstown ל-Invercargill?",
+          "לא ישירות בקו סדיר של Air New Zealand: Invercargill Airport מפרסם טיסות ל-Christchurch ול-Auckland. הכביש הוא הדרך הרגילה בין שני המקומות."
+        ],
+        [
+          "איפה אפשר לעשות קמפינג ב-Invercargill?",
+          "Beach Road Holiday Park ב-Sandy Point, Amble On Inn ו-Central City Camping Park מקבלים כולם קמפרוואנים ואוהלים. אתר עם חשמל לשניים עולה $45 עד $55 ללילה. Bluff Camping Ground נמצא עוד 27 ק\"מ דרומה."
+        ],
+        [
+          "כמה רחוק Bluff מ-Queenstown?",
+          "כ-213 ק\"מ וקצת פחות מ-3 שעות ברכב, כלומר Invercargill ועוד 27 ק\"מ ב-State Highway 1."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "תכנון מסלולים של OSRM על נתוני OpenStreetMap (חושב ב-23 בדצמבר 2026)"
+        },
+        {
+          "label": "Southland District Council: קמפינג חופשי ב-Lumsden"
+        },
+        {
+          "label": "Southland District Council: קמפינג חופשי ב-Dipton"
+        },
+        {
+          "label": "Southland District Council: קמפינג חופשי ב-Winton"
+        },
+        {
+          "label": "Southland District Council: מקומות לקמפינג חופשי"
+        },
+        {
+          "label": "Beach Road Holiday Park"
+        },
+        {
+          "label": "Central City Camping Park"
+        },
+        {
+          "label": "Amble On Inn"
+        },
+        {
+          "label": "Bluff Camping Ground"
+        },
+        {
+          "label": "Catch a Bus South: מ-Queenstown ל-Invercargill"
+        },
+        {
+          "label": "Invercargill Airport: מידע על טיסות"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "lord-of-the-rings-locations-campervan-route": {
+      "title": "אתרי הצילום של שר הטבעות בקמפרוואן 2027: מסלול וקמפינג",
+      "description": "אתרי הצילום של שר הטבעות בניו זילנד בקמפרוואן: Hobbiton, Mordor, Rivendell, Edoras ו-Glenorchy, קטעי הנסיעה, אתרי קמפינג של DOC החל מ-$10 למבוגר ומה להזמין.",
+      "region": "ניו זילנד",
+      "imageAlt": "Mount Sunday, גבעה סלעית זהובה בעמק Rangitata ששימשה בתפקיד Edoras, עם רכס הרים ארוך וחשוף מאחוריה",
+      "intro": "אפשר להגיע לאתרי שר הטבעות המוכרים ביותר בטיול קמפרוואן אחד של כשבועיים: Hobbiton ליד Matamata, Mordor סביב Mount Ruapehu, Rivendell ו-Isengard ליד Wellington, Edoras ב-Mount Sunday, והנופים של Queenstown, Glenorchy ו-Mavora Lakes. ל-Hobbiton ול-Pelennor Fields צריך סיור. רוב היתר נמצאים בשטחי שימור ציבוריים, בפארקים או בנקודות תצפית לצד הכביש, עם אתרי קמפינג זולים של DOC בקרבת מקום.",
+      "sections": [
+        {
+          "heading": "המסלול: אתרי שר הטבעות מצפון לדרום",
+          "body": [
+            "נסעו מצפון לדרום, מ-Auckland ועד Te Anau, ובאמצע קחו את המעבורת מ-Wellington ל-Picton. זה כ-1,830 ק\"מ נסיעה ברכב לפני סטיות מהדרך, כמעט 25 שעות מאחורי ההגה, ולכן הקצו שבועיים, ויותר אם רוצים ללכת ברגל. בקמפרוואן הוסיפו זמן לכל קטע.",
+            "חסרים לכם ימים? עשו אי אחד. האי הצפוני נותן לכם את Hobbiton, את Mordor ואת האתרים ב-Wellington בכחמישה ימים, והאי הדרומי נותן לכם את Edoras ואת נופי ההרים שרוב האנשים מדמיינים, בכשבוע. <a data-guide=\"cook-strait-ferry-campervan-guide\">המדריך שלנו למעבורת Cook Strait בקמפרוואן</a> מסביר איך להזמין את ההפלגה, וכדאי לעשות זאת מוקדם בקיץ."
+          ],
+          "tips": [
+            "כ-1,830 ק\"מ בתוספת סטיות מהדרך",
+            "שבועיים לשני האיים",
+            "הזמינו את המעבורת מוקדם"
+          ],
+          "table": {
+            "caption": "קטעי הנסיעה העיקריים ברכב ללא עצירות, לפי ניתוב OSRM על נתוני OpenStreetMap שחושב ב-23 בדצמבר 2026, במספרים מעוגלים. ההפלגה במעבורת אינה כלולה.",
+            "head": [
+              "קטע",
+              "מרחק",
+              "זמן נסיעה",
+              "מה רואים"
+            ],
+            "rows": [
+              [
+                "מ-Auckland ל-Hobbiton",
+                "165 ק\"מ",
+                "שעתיים",
+                "Shire"
+              ],
+              [
+                "מ-Hobbiton ל-Ohakune",
+                "242 ק\"מ",
+                "3 שעות 15 דקות",
+                "Mordor ו-Ithilien"
+              ],
+              [
+                "מ-Ohakune ל-Kaitoke",
+                "287 ק\"מ",
+                "3 שעות 55 דקות",
+                "Rivendell"
+              ],
+              [
+                "מ-Kaitoke ל-Wellington",
+                "42 ק\"מ",
+                "40 דקות",
+                "Isengard, Mount Victoria"
+              ],
+              [
+                "מ-Picton ל-Mount Sunday",
+                "488 ק\"מ",
+                "6 שעות 45 דקות",
+                "Edoras"
+              ],
+              [
+                "מ-Mount Sunday ל-Twizel",
+                "236 ק\"מ",
+                "3 שעות 20 דקות",
+                "Pelennor Fields"
+              ],
+              [
+                "מ-Twizel ל-Queenstown",
+                "199 ק\"מ",
+                "2 שעות 35 דקות",
+                "Argonath, Arrowtown"
+              ],
+              [
+                "מ-Queenstown ל-Te Anau",
+                "171 ק\"מ",
+                "2 שעות 15 דקות",
+                "Fangorn, Anduin"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hobbiton וה-Shire",
+          "body": [
+            "התחילו ב-Hobbiton, אתר צילום קבוע שאפשר לטייל בו, והזמינו אותו ראשון. הוא פתוח רק בסיור מודרך, שיוצא מ-The Shire's Rest ב-501 Buckland Road, Matamata, נמשך כ-2.5 שעות וכולל את האוטובוס אל האתר. הגיעו 20 דקות מוקדם.",
+            "סיור ה-Signature עולה $130 למבוגר, $65 לגילאי 11 עד 17 ו-$332 למשפחה של שני מבוגרים ושני בני נוער, וילדים מתחת לגיל 11 בחינם, אך עדיין נדרש להם כרטיס. שני מבוגרים משלמים $260. הזמינו לפני שאתם בונים סביבו את הימים, במיוחד בקיץ. לנסיעה מ-Auckland עם תוספת של Waitomo, ראו את <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">המדריך שלנו לנסיעה מ-Auckland אל Waitomo ו-Hobbiton</a>."
+          ],
+          "tips": [
+            "סיורים מודרכים בלבד",
+            "$130 למבוגר",
+            "הגיעו 20 דקות מוקדם"
+          ]
+        },
+        {
+          "heading": "Mordor ו-Ithilien סביב Mount Ruapehu",
+          "body": [
+            "פנו אל Tongariro National Park בשביל Mordor: Mount Ngāuruhoe שונה דיגיטלית כדי להפוך ל-Mount Doom, ואתרי הסקי Whakapapa ו-Tūkino ב-Ruapehu שימשו בתפקיד Emyn Muil ושערי Mordor. Tawhai Falls, ה-Forbidden Pool, נמצאים בהליכה של כ-10 דקות ממגרש חניה במרחק של כ-4 ק\"מ מ-Whakapapa Village. ליד Ohakune שימש Mangawhero River לדיג של Gollum ב-Ithilien, ומגיעים אליו מ-Ohakune Mountain Road.",
+            "שני <a data-guide=\"doc-campsites-new-zealand-guide\">אתרי קמפינג של DOC</a> הם בסיס טוב, שניהם ב-$18 למבוגר ו-$9 לילד, נדרשת הזמנה, וכלבים אסורים. Mangawhero נמצא 2 ק\"מ מ-Ohakune ב-Mountain Road, עם 12 אתרים, ו-6 מהם מקבלים קמפרוואנים. Mangahuia נמצא ליד State Highway 47, 6 ק\"מ מזרחית לכפר National Park, עם 21 אתרים, ו-15 מהם מקבלים קמפרוואנים. אתרים קטנים נתפסים מהר, ולכן הזמינו לפני ההגעה.",
+            "קראו את הסכם השכירות לפני שאתם עולים בכביש לאתר סקי: Britz, למשל, אינה מתירה לקמפרוואנים שלה לנסוע בכבישי הגישה לאתרי סקי מ-1 ביוני עד 31 באוקטובר."
+          ],
+          "tips": [
+            "Ngāuruhoe הוא Mount Doom",
+            "הזמינו את Mangawhero או את Mangahuia",
+            "כלבים אסורים בפארק הלאומי"
+          ]
+        },
+        {
+          "heading": "Rivendell, Isengard והאתרים ב-Wellington",
+          "body": [
+            "Wellington היא התחנה הצפופה ביותר במסלול, ולכן הקדישו לה שני לילות. הפארק האזורי Kaitoke, כ-45 דקות צפונית לעיר, היה Rivendell, ואתר הצילום נמצא ממש מעבר לגשר ממגרש החניה. Harcourt Park ב-Upper Hutt הפך לגנים של Isengard, Hutt River בין Moonshine ל-Tōtara Park היה ה-Anduin, והיער ב-Mount Victoria, במרחק הליכה ממרכז העיר, היה המקום שבו ההוביטים הסתתרו מפני הרוכבים השחורים.",
+            "ב-Kaitoke יש גם אתר קמפינג, עם אתרים ללא חשמל ב-$12 למבוגר ללילה ושישה אתרים עם חשמל ב-$24, משלמים במכונות עם ההגעה וללא הזמנות. כלבים מתקבלים בברכה כשהם מבוקרים, ואין <a data-guide=\"camping-wastewater-rubbish-new-zealand\">תחנת ריקון</a>. חובבי קולנוע מבקרים גם ב-Wētā Workshop ב-Miramar, שם הסיור של 90 דקות עולה החל מ-$63 באינטרנט.",
+            "הוסיפו יום ל-Putangirua Pinnacles ב-Wairarapa, הצריחים המצמררים ששימשו כ-Dimholt Road אל שבילי המתים. זה כשעתיים נסיעה מ-Wellington, ואתר הקמפינג של DOC לצד השמורה עולה $10 למבוגר, בהזמנה מראש, עם 50 אתרים ללא חשמל. מי הברז שם אינם בטוחים לשתייה ולא תמיד זורמים, ולכן הביאו מים משלכם."
+          ],
+          "tips": [
+            "Kaitoke הוא Rivendell",
+            "Wētā Workshop החל מ-$63",
+            "ב-Putangirua צריך להביא מים משלכם"
+          ]
+        },
+        {
+          "heading": "Edoras, Pelennor Fields והאי הדרומי",
+          "body": [
+            "Mount Sunday הוא שיא הקטע באי הדרומי: הוא היה Edoras, ושום דבר שנבנה לא נשאר, רק הגבעה בעמק רחב מוקף הרים. השביל מתחיל ב-Hakatere Potts Road, כ-48 ק\"מ מערבית ל-Mount Somers, ואורכו 1.5 ק\"מ וכ-30 דקות לכל כיוון. הוא מדורג בינוני, וכלבים אסורים. ב-Lake Clearwater הסמוך יש שטח קמפינג ליד רמפה להורדת סירות, עם שירותים, קופת אמון ומים שיש להרתיח, וגם שם כלבים אסורים.",
+            "ליד Twizel צולם הקרב ב-Pelennor Fields בשטח פרטי, ולכן צאו עם סיור שמזמינים ב-Twizel, ולא בחיפוש אחר שער. <a data-guide=\"camping-in-twizel\">המדריך שלנו לקמפינג ב-Twizel</a> כולל את מקומות הלינה.",
+            "אם יש לכם ימים נוספים בחלק הצפוני של האי, Tākaka Hill ממערב ל-Nelson היה Chetwood Forest, וב-Jens Hansen ב-Nelson, צורף הזהב שיצר את הטבעות לסרטים, מוצגת אחת הטבעות המקוריות."
+          ],
+          "tips": [
+            "חנו והלכו ברגל ב-Mount Sunday",
+            "Pelennor הוא שטח פרטי: צאו לסיור",
+            "הרתיחו את המים ב-Lake Clearwater"
+          ]
+        },
+        {
+          "heading": "Queenstown, Glenorchy ו-Mavora Lakes",
+          "body": [
+            "התבססו ב-Twelve Mile Delta, 12 ק\"מ מערבית ל-Queenstown: זה היה מחנה Ithilien שבו Sam מבשל ארנב, יש בו 100 אתרים ללא חשמל ב-$18 למבוגר ו-$9 לילד, והוא לא מקבל הזמנות. כלבים חייבים להיות על רצועה. מ-Queenstown, Kawarau Suspension Bridge ליד Chard Road היה ה-Argonath, כשהעמודים נוספו במחשב, וב-Arrowtown יש הליכה אל Ford of Bruinen על Arrow River.",
+            "סעו ל-Glenorchy בשביל המדרונות של Mount Earnslaw ובדרך אל Paradise, יער האשור ששימש בתפקיד Lothlórien, כש-Isengard צולם ב-Dan's Paddock הסמוך. המדריך שלנו לקמפינג מ-Queenstown ל-Glenorchy מכסה את אתרי הקמפינג לאורך הכביש. השיטפון במעבר הנחל צולם ב-Skippers Canyon, כביש שייתכן שאסור לקמפרוואנים להשכרה כמו של Britz לנסוע בו, ולכן דלגו עליו או צאו לסיור.",
+            "דרומית ל-Queenstown, Mavora Lakes היו Nen Hithoel וחלק מיציאת אחוות הטבעת מ-Lothlórien. <a data-guide=\"doc-campsites-new-zealand-guide\">אתר הקמפינג של DOC</a> כולל 60 אתרים לאוהלים וללא חשמל ב-$10 למבוגר, בהזמנה מראש, והוא נמצא 39 ק\"מ של חצץ מ-State Highway 94. שאלו קודם את חברת ההשכרה, כי חלק מהחברות דורשות אישור לכבישים ארוכים לא סלולים. באזור Te Anau, Takaro Road היה Fangorn Forest ו-Waiau River שימש בתפקיד ה-Anduin. המדריך שלנו לקמפינג ב-Te Anau מכסה איפה ללון בסוף המסלול."
+          ],
+          "tips": [
+            "Twelve Mile Delta: בלי הזמנות",
+            "דלגו על Skippers ברכב שכור",
+            "שאלו לפני החצץ ב-Mavora"
+          ]
+        },
+        {
+          "heading": "קמפינג ועלויות לשניים",
+          "body": [
+            "תקצבו כמה מאות דולרים לסיורים ומעט מאוד לאתרי הקמפינג של DOC. שני מבוגרים משלמים החל מ-$386 על Hobbiton ועל Wētā Workshop יחד. לילה ברוב האתרים שלמעלה עולה $20 עד $48 לשניים, וב-Lake Clearwater משלמים בקופת אמון.",
+            "רוב אתרי הקמפינג האלה בסיסיים, ולכן תכננו מקלחות, ריקון שפכים ומילוי מים ב<a data-guide=\"holiday-parks-new-zealand-guide\">חניוני נופש</a> בדרך. בקיץ הלילות יכולים להתמלא באתרי DOC שמקבלים הזמנות, ו-Twelve Mile Delta לא מקבל הזמנות, ולכן הגיעו עד אמצע אחר הצהריים."
+          ],
+          "tips": [
+            "החל מ-$386 לשני הסיורים",
+            "לילות DOC החל מ-$20 לשניים",
+            "שלבו חניוני נופש בשביל מקלחות"
+          ],
+          "table": {
+            "caption": "מחיר ללילה לשני מבוגרים באתר ללא חשמל אלא אם צוין אחרת, מדפי DOC, Greater Wellington ו-Ashburton District, נקראו ב-23 בדצמבר 2026.",
+            "head": [
+              "אתר קמפינג",
+              "ליד",
+              "עלות לשניים",
+              "הזמנה"
+            ],
+            "rows": [
+              [
+                "Mangawhero",
+                "Ohakune",
+                "$36",
+                "נדרשת"
+              ],
+              [
+                "Mangahuia",
+                "National Park",
+                "$36",
+                "נדרשת"
+              ],
+              [
+                "Kaitoke",
+                "Rivendell",
+                "$24, עם חשמל $48",
+                "אין"
+              ],
+              [
+                "Putangirua Pinnacles",
+                "Dimholt Road",
+                "$20",
+                "נדרשת"
+              ],
+              [
+                "Lake Clearwater",
+                "Edoras",
+                "קופת אמון",
+                "לא צוין"
+              ],
+              [
+                "Twelve Mile Delta",
+                "Queenstown",
+                "$36",
+                "אין"
+              ],
+              [
+                "Mavora Lakes",
+                "Nen Hithoel",
+                "$20",
+                "נדרשת"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "תכנון טיול שר הטבעות שלכם ב-KiwiCamping",
+          "body": [
+            "KiwiCamping ממפה <a data-guide=\"doc-campsites-new-zealand-guide\">אתרי קמפינג של DOC</a>, חניוני נופש, בקתות ותחנות ריקון בשני האיים. שמרו את אתר הקמפינג הקרוב ביותר לכל מיקום, הוסיפו אותם לטיול לפי סדר הנסיעה, והאפליקציה מציגה את המרחק בין כל זוג ותחזית לכל אחד, מה שעוזר לפני ההליכה ב-Mount Sunday.",
+            "האפליקציה אינה מסמנת אתרי צילום, אינה מקבלת הזמנות ואינה עוקבת אחר סגירות, ולכן השאירו פתוחים גם את רשימת המיקומים של DOC ואת Journey Planner של NZTA. זו אפליקציה ל-iPhone."
+          ],
+          "tips": [
+            "שמרו את אתרי הקמפינג לפי הסדר",
+            "תחזית בכל עצירה",
+            "בדקו סגירות ביום עצמו"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "אפשר לבקר ב-Hobbiton בלי סיור?",
+          "לא. Hobbiton Movie Set ליד Matamata פתוח רק לסיורים מודרכים. סיור ה-Signature עולה $130 למבוגר ונמשך כ-2.5 שעות, ולכן הזמינו לפני שאתם נוסעים לשם."
+        ],
+        [
+          "איפה נמצא Edoras בניו זילנד?",
+          "Mount Sunday, בעמק Rangitata ברמות של Canterbury. חנו ב-Hakatere Potts Road, כ-48 ק\"מ מערבית ל-Mount Somers, והלכו בשביל, כ-30 דקות לכל כיוון. כלבים אסורים."
+        ],
+        [
+          "אפשר לראות אתרי שר הטבעות מ-Queenstown?",
+          "כן. האתר של Argonath ב-Kawarau Suspension Bridge, Ford of Bruinen ב-Arrowtown, Twelve Mile Delta וקצה Glenorchy של Lake Wakatipu נמצאים כולם במרחק יום אחד מהעיר."
+        ],
+        [
+          "אילו אתרי שר הטבעות נמצאים ליד Wellington?",
+          "Mount Victoria ליערות של Hobbiton, Harcourt Park לגנים של Isengard, Hutt River ל-Anduin והפארק האזורי Kaitoke ל-Rivendell. Putangirua Pinnacles ב-Wairarapa היה Dimholt Road."
+        ],
+        [
+          "כמה ימים צריך לטיול כביש של שר הטבעות?",
+          "כשבועיים לשני האיים, עם כ-1,830 ק\"מ נסיעה בתוספת סטיות ומעבורת Cook Strait. עם שבוע אחד, בחרו אי אחד."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: אתרי שר הטבעות"
+        },
+        {
+          "label": "Tourism New Zealand: אתרי הצילום של שר הטבעות"
+        },
+        {
+          "label": "DOC: ההיסטוריה של Tongariro National Park"
+        },
+        {
+          "label": "Hobbiton Movie Set: סיור Signature"
+        },
+        {
+          "label": "Wētā Workshop: סיור ב-Wellington"
+        },
+        {
+          "label": "DOC: אתר הקמפינג Mangawhero"
+        },
+        {
+          "label": "DOC: אתר הקמפינג Mangahuia"
+        },
+        {
+          "label": "Greater Wellington: הפארק האזורי Kaitoke"
+        },
+        {
+          "label": "DOC: אתר הקמפינג Putangirua Pinnacles"
+        },
+        {
+          "label": "DOC: שביל Mount Sunday"
+        },
+        {
+          "label": "Ashburton District Council: Lake Camp ו-Clearwater"
+        },
+        {
+          "label": "DOC: אתר הקמפינג Twelve Mile Delta"
+        },
+        {
+          "label": "DOC: אתר הקמפינג Mavora Lakes"
+        },
+        {
+          "label": "Britz: הגבלות כבישים בניו זילנד"
         },
         {
           "label": "ניתוב OSRM על נתוני OpenStreetMap (חושב ב-23 בדצמבר 2026)"

@@ -339,7 +339,9 @@
     "car-hire-new-zealand": "Po rezervácii auta vám <a>aplikácia KiwiCamping</a> ukáže kempy DOC a prázdninové parky pozdĺž trasy, takže budete vedieť, kam každú noc postaviť stan.",
     "esim-sim-card-phone-coverage-new-zealand-camping": "Skôr než signál vypadne, uložte si ďalšie kempy v <a>aplikácii KiwiCamping</a>, kde ich základné údaje zostanú čitateľné bez signálu.",
     "holiday-park-cabins-new-zealand": "Skôr než si rezervujete strechu nad hlavou na noc, <a>aplikácia KiwiCamping</a> ukáže, ktoré prázdninové parky ležia na vašej trase a kde ešte môžete v okolí prenocovať.",
-    "otago-central-rail-trail-camping": "Skôr než naložíte brašne, <a>aplikácia KiwiCamping</a> vám umožní označiť kempy pri zastávke každej noci a vidieť pri každom predpoveď."
+    "otago-central-rail-trail-camping": "Skôr než naložíte brašne, <a>aplikácia KiwiCamping</a> vám umožní označiť kempy pri zastávke každej noci a vidieť pri každom predpoveď.",
+    "queenstown-to-invercargill-drive-guide": "Vyberte si noc v Lumsden, Invercargill alebo Bluff ešte pred odchodom z Queenstown, s <a>aplikáciou KiwiCamping</a>, ktorá ukazuje vzdialenosť medzi nimi.",
+    "lord-of-the-rings-locations-campervan-route": "Uložte si v <a>aplikácii KiwiCamping</a> kemp najbližší ku každej filmovej lokalite a pred odchodom z Auckland ich zoraďte v poradí jazdy."
   },
   "pages": {
     "support": {
@@ -50317,6 +50319,534 @@
         },
         {
           "label": "OSRM, výpočet trasy na údajoch OpenStreetMap (vypočítané 23. decembra 2026)"
+        }
+      ]
+    },
+    "queenstown-to-invercargill-drive-guide": {
+      "title": "Autom z Queenstown do Invercargill 2027: 187 km, autobus a kempovanie",
+      "description": "Z Queenstown do Invercargill je to asi 187 km a 2 hodiny 35 minút autom po State Highway 6. Časy jazdy, autobus za 85 $, bezplatné miesta a ceny v prázdninových parkoch v Invercargill.",
+      "region": "Southland",
+      "imageAlt": "Červená tehlová vodárenská veža v Invercargill s kovovou nádržou a kupolovitou strechou pod ťažkou sivou oblohou, so stromami pri jej päte",
+      "intro": "Z Queenstown do Invercargill je to asi 187 km a 2 hodiny 35 minút autom, celou cestou po State Highway 6. Je to ľahký polovičný deň, takže ak vyrazíte po raňajkách, v prázdninovom parku alebo na nábreží v Bluff môžete byť do polovice popoludnia. V kempervane počítajte s 3 hodinami alebo viac. Autobus stojí 85 $ za dospelého a bezplatné miesta samosprávy po ceste sú v Lumsden, Dipton a Winton.",
+      "sections": [
+        {
+          "heading": "Vzdialenosť a čas jazdy z Queenstown do Invercargill",
+          "body": [
+            "Choďte po State Highway 6: je to najkratšia trasa, asi 187 km, a niet dôvodu ísť inou cestou, pokiaľ si nechcete niekde zámerne zastaviť. Cesta vedie z Queenstown cez Frankton, sleduje Lake Wakatipu do Kingston, prechádza poľnohospodárskou krajinou do Five Rivers a Lumsden a potom na juh cez Dipton a Winton do Invercargill.",
+            "Prvá tretina je pomalá, kľukatá cesta popri jazere a posledné dve tretiny sú otvorené roviny Southland, takže po Kingston sa vám pôjde rýchlejšie. Náš <a data-guide=\"queenstown-to-te-anau-drive-guide\">sprievodca cestou z Queenstown do Te Anau</a> prechádza spoločný úsek do Five Rivers so zastávkami v Kingston a Athol."
+          ],
+          "tips": [
+            "SH6 celou cestou",
+            "V kempervane tri hodiny alebo viac",
+            "Najpomalší úsek je popri jazere"
+          ],
+          "table": {
+            "caption": "Autom zo stredu Queenstown bez zastávok, podľa plánovania trasy OSRM na dátach OpenStreetMap vypočítaného 23. decembra 2026, zaokrúhlené.",
+            "head": [
+              "Miesto",
+              "Z Queenstown",
+              "Čas jazdy"
+            ],
+            "rows": [
+              [
+                "Five Rivers",
+                "94 km",
+                "1 h 15 min"
+              ],
+              [
+                "Lumsden",
+                "107 km",
+                "1 h 25 min"
+              ],
+              [
+                "Dipton",
+                "127 km",
+                "1 h 40 min"
+              ],
+              [
+                "Winton",
+                "156 km",
+                "2 h 5 min"
+              ],
+              [
+                "Invercargill",
+                "187 km",
+                "2 h 35 min"
+              ],
+              [
+                "Bluff",
+                "213 km",
+                "2 h 55 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ktorou cestou ísť: SH6, Gore alebo Te Anau",
+          "body": [
+            "Choďte jedným smerom po State Highway 6 a dlhšie cesty si nechajte na cestu späť, ak máte dni navyše. Cez Gore je to asi 232 km a niečo vyše 3 hodín, oplatí sa to len vtedy, ak máte v pláne Gore alebo cestu na východ.",
+            "Cez Te Anau a po západnom pobreží cez Riverton je to asi 356 km a takmer 5 hodín jazdy, takže je to dvojdňový výlet s nocou v Te Anau, nie skratka. Táto cesta je súčasťou Southern Scenic Route a náš sprievodca kempovaním na Southern Scenic Route popisuje, kde na nej zastaviť. Ak chcete celú východnú stranu South Island späť až do Christchurch, <a data-guide=\"christchurch-to-invercargill-drive-guide\">sprievodca cestou z Christchurch do Invercargill</a> začína tam, kde sa tento výlet končí."
+          ],
+          "tips": [
+            "Gore: 232 km, vyše 3 hodín",
+            "Cez Te Anau: 356 km, dva dni",
+            "SH6 je priama cesta"
+          ]
+        },
+        {
+          "heading": "Lumsden, Dipton a Winton",
+          "body": [
+            "Prerušte jazdu v Lumsden, kúsok za polovicou, a zostáva vám už len 80 km. Je tam verejné WC a priestor na <a data-guide=\"freedom-camping-new-zealand-guide\">voľné kempovanie</a> pri informačnom centre, takže je to jasná voľba na rozcvičenie nôh alebo na prenocovanie, ak ste z Queenstown vyrazili neskoro.",
+            "Dipton a Winton sú ďalšie dve mestá na hlavnej ceste. Winton je asi pol hodiny od Invercargill, takže je to posledná jednoduchá zastávka na jedlo a kávu pred mestom.",
+            "Natankujte v Queenstown alebo Frankton ešte pred odchodom namiesto toho, aby ste sa spoliehali, že nájdete palivo tam, kde ho budete chcieť, a ak ste si práve prevzali prenajaté auto, prečítajte si najprv nášho sprievodcu jazdou vľavo. V zime môžu byť tienisté zákruty pri jazere zľadovatené, preto si v deň cesty pozrite NZTA Journey Planner."
+          ],
+          "tips": [
+            "Lumsden je kúsok za polovicou",
+            "Winton je 30 minút od Invercargill",
+            "Natankujte pred odchodom"
+          ]
+        },
+        {
+          "heading": "Voľné kempovanie medzi Queenstown a Invercargill",
+          "body": [
+            "Lumsden je voľba, ak spíte v stane alebo v aute, pretože jeho zelená zóna pri informačnom centre ich povoľuje popri kempervanoch, až na sedem dní z každých 30. Mestská zóna okolo nej je len pre sebestačné vozidlá, najviac na tri noci z každých 30, takže zaparkujte podľa farby na mape samosprávy. Obe zóny a dĺžku pobytu v každej nájdete v našom sprievodcovi o <a data-guide=\"freedom-camping-lumsden\">voľnom kempovaní v Lumsden</a>.",
+            "Dipton a Winton sú len pre certifikované sebestačné vozidlá s platným osvedčením za oknom, najviac na sedem dní z každých 30. Vo Winton je aj zóna obmedzená na tri noci a na všetkých troch miestach musia byť psy na vodidle. Southland District Council konzultoval nové nariadenie od 20. novembra 2026, takže si po príchode prečítajte tabuľu. Náš sprievodca o <a data-guide=\"freedom-camping-southland-2026\">voľnom kempovaní v Southland</a> uvádza ďalšie miesta v okrese.",
+            "Invercargill je mesto s vlastnou samosprávou, oddelenou od okresu, takže nepredpokladajte, že tam platia tieto pravidlá. Overte si to na samospráve alebo na tabuliach, než prespíte na akomkoľvek mestskom parkovisku, alebo si rezervujte <a data-guide=\"holiday-parks-new-zealand-guide\">prázdninový park</a> a otázku obíďte."
+          ],
+          "tips": [
+            "Lumsden: stany povolené",
+            "Dipton a Winton: len sebestačné vozidlá",
+            "Invercargill má vlastnú samosprávu"
+          ]
+        },
+        {
+          "heading": "Kde kempovať v Invercargill a Bluff",
+          "body": [
+            "Vyberte si Beach Road <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> pre stranu pri pláži, Central City Camping Park, ak chcete ísť do mesta pešo, a Amble On Inn pre pokojný polovidiecky okraj blízko nemocnice. Bluff Camping Ground je voľba, ak sa chcete zobudiť na dne South Island alebo idete na trajekt na Stewart Island.",
+            "Beach Road leží v Sandy Point Domain, asi 1,7 km od Oreti Beach, s miestami s elektrinou aj pre stany, chatkami a <a data-guide=\"camping-wastewater-rubbish-new-zealand\">vypúšťacou stanicou</a>, a v areáli povoľuje zvieratá, ale nie v izbách. Central City Camping Park na 209 Tweed Street je pár stoviek metrov od centra a má 25 miest s elektrinou, miesta pre stany a chatky vrátane jednotiek s vlastnou kúpeľňou. Amble On Inn je asi 10 minút od centra, uvádza, že je priateľský k zvieratám, a má vypúšťaciu stanicu.",
+            "V Bluff má kemp na Gregory Street 17 miest s elektrinou, každé s vlastnou vodou, kuchyňu, sprchy, práčovňu a vypúšťaciu stanicu. Zvieratá vyžadujú povolenie, preto pred príchodom so zvieraťom zavolajte. Je 1,5 km od Stirling Point, kde sa končí State Highway 1."
+          ],
+          "tips": [
+            "Beach Road: blízko Oreti Beach",
+            "Central City: do mesta pešo",
+            "Bluff: 1,5 km od Stirling Point"
+          ],
+          "table": {
+            "caption": "Štandardné ceny miest s elektrinou aj bez nej pre dvoch dospelých z vlastného webu alebo rezervačnej stránky každého prázdninového parku k 23. decembru 2026. Cenu pre svoje dátumy si overte.",
+            "head": [
+              "Prázdninový park",
+              "Miesto s elektrinou pre dvoch",
+              "Miesto bez elektriny alebo pre stan pre dvoch"
+            ],
+            "rows": [
+              [
+                "Central City Camping Park",
+                "45 $",
+                "42 $"
+              ],
+              [
+                "Beach Road Holiday Park",
+                "Od 50 $",
+                "Od 40 $"
+              ],
+              [
+                "Amble On Inn",
+                "Od 55 $",
+                "Od 55 $"
+              ],
+              [
+                "Bluff Camping Ground",
+                "Opýtajte sa v kempe",
+                "Opýtajte sa v kempe"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Z Queenstown do Invercargill autobusom",
+          "body": [
+            "Ak nemáte vozidlo, vyberte autobus: Catch a Bus South premáva po State Highway 6 a za dospelého účtuje 85 $ zo stredu Queenstown do stredu Invercargill, pričom cena sa mení podľa veku a miesta nástupu. Vyzdvihuje cestujúcich na bezpečných a legálnych miestach a v centre Queenstown na zastávke Athol Street.",
+            "Prevádzkovateľ uvádza, že služba často mešká kvôli hustej premávke, preto si po nej nerezervujte tesné spojenie na let alebo trajekt a o každom spojení im povedzte pri rezervácii. Invercargill Airport uvádza spoje Air New Zealand do Christchurch a Auckland, vďaka čomu je užitočnou cestou z Southland, ak idete výlet jedným smerom."
+          ],
+          "tips": [
+            "Cena pre dospelého 85 $",
+            "Zastávka Athol Street v centre",
+            "Nechajte rezervu na meškanie"
+          ]
+        },
+        {
+          "heading": "Čo robiť na druhom konci",
+          "body": [
+            "Invercargill venujte popoludnie a Bluff pol dňa. Červená tehlová vodárenská veža v Invercargill stojí za fotku a Queens Park je miesto na prechádzku. Z mesta je to do Bluff 27 km a asi 20 minút, kde ukazovateľ Stirling Point označuje koniec State Highway 1 a chodníky stúpajú na Motupōhue Bluff Hill k vyhliadkovej plošine.",
+            "Ustrice z Bluff sú v sezóne od marca do augusta, takže mimo týchto mesiacov vyskúšajte modrú tresku. Ak je ďalším cieľom Stewart Island, trajekt odchádza z Bluff a náš <a data-guide=\"rakiura-stewart-island-camping-guide\">sprievodca kempovaním na Rakiura Stewart Island</a> popisuje, čo si vziať. Ak namiesto toho mierite na západ, Riverton a pobrežie Fiordland sú na Southern Scenic Route."
+          ],
+          "tips": [
+            "Vodárenská veža a Queens Park",
+            "Stirling Point v Bluff",
+            "Ustrice od marca do augusta"
+          ]
+        },
+        {
+          "heading": "Plánovanie cesty v KiwiCamping",
+          "body": [
+            "KiwiCamping zobrazuje na mape <a data-guide=\"holiday-parks-new-zealand-guide\">prázdninové parky</a>, kempy, chaty a vypúšťacie stanice v celom Southland. Pridajte do výletu štart v Queenstown, zastávku v Lumsden a nocľah v Invercargill alebo Bluff a ukáže vzdialenosť medzi každou dvojicou a predpoveď pre každú.",
+            "Nesleduje uzávierky ciest ani <a data-guide=\"camping-rules-local-councils-new-zealand\">nariadenia samospráv</a>, preto si v deň cesty pozrite NZTA a tabule. Je to aplikácia pre iPhone."
+          ],
+          "tips": [
+            "Zastávky v poradí jazdy",
+            "Predpoveď pri každej zastávke",
+            "Pravidlá si overte na tabuli"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ako dlho trvá cesta autom z Queenstown do Invercargill?",
+          "Asi 2 hodiny 35 minút autom na 187 km bez zastávok. V kempervane a v lete pri hustej premávke počítajte s 3 hodinami alebo viac."
+        ],
+        [
+          "Ide autobus z Queenstown do Invercargill?",
+          "Áno. Catch a Bus South prevádzkuje po State Highway 6 službu v štýle od dverí k dverám za 85 $ za dospelého zo stredu Queenstown do stredu Invercargill. Rezervujte si vopred."
+        ],
+        [
+          "Dá sa z Queenstown do Invercargill letieť?",
+          "Nie priamo pravidelným spojom Air New Zealand: Invercargill Airport uvádza Christchurch a Auckland. Medzi oboma mestami sa normálne chodí po ceste."
+        ],
+        [
+          "Kde sa dá kempovať v Invercargill?",
+          "Beach Road Holiday Park v Sandy Point, Amble On Inn a Central City Camping Park prijímajú kempervany aj stany. Miesto s elektrinou pre dvoch stojí od 45 $ do 55 $ za noc. Bluff Camping Ground je ďalších 27 km na juh."
+        ],
+        [
+          "Ako ďaleko je Bluff od Queenstown?",
+          "Asi 213 km a necelé 3 hodiny autom, čo je Invercargill plus ďalších 27 km po State Highway 1."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Plánovanie trasy OSRM na dátach OpenStreetMap (vypočítané 23. decembra 2026)"
+        },
+        {
+          "label": "Southland District Council: voľné kempovanie v Lumsden"
+        },
+        {
+          "label": "Southland District Council: voľné kempovanie v Dipton"
+        },
+        {
+          "label": "Southland District Council: voľné kempovanie vo Winton"
+        },
+        {
+          "label": "Southland District Council: miesta na voľné kempovanie"
+        },
+        {
+          "label": "Beach Road Holiday Park"
+        },
+        {
+          "label": "Central City Camping Park"
+        },
+        {
+          "label": "Amble On Inn"
+        },
+        {
+          "label": "Bluff Camping Ground"
+        },
+        {
+          "label": "Catch a Bus South: z Queenstown do Invercargill"
+        },
+        {
+          "label": "Invercargill Airport: informácie o letoch"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "lord-of-the-rings-locations-campervan-route": {
+      "title": "Lokality Pána prsteňov kempervanom 2027: trasa a kempy",
+      "description": "Lokality Pána prsteňov na Novom Zélande kempervanom: Hobbiton, Mordor, Rivendell, Edoras a Glenorchy, jazdné etapy, kempy DOC od 10 $ za dospelého a čo rezervovať.",
+      "region": "Nový Zéland",
+      "imageAlt": "Mount Sunday, skalnatý zlatý kopec v údolí Rangitata, ktorý slúžil ako Edoras, s dlhým holým pohorím za ním",
+      "intro": "Najznámejšie lokality Pána prsteňov môžete stihnúť na jednej ceste kempervanom za asi dva týždne: Hobbiton pri Matamata, Mordor okolo Mount Ruapehu, Rivendell a Isengard pri Wellington, Edoras na Mount Sunday a scenériu pri Queenstown, Glenorchy a Mavora Lakes. Hobbiton a Pelennor Fields vyžadujú prehliadku so sprievodcom. Väčšina ostatných lokalít je na verejnej chránenej pôde, v parkoch alebo na vyhliadkach pri ceste, s lacnými kempmi DOC nablízku.",
+      "sections": [
+        {
+          "heading": "Trasa: lokality Pána prsteňov od severu na juh",
+          "body": [
+            "Choďte ju zo severu na juh, od Auckland po Te Anau, a v strede sa trajektom preplavte z Wellington do Picton. Je to asi 1 830 km jazdy autom bez odbočiek, takmer 25 hodín za volantom, takže počítajte s dvoma týždňami, a s dlhším časom, ak chcete aj chodiť pešo. S kempervanom pridajte čas na každú etapu.",
+            "Málo dní? Zvoľte jeden ostrov. Severný ostrov vám za asi päť dní ponúkne Hobbiton, Mordor a lokality pri Wellington a Južný ostrov za asi týždeň Edoras a horskú scenériu, akú si väčšina ľudí predstavuje. Náš <a data-guide=\"cook-strait-ferry-campervan-guide\">sprievodca trajektom cez Cook Strait pre kempervany</a> sa venuje rezervácii plavby, čo v lete urobte včas."
+          ],
+          "tips": [
+            "Asi 1 830 km plus odbočky",
+            "Dva týždne na oba ostrovy",
+            "Trajekt rezervujte včas"
+          ],
+          "table": {
+            "caption": "Hlavné jazdné etapy autom bez zastávok, z trasovania OSRM na dátach OpenStreetMap vypočítaného 23. decembra 2026, zaokrúhlené. Plavba trajektom nie je zahrnutá.",
+            "head": [
+              "Etapa",
+              "Vzdialenosť",
+              "Čas jazdy",
+              "Čo uvidíte"
+            ],
+            "rows": [
+              [
+                "Auckland – Hobbiton",
+                "165 km",
+                "2 h",
+                "The Shire"
+              ],
+              [
+                "Hobbiton – Ohakune",
+                "242 km",
+                "3 h 15 min",
+                "Mordor a Ithilien"
+              ],
+              [
+                "Ohakune – Kaitoke",
+                "287 km",
+                "3 h 55 min",
+                "Rivendell"
+              ],
+              [
+                "Kaitoke – Wellington",
+                "42 km",
+                "40 min",
+                "Isengard, Mount Victoria"
+              ],
+              [
+                "Picton – Mount Sunday",
+                "488 km",
+                "6 h 45 min",
+                "Edoras"
+              ],
+              [
+                "Mount Sunday – Twizel",
+                "236 km",
+                "3 h 20 min",
+                "Pelennor Fields"
+              ],
+              [
+                "Twizel – Queenstown",
+                "199 km",
+                "2 h 35 min",
+                "Argonath, Arrowtown"
+              ],
+              [
+                "Queenstown – Te Anau",
+                "171 km",
+                "2 h 15 min",
+                "Fangorn, Anduin"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hobbiton a Shire",
+          "body": [
+            "Začnite lokalitou Hobbiton, stálym filmovým pľacom, po ktorom môžete chodiť, a rezervujte ho ako prvý. Je otvorený len prehliadkou so sprievodcom, ktorá odchádza z The Shire's Rest na 501 Buckland Road, Matamata, trvá asi 2,5 hodiny a zahŕňa autobus na pľac. Príďte o 20 minút skôr.",
+            "Prehliadka Signature Tour stojí 130 $ za dospelého, 65 $ pre vek 11 až 17 rokov a 332 $ pre rodinu dvoch dospelých a dvoch mladistvých, pričom deti mladšie ako 11 rokov majú vstup zadarmo, ale lístok aj tak potrebujú. Dvaja dospelí platia 260 $. Rezervujte skôr, než podľa nej naplánujete dni, najmä v lete. Cestu z Auckland s pridaným Waitomo nájdete v našom <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">sprievodcovi cestou z Auckland do Waitomo a Hobbiton</a>."
+          ],
+          "tips": [
+            "Len prehliadky so sprievodcom",
+            "130 $ za dospelého",
+            "Príďte o 20 minút skôr"
+          ]
+        },
+        {
+          "heading": "Mordor a Ithilien okolo Mount Ruapehu",
+          "body": [
+            "Do Mordoru zamierte do Tongariro National Park: Mount Ngāuruhoe upravili digitálne na Mount Doom a lyžiarske areály Whakapapa a Tūkino na Ruapehu zastúpili Emyn Muil a Brány Mordoru. Tawhai Falls, Zakázané jazierko, je asi 10 minút pešo od parkoviska zhruba 4 km od Whakapapa Village. Pri Ohakune slúžila Mangawhero River ako miesto Gollumovho rybolovu v Ithilien, dostanete sa k nej z Ohakune Mountain Road.",
+            "Dobrými základňami sú dva <a data-guide=\"doc-campsites-new-zealand-guide\">kempy DOC</a>, oba za 18 $ za dospelého a 9 $ za dieťa, s povinnou rezerváciou a bez psov. Mangawhero je 2 km od Ohakune na Mountain Road, s 12 miestami, z ktorých 6 prijíma kempervany. Mangahuia je pri hlavnej ceste State Highway 47, 6 km východne od dediny National Park, s 21 miestami, z ktorých 15 prijíma kempervany. Malé miesta idú rýchlo, preto rezervujte pred príchodom.",
+            "Pred jazdou po ceste k lyžiarskemu areálu si prečítajte zmluvu o prenájme: Britz napríklad nepovoľuje svojim kempervanom jazdu po prístupových cestách k lyžiarskym areálom od 1. júna do 31. októbra."
+          ],
+          "tips": [
+            "Ngāuruhoe je Mount Doom",
+            "Rezervujte si Mangawhero alebo Mangahuia",
+            "Bez psov v národnom parku"
+          ]
+        },
+        {
+          "heading": "Rivendell, Isengard a lokality pri Wellington",
+          "body": [
+            "Wellington je najhustejšia zastávka na trase, preto tu zostaňte dve noci. Kaitoke Regional Park, asi 45 minút severne od mesta, bol Rivendell a miesto natáčania je hneď za mostom od parkoviska. Harcourt Park v Upper Hutt sa stal záhradami Isengardu, Hutt River medzi Moonshine a Tōtara Park bola Anduin a les na Mount Victoria, v pešej vzdialenosti od centra mesta, bol miestom, kde sa hobiti skrývali pred Čiernymi jazdcami.",
+            "Kaitoke má tiež kemp, s miestami bez elektriny za 12 $ za dospelého a noc a šiestimi miestami s elektrinou za 24 $. Platí sa v automatoch po príchode, bez rezervácií. Psy sú vítané pod kontrolou a nie je tu <a data-guide=\"camping-wastewater-rubbish-new-zealand\">vypúšťacia stanica</a>. Fanúšikovia filmov chodia aj do Wētā Workshop v Miramar, kde 90-minútová prehliadka stojí online od 63 $.",
+            "Pridajte jeden deň na Putangirua Pinnacles vo Wairarapa, strašidelné veže, ktoré boli Dimholt Road k Cestám mŕtvych. Je to asi dve hodiny jazdy od Wellington a kemp DOC vedľa chránenej oblasti stojí 10 $ za dospelého, rezervuje sa vopred, s 50 miestami bez elektriny. Voda z kohútika tam nie je bezpečná na pitie a nie je vždy pustená, takže si noste vlastnú."
+          ],
+          "tips": [
+            "Kaitoke je Rivendell",
+            "Wētā Workshop od 63 $",
+            "Putangirua vyžaduje vlastnú vodu"
+          ]
+        },
+        {
+          "heading": "Edoras, Pelennor Fields a Južný ostrov",
+          "body": [
+            "Mount Sunday je vrcholom etapy po Južnom ostrove: bol to Edoras a nezostalo z neho nič postavené, len kopec v širokom údolí obklopenom horami. Chodník začína na Hakatere Potts Road, asi 48 km západne od Mount Somers, a má 1,5 km a približne 30 minút jedným smerom. Je klasifikovaný ako stredne náročný a psy sú zakázané. Lake Clearwater v blízkosti má kemping pri lodnej rampe s toaletami, pokladničkou na dôveru a vodou, ktorú treba prevariť, tiež bez psov.",
+            "Pri Twizel sa bitka na Pelennor Fields natáčala na súkromnej pôde, preto choďte na prehliadku rezervovanú v Twizel namiesto hľadania brány. Náš <a data-guide=\"camping-in-twizel\">sprievodca kempovaním v Twizel</a> uvádza miesta na spanie.",
+            "Ak máte pár dní navyše na severe ostrova, Tākaka Hill západne od Nelson bol Chetwood Forest a Jens Hansen v Nelson, zlatník, ktorý vyrobil prstene pre filmy, vystavuje jeden z originálov."
+          ],
+          "tips": [
+            "Zaparkujte a choďte pešo na Mount Sunday",
+            "Pelennor je súkromný: choďte na prehliadku",
+            "Vodu na Lake Clearwater prevarte"
+          ]
+        },
+        {
+          "heading": "Queenstown, Glenorchy a Mavora Lakes",
+          "body": [
+            "Základňu si zriaďte na Twelve Mile Delta, 12 km západne od Queenstown: bol to tábor v Ithilien, kde Sam varí králika, má 100 miest bez elektriny za 18 $ za dospelého a 9 $ za dieťa a rezervácie neprijíma. Psy musia byť na vodítku. Z Queenstown bol Kawarau Suspension Bridge pri Chard Road Argonath, so stĺpmi pridanými počítačom, a Arrowtown má túru k Ford of Bruinen na Arrow River.",
+            "Choďte do Glenorchy za svahmi Mount Earnslaw a na ceste do Paradise za bukovým lesom, ktorý predstavoval Lothlórien, pričom Isengard sa natáčal neďaleko na Dan's Paddock. Náš sprievodca kempovaním z Queenstown do Glenorchy uvádza kempy pozdĺž tej cesty. Povodeň pri brode sa natáčala v Skippers Canyon, na ceste, ktorú prenajaté kempervany, napríklad od Britz, nesmú používať, takže ju vynechajte alebo si vezmite prehliadku.",
+            "Južne od Queenstown boli Mavora Lakes Nen Hithoel a časť odchodu Spoločenstva prsteňa z Lothlórien. <a data-guide=\"doc-campsites-new-zealand-guide\">Kemp DOC</a> má 60 miest pre stany a bez elektriny za 10 $ za dospelého, s rezerváciou vopred, a je 39 km štrkovej cesty od hlavnej cesty State Highway 94. Najprv sa opýtajte svojej požičovne, pretože niektoré vyžadujú povolenie na dlhé nespevnené cesty. Okolo Te Anau bola Takaro Road Fangorn Forest a Waiau River hrala Anduin. Náš sprievodca kempovaním v Te Anau uvádza, kde spať na konci trasy."
+          ],
+          "tips": [
+            "Twelve Mile Delta: bez rezervácií",
+            "Skippers s prenajatým vanom vynechajte",
+            "Pred štrkom na Mavora sa opýtajte"
+          ]
+        },
+        {
+          "heading": "Kempy a náklady pre dvoch",
+          "body": [
+            "Na prehliadky počítajte s niekoľkými stovkami dolárov a na kempy DOC s veľmi málom. Dvaja dospelí zaplatia od 386 $ za Hobbiton a Wētā Workshop spolu. Noc na väčšine uvedených miest stojí pre dvoch 20 $ až 48 $ a pri Lake Clearwater sa platí do pokladničky na dôveru.",
+            "Väčšina týchto kempov je jednoduchá, preto sprchovanie, vypúšťanie odpadu a dopĺňanie vody plánujte v <a data-guide=\"holiday-parks-new-zealand-guide\">prázdninových parkoch</a> po ceste. V lete sa môžu noci zaplniť v kempoch DOC, ktoré prijímajú rezervácie, a Twelve Mile Delta rezervácie neprijíma, takže príďte do polovice popoludnia."
+          ],
+          "tips": [
+            "Od 386 $ za dve prehliadky",
+            "Noci v kempoch DOC od 20 $ pre dvoch",
+            "Na sprchy pridajte prázdninové parky"
+          ],
+          "table": {
+            "caption": "Cena za noc pre dvoch dospelých na mieste bez elektriny, ak nie je uvedené inak, podľa stránok DOC, Greater Wellington a Ashburton District, prečítaných 23. decembra 2026.",
+            "head": [
+              "Kemp",
+              "Pri",
+              "Cena pre dvoch",
+              "Rezervácia"
+            ],
+            "rows": [
+              [
+                "Mangawhero",
+                "Ohakune",
+                "36 $",
+                "Povinná"
+              ],
+              [
+                "Mangahuia",
+                "National Park",
+                "36 $",
+                "Povinná"
+              ],
+              [
+                "Kaitoke",
+                "Rivendell",
+                "24 $, s elektrinou 48 $",
+                "Žiadna"
+              ],
+              [
+                "Putangirua Pinnacles",
+                "Dimholt Road",
+                "20 $",
+                "Povinná"
+              ],
+              [
+                "Lake Clearwater",
+                "Edoras",
+                "Pokladnička na dôveru",
+                "Neuvedená"
+              ],
+              [
+                "Twelve Mile Delta",
+                "Queenstown",
+                "36 $",
+                "Žiadna"
+              ],
+              [
+                "Mavora Lakes",
+                "Nen Hithoel",
+                "20 $",
+                "Povinná"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Plánovanie cesty po lokalitách Pána prsteňov v KiwiCamping",
+          "body": [
+            "KiwiCamping zobrazuje na mape <a data-guide=\"doc-campsites-new-zealand-guide\">kempy DOC</a>, prázdninové parky, chaty a vypúšťacie stanice na oboch ostrovoch. Uložte si najbližší kemp ku každej lokalite, pridajte ich do cesty v poradí jazdy a aplikácia ukáže vzdialenosť medzi každou dvojicou a predpoveď pre každý z nich, čo pomáha pred túrou na Mount Sunday.",
+            "Aplikácia neoznačuje filmové lokality, neprijíma rezervácie ani nesleduje uzávierky, preto majte otvorený aj zoznam lokalít DOC a NZTA Journey Planner. Je to aplikácia pre iPhone."
+          ],
+          "tips": [
+            "Uložte kempy v poradí",
+            "Predpoveď na každej zastávke",
+            "Uzávierky skontrolujte v deň cesty"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Dá sa Hobbiton navštíviť bez prehliadky?",
+          "Nie. Hobbiton Movie Set pri Matamata je otvorený len pre prehliadky so sprievodcom. Prehliadka Signature Tour stojí 130 $ za dospelého a trvá asi 2,5 hodiny, takže rezervujte pred cestou tam."
+        ],
+        [
+          "Kde je Edoras na Novom Zélande?",
+          "Mount Sunday, v údolí Rangitata vo vysočine Canterbury. Zaparkujte na Hakatere Potts Road, asi 48 km západne od Mount Somers, a choďte po chodníku, asi 30 minút jedným smerom. Bez psov."
+        ],
+        [
+          "Dajú sa lokality Pána prsteňov vidieť z Queenstown?",
+          "Áno. Miesto Argonath pri Kawarau Suspension Bridge, Ford of Bruinen pri Arrowtown, Twelve Mile Delta a koniec Lake Wakatipu pri Glenorchy sú všetky na deň cesty od mesta."
+        ],
+        [
+          "Ktoré lokality Pána prsteňov sú pri Wellington?",
+          "Mount Victoria pre hobitie lesy, Harcourt Park pre záhrady Isengardu, Hutt River pre Anduin a Kaitoke Regional Park pre Rivendell. Putangirua Pinnacles vo Wairarapa boli Dimholt Road."
+        ],
+        [
+          "Koľko dní treba na cestu po lokalitách Pána prsteňov?",
+          "Asi dva týždne na oba ostrovy, s približne 1 830 km jazdy plus odbočky a trajektom cez Cook Strait. S jedným týždňom si vyberte jeden ostrov."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: lokality Pána prsteňov"
+        },
+        {
+          "label": "Tourism New Zealand: filmové lokality Pána prsteňov"
+        },
+        {
+          "label": "DOC: história Tongariro National Park"
+        },
+        {
+          "label": "Hobbiton Movie Set: Signature Tour"
+        },
+        {
+          "label": "Wētā Workshop: prehliadka vo Wellington"
+        },
+        {
+          "label": "DOC: kemp Mangawhero"
+        },
+        {
+          "label": "DOC: kemp Mangahuia"
+        },
+        {
+          "label": "Greater Wellington: Kaitoke Regional Park"
+        },
+        {
+          "label": "DOC: kemp Putangirua Pinnacles"
+        },
+        {
+          "label": "DOC: chodník Mount Sunday"
+        },
+        {
+          "label": "Ashburton District Council: Lake Camp a Clearwater"
+        },
+        {
+          "label": "DOC: kemp Twelve Mile Delta"
+        },
+        {
+          "label": "DOC: kemp Mavora Lakes"
+        },
+        {
+          "label": "Britz: cestné obmedzenia na Novom Zélande"
+        },
+        {
+          "label": "Trasovanie OSRM na dátach OpenStreetMap (vypočítané 23. decembra 2026)"
         }
       ]
     }

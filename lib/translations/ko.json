@@ -334,7 +334,9 @@
     "car-hire-new-zealand": "차 예약이 끝나면 <a>KiwiCamping 앱</a>에서 경로상의 DOC 캠핑장과 홀리데이 파크를 볼 수 있어서, 밤마다 텐트를 칠 곳을 알 수 있어요.",
     "esim-sim-card-phone-coverage-new-zealand-camping": "신호가 끊기기 전에 다음 캠핑장을 <a>KiwiCamping 앱</a>에 저장해 두세요. 핵심 정보는 수신이 없어도 읽을 수 있어요.",
     "holiday-park-cabins-new-zealand": "하룻밤 지붕을 예약하기 전에 <a>KiwiCamping 앱</a>에서 경로상 홀리데이 파크와 근처 숙소를 확인하세요.",
-    "otago-central-rail-trail-camping": "자전거 가방을 싸기 전에 <a>KiwiCamping 앱</a>으로 밤마다 멈출 곳 근처 캠핑장을 표시하고, 곳곳의 예보를 확인하세요."
+    "otago-central-rail-trail-camping": "자전거 가방을 싸기 전에 <a>KiwiCamping 앱</a>으로 밤마다 멈출 곳 근처 캠핑장을 표시하고, 곳곳의 예보를 확인하세요.",
+    "queenstown-to-invercargill-drive-guide": "퀸스타운을 떠나기 전에 Lumsden, Invercargill, Bluff에서 보낼 하룻밤을 정하세요. <a>KiwiCamping 앱</a>에서 각 지점 사이의 거리를 볼 수 있어요.",
+    "lord-of-the-rings-locations-campervan-route": "촬영지마다 가장 가까운 캠핑장을 <a>KiwiCamping 앱</a>에 저장하고, 오클랜드를 떠나기 전에 운전 순서대로 정렬하세요."
   },
   "pages": {
     "support": {
@@ -49992,6 +49994,534 @@
         },
         {
           "label": "DOC: St Bathans Domain 캠핑장"
+        },
+        {
+          "label": "OpenStreetMap 데이터 기반 OSRM 경로 계산(2026년 12월 23일 계산)"
+        }
+      ]
+    },
+    "queenstown-to-invercargill-drive-guide": {
+      "title": "퀸스타운에서 Invercargill까지 드라이브 2027: 187 km, 버스·캠핑",
+      "description": "퀸스타운에서 Invercargill까지는 State Highway 6로 약 187 km, 차로 2시간 35분이에요. 운전 시간, $85 버스, 무료 캠핑 자리, Invercargill 홀리데이 파크 요금을 담았어요.",
+      "region": "Southland",
+      "imageAlt": "무거운 회색 하늘 아래 금속 탱크와 돔형 지붕을 얹은 붉은 벽돌의 Invercargill Water Tower, 아래쪽에 나무들",
+      "intro": "퀸스타운에서 Invercargill까지는 약 187 km, 차로 2시간 35분이고 내내 State Highway 6를 달려요. 반나절이면 충분해서 아침을 먹고 출발하면 오후 중반에는 홀리데이 파크나 Bluff 해안가에 도착해요. 캠퍼밴이라면 3시간 이상 잡으세요. 버스는 성인 $85이고, 가는 길의 지자체 무료 사이트는 Lumsden, Dipton, Winton에 있어요.",
+      "sections": [
+        {
+          "heading": "퀸스타운에서 Invercargill까지 거리와 운전 시간",
+          "body": [
+            "State Highway 6를 타세요. 약 187 km로 가장 짧은 길이라서, 일부러 들를 곳이 없다면 다른 길로 갈 이유가 없어요. 도로는 퀸스타운을 떠나 Frankton을 지나 Lake Wakatipu를 따라 Kingston까지 가고, 농지를 가로질러 Five Rivers와 Lumsden에 이른 뒤 Dipton과 Winton을 거쳐 남쪽으로 Invercargill에 들어가요.",
+            "처음 3분의 1은 호숫가의 느리고 굽은 길이고, 나머지 3분의 2는 탁 트인 Southland 평야라서 Kingston 이후에는 속도가 붙어요. <a data-guide=\"queenstown-to-te-anau-drive-guide\">퀸스타운에서 테아나우까지 드라이브 가이드</a>에서 Five Rivers까지 겹치는 구간과 Kingston, Athol 경유지를 다뤄요."
+          ],
+          "tips": [
+            "내내 SH6",
+            "캠퍼밴은 3시간 이상",
+            "호숫가 구간이 가장 느림"
+          ],
+          "table": {
+            "caption": "중간 정차 없이 퀸스타운 중심부에서 차로 이동한 기준이에요. OpenStreetMap 데이터 기반 OSRM 경로 계산, 2026년 12월 23일 계산, 반올림한 값이에요.",
+            "head": [
+              "장소",
+              "퀸스타운에서",
+              "운전 시간"
+            ],
+            "rows": [
+              [
+                "Five Rivers",
+                "94 km",
+                "1시간 15분"
+              ],
+              [
+                "Lumsden",
+                "107 km",
+                "1시간 25분"
+              ],
+              [
+                "Dipton",
+                "127 km",
+                "1시간 40분"
+              ],
+              [
+                "Winton",
+                "156 km",
+                "2시간 5분"
+              ],
+              [
+                "Invercargill",
+                "187 km",
+                "2시간 35분"
+              ],
+              [
+                "Bluff",
+                "213 km",
+                "2시간 55분"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "어느 길로 갈까: SH6, Gore, 테아나우",
+          "body": [
+            "한쪽 방향은 State Highway 6로 달리고, 며칠 여유가 있다면 돌아오는 길에 더 긴 도로를 이용하세요. Gore를 지나는 길은 약 232 km, 3시간 조금 넘게 걸려요. Gore나 동쪽 길이 목적일 때만 갈 만해요.",
+            "테아나우를 지나 Riverton을 거쳐 서쪽 해안으로 내려가는 길은 약 356 km에 운전만 5시간 가까이 걸려요. 지름길이 아니라 테아나우에서 하룻밤 자는 2일 일정이에요. 이 도로는 Southern Scenic Route의 일부이고, Southern Scenic Route 캠핑 가이드에 길가 정차 장소가 나와 있어요. 남섬 동쪽 전체를 따라 크라이스트처치까지 올라가고 싶다면, <a data-guide=\"christchurch-to-invercargill-drive-guide\">크라이스트처치에서 Invercargill까지 드라이브 가이드</a>가 이 여행이 끝나는 곳에서 시작해요."
+          ],
+          "tips": [
+            "Gore 경유: 232 km, 3시간 넘게",
+            "테아나우 경유: 356 km, 2일",
+            "SH6가 직행 도로"
+          ]
+        },
+        {
+          "heading": "Lumsden, Dipton, Winton",
+          "body": [
+            "Lumsden은 중간을 조금 지난 지점이라서 여기서 끊으면 남은 거리가 80 km뿐이에요. 공중화장실과 안내소 옆 <a data-guide=\"freedom-camping-new-zealand-guide\">프리덤 캠핑</a> 구역이 있어서, 다리를 풀거나 퀸스타운을 늦게 떠났을 때 하룻밤 머물기에 알맞은 곳이에요.",
+            "Dipton과 Winton은 고속도로 위의 다음 두 마을이에요. Winton은 Invercargill에서 약 30분 거리라서, 시내에 들어가기 전 식사와 커피를 해결할 마지막 편한 정차지예요.",
+            "연료는 원하는 곳에서 찾을 수 있으리라 기대하지 말고 퀸스타운이나 Frankton에서 가득 채우고 출발하세요. 렌터카를 막 받았다면 좌측 통행 가이드를 먼저 읽어 보세요. 겨울에는 호숫가의 그늘진 커브에 얼음이 남아 있을 수 있으니 당일 NZTA Journey Planner를 확인하세요."
+          ],
+          "tips": [
+            "Lumsden은 중간을 막 지난 곳",
+            "Winton은 Invercargill에서 30분",
+            "출발 전에 주유"
+          ]
+        },
+        {
+          "heading": "퀸스타운과 Invercargill 사이의 무료 캠핑",
+          "body": [
+            "텐트나 차에서 잔다면 Lumsden을 고르세요. 안내소 옆 녹지 구역은 캠퍼밴뿐 아니라 텐트와 차도 허용하고, 30일 중 최대 7일까지 머물 수 있어요. 그 주변 마을 구역은 셀프 컨테인드(자체 화장실과 물탱크를 갖춘 인증) 차량 전용이며 30일 중 최대 3박까지예요. 그러니 지자체 지도의 색깔을 보고 주차하세요. 두 구역과 각각의 체류 가능 기간은 <a data-guide=\"freedom-camping-lumsden\">Lumsden 프리덤 캠핑</a> 가이드를 보세요.",
+            "Dipton과 Winton은 유효한 워런트를 창문에 붙인 인증 셀프 컨테인드 차량만 가능하고, 30일 중 최대 7일까지 머물 수 있어요. Winton에는 3박으로 제한된 구역도 있고, 세 곳 모두 반려견은 목줄을 해야 해요. Southland District Council가 2026년 11월 20일부터 새 조례에 대한 의견 수렴을 진행했으니, 도착하면 표지판을 읽어 보세요. <a data-guide=\"freedom-camping-southland-2026\">Southland 프리덤 캠핑</a> 가이드에 이 지역의 다른 사이트가 정리돼 있어요.",
+            "Invercargill은 Southland District와 별개로 자체 지자체를 둔 도시라서 위 규정이 그대로 적용된다고 생각하면 안 돼요. 시내 주차장에서 자기 전에는 지자체나 표지판으로 확인하거나, <a data-guide=\"holiday-parks-new-zealand-guide\">홀리데이 파크</a>를 예약하고 고민은 건너뛰세요."
+          ],
+          "tips": [
+            "Lumsden: 텐트 가능",
+            "Dipton과 Winton: 셀프 컨테인드만",
+            "Invercargill은 자체 지자체가 있음"
+          ]
+        },
+        {
+          "heading": "Invercargill과 Bluff에서 캠핑할 곳",
+          "body": [
+            "해변 쪽이라면 Beach Road <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, 걸어서 시내에 가려면 Central City Camping Park, 병원과 가까운 한적한 교외 느낌이면 Amble On Inn을 고르세요. 남섬 맨 아래에서 아침을 맞고 싶거나 스튜어트섬 페리를 탄다면 Bluff Camping Ground예요.",
+            "Beach Road는 Oreti Beach에서 약 1.7 km 떨어진 Sandy Point Domain 안에 있고, 전기 사이트와 텐트 사이트, 캐빈, <a data-guide=\"camping-wastewater-rubbish-new-zealand\">덤프 스테이션</a>(오수 처리장)이 있어요. 반려동물은 부지 안에서는 허용하지만 객실에서는 안 돼요. 209 Tweed Street의 Central City Camping Park는 중심가에서 수백 m 거리이고 전기 사이트 25곳, 텐트 사이트, 욕실이 딸린 객실을 포함한 캐빈이 있어요. Amble On Inn은 중심가에서 약 10분 거리이고, 반려동물 친화적이라고 밝히며 덤프 스테이션이 있어요.",
+            "Bluff의 Gregory Street 캠핑장에는 전기 사이트 17곳이 있고 사이트마다 물이 나와요. 주방, 샤워실, 세탁실, 덤프 스테이션도 있어요. 반려동물은 허락을 받아야 하니 데려간다면 도착 전에 전화하세요. State Highway 1이 끝나는 Stirling Point까지는 1.5 km예요."
+          ],
+          "tips": [
+            "Beach Road: Oreti Beach 근처",
+            "Central City: 걸어서 시내로",
+            "Bluff: Stirling Point까지 1.5 km"
+          ],
+          "table": {
+            "caption": "성인 2명 기준 전기 사이트와 전기 없는 사이트의 표준 요금이에요. 2026년 12월 23일 각 홀리데이 파크의 사이트 또는 예약 페이지에서 확인했어요. 날짜별 요금을 꼭 확인하세요.",
+            "head": [
+              "홀리데이 파크",
+              "2인 전기 사이트",
+              "2인 전기 없는 사이트 또는 텐트"
+            ],
+            "rows": [
+              [
+                "Central City Camping Park",
+                "$45",
+                "$42"
+              ],
+              [
+                "Beach Road Holiday Park",
+                "$50부터",
+                "$40부터"
+              ],
+              [
+                "Amble On Inn",
+                "$55부터",
+                "$55부터"
+              ],
+              [
+                "Bluff Camping Ground",
+                "캠핑장에 문의",
+                "캠핑장에 문의"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "퀸스타운에서 Invercargill까지 버스",
+          "body": [
+            "차량이 없다면 버스를 타세요. Catch a Bus South가 State Highway 6를 달리며, 퀸스타운 중심에서 Invercargill 중심까지 성인 $85이고 요금은 나이와 승차 지점에 따라 달라요. 안전하고 합법적인 지점에서 태우고, 퀸스타운 중심에서는 Athol Street 버스 정류장에서 타요.",
+            "운영사는 교통 체증으로 운행이 자주 지연된다고 밝히니, 버스 뒤에 빠듯한 항공편이나 페리 연결을 잡지 마세요. 연결편이 있다면 예약할 때 운영사에 알리세요. Invercargill Airport는 Air New Zealand의 크라이스트처치행과 오클랜드행 노선을 안내하고 있어서, 편도로 여행한다면 Southland를 벗어나는 데 유용해요."
+          ],
+          "tips": [
+            "성인 요금 $85",
+            "중심가 Athol Street 정류장",
+            "지연에 대비해 여유 두기"
+          ]
+        },
+        {
+          "heading": "도착한 뒤에 할 일",
+          "body": [
+            "Invercargill은 오후 한나절, Bluff는 반나절을 잡으세요. Invercargill의 붉은 벽돌 워터 타워는 사진 찍기 좋고, 산책은 Queens Park가 좋아요. 시내에서 Bluff까지는 27 km, 약 20분이에요. Bluff에는 State Highway 1의 끝을 알리는 Stirling Point 표지판이 있고, Motupōhue Bluff Hill에는 전망대로 오르는 트랙이 있어요.",
+            "Bluff 굴은 3월부터 8월까지가 제철이니 그 외 달에는 블루 코드를 드세요. 스튜어트섬이 다음 목적지라면 페리는 Bluff에서 출발하고, <a data-guide=\"rakiura-stewart-island-camping-guide\">Rakiura 스튜어트섬 캠핑 가이드</a>에 챙겨 갈 것이 나와 있어요. 대신 서쪽으로 간다면 Riverton과 피오르드랜드 해안이 Southern Scenic Route에 있어요."
+          ],
+          "tips": [
+            "워터 타워와 Queens Park",
+            "Bluff의 Stirling Point",
+            "굴은 3월부터 8월"
+          ]
+        },
+        {
+          "heading": "KiwiCamping으로 드라이브 계획하기",
+          "body": [
+            "KiwiCamping은 Southland 전역의 <a data-guide=\"holiday-parks-new-zealand-guide\">홀리데이 파크</a>, 캠핑장, 산장, 덤프 스테이션을 지도에 보여 줘요. 퀸스타운 출발지, Lumsden 경유지, Invercargill이나 Bluff 숙박지를 여행에 추가하면 각 구간의 거리와 지점별 일기예보를 볼 수 있어요.",
+            "도로 폐쇄나 <a data-guide=\"camping-rules-local-councils-new-zealand\">지자체 조례</a>는 추적하지 않으니 당일 NZTA와 표지판을 확인하세요. iPhone 앱이에요."
+          ],
+          "tips": [
+            "운전 순서대로 경유지",
+            "경유지별 일기예보",
+            "규칙은 표지판으로 확인"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "퀸스타운에서 Invercargill까지 운전하면 얼마나 걸리나요?",
+          "중간 정차 없이 187 km를 차로 약 2시간 35분 걸려요. 캠퍼밴이나 여름 교통량에서는 3시간 이상 잡으세요."
+        ],
+        [
+          "퀸스타운에서 Invercargill까지 가는 버스가 있나요?",
+          "네. Catch a Bus South가 State Highway 6에서 도어 투 도어 방식에 가까운 서비스를 운행하고, 퀸스타운 중심에서 Invercargill 중심까지 성인 $85예요. 미리 예약하세요."
+        ],
+        [
+          "퀸스타운에서 Invercargill까지 비행기로 갈 수 있나요?",
+          "Air New Zealand 정기편으로는 직항이 없어요. Invercargill Airport가 안내하는 노선은 크라이스트처치와 오클랜드예요. 두 곳 사이는 보통 도로로 이동해요."
+        ],
+        [
+          "Invercargill에서 어디서 캠핑할 수 있나요?",
+          "Sandy Point의 Beach Road Holiday Park, Amble On Inn, Central City Camping Park 모두 캠퍼밴과 텐트를 받아요. 2인 전기 사이트는 1박 $45부터 $55까지예요. Bluff Camping Ground는 여기서 남쪽으로 27 km 더 가야 해요."
+        ],
+        [
+          "퀸스타운에서 Bluff까지 얼마나 먼가요?",
+          "약 213 km이고 차로 3시간이 채 안 걸려요. Invercargill까지 가고 State Highway 1로 27 km를 더 가는 거리예요."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap 데이터 기반 OSRM 경로 계산(2026년 12월 23일 계산)"
+        },
+        {
+          "label": "Southland District Council: Lumsden 프리덤 캠핑"
+        },
+        {
+          "label": "Southland District Council: Dipton 프리덤 캠핑"
+        },
+        {
+          "label": "Southland District Council: Winton 프리덤 캠핑"
+        },
+        {
+          "label": "Southland District Council: 프리덤 캠핑 장소"
+        },
+        {
+          "label": "Beach Road Holiday Park"
+        },
+        {
+          "label": "Central City Camping Park"
+        },
+        {
+          "label": "Amble On Inn"
+        },
+        {
+          "label": "Bluff Camping Ground"
+        },
+        {
+          "label": "Catch a Bus South: 퀸스타운에서 Invercargill까지"
+        },
+        {
+          "label": "Invercargill Airport: 항공편 정보"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "lord-of-the-rings-locations-campervan-route": {
+      "title": "반지의 제왕 촬영지 캠핑카 여행 2027: 루트와 캠핑장",
+      "description": "캠퍼밴으로 가는 뉴질랜드 반지의 제왕 촬영지예요. Hobbiton, 모르도르, 리븐델, 에도라스, Glenorchy, 구간별 운전, 뉴질랜드 자연보호부(DOC) 캠핑장 성인 1인 $10부터, 예약할 곳을 담았어요.",
+      "region": "뉴질랜드",
+      "imageAlt": "Rangitata 계곡에 있는 바위투성이 황금빛 언덕 Mount Sunday, 에도라스로 쓰였고 뒤로 긴 민둥산 산맥이 이어져요",
+      "intro": "반지의 제왕 촬영지 가운데 이름난 곳은 약 2주 캠퍼밴 여행 한 번으로 둘러볼 수 있어요. Matamata 근처 Hobbiton, Mount Ruapehu 일대의 모르도르, 웰링턴 근처 리븐델과 아이센가드, Mount Sunday의 에도라스, 퀸스타운, Glenorchy, Mavora Lakes 풍경이에요. Hobbiton과 펠렌노르 평원은 투어가 필요해요. 나머지 대부분은 공공 보전지, 공원, 도로변 전망대에 있고 가까이에 저렴한 DOC 캠핑장이 있어요.",
+      "sections": [
+        {
+          "heading": "루트: 북에서 남으로 이어지는 반지의 제왕 촬영지",
+          "body": [
+            "오클랜드에서 테아나우까지 북에서 남으로 달리고, 중간에 웰링턴에서 픽턴까지 페리를 타요. 곁길을 빼고 승용차로 약 1,830 km이고 운전만 25시간 가까이 걸려요. 그래서 2주를 잡고, 걷고 싶다면 더 길게 잡으세요. 캠퍼밴이라면 구간마다 시간을 더하세요.",
+            "일정이 짧다면? 섬 하나만 도세요. 북섬은 약 5일이면 Hobbiton, 모르도르, 웰링턴 명소를 볼 수 있고, 남섬은 약 1주일이면 에도라스와 많은 사람이 떠올리는 산악 풍경을 볼 수 있어요. 해협을 건너는 페리 예약은 <a data-guide=\"cook-strait-ferry-campervan-guide\">Cook Strait 페리 캠퍼밴 가이드</a>를 참고하세요. 여름에는 일찍 예약하세요."
+          ],
+          "tips": [
+            "곁길 별도 약 1,830 km",
+            "두 섬 모두 2주",
+            "페리는 일찍 예약"
+          ],
+          "table": {
+            "caption": "경유 없이 승용차로 달린 주요 구간이에요. OpenStreetMap 데이터 기반 OSRM 경로 계산으로 2026년 12월 23일에 구했고 대략적인 값이에요. 페리 이동은 포함하지 않았어요.",
+            "head": [
+              "구간",
+              "거리",
+              "운전 시간",
+              "볼거리"
+            ],
+            "rows": [
+              [
+                "오클랜드–Hobbiton",
+                "165 km",
+                "2시간",
+                "샤이어"
+              ],
+              [
+                "Hobbiton–Ohakune",
+                "242 km",
+                "3시간 15분",
+                "모르도르와 이실리엔"
+              ],
+              [
+                "Ohakune–Kaitoke",
+                "287 km",
+                "3시간 55분",
+                "리븐델"
+              ],
+              [
+                "Kaitoke–웰링턴",
+                "42 km",
+                "40분",
+                "아이센가드, Mount Victoria"
+              ],
+              [
+                "픽턴–Mount Sunday",
+                "488 km",
+                "6시간 45분",
+                "에도라스"
+              ],
+              [
+                "Mount Sunday–Twizel",
+                "236 km",
+                "3시간 20분",
+                "펠렌노르 평원"
+              ],
+              [
+                "Twizel–퀸스타운",
+                "199 km",
+                "2시간 35분",
+                "아르고나스, Arrowtown"
+              ],
+              [
+                "퀸스타운–테아나우",
+                "171 km",
+                "2시간 15분",
+                "팡곤, 안두인강"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hobbiton과 샤이어",
+          "body": [
+            "Hobbiton에서 시작하세요. 걸어서 돌아볼 수 있는 상설 세트이고, 가장 먼저 예약하세요. 가이드 투어로만 입장할 수 있어요. 투어는 501 Buckland Road, Matamata의 The Shire's Rest에서 출발하고 약 2.5시간 걸리며 세트까지 가는 버스가 포함돼요. 20분 일찍 도착하세요.",
+            "Signature Tour는 성인 $130이에요. 11세부터 17세까지는 $65이고, 성인 2명과 청소년 2명 가족은 $332예요. 11세 미만은 무료지만 티켓이 필요해요. 성인 2명은 $260예요. 특히 여름에는 이 투어에 맞춰 일정을 짜기 전에 먼저 예약하세요. Waitomo를 더한 오클랜드발 드라이브는 <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">오클랜드에서 Waitomo, Hobbiton까지 드라이브 가이드</a>를 참고하세요."
+          ],
+          "tips": [
+            "가이드 투어로만 입장",
+            "성인 $130",
+            "20분 일찍 도착"
+          ]
+        },
+        {
+          "heading": "Mount Ruapehu 일대의 모르도르와 이실리엔",
+          "body": [
+            "모르도르를 보려면 Tongariro 국립공원으로 가세요. Mount Ngāuruhoe를 디지털로 손봐 운명의 산을 만들었고, Ruapehu의 Whakapapa 스키장과 Tūkino 스키장은 에민 무일과 모르도르의 검은 문 역할을 했어요. 금지된 연못으로 나온 Tawhai Falls는 Whakapapa Village에서 약 4 km 떨어진 주차장에서 걸어서 약 10분이에요. Ohakune 근처에서는 Mangawhero River가 이실리엔에서 골룸이 낚시하는 장면에 쓰였고, Ohakune Mountain Road에서 갈 수 있어요.",
+            "<a data-guide=\"doc-campsites-new-zealand-guide\">DOC 캠핑장</a> 두 곳이 거점으로 좋아요. 둘 다 성인 $18, 어린이 $9이고 예약이 필요하며 반려견은 안 돼요. Mangawhero는 Ohakune에서 2 km, Mountain Road에 있고 12개 사이트 중 6개가 캠퍼밴을 받아요. Mangahuia는 State Highway 47에서 들어가고 National Park 마을에서 동쪽으로 6 km이며, 21개 사이트 중 15개가 캠퍼밴을 받아요. 작은 사이트는 금방 차니 도착 전에 예약하세요.",
+            "스키장 진입로로 올라가기 전에 대여 계약서를 읽어 보세요. 예를 들어 Britz는 6월 1일부터 10월 31일까지 캠퍼밴의 스키장 진입 도로 주행을 허용하지 않아요."
+          ],
+          "tips": [
+            "Ngāuruhoe가 운명의 산",
+            "Mangawhero나 Mangahuia 예약",
+            "국립공원 반려견 불가"
+          ]
+        },
+        {
+          "heading": "리븐델, 아이센가드, 웰링턴 촬영지",
+          "body": [
+            "웰링턴은 루트에서 촬영지가 가장 빽빽한 곳이라 2박을 잡으세요. 도심에서 북쪽으로 차로 약 45분 거리의 Kaitoke 광역공원이 리븐델이었고, 촬영지는 주차장에서 다리를 건너면 바로예요. Upper Hutt의 Harcourt Park는 아이센가드의 정원이 됐고, Moonshine과 Tōtara Park 사이의 Hutt River는 안두인강이었어요. 도심에서 걸어갈 수 있는 Mount Victoria의 숲은 호빗들이 나즈굴을 피해 숨은 곳이에요.",
+            "Kaitoke에는 캠핑장도 있어요. 전기 없는 사이트는 성인 1박 $12, 전기 사이트 6곳은 $24이고, 도착해서 기계로 결제하며 예약은 받지 않아요. 반려견은 통제 가능한 상태라면 환영하고, <a data-guide=\"camping-wastewater-rubbish-new-zealand\">덤프 스테이션</a>(오수 처리장)은 없어요. 영화 팬들은 Miramar의 Wētā Workshop도 찾는데, 90분 투어가 온라인으로 $63부터예요.",
+            "Wairarapa의 Putangirua Pinnacles도 하루 더 잡으세요. 죽은 자의 길로 이어지는 딤홀트 길로 나온 으스스한 뾰족바위예요. 웰링턴에서 차로 약 2시간이고, 보호구역 옆 DOC 캠핑장은 성인 $10이며 사전 예약이 필요하고 전기 없는 사이트가 50곳 있어요. 그곳 수돗물은 마실 수 없고 항상 나오지도 않으니 마실 물을 챙겨 가세요."
+          ],
+          "tips": [
+            "Kaitoke가 리븐델",
+            "Wētā Workshop $63부터",
+            "Putangirua는 마실 물 지참"
+          ]
+        },
+        {
+          "heading": "에도라스, 펠렌노르 평원, 남섬",
+          "body": [
+            "Mount Sunday는 남섬 구간의 하이라이트예요. 에도라스였던 곳이고 세트는 남아 있지 않아요. 산들이 둘러싼 넓은 계곡에 언덕만 있어요. 트랙은 Mount Somers에서 서쪽으로 약 48 km 떨어진 Hakatere Potts Road에서 시작하고, 편도 1.5 km에 약 30분이에요. 난이도는 보통이고 반려견은 안 돼요. 근처 Lake Clearwater에는 보트 램프 가까이에 화장실과 무인 요금함이 있는 캠핑장이 있어요. 물은 끓여 마셔야 하고 반려견은 역시 안 돼요.",
+            "Twizel 근처의 펠렌노르 평원 전투 장면은 사유지에서 촬영했어요. 입구를 찾아다니는 대신 Twizel에서 예약한 투어로 가세요. 잘 곳은 <a data-guide=\"camping-in-twizel\">Twizel 캠핑 가이드</a>를 참고하세요.",
+            "남섬 북단에서 며칠 더 쓸 수 있다면, 넬슨 서쪽의 Tākaka Hill은 체트우드 숲이었어요. 영화 반지를 만든 금세공사 넬슨의 Jens Hansen에는 원본 반지 하나가 전시돼 있어요."
+          ],
+          "tips": [
+            "Mount Sunday는 주차 후 도보",
+            "Pelennor는 사유지: 투어 이용",
+            "Lake Clearwater는 물 끓이기"
+          ]
+        },
+        {
+          "heading": "퀸스타운, Glenorchy, Mavora Lakes",
+          "body": [
+            "거점은 퀸스타운에서 서쪽으로 12 km 떨어진 Twelve Mile Delta예요. 샘이 토끼를 요리하는 이실리엔 야영지였고, 전기 없는 사이트 100곳이 성인 $18, 어린이 $9이며 예약은 받지 않아요. 반려견은 목줄을 해야 해요. 퀸스타운에서 Chard Road에 있는 Kawarau Suspension Bridge는 컴퓨터로 기둥을 더한 아르고나스였고, Arrowtown에는 Arrow River의 브루이넨 여울로 가는 산책로가 있어요.",
+            "Glenorchy까지 달려 Mount Earnslaw 산자락과, Paradise로 가는 길에서 로슬로리엔을 대신한 너도밤나무 숲을 보세요. 근처 Dan's Paddock에서는 아이센가드를 촬영했어요. 그 길가의 캠핑장은 퀸스타운에서 Glenorchy까지 캠핑 가이드를 참고하세요. 여울의 홍수 장면은 Skippers Canyon에서 촬영했는데, Britz 같은 대여 캠퍼밴은 이 도로를 이용하지 못할 수 있으니 가지 말거나 투어를 이용하세요.",
+            "퀸스타운 남쪽의 Mavora Lakes는 넨 히소엘이었고, 반지 원정대가 로슬로리엔을 떠나는 장면 일부를 찍은 곳이에요. <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 캠핑장</a>에는 텐트와 전기 없는 사이트 60곳이 있고 성인 $10이며 사전 예약해요. State Highway 94에서 자갈길로 39 km예요. 긴 비포장도로는 허가가 필요한 업체가 있으니 먼저 대여 회사에 물어보세요. 테아나우 일대에서는 Takaro Road가 팡곤 숲이었고 Waiau River가 안두인강을 맡았어요. 루트 끝에서 잘 곳은 테아나우 캠핑 가이드를 참고하세요."
+          ],
+          "tips": [
+            "Twelve Mile Delta: 예약 불가",
+            "대여 밴이라면 Skippers 건너뛰기",
+            "Mavora 자갈길은 미리 문의"
+          ]
+        },
+        {
+          "heading": "캠핑장과 2인 비용",
+          "body": [
+            "투어에는 수백 달러를 잡고 DOC 캠핑장에는 아주 적게 잡으세요. Hobbiton과 Wētā Workshop을 함께 가면 성인 2명이 $386부터예요. 위 사이트 대부분의 1박은 2명 기준 $20에서 $48까지고, Lake Clearwater는 무인 요금함이에요.",
+            "대부분 기본 시설만 있는 캠핑장이라 샤워, 오수 비우기, 물 채우기는 가는 길의 <a data-guide=\"holiday-parks-new-zealand-guide\">홀리데이 파크</a>에서 해결하도록 계획하세요. 예약을 받는 DOC 사이트는 여름 밤에 찰 수 있고 Twelve Mile Delta는 예약을 받지 않으니 오후 중반까지 도착하세요."
+          ],
+          "tips": [
+            "투어 2개에 $386부터",
+            "DOC 1박 2명 $20부터",
+            "샤워는 홀리데이 파크로"
+          ],
+          "table": {
+            "caption": "별도 표기가 없으면 전기 없는 사이트에 성인 2명이 묵는 1박 요금이에요. DOC, Greater Wellington, Ashburton District 페이지를 2026년 12월 23일에 확인했어요.",
+            "head": [
+              "캠핑장",
+              "가까운 곳",
+              "2인 비용",
+              "예약"
+            ],
+            "rows": [
+              [
+                "Mangawhero",
+                "Ohakune",
+                "$36",
+                "필수"
+              ],
+              [
+                "Mangahuia",
+                "National Park",
+                "$36",
+                "필수"
+              ],
+              [
+                "Kaitoke",
+                "리븐델",
+                "$24, 전기 사이트 $48",
+                "없음"
+              ],
+              [
+                "Putangirua Pinnacles",
+                "딤홀트 길",
+                "$20",
+                "필수"
+              ],
+              [
+                "Lake Clearwater",
+                "에도라스",
+                "무인 요금함",
+                "표기 없음"
+              ],
+              [
+                "Twelve Mile Delta",
+                "퀸스타운",
+                "$36",
+                "없음"
+              ],
+              [
+                "Mavora Lakes",
+                "넨 히소엘",
+                "$20",
+                "필수"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "KiwiCamping으로 반지의 제왕 여행 계획하기",
+          "body": [
+            "KiwiCamping은 두 섬의 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 캠핑장</a>, 홀리데이 파크, 산장, 덤프 스테이션을 지도에 보여 줘요. 촬영지마다 가장 가까운 캠핑장을 저장하고 운전 순서대로 여행에 추가하면 각 구간 사이 거리와 경유지별 일기예보를 확인할 수 있어요. Mount Sunday를 걷기 전에 도움이 돼요.",
+            "앱은 촬영지를 표시하거나 예약을 받거나 폐쇄 정보를 추적하지 않아요. 그러니 DOC 촬영지 목록과 NZTA의 Journey Planner도 함께 열어 두세요. iPhone 앱이에요."
+          ],
+          "tips": [
+            "캠핑장을 순서대로 저장",
+            "경유지마다 일기예보",
+            "당일 폐쇄 확인"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "투어 없이 Hobbiton에 갈 수 있나요?",
+          "아니요. Matamata 근처 Hobbiton Movie Set은 가이드 투어로만 입장해요. Signature Tour는 약 2.5시간에 성인 $130이니, 가기 전에 예약하세요."
+        ],
+        [
+          "에도라스는 뉴질랜드 어디에 있나요?",
+          "Canterbury 고원 지대 Rangitata 계곡의 Mount Sunday예요. Mount Somers에서 서쪽으로 약 48 km 떨어진 Hakatere Potts Road에 주차하고 트랙을 걸어가세요. 편도 약 30분이고 반려견은 안 돼요."
+        ],
+        [
+          "퀸스타운에서 반지의 제왕 촬영지를 볼 수 있나요?",
+          "네. Kawarau Suspension Bridge의 아르고나스 촬영지, Arrowtown의 브루이넨 여울, Twelve Mile Delta, Lake Wakatipu의 Glenorchy 쪽 끝이 모두 시내에서 하루 안에 다녀올 수 있어요."
+        ],
+        [
+          "웰링턴 근처 촬영지는 어디인가요?",
+          "Hobbiton 숲은 Mount Victoria, 아이센가드 정원은 Harcourt Park, 안두인강은 Hutt River, 리븐델은 Kaitoke 광역공원이에요. Wairarapa의 Putangirua Pinnacles는 딤홀트 길이었어요."
+        ],
+        [
+          "반지의 제왕 로드트립은 며칠이 필요한가요?",
+          "두 섬이면 약 2주예요. 운전은 곁길 별도 약 1,830 km이고 Cook Strait 페리도 타요. 1주일이라면 섬 하나를 고르세요."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: 반지의 제왕 촬영지"
+        },
+        {
+          "label": "Tourism New Zealand: 반지의 제왕 촬영지"
+        },
+        {
+          "label": "DOC: Tongariro 국립공원 역사"
+        },
+        {
+          "label": "Hobbiton Movie Set: Signature Tour"
+        },
+        {
+          "label": "Wētā Workshop: 웰링턴 투어"
+        },
+        {
+          "label": "DOC: Mangawhero 캠핑장"
+        },
+        {
+          "label": "DOC: Mangahuia 캠핑장"
+        },
+        {
+          "label": "Greater Wellington: Kaitoke 광역공원"
+        },
+        {
+          "label": "DOC: Putangirua Pinnacles 캠핑장"
+        },
+        {
+          "label": "DOC: Mount Sunday 트랙"
+        },
+        {
+          "label": "Ashburton District Council: Lake Camp와 Clearwater"
+        },
+        {
+          "label": "DOC: Twelve Mile Delta 캠핑장"
+        },
+        {
+          "label": "DOC: Mavora Lakes 캠핑장"
+        },
+        {
+          "label": "Britz: 뉴질랜드 도로 제한"
         },
         {
           "label": "OpenStreetMap 데이터 기반 OSRM 경로 계산(2026년 12월 23일 계산)"

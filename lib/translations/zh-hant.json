@@ -334,7 +334,9 @@
     "car-hire-new-zealand": "訂好車之後，<a>KiwiCamping App</a> 會顯示路線沿途的 DOC 營地和度假營地，每晚帳篷搭在哪裡就心裡有數。",
     "esim-sim-card-phone-coverage-new-zealand-camping": "訊號消失前，先把接下來的營地存進 <a>KiwiCamping App</a>，核心資料沒有訊號也看得到。",
     "holiday-park-cabins-new-zealand": "訂有屋頂的住宿之前，用 <a>KiwiCamping App</a> 看看路線上有哪些度假營地，附近還有什麼住宿可以選。",
-    "otago-central-rail-trail-camping": "裝上馱包前，用 <a>KiwiCamping App</a> 標出每晚停靠點附近的營地，並查看每一處的天氣預報。"
+    "otago-central-rail-trail-camping": "裝上馱包前，用 <a>KiwiCamping App</a> 標出每晚停靠點附近的營地，並查看每一處的天氣預報。",
+    "queenstown-to-invercargill-drive-guide": "離開皇后鎮前，先決定要在 Lumsden、因弗卡吉爾或 Bluff 住哪一晚，用 <a>KiwiCamping App</a> 查看各點之間的距離。",
+    "lord-of-the-rings-locations-campervan-route": "出發離開奧克蘭前，先在 <a>KiwiCamping App</a> 存好每個拍攝地點最近的營地，並依開車順序排好。"
   },
   "pages": {
     "support": {
@@ -50046,6 +50048,534 @@
         },
         {
           "label": "DOC：St Bathans Domain 營地"
+        },
+        {
+          "label": "OSRM 路線規劃，使用 OpenStreetMap 資料（2026 年 12 月 23 日計算）"
+        }
+      ]
+    },
+    "queenstown-to-invercargill-drive-guide": {
+      "title": "皇后鎮到因弗卡吉爾自駕 2027：187 公里、巴士與露營",
+      "description": "皇后鎮到因弗卡吉爾走 State Highway 6，約 187 公里，開車約 2 小時 35 分。內含各段車程時間、$85 紐幣的巴士、免費營地和因弗卡吉爾度假營地價格。",
+      "region": "南地",
+      "imageAlt": "灰沉沉的天空下，因弗卡吉爾的紅磚水塔，頂著金屬水箱和圓頂，塔下有樹木",
+      "intro": "皇后鎮到因弗卡吉爾約 187 公里，開車約 2 小時 35 分，全程都走 State Highway 6。這趟半天就能到，吃完早餐再出發，下午三四點前就能抵達度假營地或 Bluff 的海濱。開露營車的話，請抓 3 小時以上。巴士成人票 $85 紐幣，沿途地方議會的免費營地在 Lumsden、Dipton 和 Winton。",
+      "sections": [
+        {
+          "heading": "皇后鎮到因弗卡吉爾的距離與車程",
+          "body": [
+            "走 State Highway 6：全長約 187 公里，是最短的路線，除非特地想去別的地方，否則不必繞路。這條路從皇后鎮出發，經過 Frankton，沿著 Lake Wakatipu 開到 Kingston，再穿過農地到 Five Rivers 和 Lumsden，接著往南經過 Dipton 和 Winton，進入因弗卡吉爾。",
+            "前三分之一是緩慢又彎曲的湖畔公路，後三分之二是開闊的南地平原，所以過了 Kingston 之後速度會快很多。我們的<a data-guide=\"queenstown-to-te-anau-drive-guide\">皇后鎮到蒂阿瑙自駕指南</a>介紹了到 Five Rivers 這段共用路段，也有 Kingston 和 Athol 的停靠點。"
+          ],
+          "tips": [
+            "全程走 SH6",
+            "開露營車要 3 小時以上",
+            "湖邊那段最慢"
+          ],
+          "table": {
+            "caption": "從皇后鎮市中心開車、中途不停靠的數據，來自 OpenStreetMap 資料上的 OSRM 路線規劃，2026 年 12 月 23 日計算，數字為概數。",
+            "head": [
+              "地點",
+              "距皇后鎮",
+              "車程"
+            ],
+            "rows": [
+              [
+                "Five Rivers",
+                "94 公里",
+                "1 小時 15 分"
+              ],
+              [
+                "Lumsden",
+                "107 公里",
+                "1 小時 25 分"
+              ],
+              [
+                "Dipton",
+                "127 公里",
+                "1 小時 40 分"
+              ],
+              [
+                "Winton",
+                "156 公里",
+                "2 小時 5 分"
+              ],
+              [
+                "因弗卡吉爾",
+                "187 公里",
+                "2 小時 35 分"
+              ],
+              [
+                "Bluff",
+                "213 公里",
+                "2 小時 55 分"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "怎麼開：SH6、Gore 或蒂阿瑙",
+          "body": [
+            "單程走 State Highway 6 就好，如果時間充裕，比較長的路線留到回程再走。經過 Gore 約 232 公里，車程略多於 3 小時，只有在你本來就要去 Gore 或往東的方向時才值得。",
+            "經蒂阿瑙再沿西海岸經 Riverton 南下，約 356 公里，開車接近 5 小時，所以是兩天的行程，要在蒂阿瑙住一晚，不是捷徑。這條路屬於 Southern Scenic Route，我們的 Southern Scenic Route 露營指南介紹了沿途可以停靠的地方。如果想沿著南島東側一路回到基督城，<a data-guide=\"christchurch-to-invercargill-drive-guide\">基督城到因弗卡吉爾自駕指南</a>就從這趟行程的終點開始。"
+          ],
+          "tips": [
+            "經 Gore：232 公里，3 小時多",
+            "經蒂阿瑙：356 公里，兩天",
+            "SH6 是直達的路"
+          ]
+        },
+        {
+          "heading": "Lumsden、Dipton 和 Winton",
+          "body": [
+            "在 Lumsden 停一下，剛好過了一半多一點，後面只剩 80 公里。這裡有公廁，遊客中心旁有<a data-guide=\"freedom-camping-new-zealand-guide\">自由露營</a>區，下車伸展一下筋骨很方便，如果離開皇后鎮比較晚，也可以直接在這裡過夜。",
+            "Dipton 和 Winton 是公路上接下來的兩個小鎮。Winton 離因弗卡吉爾約半小時車程，是進城前最後一個方便吃東西、喝咖啡的地方。",
+            "出發前在皇后鎮或 Frankton 先把油加滿，不要指望想加油的地方剛好有加油站。如果剛取車，先看我們的靠左行駛指南。冬天湖邊背陰的彎道可能結冰，當天請查紐西蘭交通局（NZTA）的 Journey Planner。"
+          ],
+          "tips": [
+            "Lumsden 剛好過了一半",
+            "Winton 離因弗卡吉爾 30 分鐘",
+            "出發前先加滿油"
+          ]
+        },
+        {
+          "heading": "皇后鎮到因弗卡吉爾之間的免費露營",
+          "body": [
+            "睡帳篷或睡車上的話，選 Lumsden，因為遊客中心旁的綠色區域除了露營車，也允許帳篷和車宿，任意 30 天內最多可住 7 天。周圍的鎮區只限自給自足的車輛，任意 30 天內最多住 3 晚，所以請照地方議會地圖上的顏色選位置。兩個區域的規定和各自可以住多久，請看我們的<a data-guide=\"freedom-camping-lumsden\">Lumsden 自由露營</a>指南。",
+            "Dipton 和 Winton 只限有自給自足認證的車輛，車窗上要有效的認證標章，任意 30 天內最多可住 7 天。Winton 另有一區限住 3 晚，三處都規定狗要繫上牽繩。Southland District Council 從 2026 年 11 月 20 日起就一項新法規徵求意見，所以到了現場請看告示牌。我們的<a data-guide=\"freedom-camping-southland-2026\">南地自由露營</a>指南整理了這個地區的其他營地。",
+            "因弗卡吉爾是有自己市議會的城市，不屬於上述地區，所以別以為那些規定在這裡也適用。要在市區任何停車場過夜之前，先向市議會確認或看告示牌，或者乾脆訂一間<a data-guide=\"holiday-parks-new-zealand-guide\">度假營地</a>，就不用煩惱這個問題。"
+          ],
+          "tips": [
+            "Lumsden：帳篷可以",
+            "Dipton 和 Winton：只限自給自足",
+            "因弗卡吉爾有自己的市議會"
+          ]
+        },
+        {
+          "heading": "因弗卡吉爾和 Bluff 的露營地點",
+          "body": [
+            "想靠近海邊，選 Beach Road <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>；想走路進市區，選 Central City Camping Park；想要靠近醫院、安靜的半郊區環境，選 Amble On Inn。想在南島最南端醒來，或要搭船去史都華島，就選 Bluff Camping Ground。",
+            "Beach Road 位在 Sandy Point Domain 內，離 Oreti Beach 約 1.7 公里，有有電營位、帳篷營位、小木屋和<a data-guide=\"camping-wastewater-rubbish-new-zealand\">排污站</a>，營區內可以帶寵物，但房內不行。Central City Camping Park 位在 209 Tweed Street，離市中心幾百公尺，有 25 個有電營位、帳篷營位和小木屋，其中包括附衛浴的房型。Amble On Inn 離市中心約 10 分鐘車程，自稱歡迎動物，有排污站。",
+            "在 Bluff，Gregory Street 上的營地有 17 個有電營位，每個營位都有自己的水源，另有廚房、淋浴間、洗衣間和排污站。寵物需要事先取得同意，帶寵物的話請在抵達前先打電話。這裡離 Stirling Point 1.5 公里，State Highway 1 就在 Stirling Point 結束。"
+          ],
+          "tips": [
+            "Beach Road：靠近 Oreti Beach",
+            "Central City：走路到市區",
+            "Bluff：離 Stirling Point 1.5 公里"
+          ],
+          "table": {
+            "caption": "兩位成人的標準有電與無電營位價格，資料來自各營地自己的網站或訂位頁面，日期為 2026 年 12 月 23 日。實際價格請依你的日期確認。",
+            "head": [
+              "營地",
+              "兩人有電營位",
+              "兩人無電營位或帳篷"
+            ],
+            "rows": [
+              [
+                "Central City Camping Park",
+                "$45 紐幣",
+                "$42 紐幣"
+              ],
+              [
+                "Beach Road Holiday Park",
+                "$50 紐幣起",
+                "$40 紐幣起"
+              ],
+              [
+                "Amble On Inn",
+                "$55 紐幣起",
+                "$55 紐幣起"
+              ],
+              [
+                "Bluff Camping Ground",
+                "請洽營地",
+                "請洽營地"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "皇后鎮到因弗卡吉爾搭巴士",
+          "body": [
+            "沒有車的話可以搭巴士：Catch a Bus South 走 State Highway 6，從皇后鎮市中心到因弗卡吉爾市中心，成人票 $85 紐幣，票價依年齡和上車地點而異。巴士在安全合法的地點上下客，在皇后鎮市中心則是在 Athol Street 的巴士站上車。",
+            "業者表示車流量大時常會誤點，所以不要訂時間太趕的班機或渡輪接駁，訂位時也要告訴業者你有哪些接駁。Invercargill Airport 列出 Air New Zealand 飛往基督城和奧克蘭的班次，如果你是單程走這趟路，這是離開南地的方便選擇。"
+          ],
+          "tips": [
+            "成人票 $85 紐幣",
+            "市中心的 Athol Street 站",
+            "預留誤點的緩衝時間"
+          ]
+        },
+        {
+          "heading": "終點可以做什麼",
+          "body": [
+            "因弗卡吉爾留一個下午，Bluff 留半天。因弗卡吉爾的紅磚水塔很值得拍照，Queens Park 適合散步。從市區到 Bluff 是 27 公里，約 20 分鐘，那裡的 Stirling Point 路標標示 State Highway 1 的終點，步道也可以爬上 Motupōhue Bluff Hill 的觀景台。",
+            "Bluff 生蠔的產季是 3 月至 8 月，這幾個月以外，可以改吃藍鱈。接下來如果要去史都華島，渡輪從 Bluff 出發，我們的<a data-guide=\"rakiura-stewart-island-camping-guide\">Rakiura 史都華島露營指南</a>介紹了要帶什麼過去。如果是往西走，Riverton 和 Fiordland 海岸都在 Southern Scenic Route 上。"
+          ],
+          "tips": [
+            "水塔與 Queens Park",
+            "Bluff 的 Stirling Point",
+            "生蠔 3 月至 8 月"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 規劃這趟路",
+          "body": [
+            "KiwiCamping 的地圖涵蓋南地各地的<a data-guide=\"holiday-parks-new-zealand-guide\">度假營地</a>、營地、山屋和排污站。把皇后鎮的起點、Lumsden 的停靠點和因弗卡吉爾或 Bluff 的住宿加進行程，就能看到每兩站之間的距離，以及每一站的天氣預報。",
+            "App 不會追蹤封路或<a data-guide=\"camping-rules-local-councils-new-zealand\">地方議會的露營規定</a>，所以當天請查 NZTA 並看現場告示牌。這是一款 iPhone App。"
+          ],
+          "tips": [
+            "依行駛順序排列停靠點",
+            "每一站的天氣預報",
+            "規定以告示牌為準"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "皇后鎮開車到因弗卡吉爾要多久？",
+          "187 公里，中途不停靠的話，約 2 小時 35 分。開露營車或遇到夏季車多時，請抓 3 小時以上。"
+        ],
+        [
+          "皇后鎮到因弗卡吉爾有巴士嗎？",
+          "有。Catch a Bus South 走 State Highway 6，提供類似到府接送的服務，從皇后鎮市中心到因弗卡吉爾市中心，成人票 $85 紐幣。請先訂位。"
+        ],
+        [
+          "皇后鎮可以直接飛因弗卡吉爾嗎？",
+          "沒有 Air New Zealand 的定期直飛航班：Invercargill Airport 列出的是飛基督城和奧克蘭的班次。兩地之間一般都是開車。"
+        ],
+        [
+          "因弗卡吉爾哪裡可以露營？",
+          "Sandy Point 的 Beach Road Holiday Park、Amble On Inn 和 Central City Camping Park 都收露營車和帳篷。兩人有電營位每晚 $45 紐幣至 $55 紐幣。Bluff Camping Ground 在往南再 27 公里處。"
+        ],
+        [
+          "Bluff 離皇后鎮多遠？",
+          "約 213 公里，開車不到 3 小時，也就是到因弗卡吉爾，再沿 State Highway 1 多開 27 公里。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM 路線規劃，使用 OpenStreetMap 資料（2026 年 12 月 23 日計算）"
+        },
+        {
+          "label": "Southland District Council：Lumsden 自由露營"
+        },
+        {
+          "label": "Southland District Council：Dipton 自由露營"
+        },
+        {
+          "label": "Southland District Council：Winton 自由露營"
+        },
+        {
+          "label": "Southland District Council：自由露營地點"
+        },
+        {
+          "label": "Beach Road Holiday Park"
+        },
+        {
+          "label": "Central City Camping Park"
+        },
+        {
+          "label": "Amble On Inn"
+        },
+        {
+          "label": "Bluff Camping Ground"
+        },
+        {
+          "label": "Catch a Bus South：皇后鎮到因弗卡吉爾"
+        },
+        {
+          "label": "Invercargill Airport：航班資訊"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "lord-of-the-rings-locations-campervan-route": {
+      "title": "魔戒場景露營車之旅 2027：路線與營地",
+      "description": "紐西蘭魔戒場景露營車之旅：Hobbiton、Mordor、Rivendell、Edoras 和 Glenorchy，各段車程、成人每人 $10 紐幣起的 DOC 營地，以及該預訂什麼。",
+      "region": "紐西蘭",
+      "imageAlt": "Mount Sunday，Rangitata 山谷裡一座岩石金黃色的山丘，曾作為 Edoras，後方是綿長光禿的山脈",
+      "intro": "一趟約兩週的露營車旅行，就能走完最有名的魔戒場景：Matamata 附近的 Hobbiton、Mount Ruapehu 一帶的 Mordor、威靈頓附近的 Rivendell 和 Isengard、Mount Sunday 的 Edoras，還有皇后鎮、Glenorchy 和 Mavora Lakes 的風景。Hobbiton 和 Pelennor Fields 需要參加導覽。其他多半位在公共保育用地、公園或路邊觀景點，附近都有便宜的 DOC 營地。",
+      "sections": [
+        {
+          "heading": "路線：魔戒場景由北到南",
+          "body": [
+            "建議由北往南開，從奧克蘭到蒂阿瑙，中途從威靈頓搭渡輪到皮克頓。單純開車約 1,830 公里，還沒算支線，將近 25 小時，所以要留兩週，想健行的話更要多留幾天。開露營車的話，每一段路都要多抓些時間。",
+            "天數不夠？只跑一座島就好。北島用大約五天就能看完 Hobbiton、Mordor 和威靈頓的場景，南島用大約一週，就能看到多數人心目中的 Edoras 和群山風景。訂渡輪的方式請看<a data-guide=\"cook-strait-ferry-campervan-guide\">庫克海峽渡輪露營車指南</a>，夏季要早點訂。"
+          ],
+          "tips": [
+            "約 1,830 公里，另加支線",
+            "兩座島要兩週",
+            "早點訂渡輪"
+          ],
+          "table": {
+            "caption": "主要路段的小客車不停留車程，資料來自 OSRM 路線規劃與 OpenStreetMap 資料，2026 年 12 月 23 日計算，數字為約略值。不含渡輪航程。",
+            "head": [
+              "路段",
+              "距離",
+              "車程",
+              "看點"
+            ],
+            "rows": [
+              [
+                "Auckland - Hobbiton",
+                "165 公里",
+                "2 小時",
+                "The Shire"
+              ],
+              [
+                "Hobbiton - Ohakune",
+                "242 公里",
+                "3 小時 15 分",
+                "Mordor 與 Ithilien"
+              ],
+              [
+                "Ohakune - Kaitoke",
+                "287 公里",
+                "3 小時 55 分",
+                "Rivendell"
+              ],
+              [
+                "Kaitoke - Wellington",
+                "42 公里",
+                "40 分鐘",
+                "Isengard、Mount Victoria"
+              ],
+              [
+                "Picton - Mount Sunday",
+                "488 公里",
+                "6 小時 45 分",
+                "Edoras"
+              ],
+              [
+                "Mount Sunday - Twizel",
+                "236 公里",
+                "3 小時 20 分",
+                "Pelennor Fields"
+              ],
+              [
+                "Twizel - Queenstown",
+                "199 公里",
+                "2 小時 35 分",
+                "Argonath、Arrowtown"
+              ],
+              [
+                "Queenstown - Te Anau",
+                "171 公里",
+                "2 小時 15 分",
+                "Fangorn、Anduin"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hobbiton 與 The Shire",
+          "body": [
+            "第一站是 Hobbiton，這是一座永久保留、可以走進去參觀的布景，要最先訂。這裡只開放導覽行程，從 501 Buckland Road, Matamata 的 The Shire's Rest 出發，約 2.5 小時，包含前往布景的巴士。請提早 20 分鐘抵達。",
+            "Signature Tour 成人 $130 紐幣；青少年（11 至 17 歲）每人 $65 紐幣；兩位成人加兩位青少年的家庭票 $332 紐幣；未滿 11 歲免費，但仍然需要票。兩位成人合計 $260 紐幣。要先訂好，再安排其他天數，夏季尤其如此。從奧克蘭開過來、順便加上 Waitomo 的路線，請看<a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">奧克蘭到 Waitomo 和 Hobbiton 自駕指南</a>。"
+          ],
+          "tips": [
+            "只有導覽行程",
+            "成人每人 $130 紐幣",
+            "提早 20 分鐘抵達"
+          ]
+        },
+        {
+          "heading": "Mount Ruapehu 一帶的 Mordor 與 Ithilien",
+          "body": [
+            "要看 Mordor 就到 Tongariro National Park：Mount Ngāuruhoe 經過數位修改，變成 Mount Doom，Ruapehu 上的 Whakapapa 和 Tūkino 滑雪場則充當 Emyn Muil 和 Gates of Mordor。Tawhai Falls，也就是 Forbidden Pool，從一處停車場步行約 10 分鐘可到，停車場距離 Whakapapa Village 約 4 公里。Ohakune 附近的 Mangawhero River 是 Gollum 在 Ithilien 抓魚的場景，從 Ohakune Mountain Road 前往。",
+            "有兩個 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 營地</a>很適合當據點，都是成人每人 $18 紐幣，兒童每人 $9 紐幣，需要預訂，不可帶狗。Mangawhero 在 Mountain Road 上，離 Ohakune 2 公里，有 12 個營位，其中 6 個可以停露營車。Mangahuia 在 State Highway 47 旁，位於 National Park 村東邊 6 公里，有 21 個營位，其中 15 個可以停露營車。小營地很快就滿，抵達前先訂好。",
+            "開上滑雪場道路前，先看租車合約：以 Britz 來說，6 月 1 日至 10 月 31 日不准露營車開上滑雪場的進場道路。"
+          ],
+          "tips": [
+            "Ngāuruhoe 就是 Mount Doom",
+            "預訂 Mangawhero 或 Mangahuia",
+            "國家公園內不可帶狗"
+          ]
+        },
+        {
+          "heading": "Rivendell、Isengard 和威靈頓的場景",
+          "body": [
+            "威靈頓是整條路線上場景最密集的一站，建議住兩晚。市區北邊約 45 分鐘車程的 Kaitoke 區域公園是 Rivendell，拍攝地點就在停車場過橋之後。Upper Hutt 的 Harcourt Park 成了 Isengard 的花園，Moonshine 和 Tōtara Park 之間的 Hutt River 是 Anduin，從市中心走路就能到的 Mount Victoria 森林，則是哈比人躲避黑騎士的地方。",
+            "Kaitoke 也有營地，無電營位成人每晚 $12 紐幣，另有六個有電營位，每晚 $24 紐幣，抵達後在機器付費，不接受預訂。可以帶狗，但要管好，營地沒有<a data-guide=\"camping-wastewater-rubbish-new-zealand\">排污站</a>。電影迷也會去 Miramar 的 Wētā Workshop，90 分鐘的導覽線上購票 $63 紐幣起。",
+            "可以多留一天去 Wairarapa 的 Putangirua Pinnacles，這些詭異的石柱就是通往 Paths of the Dead 的 Dimholt Road。從威靈頓開車約兩小時，保護區旁的 DOC 營地成人每人 $10 紐幣，需事先預訂，有 50 個無電營位。營地的水龍頭水不能直接喝，也不一定有水，要自備飲用水。"
+          ],
+          "tips": [
+            "Kaitoke 就是 Rivendell",
+            "Wētā Workshop $63 紐幣起",
+            "Putangirua 要自備水"
+          ]
+        },
+        {
+          "heading": "Edoras、Pelennor Fields 和南島",
+          "body": [
+            "Mount Sunday 是南島這段的重頭戲：這裡就是 Edoras，當年搭的布景一件都沒留下，只剩一座山丘立在群山環繞的寬廣山谷裡。步道起點在 Hakatere Potts Road，位於 Mount Somers 以西約 48 公里，單程 1.5 公里，約 30 分鐘。難度屬中等，不可帶狗。附近的 Lake Clearwater 有一處露營地，在船隻下水坡道旁，有廁所和誠信箱，水必須煮沸才能喝，同樣不可帶狗。",
+            "Twizel 附近的 Pelennor Fields 戰役是在私人土地上拍的，所以與其自己找大門，不如參加在 Twizel 預訂的導覽。住宿地點請看我們的<a data-guide=\"camping-in-twizel\">Twizel 露營指南</a>。",
+            "如果在南島北端還有多餘的天數，尼爾森以西的 Tākaka Hill 是 Chetwood Forest，而尼爾森的金匠 Jens Hansen 為電影打造了那些戒指，店裡還展示其中一枚原版。"
+          ],
+          "tips": [
+            "Mount Sunday 停好車再健行",
+            "Pelennor 是私人土地：參加導覽",
+            "Lake Clearwater 的水要煮沸"
+          ]
+        },
+        {
+          "heading": "Queenstown、Glenorchy 和 Mavora Lakes",
+          "body": [
+            "建議以 Twelve Mile Delta 為據點，位於 Queenstown 以西 12 公里：這裡是 Sam 煮兔肉的 Ithilien 營地，有 100 個無電營位，成人每人 $18 紐幣，兒童每人 $9 紐幣，不接受預訂。狗要繫繩。從 Queenstown 出發，Chard Road 旁的 Kawarau Suspension Bridge 是 Argonath，石柱是電腦後製加上去的，Arrowtown 則有步道通往 Arrow River 上的 Ford of Bruinen。",
+            "開到 Glenorchy，可以看到 Mount Earnslaw 的山坡，往 Paradise 的路上有山毛櫸森林，就是 Lothlórien 的取景處，附近的 Dan's Paddock 則是 Isengard 的拍攝地。這條路沿線的營地，請看我們的 Queenstown 到 Glenorchy 露營指南。渡口洪水的場景是在 Skippers Canyon 拍的，這條路租賃露營車（例如 Britz）可能不准走，所以不要自己開，或改參加導覽。",
+            "Queenstown 以南的 Mavora Lakes 是 Nen Hithoel，也是魔戒遠征隊離開 Lothlórien 的部分場景。<a data-guide=\"doc-campsites-new-zealand-guide\">DOC 營地</a>有 60 個帳篷與無電營位，成人每人 $10 紐幣，需事先預訂，從 State Highway 94 進去要走 39 公里碎石路。先問租車公司，因為有些公司走長段未鋪柏油的路需要許可。蒂阿瑙一帶，Takaro Road 是 Fangorn Forest，Waiau River 則扮演 Anduin。路線終點該住哪裡，請看我們的蒂阿瑙露營指南。"
+          ],
+          "tips": [
+            "Twelve Mile Delta：不接受預訂",
+            "租車別開 Skippers",
+            "走 Mavora 碎石路前先問"
+          ]
+        },
+        {
+          "heading": "兩人的營地與費用",
+          "body": [
+            "導覽行程要預留幾百紐幣，DOC 營地的花費則很少。兩位成人參加 Hobbiton 和 Wētā Workshop，合計 $386 紐幣起。上面大部分營地兩人一晚約 $20 紐幣至 $48 紐幣，Lake Clearwater 則是投誠信箱付費。",
+            "這些營地大多設施簡單，淋浴、排放汙水和補水，建議安排在沿途的<a data-guide=\"holiday-parks-new-zealand-guide\">度假營地</a>。夏季接受預訂的 DOC 營地可能客滿，Twelve Mile Delta 不接受預訂，所以請在午後早些時候抵達。"
+          ],
+          "tips": [
+            "兩個導覽 $386 紐幣起",
+            "DOC 兩人一晚 $20 紐幣起",
+            "穿插度假營地洗澡"
+          ],
+          "table": {
+            "caption": "除非另有註明，價格為兩位成人住無電營位的每晚費用，資料來自 DOC、Greater Wellington 和 Ashburton District 的網頁，2026 年 12 月 23 日查閱。",
+            "head": [
+              "營地",
+              "附近",
+              "兩人費用",
+              "預訂"
+            ],
+            "rows": [
+              [
+                "Mangawhero",
+                "Ohakune",
+                "$36 紐幣",
+                "需要"
+              ],
+              [
+                "Mangahuia",
+                "National Park",
+                "$36 紐幣",
+                "需要"
+              ],
+              [
+                "Kaitoke",
+                "Rivendell",
+                "$24 紐幣，有電營位 $48 紐幣",
+                "不接受預訂"
+              ],
+              [
+                "Putangirua Pinnacles",
+                "Dimholt Road",
+                "$20 紐幣",
+                "需要"
+              ],
+              [
+                "Lake Clearwater",
+                "Edoras",
+                "誠信箱",
+                "未註明"
+              ],
+              [
+                "Twelve Mile Delta",
+                "Queenstown",
+                "$36 紐幣",
+                "不接受預訂"
+              ],
+              [
+                "Mavora Lakes",
+                "Nen Hithoel",
+                "$20 紐幣",
+                "需要"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "在 KiwiCamping 規劃魔戒之旅",
+          "body": [
+            "KiwiCamping 標出兩座島上的 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 營地</a>、度假營地、山屋和排污站。把每個場景最近的營地存起來，依開車順序加進行程，就會顯示每兩站之間的距離和各站的天氣預報，去 Mount Sunday 健行前很有用。",
+            "App 不標示電影拍攝地點、不接受預訂，也不追蹤封閉狀況，所以也要同時開著 DOC 的地點清單和紐西蘭交通局（NZTA）的 Journey Planner。這是 iPhone App。"
+          ],
+          "tips": [
+            "依順序存好營地",
+            "每一站的天氣預報",
+            "當天確認是否封閉"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "不參加導覽可以參觀 Hobbiton 嗎？",
+          "不行。Matamata 附近的 Hobbiton Movie Set 只開放導覽行程。Signature Tour 約 2.5 小時，成人 $130 紐幣，所以開車過去前要先訂好。"
+        ],
+        [
+          "Edoras 在紐西蘭哪裡？",
+          "在 Mount Sunday，位於坎特伯里高地的 Rangitata 山谷。把車停在 Hakatere Potts Road，位於 Mount Somers 以西約 48 公里，再沿步道走，單程約 30 分鐘。不可帶狗。"
+        ],
+        [
+          "從 Queenstown 出發能看到魔戒場景嗎？",
+          "可以。Kawarau Suspension Bridge 的 Argonath 場景、Arrowtown 的 Ford of Bruinen、Twelve Mile Delta，以及 Lake Wakatipu 靠 Glenorchy 的一端，從鎮上出發一天內都到得了。"
+        ],
+        [
+          "威靈頓附近有哪些魔戒場景？",
+          "Mount Victoria 是 Hobbiton 的森林，Harcourt Park 是 Isengard 的花園，Hutt River 是 Anduin，Kaitoke 區域公園是 Rivendell。Wairarapa 的 Putangirua Pinnacles 則是 Dimholt Road。"
+        ],
+        [
+          "魔戒自駕旅行需要幾天？",
+          "兩座島約需兩週，開車約 1,830 公里，另加支線和一趟庫克海峽渡輪。如果只有一週，就選一座島。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC：魔戒拍攝地點"
+        },
+        {
+          "label": "Tourism New Zealand：魔戒拍攝地點"
+        },
+        {
+          "label": "DOC：Tongariro National Park 的歷史"
+        },
+        {
+          "label": "Hobbiton Movie Set：Signature Tour"
+        },
+        {
+          "label": "Wētā Workshop：威靈頓導覽"
+        },
+        {
+          "label": "DOC：Mangawhero 營地"
+        },
+        {
+          "label": "DOC：Mangahuia 營地"
+        },
+        {
+          "label": "Greater Wellington：Kaitoke 區域公園"
+        },
+        {
+          "label": "DOC：Putangirua Pinnacles 營地"
+        },
+        {
+          "label": "DOC：Mount Sunday 步道"
+        },
+        {
+          "label": "Ashburton District Council：Lake Camp 與 Clearwater"
+        },
+        {
+          "label": "DOC：Twelve Mile Delta 營地"
+        },
+        {
+          "label": "DOC：Mavora Lakes 營地"
+        },
+        {
+          "label": "Britz：紐西蘭道路限制"
         },
         {
           "label": "OSRM 路線規劃，使用 OpenStreetMap 資料（2026 年 12 月 23 日計算）"

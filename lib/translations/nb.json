@@ -334,7 +334,9 @@
     "car-hire-new-zealand": "Når bilen er bestilt, viser <a>appen KiwiCamping</a> DOC-campingplasser og ferieparker langs ruta, så du vet hvor teltet skal stå hver natt.",
     "esim-sim-card-phone-coverage-new-zealand-camping": "Før signalet forsvinner, lagre de neste campene i <a>appen KiwiCamping</a>, der viktig stedsinformasjon er lesbar uten dekning.",
     "holiday-park-cabins-new-zealand": "Før du bestiller tak over hodet for natten, viser <a>appen KiwiCamping</a> hvilke ferieparker som ligger langs ruta og hva annet du kan bo på i nærheten.",
-    "otago-central-rail-trail-camping": "Før du laster sykkelvesken, lar <a>KiwiCamping-appen</a> deg markere campingplassene nær hver natts stopp og se værmeldingen for hver av dem."
+    "otago-central-rail-trail-camping": "Før du laster sykkelvesken, lar <a>KiwiCamping-appen</a> deg markere campingplassene nær hver natts stopp og se værmeldingen for hver av dem.",
+    "queenstown-to-invercargill-drive-guide": "Velg en natt i Lumsden, Invercargill eller Bluff før du forlater Queenstown, med <a>appen KiwiCamping</a> som viser avstanden mellom dem.",
+    "lord-of-the-rings-locations-campervan-route": "Lagre campingplassen nærmest hvert filmsted i <a>KiwiCamping-appen</a> og legg dem i kjørerekkefølge før du forlater Auckland."
   },
   "pages": {
     "support": {
@@ -50046,6 +50048,534 @@
         },
         {
           "label": "DOC: St Bathans Domain-campingplassen"
+        },
+        {
+          "label": "OSRM-ruteberegning på OpenStreetMap-data (beregnet 23. desember 2026)"
+        }
+      ]
+    },
+    "queenstown-to-invercargill-drive-guide": {
+      "title": "Queenstown–Invercargill med bil 2027: 187 km, buss og camping",
+      "description": "Fra Queenstown til Invercargill er det omtrent 187 km og 2 timer og 35 minutter med bil på State Highway 6. Kjøretider, bussen til 85 NZD, gratis plasser og priser på ferieparker i Invercargill.",
+      "region": "Southland",
+      "imageAlt": "Det røde vanntårnet i teglstein i Invercargill, med metalltank og kuppelformet topp under en tung grå himmel, og trær ved foten",
+      "intro": "Fra Queenstown til Invercargill er det omtrent 187 km og 2 timer og 35 minutter med bil, hele veien ned State Highway 6. Det er en lett halvdagstur, så kjører du etter frokost, kan du være på en feriepark eller ved havnefronten i Bluff midt på ettermiddagen. I bobil bør du regne med 3 timer eller mer. Bussen koster 85 NZD for en voksen, og de kommunale gratisplassene underveis ligger i Lumsden, Dipton og Winton.",
+      "sections": [
+        {
+          "heading": "Avstand og kjøretid fra Queenstown til Invercargill",
+          "body": [
+            "Kjør State Highway 6: det er den korteste ruten med omtrent 187 km, og det er ingen grunn til å velge en annen vei med mindre du vil se et bestemt sted. Veien går ut av Queenstown forbi Frankton, følger Lake Wakatipu til Kingston, krysser jordbruksland til Five Rivers og Lumsden, og går så sørover gjennom Dipton og Winton inn til Invercargill.",
+            "Første tredjedel er langsom, svingete vei langs innsjøen, og de to siste tredjedelene går over åpne sletter i Southland, så du kommer raskere frem etter Kingston. Vår <a data-guide=\"queenstown-to-te-anau-drive-guide\">guide til kjøreturen fra Queenstown til Te Anau</a> tar for seg den felles strekningen til Five Rivers, med stoppene Kingston og Athol."
+          ],
+          "tips": [
+            "SH6 hele veien",
+            "Tre timer eller mer i bobil",
+            "Tregest langs innsjøen"
+          ],
+          "table": {
+            "caption": "Med bil fra sentrum av Queenstown uten stopp, fra ruteberegning med OSRM på OpenStreetMap-data beregnet 23. desember 2026, avrundet.",
+            "head": [
+              "Sted",
+              "Fra Queenstown",
+              "Kjøretid"
+            ],
+            "rows": [
+              [
+                "Five Rivers",
+                "94 km",
+                "1 t 15 min"
+              ],
+              [
+                "Lumsden",
+                "107 km",
+                "1 t 25 min"
+              ],
+              [
+                "Dipton",
+                "127 km",
+                "1 t 40 min"
+              ],
+              [
+                "Winton",
+                "156 km",
+                "2 t 5 min"
+              ],
+              [
+                "Invercargill",
+                "187 km",
+                "2 t 35 min"
+              ],
+              [
+                "Bluff",
+                "213 km",
+                "2 t 55 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hvilken vei du skal kjøre: SH6, Gore eller Te Anau",
+          "body": [
+            "Kjør State Highway 6 én vei, og ta de lengre veiene på tilbaketuren hvis du har dager til overs. Via Gore er det omtrent 232 km og litt over 3 timer, og det lønner seg bare hvis Gore eller veien østover er planen.",
+            "Via Te Anau og ned langs vestkysten via Riverton er det omtrent 356 km og nesten 5 timer kjøring, så det er en todagers tur med en natt i Te Anau, ikke en snarvei. Den veien er en del av Southern Scenic Route, og vår guide til camping langs Southern Scenic Route forteller hvor du kan stoppe underveis. Vil du ta hele østsiden av Sørøya helt opp til Christchurch, starter <a data-guide=\"christchurch-to-invercargill-drive-guide\">guiden til kjøreturen fra Christchurch til Invercargill</a> der denne turen slutter."
+          ],
+          "tips": [
+            "Gore: 232 km, over 3 timer",
+            "Via Te Anau: 356 km, to dager",
+            "SH6 er den direkte veien"
+          ]
+        },
+        {
+          "heading": "Lumsden, Dipton og Winton",
+          "body": [
+            "Del opp turen i Lumsden, litt forbi halvveis, så har du bare 80 km igjen. Der finnes offentlige toaletter og et område for <a data-guide=\"freedom-camping-new-zealand-guide\">freedom camping</a> ved informasjonssenteret, som er et naturlig sted å strekke bena eller overnatte hvis du dro sent fra Queenstown.",
+            "Dipton og Winton er de to neste tettstedene langs veien. Winton ligger omtrent en halv time fra Invercargill, så det er det siste enkle stedet å stoppe for mat og kaffe før byen.",
+            "Fyll tanken i Queenstown eller Frankton før du kjører, i stedet for å regne med å finne drivstoff der du vil ha det, og har du nettopp hentet en leiebil, les guiden vår om venstrekjøring først. Om vinteren kan skyggefulle svinger ved innsjøen ha is, så sjekk Journey Planner fra NZTA samme dag."
+          ],
+          "tips": [
+            "Lumsden ligger like forbi halvveis",
+            "Winton ligger 30 minutter fra Invercargill",
+            "Fyll opp før du kjører"
+          ]
+        },
+        {
+          "heading": "Gratis camping mellom Queenstown og Invercargill",
+          "body": [
+            "Lumsden er det beste valget hvis du sover i telt eller bil, for det grønne området ved informasjonssenteret tillater dem i tillegg til bobiler, i inntil sju dager innenfor en periode på 30 dager. Tettstedsområdet rundt er bare for selvforsynte kjøretøy, i inntil tre netter innenfor en periode på 30 dager, så parker etter fargen på kartet fra kommunen. For begge områdene og hvor lenge du kan bli i hvert av dem, se guiden vår om <a data-guide=\"freedom-camping-lumsden\">freedom camping i Lumsden</a>.",
+            "Dipton og Winton er bare for sertifisert selvforsynte kjøretøy, med gyldig sertifikat i vinduet, i inntil sju dager innenfor en periode på 30 dager. Winton har også et område begrenset til tre netter, og hunder må gå i bånd på alle tre. Southland District Council hadde en ny forskrift ute til høring fra 20. november 2026, så les skiltet når du kommer frem. Vår guide om <a data-guide=\"freedom-camping-southland-2026\">freedom camping i Southland</a> viser de andre plassene i distriktet.",
+            "Invercargill er en by med egen kommune, atskilt fra distriktet, så ikke anta at disse reglene gjelder der. Sjekk med kommunen eller skiltene før du sover på en parkeringsplass i byen, eller bestill en <a data-guide=\"holiday-parks-new-zealand-guide\">feriepark</a> og slipp å lure."
+          ],
+          "tips": [
+            "Lumsden: telt tillatt",
+            "Dipton og Winton: bare selvforsynte",
+            "Invercargill har egen kommune"
+          ]
+        },
+        {
+          "heading": "Hvor du kan campe i Invercargill og Bluff",
+          "body": [
+            "Velg Beach Road <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> for stranden, Central City Camping Park for å gå inn til sentrum og Amble On Inn for en rolig, halvlandlig kant nær sykehuset. Bluff Camping Ground er stedet hvis du vil våkne helt sør på Sørøya eller skal med ferjen til Stewart Island.",
+            "Beach Road ligger i Sandy Point Domain, omtrent 1,7 km fra Oreti Beach, med plasser med strøm og teltplasser, hytter og en <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tømmestasjon</a>, og tillater kjæledyr på området, men ikke inne i rommene. Central City Camping Park, i 209 Tweed Street, ligger noen hundre meter fra sentrum og har 25 plasser med strøm, teltplasser og hytter, blant annet enheter med eget bad. Amble On Inn ligger omtrent 10 minutter fra sentrum, sier at den er dyrevennlig og har tømmestasjon.",
+            "I Bluff har campingplassen i Gregory Street 17 plasser med strøm, hver med eget vann, kjøkken, dusjer, vaskeri og tømmestasjon. Kjæledyr krever tillatelse, så ring før du kommer hvis du har med et. Den ligger 1,5 km fra Stirling Point, der State Highway 1 slutter."
+          ],
+          "tips": [
+            "Beach Road: nær Oreti Beach",
+            "Central City: gå til sentrum",
+            "Bluff: 1,5 km fra Stirling Point"
+          ],
+          "table": {
+            "caption": "Vanlige priser for plass med og uten strøm for to voksne, fra hver ferieparks egen nettside eller bestillingsside 23. desember 2026. Sjekk prisen for datoene dine.",
+            "head": [
+              "Feriepark",
+              "Plass med strøm for to",
+              "Plass uten strøm eller telt for to"
+            ],
+            "rows": [
+              [
+                "Central City Camping Park",
+                "45 NZD",
+                "42 NZD"
+              ],
+              [
+                "Beach Road Holiday Park",
+                "Fra 50 NZD",
+                "Fra 40 NZD"
+              ],
+              [
+                "Amble On Inn",
+                "Fra 55 NZD",
+                "Fra 55 NZD"
+              ],
+              [
+                "Bluff Camping Ground",
+                "Spør campingplassen",
+                "Spør campingplassen"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Fra Queenstown til Invercargill med buss",
+          "body": [
+            "Ta bussen hvis du ikke har kjøretøy: Catch a Bus South kjører på State Highway 6 og tar 85 NZD for en voksen fra sentrum av Queenstown til sentrum av Invercargill, med priser som varierer etter alder og påstigningssted. Den plukker opp på trygge, lovlige steder, og i sentrum av Queenstown ved bussholdeplassen i Athol Street.",
+            "Operatøren sier at tung trafikk ofte forsinker ruten, så ikke bestill et stramt fly eller en ferjeforbindelse etter den, og si fra om forbindelsen når du bestiller. Invercargill Airport viser Air New Zealand-ruter til Christchurch og Auckland, noe som gjør det til en nyttig måte å forlate Southland på hvis du kjører turen én vei."
+          ],
+          "tips": [
+            "Voksenbillett 85 NZD",
+            "Holdeplassen i Athol Street i sentrum",
+            "Sett av tid til forsinkelser"
+          ]
+        },
+        {
+          "heading": "Hva du kan gjøre i andre enden",
+          "body": [
+            "Sett av en ettermiddag til Invercargill og en halv dag til Bluff. Det røde vanntårnet i teglstein i Invercargill er verdt et bilde, og Queens Park er stedet for en tur. Fra byen er det 27 km og omtrent 20 minutter til Bluff, der skiltstolpen ved Stirling Point markerer slutten på State Highway 1, og stier går opp Motupōhue Bluff Hill til en utsiktsplattform.",
+            "Bluff-østers er i sesong fra mars til august, så utenom disse månedene kan du prøve blue cod. Skal du videre til Stewart Island, går ferjen fra Bluff, og vår <a data-guide=\"rakiura-stewart-island-camping-guide\">guide til camping på Rakiura Stewart Island</a> viser hva du bør ta med over. Skal du heller vestover, ligger Riverton og kysten av Fiordland langs Southern Scenic Route."
+          ],
+          "tips": [
+            "Vanntårnet og Queens Park",
+            "Stirling Point i Bluff",
+            "Østers fra mars til august"
+          ]
+        },
+        {
+          "heading": "Planlegg turen i KiwiCamping",
+          "body": [
+            "KiwiCamping viser <a data-guide=\"holiday-parks-new-zealand-guide\">ferieparker</a>, campingplasser, hytter og tømmestasjoner i hele Southland på kartet. Legg til start i Queenstown, et stopp i Lumsden og senga di i Invercargill eller Bluff i en tur, så får du avstanden mellom hvert par og en værmelding for hvert sted.",
+            "Den følger ikke veistengninger eller <a data-guide=\"camping-rules-local-councils-new-zealand\">kommunale forskrifter</a>, så sjekk NZTA og skiltene samme dag. Det er en iPhone-app."
+          ],
+          "tips": [
+            "Stopp i kjørerekkefølge",
+            "Værmelding for hvert stopp",
+            "Sjekk reglene på skiltet"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Hvor lang tid tar det å kjøre fra Queenstown til Invercargill?",
+          "Omtrent 2 timer og 35 minutter med bil for 187 km uten stopp. Regn med 3 timer eller mer i bobil og i sommertrafikken."
+        ],
+        [
+          "Går det buss fra Queenstown til Invercargill?",
+          "Ja. Catch a Bus South kjører en tjeneste omtrent fra dør til dør på State Highway 6, til 85 NZD for en voksen fra sentrum av Queenstown til sentrum av Invercargill. Bestill i forveien."
+        ],
+        [
+          "Kan du fly fra Queenstown til Invercargill?",
+          "Ikke direkte med en rutegående Air New Zealand-avgang: Invercargill Airport viser Christchurch og Auckland. Veien er den vanlige måten å komme seg mellom de to på."
+        ],
+        [
+          "Hvor kan du campe i Invercargill?",
+          "Beach Road Holiday Park ved Sandy Point, Amble On Inn og Central City Camping Park tar alle imot bobiler og telt. En plass med strøm for to koster 45 NZD til 55 NZD per natt. Bluff Camping Ground ligger ytterligere 27 km sørover."
+        ],
+        [
+          "Hvor langt er det fra Queenstown til Bluff?",
+          "Omtrent 213 km og knapt 3 timer med bil, altså Invercargill pluss ytterligere 27 km på State Highway 1."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-ruteberegning på OpenStreetMap-data (beregnet 23. desember 2026)"
+        },
+        {
+          "label": "Southland District Council: freedom camping i Lumsden"
+        },
+        {
+          "label": "Southland District Council: freedom camping i Dipton"
+        },
+        {
+          "label": "Southland District Council: freedom camping i Winton"
+        },
+        {
+          "label": "Southland District Council: steder for freedom camping"
+        },
+        {
+          "label": "Beach Road Holiday Park"
+        },
+        {
+          "label": "Central City Camping Park"
+        },
+        {
+          "label": "Amble On Inn"
+        },
+        {
+          "label": "Bluff Camping Ground"
+        },
+        {
+          "label": "Catch a Bus South: Queenstown til Invercargill"
+        },
+        {
+          "label": "Invercargill Airport: flyinformasjon"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "lord-of-the-rings-locations-campervan-route": {
+      "title": "Ringenes herre-steder med bobil 2027: rute og campingplasser",
+      "description": "Ringenes herre-steder på New Zealand med bobil: Hobbiton, Mordor, Rivendell, Edoras og Glenorchy, kjøreetapper, DOC-campingplasser fra 10 NZD per voksen og hva du bør bestille.",
+      "region": "New Zealand",
+      "imageAlt": "Mount Sunday, en steinete gyllen ås i Rangitata-dalen som ble brukt som Edoras, med en lang, snaue fjellrekke bak",
+      "intro": "Du kan nå de mest kjente Ringenes herre-stedene på én bobiltur på omtrent to uker: Hobbiton ved Matamata, Mordor rundt Mount Ruapehu, Rivendell og Isengard nær Wellington, Edoras ved Mount Sunday og landskapet rundt Queenstown, Glenorchy og Mavora Lakes. Hobbiton og Pelennor Fields krever en guidet tur. De fleste andre stedene ligger på offentlig verneland, i parker eller ved utsiktspunkter langs veien, med rimelige DOC-campingplasser like ved.",
+      "sections": [
+        {
+          "heading": "Ruten: Ringenes herre-steder fra nord til sør",
+          "body": [
+            "Kjør fra nord til sør, fra Auckland til Te Anau, og ta ferjen fra Wellington til Picton midtveis. Det er omtrent 1 830 km kjøring med bil før avstikkere, nesten 25 timer bak rattet, så regn med to uker, og lenger hvis du vil gå turer. Med bobil må du legge til tid på hver etappe.",
+            "Har du få dager? Kjør bare én øy. Nordøya gir deg Hobbiton, Mordor og stedene rundt Wellington på omtrent fem dager, og Sørøya gir deg Edoras og fjellandskapet de fleste ser for seg, på omtrent en uke. I <a data-guide=\"cook-strait-ferry-campervan-guide\">guiden til ferjen over Cookstredet for bobil</a> finner du alt om bestilling av overfarten, som du bør gjøre tidlig om sommeren."
+          ],
+          "tips": [
+            "Omtrent 1 830 km pluss avstikkere",
+            "To uker for begge øyene",
+            "Bestill ferjen tidlig"
+          ],
+          "table": {
+            "caption": "Hovedetapper med bil uten stopp, fra OSRM-ruteberegning på OpenStreetMap-data beregnet 23. desember 2026, avrundet. Ferjeoverfarten er ikke med.",
+            "head": [
+              "Etappe",
+              "Avstand",
+              "Kjøretid",
+              "Hva du ser"
+            ],
+            "rows": [
+              [
+                "Auckland–Hobbiton",
+                "165 km",
+                "2 t",
+                "The Shire"
+              ],
+              [
+                "Hobbiton–Ohakune",
+                "242 km",
+                "3 t 15 min",
+                "Mordor og Ithilien"
+              ],
+              [
+                "Ohakune–Kaitoke",
+                "287 km",
+                "3 t 55 min",
+                "Rivendell"
+              ],
+              [
+                "Kaitoke–Wellington",
+                "42 km",
+                "40 min",
+                "Isengard, Mount Victoria"
+              ],
+              [
+                "Picton–Mount Sunday",
+                "488 km",
+                "6 t 45 min",
+                "Edoras"
+              ],
+              [
+                "Mount Sunday–Twizel",
+                "236 km",
+                "3 t 20 min",
+                "Pelennor Fields"
+              ],
+              [
+                "Twizel–Queenstown",
+                "199 km",
+                "2 t 35 min",
+                "Argonath, Arrowtown"
+              ],
+              [
+                "Queenstown–Te Anau",
+                "171 km",
+                "2 t 15 min",
+                "Fangorn, Anduin"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hobbiton og The Shire",
+          "body": [
+            "Start i Hobbiton, et permanent filmsett du kan gå gjennom, og bestill det først. Det er bare åpent for guidede turer, som starter fra The Shire's Rest på 501 Buckland Road, Matamata, varer omtrent 2,5 timer og inkluderer bussen til settet. Møt opp 20 minutter før.",
+            "Signature Tour koster 130 NZD for en voksen, 65 NZD for alderen 11 til 17 år og 332 NZD for en familie med to voksne og to ungdommer. Barn under 11 år er gratis, men trenger likevel billett. To voksne betaler 260 NZD. Bestill før du planlegger dagene rundt turen, særlig om sommeren. For kjøreturen fra Auckland med Waitomo lagt til, se <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">guiden til kjøreturen fra Auckland til Waitomo og Hobbiton</a>."
+          ],
+          "tips": [
+            "Bare guidede turer",
+            "130 NZD per voksen",
+            "Møt opp 20 minutter før"
+          ]
+        },
+        {
+          "heading": "Mordor og Ithilien rundt Mount Ruapehu",
+          "body": [
+            "Kjør til Tongariro National Park for å se Mordor: Mount Ngāuruhoe ble endret digitalt til Mount Doom, og skianleggene Whakapapa og Tūkino på Ruapehu sto for Emyn Muil og Mordors porter. Tawhai Falls, Forbidden Pool, ligger omtrent ti minutters gange fra en parkeringsplass cirka 4 km fra Whakapapa Village. Nær Ohakune ble Mangawhero River brukt til Gollums fiske i Ithilien, og den nås fra Ohakune Mountain Road.",
+            "To <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingplasser</a> egner seg godt som base, begge til 18 NZD per voksen og 9 NZD per barn, med påkrevd bestilling og uten hunder. Mangawhero ligger 2 km fra Ohakune langs Mountain Road, med 12 plasser, hvorav 6 tar bobiler. Mangahuia ligger ved State Highway 47, 6 km øst for National Park village, med 21 plasser, hvorav 15 tar bobiler. De små plassene går fort, så bestill før du kommer.",
+            "Les leieavtalen før du kjører opp en vei til et skianlegg: Britz tillater for eksempel ikke bobilene sine på adkomstveiene til skianlegg fra 1. juni til 31. oktober."
+          ],
+          "tips": [
+            "Ngāuruhoe er Mount Doom",
+            "Bestill Mangawhero eller Mangahuia",
+            "Ingen hunder i nasjonalparken"
+          ]
+        },
+        {
+          "heading": "Rivendell, Isengard og stedene rundt Wellington",
+          "body": [
+            "Wellington er det tetteste stoppet på ruten, så regn med to netter. Regionparken Kaitoke, omtrent 45 minutter nord for byen, var Rivendell, og innspillingsstedet ligger rett over brua fra parkeringsplassen. Harcourt Park i Upper Hutt ble hagene i Isengard, Hutt River mellom Moonshine og Tōtara Park var Anduin, og skogen på Mount Victoria, i gangavstand fra sentrum, var stedet der hobbitene gjemte seg for de svarte rytterne.",
+            "Kaitoke har også en campingplass, med plasser uten strøm til 12 NZD per voksen per natt og seks plasser med strøm til 24 NZD. Du betaler i automatene ved ankomst, uten bestilling. Hunder er velkomne under kontroll, og det finnes ingen <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tømmestasjon</a>. Filmfans besøker også Wētā Workshop i Miramar, der omvisningen på 90 minutter koster fra 63 NZD på nett.",
+            "Legg til en dag for Putangirua Pinnacles i Wairarapa, de uhyggelige tårnene som var Dimholt Road til De dødes stier. Det er omtrent to timers kjøring fra Wellington, og DOCs campingplass ved siden av reservatet koster 10 NZD per voksen, må bestilles på forhånd og har 50 plasser uten strøm. Vannet fra kranen der er ikke trygt å drikke og er ikke alltid slått på, så ha med eget."
+          ],
+          "tips": [
+            "Kaitoke er Rivendell",
+            "Wētā Workshop fra 63 NZD",
+            "Putangirua krever eget vann"
+          ]
+        },
+        {
+          "heading": "Edoras, Pelennor Fields og Sørøya",
+          "body": [
+            "Mount Sunday er høydepunktet på Sørøya: det var Edoras, og ingenting bygd er igjen, bare åsen i en bred dal omgitt av fjell. Stien starter på Hakatere Potts Road, omtrent 48 km vest for Mount Somers, og er 1,5 km og omtrent 30 minutter hver vei. Den er gradert som middels krevende, og hunder er ikke tillatt. Lake Clearwater, like ved, har en campingplass nær båtrampen med toaletter, en tillitskasse og vann som må kokes, også her uten hunder.",
+            "Nær Twizel ble slaget på Pelennor Fields filmet på privat grunn, så bli med på en tur bestilt i Twizel i stedet for å lete etter en port. I <a data-guide=\"camping-in-twizel\">guiden til camping i Twizel</a> finner du steder å overnatte.",
+            "Har du ekstra dager på toppen av øya, var Tākaka Hill vest for Nelson Chetwood Forest, og Jens Hansen i Nelson, gullsmeden som laget ringene til filmene, viser en av originalene."
+          ],
+          "tips": [
+            "Parker og gå ved Mount Sunday",
+            "Pelennor er privat: ta en guidet tur",
+            "Kok vannet ved Lake Clearwater"
+          ]
+        },
+        {
+          "heading": "Queenstown, Glenorchy og Mavora Lakes",
+          "body": [
+            "Bruk Twelve Mile Delta, 12 km vest for Queenstown, som base: det var Ithilien-leiren der Sam steker kanin, og det har 100 plasser uten strøm til 18 NZD per voksen og 9 NZD per barn, uten bestilling. Hunder holdes i bånd. Fra Queenstown var Kawarau Suspension Bridge ved Chard Road Argonath, med søylene lagt til på data, og i Arrowtown går en sti til Ford of Bruinen ved Arrow River.",
+            "Kjør til Glenorchy for liene på Mount Earnslaw og, på veien mot Paradise, bøkeskogen som sto for Lothlórien, med Isengard filmet på Dan's Paddock like ved. I guiden vår til camping fra Queenstown til Glenorchy finner du campingplassene langs den veien. Flommen ved vadestedet ble filmet i Skippers Canyon, en vei som utleiebobiler som Britz ikke har lov til å kjøre, så hopp over den eller ta en guidet tur.",
+            "Sør for Queenstown var Mavora Lakes Nen Hithoel og en del av stedet der Ringens brorskap forlot Lothlórien. <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingplassen</a> har 60 plasser for telt og uten strøm til 10 NZD per voksen, må bestilles på forhånd og ligger 39 km grusvei fra State Highway 94. Spør utleiefirmaet først, for noen krever tillatelse for lange uasfalterte veier. Rundt Te Anau var Takaro Road Fangorn Forest, og Waiau River spilte Anduin. I guiden vår til camping i Te Anau finner du hvor du kan sove ved slutten av ruten."
+          ],
+          "tips": [
+            "Twelve Mile Delta: ingen bestilling",
+            "Dropp Skippers Canyon i utleiebobil",
+            "Spør før du kjører grusveien til Mavora"
+          ]
+        },
+        {
+          "heading": "Campingplasser og priser for to",
+          "body": [
+            "Regn med noen hundre NZD til turene og svært lite til DOC-campingplasser. To voksne betaler fra 386 NZD for Hobbiton og Wētā Workshop til sammen. En natt på de fleste plassene over koster 20 NZD til 48 NZD for to, og ved Lake Clearwater betaler du i en tillitskasse.",
+            "De fleste av campingplassene er enkle, så planlegg dusj, tømming av avløp og vannpåfylling på <a data-guide=\"holiday-parks-new-zealand-guide\">ferieparker</a> underveis. Om sommeren kan plassene fylles opp på DOC-campingplasser som tar imot bestillinger, og Twelve Mile Delta tar ikke imot bestillinger, så kom frem senest midt på ettermiddagen."
+          ],
+          "tips": [
+            "Fra 386 NZD for de to turene",
+            "DOC-netter fra 20 NZD for to",
+            "Bland inn ferieparker for dusj"
+          ],
+          "table": {
+            "caption": "Pris per natt for to voksne på plass uten strøm hvis ikke annet er oppgitt, fra sidene til DOC, Greater Wellington og Ashburton District lest 23. desember 2026.",
+            "head": [
+              "Campingplass",
+              "Nær",
+              "Pris for to",
+              "Bestilling"
+            ],
+            "rows": [
+              [
+                "Mangawhero",
+                "Ohakune",
+                "36 NZD",
+                "Påkrevd"
+              ],
+              [
+                "Mangahuia",
+                "National Park",
+                "36 NZD",
+                "Påkrevd"
+              ],
+              [
+                "Kaitoke",
+                "Rivendell",
+                "24 NZD (med strøm 48 NZD)",
+                "Ingen"
+              ],
+              [
+                "Putangirua Pinnacles",
+                "Dimholt Road",
+                "20 NZD",
+                "Påkrevd"
+              ],
+              [
+                "Lake Clearwater",
+                "Edoras",
+                "Tillitskasse",
+                "Ikke oppgitt"
+              ],
+              [
+                "Twelve Mile Delta",
+                "Queenstown",
+                "36 NZD",
+                "Ingen"
+              ],
+              [
+                "Mavora Lakes",
+                "Nen Hithoel",
+                "20 NZD",
+                "Påkrevd"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Planlegg Ringenes herre-turen i KiwiCamping",
+          "body": [
+            "KiwiCamping viser <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingplasser</a>, ferieparker, hytter og tømmestasjoner på begge øyene. Lagre campingplassen nærmest hvert sted, legg dem til i en tur i kjørerekkefølge, så viser appen avstanden mellom hvert par og en værmelding for hver, noe som hjelper før turen på Mount Sunday.",
+            "Appen markerer ikke filmsteder, tar ikke imot bestillinger og følger ikke med på stengninger, så hold DOCs stedsliste og Journey Planner fra NZTA åpne også. Det er en iPhone-app."
+          ],
+          "tips": [
+            "Lagre campingplassene i rekkefølge",
+            "Værmelding ved hvert stopp",
+            "Sjekk stengninger samme dag"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kan du besøke Hobbiton uten guidet tur?",
+          "Nei. Hobbiton Movie Set nær Matamata er bare åpent for guidede turer. Signature Tour koster 130 NZD per voksen og varer omtrent 2,5 timer, så bestill før du kjører dit."
+        ],
+        [
+          "Hvor ligger Edoras på New Zealand?",
+          "Mount Sunday, i Rangitata-dalen i høylandet i Canterbury. Parker på Hakatere Potts Road, omtrent 48 km vest for Mount Somers, og gå stien, omtrent 30 minutter hver vei. Ingen hunder."
+        ],
+        [
+          "Kan du se Ringenes herre-steder fra Queenstown?",
+          "Ja. Argonath ved Kawarau Suspension Bridge, Ford of Bruinen ved Arrowtown, Twelve Mile Delta og enden av Lake Wakatipu ved Glenorchy ligger alle innenfor en dagstur fra byen."
+        ],
+        [
+          "Hvilke Ringenes herre-steder ligger nær Wellington?",
+          "Mount Victoria for skogen ved Hobbiton, Harcourt Park for hagene i Isengard, Hutt River for Anduin og regionparken Kaitoke for Rivendell. Putangirua Pinnacles i Wairarapa var Dimholt Road."
+        ],
+        [
+          "Hvor mange dager trenger du til en Ringenes herre-roadtrip?",
+          "Omtrent to uker for begge øyene, med rundt 1 830 km kjøring pluss avstikkere og ferjen over Cookstredet. Har du én uke, velg én øy."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Lord of the Rings locations"
+        },
+        {
+          "label": "Tourism New Zealand: The Lord of the Rings filming locations"
+        },
+        {
+          "label": "DOC: history of Tongariro National Park"
+        },
+        {
+          "label": "Hobbiton Movie Set: Signature Tour"
+        },
+        {
+          "label": "Wētā Workshop: Wellington tour"
+        },
+        {
+          "label": "DOC: Mangawhero Campsite"
+        },
+        {
+          "label": "DOC: Mangahuia Campsite"
+        },
+        {
+          "label": "Greater Wellington: Kaitoke Regional Park"
+        },
+        {
+          "label": "DOC: Putangirua Pinnacles Campsite"
+        },
+        {
+          "label": "DOC: Mount Sunday Track"
+        },
+        {
+          "label": "Ashburton District Council: Lake Camp and Clearwater"
+        },
+        {
+          "label": "DOC: Twelve Mile Delta Campsite"
+        },
+        {
+          "label": "DOC: Mavora Lakes Campsite"
+        },
+        {
+          "label": "Britz: road restrictions in New Zealand"
         },
         {
           "label": "OSRM-ruteberegning på OpenStreetMap-data (beregnet 23. desember 2026)"

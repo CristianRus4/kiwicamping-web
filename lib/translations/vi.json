@@ -339,7 +339,9 @@
     "car-hire-new-zealand": "Khi đã đặt xe, <a>ứng dụng KiwiCamping</a> hiển thị khu cắm trại DOC và holiday park dọc tuyến đường của bạn, để bạn biết mỗi đêm dựng lều ở đâu.",
     "esim-sim-card-phone-coverage-new-zealand-camping": "Trước khi mất sóng, hãy lưu các điểm cắm trại tiếp theo trong <a>ứng dụng KiwiCamping</a>, nơi thông tin cốt lõi của chúng vẫn đọc được khi không có sóng.",
     "holiday-park-cabins-new-zealand": "Trước khi đặt một mái che cho đêm nghỉ, <a>ứng dụng KiwiCamping</a> cho bạn thấy những holiday park nằm dọc lộ trình và gần đó còn có thể ở đâu khác.",
-    "otago-central-rail-trail-camping": "Trước khi chất đồ lên túi xe, <a>ứng dụng KiwiCamping</a> giúp bạn đánh dấu các khu cắm trại gần điểm dừng mỗi đêm và xem dự báo thời tiết tại từng nơi."
+    "otago-central-rail-trail-camping": "Trước khi chất đồ lên túi xe, <a>ứng dụng KiwiCamping</a> giúp bạn đánh dấu các khu cắm trại gần điểm dừng mỗi đêm và xem dự báo thời tiết tại từng nơi.",
+    "queenstown-to-invercargill-drive-guide": "Hãy chọn một đêm ở Lumsden, Invercargill hoặc Bluff trước khi rời Queenstown, với <a>ứng dụng KiwiCamping</a> hiển thị khoảng cách giữa chúng.",
+    "lord-of-the-rings-locations-campervan-route": "Hãy lưu khu cắm trại gần nhất với mỗi địa điểm quay phim trong <a>ứng dụng KiwiCamping</a> và sắp xếp chúng theo thứ tự lái xe trước khi rời Auckland."
   },
   "pages": {
     "support": {
@@ -50317,6 +50319,534 @@
         },
         {
           "label": "OSRM định tuyến trên dữ liệu OpenStreetMap (tính ngày 23 tháng 12 năm 2026)"
+        }
+      ]
+    },
+    "queenstown-to-invercargill-drive-guide": {
+      "title": "Lái xe từ Queenstown đến Invercargill 2027: 187 km, xe buýt và cắm trại",
+      "description": "Queenstown đến Invercargill dài khoảng 187 km, đi ô tô mất 2 giờ 35 phút trên State Highway 6. Thời gian lái xe, xe buýt $85, chỗ miễn phí và giá holiday park ở Invercargill.",
+      "region": "Southland",
+      "imageAlt": "Tháp nước Invercargill bằng gạch đỏ với thùng kim loại và nắp vòm, dưới bầu trời xám nặng, có cây cối dưới chân tháp",
+      "intro": "Queenstown đến Invercargill dài khoảng 187 km, đi ô tô mất 2 giờ 35 phút, đi suốt trên State Highway 6. Đây là một chặng nửa ngày dễ đi, nên nếu xuất phát sau bữa sáng bạn có thể đến holiday park hoặc bờ nước Bluff vào giữa buổi chiều. Nếu đi campervan, hãy tính 3 giờ trở lên. Xe buýt giá $85 cho người lớn, và các điểm miễn phí của hội đồng trên đường nằm ở Lumsden, Dipton và Winton.",
+      "sections": [
+        {
+          "heading": "Khoảng cách và thời gian lái xe từ Queenstown đến Invercargill",
+          "body": [
+            "Hãy đi State Highway 6: đây là tuyến ngắn nhất, khoảng 187 km, và không có lý do gì để đi đường khác trừ khi bạn chủ ý muốn ghé một nơi nào đó. Đường rời Queenstown qua Frankton, men theo Lake Wakatipu đến Kingston, băng qua đồng ruộng đến Five Rivers và Lumsden, rồi chạy về phía nam qua Dipton và Winton để vào Invercargill.",
+            "Một phần ba đầu là đường hồ quanh co, chậm, còn hai phần ba cuối là đồng bằng Southland rộng mở, nên sau Kingston bạn sẽ đi nhanh hơn. <a data-guide=\"queenstown-to-te-anau-drive-guide\">Hướng dẫn lái xe từ Queenstown đến Te Anau</a> của chúng tôi đi qua đoạn đường chung đến Five Rivers, kèm các điểm dừng ở Kingston và Athol."
+          ],
+          "tips": [
+            "SH6 suốt chặng",
+            "Từ ba giờ trở lên nếu đi campervan",
+            "Đoạn chậm nhất là dọc theo hồ"
+          ],
+          "table": {
+            "caption": "Đi ô tô từ trung tâm Queenstown, không dừng, theo định tuyến OSRM trên dữ liệu OpenStreetMap tính ngày 23 tháng 12 năm 2026, số đã làm tròn.",
+            "head": [
+              "Địa điểm",
+              "Từ Queenstown",
+              "Thời gian lái xe"
+            ],
+            "rows": [
+              [
+                "Five Rivers",
+                "94 km",
+                "1 giờ 15"
+              ],
+              [
+                "Lumsden",
+                "107 km",
+                "1 giờ 25"
+              ],
+              [
+                "Dipton",
+                "127 km",
+                "1 giờ 40"
+              ],
+              [
+                "Winton",
+                "156 km",
+                "2 giờ 5"
+              ],
+              [
+                "Invercargill",
+                "187 km",
+                "2 giờ 35"
+              ],
+              [
+                "Bluff",
+                "213 km",
+                "2 giờ 55"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Nên đi đường nào: SH6, Gore hay Te Anau",
+          "body": [
+            "Hãy đi State Highway 6 một chiều và để dành các tuyến dài hơn cho chiều về nếu bạn còn dư ngày. Đi qua Gore dài khoảng 232 km và hơn 3 giờ một chút, chỉ đáng đi nếu kế hoạch của bạn có Gore hoặc con đường về phía đông.",
+            "Đi qua Te Anau rồi xuống bờ biển phía tây qua Riverton dài khoảng 356 km và gần 5 giờ lái xe, nên đó là chuyến hai ngày với một đêm ở Te Anau, không phải đường tắt. Con đường đó thuộc Southern Scenic Route, và hướng dẫn cắm trại Southern Scenic Route của chúng tôi nói về những nơi nên dừng trên tuyến này. Nếu bạn muốn đi dọc toàn bộ phía đông của South Island để lên lại Christchurch, <a data-guide=\"christchurch-to-invercargill-drive-guide\">hướng dẫn lái xe từ Christchurch đến Invercargill</a> bắt đầu đúng nơi chuyến đi này kết thúc."
+          ],
+          "tips": [
+            "Gore: 232 km, hơn 3 giờ",
+            "Qua Te Anau: 356 km, hai ngày",
+            "SH6 là đường thẳng"
+          ]
+        },
+        {
+          "heading": "Lumsden, Dipton và Winton",
+          "body": [
+            "Hãy nghỉ giữa chặng ở Lumsden, qua điểm nửa đường một chút, khi đó bạn chỉ còn 80 km. Nơi này có nhà vệ sinh công cộng và một khu <a data-guide=\"freedom-camping-new-zealand-guide\">cắm trại tự do</a> cạnh trung tâm thông tin du lịch, nên là chỗ dễ chọn để duỗi chân hoặc qua đêm nếu bạn rời Queenstown muộn.",
+            "Dipton và Winton là hai thị trấn tiếp theo trên đường. Winton cách Invercargill khoảng nửa giờ, nên là điểm dừng dễ cuối cùng để ăn uống và uống cà phê trước khi vào thành phố.",
+            "Hãy đổ đầy bình xăng ở Queenstown hoặc Frankton trước khi đi thay vì trông chờ tìm được xăng đúng nơi bạn cần, và nếu bạn vừa nhận xe thuê, hãy đọc hướng dẫn lái xe bên trái của chúng tôi trước. Vào mùa đông, những khúc cua khuất nắng cạnh hồ có thể đóng băng, nên hãy xem Journey Planner của NZTA trong ngày."
+          ],
+          "tips": [
+            "Lumsden nằm ngay sau nửa đường",
+            "Winton cách Invercargill 30 phút",
+            "Đổ đầy bình trước khi đi"
+          ]
+        },
+        {
+          "heading": "Cắm trại miễn phí giữa Queenstown và Invercargill",
+          "body": [
+            "Lumsden là nơi nên chọn nếu bạn ngủ trong lều hoặc trong ô tô, vì khu cỏ xanh cạnh trung tâm thông tin cho phép cả lều lẫn campervan, tối đa bảy ngày trong bất kỳ 30 ngày nào. Khu vực thị trấn xung quanh chỉ dành cho xe tự túc, tối đa ba đêm trong bất kỳ 30 ngày nào, nên hãy đỗ theo màu trên bản đồ của hội đồng. Về cả hai khu và thời gian được ở mỗi nơi, xem hướng dẫn <a data-guide=\"freedom-camping-lumsden\">cắm trại tự do ở Lumsden</a> của chúng tôi.",
+            "Dipton và Winton chỉ dành cho xe tự túc có chứng nhận, có giấy chứng nhận còn hiệu lực dán ở cửa kính, tối đa bảy ngày trong bất kỳ 30 ngày nào. Winton còn có một khu giới hạn ba đêm, và chó phải được xích dây ở cả ba nơi. Southland District Council đã lấy ý kiến về một quy định địa phương mới từ ngày 20 tháng 11 năm 2026, nên hãy đọc biển báo khi bạn đến. Hướng dẫn <a data-guide=\"freedom-camping-southland-2026\">cắm trại tự do ở Southland</a> của chúng tôi nêu các điểm khác trong khu vực.",
+            "Invercargill là một thành phố có hội đồng riêng, tách biệt với khu vực xung quanh, nên đừng cho rằng các quy định đó áp dụng ở đây. Hãy hỏi hội đồng hoặc xem biển báo trước khi ngủ ở bất kỳ bãi đỗ xe nào trong thành phố, hoặc đặt một <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> và bỏ qua câu hỏi đó."
+          ],
+          "tips": [
+            "Lumsden: cho phép lều",
+            "Dipton và Winton: chỉ xe tự túc",
+            "Invercargill có hội đồng riêng"
+          ]
+        },
+        {
+          "heading": "Nên cắm trại ở đâu tại Invercargill và Bluff",
+          "body": [
+            "Hãy chọn Beach Road <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> nếu muốn ở phía bãi biển, Central City Camping Park để đi bộ vào trung tâm và Amble On Inn cho một góc yên tĩnh gần nông thôn, gần bệnh viện. Bluff Camping Ground là lựa chọn nếu bạn muốn thức dậy ở cực nam của South Island hoặc sắp đi phà đến Stewart Island.",
+            "Beach Road nằm trong Sandy Point Domain, cách Oreti Beach khoảng 1,7 km, có các chỗ có điện và chỗ dựng lều, nhà gỗ và một <a data-guide=\"camping-wastewater-rubbish-new-zealand\">trạm xả thải</a>, cho phép thú cưng trong khuôn viên nhưng không vào các phòng. Central City Camping Park, ở 209 Tweed Street, cách trung tâm vài trăm mét, có 25 chỗ có điện, các chỗ dựng lều và nhà gỗ, gồm cả các phòng có phòng tắm riêng. Amble On Inn cách trung tâm khoảng 10 phút, cho biết thân thiện với động vật và có trạm xả thải.",
+            "Ở Bluff, khu cắm trại trên Gregory Street có 17 chỗ có điện, mỗi chỗ có nước riêng, cùng bếp, vòi sen, phòng giặt và trạm xả thải. Thú cưng cần được cho phép, nên hãy gọi điện trước khi đến nếu bạn mang theo. Nơi này cách Stirling Point 1,5 km, điểm kết thúc của State Highway 1."
+          ],
+          "tips": [
+            "Beach Road: gần Oreti Beach",
+            "Central City: đi bộ vào thị trấn",
+            "Bluff: cách Stirling Point 1,5 km"
+          ],
+          "table": {
+            "caption": "Giá chuẩn của chỗ có điện và không có điện cho hai người lớn, lấy từ trang web hoặc trang đặt chỗ của từng holiday park ngày 23 tháng 12 năm 2026. Hãy kiểm tra giá cho ngày của bạn.",
+            "head": [
+              "Holiday park",
+              "Chỗ có điện cho hai người",
+              "Chỗ không điện hoặc lều cho hai người"
+            ],
+            "rows": [
+              [
+                "Central City Camping Park",
+                "$45",
+                "$42"
+              ],
+              [
+                "Beach Road Holiday Park",
+                "Từ $50",
+                "Từ $40"
+              ],
+              [
+                "Amble On Inn",
+                "Từ $55",
+                "Từ $55"
+              ],
+              [
+                "Bluff Camping Ground",
+                "Hỏi khu cắm trại",
+                "Hỏi khu cắm trại"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Từ Queenstown đến Invercargill bằng xe buýt",
+          "body": [
+            "Hãy đi xe buýt nếu bạn không có xe: Catch a Bus South chạy trên State Highway 6 và thu $85 cho người lớn từ trung tâm Queenstown đến trung tâm Invercargill, giá vé thay đổi theo độ tuổi và điểm đón. Xe đón ở những điểm an toàn, hợp pháp, và ở trung tâm Queenstown thì đón tại trạm xe buýt Athol Street.",
+            "Nhà điều hành cho biết giao thông đông thường làm chậm chuyến xe, nên đừng đặt chuyến bay hoặc chuyến phà nối chuyến sát giờ sau đó, và hãy báo cho họ về mọi chuyến nối khi bạn đặt chỗ. Invercargill Airport liệt kê các chuyến bay của Air New Zealand đến Christchurch và Auckland, nên đây là cách hữu ích để rời Southland nếu bạn đi một chiều."
+          ],
+          "tips": [
+            "Giá vé người lớn $85",
+            "Trạm Athol Street ở trung tâm",
+            "Chừa thời gian dự phòng cho chậm trễ"
+          ]
+        },
+        {
+          "heading": "Làm gì ở điểm đến",
+          "body": [
+            "Hãy dành một buổi chiều cho Invercargill và nửa ngày cho Bluff. Tháp nước gạch đỏ của Invercargill rất đáng chụp ảnh, còn Queens Park là nơi để đi dạo. Từ thành phố đến Bluff là 27 km và khoảng 20 phút, nơi cột chỉ đường ở Stirling Point đánh dấu điểm cuối của State Highway 1 và các đường mòn leo lên Motupōhue Bluff Hill đến một đài quan sát.",
+            "Hàu Bluff vào mùa từ tháng 3 đến tháng 8, nên ngoài các tháng đó, hãy thử cá tuyết xanh. Nếu điểm đến tiếp theo là Stewart Island, phà khởi hành từ Bluff, và <a data-guide=\"rakiura-stewart-island-camping-guide\">hướng dẫn cắm trại Rakiura Stewart Island</a> của chúng tôi nói về những gì nên mang sang đó. Nếu đi về phía tây thì Riverton và bờ biển Fiordland nằm trên Southern Scenic Route."
+          ],
+          "tips": [
+            "Tháp nước và Queens Park",
+            "Stirling Point ở Bluff",
+            "Hàu từ tháng 3 đến tháng 8"
+          ]
+        },
+        {
+          "heading": "Lên kế hoạch lái xe trong KiwiCamping",
+          "body": [
+            "KiwiCamping đánh dấu trên bản đồ các <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a>, khu cắm trại, nhà nghỉ trên núi và trạm xả thải khắp Southland. Hãy thêm điểm xuất phát Queenstown, một điểm dừng ở Lumsden và chỗ ngủ ở Invercargill hoặc Bluff vào chuyến đi, và ứng dụng sẽ hiển thị khoảng cách giữa từng cặp điểm cùng dự báo thời tiết cho mỗi nơi.",
+            "Ứng dụng không theo dõi việc đóng đường hay <a data-guide=\"camping-rules-local-councils-new-zealand\">quy định địa phương của hội đồng</a>, nên hãy xem NZTA và biển báo trong ngày. Đây là ứng dụng iPhone."
+          ],
+          "tips": [
+            "Các điểm dừng theo thứ tự lái xe",
+            "Dự báo tại mỗi điểm dừng",
+            "Xem quy định trên biển báo"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Lái xe từ Queenstown đến Invercargill mất bao lâu?",
+          "Khoảng 2 giờ 35 phút đi ô tô cho 187 km, không dừng. Hãy tính 3 giờ trở lên nếu đi campervan và khi giao thông mùa hè đông."
+        ],
+        [
+          "Có xe buýt từ Queenstown đến Invercargill không?",
+          "Có. Catch a Bus South chạy dịch vụ kiểu đưa đón tận nơi trên State Highway 6, giá $85 cho người lớn từ trung tâm Queenstown đến trung tâm Invercargill. Hãy đặt chỗ trước."
+        ],
+        [
+          "Có thể bay từ Queenstown đến Invercargill không?",
+          "Không có chuyến bay thẳng theo lịch của Air New Zealand: Invercargill Airport liệt kê Christchurch và Auckland. Đường bộ là cách đi thông thường giữa hai nơi."
+        ],
+        [
+          "Có thể cắm trại ở đâu tại Invercargill?",
+          "Beach Road Holiday Park ở Sandy Point, Amble On Inn và Central City Camping Park đều nhận campervan và lều. Một chỗ có điện cho hai người giá từ $45 đến $55 một đêm. Bluff Camping Ground nằm thêm 27 km về phía nam."
+        ],
+        [
+          "Bluff cách Queenstown bao xa?",
+          "Khoảng 213 km và chỉ dưới 3 giờ đi ô tô, tức là đến Invercargill rồi thêm 27 km trên State Highway 1."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 23 tháng 12 năm 2026)"
+        },
+        {
+          "label": "Southland District Council: cắm trại tự do ở Lumsden"
+        },
+        {
+          "label": "Southland District Council: cắm trại tự do ở Dipton"
+        },
+        {
+          "label": "Southland District Council: cắm trại tự do ở Winton"
+        },
+        {
+          "label": "Southland District Council: các địa điểm cắm trại tự do"
+        },
+        {
+          "label": "Beach Road Holiday Park"
+        },
+        {
+          "label": "Central City Camping Park"
+        },
+        {
+          "label": "Amble On Inn"
+        },
+        {
+          "label": "Bluff Camping Ground"
+        },
+        {
+          "label": "Catch a Bus South: Queenstown đến Invercargill"
+        },
+        {
+          "label": "Invercargill Airport: thông tin chuyến bay"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "lord-of-the-rings-locations-campervan-route": {
+      "title": "Địa điểm quay Chúa tể của những chiếc nhẫn bằng campervan 2027: lộ trình và nơi cắm trại",
+      "description": "Các địa điểm quay Chúa tể của những chiếc nhẫn ở New Zealand bằng campervan: Hobbiton, Mordor, Rivendell, Edoras và Glenorchy, các chặng lái xe, khu cắm trại DOC từ $10 một người lớn và những gì cần đặt trước.",
+      "region": "New Zealand",
+      "imageAlt": "Mount Sunday, một ngọn đồi đá màu vàng ở thung lũng Rangitata được dùng làm Edoras, với một dãy núi dài trơ trụi phía sau",
+      "intro": "Bạn có thể đến hầu hết các địa điểm quay Chúa tể của những chiếc nhẫn nổi tiếng nhất trong một chuyến campervan khoảng hai tuần: Hobbiton gần Matamata, Mordor quanh Mount Ruapehu, Rivendell và Isengard gần Wellington, Edoras ở Mount Sunday, cùng phong cảnh Queenstown, Glenorchy và Mavora Lakes. Hobbiton và Pelennor Fields cần đi theo tour. Phần lớn các nơi còn lại nằm trên đất bảo tồn công cộng, công viên hoặc điểm ngắm cảnh ven đường, với các khu cắm trại DOC giá rẻ ở gần.",
+      "sections": [
+        {
+          "heading": "Lộ trình: các địa điểm quay Chúa tể của những chiếc nhẫn từ bắc xuống nam",
+          "body": [
+            "Hãy đi từ bắc xuống nam, từ Auckland đến Te Anau, và đi phà từ Wellington đến Picton ở giữa hành trình. Quãng đường lái xe ô tô khoảng 1.830 km chưa kể các chuyến đi phụ, tức gần 25 giờ cầm lái, nên hãy dành hai tuần, và lâu hơn nếu bạn muốn đi bộ. Với campervan, hãy cộng thêm thời gian cho mỗi chặng.",
+            "Ít ngày? Hãy chọn một đảo. Đảo Bắc có Hobbiton, Mordor và các địa điểm ở Wellington trong khoảng năm ngày, còn Đảo Nam có Edoras và phong cảnh núi non mà hầu hết mọi người hình dung, trong khoảng một tuần. <a data-guide=\"cook-strait-ferry-campervan-guide\">Hướng dẫn đi phà Cook Strait bằng campervan</a> của chúng tôi nói về việc đặt chuyến qua eo biển, nên đặt sớm vào mùa hè."
+          ],
+          "tips": [
+            "Khoảng 1.830 km, chưa kể các chuyến đi phụ",
+            "Hai tuần cho cả hai đảo",
+            "Đặt phà sớm"
+          ],
+          "table": {
+            "caption": "Các chặng lái xe chính bằng ô tô, không dừng, tính bằng lộ trình OSRM trên dữ liệu OpenStreetMap vào ngày 23 tháng 12 năm 2026, đã làm tròn. Chưa gồm chuyến phà qua eo biển.",
+            "head": [
+              "Chặng",
+              "Khoảng cách",
+              "Thời gian lái xe",
+              "Điểm tham quan"
+            ],
+            "rows": [
+              [
+                "Auckland - Hobbiton",
+                "165 km",
+                "2 giờ",
+                "The Shire"
+              ],
+              [
+                "Hobbiton - Ohakune",
+                "242 km",
+                "3 giờ 15",
+                "Mordor và Ithilien"
+              ],
+              [
+                "Ohakune - Kaitoke",
+                "287 km",
+                "3 giờ 55",
+                "Rivendell"
+              ],
+              [
+                "Kaitoke - Wellington",
+                "42 km",
+                "40 phút",
+                "Isengard, Mount Victoria"
+              ],
+              [
+                "Picton - Mount Sunday",
+                "488 km",
+                "6 giờ 45",
+                "Edoras"
+              ],
+              [
+                "Mount Sunday - Twizel",
+                "236 km",
+                "3 giờ 20",
+                "Pelennor Fields"
+              ],
+              [
+                "Twizel - Queenstown",
+                "199 km",
+                "2 giờ 35",
+                "Argonath, Arrowtown"
+              ],
+              [
+                "Queenstown - Te Anau",
+                "171 km",
+                "2 giờ 15",
+                "Fangorn, sông Anduin"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hobbiton và The Shire",
+          "body": [
+            "Hãy bắt đầu ở Hobbiton, một phim trường cố định bạn có thể đi bộ tham quan, và đặt chỗ ở đây trước tiên. Nơi này chỉ mở cho tour có hướng dẫn, xuất phát từ The Shire's Rest tại 501 Buckland Road, Matamata, kéo dài khoảng 2,5 giờ và đã gồm xe buýt đưa vào phim trường. Hãy đến sớm 20 phút.",
+            "Vé Signature Tour giá $130 cho người lớn và $65 cho độ tuổi từ 11 đến 17, còn gia đình gồm hai người lớn và hai thanh thiếu niên trả $332; trẻ dưới 11 tuổi được miễn phí nhưng vẫn cần có vé. Hai người lớn trả $260. Hãy đặt chỗ trước khi lên kế hoạch các ngày xung quanh, nhất là vào mùa hè. Về hành trình lái xe từ Auckland có thêm Waitomo, xem <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">hướng dẫn lái xe từ Auckland đến Waitomo và Hobbiton</a> của chúng tôi."
+          ],
+          "tips": [
+            "Chỉ có tour có hướng dẫn",
+            "$130 một người lớn",
+            "Đến sớm 20 phút"
+          ]
+        },
+        {
+          "heading": "Mordor và Ithilien quanh Mount Ruapehu",
+          "body": [
+            "Hãy đến Tongariro National Park để thấy Mordor: Mount Ngāuruhoe được chỉnh sửa bằng kỹ thuật số để thành Mount Doom, còn các bãi trượt tuyết Whakapapa và Tūkino trên Ruapehu đóng vai Emyn Muil và Cổng Mordor. Tawhai Falls, tức Forbidden Pool, cách một bãi đỗ xe khoảng 4 km tính từ Whakapapa Village chừng 10 phút đi bộ. Gần Ohakune, Mangawhero River được dùng cho cảnh Gollum câu cá ở Ithilien, đi vào từ Ohakune Mountain Road.",
+            "Hai <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> là những nơi xuất phát tốt, cả hai đều giá $18 một người lớn và $9 một trẻ em, bắt buộc đặt trước, và không cho chó vào. Mangawhero cách Ohakune 2 km trên Mountain Road, có 12 chỗ và 6 chỗ nhận campervan. Mangahuia nằm cạnh State Highway 47, cách làng National Park 6 km về phía đông, có 21 chỗ và 15 chỗ nhận campervan. Các chỗ nhỏ hết rất nhanh, nên hãy đặt trước khi đến.",
+            "Hãy đọc kỹ hợp đồng thuê xe trước khi lái lên đường vào bãi trượt tuyết: chẳng hạn Britz không cho campervan của họ chạy trên các đường vào bãi trượt tuyết từ ngày 1 tháng 6 đến ngày 31 tháng 10."
+          ],
+          "tips": [
+            "Ngāuruhoe là Mount Doom",
+            "Đặt Mangawhero hoặc Mangahuia",
+            "Không cho chó vào vườn quốc gia"
+          ]
+        },
+        {
+          "heading": "Rivendell, Isengard và các địa điểm ở Wellington",
+          "body": [
+            "Wellington là điểm dừng dày đặc địa điểm nhất trên lộ trình, nên hãy dành hai đêm. Công viên khu vực Kaitoke, cách thành phố khoảng 45 phút về phía bắc, từng là Rivendell, và nơi quay phim nằm ngay bên kia cây cầu từ bãi đỗ xe. Harcourt Park ở Upper Hutt trở thành các khu vườn của Isengard, Hutt River đoạn giữa Moonshine và Tōtara Park là Anduin, còn khu rừng trên Mount Victoria, cách trung tâm thành phố một quãng đi bộ, là nơi các hobbit trốn các Kỵ sĩ Đen.",
+            "Kaitoke cũng có một khu cắm trại, với các chỗ không có điện giá $12 một người lớn mỗi đêm và sáu chỗ có điện giá $24, thanh toán tại máy khi đến và không nhận đặt trước. Chó được phép nếu được kiểm soát, và không có <a data-guide=\"camping-wastewater-rubbish-new-zealand\">trạm xả thải</a>. Người hâm mộ phim cũng ghé Wētā Workshop ở Miramar, nơi tour 90 phút có giá từ $63 khi đặt trực tuyến.",
+            "Hãy thêm một ngày cho Putangirua Pinnacles ở Wairarapa, những ngọn tháp đá kỳ lạ từng là Dimholt Road dẫn đến Paths of the Dead. Nơi này cách Wellington khoảng hai giờ lái xe, và khu cắm trại của DOC bên cạnh khu bảo tồn giá $10 một người lớn, đặt trước, với 50 chỗ không có điện. Nước máy ở đó không an toàn để uống và không phải lúc nào cũng có, nên hãy tự mang nước."
+          ],
+          "tips": [
+            "Kaitoke là Rivendell",
+            "Wētā Workshop từ $63",
+            "Putangirua cần tự mang nước"
+          ]
+        },
+        {
+          "heading": "Edoras, Pelennor Fields và Đảo Nam",
+          "body": [
+            "Mount Sunday là điểm nhấn của chặng Đảo Nam: nơi này từng là Edoras, và không còn công trình dựng nào, chỉ có ngọn đồi giữa một thung lũng rộng với núi bao quanh. Đường mòn bắt đầu từ Hakatere Potts Road, cách Mount Somers khoảng 48 km về phía tây, dài 1,5 km và khoảng 30 phút mỗi chiều. Đường được xếp mức trung bình, và không cho chó vào. Lake Clearwater gần đó có một khu cắm trại gần bến hạ thuyền, có nhà vệ sinh, hộp trả tiền tự nguyện và nước phải đun sôi, cũng không cho chó vào.",
+            "Gần Twizel, trận Pelennor Fields được quay trên đất tư nhân, nên hãy đi theo tour đặt ở Twizel thay vì đi tìm một cánh cổng. <a data-guide=\"camping-in-twizel\">Hướng dẫn cắm trại ở Twizel</a> của chúng tôi có các nơi để ngủ.",
+            "Nếu bạn có thêm ngày ở phía bắc đảo, Tākaka Hill phía tây Nelson từng là Chetwood Forest, và Jens Hansen ở Nelson, tiệm kim hoàn đã làm những chiếc nhẫn cho các bộ phim, trưng bày một trong những chiếc nhẫn gốc."
+          ],
+          "tips": [
+            "Đỗ xe và đi bộ ở Mount Sunday",
+            "Pelennor là đất tư nhân: hãy đi tour",
+            "Đun sôi nước ở Lake Clearwater"
+          ]
+        },
+        {
+          "heading": "Queenstown, Glenorchy và Mavora Lakes",
+          "body": [
+            "Hãy lấy Twelve Mile Delta làm điểm xuất phát, cách Queenstown 12 km về phía tây: đây từng là trại Ithilien nơi Sam nấu thịt thỏ, có 100 chỗ không có điện giá $18 một người lớn và $9 một trẻ em, và không nhận đặt trước. Chó phải được dắt bằng dây. Từ Queenstown, Kawarau Suspension Bridge cạnh Chard Road từng là Argonath, với các cột đá được thêm bằng máy tính, và Arrowtown có đường đi bộ đến Ford of Bruinen trên Arrow River.",
+            "Hãy lái đến Glenorchy để ngắm sườn Mount Earnslaw và, trên đường đến Paradise, khu rừng sồi đóng vai Lothlórien, còn Isengard được quay ở Dan's Paddock gần đó. Hướng dẫn cắm trại Queenstown - Glenorchy của chúng tôi nói về các khu cắm trại dọc con đường đó. Cảnh nước lũ ở chỗ lội qua sông được quay ở Skippers Canyon, một con đường mà các campervan thuê như của Britz có thể không được đi, nên hãy bỏ qua hoặc đi theo tour.",
+            "Ở phía nam Queenstown, Mavora Lakes từng là Nen Hithoel và một phần cảnh đoàn Fellowship rời Lothlórien. <a data-guide=\"doc-campsites-new-zealand-guide\">Khu cắm trại DOC</a> có 60 chỗ cho lều và chỗ không có điện giá $10 một người lớn, đặt trước, và cách State Highway 94 39 km đường sỏi. Hãy hỏi công ty cho thuê xe trước, vì một số nơi cần được cho phép khi đi đường dài không trải nhựa. Quanh Te Anau, Takaro Road từng là Fangorn Forest và Waiau River đóng vai Anduin. Hướng dẫn cắm trại ở Te Anau của chúng tôi nói về nơi ngủ ở cuối lộ trình."
+          ],
+          "tips": [
+            "Twelve Mile Delta: không nhận đặt trước",
+            "Bỏ qua Skippers nếu đi xe thuê",
+            "Hỏi trước khi đi đường sỏi đến Mavora"
+          ]
+        },
+        {
+          "heading": "Nơi cắm trại và chi phí cho hai người",
+          "body": [
+            "Hãy dự trù vài trăm đô la cho các tour và rất ít cho các khu cắm trại DOC. Hai người lớn trả từ $386 cho cả Hobbiton và Wētā Workshop. Một đêm ở hầu hết các nơi nêu trên tốn từ $20 đến $48 cho hai người, và Lake Clearwater thanh toán qua hộp tự nguyện.",
+            "Phần lớn các khu cắm trại này khá đơn giản, nên hãy lên kế hoạch tắm, xả thải và lấy nước tại các <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> trên đường đi. Vào đêm mùa hè, các khu DOC nhận đặt trước có thể kín chỗ, còn Twelve Mile Delta không nhận đặt trước, nên hãy đến trước giữa buổi chiều."
+          ],
+          "tips": [
+            "Từ $386 cho hai tour",
+            "Đêm ở DOC từ $20 cho hai người",
+            "Xen kẽ holiday park để tắm"
+          ],
+          "table": {
+            "caption": "Giá mỗi đêm cho hai người lớn ở chỗ không có điện, trừ khi có ghi chú khác, lấy từ các trang của DOC, Greater Wellington và Ashburton District, đọc ngày 23 tháng 12 năm 2026.",
+            "head": [
+              "Nơi cắm trại",
+              "Gần",
+              "Chi phí cho hai người",
+              "Đặt chỗ"
+            ],
+            "rows": [
+              [
+                "Mangawhero",
+                "Ohakune",
+                "$36",
+                "Bắt buộc"
+              ],
+              [
+                "Mangahuia",
+                "National Park",
+                "$36",
+                "Bắt buộc"
+              ],
+              [
+                "Kaitoke",
+                "Rivendell",
+                "$24 (có điện $48)",
+                "Không cần"
+              ],
+              [
+                "Putangirua Pinnacles",
+                "Dimholt Road",
+                "$20",
+                "Bắt buộc"
+              ],
+              [
+                "Lake Clearwater",
+                "Edoras",
+                "Hộp tự nguyện",
+                "Không nêu"
+              ],
+              [
+                "Twelve Mile Delta",
+                "Queenstown",
+                "$36",
+                "Không cần"
+              ],
+              [
+                "Mavora Lakes",
+                "Nen Hithoel",
+                "$20",
+                "Bắt buộc"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Lên kế hoạch chuyến đi Chúa tể của những chiếc nhẫn trong KiwiCamping",
+          "body": [
+            "KiwiCamping hiển thị bản đồ các <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a>, holiday park, nhà trú và trạm xả thải trên cả hai đảo. Hãy lưu khu cắm trại gần nhất của từng địa điểm, thêm chúng vào một chuyến đi theo thứ tự lái xe, và ứng dụng sẽ cho biết khoảng cách giữa từng cặp điểm và dự báo thời tiết cho từng nơi, điều hữu ích trước khi đi bộ ở Mount Sunday.",
+            "Ứng dụng không đánh dấu địa điểm quay phim, không nhận đặt chỗ và không theo dõi các đợt đóng cửa, nên hãy mở thêm danh sách địa điểm của DOC và Journey Planner của NZTA. Đây là ứng dụng dành cho iPhone."
+          ],
+          "tips": [
+            "Lưu các khu cắm trại theo thứ tự",
+            "Dự báo thời tiết ở mỗi điểm dừng",
+            "Kiểm tra tình trạng đóng cửa trong ngày"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Có thể tham quan Hobbiton mà không đi theo tour không?",
+          "Không. Hobbiton Movie Set gần Matamata chỉ mở cho tour có hướng dẫn. Signature Tour giá $130 một người lớn trong khoảng 2,5 giờ, nên hãy đặt chỗ trước khi lái xe đến đó."
+        ],
+        [
+          "Edoras ở đâu tại New Zealand?",
+          "Mount Sunday, trong thung lũng Rangitata ở vùng đồi núi cao Canterbury. Hãy đỗ xe trên Hakatere Potts Road, cách Mount Somers khoảng 48 km về phía tây, và đi bộ theo đường mòn, khoảng 30 phút mỗi chiều. Không cho chó vào."
+        ],
+        [
+          "Có thể xem các địa điểm quay Chúa tể của những chiếc nhẫn từ Queenstown không?",
+          "Có. Địa điểm Argonath ở Kawarau Suspension Bridge, Ford of Bruinen ở Arrowtown, Twelve Mile Delta và đầu Glenorchy của Lake Wakatipu đều nằm trong vòng một ngày từ thị trấn."
+        ],
+        [
+          "Những địa điểm quay Chúa tể của những chiếc nhẫn nào gần Wellington?",
+          "Mount Victoria cho khu rừng Hobbiton, Harcourt Park cho các khu vườn của Isengard, Hutt River cho Anduin và công viên khu vực Kaitoke cho Rivendell. Putangirua Pinnacles ở Wairarapa là Dimholt Road."
+        ],
+        [
+          "Cần bao nhiêu ngày cho một chuyến đi đường dài Chúa tể của những chiếc nhẫn?",
+          "Khoảng hai tuần cho cả hai đảo, với khoảng 1.830 km lái xe cộng các chuyến đi phụ và một chuyến phà qua Cook Strait. Nếu chỉ có một tuần, hãy chọn một đảo."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: các địa điểm quay Chúa tể của những chiếc nhẫn"
+        },
+        {
+          "label": "Tourism New Zealand: các địa điểm quay Chúa tể của những chiếc nhẫn"
+        },
+        {
+          "label": "DOC: lịch sử của Tongariro National Park"
+        },
+        {
+          "label": "Hobbiton Movie Set: Signature Tour"
+        },
+        {
+          "label": "Wētā Workshop: tour ở Wellington"
+        },
+        {
+          "label": "DOC: khu cắm trại Mangawhero"
+        },
+        {
+          "label": "DOC: khu cắm trại Mangahuia"
+        },
+        {
+          "label": "Greater Wellington: công viên khu vực Kaitoke"
+        },
+        {
+          "label": "DOC: khu cắm trại Putangirua Pinnacles"
+        },
+        {
+          "label": "DOC: đường mòn Mount Sunday"
+        },
+        {
+          "label": "Ashburton District Council: Lake Camp và Clearwater"
+        },
+        {
+          "label": "DOC: khu cắm trại Twelve Mile Delta"
+        },
+        {
+          "label": "DOC: khu cắm trại Mavora Lakes"
+        },
+        {
+          "label": "Britz: các hạn chế đường đi ở New Zealand"
+        },
+        {
+          "label": "Lộ trình OSRM trên dữ liệu OpenStreetMap (tính ngày 23 tháng 12 năm 2026)"
         }
       ]
     }

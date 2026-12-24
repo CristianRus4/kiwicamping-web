@@ -339,7 +339,9 @@
     "car-hire-new-zealand": "Ha az autó le van foglalva, a <a>KiwiCamping alkalmazás</a> megmutatja az útvonalad menti DOC-kempingeket és nyaralóparkokat, így tudod, hova kerül a sátor minden éjszaka.",
     "esim-sim-card-phone-coverage-new-zealand-camping": "Mielőtt eltűnik a jel, mentsd el a következő kempingjeidet a <a>KiwiCamping alkalmazásban</a>, ahol az alapadataik térerő nélkül is olvashatók maradnak.",
     "holiday-park-cabins-new-zealand": "Mielőtt tetőt foglalsz az éjszakára, a <a>KiwiCamping alkalmazás</a> megmutatja, mely nyaralóparkok vannak az útvonalad mentén, és hol szállhatsz meg még a közelben.",
-    "otago-central-rail-trail-camping": "Mielőtt megpakolod a táskákat, a <a>KiwiCamping alkalmazásban</a> megjelölheted az egyes éjszakai megállók közelében lévő kempingeket, és mindegyiknél láthatod az előrejelzést."
+    "otago-central-rail-trail-camping": "Mielőtt megpakolod a táskákat, a <a>KiwiCamping alkalmazásban</a> megjelölheted az egyes éjszakai megállók közelében lévő kempingeket, és mindegyiknél láthatod az előrejelzést.",
+    "queenstown-to-invercargill-drive-guide": "Válassz egy lumsdeni, invercargilli vagy bluffi éjszakát, mielőtt elhagyod Queenstownt, a <a>KiwiCamping alkalmazás</a> pedig mutatja a köztük lévő távolságot.",
+    "lord-of-the-rings-locations-campervan-route": "Mentsd el a <a>KiwiCamping alkalmazásban</a> az egyes filmes helyszínekhez legközelebbi kempinget, és tedd őket vezetési sorrendbe, mielőtt elindulsz Aucklandből."
   },
   "pages": {
     "support": {
@@ -50317,6 +50319,534 @@
         },
         {
           "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (számítva 2026. december 23-án)"
+        }
+      ]
+    },
+    "queenstown-to-invercargill-drive-guide": {
+      "title": "Queenstown–Invercargill autóút 2027: 187 km, busz és kemping",
+      "description": "Queenstown és Invercargill között kb. 187 km, autóval 2 óra 35 perc a State Highway 6 főúton. Menetidők, a $85-os busz, ingyenes helyek és invercargilli nyaralóparkárak.",
+      "region": "Southland",
+      "imageAlt": "A vörös téglás Invercargill Water Tower fémtartállyal és kupolás tetővel nehéz szürke ég alatt, tövében fákkal",
+      "intro": "Queenstownból Invercargillbe körülbelül 187 km és 2 óra 35 perc autóval, végig a State Highway 6 főúton. Könnyű fél nap, így reggeli után indulva délután közepére már egy nyaralóparkban vagy a Bluff vízpartján lehetsz. Lakóautóval számolj 3 vagy több órával. A busz felnőttnek $85, az útba eső ingyenes önkormányzati helyek Lumsdenben, Diptonban és Wintonban vannak.",
+      "sections": [
+        {
+          "heading": "Queenstown–Invercargill távolság és menetidő",
+          "body": [
+            "Menj a State Highway 6 főúton: ez a legrövidebb útvonal, nagyjából 187 km, és nincs ok másfelé menni, hacsak nem akarsz szándékosan valahol megállni. Az út Queenstownból Frankton mellett hagyja el a várost, a Lake Wakatipu partját követi Kingstonig, mezőgazdasági területeken át Five Riversig és Lumsdenig vezet, majd délre halad Dipton és Winton érintésével Invercargillbe.",
+            "Az első harmad lassú, kanyargós tóparti út, az utolsó két harmad nyílt southlandi síkság, így Kingston után jobban haladsz. A <a data-guide=\"queenstown-to-te-anau-drive-guide\">Queenstown–Te Anau útikalauzunk</a> végigmegy a Five Riversig tartó közös szakaszon, a Kingston és Athol melletti megállókkal."
+          ],
+          "tips": [
+            "Végig SH6",
+            "Lakóautóval három óra vagy több",
+            "A leglassabb szakasz a tó mentén van"
+          ],
+          "table": {
+            "caption": "Autóval Queenstown központjából megállók nélkül, az OSRM útvonaltervezéséből, OpenStreetMap adatokon, 2026. december 23-án számítva, kerekítve.",
+            "head": [
+              "Hely",
+              "Queenstownból",
+              "Menetidő"
+            ],
+            "rows": [
+              [
+                "Five Rivers",
+                "94 km",
+                "1 óra 15 perc"
+              ],
+              [
+                "Lumsden",
+                "107 km",
+                "1 óra 25 perc"
+              ],
+              [
+                "Dipton",
+                "127 km",
+                "1 óra 40 perc"
+              ],
+              [
+                "Winton",
+                "156 km",
+                "2 óra 5 perc"
+              ],
+              [
+                "Invercargill",
+                "187 km",
+                "2 óra 35 perc"
+              ],
+              [
+                "Bluff",
+                "213 km",
+                "2 óra 55 perc"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Melyik úton menj: SH6, Gore vagy Te Anau",
+          "body": [
+            "A State Highway 6 főúton menj az egyik irányba, a hosszabb utakat pedig tartogasd a visszaútra, ha van pár napod. A Gore-on át vezető út nagyjából 232 km és valamivel több mint 3 óra, csak akkor éri meg, ha Gore vagy a keleti út a terved.",
+            "A Te Anau érintésével, majd a nyugati part mentén Riverton felé haladva nagyjából 356 km és közel 5 óra vezetés, tehát kétnapos út egy Te Anauban töltött éjszakával, nem rövidítés. Ez az út a Southern Scenic Route része, a Southern Scenic Route kempingkalauzunk pedig leírja, hol érdemes megállni rajta. Ha a South Island keleti oldalát egészen Christchurchig vissza akarod járni, a <a data-guide=\"christchurch-to-invercargill-drive-guide\">Christchurch–Invercargill útikalauz</a> ott kezdődik, ahol ez az út véget ér."
+          ],
+          "tips": [
+            "Gore: 232 km, több mint 3 óra",
+            "Te Anau érintésével: 356 km, két nap",
+            "Az SH6 a közvetlen út"
+          ]
+        },
+        {
+          "heading": "Lumsden, Dipton és Winton",
+          "body": [
+            "Szakítsd meg az utat Lumsdenben, kicsivel félúton túl, és már csak 80 km marad hátra. Van nyilvános vécé és az információs központ mellett <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezésre</a> kijelölt terület, így ez a kézenfekvő hely a lábmozgatásra, vagy hogy ott töltsd az éjszakát, ha későn indultál Queenstownból.",
+            "Dipton és Winton a következő két település a főúton. Winton nagyjából fél órára van Invercargilltől, így ez az utolsó könnyű megálló étkezésre és kávéra a város előtt.",
+            "Indulás előtt tankolj Queenstownban vagy Franktonban, ahelyett hogy arra számítanál, hogy ott találsz üzemanyagot, ahol szeretnél, és ha most vetted át a bérautót, előbb olvasd el a bal oldali közlekedésről szóló útmutatónkat. Télen a tó melletti árnyékos kanyarokban jég lehet, ezért aznap nézd meg az NZTA Journey Planner oldalát."
+          ],
+          "tips": [
+            "Lumsden kicsivel félúton túl van",
+            "Winton 30 percre van Invercargilltől",
+            "Indulás előtt tankolj"
+          ]
+        },
+        {
+          "heading": "Ingyenes kempingezés Queenstown és Invercargill között",
+          "body": [
+            "Lumsden a jó választás, ha sátorban vagy autóban alszol, mert az információs központ melletti zöld területen a lakóautók mellett ezek is megengedettek, bármely 30 napból legfeljebb hét napig. A körülötte lévő városi terület csak önellátó járműveknek való, bármely 30 napból legfeljebb három éjszakára, ezért az önkormányzat térképén a színkód szerint parkolj. Mindkét területről és az engedélyezett tartózkodási időről lásd a <a data-guide=\"freedom-camping-lumsden\">szabad kempingezés Lumsdenben</a> útmutatónkat.",
+            "Dipton és Winton csak tanúsított önellátó járműveknek való, érvényes tanúsítvánnyal az ablakban, bármely 30 napból legfeljebb hét napig. Wintonban van egy három éjszakára korlátozott terület is, és mindhárom helyen a kutyát pórázon kell tartani. A Southland District Council 2026. november 20-tól társadalmi egyeztetést folytatott egy új rendeletről, ezért érkezéskor olvasd el a táblát. A <a data-guide=\"freedom-camping-southland-2026\">szabad kempingezés Southlandben</a> útmutatónk a körzet többi helyét is bemutatja.",
+            "Invercargill saját önkormányzattal rendelkező város, a körzettől különálló, ezért ne feltételezd, hogy ott ugyanezek a szabályok érvényesek. Mielőtt bármelyik városi parkolóban aludnál, kérdezz az önkormányzatnál vagy nézd meg a táblákat, vagy foglalj egy <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralóparkot</a>, és a kérdés megoldódott."
+          ],
+          "tips": [
+            "Lumsden: sátor is engedélyezett",
+            "Dipton és Winton: csak önellátó járművek",
+            "Invercargillnek saját önkormányzata van"
+          ]
+        },
+        {
+          "heading": "Hol kempingezz Invercargillben és Bluffban",
+          "body": [
+            "A <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralóparkok</a> közül a Beach Road Holiday Parkot válaszd a tengerparti oldalért, a Central City Camping Parkot, ha be akarsz sétálni a városba, az Amble On Innt pedig a kórház közelében lévő csendes, félig vidéki peremért. A Bluff Camping Ground az, ha a South Island déli csücskén akarsz ébredni, vagy a Stewart Island felé induló komppal mész.",
+            "A Beach Road a Sandy Point Domainben áll, nagyjából 1,7 km-re az Oreti Beachtől, áramos és sátorhelyekkel, faházakkal és <a data-guide=\"camping-wastewater-rubbish-new-zealand\">ürítőállomással</a>, a háziállatot a területen megengedi, a szobákban nem. A Central City Camping Park a Tweed Street 209. szám alatt van, néhány száz méterre a központtól, 25 áramos hellyel, sátorhelyekkel és faházakkal, köztük saját fürdőszobás egységekkel. Az Amble On Inn nagyjából 10 percre van a központtól, állatbarátnak mondja magát, és van ürítőállomása.",
+            "Bluffban a Gregory Streeten lévő kempingnek 17 áramos helye van, mindegyik saját vízzel, valamint konyha, zuhanyzók, mosókonyha és ürítőállomás. Háziállathoz engedély kell, ezért érkezés előtt hívd fel őket, ha viszel egyet. 1,5 km-re van a Stirling Pointtól, ahol a State Highway 1 véget ér."
+          ],
+          "tips": [
+            "Beach Road: az Oreti Beach közelében",
+            "Central City: gyalog a városba",
+            "Bluff: 1,5 km a Stirling Pointtól"
+          ],
+          "table": {
+            "caption": "Az áramos és áram nélküli helyek alapdíjai két felnőttre, az egyes nyaralóparkok saját weboldala vagy foglalási oldala alapján, 2026. december 23-án. Ellenőrizd az árat a saját időpontodra.",
+            "head": [
+              "Nyaralópark",
+              "Áramos hely két főre",
+              "Áram nélküli hely vagy sátor két főre"
+            ],
+            "rows": [
+              [
+                "Central City Camping Park",
+                "$45",
+                "$42"
+              ],
+              [
+                "Beach Road Holiday Park",
+                "$50-től",
+                "$40-től"
+              ],
+              [
+                "Amble On Inn",
+                "$55-től",
+                "$55-től"
+              ],
+              [
+                "Bluff Camping Ground",
+                "Kérdezz a kempingben",
+                "Kérdezz a kempingben"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Queenstownból Invercargillbe busszal",
+          "body": [
+            "Ha nincs járműved, menj busszal: a Catch a Bus South a State Highway 6 főúton jár, és Queenstown központjából Invercargill központjába felnőttnek $85-ba kerül, a viteldíj életkortól és felvételi helytől függően változik. Biztonságos, szabályos helyeken veszi fel az utasokat, Queenstown központjában az Athol Street buszmegállóból.",
+            "A társaság szerint a sűrű forgalom gyakran késlelteti a járatot, ezért ne foglalj rá szűk repülős vagy komp csatlakozást, és foglaláskor említsd meg nekik az esetleges csatlakozást. Az Invercargill Airport az Air New Zealand járatait listázza Christchurchbe és Aucklandba, így hasznos módja Southlandből való távozásnak, ha az utat egy irányba teszed meg."
+          ],
+          "tips": [
+            "$85 a felnőttjegy",
+            "Athol Street megálló a központban",
+            "Hagyj tartalékot a késésekre"
+          ]
+        },
+        {
+          "heading": "Mit csinálj a túlsó végén",
+          "body": [
+            "Adj Invercargillnek egy délutánt, Bluffnak fél napot. Az invercargilli vörös téglás víztorony megér egy fényképet, a Queens Park pedig a séták helye. A várostól 27 km és nagyjából 20 perc Bluff, ahol a Stirling Point útjelző tábla jelzi a State Highway 1 végét, és ösvények vezetnek fel a Motupōhue Bluff Hillre egy kilátóplatformhoz.",
+            "A bluffi osztriga márciustól augusztusig szezonális, ezért ezeken a hónapokon kívül kóstold meg a kék tőkehalat. Ha a Stewart Island a következő, a komp Bluffból indul, a <a data-guide=\"rakiura-stewart-island-camping-guide\">Rakiura Stewart Island kempingkalauzunk</a> pedig leírja, mit vigyél át. Ha inkább nyugatra tartasz, Riverton és a Fiordland part a Southern Scenic Route mentén van."
+          ],
+          "tips": [
+            "Víztorony és Queens Park",
+            "Stirling Point Bluffban",
+            "Osztriga márciustól augusztusig"
+          ]
+        },
+        {
+          "heading": "Az út tervezése a KiwiCamping alkalmazásban",
+          "body": [
+            "A KiwiCamping térképen mutatja a <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralóparkokat</a>, kempingeket, menedékházakat és ürítőállomásokat egész Southlandben. Add hozzá egy útitervhez a queenstowni kiindulást, egy lumsdeni megállót és az invercargilli vagy bluffi szállást, és megmutatja az egyes párok közti távolságot és mindegyikhez az előrejelzést.",
+            "Nem követi az útlezárásokat és az <a data-guide=\"camping-rules-local-councils-new-zealand\">önkormányzati rendeleteket</a>, ezért aznap nézd meg az NZTA oldalát és a táblákat. Ez egy iPhone-alkalmazás."
+          ],
+          "tips": [
+            "Megállók az utazás sorrendjében",
+            "Előrejelzés minden megállónál",
+            "A szabályokat a táblán ellenőrizd"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Mennyi ideig tart autóval Queenstownból Invercargillbe?",
+          "Megállók nélkül 187 km-re nagyjából 2 óra 35 perc autóval. Lakóautóval és nyári forgalomban számolj 3 vagy több órával."
+        ],
+        [
+          "Van busz Queenstownból Invercargillbe?",
+          "Igen. A Catch a Bus South ajtótól ajtóig jellegű szolgáltatást nyújt a State Highway 6 főúton, felnőttnek $85 Queenstown központjától Invercargill központjáig. Foglalj előre."
+        ],
+        [
+          "Repülhetsz Queenstownból Invercargillbe?",
+          "Közvetlenül nem, menetrend szerinti Air New Zealand járaton: az Invercargill Airport Christchurchöt és Aucklandot listázza. A két város között a szokásos út a közút."
+        ],
+        [
+          "Hol kempingezhetsz Invercargillben?",
+          "A Beach Road Holiday Park Sandy Pointnál, az Amble On Inn és a Central City Camping Park egyaránt fogad lakóautókat és sátrakat. Egy áramos hely két főre éjszakánként $45 és $55 között van. A Bluff Camping Ground további 27 km-re van délre."
+        ],
+        [
+          "Milyen messze van Bluff Queenstowntól?",
+          "Nagyjából 213 km és autóval alig 3 óra, vagyis Invercargill plusz még 27 km a State Highway 1 főúton."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap adatokon (számítva: 2026. december 23.)"
+        },
+        {
+          "label": "Southland District Council: szabad kempingezés Lumsdenben"
+        },
+        {
+          "label": "Southland District Council: szabad kempingezés Diptonban"
+        },
+        {
+          "label": "Southland District Council: szabad kempingezés Wintonban"
+        },
+        {
+          "label": "Southland District Council: szabad kempingezési helyek"
+        },
+        {
+          "label": "Beach Road Holiday Park"
+        },
+        {
+          "label": "Central City Camping Park"
+        },
+        {
+          "label": "Amble On Inn"
+        },
+        {
+          "label": "Bluff Camping Ground"
+        },
+        {
+          "label": "Catch a Bus South: Queenstown–Invercargill"
+        },
+        {
+          "label": "Invercargill Airport: járatinformációk"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "lord-of-the-rings-locations-campervan-route": {
+      "title": "Gyűrűk ura helyszínek lakóautóval 2027: útvonal és kempingek",
+      "description": "A Gyűrűk ura új-zélandi helyszínei lakóautóval: Hobbiton, Mordor, Rivendell, Edoras és Glenorchy, a vezetési szakaszok, DOC kempingek felnőttenként $10-tól és mit foglalj.",
+      "region": "Új-Zéland",
+      "imageAlt": "A Mount Sunday, sziklás, aranyszínű domb a Rangitata völgyben, Edoras helyszíne, mögötte hosszú, kopár hegylánc",
+      "intro": "A legismertebb Gyűrűk ura helyszínek nagy részét egyetlen, nagyjából kéthetes lakóautós úton elérheted: Hobbiton Matamata közelében, Mordor a Mount Ruapehu környékén, Rivendell és Isengard Wellington közelében, Edoras a Mount Sundayen, valamint a Queenstown, Glenorchy és Mavora Lakes tájai. Hobbitonhoz és a Pelennor Fieldshez szervezett túra kell. A többi nagy része állami természetvédelmi területen, parkokban vagy út menti kilátóknál van, olcsó DOC kempingekkel a közelben.",
+      "sections": [
+        {
+          "heading": "Az útvonal: Gyűrűk ura helyszínek északról délre",
+          "body": [
+            "Északról délre haladj, Aucklandtől Te Anauig, és a közepén vedd igénybe a kompot Wellingtonból Pictonba. Autóval ez kitérők nélkül nagyjából 1830 km, vagyis majdnem 25 óra a volán mögött, ezért számolj két héttel, és többel, ha gyalogolnál is. Lakóautóval minden szakaszhoz adj hozzá időt.",
+            "Kevés a napod? Válassz egy szigetet. Az Északi-sziget nagyjából öt nap alatt adja Hobbitont, Mordort és a wellingtoni helyszíneket, a Déli-sziget pedig nagyjából egy hét alatt Edorast és azt a hegyvidéki tájat, amelyet a legtöbben elképzelnek. A <a data-guide=\"cook-strait-ferry-campervan-guide\">Cook Strait kompos lakóautós útmutatónk</a> arról szól, hogyan foglalhatod le az átkelést, amit nyáron korán érdemes megtenni."
+          ],
+          "tips": [
+            "Nagyjából 1830 km plusz kitérők",
+            "Két hét mindkét szigetre",
+            "Foglald le korán a kompot"
+          ],
+          "table": {
+            "caption": "Fő vezetési szakaszok autóval, megállók nélkül, az OpenStreetMap-adatokon alapuló OSRM útvonaltervezésből, 2026. december 23-án számolva, kerekítve. A komp átkelése nincs benne.",
+            "head": [
+              "Szakasz",
+              "Távolság",
+              "Vezetési idő",
+              "Mit látsz"
+            ],
+            "rows": [
+              [
+                "Auckland – Hobbiton",
+                "165 km",
+                "2 óra",
+                "A Shire"
+              ],
+              [
+                "Hobbiton – Ohakune",
+                "242 km",
+                "3 óra 15 perc",
+                "Mordor és Ithilien"
+              ],
+              [
+                "Ohakune – Kaitoke",
+                "287 km",
+                "3 óra 55 perc",
+                "Rivendell"
+              ],
+              [
+                "Kaitoke – Wellington",
+                "42 km",
+                "40 perc",
+                "Isengard, Mount Victoria"
+              ],
+              [
+                "Picton – Mount Sunday",
+                "488 km",
+                "6 óra 45 perc",
+                "Edoras"
+              ],
+              [
+                "Mount Sunday – Twizel",
+                "236 km",
+                "3 óra 20 perc",
+                "Pelennor Fields"
+              ],
+              [
+                "Twizel – Queenstown",
+                "199 km",
+                "2 óra 35 perc",
+                "Argonath, Arrowtown"
+              ],
+              [
+                "Queenstown – Te Anau",
+                "171 km",
+                "2 óra 15 perc",
+                "Fangorn, az Anduin"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hobbiton és a Shire",
+          "body": [
+            "Hobbitonnal kezdj, ez egy állandó díszlet, amelyen végigsétálhatsz, és ezt foglald le először. Csak vezetett túrával látogatható, amely a Matamatában, a 501 Buckland Roadon lévő The Shire's Resttől indul, nagyjából 2,5 óráig tart, és a díszletig tartó buszozást is tartalmazza. Érkezz 20 perccel korábban.",
+            "A Signature Tour ára felnőttnek $130, a 11 és 17 év közöttieknek $65, a két felnőttből és két fiatalból álló családnak pedig $332, a 11 év alattiak ingyenesek, de nekik is jegyet kell váltani. Két felnőtt $260-at fizet. Foglalj, mielőtt a napokat köréje tervezed, főleg nyáron. Az Aucklandből induló útra Waitomóval kiegészítve lásd az <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">Auckland – Waitomo és Hobbiton autós útmutatónkat</a>."
+          ],
+          "tips": [
+            "Csak vezetett túrával",
+            "$130 felnőttnek",
+            "Érkezz 20 perccel korábban"
+          ]
+        },
+        {
+          "heading": "Mordor és Ithilien a Mount Ruapehu környékén",
+          "body": [
+            "Mordorért irány a Tongariro National Park: a Mount Ngāuruhoe-t digitálisan módosították, hogy Mount Doom legyen, a Ruapehu Whakapapa és Tūkino sípályái pedig az Emyn Muil és a Mordor kapuja szerepét játszották. A Tawhai Falls, a Forbidden Pool, nagyjából 10 perc sétára van egy parkolótól, amely nagyjából 4 km-re van Whakapapa Village-től. Ohakune közelében a Mangawhero River volt a helyszíne Gollum halászatának Ithilienben, az Ohakune Mountain Roadról érhető el.",
+            "Két <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kemping</a> jó bázis, mindkettő felnőttenként $18, gyerekenként $9, foglalás kötelező, és kutya nem jöhet. A Mangawhero 2 km-re van Ohakunétól a Mountain Roadon, 12 hellyel, ebből 6 lakóautónak is megfelel. A Mangahuia a State Highway 47 főútról nyílik, 6 km-re keletre National Park falutól, 21 hellyel, ebből 15 lakóautónak is megfelel. A kis helyek gyorsan elfogynak, ezért érkezés előtt foglalj.",
+            "Olvasd el a bérleti szerződést, mielőtt sípályaúton mennél fel: a Britz például június 1. és október 31. között nem engedi lakóautóit a sípályák megközelítő útjaira."
+          ],
+          "tips": [
+            "A Ngāuruhoe a Mount Doom",
+            "Foglalj Mangawherót vagy Mangahuiát",
+            "Kutya nem jöhet a nemzeti parkba"
+          ]
+        },
+        {
+          "heading": "Rivendell, Isengard és a wellingtoni helyszínek",
+          "body": [
+            "Wellington a legsűrűbb megálló az útvonalon, ezért adj neki két éjszakát. A Kaitoke Regional Park, a várostól nagyjából 45 percre északra, Rivendell volt, a forgatási helyszín éppen a hídon túl van a parkolótól. Az Upper Hutt városában lévő Harcourt Park lett Isengard kertje, a Hutt River a Moonshine és a Tōtara Park közötti szakaszon az Anduin volt, a Mount Victoria erdeje pedig, amely sétatávolságra van a belvárostól, ott bújtak el a hobbitok a Black Riders elől.",
+            "Kaitokében kemping is van, áram nélküli helyekkel felnőttenként $12 éjszakánként, és hat áramos hellyel $24-ért, érkezéskor az automatáknál fizetve, foglalás nélkül. A kutyák megfelelő felügyelet mellett jöhetnek, és nincs <a data-guide=\"camping-wastewater-rubbish-new-zealand\">ürítőállomás</a>. A filmrajongók a Miramarban lévő Wētā Workshopot is felkeresik, ahol a 90 perces túra online $63-tól kezdődik.",
+            "Adj hozzá egy napot a Wairarapában lévő Putangirua Pinnaclesre, a kísérteties kőtornyokra, amelyek a Dimholt Road voltak a Paths of the Dead felé. Wellingtontól nagyjából két óra autóval, a rezervátum melletti DOC kemping felnőttenként $10, előre kell foglalni, és 50 áram nélküli hely van. Az ottani csapvíz nem iható, és nem mindig folyik, ezért hozz magaddal vizet."
+          ],
+          "tips": [
+            "A Kaitoke Rivendell",
+            "Wētā Workshop $63-tól",
+            "Putangiruához vigyél saját vizet"
+          ]
+        },
+        {
+          "heading": "Edoras, a Pelennor Fields és a Déli-sziget",
+          "body": [
+            "A Mount Sunday a Déli-sziget szakaszának csúcspontja: ez volt Edoras, és semmi épített nem maradt belőle, csak a domb egy széles völgyben, hegyekkel körülvéve. Az ösvény a Hakatere Potts Roadról indul, nagyjából 48 km-re nyugatra Mount Somerstől, és egy irányban 1,5 km, nagyjából 30 perc. Közepes nehézségű, kutyát nem szabad vinni. A közeli Lake Clearwaternél van egy kemping a csónakrámpa mellett, vécékkel, bizalmi pénzdobozzal és forralandó vízzel, ott sem jöhet kutya.",
+            "Twizel közelében a Pelennor Fields csatáját magánterületen forgatták, ezért a Twizelben foglalt túrával menj, ahelyett, hogy kaput keresnél. A <a data-guide=\"camping-in-twizel\">Kempingezés Twizelben útmutatónk</a> megmutatja, hol alhatsz.",
+            "Ha van extra napod a sziget északi részén, a Nelsontól nyugatra lévő Tākaka Hill volt a Chetwood Forest, a nelsoni Jens Hansen pedig, az az aranyműves, aki a filmek gyűrűit készítette, az eredetiek egyikét állítja ki."
+          ],
+          "tips": [
+            "Parkolj és sétálj a Mount Sundayen",
+            "A Pelennor magánterület: menj túrával",
+            "Forrald a vizet a Lake Clearwaternél"
+          ]
+        },
+        {
+          "heading": "Queenstown, Glenorchy és Mavora Lakes",
+          "body": [
+            "Szállj meg a Twelve Mile Deltában, Queenstowntól 12 km-re nyugatra: ez volt az Ithilien tábor, ahol Sam nyulat süt, 100 áram nélküli hely van, felnőttenként $18, gyerekenként $9, és nem fogad foglalást. A kutyák pórázon maradnak. Queenstownból a Chard Roadról nyíló Kawarau Suspension Bridge volt az Argonath, az oszlopokat számítógéppel adták hozzá, Arrowtownban pedig sétaút vezet a Ford of Bruinenhez az Arrow Riveren.",
+            "Menj Glenorchyba a Mount Earnslaw lejtőiért, és a Paradise felé vezető úton a bükkerdőért, amely Lothlórient alakította, Isengardot pedig a közeli Dan's Paddockban forgatták. A Queenstown – Glenorchy kempingezési útmutatónk az út menti kempingeket mutatja be. A gázlónál az áradást a Skippers Canyonban forgatták, ezt az utat a bérelt lakóautók, például a Britzéi, nem használhatják, ezért hagyd ki, vagy menj túrával.",
+            "Queenstowntól délre a Mavora Lakes volt a Nen Hithoel és a Fellowship Lothlórienből való távozásának egy része. A <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kempingben</a> 60 sátor- és áram nélküli hely van felnőttenként $10-ért, előre kell foglalni, és a State Highway 94 főúttól 39 km kavicsút vezet hozzá. Előbb kérdezd meg a bérbeadót, mert egyeseknek engedély kell a hosszú burkolatlan utakhoz. Te Anau környékén a Takaro Road volt a Fangorn Forest, a Waiau River pedig az Anduint játszotta. A Kempingezés Te Anauban útmutatónk megmutatja, hol aludj az útvonal végén."
+          ],
+          "tips": [
+            "Twelve Mile Delta: foglalás nélkül",
+            "Skippers Canyont hagyd ki bérelt lakóautóval",
+            "Kérdezz a Mavora kavicsút előtt"
+          ]
+        },
+        {
+          "heading": "Kempingek és költségek két főre",
+          "body": [
+            "Számolj néhány száz dollárral a túrákra és nagyon kevéssel a DOC kempingekre. Két felnőtt a Hobbitonért és a Wētā Workshopért együtt $386-tól fizet. Egy éjszaka a fenti helyek többségén $20 és $48 között van két főre, a Lake Clearwater pedig bizalmi pénzdobozos.",
+            "E kempingek többsége egyszerű, ezért a zuhanyozást, a szennyvíz ürítését és a vízvételt az útba eső <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralóparkok</a> köré tervezd. Nyáron betelhetnek a foglalást fogadó DOC kempingek, a Twelve Mile Delta pedig nem fogad foglalást, ezért a délután közepéig érkezz meg."
+          ],
+          "tips": [
+            "$386-tól a két túra",
+            "DOC éjszakák két főre $20-tól",
+            "Keverd nyaralóparkokkal a zuhanyok miatt"
+          ],
+          "table": {
+            "caption": "Éjszakánkénti ár két felnőttre áram nélküli helyen, ha nincs másként jelölve, a DOC, a Greater Wellington és az Ashburton District oldalairól, 2026. december 23-án olvasva.",
+            "head": [
+              "Kemping",
+              "Közelében",
+              "Költség két főre",
+              "Foglalás"
+            ],
+            "rows": [
+              [
+                "Mangawhero",
+                "Ohakune",
+                "$36",
+                "Kötelező"
+              ],
+              [
+                "Mangahuia",
+                "National Park",
+                "$36",
+                "Kötelező"
+              ],
+              [
+                "Kaitoke",
+                "Rivendell",
+                "$24, áramos hellyel $48",
+                "Nincs"
+              ],
+              [
+                "Putangirua Pinnacles",
+                "Dimholt Road",
+                "$20",
+                "Kötelező"
+              ],
+              [
+                "Lake Clearwater",
+                "Edoras",
+                "Bizalmi pénzdoboz",
+                "Nincs megadva"
+              ],
+              [
+                "Twelve Mile Delta",
+                "Queenstown",
+                "$36",
+                "Nincs"
+              ],
+              [
+                "Mavora Lakes",
+                "Nen Hithoel",
+                "$20",
+                "Kötelező"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A Gyűrűk ura út tervezése a KiwiCampingben",
+          "body": [
+            "A KiwiCamping mindkét szigeten feltérképezi a <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kempingeket</a>, nyaralóparkokat, menedékházakat és ürítőállomásokat. Mentsd el az egyes helyszínek legközelebbi kempingjét, add hozzá őket egy úthoz vezetési sorrendben, és megmutatja az egyes párok közötti távolságot és mindegyikhez az előrejelzést, ami a Mount Sunday-i séta előtt segít.",
+            "Az alkalmazás nem jelöli a filmes helyszíneket, nem fogad foglalást és nem követi a lezárásokat, ezért tartsd nyitva a DOC helyszínlistáját és az NZTA Journey Plannerét is. iPhone-os alkalmazás."
+          ],
+          "tips": [
+            "Mentsd el sorrendben a kempingeket",
+            "Előrejelzés minden megállónál",
+            "Aznap nézd meg a lezárásokat"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Meglátogatható Hobbiton túra nélkül?",
+          "Nem. A Matamata melletti Hobbiton Movie Set csak vezetett túrával látogatható. A Signature Tour felnőttenként $130, és nagyjából 2,5 óra, ezért foglalj, mielőtt odamész."
+        ],
+        [
+          "Hol van Edoras Új-Zélandon?",
+          "A Mount Sunday, a Rangitata völgyben, a Canterbury felföldön. Parkolj a Hakatere Potts Roadon, nagyjából 48 km-re nyugatra Mount Somerstől, és sétálj az ösvényen, egy irányban nagyjából 30 perc. Kutya nem jöhet."
+        ],
+        [
+          "Láthatók Gyűrűk ura helyszínek Queenstownból?",
+          "Igen. Az Argonath helyszíne a Kawarau Suspension Bridge-nél, a Ford of Bruinen Arrowtownban, a Twelve Mile Delta és a Lake Wakatipu glenorchyi vége mind egy napon belül elérhető a városból."
+        ],
+        [
+          "Mely Gyűrűk ura helyszínek vannak Wellington közelében?",
+          "A Mount Victoria a hobbitok erdejéért, a Harcourt Park Isengard kertjeiért, a Hutt River az Anduinért és a Kaitoke Regional Park Rivendellért. A Wairarapában lévő Putangirua Pinnacles volt a Dimholt Road."
+        ],
+        [
+          "Hány nap kell egy Gyűrűk ura autós körútra?",
+          "Nagyjából két hét mindkét szigetre, nagyjából 1830 km vezetéssel plusz kitérőkkel és egy Cook Strait komppal. Egy hétre válassz egy szigetet."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Gyűrűk ura helyszínek"
+        },
+        {
+          "label": "Tourism New Zealand: A Gyűrűk ura forgatási helyszínei"
+        },
+        {
+          "label": "DOC: a Tongariro National Park története"
+        },
+        {
+          "label": "Hobbiton Movie Set: Signature Tour"
+        },
+        {
+          "label": "Wētā Workshop: wellingtoni túra"
+        },
+        {
+          "label": "DOC: Mangawhero kemping"
+        },
+        {
+          "label": "DOC: Mangahuia kemping"
+        },
+        {
+          "label": "Greater Wellington: Kaitoke Regional Park"
+        },
+        {
+          "label": "DOC: Putangirua Pinnacles kemping"
+        },
+        {
+          "label": "DOC: Mount Sunday ösvény"
+        },
+        {
+          "label": "Ashburton District Council: Lake Camp és Clearwater"
+        },
+        {
+          "label": "DOC: Twelve Mile Delta kemping"
+        },
+        {
+          "label": "DOC: Mavora Lakes kemping"
+        },
+        {
+          "label": "Britz: útkorlátozások Új-Zélandon"
+        },
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (számolva 2026. december 23.)"
         }
       ]
     }

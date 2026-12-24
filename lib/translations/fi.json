@@ -339,7 +339,9 @@
     "car-hire-new-zealand": "Kun auto on varattu, <a>KiwiCamping-sovellus</a> näyttää DOC:n leirintäalueet ja lomapuistot reitilläsi, joten tiedät, minne teltta pystytetään joka yönä.",
     "esim-sim-card-phone-coverage-new-zealand-camping": "Ennen kuin kuuluvuus katoaa, tallenna seuraavat leirisi <a>KiwiCamping-sovellukseen</a>, jossa niiden keskeiset tiedot pysyvät luettavissa ilman kuuluvuutta.",
     "holiday-park-cabins-new-zealand": "Ennen kuin varaat katon yöksi, <a>KiwiCamping-sovellus</a> näyttää, mitkä lomapuistot ovat reitin varrella ja missä muualla lähistöllä voisit yöpyä.",
-    "otago-central-rail-trail-camping": "Ennen kuin lastaat pyörän laukut, <a>KiwiCamping-sovelluksella</a> voit merkitä kunkin yön pysähdyspaikan lähellä olevat leirintäalueet ja nähdä sääennusteen jokaisessa."
+    "otago-central-rail-trail-camping": "Ennen kuin lastaat pyörän laukut, <a>KiwiCamping-sovelluksella</a> voit merkitä kunkin yön pysähdyspaikan lähellä olevat leirintäalueet ja nähdä sääennusteen jokaisessa.",
+    "queenstown-to-invercargill-drive-guide": "Valitse yö Lumsdenissa, Invercargillissa tai Bluffissa ennen kuin lähdet Queenstownista, ja katso välimatkat <a>KiwiCamping-sovelluksesta</a>.",
+    "lord-of-the-rings-locations-campervan-route": "Tallenna kunkin kuvauspaikan lähin leiri <a>KiwiCamping-sovellukseen</a> ja järjestä ne ajojärjestykseen ennen kuin lähdet Aucklandista."
   },
   "pages": {
     "support": {
@@ -50317,6 +50319,534 @@
         },
         {
           "label": "OSRM-reititys OpenStreetMap-datalla (laskettu 23. joulukuuta 2026)"
+        }
+      ]
+    },
+    "queenstown-to-invercargill-drive-guide": {
+      "title": "Queenstownista Invercargilliin 2027: 187 km, bussi ja leirintä",
+      "description": "Queenstownista Invercargilliin on noin 187 km ja autolla 2 tuntia 35 minuuttia State Highway 6 -tietä pitkin. Ajoajat, 85 $:n bussi, ilmaiset leiriytymispaikat ja Invercargillin lomapuistojen hinnat.",
+      "region": "Southland",
+      "imageAlt": "Punatiilinen Invercargill Water Tower metallisine säiliöineen ja kupolikattoineen raskaan harmaan taivaan alla, tornin juurella puita",
+      "intro": "Queenstownista Invercargilliin on noin 187 km ja autolla 2 tuntia 35 minuuttia, koko matkan State Highway 6 -tietä etelään. Se on helppo puolen päivän matka, joten lähde aamiaisen jälkeen, niin ehdit lomapuistoon tai Bluffin satama-alueelle iltapäivän puolivälissä. Matkailuautolla varaa aikaa 3 tuntia tai enemmän. Bussi maksaa aikuiselta 85 $, ja matkan varrella olevat ilmaiset kunnan paikat ovat Lumsdenissa, Diptonissa ja Wintonissa.",
+      "sections": [
+        {
+          "heading": "Queenstownista Invercargilliin: etäisyys ja ajoaika",
+          "body": [
+            "Aja State Highway 6 -tietä: se on lyhin reitti, noin 187 km, eikä ole syytä ajaa muuta kautta, ellet halua nähdä jotain erityistä. Tie lähtee Queenstownista Franktonin ohi, seuraa Lake Wakatipua Kingstoniin, ylittää maatilamaita Five Riversiin ja Lumsdeniin ja jatkaa sitten etelään Diptonin ja Wintonin kautta Invercargilliin.",
+            "Ensimmäinen kolmannes on hidasta, mutkaista järvitietä ja kaksi viimeistä kolmannesta avointa Southlandin tasankoa, joten Kingstonin jälkeen eteneminen nopeutuu. Meidän <a data-guide=\"queenstown-to-te-anau-drive-guide\">ajo-oppaamme Queenstownista Te Anauhun</a> käy läpi yhteisen osuuden Five Riversiin sekä Kingstonin ja Atholin pysähdyspaikat."
+          ],
+          "tips": [
+            "SH6 koko matkan",
+            "Matkailuautolla kolme tuntia tai enemmän",
+            "Hitain osuus on järven varrella"
+          ],
+          "table": {
+            "caption": "Autolla Queenstownin keskustasta ilman pysähdyksiä, OSRM-reititys OpenStreetMapin datalla laskettuna 23. joulukuuta 2026, pyöristettyinä.",
+            "head": [
+              "Paikka",
+              "Queenstownista",
+              "Ajoaika"
+            ],
+            "rows": [
+              [
+                "Five Rivers",
+                "94 km",
+                "1 h 15 min"
+              ],
+              [
+                "Lumsden",
+                "107 km",
+                "1 h 25 min"
+              ],
+              [
+                "Dipton",
+                "127 km",
+                "1 h 40 min"
+              ],
+              [
+                "Winton",
+                "156 km",
+                "2 h 5 min"
+              ],
+              [
+                "Invercargill",
+                "187 km",
+                "2 h 35 min"
+              ],
+              [
+                "Bluff",
+                "213 km",
+                "2 h 55 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mitä reittiä ajaa: SH6, Gore vai Te Anau",
+          "body": [
+            "Aja State Highway 6 -tietä yhteen suuntaan ja jätä pidemmät tiet paluumatkalle, jos sinulla on päiviä ylimääräisenä. Goren kautta matka on noin 232 km ja hieman yli 3 tuntia, ja se kannattaa vain, jos Gore tai itään vievä tie on suunnitelmasi.",
+            "Te Anaun kautta ja länsirannikkoa pitkin Rivertonin kautta matka on noin 356 km ja lähes 5 tuntia ajoa, joten se on kahden päivän matka yhdellä yöllä Te Anaussa, ei oikotie. Tuo tie kuuluu Southern Scenic Routeen, ja Southern Scenic Route -leirintäoppaamme kertoo, missä sillä kannattaa pysähtyä. Jos haluat ajaa Etelä-Saaren koko itäpuolen takaisin ylös Christchurchiin, <a data-guide=\"christchurch-to-invercargill-drive-guide\">ajo-opas Christchurchista Invercargilliin</a> alkaa siitä, mihin tämä matka päättyy."
+          ],
+          "tips": [
+            "Gore: 232 km, yli 3 tuntia",
+            "Te Anaun kautta: 356 km, kaksi päivää",
+            "SH6 on suora tie"
+          ]
+        },
+        {
+          "heading": "Lumsden, Dipton ja Winton",
+          "body": [
+            "Katkaise ajo Lumsdenissa, hieman puolivälin jälkeen, niin jäljellä on enää 80 km. Siellä on yleiset vessat ja <a data-guide=\"freedom-camping-new-zealand-guide\">vapaan leiriytymisen</a> alue infokeskuksen vieressä, joten se on ilmeinen paikka jaloitteluun tai yöpymiseen, jos lähdit Queenstownista myöhään.",
+            "Dipton ja Winton ovat seuraavat kaksi kaupunkia valtatien varrella. Winton on noin puolen tunnin päässä Invercargillista, joten se on viimeinen helppo pysähdys ruokaa ja kahvia varten ennen kaupunkia.",
+            "Täytä tankki Queenstownissa tai Franktonissa ennen lähtöä sen sijaan, että luottaisit löytäväsi polttoainetta juuri sieltä, missä haluat, ja jos olet juuri noutanut vuokra-auton, lue ensin vasemmanpuoleisen liikenteen ajo-oppaamme. Talvella järven varrella olevat varjoisat mutkat voivat olla jäässä, joten tarkista NZTA:n Journey Planner samana päivänä."
+          ],
+          "tips": [
+            "Lumsden on heti puolivälin jälkeen",
+            "Wintonista Invercargilliin 30 minuuttia",
+            "Tankkaa ennen lähtöä"
+          ]
+        },
+        {
+          "heading": "Ilmainen leiriytyminen Queenstownin ja Invercargillin välillä",
+          "body": [
+            "Lumsden on oikea valinta, jos nukut teltassa tai autossa, koska infokeskuksen vieressä oleva vihreä alue sallii ne matkailuautojen lisäksi, enintään seitsemäksi päiväksi missä tahansa 30 päivän jaksossa. Sen ympärillä oleva kaupunkialue on vain omavaraisille ajoneuvoille, enintään kolmeksi yöksi missä tahansa 30 päivän jaksossa, joten pysäköi kunnan kartan värien mukaan. Molemmat alueet ja sallitut oleskeluajat löydät oppaastamme <a data-guide=\"freedom-camping-lumsden\">vapaasta leiriytymisestä Lumsdenissa</a>.",
+            "Dipton ja Winton on tarkoitettu vain sertifioiduille omavaraisille ajoneuvoille, joiden ikkunassa on voimassa oleva todistus, enintään seitsemäksi päiväksi missä tahansa 30 päivän jaksossa. Wintonissa on myös alue, jossa saa olla enintään kolme yötä, ja koirat on pidettävä talutushihnassa kaikilla kolmella alueella. Southland District Council piti kuulemista uudesta järjestyssäännöstä 20. marraskuuta 2026 alkaen, joten lue kyltti perille tullessasi. Oppaassamme <a data-guide=\"freedom-camping-southland-2026\">vapaasta leiriytymisestä Southlandissa</a> on piirikunnan muut paikat.",
+            "Invercargill on kaupunki, jolla on oma kuntansa ja joka on erillään piirikunnasta, joten älä oleta noiden sääntöjen pätevän siellä. Kysy kunnalta tai tarkista kyltit, ennen kuin nukut missään kaupungin pysäköintialueella, tai varaa <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuisto</a> ja ohita koko kysymys."
+          ],
+          "tips": [
+            "Lumsden: teltat sallittu",
+            "Dipton ja Winton: vain omavaraiset",
+            "Invercargillilla on oma kunta"
+          ]
+        },
+        {
+          "heading": "Missä leiriytyä Invercargillissa ja Bluffissa",
+          "body": [
+            "Valitse Beach Road <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> rantapuolelle, Central City Camping Park kävelymatkalle kaupunkiin ja Amble On Inn rauhalliseen puolimaaseutumaiseen reunaan sairaalan lähellä. Bluff Camping Ground sopii, jos haluat herätä Etelä-Saaren eteläkärjessä tai olet menossa Stewart Islandin lautalle.",
+            "Beach Road sijaitsee Sandy Point Domainissa, noin 1,7 km:n päässä Oreti Beachista, ja siellä on sähköpaikkoja ja telttapaikkoja, mökkejä ja <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tyhjennyspiste</a>. Lemmikit sallitaan alueella mutta ei huoneissa. Central City Camping Park osoitteessa 209 Tweed Street on muutaman sadan metrin päässä keskustasta, ja siellä on 25 sähköpaikkaa, telttapaikkoja ja mökkejä, myös omalla kylpyhuoneella varustettuja. Amble On Inn on noin 10 minuutin päässä keskustasta, ilmoittaa olevansa eläinystävällinen ja siellä on tyhjennyspiste.",
+            "Bluffissa Gregory Streetin leirintäalueella on 17 sähköpaikkaa, joissa kussakin on oma vesiliitäntä, sekä keittiö, suihkut, pesutupa ja tyhjennyspiste. Lemmikeille tarvitaan lupa, joten soita ennen tuloa, jos tuot sellaisen. Se on 1,5 km:n päässä Stirling Pointista, jossa State Highway 1 päättyy."
+          ],
+          "tips": [
+            "Beach Road: lähellä Oreti Beachia",
+            "Central City: kävelymatka kaupunkiin",
+            "Bluff: 1,5 km Stirling Pointista"
+          ],
+          "table": {
+            "caption": "Tavalliset sähköllisen ja sähköttömän paikan hinnat kahdelle aikuiselle kunkin lomapuiston omalta sivustolta tai varaussivulta 23. joulukuuta 2026. Tarkista hinta omille päivillesi.",
+            "head": [
+              "Lomapuisto",
+              "Sähköpaikka kahdelle",
+              "Sähkötön paikka tai teltta kahdelle"
+            ],
+            "rows": [
+              [
+                "Central City Camping Park",
+                "45 $",
+                "42 $"
+              ],
+              [
+                "Beach Road Holiday Park",
+                "Alkaen 50 $",
+                "Alkaen 40 $"
+              ],
+              [
+                "Amble On Inn",
+                "Alkaen 55 $",
+                "Alkaen 55 $"
+              ],
+              [
+                "Bluff Camping Ground",
+                "Kysy leirintäalueelta",
+                "Kysy leirintäalueelta"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Queenstownista Invercargilliin bussilla",
+          "body": [
+            "Ota bussi, jos sinulla ei ole ajoneuvoa: Catch a Bus South liikennöi State Highway 6 -tiellä ja veloittaa aikuiselta 85 $ Queenstownin keskustasta Invercargillin keskustaan, ja hinnat vaihtelevat iän ja nouto­paikan mukaan. Se ottaa kyytiin turvallisista, laillisista paikoista, ja Queenstownin keskustassa Athol Streetin bussipysäkiltä.",
+            "Liikennöitsijän mukaan runsas liikenne viivästyttää vuoroa usein, joten älä varaa tiukkaa lento- tai lauttayhteyttä sen jälkeen, ja kerro yhteydestä heille varatessasi. Invercargill Airportin listalla on Air New Zealandin lentoja Christchurchiin ja Aucklandiin, joten se on hyvä tapa lähteä Southlandista, jos teet matkan yhteen suuntaan."
+          ],
+          "tips": [
+            "Aikuisen hinta 85 $",
+            "Athol Streetin pysäkki keskustassa",
+            "Jätä varaa viivästyksille"
+          ]
+        },
+        {
+          "heading": "Mitä tehdä perillä",
+          "body": [
+            "Anna Invercargillille iltapäivä ja Bluffille puoli päivää. Invercargillin punatiilinen vesitorni on kuvan arvoinen, ja Queens Park sopii kävelyyn. Kaupungista Bluffiin on 27 km ja noin 20 minuuttia, ja siellä Stirling Pointin opaste merkitsee State Highway 1:n päätepistettä ja polut nousevat Motupōhue Bluff Hillille näköalatasanteelle.",
+            "Bluffin ostrat ovat sesongissa maaliskuusta elokuuhun, joten muina kuukausina kokeile sinituskaa. Jos seuraavana on Stewart Island, lautta lähtee Bluffista, ja <a data-guide=\"rakiura-stewart-island-camping-guide\">Rakiura Stewart Islandin leirintäoppaamme</a> kertoo, mitä ottaa mukaan. Jos suuntaat sen sijaan länteen, Riverton ja Fiordlandin rannikko ovat Southern Scenic Routen varrella."
+          ],
+          "tips": [
+            "Vesitorni ja Queens Park",
+            "Stirling Point Bluffissa",
+            "Ostrat maaliskuusta elokuuhun"
+          ]
+        },
+        {
+          "heading": "Ajon suunnittelu KiwiCampingissa",
+          "body": [
+            "KiwiCamping näyttää kartalla <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuistot</a>, leirintäpaikat, majat ja tyhjennyspisteet kaikkialla Southlandissa. Lisää matkaasi lähtö Queenstownista, pysähdys Lumsdenissa ja yösi Invercargillissa tai Bluffissa, niin se näyttää kunkin välin etäisyyden ja sääennusteen kullekin paikalle.",
+            "Se ei seuraa tiesulkuja eikä <a data-guide=\"camping-rules-local-councils-new-zealand\">kunnallisia järjestyssääntöjä</a>, joten tarkista NZTA ja kyltit samana päivänä. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Pysähdykset ajojärjestyksessä",
+            "Ennuste jokaiselle pysähdykselle",
+            "Tarkista säännöt kyltistä"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Kuinka kauan Queenstownista Invercargilliin ajaa?",
+          "Noin 2 tuntia 35 minuuttia autolla 187 km:n matkalla ilman pysähdyksiä. Matkailuautolla ja kesäliikenteessä varaa 3 tuntia tai enemmän."
+        ],
+        [
+          "Kulkeeko Queenstownista Invercargilliin bussi?",
+          "Kyllä. Catch a Bus South liikennöi ovelta ovelle -tyyppistä palvelua State Highway 6 -tiellä, hinta aikuiselta 85 $ Queenstownin keskustasta Invercargillin keskustaan. Varaa paikka etukäteen."
+        ],
+        [
+          "Voiko Queenstownista lentää Invercargilliin?",
+          "Ei suoraan Air New Zealandin säännöllisellä lennolla: Invercargill Airportin listalla ovat Christchurch ja Auckland. Tie on tavallinen tapa kulkea näiden kahden välillä."
+        ],
+        [
+          "Missä Invercargillissa voi leiriytyä?",
+          "Beach Road Holiday Park Sandy Pointissa, Amble On Inn ja Central City Camping Park ottavat kaikki vastaan matkailuautot ja teltat. Sähköpaikka kahdelle maksaa 45 $:n ja 55 $:n välillä yöltä. Bluff Camping Ground on vielä 27 km etelämpänä."
+        ],
+        [
+          "Kuinka kaukana Bluff on Queenstownista?",
+          "Noin 213 km ja vähän alle 3 tuntia autolla, eli Invercargill plus vielä 27 km State Highway 1 -tietä."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMapin datalla (laskettu 23. joulukuuta 2026)"
+        },
+        {
+          "label": "Southland District Council: vapaa leiriytyminen Lumsdenissa"
+        },
+        {
+          "label": "Southland District Council: vapaa leiriytyminen Diptonissa"
+        },
+        {
+          "label": "Southland District Council: vapaa leiriytyminen Wintonissa"
+        },
+        {
+          "label": "Southland District Council: vapaan leiriytymisen paikat"
+        },
+        {
+          "label": "Beach Road Holiday Park"
+        },
+        {
+          "label": "Central City Camping Park"
+        },
+        {
+          "label": "Amble On Inn"
+        },
+        {
+          "label": "Bluff Camping Ground"
+        },
+        {
+          "label": "Catch a Bus South: Queenstownista Invercargilliin"
+        },
+        {
+          "label": "Invercargill Airport: lentotiedot"
+        },
+        {
+          "label": "NZTA Journey Planner"
+        }
+      ]
+    },
+    "lord-of-the-rings-locations-campervan-route": {
+      "title": "Taru sormusten herrasta -kuvauspaikat matkailuautolla 2027: reitti ja leirit",
+      "description": "Taru sormusten herrasta -kuvauspaikat Uudessa-Seelannissa matkailuautolla: Hobbiton, Mordor, Rivendell, Edoras ja Glenorchy, ajoetapit, DOC:n leirit alkaen 10 $ aikuiselta ja mitä varata.",
+      "region": "Uusi-Seelanti",
+      "imageAlt": "Mount Sunday, Rangitata-laakson kallioinen kultainen mäki, joka esitti Edorasia, ja sen takana pitkä paljas vuorijono",
+      "intro": "Tunnetuimmat Taru sormusten herrasta -kuvauspaikat ehtii nähdä yhdellä noin kahden viikon matkailuautomatkalla: Hobbiton Matamatan lähellä, Mordor Mount Ruapehun ympärillä, Rivendell ja Isengard Wellingtonin lähellä, Edoras Mount Sundayllä sekä Queenstownin, Glenorchyn ja Mavora Lakesin maisemat. Hobbitonia ja Pelennor Fieldsiä varten tarvitaan opastettu kierros. Suurin osa muista kohteista on yleisellä suojelumaalla, puistoissa tai tien varren näköalapaikoilla, ja edullisia DOC:n leirintäalueita on lähellä.",
+      "sections": [
+        {
+          "heading": "Reitti: Taru sormusten herrasta -kuvauspaikat pohjoisesta etelään",
+          "body": [
+            "Aja reitti pohjoisesta etelään Aucklandista Te Anauun ja ota keskellä lautta Wellingtonista Pictoniin. Autolla ajettavaa on noin 1 830 km ennen sivukäyntejä, mikä on lähes 25 tuntia ratin takana, joten varaa kaksi viikkoa tai enemmän, jos haluat kävellä. Matkailuautolla jokaiseen osuuteen kuluu enemmän aikaa.",
+            "Onko päiviä vähän? Valitse yksi saari. Pohjoissaarella näet Hobbitonin, Mordorin ja Wellingtonin kohteet noin viidessä päivässä, ja Eteläsaarella Edorasin ja vuoristomaisemat, jotka useimmat kuvittelevat mielessään, noin viikossa. <a data-guide=\"cook-strait-ferry-campervan-guide\">Cook Strait -lauttaopas matkailuautoilijoille</a> kertoo, miten salmen ylitys varataan, ja se kannattaa tehdä kesällä ajoissa."
+          ],
+          "tips": [
+            "Noin 1 830 km sekä sivukäynnit",
+            "Kaksi viikkoa molemmille saarille",
+            "Varaa lautta ajoissa"
+          ],
+          "table": {
+            "caption": "Pääetapit autolla ilman pysähdyksiä, OpenStreetMapin dataan perustuvan OSRM-reitityksen mukaan laskettuna 23. joulukuuta 2026, pyöristettyinä. Lauttamatka ei sisälly.",
+            "head": [
+              "Osuus",
+              "Etäisyys",
+              "Ajoaika",
+              "Nähtävää"
+            ],
+            "rows": [
+              [
+                "Auckland–Hobbiton",
+                "165 km",
+                "2 h",
+                "The Shire"
+              ],
+              [
+                "Hobbiton–Ohakune",
+                "242 km",
+                "3 h 15 min",
+                "Mordor ja Ithilien"
+              ],
+              [
+                "Ohakune–Kaitoke",
+                "287 km",
+                "3 h 55 min",
+                "Rivendell"
+              ],
+              [
+                "Kaitoke–Wellington",
+                "42 km",
+                "40 min",
+                "Isengard, Mount Victoria"
+              ],
+              [
+                "Picton–Mount Sunday",
+                "488 km",
+                "6 h 45 min",
+                "Edoras"
+              ],
+              [
+                "Mount Sunday–Twizel",
+                "236 km",
+                "3 h 20 min",
+                "Pelennor Fields"
+              ],
+              [
+                "Twizel–Queenstown",
+                "199 km",
+                "2 h 35 min",
+                "Argonath, Arrowtown"
+              ],
+              [
+                "Queenstown–Te Anau",
+                "171 km",
+                "2 h 15 min",
+                "Fangorn, Anduin"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hobbiton ja The Shire",
+          "body": [
+            "Aloita Hobbitonista, pysyvästä kuvauspaikasta, jonka läpi voi kävellä, ja varaa se ensimmäisenä. Sinne pääsee vain opastetulle kierrokselle, joka lähtee paikasta The Shire's Rest, 501 Buckland Road, Matamata, kestää noin 2,5 tuntia ja sisältää bussikyydin kuvauspaikalle. Saavu paikalle 20 minuuttia etuajassa.",
+            "Signature Tour maksaa 130 $ aikuiselta, 65 $ nuorilta, iältään 11–17 vuotta, ja 332 $ perheeltä, johon kuuluu kaksi aikuista ja kaksi nuorta. Alle 11-vuotiaat pääsevät ilmaiseksi, mutta tarvitsevat silti lipun. Kaksi aikuista maksaa 260 $. Varaa ennen kuin suunnittelet päivät sen ympärille, erityisesti kesällä. Aucklandista ajettavasta reitistä Waitomo mukaan lukien katso <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">Aucklandista Waitomoon ja Hobbitoniin -ajo-opas</a>."
+          ],
+          "tips": [
+            "Vain opastetut kierrokset",
+            "130 $ aikuiselta",
+            "Saavu 20 minuuttia etuajassa"
+          ]
+        },
+        {
+          "heading": "Mordor ja Ithilien Mount Ruapehun ympärillä",
+          "body": [
+            "Suuntaa Tongariro National Parkiin Mordorin takia: Mount Ngāuruhoe muokattiin digitaalisesti Mount Doomiksi, ja Ruapehun Whakapapan ja Tūkinon hiihtoalueet esittivät Emyn Muilia ja Mordorin portteja. Tawhai Falls eli Forbidden Pool on noin 10 minuutin kävelymatkan päässä parkkipaikalta, joka on noin 4 km:n päässä Whakapapa Villagesta. Ohakunen lähellä Mangawhero Riveriä käytettiin Gollumin kalastuskohtauksessa Ithilienissä, ja sinne pääsee Ohakune Mountain Roadia pitkin.",
+            "Kaksi <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäaluetta</a> on hyviä tukikohtia, molemmat 18 $ aikuiselta ja 9 $ lapselta, varaus vaaditaan eikä koiria sallita. Mangawhero on 2 km:n päässä Ohakunesta Mountain Roadin varrella, ja siellä on 12 paikkaa, joista 6 sopii matkailuautoille. Mangahuia on State Highway 47:n tuntumassa 6 km National Parkin kylästä itään, ja siellä on 21 paikkaa, joista 15 sopii matkailuautoille. Pienet paikat menevät nopeasti, joten varaa ennen saapumista.",
+            "Lue vuokrasopimuksesi ennen kuin ajat hiihtoalueen tietä ylös: esimerkiksi Britz ei salli matkailuautojensa ajaa hiihtoalueiden pääsyteillä 1. kesäkuuta ja 31. lokakuuta välisenä aikana."
+          ],
+          "tips": [
+            "Ngāuruhoe on Mount Doom",
+            "Varaa Mangawhero tai Mangahuia",
+            "Ei koiria kansallispuistossa"
+          ]
+        },
+        {
+          "heading": "Rivendell, Isengard ja Wellingtonin kohteet",
+          "body": [
+            "Wellington on reitin tiheimmin kohteita täynnä oleva pysäkki, joten varaa sille kaksi yötä. Kaitoke Regional Park, noin 45 minuutin ajomatkan päässä kaupungista pohjoiseen, oli Rivendell, ja kuvauspaikka on heti sillan toisella puolella parkkipaikalta. Upper Huttin Harcourt Parkista tuli Isengardin puutarhat, Hutt River Moonshinen ja Tōtara Parkin välillä oli Anduin, ja Mount Victorian metsä, kävelymatkan päässä keskustasta, oli paikka, jossa hobitit piiloutuivat mustilta ratsastajilta.",
+            "Kaitokessa on myös leirintäalue, jossa sähköttömät paikat maksavat 12 $ aikuiselta yöltä ja kuusi sähköpaikkaa 24 $. Maksu tehdään saapuessa automaateilla, eikä paikkoja voi varata. Koirat ovat tervetulleita, kun ne pidetään hallinnassa, eikä siellä ole <a data-guide=\"camping-wastewater-rubbish-new-zealand\">tyhjennyspistettä</a>. Elokuvafanit käyvät myös Miramarin Wētā Workshopissa, jossa 90 minuutin kierros maksaa verkossa alkaen 63 $.",
+            "Lisää yksi päivä Putangirua Pinnaclesille Wairarapalla: aavemaiset piikit esittivät Dimholt Roadia, joka johtaa Kuolleiden poluille. Wellingtonista on noin kaksi tuntia ajomatkaa, ja suojelualueen vieressä olevan DOC:n leirintäalueen hinta on 10 $ aikuiselta, ennakkovarauksella, ja siellä on 50 sähköttömää paikkaa. Hanavesi ei ole juomakelpoista eikä aina päällä, joten ota oma vesi mukaan."
+          ],
+          "tips": [
+            "Kaitoke on Rivendell",
+            "Wētā Workshop alkaen 63 $",
+            "Putangirua: ota oma vesi"
+          ]
+        },
+        {
+          "heading": "Edoras, Pelennor Fields ja Eteläsaari",
+          "body": [
+            "Mount Sunday on Eteläsaaren osuuden kohokohta: se oli Edoras, eikä mitään rakennettua ole jäljellä, vain mäki leveässä laaksossa vuorten ympäröimänä. Polku alkaa Hakatere Potts Roadilta, noin 48 km Mount Somersista länteen, ja se on 1,5 km ja noin 30 minuuttia suuntaansa. Reitti on luokiteltu keskivaikeaksi, eikä koiria sallita. Lähellä olevalla Lake Clearwaterilla on veneluiskan lähellä leirintäalue, jossa on vessat ja maksulaatikko, vesi on keitettävä, eikä sielläkään sallita koiria.",
+            "Twizelin lähellä Pelennor Fieldsin taistelu kuvattiin yksityismaalla, joten mene Twizelissä varatulle kierrokselle sen sijaan että etsisit porttia. <a data-guide=\"camping-in-twizel\">Leirintä Twizelissä -oppaassamme</a> kerrotaan yöpymispaikat.",
+            "Jos sinulla on ylimääräisiä päiviä saaren pohjoisosassa, Nelsonista länteen sijaitseva Tākaka Hill oli Chetwood Forest, ja Nelsonin Jens Hansen, kultaseppä, joka teki sormukset elokuviin, esittelee yhtä alkuperäisistä."
+          ],
+          "tips": [
+            "Pysäköi ja kävele Mount Sundayllä",
+            "Pelennor on yksityisaluetta: mene kierrokselle",
+            "Keitä vesi Lake Clearwaterilla"
+          ]
+        },
+        {
+          "heading": "Queenstown, Glenorchy ja Mavora Lakes",
+          "body": [
+            "Tukikohdaksi sopii Twelve Mile Delta, 12 km Queenstownista länteen: se oli Ithilienin leiri, jossa Sam kokkaa kaniinia, siellä on 100 sähköttömää paikkaa hintaan 18 $ aikuiselta ja 9 $ lapselta, eikä paikkoja voi varata. Koirat pidetään hihnassa. Queenstownista Chard Roadin varrella oleva Kawarau Suspension Bridge oli Argonath, ja pylväät lisättiin tietokoneella. Arrowtownista pääsee kävelemään Ford of Bruinenille Arrow Riverin varrella.",
+            "Aja Glenorchyyn nähdäksesi Mount Earnslawin rinteet sekä Paradisen suuntaan johtavan tien varrella Lothlórienia esittäneen pyökkimetsän, ja Isengard kuvattiin lähellä Dan's Paddockissa. Queenstownista Glenorchyyn -leirintäoppaassamme on tien varrella olevat leirit. Tulva kahlaamolla kuvattiin Skippers Canyonissa, jonka tietä vuokramatkailuautot, esimerkiksi Britzin, eivät saa käyttää, joten jätä se väliin tai mene kierrokselle.",
+            "Queenstownista etelään Mavora Lakes oli Nen Hithoel ja osa kohtauksesta, jossa Sormuksen ritarit jättävät Lothlórienin. <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueella</a> on 60 teltta- ja sähköttömää paikkaa hintaan 10 $ aikuiselta, ennakkovarauksella, ja sinne ajetaan 39 km sorateitä State Highway 94:ltä. Kysy ensin vuokrafirmaltasi, sillä jotkut vaativat luvan pitkille päällystämättömille teille. Te Anaun ympärillä Takaro Road oli Fangorn Forest ja Waiau River esitti Anduinia. Te Anaun leirintäoppaassamme kerrotaan, missä yöpyä reitin päässä."
+          ],
+          "tips": [
+            "Twelve Mile Delta: ei varauksia",
+            "Jätä Skippers väliin vuokramatkailuautolla",
+            "Kysy ennen Mavoran sorateitä"
+          ]
+        },
+        {
+          "heading": "Leirit ja kustannukset kahdelle",
+          "body": [
+            "Varaa budjettiin muutama sata dollaria kierroksiin ja hyvin vähän DOC:n leireihin. Kaksi aikuista maksaa alkaen 386 $ Hobbitonista ja Wētā Workshopista yhteensä. Yö useimmilla yllä mainituista paikoista maksaa kahdelta 20 $:sta 48 $:aan, ja Lake Clearwaterilla maksetaan maksulaatikkoon.",
+            "Useimmat näistä leireistä ovat yksinkertaisia, joten suunnittele suihkut, jätevesien tyhjennys ja vedenotto matkan varrella <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuistojen</a> kohdalle. Kesäyöt voivat täyttyä DOC:n paikoilla, joihin voi varata, ja Twelve Mile Deltalle ei voi varata, joten saavu viimeistään iltapäivän puolivälissä."
+          ],
+          "tips": [
+            "Alkaen 386 $ kahdesta kierroksesta",
+            "DOC:n yöt alkaen 20 $ kahdelta",
+            "Yhdistä lomapuistoja suihkujen vuoksi"
+          ],
+          "table": {
+            "caption": "Yöhinta kahdelta aikuiselta sähköttömällä paikalla, ellei toisin mainita, DOC:n, Greater Wellingtonin ja Ashburton Districtin sivuilta luettu 23. joulukuuta 2026.",
+            "head": [
+              "Leiri",
+              "Lähellä",
+              "Hinta kahdelta",
+              "Varaus"
+            ],
+            "rows": [
+              [
+                "Mangawhero",
+                "Ohakune",
+                "36 $",
+                "Pakollinen"
+              ],
+              [
+                "Mangahuia",
+                "National Park",
+                "36 $",
+                "Pakollinen"
+              ],
+              [
+                "Kaitoke",
+                "Rivendell",
+                "24 $; sähköpaikka 48 $",
+                "Ei varausta"
+              ],
+              [
+                "Putangirua Pinnacles",
+                "Dimholt Road",
+                "20 $",
+                "Pakollinen"
+              ],
+              [
+                "Lake Clearwater",
+                "Edoras",
+                "Maksulaatikko",
+                "Ei ilmoitettu"
+              ],
+              [
+                "Twelve Mile Delta",
+                "Queenstown",
+                "36 $",
+                "Ei varausta"
+              ],
+              [
+                "Mavora Lakes",
+                "Nen Hithoel",
+                "20 $",
+                "Pakollinen"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Taru sormusten herrasta -matkasi suunnittelu KiwiCamping-sovelluksessa",
+          "body": [
+            "KiwiCamping näyttää kartalla <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueet</a>, lomapuistot, majat ja tyhjennyspisteet molemmilla saarilla. Tallenna kunkin kohteen lähin leiri ja lisää ne matkaan ajojärjestyksessä, niin sovellus näyttää etäisyyden kunkin parin välillä ja ennusteen jokaiselle, mikä auttaa ennen Mount Sundayn kävelyä.",
+            "Sovellus ei merkitse kuvauspaikkoja, ota vastaan varauksia eikä seuraa sulkuja, joten pidä auki myös DOC:n paikkaluettelo ja NZTA:n Journey Planner. Se on iPhone-sovellus."
+          ],
+          "tips": [
+            "Tallenna leirit järjestyksessä",
+            "Ennuste jokaiselle pysäkille",
+            "Tarkista sulut samana päivänä"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Voiko Hobbitoniin tutustua ilman kierrosta?",
+          "Ei. Matamatan lähellä oleva Hobbiton Movie Set on avoinna vain opastetuille kierroksille. Signature Tour maksaa 130 $ aikuiselta ja kestää noin 2,5 tuntia, joten varaa ennen kuin ajat sinne."
+        ],
+        [
+          "Missä Edoras on Uudessa-Seelannissa?",
+          "Mount Sundayllä Rangitata-laaksossa Canterburyn ylängöllä. Pysäköi Hakatere Potts Roadille, noin 48 km Mount Somersista länteen, ja kävele polku, noin 30 minuuttia suuntaansa. Ei koiria."
+        ],
+        [
+          "Voiko Queenstownista käydä Taru sormusten herrasta -kuvauspaikoilla?",
+          "Kyllä. Argonathin paikka Kawarau Suspension Bridgellä, Ford of Bruinen Arrowtownissa, Twelve Mile Delta ja Lake Wakatipun Glenorchyn pää ovat kaikki päivän matkan päässä kaupungista."
+        ],
+        [
+          "Mitkä Taru sormusten herrasta -kuvauspaikat ovat lähellä Wellingtonia?",
+          "Mount Victoria Hobbitonin metsiä varten, Harcourt Park Isengardin puutarhoja varten, Hutt River Anduinia varten ja Kaitoke Regional Park Rivendelliä varten. Wairarapalla sijaitseva Putangirua Pinnacles oli Dimholt Road."
+        ],
+        [
+          "Montako päivää Taru sormusten herrasta -automatkaan tarvitaan?",
+          "Noin kaksi viikkoa molemmille saarille, kun ajoa on noin 1 830 km sekä sivukäynnit ja Cook Strait -lautta. Jos aikaa on viikko, valitse yksi saari."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "DOC: Taru sormusten herrasta -kuvauspaikat"
+        },
+        {
+          "label": "Tourism New Zealand: Taru sormusten herrasta -kuvauspaikat"
+        },
+        {
+          "label": "DOC: Tongariro National Parkin historia"
+        },
+        {
+          "label": "Hobbiton Movie Set: Signature Tour"
+        },
+        {
+          "label": "Wētā Workshop: Wellington-kierros"
+        },
+        {
+          "label": "DOC: Mangawhero-leirintäalue"
+        },
+        {
+          "label": "DOC: Mangahuia-leirintäalue"
+        },
+        {
+          "label": "Greater Wellington: Kaitoke Regional Park"
+        },
+        {
+          "label": "DOC: Putangirua Pinnaclesin leirintäalue"
+        },
+        {
+          "label": "DOC: Mount Sunday -polku"
+        },
+        {
+          "label": "Ashburton District Council: Lake Camp and Clearwater"
+        },
+        {
+          "label": "DOC: Twelve Mile Delta -leirintäalue"
+        },
+        {
+          "label": "DOC: Mavora Lakesin leirintäalue"
+        },
+        {
+          "label": "Britz: tierajoitukset Uudessa-Seelannissa"
+        },
+        {
+          "label": "OSRM-reititys OpenStreetMapin datalla (laskettu 23. joulukuuta 2026)"
         }
       ]
     }
