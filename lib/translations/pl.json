@@ -340,7 +340,9 @@
     "new-zealand-and-australia-one-trip": "Na nowozelandzką część podróży <a>aplikacja KiwiCamping</a> ułoży kempingi DOC i holiday parki w kolejności jazdy, dopasowane do twoich lotów przez Morze Tasmana.",
     "travel-new-zealand-without-a-car": "Jeśli jedziesz autobusem lub pociągiem, <a>aplikacja KiwiCamping</a> pomoże ci wybrać miejsca na namiot blisko każdego przystanku, zanim pójdziesz tam z plecakiem.",
     "farm-stays-new-zealand": "Zanim zjedziesz na noc na pastwiska, <a>aplikacja KiwiCamping</a> pokaże, co jeszcze jest przy bramie farmy, jeśli domek jest już zajęty.",
-    "rooftop-tents-new-zealand": "Skoro namiot na dachu nie da ci darmowej nocy przy drodze, <a>aplikacja KiwiCamping</a> pomoże szybko znaleźć następny kemping, który przyjmie twój pojazd."
+    "rooftop-tents-new-zealand": "Skoro namiot na dachu nie da ci darmowej nocy przy drodze, <a>aplikacja KiwiCamping</a> pomoże szybko znaleźć następny kemping, który przyjmie twój pojazd.",
+    "auckland-to-hamilton-drive-guide": "Zanim wyjedziesz z miasta, zapisz Miranda, kemping w Hamilton i ogrody jako przystanki w <a>aplikacji KiwiCamping</a>, a zobaczysz, czy pętla przez wybrzeże nadal mieści się w twoim dniu.",
+    "new-zealand-in-october-november-camping": "Ułóż wiosenne noclegi po kolei w <a>aplikacji KiwiCamping</a> i porównaj prognozę przy każdym przystanku, żeby mokry tydzień na jednym wybrzeżu łatwo było zamienić na tydzień na drugim."
   },
   "pages": {
     "support": {
@@ -51907,6 +51909,632 @@
         },
         {
           "label": "WorkSafe: bezpieczeństwo urządzeń kempingowych"
+        }
+      ]
+    },
+    "auckland-to-hamilton-drive-guide": {
+      "title": "Z Auckland do Hamilton samochodem 2027: 125 km, czas, postoje, kemping",
+      "description": "Z Auckland do Hamilton to około 125 km i 1 h 30 min jazdy. Warte uwagi postoje, objazd przez Miranda, pociąg i autobus oraz kempingi z cenami dla dwóch osób.",
+      "region": "Waikato",
+      "imageAlt": "Szeroka, spokojna Waikato River w Huntly: wyschnięte trawiaste wzgórza i porośnięte buszem pasma gór odbijają się w wodzie pod czystym, niebieskim niebem",
+      "intro": "Z Auckland do Hamilton jest około 125 km, czyli 1 h 30 min jazdy, cały czas drogą State Highway 1 i Waikato Expressway. To spokojny poranek, więc pytanie brzmi, gdzie się zatrzymać: przy Rangiriri Pā i schodach na Hakarimata na bezpośredniej trasie czy dłuższą drogą przez Miranda, dla ptaków brzegowych i kąpieli w gorącym basenie. W Hamilton poświęć ogrodom kilka godzin, zanim ruszysz dalej.",
+      "sections": [
+        {
+          "heading": "Trasa, odległość i czas jazdy",
+          "body": [
+            "Jedź na południe z Auckland drogą State Highway 1 przez Bombay Hills i trzymaj się Waikato Expressway obok Te Kauwhata, Rangiriri, Huntly i Ngāruawāhia. Z Auckland Airport to około 112 km, także około 1 h 30 min.",
+            "Na Waikato Expressway od Hampton Downs do Tamahere obowiązuje <a data-guide=\"speed-limits-new-zealand-visitors\">ograniczenie prędkości</a> 110 km/h. Jeśli holujesz przyczepę albo jedziesz ciężkim pojazdem, limit nadal wynosi 90 km/h. Podane czasy nie uwzględniają postojów ani korków, więc przed świątecznym weekendem sprawdź Journey Planner NZTA."
+          ],
+          "tips": [
+            "Około 125 km",
+            "Około 1 h 30 min samochodem",
+            "Z przyczepą: 90 km/h"
+          ],
+          "table": {
+            "caption": "Z centrum Auckland samochodem bez postojów, według wyznaczania trasy OSRM na danych OpenStreetMap, wartości zaokrąglone. W kamperze policz więcej czasu.",
+            "head": [
+              "Dokąd",
+              "Odległość",
+              "Czas jazdy"
+            ],
+            "rows": [
+              [
+                "Bombay Hills",
+                "49 km",
+                "40 min"
+              ],
+              [
+                "Rangiriri",
+                "78 km",
+                "1 h"
+              ],
+              [
+                "Huntly",
+                "93 km",
+                "1 h 15 min"
+              ],
+              [
+                "Ngāruawāhia",
+                "112 km",
+                "1 h 25 min"
+              ],
+              [
+                "Hamilton",
+                "125 km",
+                "1 h 30 min"
+              ],
+              [
+                "Hamilton przez Miranda",
+                "195 km",
+                "2 h 40 min"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Postoje na bezpośredniej trasie",
+          "body": [
+            "Rangiriri to postój wart zrobienia, jeśli masz zrobić tylko jeden. W listopadzie 1863 roku rozegrała się tu rozstrzygająca bitwa o Waikato, a pā to zabytkowy rezerwat tuż przy drodze ekspresowej, przy wsi, gdzie wały ziemne pokazują, jak biegła obrona między rzeką a Lake Waikare.",
+            "Dalej na południe, obok rzeki, wznosi się góra Taupiri (maunga). Jest święta dla Waikato-Tainui i jest miejscem spoczynku rodziny królewskiej Māori oraz wielu innych osób, więc patrz na nią z drogi i nie traktuj jej jak celu spaceru.",
+            "Na ruch wybierz szlak Hakarimata Summit, który zaczyna się przy Brownlee Avenue około 1 km na północ od Ngāruawāhia. Prowadzi 1 349 schodami do wieży widokowej na wysokości 374 metrów. DOC (Department of Conservation, nowozelandzki urząd ochrony przyrody) na wędrówkę tam i z powrotem przewiduje trzy godziny i nie pozwala wprowadzać psów. Wyczyść buty na stacji czyszczenia, co pomaga chronić kauri przed chorobą."
+          ],
+          "tips": [
+            "Rangiriri Pā: pole bitwy z 1863 roku",
+            "Taupiri: widok z drogi",
+            "Hakarimata: 1 349 schodów, bez psów"
+          ]
+        },
+        {
+          "heading": "Dłuższa droga przez Miranda",
+          "body": [
+            "Wybierz Miranda, jeśli bardziej niż szybki dojazd cenisz wybrzeże i gorący basen. Pętla wzdłuż Firth of Thames to około 195 km i 2 h 40 min jazdy do Hamilton, więc zaplanuj tam pierwszą noc po wyjeździe z Auckland.",
+            "Pūkorokoro Miranda Shorebird Centre przy 283 East Coast Road jest bezpłatne, czynne codziennie od 9:00 do 17:00 oprócz Bożego Narodzenia i ma wiaty obserwacyjne dla stad ptaków brzegowych. Najlepiej obserwować w ciągu około dwóch godzin przed przypływem i po nim, więc sprawdź pływy przed wyjazdem z Auckland.",
+            "Tasman Holiday Parks Miranda przy Front Miranda Road ma dla gości gorący basen z wodą mineralną, a Miranda Hot Springs prowadzi w pobliżu publiczne baseny. W publicznych basenach trwają remonty, więc zadzwoń, zanim zaczniesz na nie liczyć. W każdym basenie geotermalnym trzymaj głowę nad wodą: Health New Zealand podaje, że chroni to przed amebowym zapaleniem opon mózgowych, wywoływanym przez ameby żyjące w gorących basenach. Inne miejsca na gorącą kąpiel znajdziesz w <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">poradniku o gorących basenach i źródłach</a>."
+          ],
+          "tips": [
+            "Łącznie około 195 km",
+            "Shorebird Centre: bezpłatnie",
+            "Najpierw sprawdź przypływ"
+          ]
+        },
+        {
+          "heading": "Zamiast tego pociąg lub autobus",
+          "body": [
+            "Weź auto, jeśli jedziesz dalej w głąb Waikato, a pociąg lub autobus, jeśli Hamilton to cały cel podróży. Te Huia to codzienne połączenie kolejowe między Frankton w Hamilton a The Strand w Auckland, około 2 h 30 min od końca do końca, z przystankami w Rotokauri, Huntly, Pukekohe i Puhinui. Z Puhinui kursuje autobus na lotnisko.",
+            "Nie można zarezerwować miejsca: płacisz w pociągu gotówką, kartą EFTPOS lub zwykłą kartą albo przykładasz kartę Bee Card. Karty AT HOP nie działają w Te Huia. Kursy są też odwoływane w niektóre okresy świąteczne i na czas prac na torach, więc sprawdź rozkład jazdy na swoją datę.",
+            "Autobusy <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> odjeżdżają z 102 Hobson Street i z Manukau, jadą około 2 godzin i dojeżdżają do Hamilton Transport Centre. Autobus lotniskowy InterCity jedzie około 1 h 50 min z każdego terminalu, a bilety kosztują od 20 NZD plus opłata za rezerwację."
+          ],
+          "tips": [
+            "Pociąg: około 2 h 30 min",
+            "Autobus: około 2 godzin",
+            "AT HOP nie działa w Te Huia"
+          ],
+          "table": {
+            "caption": "Ceny biletów Te Huia dla dorosłych i dzieci między The Strand a Hamilton według stanu z 23 grudnia 2026. Dzieci do lat pięciu jeżdżą bezpłatnie.",
+            "head": [
+              "Bilet",
+              "W jedną stronę"
+            ],
+            "rows": [
+              [
+                "Dorosły, Bee Card",
+                "30 NZD"
+              ],
+              [
+                "Gotówka lub karta, płatność w pociągu",
+                "50 NZD"
+              ],
+              [
+                "Dziecko 5–15 lat z zarejestrowaną Bee Card albo Community Connect",
+                "15 NZD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Co robić w Hamilton",
+          "body": [
+            "Najpierw jedź do Hamilton Gardens. Enclosed Gardens są otwarte codziennie od 10:00 oprócz Bożego Narodzenia, a bilet dla dorosłego spoza Hamilton kosztuje 27,50 NZD, dzieci do 16 lat wchodzą bezpłatnie. Ogród różany, Turtle Lake, Rhododendron Lawn i plac zabaw są bezpłatne, więc dobrą godzinę spędzisz także bez biletu.",
+            "Waikato Museum przy Grantham Street to propozycja na deszczowy dzień. Wstęp ogólny jest bezpłatny, muzeum jest otwarte codziennie od 10:00 do 17:00 oprócz Bożego Narodzenia, a za niektóre wystawy i zajęcia trzeba zapłacić."
+          ],
+          "tips": [
+            "Enclosed Gardens: 27,50 NZD dorosły",
+            "Muzeum: wstęp bezpłatny",
+            "Ogrody otwarte od 10:00"
+          ]
+        },
+        {
+          "heading": "Gdzie na kemping",
+          "body": [
+            "Wybierz Hamilton City <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> (duży kemping z domkami, kuchnią i pralnią), jeśli chcesz być w mieście, a Miranda, jeśli zależy ci na basenie. Holiday park w Hamilton leży przy 14 Ruakura Road w Hamilton East, około 2 km od centrum, z miejscami z prądem i miejscami namiotowymi.",
+            "Na północ od Miranda tanią opcją jest park regionalny Waharau przy East Coast Road. Jego kemping Tainui ma toalety ze spłuczką i ciepłe prysznice, a na zimę jest zamknięty od 3 czerwca do 21 października. Na parkingu parku może przenocować jedną noc latem <a data-guide=\"self-contained-campervan-green-warrant\">pojazd z certyfikatem self-contained</a>, bez wody i toalet. Zarezerwuj jedno z tych miejsc przez Auckland Council przed przyjazdem, a więcej takich parków regionalnych znajdziesz w materiale o kempingu w Auckland."
+          ],
+          "tips": [
+            "Miasto: Hamilton City Holiday Park",
+            "Basen: Miranda",
+            "Najtańsza zarezerwowana noc: Waharau"
+          ],
+          "table": {
+            "caption": "Ceny za noc według wykazów poszczególnych holiday parków lub samorządów z 23 grudnia 2026. Ceny w Miranda dotyczą dwóch dorosłych na 16 lutego 2027, a w Hamilton to ceny wyjściowe.",
+            "head": [
+              "Kemping",
+              "Cena",
+              "Nadaje się do"
+            ],
+            "rows": [
+              [
+                "Hamilton City Holiday Park",
+                "Namiot od 49 NZD, miejsce z prądem od 65 NZD",
+                "Pobyt w mieście"
+              ],
+              [
+                "Tasman Holiday Parks Miranda",
+                "Miejsce z prądem na twardym podłożu lub namiotowe 60 NZD",
+                "Gorący basen z wodą mineralną"
+              ],
+              [
+                "Waharau, kemping Tainui",
+                "37 NZD za dwóch dorosłych (po 18,50 NZD)",
+                "Spacery po wybrzeżu i buszu"
+              ],
+              [
+                "Waharau, parking dla pojazdów self-contained",
+                "18 NZD za pojazd",
+                "Jedna tania noc latem"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Freedom camping po drodze i w Hamilton",
+          "body": [
+            "<a data-guide=\"self-contained-campervan-green-warrant\">Pojazd z certyfikatem self-contained</a> ma duży wybór. Waikato District pozwala zostać do trzech nocy w jednym miejscu, gdziekolwiek poza zakazanymi terenami, a Hamilton zezwala na parkowanie na noc na drogach publicznych bez innych ograniczeń, nie dłużej niż trzy dni z rzędu na jednej drodze.",
+            "Wyznaczone miejsce w Hamilton to Porritt Stadium, 78 Crosby Road, dla maksymalnie sześciu pojazdów self-contained między 17:00 a 9:00. Limit to trzy noce w miesiącu, a brama parkingu jest zamykana od 20:30, więc wjedź przed tą godziną.",
+            "Bez certyfikatu Waikato District pozwala na kemping w Te Kauwhata Domain i Onewhero Domain, bezpłatnie, do dwóch nocy. Wygodniejsze jest Te Kauwhata, tuż przy drodze ekspresowej. Naruszenie lokalnych przepisów okręgu może kosztować 400 NZD. Na początek trasy w Auckland przeczytaj <a data-guide=\"freedom-camping-auckland-2026\">nasz poradnik o freedom campingu w Auckland</a>."
+          ],
+          "tips": [
+            "Porritt Stadium: 6 pojazdów",
+            "Te Kauwhata: certyfikat niepotrzebny",
+            "Mandat 400 NZD w Waikato District"
+          ]
+        },
+        {
+          "heading": "Dokąd z Hamilton",
+          "body": [
+            "Raglan to najbliższa plaża, około 46 km i 40 minut na zachód. Cambridge leży 23 km i 20 minut na południowy wschód, w stronę Rotorua i Taupō. Nasz poradnik o kempingu w Raglan opisuje holiday parki przy porcie, przejazd z Auckland do Taupō prowadzi dalej na południe, a <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">road trip z Auckland do Waitomo i Hobbiton</a> zamienia dwie największe atrakcje Waikato w dwudniową pętlę."
+          ],
+          "tips": [
+            "Raglan: 40 minut",
+            "Cambridge: 20 minut",
+            "Waitomo i Hobbiton: dwa dni"
+          ]
+        },
+        {
+          "heading": "Planowanie przejazdu z Auckland do Hamilton w KiwiCamping",
+          "body": [
+            "KiwiCamping pokazuje na mapie holiday parki, <a data-guide=\"doc-campsites-new-zealand-guide\">kempingi DOC</a> i stacje zrzutu nieczystości między Auckland a Waikato. Dodaj jako przystanki centrum ptaków brzegowych, nocleg na kempingu i Hamilton, a podróż pokaże odległość między każdą parą przystanków i prognozę pogody dla każdego z nich.",
+            "Nie sprzedaje biletów ani nie pokazuje godzin odjazdu pociągów, więc holiday parki rezerwuj bezpośrednio, a rozkład jazdy Te Huia sprawdź we własnym zakresie. To aplikacja na iPhone."
+          ],
+          "tips": [
+            "Przystanki w kolejności jazdy",
+            "Prognoza przy każdym przystanku",
+            "Rezerwuj bezpośrednio"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Ile trwa jazda z Auckland do Hamilton?",
+          "Około 1 h 30 min samochodem bez postojów, na odcinku około 125 km drogą State Highway 1 i Waikato Expressway. W kamperze, z przyczepą i w weekendy świąteczne policz więcej czasu."
+        ],
+        [
+          "Czy z Auckland do Hamilton jedzie pociąg?",
+          "Tak. Te Huia kursuje codziennie między The Strand w Auckland a Frankton w Hamilton i jedzie około 2 h 30 min. Dorosły płaci 30 NZD z Bee Card albo 50 NZD gotówką."
+        ],
+        [
+          "Co warto zobaczyć między Auckland a Hamilton?",
+          "Rangiriri Pā, górę Taupiri (maunga) widzianą z drogi i szlak Hakarimata Summit koło Ngāruawāhia. Jeśli masz dodatkową godzinę, jedź przez Miranda dla ptaków brzegowych i gorących basenów."
+        ],
+        [
+          "Czy w Hamilton można uprawiać freedom camping?",
+          "Tak, w pojeździe z certyfikatem self-contained: przy Porritt Stadium od 17:00 do 9:00 albo na drodze publicznej bez innych ograniczeń parkowania, nie dłużej niż trzy dni z rzędu na tej samej drodze."
+        ],
+        [
+          "Czy warto zwiedzić Hamilton?",
+          "Tak, na pół dnia. Hamilton Gardens i Waikato Museum to dwa miejsca, które warto zobaczyć, a muzeum jest bezpłatne."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Wyznaczanie trasy OSRM na danych OpenStreetMap (obliczone 23 grudnia 2026)"
+        },
+        {
+          "label": "NZTA: ograniczenia prędkości na Waikato Expressway"
+        },
+        {
+          "label": "NZ History: Rangiriri"
+        },
+        {
+          "label": "DOC: wojna w Waikato 1863–64, przewodnik po miejscach"
+        },
+        {
+          "label": "Waikato District Council: Taupiri"
+        },
+        {
+          "label": "DOC: szlak Hakarimata Summit"
+        },
+        {
+          "label": "Pūkorokoro Miranda Shorebird Centre: informacje dla odwiedzających"
+        },
+        {
+          "label": "Miranda Hot Springs"
+        },
+        {
+          "label": "Tasman Holiday Parks: Miranda"
+        },
+        {
+          "label": "Health New Zealand: aktywności wodne"
+        },
+        {
+          "label": "Te Huia: ceny biletów"
+        },
+        {
+          "label": "Te Huia: rozkład jazdy"
+        },
+        {
+          "label": "InterCity: autobus z Auckland do Hamilton"
+        },
+        {
+          "label": "InterCity: z Auckland Airport do Hamilton"
+        },
+        {
+          "label": "Hamilton Gardens: bilety"
+        },
+        {
+          "label": "Waikato Museum: informacje dla odwiedzających"
+        },
+        {
+          "label": "Hamilton City Holiday Park"
+        },
+        {
+          "label": "Auckland Council: kemping Tainui, Waharau"
+        },
+        {
+          "label": "Auckland Council: parking dla pojazdów self-contained, Waharau"
+        },
+        {
+          "label": "Hamilton City Council: freedom camping"
+        },
+        {
+          "label": "Waikato District Council: kemping"
+        }
+      ]
+    },
+    "new-zealand-in-october-november-camping": {
+      "title": "Nowa Zelandia: październik i listopad 2027, pogoda, kemping, pakowanie",
+      "description": "Dzienne maksima od 15 do 21°C od Kaitaia po Te Anau, temperatury i opady w dziesięciu miejscach, kąpiele, zapełnione terminy i ceny holiday parków dla dwóch osób.",
+      "region": "Nowa Zelandia",
+      "imageAlt": "Fioletowe i różowe łubiny w wysokiej trawie nad brzegiem jasnoniebieskiego Lake Tekapo, a za nimi gołe brązowe góry z płatami śniegu",
+      "intro": "Październik i listopad to dobre miesiące na kemping w Nowej Zelandii, jeśli spakujesz się na chłodne noce: średnie NIWA z lat 1991–2020 dają w dziesięciu miejscach z tabeli dzienne maksimum od 15 do 20°C w październiku i od 16 do 21°C w listopadzie. Listopad jest lepszy z dwóch: cieplejszy, suchszy i jeszcze przed świątecznym szczytem. Najłagodniejsze dni znajdziesz w Napier, Tauranga i w Northland, a ciepły śpiwór zabierz do Queenstown i Fiordland, gdzie październikowe noce mają średnio 4°C.",
+      "sections": [
+        {
+          "heading": "Średnie temperatury maksymalne, minimalne i opady w październiku i listopadzie",
+          "body": [
+            "Wybieraj według nocy i deszczu, bo temperatury w ciągu dnia są do siebie zbliżone. Napier, Tauranga i Kaitaia to łagodny koniec skali, a Queenstown i Manapouri to zimny koniec po zmroku. Hokitika to osobna liga pod względem deszczu: 285 mm w przeciętnym październiku, a w Christchurch 49 mm.",
+            "Przymrozki mogą pojawić się wszędzie w pogodną, bezwietrzną noc, a temperatura spada o około 0,7°C na każde 100 metrów wysokości. W tabeli nie ma stacji pomiarowej w Te Anau, więc Manapouri, najbliższa, zastępuje Fiordland."
+          ],
+          "tips": [
+            "Październik: maksima od 15 do 20°C",
+            "Listopad: maksima od 16 do 21°C",
+            "Hokitika: zdecydowanie najmokrzej"
+          ],
+          "table": {
+            "caption": "Średnia dzienna temperatura maksymalna i minimalna (°C) oraz opady (mm), średnie z lat 1991–2020 według Earth Sciences New Zealand (NIWA), wartości zaokrąglone. Manapouri to najbliższa stacja pomiarowa od Te Anau.",
+            "head": [
+              "Miejsce",
+              "Październik",
+              "Listopad"
+            ],
+            "rows": [
+              [
+                "Kaitaia",
+                "18 / 11°C, opady 90 mm",
+                "19 / 12°C, opady 76 mm"
+              ],
+              [
+                "Tauranga",
+                "19 / 10°C, opady 80 mm",
+                "21 / 12°C, opady 63 mm"
+              ],
+              [
+                "Rotorua",
+                "16 / 7°C, opady 93 mm",
+                "19 / 9°C, opady 87 mm"
+              ],
+              [
+                "Napier",
+                "20 / 9°C, opady 61 mm",
+                "21 / 11°C, opady 57 mm"
+              ],
+              [
+                "Wellington",
+                "15 / 9°C, opady 119 mm",
+                "17 / 10°C, opady 85 mm"
+              ],
+              [
+                "Nelson",
+                "17 / 8°C, opady 89 mm",
+                "19 / 10°C, opady 68 mm"
+              ],
+              [
+                "Hokitika",
+                "15 / 8°C, opady 285 mm",
+                "16 / 9°C, opady 223 mm"
+              ],
+              [
+                "Christchurch",
+                "17 / 6°C, opady 49 mm",
+                "19 / 8°C, opady 45 mm"
+              ],
+              [
+                "Queenstown",
+                "15 / 4°C, opady 62 mm",
+                "18 / 6°C, opady 61 mm"
+              ],
+              [
+                "Manapouri (dla Te Anau)",
+                "15 / 4°C, opady 113 mm",
+                "17 / 5°C, opady 96 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Październik czy listopad: co wybrać",
+          "body": [
+            "Wybierz listopad, jeśli możesz. W ciągu dnia jest cieplej o 1 do 3°C, noce są mniej chłodne, a w połowie miesiąca słońce zachodzi około 20:10 w Auckland i 20:55 w Queenstown, a w połowie października o 19:35 w Auckland i 20:10 w Queenstown. Czas letni zaczyna się 26 września 2027, więc w obu miesiącach wieczory są długie.",
+            "Wybierz październik, jeśli łowisz whitebait (drobne młode rybki) albo twoje terminy wypadają między końcem ferii szkolnych 10 października a Labour Weekend. Sezon na whitebait trwa od 1 września do 30 października włącznie, poza Chatham Islands, gdzie obowiązuje własny sezon.",
+            "Listopadowe dni są nadal o około 3 do 5°C chłodniejsze niż w styczniu. <a data-guide=\"new-zealand-in-january-february-march-camping\">Nasz poradnik o Nowej Zelandii w styczniu, lutym i marcu</a> pokazuje, co się zmienia, jeśli poczekasz."
+          ],
+          "tips": [
+            "Listopad: cieplej, dłuższe wieczory",
+            "Październik: whitebait do 30 października",
+            "Czas letni od 26 września"
+          ]
+        },
+        {
+          "heading": "Dokąd jechać: na północ po łagodną pogodę, w głąb południa po widoki",
+          "body": [
+            "Na łatwą pierwszą wiosenną wyprawę nocuj na północy i wschodzie. Bay of Plenty i Hawke's Bay mają jedne z najłagodniejszych wartości w tabeli, a plaże Coromandel są blisko; holiday parki (duże kempingi z domkami, kuchnią i pralnią) opisuje nasz <a data-guide=\"camping-in-coromandel\">poradnik o kempingu w Coromandel</a>. W listopadzie średnia temperatura maksymalna w Tauranga wynosi 21°C i wystarcza na lunch na zewnątrz, choć noce nadal wymagają porządnego śpiwora.",
+            "Jedź na południe po kolory. Łubiny w regionie Mackenzie zwykle kwitną od końca października, a szczyt przypada na listopad; gdzie nocować, podpowiada nasz <a data-guide=\"lupins-and-southern-lights-camping-new-zealand\">poradnik o łubinach i zorzy południowej</a>. Po zmroku w Tekapo, Twizel i Wānaka jest zimno, więc zamiast odsłoniętego miejsca na freedom camping (legalny nocleg poza kempingiem) wybierz miejsce z prądem i ciepłą warstwę ubrania.",
+            "Pomiń West Coast, jeśli masz tylko kilka suchych dni, albo jedź tam z planem na deszcz: sumy opadów w październiku i listopadzie są kilkakrotnie wyższe niż w miasteczkach na wschodzie. W Wellington w październiku też jest mokro."
+          ],
+          "tips": [
+            "Północ i wschód: najłagodniej",
+            "Mackenzie: łubiny od końca października",
+            "West Coast: zaplanuj deszcz"
+          ]
+        },
+        {
+          "heading": "Czy w październiku i listopadzie można się kąpać?",
+          "body": [
+            "Można, ale morze jest jeszcze chłodne: luty i sierpień to zwykle najcieplejszy i najzimniejszy miesiąc pod względem temperatury powierzchni morza, więc wiosną woda jest bliżej zimowego końca skali.",
+            "Patrole ratowników na plażach zwykle wracają w Labour Weekend. W 2026 roku był to 24 października, a dni i godziny patroli różnią się w zależności od klubu i plaży, więc sprawdź Safeswim dla swojej plaży. Pływaj między czerwonymi i żółtymi flagami, a w razie wątpliwości nie wchodź do wody. Jeśli nie ma patrolu, a ktoś ma kłopoty, zadzwoń pod 111 i poproś o policję.",
+            "Jeśli chcesz ciepłej wody bez czekania na lato, <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">nasz poradnik o gorących basenach i źródłach</a> wymienia bezpłatne i płatne gorące kąpiele w pobliżu kempingów."
+          ],
+          "tips": [
+            "Morze nadal chłodne",
+            "Flagi wracają około Labour Weekend",
+            "W razie wątpliwości nie wchodź do wody"
+          ]
+        },
+        {
+          "heading": "Terminy, kiedy kempingi się zapełniają w 2027 roku",
+          "body": [
+            "Rezerwuj z wyprzedzeniem na pięć wolnych okresów, a w pozostałe terminy przyjedź w środku tygodnia. Ferie szkolne trwają od 25 września do 10 października, więc w pierwszych dziesięciu dniach października spodziewaj się towarzystwa. Labour Day wypada w poniedziałek 25 października i to pierwszy duży weekend ciepłego sezonu."
+          ],
+          "tips": [
+            "Ferie szkolne: od 25 września do 10 października",
+            "Labour Day: 25 października",
+            "Show Day: 12 listopada"
+          ],
+          "table": {
+            "caption": "Terminy w 2027 roku, w których w październiku i listopadzie przybywa kamperowiczów.",
+            "head": [
+              "Data",
+              "Co to jest",
+              "Gdzie jest tłoczno"
+            ],
+            "rows": [
+              [
+                "Od 25 września do 10 października",
+                "Ferie szkolne po trzecim trymestrze",
+                "Cały kraj, rodzinne holiday parki"
+              ],
+              [
+                "Piątek 22 października",
+                "Hawke's Bay Anniversary",
+                "Hawke's Bay"
+              ],
+              [
+                "Poniedziałek 25 października",
+                "Labour Day",
+                "Cały kraj"
+              ],
+              [
+                "Poniedziałek 1 listopada",
+                "Marlborough Anniversary",
+                "Picton i Sounds"
+              ],
+              [
+                "Piątek 12 listopada",
+                "Canterbury Anniversary (Christchurch Show Day)",
+                "Canterbury"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ile kosztuje miejsce dla dwóch osób",
+          "body": [
+            "Licz się z kwotą od 45 NZD do 69 NZD za miejsce bez prądu w większości tych miejscowości i od 55 NZD do 75 NZD za miejsce z prądem. Te Anau jest tu najdroższe, z cenami 75 NZD i 85 NZD. Tabela porównuje jedną sieć <a data-guide=\"holiday-parks-new-zealand-guide\">holiday parków</a> w jedną noc w środku tygodnia, więc miejsca można zestawić na równych zasadach. Inne holiday parki w każdej miejscowości mogą mieć inne ceny.",
+            "Taniej jest na kempingu Tainui w parku regionalnym Waharau na południowy wschód od Auckland: otwiera się 22 października, a dwie dorosłe osoby płacą 37 NZD. Rezerwujesz go przez Auckland Council. Niektóre samorządy pozwalają też bezpłatnie nocować pojazdom z certyfikatem self-contained (z zamontowaną na stałe toaletą oraz zbiornikami na czystą i szarą wodę), co w naszych poradnikach o <a data-guide=\"freedom-camping-new-zealand-guide\">freedom campingu</a> opisujemy miasto po mieście."
+          ],
+          "tips": [
+            "Najtaniej: Hahei i Picton",
+            "Najdrożej: Te Anau",
+            "Waharau: 37 NZD za dwie osoby"
+          ],
+          "table": {
+            "caption": "Strony rezerwacji Tasman Holiday Parks, najniższa cena dla dwóch dorosłych na wtorek 9 listopada 2027, odczyt z 23 grudnia 2026. Ceny mogą się zmienić, zanim zarezerwujesz.",
+            "head": [
+              "Holiday park",
+              "Bez prądu",
+              "Z prądem"
+            ],
+            "rows": [
+              [
+                "Hahei Beach (Coromandel)",
+                "45 NZD",
+                "55 NZD"
+              ],
+              [
+                "Picton",
+                "45 NZD",
+                "55 NZD"
+              ],
+              [
+                "Christchurch",
+                "49 NZD",
+                "59 NZD"
+              ],
+              [
+                "Wānaka",
+                "60 NZD",
+                "75 NZD"
+              ],
+              [
+                "Papamoa Beach (Bay of Plenty)",
+                "69 NZD",
+                "69 NZD"
+              ],
+              [
+                "Te Anau",
+                "75 NZD",
+                "85 NZD"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Wiosną: śnieg, szlaki i zamknięcia na farmach",
+          "body": [
+            "Traktuj góry tak, jakby nadal trwała zima. Na północy Fiordland w zimie i na wiosnę zwykle spada ponad 15 metrów śniegu, a DOC (Department of Conservation, nowozelandzki urząd ochrony przyrody) podaje, że większość zagrożenia lawinowego dotyczy tam kilku szlaków, w tym wszystkich Great Walks (najsłynniejszych wielodniowych szlaków Nowej Zelandii). Zwykły sezon lawinowy na Milford Road trwa od czerwca do października, kiedy możliwość zatrzymywania się jest ograniczona albo droga zostaje zamknięta.",
+            "Liczą się też sezony Great Walks. Na Milford Track i Routeburn Track sezon DOC 2026/27 zaczął się 1 listopada, a poza nim udogodnienia są mocno ograniczone, a zagrożenia większe. Sprawdź daty na 2027 rok, zanim zarezerwujesz schronisko.",
+            "Niżej część szlaków prowadzących przez farmy i tereny prywatne jest zamykana na czas okotu owiec, więc przeczytaj nasz poradnik o szlakach zamkniętych na czas okotu, zanim zaplanujesz konkretną trasę. Halloween i Guy Fawkes, 31 października i 5 listopada, przynoszą przebrania i fajerwerki, a w naszym <a data-guide=\"halloween-guy-fawkes-camping-new-zealand\">poradniku o Halloween i Guy Fawkes</a> znajdziesz, gdzie wolno je odpalać, a gdzie nie."
+          ],
+          "tips": [
+            "Lawiny: sprawdź przed wyjściem",
+            "Milford Road: sprawdź bieżący status",
+            "Okot zamyka część szlaków"
+          ]
+        },
+        {
+          "heading": "Co spakować na nowozelandzką wiosnę",
+          "body": [
+            "Zabierz warstwy ubrań, kurtkę przeciwdeszczową i coś ciepłego na noc. Śpiwór na temperatury bliskie zera sprawdzi się w październiku w głębi Wyspy Południowej, a czapka i rękawiczki zasługują na miejsce w bagażu. Weź środek odstraszający meszki na West Coast i do Fiordland.",
+            "Nie zostawiaj kremu z filtrem w domu tylko dlatego, że jest chłodno. SunSmart zaleca chronić skórę od września do kwietnia, zwłaszcza między 10:00 a 16:00, kremem z filtrem co najmniej SPF 30 nałożonym 20 minut przed wyjściem i ponawianym co dwie godziny. Resztę wyposażenia opisuje nasza <a data-guide=\"new-zealand-camping-packing-list\">lista rzeczy do spakowania</a>.",
+            "W kamperze miejsce z prądem pozwala uruchomić ogrzewanie, więc sprawdź, czego potrzebuje ogrzewanie w twoim pojeździe, zanim wybierzesz miejsce bez prądu."
+          ],
+          "tips": [
+            "Warstwy i kurtka przeciwdeszczowa",
+            "Ciepły śpiwór na październikowe noce",
+            "SPF 30 od września"
+          ]
+        },
+        {
+          "heading": "Planowanie października i listopada w KiwiCamping",
+          "body": [
+            "KiwiCamping pokazuje na mapie holiday parki, <a data-guide=\"doc-campsites-new-zealand-guide\">kempingi DOC</a> i stacje zrzutu nieczystości w całym kraju, z prognozą pogody dla każdego miejsca. Dodaj noclegi do podróży jako uporządkowane przystanki, a aplikacja pokaże odległość między nimi, co pomaga, gdy pogoda spycha cię na wschód.",
+            "Aplikacja nie śledzi zamknięć dróg, zagrożenia lawinowego ani ferii szkolnych, więc sprawdź je w NZTA, DOC i w terminach powyżej. Jest dostępna na iPhone."
+          ],
+          "tips": [
+            "Przystanki w kolejności jazdy",
+            "Prognoza przy każdym przystanku",
+            "Sprawdź zamknięcia samodzielnie"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Czy na kemping w Nowej Zelandii lepszy jest październik czy listopad?",
+          "Listopad. Temperatury maksymalne są o 1 do 3°C wyższe niż w październiku, noce łagodniejsze, we wszystkich dziesięciu miejscach z naszej tabeli pada mniej, a wieczory są dłuższe. Październik jest dobry, jeśli zależy ci na sezonie na whitebait albo twoje terminy wypadają między feriami szkolnymi a Labour Weekend."
+        ],
+        [
+          "Czy w Nowej Zelandii w listopadzie jest ciepło?",
+          "Łagodnie, nie gorąco. Średnie NIWA z lat 1991–2020 dają dzienne maksimum od 16 do 21°C w dziesięciu miejscach, a minima od 5°C w Manapouri do 12°C w Kaitaia."
+        ],
+        [
+          "Czy w Nowej Zelandii w listopadzie można się kąpać?",
+          "Tak, ale woda jest chłodna, bo morze jest zwykle najzimniejsze w sierpniu, a najcieplejsze w lutym. Pływaj na plaży pod opieką ratowników, między czerwonymi i żółtymi flagami."
+        ],
+        [
+          "Czy w Nowej Zelandii w listopadzie jest śnieg?",
+          "W górach może być. Najwięcej śniegu spada w rejonach górskich, a DOC ostrzega przed zagrożeniem lawinowym na szlakach w Fiordland, więc przed każdą wędrówką w wysokich górach sprawdź warunki."
+        ],
+        [
+          "Czy w październiku i listopadzie trzeba rezerwować kempingi?",
+          "Zazwyczaj nie, poza feriami szkolnymi i długimi weekendami. Rezerwuj na ferie od 25 września do 10 października 2027, Labour Weekend, Marlborough Anniversary 1 listopada i Christchurch Show Day 12 listopada."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Earth Sciences New Zealand (NIWA): średnia dzienna temperatura maksymalna, średnia dzienna temperatura minimalna i średnie miesięczne opady, 1991–2020"
+        },
+        {
+          "label": "Earth Sciences New Zealand (NIWA): przegląd klimatu Nowej Zelandii"
+        },
+        {
+          "label": "Earth Sciences New Zealand (NIWA): klimat i pogoda Nowej Zelandii (temperatura powierzchni morza)"
+        },
+        {
+          "label": "NOAA: równania do obliczania położenia słońca (godziny zachodu słońca obliczone 23 grudnia 2026)"
+        },
+        {
+          "label": "Rząd Nowej Zelandii: czas letni"
+        },
+        {
+          "label": "Ministry of Education: terminy i ferie szkolne"
+        },
+        {
+          "label": "Employment New Zealand: dni ustawowo wolne od pracy i daty Anniversary"
+        },
+        {
+          "label": "Surf Life Saving New Zealand: powrót patroli"
+        },
+        {
+          "label": "DOC: łowienie whitebait"
+        },
+        {
+          "label": "DOC: informacje o lawinach w Fiordland"
+        },
+        {
+          "label": "NZTA: program kontroli lawin na Milford Road"
+        },
+        {
+          "label": "DOC: Milford Track"
+        },
+        {
+          "label": "DOC: Routeburn Track"
+        },
+        {
+          "label": "SunSmart: Be SunSmart"
+        },
+        {
+          "label": "Tasman Holiday Parks: rezerwacje"
+        },
+        {
+          "label": "Auckland Council: kemping Tainui, Waharau"
         }
       ]
     }

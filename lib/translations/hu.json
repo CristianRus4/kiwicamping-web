@@ -345,7 +345,9 @@
     "new-zealand-and-australia-one-trip": "Az új-zélandi félhez a <a>KiwiCamping alkalmazás</a> autózási sorrendbe rendezi a DOC-kempingeket és a nyaralóparkokat, a Tasman-tengeren átívelő járataid köré igazítva.",
     "travel-new-zealand-without-a-car": "Ha busszal vagy vonattal utazol, a <a>KiwiCamping alkalmazás</a> segít sátorhelyet választani az egyes megállók közelében, mielőtt csomaggal a hátadon odagyalogolnál.",
     "farm-stays-new-zealand": "Mielőtt lekanyarodsz egy éjszakára a legelők közé, a <a>KiwiCamping alkalmazás</a> megmutatja, mi van még a farmkapu közelében, ha a nyaralóház már foglalt.",
-    "rooftop-tents-new-zealand": "Mivel a tetőn lévő sátor nem ad ingyenes útszéli éjszakát, a <a>KiwiCamping alkalmazás</a> gyors módja annak, hogy megtaláld a következő kempinget, amely befogadja a járművedet."
+    "rooftop-tents-new-zealand": "Mivel a tetőn lévő sátor nem ad ingyenes útszéli éjszakát, a <a>KiwiCamping alkalmazás</a> gyors módja annak, hogy megtaláld a következő kempinget, amely befogadja a járművedet.",
+    "auckland-to-hamilton-drive-guide": "Mielőtt elhagyod a várost, mentsd el megállóként Mirandát, egy hamiltoni kempinghelyet és a kerteket a <a>KiwiCamping alkalmazásban</a>, és láthatod, belefér-e még a napodba a tengerparti kitérő.",
+    "new-zealand-in-october-november-camping": "Rendezd sorba a tavaszi éjszakáidat a <a>KiwiCamping alkalmazásban</a>, és hasonlítsd össze az előrejelzést minden megállónál, így könnyű az egyik part esős hetét a másikra cserélni."
   },
   "pages": {
     "support": {
@@ -51912,6 +51914,632 @@
         },
         {
           "label": "WorkSafe: kempingeszközök biztonsága"
+        }
+      ]
+    },
+    "auckland-to-hamilton-drive-guide": {
+      "title": "Auckland–Hamilton autóval 2027: 125 km, menetidő, megállók, kemping",
+      "description": "Auckland és Hamilton között nagyjából 125 km, autóval 1 óra 30 perc. A megéri megállók, a Miranda-kitérő, vonat és busz, valamint a kempingezés két főre számolt árakkal.",
+      "region": "Waikato",
+      "imageAlt": "A széles, nyugodt Waikato River Huntlynál: száraz füves dombok és bokrokkal borított hegyvonulatok tükröződnek a vízben a tiszta kék ég alatt",
+      "intro": "Auckland és Hamilton között nagyjából 125 km az út, autóval 1 óra 30 perc, végig az 1-es főúton és a Waikato Expressway szakaszán. Könnyű délelőtti program, így csak az a kérdés, mire állj meg: a közvetlen úton a Rangiriri Pā és a Hakarimata lépcsői várnak, hosszabb kerülővel pedig Miranda a parti madarakkal és egy forró vizes fürdővel. Hamiltonban szánj pár órát a kertekre, mielőtt továbbmész.",
+      "sections": [
+        {
+          "heading": "Az útvonal, a távolság és a menetidő",
+          "body": [
+            "Aucklandből indulj délnek az 1-es főúton a Bombay Hills felett, majd maradj a Waikato Expressway-n Te Kauwhata, Rangiriri, Huntly és Ngāruawāhia mellett. Az Auckland Airporttól nagyjából 112 km, és szintén nagyjából 1 óra 30 perc.",
+            "A gyorsforgalmi úton Hampton Downs és Tamahere között a <a data-guide=\"speed-limits-new-zealand-visitors\">sebességkorlát</a> 110 km/h. Ha utánfutót vontatsz vagy nehéz járművet vezetsz, nálad a korlát továbbra is 90 km/h. Az itt megadott idők megállók és forgalom nélkül értendők, ezért ünnepi hétvége előtt nézd meg az NZTA Journey Planner oldalát."
+          ],
+          "tips": [
+            "Nagyjából 125 km",
+            "Autóval nagyjából 1 óra 30 perc",
+            "Vontatás közben: 90 km/h"
+          ],
+          "table": {
+            "caption": "Auckland központjától autóval, megállók nélkül, az OSRM útvonaltervezése alapján OpenStreetMap-adatokon, kerekítve. Lakóautóval számíts hosszabb időre.",
+            "head": [
+              "Úticél",
+              "Távolság",
+              "Vezetési idő"
+            ],
+            "rows": [
+              [
+                "Bombay Hills",
+                "49 km",
+                "40 perc"
+              ],
+              [
+                "Rangiriri",
+                "78 km",
+                "1 óra"
+              ],
+              [
+                "Huntly",
+                "93 km",
+                "1 óra 15 perc"
+              ],
+              [
+                "Ngāruawāhia",
+                "112 km",
+                "1 óra 25 perc"
+              ],
+              [
+                "Hamilton",
+                "125 km",
+                "1 óra 30 perc"
+              ],
+              [
+                "Hamilton, Miranda érintésével",
+                "195 km",
+                "2 óra 40 perc"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Megállók a közvetlen úton",
+          "body": [
+            "Ha csak egy helyen állsz meg, az Rangiriri legyen. Itt vívták 1863 novemberében a waikatói háború döntő csatáját, a pā pedig történelmi rezervátum közvetlenül a gyorsforgalmi út mellett, a falunál, ahol a földsáncok megmutatják, hogyan húzódott a védvonal a folyó és a Lake Waikare között.",
+            "Tovább délre a Taupiri maunga emelkedik a folyó mellett. Szent hely a Waikato-Tainui számára, a maori királyi család és sokak más végső nyughelye, ezért az útról nézd meg, és ne tekints rá sétacélként.",
+            "Mozgásra a Hakarimata Summit ösvény való, amely a Brownlee Avenue-n indul, nagyjából 1 km-re Ngāruawāhiától északra. 1349 lépcsőfokon visz fel egy 374 méter magasan álló kilátótoronyhoz. A DOC az oda-vissza útra három órát számol, kutyát nem enged. Tisztítsd meg a bakancsodat a tisztítóállomáson, ez segít megvédeni a kauri fákat a betegségtől."
+          ],
+          "tips": [
+            "Rangiriri Pā: az 1863-as csata helyszíne",
+            "Taupiri: kilátás az útról",
+            "Hakarimata: 1349 lépcsőfok, kutya nem"
+          ]
+        },
+        {
+          "heading": "A hosszabb út Mirandán át",
+          "body": [
+            "Menj Mirandán át, ha a part és egy forró medence fontosabb, mint a korai érkezés. A Firth of Thames menti kitérő Hamiltonig nagyjából 195 km és 2 óra 40 perc vezetés, ezért legyen ez az első éjszakád Aucklandből kifelé jövet.",
+            "A Pūkorokoro Miranda Shorebird Centre a 283 East Coast Roadon ingyenes, karácsony kivételével minden nap 9 és 17 óra között nyitva tart, és madármegfigyelő bódékkal várja a parti madarak csapatainak nézőit. A legjobb megfigyelési idő a dagály előtt és után nagyjából két órán belül van, ezért indulás előtt Aucklandben nézd meg az árapály időpontját.",
+            "A Front Miranda Roadon lévő Tasman Holiday Parks Miranda vendégeinek forró ásványvizes medencét kínál, a közelben pedig a Miranda Hot Springs nyilvános medencéket üzemeltet. A nyilvános medencéknél felújítás zajlott, ezért hívd fel őket, mielőtt számítasz rájuk. Bármelyik geotermikus medencében tartsd a fejed a víz felett: a Health New Zealand szerint ez véd az amőbás agyhártyagyulladástól, amelyet a forró medencékben élő amőba okoz. További áztatóhelyekért nézd meg a <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">forró medencékről és hőforrásokról szóló útmutatót</a>."
+          ],
+          "tips": [
+            "Összesen nagyjából 195 km",
+            "Shorebird Centre: ingyenes",
+            "Előbb nézd meg a dagályt"
+          ]
+        },
+        {
+          "heading": "Vonattal vagy busszal",
+          "body": [
+            "Vidd az autót, ha tovább mész a Waikatóba, és válaszd a vonatot vagy a buszt, ha Hamilton az egész út célja. A Te Huia napi vonatjárat a hamiltoni Frankton és az aucklandi The Strand között, végállomástól végállomásig nagyjából 2 óra 30 perc, Rotokauri, Huntly, Pukekohe és Puhinui megállókkal. Puhinuiból buszkapcsolat van a reptérre.",
+            "Helyet nem lehet foglalni: fizess a vonaton készpénzzel, EFTPOS-szal vagy kártyával, esetleg érintsd a Bee Cardot. Az AT HOP kártyák nem működnek a Te Huián. A járat egyes ünnepi időszakokban és vasúti karbantartás miatt is szünetel, ezért az indulási napodra nézd meg a menetrend oldalát.",
+            "Az <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> buszai a 102 Hobson Streetről és Manukauból indulnak, nagyjából 2 órát mennek, és a Hamilton Transport Centre-nél érkeznek. A reptéri transzfer bármelyik terminálról nagyjából 1 óra 50 perc, az árak $20-tól indulnak, plusz foglalási díj."
+          ],
+          "tips": [
+            "Vonat: nagyjából 2 óra 30 perc",
+            "Busz: nagyjából 2 óra",
+            "A Te Huián nincs AT HOP"
+          ],
+          "table": {
+            "caption": "A Te Huia felnőtt és gyermek viteldíjai a The Strand és Hamilton között, a 2026. december 23-i lista szerint. Öt év alattiak ingyen utaznak.",
+            "head": [
+              "Viteldíj",
+              "Egy út"
+            ],
+            "rows": [
+              [
+                "Felnőtt, Bee Card",
+                "$30"
+              ],
+              [
+                "Készpénz vagy kártya, a vonaton fizetve",
+                "$50"
+              ],
+              [
+                "Gyermek 5 és 15 év között regisztrált Bee Carddal vagy Community Connecttel",
+                "$15"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mit csinálj Hamiltonban",
+          "body": [
+            "Először a Hamilton Gardensbe menj. Az Enclosed Gardens karácsony kivételével minden nap 10 órakor nyit, a belépő a Hamiltonon kívülről érkező felnőtteknek $27,50, a 16 év alattiaknak ingyenes. A rózsakert, a Turtle Lake, a Rhododendron Lawn és a játszótér ingyenes, így jegy nélkül is eltölthetsz egy jó órát.",
+            "A Grantham Streeten lévő Waikato Museum az esős napok választása. Az általános belépés ingyenes, karácsony kivételével minden nap 10 és 17 óra között nyitva tart, egyes kiállításokért és programokért viszont fizetni kell."
+          ],
+          "tips": [
+            "Enclosed Gardens: $27,50 felnőtteknek",
+            "Múzeum: ingyenes belépés",
+            "A kertek 10 órakor nyitnak"
+          ]
+        },
+        {
+          "heading": "Hol kempingezz",
+          "body": [
+            "Ha a városban szeretnél lenni, szállj meg a Hamilton City <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Parkban</a>, ha pedig a medence kell, Mirandában. A hamiltoni nyaralópark a Hamilton East városrészben, a 14 Ruakura Roadon található, nagyjából 2 km-re a belvárostól, áramos és sátorhelyekkel.",
+            "Mirandától északra a East Coast Roadon lévő Waharau regionális park a olcsó választás. A Tainui kemping öblíthető vécével és forró zuhannyal várja a vendégeket, és június 3. és október 21. között téli szünet miatt zárva tart. A regionális park parkolója nyáron egy éjszakára fogad <a data-guide=\"self-contained-campervan-green-warrant\">tanúsított önellátó</a> járműveket, víz és vécé nélkül. Mindkettőt az Auckland Councilon keresztül foglald le érkezés előtt, és további hasonló parkokért nézd meg az aucklandi kempingezésről szóló részt."
+          ],
+          "tips": [
+            "Város: Hamilton City Holiday Park",
+            "Medence: Miranda",
+            "Legolcsóbb lefoglalt éjszaka: Waharau"
+          ],
+          "table": {
+            "caption": "Éjszakánkénti árak, ahogy az egyes nyaralóparkok vagy önkormányzatok 2026. december 23-án feltüntették. A Miranda árai két felnőttre vonatkoznak 2027. február 16-án, a Hamilton árai pedig kezdőárak.",
+            "head": [
+              "Kemping",
+              "Ár",
+              "Mire jó"
+            ],
+            "rows": [
+              [
+                "Hamilton City Holiday Park",
+                "Sátorhely $49-tól, áramos hely $65-tól",
+                "A városban lenni"
+              ],
+              [
+                "Tasman Holiday Parks Miranda",
+                "Áramos burkolt hely vagy sátorhely $60",
+                "Forró ásványvizes medence"
+              ],
+              [
+                "Waharau, Tainui kemping",
+                "$37 két felnőttnek ($18,50 fejenként)",
+                "Parti és bokros-erdős sétautak"
+              ],
+              [
+                "Waharau parkoló önellátó járműveknek",
+                "$18 járművenként",
+                "Egy olcsó nyári éjszaka"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Szabad kempingezés az úton és Hamiltonban",
+          "body": [
+            "Egy <a data-guide=\"self-contained-campervan-green-warrant\">tanúsított önellátó</a> járművel bőven van választék. A Waikato District megengedi, hogy egy területen legfeljebb három éjszakát tölts a tiltott helyeken kívül bárhol, Hamilton pedig a közutakon engedélyezi az éjszakai parkolást más korlátozás nélkül, egy úton legfeljebb három egymást követő napig.",
+            "Hamilton kijelölt helye a Porritt Stadium a 78 Crosby Roadon, legfeljebb hat önellátó járműnek 17 és 9 óra között. A korlát három éjszaka havonta, a parkoló kapuját 20:30-tól zárják, ezért addig érkezz meg.",
+            "Tanúsítvány nélkül a Waikato District a Te Kauwhata Domainen és az Onewhero Domainen engedi a kempingezést, ingyen, legfeljebb két éjszakára. Te Kauwhata a kézenfekvő, közvetlenül a gyorsforgalmi út mellett. A kerületi rendelet megsértése $400-ba kerülhet. Az út aucklandi végéhez olvasd el <a data-guide=\"freedom-camping-auckland-2026\">az aucklandi szabad kempingezésről szóló útmutatónkat</a>."
+          ],
+          "tips": [
+            "Porritt Stadium: 6 jármű",
+            "Te Kauwhata: tanúsítvány nem kell",
+            "$400 bírság a Waikato District területén"
+          ]
+        },
+        {
+          "heading": "Merre tovább Hamiltonból",
+          "body": [
+            "Raglan a legközelebbi strand, nyugatra nagyjából 46 km és 40 perc. Cambridge 23 km-re és 20 percre van délkeletre, Rotorua és Taupō felé menet. A Raglanról szóló kempingútmutatónk a kikötő melletti nyaralóparkokat mutatja be, az Auckland–Taupō útleírás délre folytatódik, az <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">Auckland–Waitomo és Hobbiton autóút</a> pedig a Waikato két nagy látnivalóját kétnapos körúttá alakítja."
+          ],
+          "tips": [
+            "Raglan: 40 perc",
+            "Cambridge: 20 perc",
+            "Waitomo és Hobbiton: két nap"
+          ]
+        },
+        {
+          "heading": "Auckland–Hamilton tervezése a KiwiCampingben",
+          "body": [
+            "A KiwiCamping megmutatja a nyaralóparkokat, a <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kempingeket</a> és az ürítőállomásokat Auckland és a Waikato között. Add hozzá megállóként a Shorebird Centre-t, egy éjszakai kempinghelyet és Hamiltont, és az útvonal megmutatja az egyes megállók közti távolságot és mindegyikhez az előrejelzést.",
+            "Jegyeket nem árul, és vonatmenetrendet sem mutat, ezért a nyaralóparkokat közvetlenül foglald le, a Te Huia menetrendjét pedig nézd meg magad. iPhone-os alkalmazás."
+          ],
+          "tips": [
+            "Megállók menetrendi sorrendben",
+            "Előrejelzés minden megállóhoz",
+            "Foglalj közvetlenül"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Mennyi idő autóval Aucklandből Hamiltonba?",
+          "Megállók nélkül nagyjából 1 óra 30 perc autóval, nagyjából 125 km az 1-es főúton és a Waikato Expressway-n. Lakóautóval, vontatás közben és ünnepi hétvégéken számíts hosszabb időre."
+        ],
+        [
+          "Van vonat Aucklandből Hamiltonba?",
+          "Igen. A Te Huia naponta közlekedik az aucklandi The Strand és a hamiltoni Frankton között, nagyjából 2 óra 30 perc alatt. Egy felnőtt $30-t fizet Bee Carddal, vagy $50-t készpénzzel."
+        ],
+        [
+          "Mit érdemes megnézni Auckland és Hamilton között?",
+          "A Rangiriri Pāt, az útról a Taupiri maungát és a Ngāruawāhia melletti Hakarimata Summit ösvényt. Ha van még egy órád, menj Mirandán át a parti madarakért és a forró medencékért."
+        ],
+        [
+          "Szabad kempingezhetsz Hamiltonban?",
+          "Igen, tanúsított önellátó járművel: a Porritt Stadiumnál 17 órától 9 óráig, vagy olyan közúton, ahol nincs más parkolási korlátozás, ugyanazon az úton legfeljebb három egymást követő napig."
+        ],
+        [
+          "Megéri meglátogatni Hamiltont?",
+          "Igen, fél napra. A Hamilton Gardens és a Waikato Museum a két megálló, a múzeum pedig ingyenes."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (számolva 2026. december 23-án)"
+        },
+        {
+          "label": "NZTA: a Waikato Expressway sebességkorlátozásai"
+        },
+        {
+          "label": "NZ History: Rangiriri"
+        },
+        {
+          "label": "DOC: az 1863-64-es waikatói háború, helyszínek útmutatója"
+        },
+        {
+          "label": "Waikato District Council: Taupiri"
+        },
+        {
+          "label": "DOC: Hakarimata Summit ösvény"
+        },
+        {
+          "label": "Pūkorokoro Miranda Shorebird Centre: látogatás"
+        },
+        {
+          "label": "Miranda Hot Springs"
+        },
+        {
+          "label": "Tasman Holiday Parks: Miranda"
+        },
+        {
+          "label": "Health New Zealand: vízi tevékenységek"
+        },
+        {
+          "label": "Te Huia: viteldíjak"
+        },
+        {
+          "label": "Te Huia: menetrend"
+        },
+        {
+          "label": "InterCity: busz Aucklandből Hamiltonba"
+        },
+        {
+          "label": "InterCity: Auckland Airport–Hamilton"
+        },
+        {
+          "label": "Hamilton Gardens: jegyek"
+        },
+        {
+          "label": "Waikato Museum: látogatás"
+        },
+        {
+          "label": "Hamilton City Holiday Park"
+        },
+        {
+          "label": "Auckland Council: Tainui kemping, Waharau"
+        },
+        {
+          "label": "Auckland Council: Waharau parkoló önellátó járműveknek"
+        },
+        {
+          "label": "Hamilton City Council: szabad kempingezés"
+        },
+        {
+          "label": "Waikato District Council: kempingezés"
+        }
+      ]
+    },
+    "new-zealand-in-october-november-camping": {
+      "title": "Új-Zéland októberben és novemberben 2027: időjárás, kempingezés, csomagolás",
+      "description": "Napi maximum 15 és 21°C között Kaitaiától Te Anauig, átlagos minimumok és csapadék tíz helyen, úszás, a kempingeket megtöltő időpontok és a nyaralóparkok árai két főre.",
+      "region": "Új-Zéland",
+      "imageAlt": "Lila és rózsaszín csillagfürtök hosszú fűben az élénkkék Lake Tekapo partján, mögöttük kopár barna hegyek hófoltokkal",
+      "intro": "Október és november jó hónap a kempingezésre Új-Zélandon, ha hűvös éjszakákra pakolsz: a NIWA 1991 és 2020 közötti átlagai szerint a napi maximum az alábbi tíz helyen októberben 15 és 20°C, novemberben 16 és 21°C között van. November a jobbik a kettő közül: melegebb, szárazabb, és még a karácsonyi roham előtt jön. A legenyhébb napokra menj Napierbe, Taurangába vagy Northlandre, Queenstownban és Fiordlandben pedig tarts magadnál meleg hálózsákot, mert az októberi éjszakák átlaga ott 4°C.",
+      "sections": [
+        {
+          "heading": "Átlagos maximumok, minimumok és csapadék októberben és novemberben",
+          "body": [
+            "Az éjszakák és az eső alapján válassz, mert a nappali maximumok közel esnek egymáshoz. Napier, Tauranga és Kaitaia az enyhe vég, Queenstown és Manapouri pedig sötétedés után a hideg vég. Hokitika az esőben külön kategória: egy átlagos októberben 285 mm esik, Christchurchben pedig 49 mm.",
+            "Fagy bárhol kialakulhat tiszta, szélcsendes éjszakán, és minden 100 méter emelkedésnél nagyjából 0,7°C-kal csökken a hőmérséklet. Te Anauhoz nincs állomás a táblázatban, ezért a legközelebbi, Manapouri képviseli Fiordlandet."
+          ],
+          "tips": [
+            "Október: maximum 15 és 20°C között",
+            "November: maximum 16 és 21°C között",
+            "Hokitika: messze a legcsapadékosabb"
+          ],
+          "table": {
+            "caption": "Átlagos napi maximum és minimum (°C) és csapadék (mm), 1991 és 2020 közötti átlagok az Earth Sciences New Zealand (NIWA) adatai alapján, kerekítve. Manapouri a Te Anauhoz legközelebbi állomás.",
+            "head": [
+              "Hely",
+              "Október",
+              "November"
+            ],
+            "rows": [
+              [
+                "Kaitaia",
+                "18 / 11°C és 90 mm",
+                "19 / 12°C és 76 mm"
+              ],
+              [
+                "Tauranga",
+                "19 / 10°C és 80 mm",
+                "21 / 12°C és 63 mm"
+              ],
+              [
+                "Rotorua",
+                "16 / 7°C és 93 mm",
+                "19 / 9°C és 87 mm"
+              ],
+              [
+                "Napier",
+                "20 / 9°C és 61 mm",
+                "21 / 11°C és 57 mm"
+              ],
+              [
+                "Wellington",
+                "15 / 9°C és 119 mm",
+                "17 / 10°C és 85 mm"
+              ],
+              [
+                "Nelson",
+                "17 / 8°C és 89 mm",
+                "19 / 10°C és 68 mm"
+              ],
+              [
+                "Hokitika",
+                "15 / 8°C és 285 mm",
+                "16 / 9°C és 223 mm"
+              ],
+              [
+                "Christchurch",
+                "17 / 6°C és 49 mm",
+                "19 / 8°C és 45 mm"
+              ],
+              [
+                "Queenstown",
+                "15 / 4°C és 62 mm",
+                "18 / 6°C és 61 mm"
+              ],
+              [
+                "Manapouri (Te Anauhoz)",
+                "15 / 4°C és 113 mm",
+                "17 / 5°C és 96 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Október vagy november: melyiket válaszd",
+          "body": [
+            "Novembert válaszd, ha lehet. Nappal 1 és 3°C-kal melegebb van, az éjszakák kevésbé hidegek, és hónap közepén Aucklandben nagyjából 20:10-kor, Queenstownban 20:55-kor megy le a nap, szemben az október közepi 19:35-tel és 20:10-zel. A nyári időszámítás 2027. szeptember 26-án kezdődik, így mindkét hónapban hosszúak az esték.",
+            "Októbert válaszd, ha whitebaitre halászol, vagy ha az időpontod az iskolai szünet október 10-i vége és a Labour Weekend közé esik. A whitebait-szezon szeptember 1-jétől október 30-ig tart, a határnapokat is beleértve, a Chatham Islands kivételével, ahol saját szezon van.",
+            "A novemberi napok még mindig nagyjából 3 és 5°C-kal hűvösebbek, mint januárban. <a data-guide=\"new-zealand-in-january-february-march-camping\">Új-Zéland januárban, februárban és márciusban útmutatónk</a> megmutatja, mi változik, ha vársz."
+          ],
+          "tips": [
+            "November: melegebb, hosszabb esték",
+            "Október: whitebait október 30-ig",
+            "Nyári időszámítás szeptember 26-tól"
+          ]
+        },
+        {
+          "heading": "Hová menj: északra az enyhe időért, a belső délre a tájért",
+          "body": [
+            "Egy könnyű első tavaszi útra kempingezz északon és keleten. A Bay of Plenty és a Hawke's Bay adja a táblázat legenyhébb számait, és a Coromandel strandjai is közel vannak; a <a data-guide=\"camping-in-coromandel\">Coromandel kempingezési útmutatónk</a> az ottani nyaralóparkokat mutatja be. Novemberben Tauranga 21°C-os átlagos maximuma elég meleg a szabadtéri ebédhez, bár az éjszakákhoz még rendes hálózsák kell.",
+            "Délre menj a színekért. A Mackenzie-ben a csillagfürtök általában október végétől virágoznak, novemberben van a csúcs, és a <a data-guide=\"lupins-and-southern-lights-camping-new-zealand\">csillagfürt és déli fény útmutatónk</a> megmondja, hol aludj. Tekapo, Twizel és Wānaka sötétedés után hideg, ezért inkább áramos helyet és meleg réteget válassz, mint egy védtelen szabad kempingezős helyet.",
+            "Hagyd ki a West Coastot, ha csak néhány száraz napod van, vagy menj esőtervvel: az októberi és novemberi csapadék többszöröse a keleti városokénak. Wellington októberben szintén esős."
+          ],
+          "tips": [
+            "Észak és kelet: a legenyhébb",
+            "Mackenzie: csillagfürt október végétől",
+            "West Coast: számíts esőre"
+          ]
+        },
+        {
+          "heading": "Lehet úszni októberben és novemberben?",
+          "body": [
+            "Lehet, de a tenger még hűvös: a tengerfelszín hőmérséklete általában februárban a legmagasabb és augusztusban a legalacsonyabb, így a tavaszi víz inkább a téli véghez áll közelebb.",
+            "Az életmentők őrjáratai általában a Labour Weekenddel térnek vissza. 2026-ban ez október 24. volt, a klubok napjai és órái strandonként eltérnek, ezért nézd meg a Safeswimet a te strandodnál. A piros és sárga zászló között ússz, és ha kétséges, ne menj be. Ha nincs őrjárat, és valaki bajban van, hívd a 111-et, és kérj rendőrséget.",
+            "Ha meleg vízre vágysz anélkül, hogy megvárnád a nyarat, a <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">forró medencék és hőforrások útmutatónk</a> ingyenes és fizetős termálfürdőzési lehetőségeket sorol fel kempingek közelében."
+          ],
+          "tips": [
+            "A tenger még hűvös",
+            "A zászlók a Labour Weekend körül térnek vissza",
+            "Ha kétséges, ne menj be"
+          ]
+        },
+        {
+          "heading": "2027 időpontjai, amikor megtelnek a kempingek",
+          "body": [
+            "Öt időszak köré foglalj, a többire hétköznap érkezz. Az iskolai szünet szeptember 25-től október 10-ig tart, ezért október első tíz napjában számíts társaságra. A Labour Day október 25., hétfő, a meleg évad első nagy hétvégéje."
+          ],
+          "tips": [
+            "Iskolai szünet: szeptember 25. és október 10. között",
+            "Labour Day: október 25.",
+            "Show Day: november 12."
+          ],
+          "table": {
+            "caption": "2027 időpontjai, amelyek októberben és novemberben több kempingezőt hoznak.",
+            "head": [
+              "Dátum",
+              "Mi ez",
+              "Hol érezhető"
+            ],
+            "rows": [
+              [
+                "Szeptember 25. és október 10. között",
+                "A 3. tanítási időszak szünete",
+                "Országszerte, családi nyaralóparkok"
+              ],
+              [
+                "Október 22., péntek",
+                "Hawke's Bay Anniversary",
+                "Hawke's Bay"
+              ],
+              [
+                "Október 25., hétfő",
+                "Labour Day",
+                "Országszerte"
+              ],
+              [
+                "November 1., hétfő",
+                "Marlborough Anniversary",
+                "Picton és a Sounds"
+              ],
+              [
+                "November 12., péntek",
+                "Canterbury Anniversary (Christchurch Show Day)",
+                "Canterbury"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Mennyibe kerül egy hely két főre",
+          "body": [
+            "Számolj $45 és $69 között egy áram nélküli helyre ezekben a városokban, és $55 és $75 között egy áramosra. Te Anau itt a legdrágább: $75 áram nélkül és $85 árammal. A táblázat egyetlen <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralóparklánc</a> egy hétközi éjszakáját mutatja, így azonos alapon hasonlíthatod össze a helyeket. Az egyes városok többi nyaralóparkjában az árak eltérhetnek.",
+            "Olcsóbban a Waharau regionális park Tainui kempingje jön ki Aucklandtől délkeletre: október 22-én nyit, és két felnőtt $37-ot fizet. Az Auckland Councilnél foglalhatsz. Néhány önkormányzat azt is engedélyezi, hogy a tanúsított önellátó járművek ingyen megszálljanak, és ezt a <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezési</a> útmutatóink városról városra bemutatják."
+          ],
+          "tips": [
+            "Itt a legolcsóbb: Hahei és Picton",
+            "A legdrágább: Te Anau",
+            "Waharau: $37 két főre"
+          ],
+          "table": {
+            "caption": "A Tasman Holiday Parks foglalási oldalai, a legalacsonyabb ár két felnőttre 2027. november 9-re, keddre, lekérdezve 2026. december 23-án. Az árak változhatnak, mielőtt foglalsz.",
+            "head": [
+              "Nyaralópark",
+              "Áram nélkül",
+              "Áramos"
+            ],
+            "rows": [
+              [
+                "Hahei Beach (Coromandel)",
+                "$45",
+                "$55"
+              ],
+              [
+                "Picton",
+                "$45",
+                "$55"
+              ],
+              [
+                "Christchurch",
+                "$49",
+                "$59"
+              ],
+              [
+                "Wānaka",
+                "$60",
+                "$75"
+              ],
+              [
+                "Papamoa Beach (Bay of Plenty)",
+                "$69",
+                "$69"
+              ],
+              [
+                "Te Anau",
+                "$75",
+                "$85"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hó, ösvények és farmlezárások tavasszal",
+          "body": [
+            "A hegyeket tekintsd úgy, mintha még tél volna. Fiordland északi területein télen és tavasszal gyakran több mint 15 méter hó esik, és a DOC szerint az ottani lavinaveszély nagy része több ösvényen jelentkezik, köztük mindegyik Great Walkon. A Milford Road szokásos lavinaszezonja júniustól októberig tart, amikor a megállás korlátozott, vagy az utat lezárják.",
+            "A Great Walk szezonok is számítanak. A Milford és a Routeburn ösvényen a DOC 2026/27-es szezonja november 1-jén kezdődött, azon kívül a létesítmények erősen korlátozottak, a veszélyek pedig nagyobbak. Nézd meg a 2027-es dátumokat, mielőtt kunyhót foglalsz.",
+            "Lejjebb néhány farmi és magánösvényt a bárányozás idejére lezárnak, ezért olvasd el a bárányozás miatt lezárt túrákról szóló útmutatónkat, mielőtt egyikre rászánnád magad. A Halloween és a Guy Fawkes október 31-én és november 5-én jelmezeket és tűzijátékot hoz, és a <a data-guide=\"halloween-guy-fawkes-camping-new-zealand\">Halloween és Guy Fawkes útmutatónk</a> leírja, hol szabad és hol nem szabad meggyújtani a tűzijátékot."
+          ],
+          "tips": [
+            "Lavinák: séta előtt nézz utána",
+            "Milford Road: nézd meg a napi állapotot",
+            "A bárányozás miatt egyes ösvényeket lezárnak"
+          ]
+        },
+        {
+          "heading": "Mit pakolj egy új-zélandi tavaszra",
+          "body": [
+            "Pakolj rétegeket, vízálló kabátot és valami meleget az éjszakára. A fagypont közelire méretezett hálózsák jó októberben a Déli-sziget belsejében, a sapka és a kesztyű pedig megéri a helyét. Hozz homoklégy-riasztót a West Coastra és Fiordlandbe.",
+            "Ne hagyd otthon a naptejet csak azért, mert hűvösnek tűnik. A SunSmart szerint szeptembertől áprilisig védekezz, különösen 10 és 16 óra között, legalább SPF 30-as naptejjel, amelyet 20 perccel kimenetel előtt kenj fel, és kétóránként újíts fel. A <a data-guide=\"new-zealand-camping-packing-list\">csomagolási listánk</a> a többi felszerelést is tárgyalja.",
+            "Lakóautóval az áramos hely lehetővé teszi a fűtés használatát, ezért mielőtt áram nélkülit választanál, nézd meg, mire van szüksége a járműved fűtésének."
+          ],
+          "tips": [
+            "Rétegek és vízálló kabát",
+            "Meleg hálózsák az októberi éjszakákra",
+            "SPF 30 szeptembertől"
+          ]
+        },
+        {
+          "heading": "Október és november tervezése a KiwiCamping alkalmazásban",
+          "body": [
+            "A KiwiCamping térképen mutatja az egész országban a nyaralóparkokat, a <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-kempingeket</a> és az ürítőállomásokat, mindegyik helyhez előrejelzéssel. Ha az éjszakáidat sorrendbe rendezett megállókként adod hozzá egy úthoz, megmutatja a köztük lévő távolságot, ami segít, ha az időjárás keletre terel.",
+            "Nem követi az útlezárásokat, a lavinaveszélyt és az iskolai szüneteket, ezért ezeket az NZTA-nál, a DOC-nál és a fenti dátumok alapján ellenőrizd. iPhone-os alkalmazás."
+          ],
+          "tips": [
+            "Megállók autózási sorrendben",
+            "Előrejelzés minden megállónál",
+            "A lezárásokat ellenőrizd magad"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Október vagy november a jobb a kempingezésre Új-Zélandon?",
+          "November. A maximumok 1 és 3°C-kal melegebbek, mint októberben, az éjszakák enyhébbek, a táblázatunk mind a tíz helyén kevesebb eső esik, és hosszabbak az esték. Az október akkor jó, ha a whitebait-szezon kell, vagy az időpontod az iskolai szünet és a Labour Weekend közé esik."
+        ],
+        [
+          "Meleg van Új-Zélandon novemberben?",
+          "Enyhe, nem forró. A NIWA 1991 és 2020 közötti átlagai szerint a napi maximum tíz helyen 16 és 21°C között van, a minimumok pedig Manapouriban 5°C-tól Kaitaiában 12°C-ig terjednek."
+        ],
+        [
+          "Lehet úszni Új-Zélandon novemberben?",
+          "Igen, de a víz hűvös, mert a tenger jellemzően augusztusban a leghidegebb, februárban pedig a legmelegebb. Életmentők által őrzött strandon, a piros és sárga zászló között ússz."
+        ],
+        [
+          "Van hó Új-Zélandon novemberben?",
+          "A hegyekben lehet. A hó nagy része a hegyvidéken esik, és a DOC lavinaveszélyre figyelmeztet a Fiordland ösvényein, ezért bármely alpesi séta előtt ellenőrizd a körülményeket."
+        ],
+        [
+          "Kell kempinghelyet foglalni októberben és novemberben?",
+          "Többnyire nem, az iskolai szüneteken és a hosszú hétvégéken kívül. Foglalj a 2027. szeptember 25. és október 10. közötti szünetre, a Labour Weekendre, a november 1-jei Marlborough Anniversaryre és a november 12-i Christchurch Show Dayre."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Earth Sciences New Zealand (NIWA): napi átlagos maximum, napi átlagos minimum és havi átlagos csapadék, 1991 és 2020 között"
+        },
+        {
+          "label": "Earth Sciences New Zealand (NIWA): Új-Zéland éghajlatának áttekintése"
+        },
+        {
+          "label": "Earth Sciences New Zealand (NIWA): Új-Zéland éghajlata és időjárása (tengerfelszín hőmérséklete)"
+        },
+        {
+          "label": "NOAA: napállás-számítási egyenletek (a napnyugta-időpontok kiszámítva 2026. december 23-án)"
+        },
+        {
+          "label": "New Zealand Government: nyári időszámítás"
+        },
+        {
+          "label": "Ministry of Education: iskolai időszakok és szünetek"
+        },
+        {
+          "label": "Employment New Zealand: munkaszüneti napok és anniversary dátumok"
+        },
+        {
+          "label": "Surf Life Saving New Zealand: visszatérnek az őrjáratok"
+        },
+        {
+          "label": "DOC: whitebait-halászat"
+        },
+        {
+          "label": "DOC: lavinainformációk Fiordlandhez"
+        },
+        {
+          "label": "NZTA: a Milford Road lavinakezelési programja"
+        },
+        {
+          "label": "DOC: Milford Track"
+        },
+        {
+          "label": "DOC: Routeburn Track"
+        },
+        {
+          "label": "SunSmart: Be SunSmart"
+        },
+        {
+          "label": "Tasman Holiday Parks: foglalások"
+        },
+        {
+          "label": "Auckland Council: Tainui kemping, Waharau"
         }
       ]
     }

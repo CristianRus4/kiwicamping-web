@@ -340,7 +340,9 @@
     "new-zealand-and-australia-one-trip": "뉴질랜드 구간은 <a>KiwiCamping 앱</a>이 DOC 캠핑장과 홀리데이 파크를 운전 순서대로 정리해 줘요. 태즈먼해를 건너는 비행 일정에 맞춰 준비해 보세요.",
     "travel-new-zealand-without-a-car": "버스나 기차로 이동한다면 <a>KiwiCamping 앱</a>으로 정류장마다 가까운 텐트 사이트를 미리 골라 보세요. 배낭을 메고 걸어가기 전에 확인할 수 있어요.",
     "farm-stays-new-zealand": "목초지에서 하룻밤 보내러 큰길을 벗어나기 전에 <a>KiwiCamping 앱</a>으로 코티지가 이미 찼을 때 농장 입구 근처에 다른 곳이 있는지 확인하세요.",
-    "rooftop-tents-new-zealand": "지붕 위 텐트로는 길가에서 공짜로 잘 수 없으니, <a>KiwiCamping 앱</a>에서 내 차를 받아 주는 다음 캠핑장을 빠르게 찾아보세요."
+    "rooftop-tents-new-zealand": "지붕 위 텐트로는 길가에서 공짜로 잘 수 없으니, <a>KiwiCamping 앱</a>에서 내 차를 받아 주는 다음 캠핑장을 빠르게 찾아보세요.",
+    "auckland-to-hamilton-drive-guide": "도시를 떠나기 전에 Miranda, 해밀턴의 캠핑장, 정원을 <a>KiwiCamping 앱</a>에 경유지로 저장해 두면 해안 루프가 하루 일정에 맞는지 바로 볼 수 있어요.",
+    "new-zealand-in-october-november-camping": "<a>KiwiCamping 앱</a>에서 봄 숙박일을 순서대로 놓고 경유지마다 일기예보를 비교하세요. 한쪽 해안이 비 오는 주라면 반대쪽으로 쉽게 바꿀 수 있어요."
   },
   "pages": {
     "support": {
@@ -51590,6 +51592,632 @@
         },
         {
           "label": "WorkSafe: 캠핑 기구 안전"
+        }
+      ]
+    },
+    "auckland-to-hamilton-drive-guide": {
+      "title": "오클랜드에서 해밀턴 드라이브 2027: 125 km, 소요 시간, 경유지, 캠핑",
+      "description": "오클랜드에서 해밀턴까지는 약 125 km, 차로 1시간 30분이에요. 들러 볼 만한 곳, Miranda 우회 코스, 기차와 버스, 캠핑할 곳을 2인 기준 요금과 함께 담았어요.",
+      "region": "와이카토",
+      "imageAlt": "Huntly를 흐르는 넓고 잔잔한 Waikato River. 맑고 푸른 하늘 아래 마른 풀빛 언덕과 숲이 덮인 산줄기가 강물에 비쳐요",
+      "intro": "오클랜드에서 해밀턴까지는 내내 State Highway 1과 Waikato Expressway를 따라 약 125 km, 차로 1시간 30분이에요. 여유로운 오전 코스라서 무엇을 보고 갈지가 관건이에요. 직선 도로에서는 Rangiriri Pā와 Hakarimata 계단을 들를 수 있고, 조금 돌아가는 길로 Miranda에서 물새 관찰과 온천욕을 즐길 수도 있어요. 해밀턴에서는 정원에 몇 시간을 들인 뒤 다음 일정을 이어 가세요.",
+      "sections": [
+        {
+          "heading": "경로, 거리, 운전 시간",
+          "body": [
+            "오클랜드에서 State Highway 1을 타고 남쪽으로 향해 Bombay Hills를 넘은 뒤, Waikato Expressway를 따라 Te Kauwhata, Rangiriri, Huntly, Ngāruawāhia를 지나가요. 오클랜드 공항에서는 약 112 km이고 마찬가지로 약 1시간 30분이 걸려요.",
+            "Waikato Expressway의 Hampton Downs부터 Tamahere까지 구간 <a data-guide=\"speed-limits-new-zealand-visitors\">제한 속도</a>는 110 km/h예요. 견인 중이거나 대형 차량이라면 제한 속도는 계속 90 km/h예요. 여기 소요 시간은 정차와 교통 정체를 뺀 시간이니, 연휴 주말 전에는 NZTA의 Journey Planner를 확인하세요."
+          ],
+          "tips": [
+            "약 125 km",
+            "차로 약 1시간 30분",
+            "견인 시 90 km/h"
+          ],
+          "table": {
+            "caption": "오클랜드 중심가에서 정차 없이 차로 이동한 기준이에요. OpenStreetMap 데이터 기반 OSRM 경로 탐색 결과를 반올림했어요. 캠퍼밴이라면 더 넉넉히 잡으세요.",
+            "head": [
+              "도착지",
+              "거리",
+              "운전 시간"
+            ],
+            "rows": [
+              [
+                "Bombay Hills",
+                "49 km",
+                "40분"
+              ],
+              [
+                "Rangiriri",
+                "78 km",
+                "1시간"
+              ],
+              [
+                "Huntly",
+                "93 km",
+                "1시간 15분"
+              ],
+              [
+                "Ngāruawāhia",
+                "112 km",
+                "1시간 25분"
+              ],
+              [
+                "해밀턴",
+                "125 km",
+                "1시간 30분"
+              ],
+              [
+                "해밀턴(Miranda 경유)",
+                "195 km",
+                "2시간 40분"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "직선 도로의 경유지",
+          "body": [
+            "한 곳만 들른다면 Rangiriri예요. 1863년 11월, 와이카토를 둘러싼 결정적 전투가 벌어진 곳이에요. Pā는 마을의 고속도로 바로 옆에 있는 역사 보호구역이고, 토루를 보면 방어선이 강과 Waikare 호수 사이로 어떻게 이어졌는지 알 수 있어요.",
+            "더 남쪽에는 강 옆으로 Taupiri 산(maunga)이 솟아 있어요. Waikato-Tainui에게 신성한 곳이자 마오리 왕가와 많은 사람이 잠든 곳이니, 도로에서 바라보기만 하고 산책 코스로 삼지 마세요.",
+            "운동 삼아 걷고 싶다면 Hakarimata Summit 트랙이 있어요. Ngāruawāhia에서 북쪽으로 약 1 km 떨어진 Brownlee Avenue에서 시작해요. 계단 1,349개를 올라 해발 374 m의 전망탑에 닿아요. 뉴질랜드 자연보호부(DOC)는 왕복 3시간을 잡고 있고 반려견은 데려갈 수 없어요. 세척 구역에서 등산화를 닦으면 카우리(kauri)를 병해로부터 지키는 데 도움이 돼요."
+          ],
+          "tips": [
+            "Rangiriri Pā: 1863년 전투 현장",
+            "Taupiri: 도로에서 바라보기",
+            "Hakarimata: 계단 1,349개, 반려견 불가"
+          ]
+        },
+        {
+          "heading": "Miranda를 거치는 긴 길",
+          "body": [
+            "일찍 도착하는 것보다 해안과 온천탕이 더 끌린다면 Miranda 쪽으로 가세요. Firth of Thames를 따라 도는 루프는 해밀턴까지 운전 거리가 약 195 km, 2시간 40분이에요. 오클랜드를 떠나 첫 숙박지로 삼으세요.",
+            "283 East Coast Road의 Pūkorokoro Miranda Shorebird Centre는 무료이고, 크리스마스를 제외한 매일 오전 9시부터 오후 5시까지 열어요. 물새 무리를 볼 수 있는 관찰 시설이 있어요. 만조 전후 약 2시간 이내가 관찰하기 가장 좋으니, 오클랜드를 떠나기 전에 물때를 확인하세요.",
+            "Front Miranda Road의 Tasman Holiday Parks Miranda에는 투숙객용 광천 온천탕이 있고, 근처에서는 Miranda Hot Springs가 공용 탕을 운영해요. 공용 탕은 보수 공사가 진행돼 왔으니 이용하기 전에 전화로 확인하세요. 지열 온천에서는 머리를 물 위에 두세요. Health New Zealand는 그렇게 하면 온천에 사는 아메바가 일으키는 아메바성 수막염을 막을 수 있다고 해요. 온천욕을 할 수 있는 다른 곳은 <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">온천탕과 온천 가이드</a>를 보세요."
+          ],
+          "tips": [
+            "총 약 195 km",
+            "Shorebird Centre: 무료",
+            "먼저 만조 확인"
+          ]
+        },
+        {
+          "heading": "대신 기차나 버스로",
+          "body": [
+            "와이카토로 계속 간다면 차를 가져가고, 해밀턴만 갈 거라면 기차나 버스를 타세요. Te Huia는 해밀턴 Frankton과 오클랜드 The Strand를 잇는 매일 운행 열차로, 종점 간 약 2시간 30분이 걸리고 Rotokauri, Huntly, Pukekohe, Puhinui에 정차해요. Puhinui에서는 공항행 버스로 갈아탈 수 있어요.",
+            "좌석을 예약할 수 없어요. 탑승 후 현금, EFTPOS, 카드로 내거나 Bee Card를 태그하세요. AT HOP 카드는 Te Huia에서 쓸 수 없어요. 연휴 기간과 철도 정비 때는 운행하지 않는 날도 있으니, 날짜에 맞는 시간표 페이지를 확인하세요.",
+            "<a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> 버스는 102 Hobson Street와 Manukau에서 출발해 약 2시간 걸리고 Hamilton Transport Centre에 도착해요. 공항 셔틀은 어느 터미널에서든 약 1시간 50분 걸리고, 요금은 $20부터이며 예약 수수료가 별도예요."
+          ],
+          "tips": [
+            "기차: 약 2시간 30분",
+            "버스: 약 2시간",
+            "Te Huia에서 AT HOP 불가"
+          ],
+          "table": {
+            "caption": "The Strand와 해밀턴 사이 Te Huia의 성인과 어린이 요금이에요. 2026년 12월 23일 게시 기준이고, 5세 미만은 무료예요.",
+            "head": [
+              "요금",
+              "편도"
+            ],
+            "rows": [
+              [
+                "성인, Bee Card",
+                "$30"
+              ],
+              [
+                "현금 또는 카드, 탑승 후 결제",
+                "$50"
+              ],
+              [
+                "5세부터 15세까지 어린이, 등록한 Bee Card 또는 Community Connect",
+                "$15"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "해밀턴에서 할 일",
+          "body": [
+            "먼저 Hamilton Gardens로 가세요. Enclosed Gardens는 크리스마스를 제외한 매일 오전 10시에 열고, 해밀턴 밖에서 온 성인은 $27.50이며 16세 미만은 무료예요. 장미 정원, Turtle Lake, Rhododendron Lawn, 놀이터는 무료라서 표 없이도 한 시간쯤 충분히 즐길 수 있어요.",
+            "Grantham Street의 Waikato Museum은 비 오는 날 가기 좋아요. 일반 입장은 무료이고, 크리스마스를 제외한 매일 오전 10시부터 오후 5시까지 열어요. 일부 전시와 체험은 유료예요."
+          ],
+          "tips": [
+            "Enclosed Gardens: 성인 $27.50",
+            "박물관: 입장 무료",
+            "정원은 오전 10시 개장"
+          ]
+        },
+        {
+          "heading": "캠핑할 곳",
+          "body": [
+            "시내에 머물고 싶다면 Hamilton City <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a>, 온천탕이 목적이라면 Miranda에서 캠핑하세요. 해밀턴의 이 홀리데이 파크는 Hamilton East의 14 Ruakura Road에 있고, 시내 중심에서 약 2 km 떨어져 있어요. 전기 사이트와 텐트 사이트가 있어요.",
+            "Miranda 북쪽의 East Coast Road에 있는 Waharau 지역 공원이 저렴한 선택지예요. 공원 안 Tainui 캠핑장에는 수세식 화장실과 온수 샤워실이 있고, 겨울철인 6월 3일부터 10월 21일까지는 문을 닫아요. 공원 주차장은 여름에 한해 <a data-guide=\"self-contained-campervan-green-warrant\">셀프 컨테인드 인증 차량</a>(자체 화장실과 물탱크를 갖춘 차량)을 하룻밤 받으며, 물과 화장실은 없어요. 둘 다 도착 전에 Auckland Council에서 예약하세요. 이런 공원을 더 찾는다면 오클랜드 캠핑 가이드를 보세요."
+          ],
+          "tips": [
+            "시내: Hamilton City Holiday Park",
+            "온천탕: Miranda",
+            "가장 저렴한 예약 1박: Waharau"
+          ],
+          "table": {
+            "caption": "각 홀리데이 파크 또는 지자체가 2026년 12월 23일에 게시한 1박 요금이에요. Miranda 요금은 2027년 2월 16일 성인 2명 기준이고, 해밀턴 요금은 최저 요금이에요.",
+            "head": [
+              "캠핑장",
+              "요금",
+              "적합한 경우"
+            ],
+            "rows": [
+              [
+                "Hamilton City Holiday Park",
+                "텐트 $49부터, 전기 사이트 $65부터",
+                "시내에 머물기"
+              ],
+              [
+                "Tasman Holiday Parks Miranda",
+                "전기 포장 사이트 또는 텐트 사이트 $60",
+                "광천 온천탕"
+              ],
+              [
+                "Waharau, Tainui 캠핑장",
+                "성인 2명 $37(1인 $18.50)",
+                "해안과 숲길 걷기"
+              ],
+              [
+                "Waharau 셀프 컨테인드 차량 주차",
+                "차량 1대당 $18",
+                "여름 하룻밤을 저렴하게"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "이동 중과 해밀턴에서의 프리덤 캠핑",
+          "body": [
+            "<a data-guide=\"self-contained-campervan-green-warrant\">셀프 컨테인드 인증 차량</a>이라면 선택지가 많아요. Waikato District는 금지 구역 밖이라면 어느 곳에서든 한 구역에 최대 3박까지 머물 수 있어요. 해밀턴은 다른 제한이 없는 공공 도로에서 야간 주차를 허용하고, 같은 도로에서는 연속 3일까지예요.",
+            "해밀턴의 전용 장소는 78 Crosby Road의 Porritt Stadium이고, 셀프 컨테인드 차량 최대 6대가 오후 5시부터 오전 9시까지 이용할 수 있어요. 한 달에 3박까지만 가능하고 주차장 문이 오후 8시 30분에 잠기니 그전에 들어가세요.",
+            "인증이 없는 차량은 Waikato District의 Te Kauwhata Domain과 Onewhero Domain에서 무료로 최대 2박까지 캠핑할 수 있어요. 고속도로에서 바로 빠지는 Te Kauwhata가 편해요. 지역 조례를 위반하면 벌금이 $400까지 나올 수 있어요. 오클랜드 쪽 구간은 <a data-guide=\"freedom-camping-auckland-2026\">오클랜드 프리덤 캠핑 가이드</a>를 읽어 보세요."
+          ],
+          "tips": [
+            "Porritt Stadium: 6대",
+            "Te Kauwhata: 인증 불필요",
+            "Waikato District 벌금 $400"
+          ]
+        },
+        {
+          "heading": "해밀턴에서 이동할 곳",
+          "body": [
+            "Raglan은 가장 가까운 해변으로, 서쪽으로 약 46 km, 40분 거리예요. Cambridge는 남동쪽 23 km, 20분 거리로 로토루아와 타우포(Taupō)로 가는 길에 있어요. Raglan 캠핑 가이드는 항구 쪽 홀리데이 파크를 다루고, 오클랜드에서 타우포(Taupō)까지 드라이브 가이드는 남쪽으로 이어져요. <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">오클랜드에서 Waitomo와 Hobbiton까지 가는 로드트립</a>은 와이카토의 큰 명소 두 곳을 이틀 코스 루프로 묶어 줘요."
+          ],
+          "tips": [
+            "Raglan: 40분",
+            "Cambridge: 20분",
+            "Waitomo와 Hobbiton: 이틀"
+          ]
+        },
+        {
+          "heading": "KiwiCamping으로 오클랜드에서 해밀턴 여행 계획하기",
+          "body": [
+            "KiwiCamping은 오클랜드와 와이카토 사이의 홀리데이 파크, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 캠핑장</a>, 덤프 스테이션(오수 처리장)을 지도에 보여 줘요. 물새 센터, 하룻밤 캠핑지, 해밀턴을 경유지로 추가하면 각 구간의 거리와 경유지별 일기 예보가 표시돼요.",
+            "티켓 판매나 기차 시간표는 제공하지 않으니, 홀리데이 파크는 직접 예약하고 Te Huia 시간표는 직접 확인하세요. iPhone 앱이에요."
+          ],
+          "tips": [
+            "운전 순서대로 경유지",
+            "경유지별 일기 예보",
+            "직접 예약"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "오클랜드에서 해밀턴까지 운전하면 얼마나 걸리나요?",
+          "정차 없이 차로 약 1시간 30분이고, State Highway 1과 Waikato Expressway를 따라 약 125 km예요. 캠퍼밴이거나 견인 중일 때, 연휴 주말에는 더 넉넉히 잡으세요."
+        ],
+        [
+          "오클랜드에서 해밀턴까지 가는 기차가 있나요?",
+          "네. Te Huia가 오클랜드 The Strand와 해밀턴 Frankton 사이를 매일 운행하고, 약 2시간 30분이 걸려요. 성인 요금은 Bee Card로 $30이고 현금이면 $50예요."
+        ],
+        [
+          "오클랜드와 해밀턴 사이에 볼거리가 있나요?",
+          "Rangiriri Pā, 도로에서 보는 Taupiri 산(maunga), Ngāruawāhia 근처의 Hakarimata Summit 트랙이 있어요. 한 시간쯤 더 여유가 있다면 Miranda를 거쳐 물새와 온천탕을 만나 보세요."
+        ],
+        [
+          "해밀턴에서 프리덤 캠핑을 할 수 있나요?",
+          "네, 셀프 컨테인드 인증 차량이라면 가능해요. 오후 5시부터 오전 9시까지 Porritt Stadium에서 하거나, 다른 주차 제한이 없는 공공 도로에서 같은 도로 기준 연속 3일까지 할 수 있어요."
+        ],
+        [
+          "해밀턴은 방문할 만한가요?",
+          "네, 반나절 코스로 좋아요. Hamilton Gardens와 Waikato Museum 두 곳을 들르면 되고, 박물관은 무료예요."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM 경로 탐색, OpenStreetMap 데이터 기준(2026년 12월 23일 계산)"
+        },
+        {
+          "label": "NZTA: Waikato Expressway 제한 속도"
+        },
+        {
+          "label": "NZ History: Rangiriri"
+        },
+        {
+          "label": "DOC: 1863-64년 Waikato 전쟁 유적지 안내"
+        },
+        {
+          "label": "Waikato District Council: Taupiri"
+        },
+        {
+          "label": "DOC: Hakarimata Summit 트랙"
+        },
+        {
+          "label": "Pūkorokoro Miranda Shorebird Centre: 방문 안내"
+        },
+        {
+          "label": "Miranda Hot Springs"
+        },
+        {
+          "label": "Tasman Holiday Parks: Miranda"
+        },
+        {
+          "label": "Health New Zealand: 수상 활동"
+        },
+        {
+          "label": "Te Huia: 요금"
+        },
+        {
+          "label": "Te Huia: 시간표"
+        },
+        {
+          "label": "InterCity: 오클랜드발 해밀턴행 버스"
+        },
+        {
+          "label": "InterCity: 오클랜드 공항발 해밀턴행"
+        },
+        {
+          "label": "Hamilton Gardens: 입장권"
+        },
+        {
+          "label": "Waikato Museum: 방문 안내"
+        },
+        {
+          "label": "Hamilton City Holiday Park"
+        },
+        {
+          "label": "Auckland Council: Tainui 캠핑장, Waharau"
+        },
+        {
+          "label": "Auckland Council: Waharau 셀프 컨테인드 차량 주차"
+        },
+        {
+          "label": "Hamilton City Council: 프리덤 캠핑"
+        },
+        {
+          "label": "Waikato District Council: 캠핑"
+        }
+      ]
+    },
+    "new-zealand-in-october-november-camping": {
+      "title": "2027년 10월·11월 뉴질랜드: 날씨, 캠핑, 준비물",
+      "description": "Kaitaia부터 테아나우까지 낮 최고기온 15에서 21°C, 10곳의 평균 최저기온과 강수량, 수영, 캠핑장이 가득 차는 날짜, 홀리데이 파크 2인 요금이에요.",
+      "region": "뉴질랜드",
+      "imageAlt": "선명한 파란색 테카포 호수 기슭의 긴 풀밭에 핀 보라색과 분홍색 루핀, 뒤로는 군데군데 눈이 남은 갈색 민둥산",
+      "intro": "10월과 11월은 서늘한 밤에 대비해 짐을 챙긴다면 뉴질랜드에서 캠핑하기 좋은 달이에요. 아래 10곳의 NIWA 1991년부터 2020년 평균을 보면 낮 최고기온은 10월에 15에서 20°C, 11월에 16에서 21°C예요. 둘 중에는 11월이 나아요. 더 따뜻하고 비가 적고, 크리스마스 성수기 전이에요. 가장 포근한 날씨는 Napier, Tauranga, Northland에서 만날 수 있어요. 10월 밤 평균 기온이 4°C인 퀸스타운과 피오르드랜드에는 따뜻한 침낭을 챙기세요.",
+      "sections": [
+        {
+          "heading": "10월·11월 평균 최고·최저기온과 강수량",
+          "body": [
+            "낮 최고기온은 서로 비슷하니 밤 기온과 비를 기준으로 고르세요. Napier, Tauranga, Kaitaia는 포근한 쪽이고, 퀸스타운과 Manapouri는 해가 진 뒤 추운 쪽이에요. 비는 Hokitika가 단연 달라요. 10월 평균 285 mm로, 크라이스트처치의 49 mm와 비교돼요.",
+            "맑고 바람 없는 밤에는 어디서든 서리가 생길 수 있고, 100 m 올라갈 때마다 기온이 약 0.7°C 내려가요. 표에는 테아나우 관측소가 없어서 가장 가까운 Manapouri가 피오르드랜드를 대신해요."
+          ],
+          "tips": [
+            "10월: 최고기온 15에서 20°C",
+            "11월: 최고기온 16에서 21°C",
+            "Hokitika: 비가 압도적으로 많음"
+          ],
+          "table": {
+            "caption": "일평균 최고·최저기온(°C)과 강수량(mm), Earth Sciences New Zealand(NIWA) 자료의 1991년부터 2020년 평균이고 반올림한 값이에요. Manapouri는 테아나우에서 가장 가까운 관측소예요.",
+            "head": [
+              "장소",
+              "10월",
+              "11월"
+            ],
+            "rows": [
+              [
+                "Kaitaia",
+                "18 / 11°C, 90 mm",
+                "19 / 12°C, 76 mm"
+              ],
+              [
+                "Tauranga",
+                "19 / 10°C, 80 mm",
+                "21 / 12°C, 63 mm"
+              ],
+              [
+                "로토루아",
+                "16 / 7°C, 93 mm",
+                "19 / 9°C, 87 mm"
+              ],
+              [
+                "Napier",
+                "20 / 9°C, 61 mm",
+                "21 / 11°C, 57 mm"
+              ],
+              [
+                "웰링턴",
+                "15 / 9°C, 119 mm",
+                "17 / 10°C, 85 mm"
+              ],
+              [
+                "넬슨",
+                "17 / 8°C, 89 mm",
+                "19 / 10°C, 68 mm"
+              ],
+              [
+                "Hokitika",
+                "15 / 8°C, 285 mm",
+                "16 / 9°C, 223 mm"
+              ],
+              [
+                "크라이스트처치",
+                "17 / 6°C, 49 mm",
+                "19 / 8°C, 45 mm"
+              ],
+              [
+                "퀸스타운",
+                "15 / 4°C, 62 mm",
+                "18 / 6°C, 61 mm"
+              ],
+              [
+                "Manapouri(테아나우 기준)",
+                "15 / 4°C, 113 mm",
+                "17 / 5°C, 96 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "10월과 11월, 어느 쪽을 고를까",
+          "body": [
+            "고를 수 있다면 11월이 좋아요. 낮 기온이 1에서 3°C 올라가고 밤 추위도 누그러져요. 11월 중순 일몰은 오클랜드가 오후 8시 10분, 퀸스타운이 오후 8시 55분이에요. 10월 중순에는 오클랜드가 오후 7시 35분, 퀸스타운이 오후 8시 10분이에요. 서머타임은 2027년 9월 26일에 시작해서 두 달 모두 저녁이 길어요.",
+            "화이트베이트 낚시를 한다면, 또는 방학이 끝나는 10월 10일부터 Labour Weekend 사이에 일정이 걸린다면 10월을 고르세요. 화이트베이트 시즌은 9월 1일부터 10월 30일까지(30일 포함)예요. 자체 시즌이 따로 있는 Chatham Islands는 제외예요.",
+            "11월 낮 기온도 1월보다 3에서 5°C 정도 낮아요. <a data-guide=\"new-zealand-in-january-february-march-camping\">뉴질랜드 1월·2월·3월 캠핑 가이드</a>에서 기다리면 무엇이 달라지는지 볼 수 있어요."
+          ],
+          "tips": [
+            "11월: 더 따뜻하고 긴 저녁",
+            "10월: 10월 30일까지 화이트베이트",
+            "서머타임은 9월 26일부터"
+          ]
+        },
+        {
+          "heading": "어디로 갈까: 포근한 북쪽, 경치는 남쪽 내륙",
+          "body": [
+            "첫 봄 여행을 편하게 하려면 북쪽과 동쪽에서 캠핑하세요. Bay of Plenty와 Hawke's Bay는 표에서 손꼽히게 포근하고, 코로만델 해변도 가까워요. <a data-guide=\"camping-in-coromandel\">코로만델 캠핑 가이드</a>에 그곳 홀리데이 파크를 정리했어요. Tauranga는 11월 평균 최고기온이 21°C라서 야외에서 점심을 먹어도 될 만큼 따뜻하지만, 밤에는 여전히 제대로 된 침낭이 필요해요.",
+            "색감을 보려면 남쪽으로 가세요. Mackenzie의 루핀은 보통 10월 말부터 피고 11월이 절정이에요. 어디서 잘지는 <a data-guide=\"lupins-and-southern-lights-camping-new-zealand\">루핀과 남쪽 오로라 가이드</a>에서 알려 줘요. Tekapo, Twizel, Wānaka는 해가 진 뒤 추워요. 바람을 맞는 프리덤 캠핑 자리보다 전기 사이트와 따뜻한 겹옷을 택하세요.",
+            "맑은 날이 며칠 안 된다면 West Coast는 건너뛰거나, 비를 감안한 계획으로 가세요. 10월과 11월 강수량이 동쪽 마을의 몇 배예요. 웰링턴도 10월에는 비가 많아요."
+          ],
+          "tips": [
+            "북쪽과 동쪽: 포근함",
+            "Mackenzie: 10월 말부터 루핀",
+            "West Coast: 비를 감안한 계획"
+          ]
+        },
+        {
+          "heading": "10월과 11월에 수영할 수 있을까?",
+          "body": [
+            "할 수는 있지만 바다는 아직 차요. 해수면 온도는 보통 2월이 가장 따뜻하고 8월이 가장 차서, 봄 바닷물은 겨울 쪽에 더 가까워요.",
+            "서프 라이프가드 순찰은 보통 Labour Weekend에 다시 시작해요. 2026년에는 10월 24일이었고, 클럽의 요일과 시간은 해변마다 달라요. 가려는 해변은 Safeswim에서 확인하세요. 빨간 깃발과 노란 깃발 사이에서만 수영하고, 망설여지면 들어가지 마세요. 순찰이 없는데 곤경에 처한 사람이 있으면 111에 전화해 경찰을 연결해 달라고 하세요.",
+            "여름을 기다리지 않고 따뜻한 물을 즐기려면 <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">온천탕과 온천 가이드</a>에서 캠핑장 근처의 무료·유료 온천욕을 찾아보세요."
+          ],
+          "tips": [
+            "아직 차가운 바다",
+            "깃발은 Labour Weekend 무렵부터",
+            "망설여지면 들어가지 않기"
+          ]
+        },
+        {
+          "heading": "2027년 캠핑장이 가득 차는 날짜",
+          "body": [
+            "5번의 휴가 기간 무렵에는 예약하고, 나머지는 주중에 도착하세요. 방학은 9월 25일부터 10월 10일까지라서 10월 첫 열흘은 사람이 많아요. Labour Day는 10월 25일 월요일로, 따뜻한 계절의 첫 큰 연휴 주말이에요."
+          ],
+          "tips": [
+            "방학: 9월 25일부터 10월 10일까지",
+            "Labour Day: 10월 25일",
+            "Show Day: 11월 12일"
+          ],
+          "table": {
+            "caption": "10월과 11월에 캠핑하는 사람이 늘어나는 2027년 날짜예요.",
+            "head": [
+              "날짜",
+              "내용",
+              "붐비는 곳"
+            ],
+            "rows": [
+              [
+                "9월 25일부터 10월 10일까지",
+                "3학기 방학",
+                "전국, 가족 단위 홀리데이 파크"
+              ],
+              [
+                "10월 22일 금요일",
+                "Hawke's Bay Anniversary",
+                "Hawke's Bay"
+              ],
+              [
+                "10월 25일 월요일",
+                "Labour Day",
+                "전국"
+              ],
+              [
+                "11월 1일 월요일",
+                "Marlborough Anniversary",
+                "Picton과 Sounds"
+              ],
+              [
+                "11월 12일 금요일",
+                "Canterbury Anniversary(크라이스트처치 Show Day)",
+                "Canterbury"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "2인 기준 사이트 요금",
+          "body": [
+            "이 마을들 대부분에서 전기 없는 사이트는 $45에서 $69, 전기 사이트는 $55에서 $75로 잡으세요. 테아나우는 여기서 가장 비싸서 전기 없는 사이트가 $75, 전기 사이트가 $85예요. 표는 <a data-guide=\"holiday-parks-new-zealand-guide\">홀리데이 파크</a> 한 체인의 주중 하룻밤 요금이라 같은 조건으로 비교할 수 있어요. 마을마다 있는 다른 홀리데이 파크는 요금이 달라요.",
+            "더 저렴하게 가려면 오클랜드 남동쪽 Waharau 지역 공원의 Tainui 캠핑장이 10월 22일에 문을 열어요. 성인 2명이 $37이에요. 예약은 Auckland Council에서 해요. 지자체 중에는 셀프 컨테인드(자체 화장실과 물탱크를 갖춘 인증) 차량에 한해 무료로 머물게 해 주는 곳도 있고, <a data-guide=\"freedom-camping-new-zealand-guide\">프리덤 캠핑</a> 가이드에 마을별로 정리했어요."
+          ],
+          "tips": [
+            "가장 저렴: Hahei와 Picton",
+            "가장 비쌈: 테아나우",
+            "Waharau: 2인 $37"
+          ],
+          "table": {
+            "caption": "Tasman Holiday Parks 예약 페이지에서 2027년 11월 9일 화요일 성인 2명 최저가를 2026년 12월 23일에 확인했어요. 예약 전에 가격이 바뀔 수 있어요.",
+            "head": [
+              "홀리데이 파크",
+              "전기 없는 사이트",
+              "전기 사이트"
+            ],
+            "rows": [
+              [
+                "Hahei Beach(코로만델)",
+                "$45",
+                "$55"
+              ],
+              [
+                "Picton",
+                "$45",
+                "$55"
+              ],
+              [
+                "크라이스트처치",
+                "$49",
+                "$59"
+              ],
+              [
+                "Wānaka",
+                "$60",
+                "$75"
+              ],
+              [
+                "Papamoa Beach(Bay of Plenty)",
+                "$69",
+                "$69"
+              ],
+              [
+                "테아나우",
+                "$75",
+                "$85"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "봄의 눈, 트랙, 농장 폐쇄",
+          "body": [
+            "산은 아직 겨울이라고 생각하세요. 피오르드랜드 북부는 겨울과 봄 동안 눈이 15 m 넘게 쌓이는 일이 흔하고, 뉴질랜드 자연보호부(DOC)는 그곳 눈사태 위험 대부분이 모든 그레이트 워크를 포함한 여러 트랙에 있다고 해요. Milford Road는 보통 6월부터 10월까지가 눈사태 시즌이고, 이 기간에는 정차가 제한되거나 도로가 닫혀요.",
+            "그레이트 워크 시즌도 중요해요. Milford 트랙과 Routeburn 트랙은 DOC의 2026/27 시즌이 11월 1일에 시작됐고, 시즌 밖에는 시설이 크게 줄고 위험이 커요. 산장을 예약하기 전에 2027년 날짜를 확인하세요.",
+            "낮은 지대에서는 새끼 양을 받는 시기에 일부 농장 길과 사유지 트랙이 닫혀요. 마음을 정하기 전에 새끼 양 출산철에 닫는 트레킹 가이드를 읽어 보세요. 10월 31일 Halloween과 11월 5일 Guy Fawkes에는 분장과 불꽃놀이가 이어져요. <a data-guide=\"halloween-guy-fawkes-camping-new-zealand\">Halloween과 Guy Fawkes 가이드</a>에 불꽃을 터뜨릴 수 있는 곳과 없는 곳을 정리했어요."
+          ],
+          "tips": [
+            "눈사태: 걷기 전에 확인",
+            "Milford Road: 당일 상황 확인",
+            "새끼 양 출산철에 닫는 트랙"
+          ]
+        },
+        {
+          "heading": "뉴질랜드 봄 준비물",
+          "body": [
+            "겹쳐 입을 옷, 방수 겉옷, 밤에 입을 따뜻한 옷을 챙기세요. 10월 남섬 내륙에는 영하에 가까운 온도까지 견디는 침낭이 맞고, 모자와 장갑도 자리를 차지할 만해요. West Coast와 피오르드랜드에는 모래파리 기피제를 가져가세요.",
+            "선선하다고 선크림을 빼놓지 마세요. SunSmart는 9월부터 4월까지, 특히 오전 10시에서 오후 4시 사이에 자외선을 막으라고 해요. SPF 30 이상 선크림을 나가기 20분 전에 바르고 2시간마다 덧바르세요. 나머지 장비는 <a data-guide=\"new-zealand-camping-packing-list\">준비물 목록</a>에 있어요.",
+            "캠퍼밴에서는 전기 사이트라면 히터를 쓸 수 있어요. 전기 없는 사이트를 고르기 전에 차량 난방에 전기가 얼마나 필요한지 확인하세요."
+          ],
+          "tips": [
+            "겹쳐 입기와 방수 겉옷",
+            "10월 밤용 따뜻한 침낭",
+            "9월부터 SPF 30"
+          ]
+        },
+        {
+          "heading": "KiwiCamping으로 10월·11월 계획하기",
+          "body": [
+            "KiwiCamping은 전국의 홀리데이 파크, <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 캠핑장</a>, 덤프 스테이션(오수 처리장)을 지도에 보여 주고, 장소마다 일기예보도 있어요. 숙박일을 순서대로 경유지로 여행에 더하면 사이의 거리가 나와서, 날씨 때문에 동쪽으로 옮길 때 도움이 돼요.",
+            "도로 폐쇄, 눈사태 위험, 방학 일정은 앱에 없으니 NZTA, DOC, 위의 날짜에서 확인하세요. iPhone 앱이에요."
+          ],
+          "tips": [
+            "운전 순서대로 경유지",
+            "경유지마다 일기예보",
+            "폐쇄 정보는 직접 확인"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "뉴질랜드 캠핑은 10월과 11월 중 언제가 나을까요?",
+          "11월이에요. 낮 기온이 10월보다 1에서 3°C 높고, 밤이 덜 춥고, 표의 10곳 모두 비가 적고, 저녁이 길어요. 화이트베이트 시즌을 원하거나 일정이 방학과 Labour Weekend 사이라면 10월이 맞아요."
+        ],
+        [
+          "11월 뉴질랜드는 따뜻한가요?",
+          "포근하지만 덥지는 않아요. NIWA 1991년부터 2020년 평균으로 10곳의 낮 최고기온은 16에서 21°C이고, 최저기온은 Manapouri 5°C부터 Kaitaia 12°C까지예요."
+        ],
+        [
+          "11월에 뉴질랜드에서 수영할 수 있나요?",
+          "할 수는 있지만 바닷물이 차요. 바다는 보통 8월이 가장 차고 2월이 가장 따뜻해요. 라이프가드가 지켜보는 해변에서 빨간 깃발과 노란 깃발 사이에서 수영하세요."
+        ],
+        [
+          "11월 뉴질랜드에 눈이 오나요?",
+          "산에는 올 수 있어요. 눈은 대부분 산악 지역에 내리고, DOC는 피오르드랜드 트랙의 눈사태 위험을 경고해요. 고산 트레킹 전에는 상태를 확인하세요."
+        ],
+        [
+          "10월과 11월에 캠핑장을 예약해야 하나요?",
+          "방학과 연휴 기간이 아니면 대체로 필요 없어요. 2027년 9월 25일부터 10월 10일까지의 방학, Labour Weekend, 11월 1일 Marlborough Anniversary, 11월 12일 크라이스트처치 Show Day에는 예약하세요."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Earth Sciences New Zealand(NIWA): 일평균 최고기온, 일평균 최저기온, 월평균 강수량, 1991년부터 2020년"
+        },
+        {
+          "label": "Earth Sciences New Zealand(NIWA): 뉴질랜드 기후 개요"
+        },
+        {
+          "label": "Earth Sciences New Zealand(NIWA): 뉴질랜드의 기후와 날씨(해수면 온도)"
+        },
+        {
+          "label": "NOAA: 태양 계산식(일몰 시각은 2026년 12월 23일에 계산)"
+        },
+        {
+          "label": "뉴질랜드 정부: 서머타임"
+        },
+        {
+          "label": "Ministry of Education: 학기와 방학"
+        },
+        {
+          "label": "Employment New Zealand: 공휴일과 기념일 날짜"
+        },
+        {
+          "label": "Surf Life Saving New Zealand: 순찰 재개"
+        },
+        {
+          "label": "DOC: 화이트베이트 낚시"
+        },
+        {
+          "label": "DOC: 피오르드랜드 눈사태 정보"
+        },
+        {
+          "label": "NZTA: Milford Road 눈사태 통제 프로그램"
+        },
+        {
+          "label": "DOC: Milford 트랙"
+        },
+        {
+          "label": "DOC: Routeburn 트랙"
+        },
+        {
+          "label": "SunSmart: Be SunSmart"
+        },
+        {
+          "label": "Tasman Holiday Parks: 예약"
+        },
+        {
+          "label": "Auckland Council: Tainui 캠핑장, Waharau"
         }
       ]
     }

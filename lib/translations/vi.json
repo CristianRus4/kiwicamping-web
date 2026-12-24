@@ -345,7 +345,9 @@
     "new-zealand-and-australia-one-trip": "Với nửa chặng New Zealand, <a>ứng dụng KiwiCamping</a> sắp xếp các khu cắm trại DOC và holiday park theo thứ tự lái xe, sẵn sàng quanh các chuyến bay qua biển Tasman.",
     "travel-new-zealand-without-a-car": "Nếu đi bằng xe buýt hoặc tàu, <a>ứng dụng KiwiCamping</a> giúp bạn chọn chỗ dựng lều gần mỗi điểm dừng trước khi phải đi bộ đến đó với ba lô.",
     "farm-stays-new-zealand": "Trước khi rẽ vào nghỉ một đêm giữa những bãi cỏ, <a>ứng dụng KiwiCamping</a> cho bạn thấy còn gì khác gần cổng trang trại nếu nhà nhỏ đã có người đặt.",
-    "rooftop-tents-new-zealand": "Vì lều trên nóc xe sẽ không cho bạn một đêm miễn phí bên đường, <a>ứng dụng KiwiCamping</a> là cách nhanh để tìm khu cắm trại tiếp theo nhận xe của bạn."
+    "rooftop-tents-new-zealand": "Vì lều trên nóc xe sẽ không cho bạn một đêm miễn phí bên đường, <a>ứng dụng KiwiCamping</a> là cách nhanh để tìm khu cắm trại tiếp theo nhận xe của bạn.",
+    "auckland-to-hamilton-drive-guide": "Trước khi rời thành phố, hãy lưu Miranda, một khu cắm trại ở Hamilton và các khu vườn thành điểm dừng trong <a>ứng dụng KiwiCamping</a>, và bạn sẽ thấy vòng đi ven biển có còn vừa với ngày của mình không.",
+    "new-zealand-in-october-november-camping": "Hãy sắp xếp các đêm mùa xuân của bạn theo thứ tự trong <a>ứng dụng KiwiCamping</a> và so sánh dự báo tại mỗi điểm dừng, để dễ đổi một tuần mưa ở bờ biển này sang bờ biển kia."
   },
   "pages": {
     "support": {
@@ -51912,6 +51914,632 @@
         },
         {
           "label": "WorkSafe: an toàn khi dùng thiết bị cắm trại"
+        }
+      ]
+    },
+    "auckland-to-hamilton-drive-guide": {
+      "title": "Lái xe Auckland đến Hamilton 2027: 125 km, thời gian, điểm dừng, cắm trại",
+      "description": "Auckland đến Hamilton khoảng 125 km, lái xe 1 giờ 30. Các điểm dừng đáng ghé, đường vòng Miranda, tàu và xe buýt, nơi cắm trại, kèm giá cho hai người.",
+      "region": "Waikato",
+      "imageAlt": "Waikato River rộng và êm ả ở Huntly, với những ngọn đồi cỏ khô và dãy núi phủ rừng soi bóng xuống mặt nước dưới bầu trời xanh trong",
+      "intro": "Auckland đến Hamilton khoảng 125 km và mất 1 giờ 30 lái xe, đi trên State Highway 1 và Waikato Expressway suốt chặng đường. Đây là một buổi sáng nhẹ nhàng, nên việc cần chọn là dừng ở đâu: Rangiriri Pā và các bậc thang Hakarimata trên đường đi thẳng, hoặc đi vòng dài hơn qua Miranda để ngắm chim biển ven bờ và ngâm mình trong hồ nước nóng. Ở Hamilton, hãy dành vài giờ cho các khu vườn rồi hẵng đi tiếp.",
+      "sections": [
+        {
+          "heading": "Tuyến đường, khoảng cách và thời gian lái xe",
+          "body": [
+            "Từ Auckland đi về phía nam trên State Highway 1, qua Bombay Hills, rồi tiếp tục trên Waikato Expressway qua Te Kauwhata, Rangiriri, Huntly và Ngāruawāhia. Từ Auckland Airport quãng đường khoảng 112 km và cũng mất khoảng 1 giờ 30.",
+            "<a data-guide=\"speed-limits-new-zealand-visitors\">Giới hạn tốc độ</a> trên đoạn Waikato Expressway từ Hampton Downs đến Tamahere là 110 km/h. Nếu bạn kéo rơ moóc hoặc lái xe hạng nặng, giới hạn của bạn vẫn là 90 km/h. Thời gian ở đây tính không dừng và không kẹt xe, nên hãy xem Journey Planner của NZTA trước cuối tuần nghỉ lễ."
+          ],
+          "tips": [
+            "Khoảng 125 km",
+            "Khoảng 1 giờ 30 bằng ô tô",
+            "Kéo rơ moóc: 90 km/h"
+          ],
+          "table": {
+            "caption": "Từ trung tâm Auckland bằng ô tô, không dừng, theo định tuyến OSRM trên dữ liệu OpenStreetMap, đã làm tròn. Hãy tính thêm thời gian nếu lái campervan.",
+            "head": [
+              "Đến",
+              "Khoảng cách",
+              "Thời gian lái xe"
+            ],
+            "rows": [
+              [
+                "Bombay Hills",
+                "49 km",
+                "40 phút"
+              ],
+              [
+                "Rangiriri",
+                "78 km",
+                "1 giờ"
+              ],
+              [
+                "Huntly",
+                "93 km",
+                "1 giờ 15"
+              ],
+              [
+                "Ngāruawāhia",
+                "112 km",
+                "1 giờ 25"
+              ],
+              [
+                "Hamilton",
+                "125 km",
+                "1 giờ 30"
+              ],
+              [
+                "Hamilton, qua Miranda",
+                "195 km",
+                "2 giờ 40"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Các điểm dừng trên đường đi thẳng",
+          "body": [
+            "Rangiriri là điểm nên dừng nếu bạn chỉ dừng một chỗ. Đây là nơi diễn ra trận đánh quyết định cho vùng Waikato vào tháng 11 năm 1863, và pā này là một khu bảo tồn lịch sử nằm ngay cạnh Waikato Expressway tại làng, nơi các công trình đất cho thấy hệ thống phòng thủ chạy giữa dòng sông và Lake Waikare.",
+            "Xa hơn về phía nam, Taupiri maunga nằm sừng sững bên dòng sông. Nơi này linh thiêng với Waikato-Tainui và là nơi an nghỉ của hoàng gia Māori cùng nhiều người khác, nên hãy ngắm từ đường và đừng coi đây là nơi để đi bộ.",
+            "Nếu muốn vận động, hãy đi đường đi bộ Hakarimata Summit, bắt đầu từ Brownlee Avenue, cách Ngāruawāhia khoảng 1 km về phía bắc. Đường này leo 1.349 bậc đến một tháp quan sát ở độ cao 374 mét. DOC tính ba giờ cho chuyến đi bộ khứ hồi và không cho chó vào. Hãy chà sạch giày ở trạm vệ sinh giày, việc này giúp bảo vệ cây kauri khỏi bệnh."
+          ],
+          "tips": [
+            "Rangiriri Pā: nơi diễn ra trận đánh năm 1863",
+            "Taupiri: ngắm từ đường",
+            "Hakarimata: 1.349 bậc, không cho chó"
+          ]
+        },
+        {
+          "heading": "Đường vòng dài hơn qua Miranda",
+          "body": [
+            "Hãy đi qua Miranda nếu bạn muốn có bờ biển và một hồ nước nóng hơn là muốn đến sớm. Vòng đi dọc Firth of Thames dài khoảng 195 km và mất 2 giờ 40 lái xe đến Hamilton, nên hãy biến đây thành đêm đầu tiên của bạn sau khi rời Auckland.",
+            "Pūkorokoro Miranda Shorebird Centre ở 283 East Coast Road miễn phí, mở cửa từ 9 giờ sáng đến 5 giờ chiều mỗi ngày trừ Giáng sinh, và có các chòi quan sát cho những đàn chim biển ven bờ. Thời điểm ngắm tốt nhất là trong khoảng hai giờ trước và sau lúc triều cường, nên hãy xem giờ thủy triều trước khi rời Auckland.",
+            "Tasman Holiday Parks Miranda, trên Front Miranda Road, có một hồ khoáng nóng dành cho khách lưu trú, còn Miranda Hot Springs có các hồ công cộng ở gần đó. Các hồ công cộng đang được cải tạo, nên hãy gọi điện trước khi trông cậy vào chúng. Ở bất kỳ hồ địa nhiệt nào, hãy giữ đầu trên mặt nước: Health New Zealand cho biết cách này giúp bạn tránh bệnh viêm màng não do amip, do một loại amip sống trong các hồ nước nóng gây ra. Để biết thêm những nơi ngâm nước nóng khác, xem <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">hướng dẫn hồ nước nóng và suối nước nóng</a>."
+          ],
+          "tips": [
+            "Tổng cộng khoảng 195 km",
+            "Shorebird Centre: miễn phí",
+            "Xem giờ triều cường trước"
+          ]
+        },
+        {
+          "heading": "Đi tàu hoặc xe buýt thay vì lái xe",
+          "body": [
+            "Hãy lái xe nếu bạn đi tiếp vào vùng Waikato, và đi tàu hoặc xe buýt nếu Hamilton là cả chuyến đi. Te Huia là tuyến tàu chạy hằng ngày giữa Frankton ở Hamilton và The Strand ở Auckland, mất khoảng 2 giờ 30 từ đầu đến cuối, dừng tại Rotokauri, Huntly, Pukekohe và Puhinui. Puhinui có xe buýt nối ra sân bay.",
+            "Bạn không thể đặt chỗ ngồi: hãy trả trên tàu bằng tiền mặt, EFTPOS hoặc thẻ, hoặc quẹt Bee Card. Thẻ AT HOP không dùng được trên Te Huia. Tuyến này cũng ngừng chạy trong một số kỳ nghỉ lễ và khi bảo trì đường ray, nên hãy xem trang lịch chạy cho đúng ngày của bạn.",
+            "Xe buýt <a data-guide=\"bus-ferry-train-costs-new-zealand\">InterCity</a> xuất phát từ 102 Hobson Street và từ Manukau, mất khoảng 2 giờ và đến Hamilton Transport Centre. Xe đưa đón sân bay của hãng mất khoảng 1 giờ 50 từ cả hai nhà ga, giá từ $20 cộng phí đặt chỗ."
+          ],
+          "tips": [
+            "Tàu: khoảng 2 giờ 30",
+            "Xe buýt: khoảng 2 giờ",
+            "Không dùng được AT HOP trên Te Huia"
+          ],
+          "table": {
+            "caption": "Giá vé người lớn và trẻ em của Te Huia giữa The Strand và Hamilton, theo niêm yết ngày 23 tháng 12 năm 2026. Trẻ dưới năm tuổi đi miễn phí.",
+            "head": [
+              "Giá vé",
+              "Một chiều"
+            ],
+            "rows": [
+              [
+                "Người lớn, Bee Card",
+                "$30"
+              ],
+              [
+                "Tiền mặt hoặc thẻ, trả trên tàu",
+                "$50"
+              ],
+              [
+                "Trẻ em 5 đến 15 tuổi có Bee Card đã đăng ký, hoặc Community Connect",
+                "$15"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Làm gì ở Hamilton",
+          "body": [
+            "Hãy đến Hamilton Gardens trước. Enclosed Gardens mở cửa lúc 10 giờ sáng mỗi ngày trừ Giáng sinh, giá $27,50 cho người lớn từ ngoài Hamilton, trẻ dưới 16 tuổi miễn phí. Vườn hồng, Turtle Lake, Rhododendron Lawn và sân chơi không mất phí, nên bạn vẫn có một giờ vui mà không cần vé.",
+            "Waikato Museum trên Grantham Street là lựa chọn cho ngày mưa. Vào cửa chung miễn phí, bảo tàng mở cửa từ 10 giờ sáng đến 5 giờ chiều mỗi ngày trừ Giáng sinh, và một số triển lãm cùng hoạt động có thu phí."
+          ],
+          "tips": [
+            "Enclosed Gardens: $27,50 người lớn",
+            "Bảo tàng: vào cửa miễn phí",
+            "Vườn mở cửa lúc 10 giờ sáng"
+          ]
+        },
+        {
+          "heading": "Nơi cắm trại",
+          "body": [
+            "Hãy ở Hamilton City <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> nếu bạn muốn ở trong thành phố, và ở Miranda nếu bạn muốn có hồ nước nóng. Holiday park ở Hamilton nằm tại 14 Ruakura Road ở Hamilton East, cách trung tâm thành phố khoảng 2 km, có các chỗ có điện và chỗ dựng lều.",
+            "Ở phía bắc Miranda, công viên vùng Waharau trên East Coast Road là lựa chọn rẻ. Khu cắm trại Tainui ở đó có nhà vệ sinh xả nước và vòi sen nước nóng, và đóng cửa mùa đông từ ngày 3 tháng 6 đến ngày 21 tháng 10. Bãi đỗ xe của công viên nhận các xe <a data-guide=\"self-contained-campervan-green-warrant\">tự túc có chứng nhận</a> qua một đêm vào mùa hè, không có nước hay nhà vệ sinh. Hãy đặt chỗ cả hai nơi qua Auckland Council trước khi bạn đến, và xem phần cắm trại ở Auckland để biết thêm những nơi tương tự."
+          ],
+          "tips": [
+            "Trong thành phố: Hamilton City Holiday Park",
+            "Hồ nước nóng: Miranda",
+            "Đêm đặt chỗ rẻ nhất: Waharau"
+          ],
+          "table": {
+            "caption": "Giá một đêm theo niêm yết của từng holiday park hoặc hội đồng ngày 23 tháng 12 năm 2026. Giá của Miranda dành cho hai người lớn vào ngày 16 tháng 2 năm 2027; giá của Hamilton là giá khởi điểm.",
+            "head": [
+              "Nơi cắm trại",
+              "Giá",
+              "Phù hợp cho"
+            ],
+            "rows": [
+              [
+                "Hamilton City Holiday Park",
+                "Lều từ $49, có điện từ $65",
+                "Ở trong thành phố"
+              ],
+              [
+                "Tasman Holiday Parks Miranda",
+                "Chỗ có điện nền cứng hoặc chỗ dựng lều: $60",
+                "Hồ khoáng nóng"
+              ],
+              [
+                "Waharau, khu cắm trại Tainui",
+                "$37 cho hai người lớn ($18,50 mỗi người)",
+                "Đi bộ ven biển và trong rừng"
+              ],
+              [
+                "Chỗ đỗ xe tự túc ở Waharau",
+                "$18 một xe",
+                "Một đêm hè giá rẻ"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Cắm trại tự do trên đường đi và ở Hamilton",
+          "body": [
+            "Một xe <a data-guide=\"self-contained-campervan-green-warrant\">tự túc có chứng nhận</a> có nhiều lựa chọn. Waikato District cho phép bạn ở tối đa ba đêm tại một khu vực bất kỳ ngoài các nơi bị cấm, còn Hamilton cho phép đỗ xe qua đêm trên đường công cộng không có hạn chế nào khác, không quá ba ngày liên tiếp trên cùng một con đường.",
+            "Điểm dành riêng của Hamilton là Porritt Stadium, 78 Crosby Road, cho tối đa sáu xe tự túc từ 5 giờ chiều đến 9 giờ sáng. Giới hạn là ba đêm trong một tháng, và cổng bãi đỗ xe khóa từ 8 giờ 30 tối, nên hãy vào trước giờ đó.",
+            "Nếu không có chứng nhận, Waikato District cho phép cắm trại tại Te Kauwhata Domain và Onewhero Domain, miễn phí, tối đa hai đêm. Te Kauwhata là chỗ tiện nhất, ngay cạnh Waikato Expressway. Vi phạm quy định địa phương của district có thể bị phạt $400. Với đoạn đầu chuyến đi ở phía Auckland, hãy đọc <a data-guide=\"freedom-camping-auckland-2026\">hướng dẫn cắm trại tự do ở Auckland của chúng tôi</a>."
+          ],
+          "tips": [
+            "Porritt Stadium: 6 xe",
+            "Te Kauwhata: không cần chứng nhận",
+            "Phạt $400 ở Waikato District"
+          ]
+        },
+        {
+          "heading": "Đi tiếp từ Hamilton",
+          "body": [
+            "Raglan là bãi biển gần nhất, cách khoảng 46 km và 40 phút về phía tây. Cambridge cách 23 km và 20 phút về phía đông nam, trên đường đến Rotorua và Taupō. Hướng dẫn cắm trại ở Raglan của chúng tôi giới thiệu các holiday park ở bến cảng, chuyến lái xe Auckland đến Taupō đi tiếp về phía nam, còn <a data-guide=\"auckland-to-waitomo-hobbiton-drive-guide\">chuyến đi đường dài Auckland đến Waitomo và Hobbiton</a> biến hai điểm tham quan lớn của Waikato thành một vòng đi hai ngày."
+          ],
+          "tips": [
+            "Raglan: 40 phút",
+            "Cambridge: 20 phút",
+            "Waitomo và Hobbiton: hai ngày"
+          ]
+        },
+        {
+          "heading": "Lên kế hoạch Auckland đến Hamilton trong KiwiCamping",
+          "body": [
+            "KiwiCamping hiển thị trên bản đồ các holiday park, <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> và trạm xả thải giữa Auckland và vùng Waikato. Hãy thêm trung tâm chim biển, một đêm cắm trại và Hamilton làm các điểm dừng, rồi chuyến đi sẽ cho thấy khoảng cách giữa từng cặp điểm và dự báo thời tiết cho từng điểm.",
+            "Ứng dụng không bán vé hay hiển thị giờ tàu, nên hãy đặt holiday park trực tiếp và tự xem lịch chạy của Te Huia. Đây là ứng dụng dành cho iPhone."
+          ],
+          "tips": [
+            "Các điểm dừng theo thứ tự lái xe",
+            "Dự báo tại mỗi điểm dừng",
+            "Đặt trực tiếp"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Lái xe từ Auckland đến Hamilton mất bao lâu?",
+          "Khoảng 1 giờ 30 bằng ô tô, không dừng, với quãng đường khoảng 125 km trên State Highway 1 và Waikato Expressway. Hãy tính thêm thời gian khi lái campervan, khi kéo rơ moóc và vào các cuối tuần nghỉ lễ."
+        ],
+        [
+          "Có tàu từ Auckland đến Hamilton không?",
+          "Có. Te Huia chạy hằng ngày giữa The Strand ở Auckland và Frankton ở Hamilton, mất khoảng 2 giờ 30. Người lớn trả $30 với Bee Card hoặc $50 bằng tiền mặt."
+        ],
+        [
+          "Có gì để xem giữa Auckland và Hamilton?",
+          "Rangiriri Pā, Taupiri maunga nhìn từ đường và đường đi bộ Hakarimata Summit gần Ngāruawāhia. Nếu có thêm khoảng một giờ, hãy đi qua Miranda để xem chim biển ven bờ và ghé các hồ nước nóng."
+        ],
+        [
+          "Có thể cắm trại tự do ở Hamilton không?",
+          "Có, với xe tự túc có chứng nhận: tại Porritt Stadium từ 5 giờ chiều đến 9 giờ sáng, hoặc trên đường công cộng không có hạn chế đỗ xe nào khác, không quá ba ngày liên tiếp trên cùng một con đường."
+        ],
+        [
+          "Hamilton có đáng ghé thăm không?",
+          "Có, trong nửa ngày. Hamilton Gardens và Waikato Museum là hai điểm nên dừng, và bảo tàng thì miễn phí."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 23 tháng 12 năm 2026)"
+        },
+        {
+          "label": "NZTA: giới hạn tốc độ trên Waikato Expressway"
+        },
+        {
+          "label": "NZ History: Rangiriri"
+        },
+        {
+          "label": "DOC: Chiến tranh Waikato 1863-64, hướng dẫn các địa điểm"
+        },
+        {
+          "label": "Waikato District Council: Taupiri"
+        },
+        {
+          "label": "DOC: đường đi bộ Hakarimata Summit"
+        },
+        {
+          "label": "Pūkorokoro Miranda Shorebird Centre: tham quan"
+        },
+        {
+          "label": "Miranda Hot Springs"
+        },
+        {
+          "label": "Tasman Holiday Parks: Miranda"
+        },
+        {
+          "label": "Health New Zealand: hoạt động dưới nước"
+        },
+        {
+          "label": "Te Huia: giá vé"
+        },
+        {
+          "label": "Te Huia: lịch chạy"
+        },
+        {
+          "label": "InterCity: xe buýt từ Auckland đến Hamilton"
+        },
+        {
+          "label": "InterCity: Auckland Airport đến Hamilton"
+        },
+        {
+          "label": "Hamilton Gardens: vé"
+        },
+        {
+          "label": "Waikato Museum: tham quan"
+        },
+        {
+          "label": "Hamilton City Holiday Park"
+        },
+        {
+          "label": "Auckland Council: khu cắm trại Tainui, Waharau"
+        },
+        {
+          "label": "Auckland Council: chỗ đỗ xe tự túc ở Waharau"
+        },
+        {
+          "label": "Hamilton City Council: cắm trại tự do"
+        },
+        {
+          "label": "Waikato District Council: cắm trại"
+        }
+      ]
+    },
+    "new-zealand-in-october-november-camping": {
+      "title": "New Zealand vào tháng 10 và tháng 11 năm 2027: thời tiết, cắm trại và nên mang gì",
+      "description": "Nhiệt độ cao nhất ban ngày 15 đến 21°C từ Kaitaia đến Te Anau, nhiệt độ thấp và lượng mưa trung bình của mười nơi, việc bơi lội, những ngày khu cắm trại kín chỗ và giá holiday park cho hai người.",
+      "region": "New Zealand",
+      "imageAlt": "Hoa lupin tím và hồng trong đám cỏ dài bên bờ Lake Tekapo xanh biếc, phía sau là những ngọn núi nâu trơ trụi còn vài mảng tuyết",
+      "intro": "Tháng 10 và tháng 11 là thời điểm tốt để cắm trại ở New Zealand nếu bạn mang đồ cho những đêm se lạnh: mức trung bình 1991 đến 2020 của NIWA cho thấy nhiệt độ cao nhất ban ngày là 15 đến 20°C vào tháng 10 và 16 đến 21°C vào tháng 11 ở mười nơi dưới đây. Tháng 11 tốt hơn trong hai tháng, ấm hơn, khô hơn và vẫn chưa vào đợt đông khách dịp Giáng sinh. Hãy đến Napier, Tauranga hoặc Northland để có những ngày dễ chịu nhất, và mang theo túi ngủ ấm cho Queenstown và Fiordland, nơi đêm tháng 10 trung bình 4°C.",
+      "sections": [
+        {
+          "heading": "Nhiệt độ cao, thấp và lượng mưa trung bình trong tháng 10 và tháng 11",
+          "body": [
+            "Hãy chọn theo nhiệt độ ban đêm và lượng mưa, vì nhiệt độ ban ngày chênh nhau không nhiều. Napier, Tauranga và Kaitaia ở đầu dễ chịu, còn Queenstown và Manapouri ở đầu lạnh sau khi trời tối. Hokitika mưa thuộc hàng riêng: 285 mm trong một tháng 10 trung bình, so với 49 mm ở Christchurch.",
+            "Sương giá có thể hình thành ở bất cứ đâu vào một đêm quang đãng, lặng gió, và nhiệt độ giảm khoảng 0,7°C cho mỗi 100 mét bạn leo lên. Te Anau không có trạm đo trong bảng, nên Manapouri, trạm gần nhất, đại diện cho Fiordland."
+          ],
+          "tips": [
+            "Tháng 10: nhiệt độ cao 15 đến 20°C",
+            "Tháng 11: nhiệt độ cao 16 đến 21°C",
+            "Hokitika: mưa nhiều nhất cách xa"
+          ],
+          "table": {
+            "caption": "Nhiệt độ cao và thấp trung bình ngày (°C) và lượng mưa (mm), mức trung bình 1991 đến 2020 của Earth Sciences New Zealand (NIWA), làm tròn. Manapouri là trạm gần Te Anau nhất.",
+            "head": [
+              "Nơi",
+              "Tháng 10",
+              "Tháng 11"
+            ],
+            "rows": [
+              [
+                "Kaitaia",
+                "18 / 11°C, 90 mm",
+                "19 / 12°C, 76 mm"
+              ],
+              [
+                "Tauranga",
+                "19 / 10°C, 80 mm",
+                "21 / 12°C, 63 mm"
+              ],
+              [
+                "Rotorua",
+                "16 / 7°C, 93 mm",
+                "19 / 9°C, 87 mm"
+              ],
+              [
+                "Napier",
+                "20 / 9°C, 61 mm",
+                "21 / 11°C, 57 mm"
+              ],
+              [
+                "Wellington",
+                "15 / 9°C, 119 mm",
+                "17 / 10°C, 85 mm"
+              ],
+              [
+                "Nelson",
+                "17 / 8°C, 89 mm",
+                "19 / 10°C, 68 mm"
+              ],
+              [
+                "Hokitika",
+                "15 / 8°C, 285 mm",
+                "16 / 9°C, 223 mm"
+              ],
+              [
+                "Christchurch",
+                "17 / 6°C, 49 mm",
+                "19 / 8°C, 45 mm"
+              ],
+              [
+                "Queenstown",
+                "15 / 4°C, 62 mm",
+                "18 / 6°C, 61 mm"
+              ],
+              [
+                "Manapouri (cho Te Anau)",
+                "15 / 4°C, 113 mm",
+                "17 / 5°C, 96 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tháng 10 hay tháng 11: chọn tháng nào",
+          "body": [
+            "Hãy chọn tháng 11 nếu được lựa chọn. Tháng này ấm hơn 1 đến 3°C vào ban ngày, đêm bớt lạnh, và giữa tháng mặt trời lặn khoảng 8 giờ 10 tối ở Auckland và 8 giờ 55 tối ở Queenstown, so với 7 giờ 35 tối và 8 giờ 10 tối vào giữa tháng 10. Giờ mùa hè bắt đầu vào ngày 26 tháng 9 năm 2027, nên cả hai tháng đều có buổi tối dài.",
+            "Hãy chọn tháng 10 nếu bạn câu cá bột, hoặc nếu ngày đi của bạn nằm giữa lúc kết thúc kỳ nghỉ học vào ngày 10 tháng 10 và Labour Weekend. Mùa cá bột kéo dài từ ngày 1 tháng 9 đến hết ngày 30 tháng 10, không tính Chatham Islands, nơi có mùa riêng.",
+            "Ngày tháng 11 vẫn mát hơn tháng 1 khoảng 3 đến 5°C. <a data-guide=\"new-zealand-in-january-february-march-camping\">Hướng dẫn của chúng tôi về New Zealand vào tháng 1, tháng 2 và tháng 3</a> cho biết điều gì thay đổi nếu bạn đợi."
+          ],
+          "tips": [
+            "Tháng 11: ấm hơn, buổi tối dài hơn",
+            "Tháng 10: cá bột đến 30 tháng 10",
+            "Giờ mùa hè từ ngày 26 tháng 9"
+          ]
+        },
+        {
+          "heading": "Nên đi đâu: phía bắc cho thời tiết dễ chịu, nội địa phía nam cho phong cảnh",
+          "body": [
+            "Cho chuyến đi mùa xuân đầu tiên dễ dàng, hãy cắm trại ở phía bắc và phía đông. Bay of Plenty và Hawke's Bay có một số con số dễ chịu nhất trong bảng, và các bãi biển Coromandel ở gần; <a data-guide=\"camping-in-coromandel\">hướng dẫn cắm trại ở Coromandel</a> của chúng tôi giới thiệu các holiday park ở đó. Vào tháng 11, nhiệt độ cao trung bình 21°C ở Tauranga đủ ấm để ăn trưa ngoài trời, dù đêm vẫn cần một chiếc túi ngủ đàng hoàng.",
+            "Hãy đi về phía nam để ngắm sắc màu. Hoa lupin ở Mackenzie thường nở từ cuối tháng 10, cao điểm là tháng 11, và <a data-guide=\"lupins-and-southern-lights-camping-new-zealand\">hướng dẫn về hoa lupin và cực quang phương nam</a> của chúng tôi cho biết nên ngủ ở đâu. Tekapo, Twizel và Wānaka lạnh sau khi trời tối, nên hãy chọn chỗ có điện và một lớp áo ấm thay vì một điểm cắm trại tự do trống trải.",
+            "Hãy bỏ qua West Coast nếu bạn chỉ có vài ngày khô ráo, hoặc đi cùng kế hoạch cho mưa: tổng lượng mưa tháng 10 và tháng 11 ở đó gấp nhiều lần các thị trấn phía đông. Wellington cũng mưa nhiều vào tháng 10."
+          ],
+          "tips": [
+            "Bắc và đông: dễ chịu nhất",
+            "Mackenzie: lupin từ cuối tháng 10",
+            "West Coast: chuẩn bị cho mưa"
+          ]
+        },
+        {
+          "heading": "Có thể bơi vào tháng 10 và tháng 11 không?",
+          "body": [
+            "Có thể, nhưng biển vẫn còn mát: tháng 2 và tháng 8 thường là tháng ấm nhất và lạnh nhất về nhiệt độ mặt biển, nên nước mùa xuân gần với mức mùa đông hơn.",
+            "Đội cứu hộ bãi biển thường tuần tra trở lại vào Labour Weekend. Năm 2026 đó là ngày 24 tháng 10, và ngày giờ hoạt động của các câu lạc bộ khác nhau theo từng bãi biển, nên hãy xem Safeswim cho bãi của bạn. Hãy bơi giữa hai lá cờ đỏ và vàng, và nếu còn nghi ngờ thì đừng xuống nước. Nếu không có tuần tra và có người gặp nạn, hãy gọi 111 và yêu cầu Cảnh sát.",
+            "Muốn có nước ấm mà không phải đợi đến mùa hè, <a data-guide=\"hot-pools-hot-springs-camping-new-zealand\">hướng dẫn về hồ nước nóng và suối nước nóng</a> của chúng tôi liệt kê các chỗ ngâm nước nóng miễn phí và có phí gần khu cắm trại."
+          ],
+          "tips": [
+            "Biển vẫn mát",
+            "Cờ quay lại quanh Labour Weekend",
+            "Nếu nghi ngờ, đừng xuống nước"
+          ]
+        },
+        {
+          "heading": "Những ngày khiến khu cắm trại kín chỗ năm 2027",
+          "body": [
+            "Hãy đặt chỗ cho khoảng năm dịp nghỉ và đến vào giữa tuần cho các dịp còn lại. Kỳ nghỉ học kéo dài từ ngày 25 tháng 9 đến ngày 10 tháng 10, nên hãy chờ đông người trong mười ngày đầu tháng 10. Labour Day là thứ Hai ngày 25 tháng 10, cuối tuần dài đầu tiên của mùa ấm."
+          ],
+          "tips": [
+            "Nghỉ học: 25 tháng 9 đến 10 tháng 10",
+            "Labour Day: 25 tháng 10",
+            "Show Day: 12 tháng 11"
+          ],
+          "table": {
+            "caption": "Các ngày năm 2027 làm tăng lượng người cắm trại vào tháng 10 và tháng 11.",
+            "head": [
+              "Ngày",
+              "Là dịp gì",
+              "Nơi đông kín"
+            ],
+            "rows": [
+              [
+                "25 tháng 9 đến 10 tháng 10",
+                "Nghỉ học kỳ 3",
+                "Toàn quốc, các holiday park gia đình"
+              ],
+              [
+                "Thứ Sáu 22 tháng 10",
+                "Hawke's Bay Anniversary",
+                "Hawke's Bay"
+              ],
+              [
+                "Thứ Hai 25 tháng 10",
+                "Labour Day",
+                "Toàn quốc"
+              ],
+              [
+                "Thứ Hai 1 tháng 11",
+                "Marlborough Anniversary",
+                "Picton và Sounds"
+              ],
+              [
+                "Thứ Sáu 12 tháng 11",
+                "Canterbury Anniversary (Christchurch Show Day)",
+                "Canterbury"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Chi phí một chỗ cho hai người",
+          "body": [
+            "Hãy dự trù từ $45 đến $69 cho một chỗ không có điện ở hầu hết các thị trấn này và từ $55 đến $75 cho một chỗ có điện. Te Anau đắt nhất ở đây, với $75 và $85. Bảng này lấy một chuỗi <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> trong một đêm giữa tuần, để bạn so sánh các nơi cùng điều kiện. Các holiday park khác ở mỗi thị trấn sẽ khác.",
+            "Muốn rẻ hơn, khu cắm trại Tainui ở Waharau Regional Park phía đông nam Auckland mở cửa vào ngày 22 tháng 10, và hai người lớn trả $37. Chỗ này đặt qua Auckland Council. Một số hội đồng địa phương cũng cho phép xe tự túc đạt chứng nhận ở miễn phí, và các hướng dẫn về <a data-guide=\"freedom-camping-new-zealand-guide\">cắm trại tự do</a> của chúng tôi trình bày từng thị trấn một."
+          ],
+          "tips": [
+            "Rẻ nhất ở đây: Hahei và Picton",
+            "Đắt nhất: Te Anau",
+            "Waharau: $37 cho hai người"
+          ],
+          "table": {
+            "caption": "Các trang đặt chỗ của Tasman Holiday Parks, giá thấp nhất cho hai người lớn vào thứ Ba ngày 9 tháng 11 năm 2027, xem ngày 23 tháng 12 năm 2026. Giá có thể thay đổi trước khi bạn đặt chỗ.",
+            "head": [
+              "Holiday park",
+              "Không có điện",
+              "Có điện"
+            ],
+            "rows": [
+              [
+                "Hahei Beach (Coromandel)",
+                "$45",
+                "$55"
+              ],
+              [
+                "Picton",
+                "$45",
+                "$55"
+              ],
+              [
+                "Christchurch",
+                "$49",
+                "$59"
+              ],
+              [
+                "Wānaka",
+                "$60",
+                "$75"
+              ],
+              [
+                "Papamoa Beach (Bay of Plenty)",
+                "$69",
+                "$69"
+              ],
+              [
+                "Te Anau",
+                "$75",
+                "$85"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tuyết, đường đi bộ và các nông trại đóng cửa vào mùa xuân",
+          "body": [
+            "Hãy xem vùng núi như vẫn đang là mùa đông. Các khu vực phía bắc của Fiordland thường có hơn 15 mét tuyết trong mùa đông và mùa xuân, và DOC cho biết phần lớn nguy cơ tuyết lở ở đó nằm trên nhiều đường đi bộ, gồm tất cả các Great Walks. Mùa tuyết lở thông thường của Milford Road kéo dài từ tháng 6 đến tháng 10, khi việc dừng xe bị hạn chế hoặc đường đóng.",
+            "Mùa của các Great Walks cũng quan trọng. Trên Milford Track và Routeburn Track, mùa 2026/27 của DOC bắt đầu từ ngày 1 tháng 11, và ngoài mùa đó cơ sở vật chất bị giảm đi nhiều và mức nguy hiểm cao hơn. Hãy kiểm tra ngày của năm 2027 trước khi bạn đặt nhà trú trên đường đi bộ.",
+            "Ở vùng thấp hơn, một số đường đi bộ trong nông trại và đất tư nhân đóng cửa vào mùa cừu đẻ, nên hãy đọc hướng dẫn của chúng tôi về các đường đi bộ đóng cửa vì mùa cừu đẻ trước khi bạn quyết tâm chọn một đường. Halloween và Guy Fawkes, vào ngày 31 tháng 10 và 5 tháng 11, mang theo hóa trang và pháo hoa, và <a data-guide=\"halloween-guy-fawkes-camping-new-zealand\">hướng dẫn về Halloween và Guy Fawkes</a> của chúng tôi cho biết nơi bạn có thể và không thể đốt pháo hoa."
+          ],
+          "tips": [
+            "Tuyết lở: kiểm tra trước khi đi bộ",
+            "Milford Road: xem tình trạng trong ngày",
+            "Mùa cừu đẻ đóng một số đường đi bộ"
+          ]
+        },
+        {
+          "heading": "Nên mang gì cho mùa xuân ở New Zealand",
+          "body": [
+            "Hãy mang nhiều lớp áo, một áo khoác chống nước và đồ ấm cho ban đêm. Túi ngủ chịu được nhiệt độ gần đóng băng phù hợp với nội địa Đảo Nam vào tháng 10, và mũ cùng găng tay xứng đáng chiếm chỗ trong hành lý. Hãy mang thuốc chống ruồi cát cho West Coast và Fiordland.",
+            "Đừng bỏ lại kem chống nắng vì trời có vẻ mát. SunSmart khuyên nên bảo vệ da từ tháng 9 đến tháng 4, nhất là từ 10 giờ sáng đến 4 giờ chiều, với kem chống nắng từ SPF 30 trở lên, thoa trước khi ra ngoài 20 phút và thoa lại mỗi hai giờ. <a data-guide=\"new-zealand-camping-packing-list\">Danh sách đồ cần mang</a> của chúng tôi liệt kê phần còn lại của bộ đồ.",
+            "Với campervan, chỗ có điện cho phép bạn chạy máy sưởi, nên hãy kiểm tra nhu cầu sưởi của xe trước khi chọn chỗ không có điện."
+          ],
+          "tips": [
+            "Nhiều lớp áo và áo chống nước",
+            "Túi ngủ ấm cho đêm tháng 10",
+            "SPF 30 từ tháng 9"
+          ]
+        },
+        {
+          "heading": "Lên kế hoạch tháng 10 và tháng 11 trong KiwiCamping",
+          "body": [
+            "KiwiCamping đánh dấu trên bản đồ các holiday park, <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> và trạm xả thải trên khắp cả nước, kèm dự báo thời tiết cho từng nơi. Hãy thêm các đêm của bạn vào chuyến đi dưới dạng các điểm dừng được sắp theo thứ tự và ứng dụng sẽ hiển thị khoảng cách giữa chúng, điều này có ích khi thời tiết đẩy bạn về phía đông.",
+            "Ứng dụng không theo dõi việc đường bị đóng, nguy cơ tuyết lở hay kỳ nghỉ học, nên hãy kiểm tra những điều đó với NZTA, DOC và các ngày nêu ở trên. Đây là một ứng dụng dành cho iPhone."
+          ],
+          "tips": [
+            "Điểm dừng theo thứ tự lái xe",
+            "Dự báo tại mỗi điểm dừng",
+            "Tự kiểm tra các lệnh đóng cửa"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Tháng 10 hay tháng 11 tốt hơn để cắm trại ở New Zealand?",
+          "Tháng 11. Nhiệt độ cao ấm hơn tháng 10 từ 1 đến 3°C, đêm dịu hơn, cả mười nơi trong bảng đều ít mưa hơn và buổi tối dài hơn. Tháng 10 phù hợp nếu bạn muốn mùa cá bột, hoặc ngày đi của bạn nằm giữa kỳ nghỉ học và Labour Weekend."
+        ],
+        [
+          "New Zealand vào tháng 11 có ấm không?",
+          "Dễ chịu, không nóng. Mức trung bình 1991 đến 2020 của NIWA cho thấy nhiệt độ cao nhất ban ngày là 16 đến 21°C ở mười nơi, với nhiệt độ thấp nhất từ 5°C ở Manapouri đến 12°C ở Kaitaia."
+        ],
+        [
+          "Có thể bơi ở New Zealand vào tháng 11 không?",
+          "Được, nhưng nước mát, vì biển thường lạnh nhất vào tháng 8 và ấm nhất vào tháng 2. Hãy bơi ở bãi biển có cứu hộ giữa hai lá cờ đỏ và vàng."
+        ],
+        [
+          "Tháng 11 ở New Zealand có tuyết không?",
+          "Ở vùng núi thì có thể. Phần lớn tuyết rơi ở các khu vực núi, và DOC cảnh báo nguy cơ tuyết lở trên các đường đi bộ ở Fiordland, nên hãy kiểm tra điều kiện trước bất kỳ chuyến đi bộ vùng núi cao nào."
+        ],
+        [
+          "Có cần đặt chỗ khu cắm trại vào tháng 10 và tháng 11 không?",
+          "Phần lớn là không, ngoài các kỳ nghỉ học và cuối tuần dài. Hãy đặt chỗ cho kỳ nghỉ từ ngày 25 tháng 9 đến ngày 10 tháng 10 năm 2027, Labour Weekend, Marlborough Anniversary vào ngày 1 tháng 11 và Christchurch Show Day vào ngày 12 tháng 11."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Earth Sciences New Zealand (NIWA): nhiệt độ cao nhất trung bình ngày, nhiệt độ thấp nhất trung bình ngày và lượng mưa trung bình tháng, 1991 đến 2020"
+        },
+        {
+          "label": "Earth Sciences New Zealand (NIWA): tổng quan về khí hậu New Zealand"
+        },
+        {
+          "label": "Earth Sciences New Zealand (NIWA): khí hậu và thời tiết của New Zealand (nhiệt độ mặt biển)"
+        },
+        {
+          "label": "NOAA: các phương trình tính toán mặt trời (giờ mặt trời lặn tính ngày 23 tháng 12 năm 2026)"
+        },
+        {
+          "label": "Chính phủ New Zealand: giờ mùa hè"
+        },
+        {
+          "label": "Ministry of Education: các kỳ học và kỳ nghỉ học"
+        },
+        {
+          "label": "Employment New Zealand: các ngày nghỉ lễ và ngày kỷ niệm vùng"
+        },
+        {
+          "label": "Surf Life Saving New Zealand: tuần tra quay trở lại"
+        },
+        {
+          "label": "DOC: câu cá bột"
+        },
+        {
+          "label": "DOC: thông tin tuyết lở ở Fiordland"
+        },
+        {
+          "label": "NZTA: chương trình kiểm soát tuyết lở trên Milford Road"
+        },
+        {
+          "label": "DOC: Milford Track"
+        },
+        {
+          "label": "DOC: Routeburn Track"
+        },
+        {
+          "label": "SunSmart: Be SunSmart"
+        },
+        {
+          "label": "Tasman Holiday Parks: đặt chỗ"
+        },
+        {
+          "label": "Auckland Council: khu cắm trại Tainui, Waharau"
         }
       ]
     }
