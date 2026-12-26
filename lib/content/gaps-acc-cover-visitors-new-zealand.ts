@@ -47,7 +47,7 @@ export default a({
     }),
     s("What it pays, and what you still pay", [
       "ACC pays all or part of the bill, depending on the treatment. Emergency care in a public hospital for an accident is paid for. For a GP, a physiotherapist or a dentist it pays a share, and you pay the rest, which is called a co-payment. Visitors can be charged the clinic's usual rate for that, so ask first. One Auckland clinic charged $75 for an ACC visit by someone who was not a resident.",
-      "An ambulance is covered if it takes you to treatment within 24 hours of the accident. If you wait longer than that, you may be charged.",
+      "An ambulance is covered if it takes you to treatment within 24 hours of the accident. If you wait longer than that, you may be charged, and the ambulance and rescue guide gives the amounts.",
     ], ["Hospital emergency care: paid", "GP and physio: expect a co-payment", "Ambulance within 24 hours: covered"]),
     s("How to make a claim", [
       "You do not fill in the claim yourself. See a doctor, nurse, physiotherapist or hospital, say it was an accident, and tell them how, when and where it happened. They send the claim to ACC. Give them an address in New Zealand, such as your campground, plus an email and phone number that work.",

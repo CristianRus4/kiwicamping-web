@@ -34,6 +34,8 @@ const targets: LinkTarget[] = [
   { pattern: /\bWOF and registration guide\b/i, slug: "wof-registration-campervan-new-zealand" },
   { pattern: /\bphone coverage guide\b/i, slug: "esim-sim-card-phone-coverage-new-zealand-camping" },
   { pattern: /\broad safety guide on wildlife and livestock\b/i, slug: "wildlife-livestock-road-safety-new-zealand" },
+  { pattern: /\bACC cover guide\b/i, slug: "acc-cover-visitors-new-zealand" },
+  { pattern: /\bambulance and rescue guide\b/i, slug: "ambulance-helicopter-rescue-cost-new-zealand" },
   { pattern: /\baccident guide\b/i, slug: "car-accident-new-zealand-visitors" },
   // Coromandel guides (22 and 23 Dec 2026): phrases written for the link sentences, so they win their paragraph.
   { pattern: /\bguide to camping in the Coromandel\b/i, slug: "camping-in-coromandel" },

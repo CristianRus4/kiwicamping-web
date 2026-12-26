@@ -28,7 +28,7 @@ export default a({
       "Working holiday visas are stricter. Everyone except people applying under the Ireland, Japan, Malaysia and United Kingdom schemes must hold medical insurance, including hospital care, for the whole stay. An officer can ask for proof before you travel or when you land. Our working holiday insurance guide covers that rule.",
     ], ["Visitors: recommended", "Most working holidays: required"]),
     s("What ACC pays for and what it does not", [
-      "ACC covers every person who is injured by accident in New Zealand, whatever their passport and whoever was at fault. If you break an ankle on the Tongariro Alpine Crossing or get hurt in a crash, ACC helps with treatment while you are here.",
+      "ACC covers every person who is injured by accident in New Zealand, whatever their passport and whoever was at fault. If you break an ankle on the Tongariro Alpine Crossing or get hurt in a crash, ACC helps with treatment while you are here. What it leaves out is listed in the ACC cover guide.",
       "The gap is everything that is not an accident. A burst appendix, a chest infection, a heart problem and sunburn are not covered. Nor are cancelled plans, an emergency flight home or treatment once you are back. The table puts the two side by side.",
     ], ["Injury: ACC helps", "Illness: you pay"], {
       caption: "ACC compared with a typical travel policy with medical cover. ACC's visitor pages, read 26 December 2026.",

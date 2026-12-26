@@ -46,7 +46,7 @@ export default a({
       ],
     }),
     s("Who pays when somebody is hurt", [
-      "ACC helps with treatment for drivers, passengers, cyclists and walkers, including visitors, and it does not ask whose fault it was. Say at the hospital that it was a road crash so that the claim is lodged. An ambulance is covered if it takes you to treatment within 24 hours.",
+      "ACC helps with treatment for drivers, passengers, cyclists and walkers, including visitors, and it does not ask whose fault it was. Say at the hospital that it was a road crash so that the claim is lodged. An ambulance is covered if it takes you to treatment within 24 hours. For the parts of the bill that stay yours, see the ACC cover guide.",
       "You cannot sue the other driver for your injury, and they cannot sue you. If a driver was careless, police can still take that driver to court. ACC does not fly you home or pay for the rest of the trip, which is where your travel insurance comes in.",
     ], ["ACC covers both sides", "Fault still matters to the police"]),
     s("Who pays for the damage", [
