@@ -61,7 +61,7 @@ const withFaq = (item: Article, faq: Article["faq"]): Article => ({ ...item, faq
  * and Rotorua to Wellington (29 Jan), then the Queen Charlotte Track (30 Jan), fishing licences (31 Jan), car hire (1 Feb), eSIMs, SIM cards and coverage (2 Feb), holiday park cabins (3 Feb), the Otago Central Rail Trail (4 Feb), the Queenstown to Invercargill drive (5 Feb), Lord of the Rings locations (6 Feb), New Zealand and Australia in one trip (7 Feb) and travel without a car (8 Feb),
  * farm stays (9 Feb), rooftop tents (10 Feb),
  * the Auckland to Hamilton drive (11 Feb) and October and November (12 Feb),
- * then insurance, accidents and medical costs (13 to 25 Feb).
+ * then insurance, accidents and medical costs (14 to 25 Feb; travel insurance, hospital and ambulance on 2, 3 and 8 Jan).
  */
 export const gapsArticles: Article[] = [
   withFaq(janToMarch, faqJanToMarch),

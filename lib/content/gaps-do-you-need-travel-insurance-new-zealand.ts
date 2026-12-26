@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "do-you-need-travel-insurance-new-zealand",
-  publishAt: "2027-02-13",
+  publishAt: "2027-01-02",
   title: "Do You Need Travel Insurance for New Zealand in 2027?",
   description: "Travel insurance is not required for most visitors to New Zealand, and ACC covers accidents. What it leaves out: illness, an ambulance from $800, your van and the flight home.",
   category: "Trip planning",

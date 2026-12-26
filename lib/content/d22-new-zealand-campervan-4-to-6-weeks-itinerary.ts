@@ -17,7 +17,7 @@ export const faq = [
 
 export default a({
   slug: "new-zealand-campervan-4-to-6-weeks-itinerary",
-  publishAt: "2027-01-08",
+  publishAt: "2027-02-16",
   title: "4, 5 and 6 Weeks in New Zealand by Campervan: Route, Pace and Hire Terms (2027)",
   description: "Week-by-week campervan routes for 4, 5 and 6 weeks across both islands, what each extra week buys over 2 and 3 weeks, the ferry, long hire terms and NZeTA length.",
   category: "Road trips",

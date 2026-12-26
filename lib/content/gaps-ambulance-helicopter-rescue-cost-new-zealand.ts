@@ -12,7 +12,7 @@ export const faq = [
 
 export default a({
   slug: "ambulance-helicopter-rescue-cost-new-zealand",
-  publishAt: "2027-02-16",
+  publishAt: "2027-01-08",
   title: "Ambulance, Helicopter and Rescue Costs in New Zealand (2027)",
   description: "An ambulance for illness costs overseas visitors $800 or more, and nothing within 24 hours of an accident. What helicopters and search and rescue cost, and how beacons work.",
   category: "Costs & budget",

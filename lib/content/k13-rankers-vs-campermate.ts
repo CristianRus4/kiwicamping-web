@@ -18,7 +18,7 @@ export const faq = [
 
 export default a({
   slug: "rankers-vs-campermate",
-  publishAt: "2027-01-02",
+  publishAt: "2027-02-13",
   listicle: true,
   title: "Rankers vs CamperMate NZ 2027: Price, Ads, Offline and Reviews Compared",
   description: "Rankers Camping NZ or CamperMate for a New Zealand trip in 2027? Both free, compared on reviews, places, offline use, ads, privacy, ownership and App Store ratings, checked 21 December 2026.",

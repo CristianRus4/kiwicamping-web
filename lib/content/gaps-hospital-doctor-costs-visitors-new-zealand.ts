@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "hospital-doctor-costs-visitors-new-zealand",
-  publishAt: "2027-02-15",
+  publishAt: "2027-01-03",
   title: "Hospital and Doctor Costs for Visitors to New Zealand (2027)",
   description: "What a GP, urgent care clinic and public hospital cost visitors in New Zealand, who gets free treatment since the December 2026 rule change, and where to go first.",
   category: "Costs & budget",

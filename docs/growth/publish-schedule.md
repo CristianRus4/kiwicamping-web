@@ -241,13 +241,13 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2026-12-30 | doc-booking-cancellation-refund-policy-new-zealand | scheduled |
 | 2026-12-31 | doc-hut-cancellation-alerts-new-zealand | scheduled |
 | 2027-01-01 | kiwi-camp-new-zealand | scheduled |
-| 2027-01-02 | rankers-vs-campermate | scheduled |
-| 2027-01-03 | hipcamp-vs-campable | scheduled |
+| 2027-01-02 | do-you-need-travel-insurance-new-zealand | scheduled (moved from 2027-02-13 on 26 Dec) |
+| 2027-01-03 | hospital-doctor-costs-visitors-new-zealand | scheduled (moved from 2027-02-15 on 26 Dec) |
 | 2027-01-04 | best-campervan-hire-apps-new-zealand | scheduled (moved from 2026-12-30 on 22 Dec to free that day) |
 | 2027-01-05 | queenstown-to-wanaka-drive-guide | scheduled |
 | 2027-01-06 | picton-to-nelson-drive-guide | scheduled |
 | 2027-01-07 | dangerous-animals-new-zealand-camping | scheduled |
-| 2027-01-08 | new-zealand-campervan-4-to-6-weeks-itinerary | scheduled |
+| 2027-01-08 | ambulance-helicopter-rescue-cost-new-zealand | scheduled (moved from 2027-02-16 on 26 Dec) |
 | 2027-01-09 | new-zealand-in-january-february-march-camping | scheduled |
 | 2027-01-10 | hot-pools-hot-springs-camping-new-zealand | scheduled |
 | 2027-01-11 | camping-tauranga-mount-maunganui-papamoa | scheduled |
@@ -283,10 +283,10 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-02-10 | rooftop-tents-new-zealand | scheduled |
 | 2027-02-11 | auckland-to-hamilton-drive-guide | scheduled |
 | 2027-02-12 | new-zealand-in-october-november-camping | scheduled |
-| 2027-02-13 | do-you-need-travel-insurance-new-zealand | scheduled |
+| 2027-02-13 | rankers-vs-campermate | scheduled (moved from 2027-01-02 on 26 Dec) |
 | 2027-02-14 | acc-cover-visitors-new-zealand | scheduled |
-| 2027-02-15 | hospital-doctor-costs-visitors-new-zealand | scheduled |
-| 2027-02-16 | ambulance-helicopter-rescue-cost-new-zealand | scheduled |
+| 2027-02-15 | hipcamp-vs-campable | scheduled (moved from 2027-01-03 on 26 Dec) |
+| 2027-02-16 | new-zealand-campervan-4-to-6-weeks-itinerary | scheduled (moved from 2027-01-08 on 26 Dec) |
 | 2027-02-17 | campervan-hire-insurance-excess-new-zealand | scheduled |
 | 2027-02-18 | do-australians-need-travel-insurance-new-zealand | scheduled |
 | 2027-02-19 | car-accident-new-zealand-visitors | scheduled |

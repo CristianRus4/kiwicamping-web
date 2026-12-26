@@ -17,7 +17,7 @@ export const faq = [
 
 export default a({
   slug: "hipcamp-vs-campable",
-  publishAt: "2027-01-03",
+  publishAt: "2027-02-15",
   listicle: true,
   title: "Hipcamp vs Campable NZ 2027: Fees, Apps and Private Land Camping Compared",
   description: "Hipcamp or Campable for camping on private land in New Zealand in 2027? Listings, guest fees, cancellation, self-containment, apps and ratings compared, checked 21 December 2026.",
