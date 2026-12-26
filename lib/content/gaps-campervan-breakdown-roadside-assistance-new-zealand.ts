@@ -18,7 +18,7 @@ export default a({
   category: "Rules & safety",
   region: "New Zealand",
   places: ["Roadside assistance", "AA membership", "Hire campervans", "Remote roads"],
-  imageAlt: "An unsealed bend with a yellow warning sign in thick bush on State Highway 43, the Forgotten World Highway",
+  imageAlt: "A narrow bend with a yellow bridge sign between tree ferns and thick bush on State Highway 43, the Forgotten World Highway",
   related: ["campervan-hire-insurance-excess-new-zealand", "wof-registration-campervan-new-zealand", "buying-a-campervan-new-zealand-working-holiday", "one-lane-bridges-gravel-roads-new-zealand", "emergency-numbers-new-zealand", "car-accident-new-zealand-visitors"],
   intro: "When a hire campervan breaks down in New Zealand, call the company's roadside number before anyone else. If the van is yours, the AA answers day and night on 0800 500 222, and visitors who are not members can join from the roadside for $209 in Auckland or $219 elsewhere. Members of many overseas motoring clubs get help free for six months. Prices were read on 26 December 2026.",
   sections: [
