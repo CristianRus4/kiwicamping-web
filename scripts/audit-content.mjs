@@ -100,7 +100,7 @@ assert.deepEqual([...localeCodes], locales.map((entry) => entry.code), "lib/tran
  *   translation, and every amount next to a currency in the translation must exist in the English.
  *   Either may sit before or after the symbol and use the locale's separators ("NZ$1,250" can be
  *   "1.250 NZ$"), a range may be written once ("NZ$110 to NZ$180" as "110 bis 180 NZ$"), and CJK
- *   may count in 万/만. $0 may be written as "free". Error.
+ *   may count in 万/만, millions included ("$20 million" as "2,000万"). $0 may be written as "free". Error.
  * - A brand the English names (KiwiCamping, App Store, Apple, ...) must be named in the translation,
  *   and the translation must not name one the English does not: error. A different count (a
  *   repeated or pronoun-replaced mention) is printed as a warning for the translator.
@@ -119,13 +119,14 @@ function numbersIn(text) {
   for (const match of plain(text).matchAll(new RegExp(`(${NUMBER})\\s?([万萬만千천億亿억])?`, "gu"))) {
     for (const value of readings(match[1])) { out.add(value); if (match[2]) out.add(value * MULTIPLIERS[match[2]]); }
   }
+  for (const match of plain(text).matchAll(new RegExp(`(${NUMBER}) million\\b`, "gu"))) out.add(Number(match[1].replace(/,/g, "")) * 1e6);
   return out;
 }
 const englishAmounts = (text) => [...plain(text).matchAll(new RegExp(String.raw`(?:${CURRENCY})\s?(${NUMBER})`, "gu"))].map((match) => Number(match[1].replace(/,/g, "")));
 const translatedAmounts = (text) => [
-  ...plain(text).matchAll(new RegExp(String.raw`(?:${CURRENCY})\s?(${NUMBER})`, "gu")),
+  ...plain(text).matchAll(new RegExp(String.raw`(?:${CURRENCY})\s?(${NUMBER})\s?([万萬만千천億亿억])?`, "gu")),
   ...plain(text).matchAll(new RegExp(String.raw`(${NUMBER})\s?(?:${CURRENCY})`, "gu")),
-].map((match) => readings(match[1]));
+].map((match) => (match[2] ? [...readings(match[1]), ...readings(match[1]).map((value) => value * MULTIPLIERS[match[2]])] : readings(match[1])));
 
 const brands = ["KiwiCamping", "App Store", "Apple", "iPhone", "iCloud", "Google", "CamperMate", "Rankers", "WikiCamps", "MetService"];
 // As the translation engine counts protected terms: Latin, Cyrillic and Greek letters and digits
@@ -179,7 +180,7 @@ for (const locale of localeCodes) {
     if (!english || !value) continue;
     const ours = numbersIn(value);
     const theirs = numbersIn(english);
-    for (const amount of englishAmounts(english)) if (amount !== 0 && !ours.has(amount)) errors.push(`${locale} ${key}: English amount ${amount} is missing`);
+    for (const amount of englishAmounts(english)) if (amount !== 0 && !ours.has(amount) && !(english.includes(`${amount} million`) && ours.has(amount * 1e6))) errors.push(`${locale} ${key}: English amount ${amount} is missing`);
     for (const amount of translatedAmounts(value)) if (!amount.some((reading) => reading === 0 || theirs.has(reading))) errors.push(`${locale} ${key}: amount ${amount[0]} is not in the English`);
     for (const brand of brands) {
       const want = brandCount(english, brand);
