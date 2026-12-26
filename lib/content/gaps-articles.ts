@@ -33,6 +33,19 @@ import farmStays, { faq as faqFarmStays } from "@/lib/content/gaps-farm-stays-ne
 import rooftopTents, { faq as faqRooftopTents } from "@/lib/content/gaps-rooftop-tents-new-zealand";
 import { article as aucklandHamilton, faq as faqAucklandHamilton } from "@/lib/content/gaps-auckland-to-hamilton-drive-guide";
 import { article as octoberNovember, faq as faqOctoberNovember } from "@/lib/content/gaps-new-zealand-in-october-november-camping";
+import doYouNeedTravelInsuranceNewZealand, { faq as faqDoYouNeedTravelInsuranceNewZealand } from "@/lib/content/gaps-do-you-need-travel-insurance-new-zealand";
+import accCoverVisitorsNewZealand, { faq as faqAccCoverVisitorsNewZealand } from "@/lib/content/gaps-acc-cover-visitors-new-zealand";
+import hospitalDoctorCostsVisitorsNewZealand, { faq as faqHospitalDoctorCostsVisitorsNewZealand } from "@/lib/content/gaps-hospital-doctor-costs-visitors-new-zealand";
+import ambulanceHelicopterRescueCostNewZealand, { faq as faqAmbulanceHelicopterRescueCostNewZealand } from "@/lib/content/gaps-ambulance-helicopter-rescue-cost-new-zealand";
+import campervanHireInsuranceExcessNewZealand, { faq as faqCampervanHireInsuranceExcessNewZealand } from "@/lib/content/gaps-campervan-hire-insurance-excess-new-zealand";
+import doAustraliansNeedTravelInsuranceNewZealand, { faq as faqDoAustraliansNeedTravelInsuranceNewZealand } from "@/lib/content/gaps-do-australians-need-travel-insurance-new-zealand";
+import carAccidentNewZealandVisitors, { faq as faqCarAccidentNewZealandVisitors } from "@/lib/content/gaps-car-accident-new-zealand-visitors";
+import healthInsuranceWorkingHolidayVisaNewZealand, { faq as faqHealthInsuranceWorkingHolidayVisaNewZealand } from "@/lib/content/gaps-health-insurance-working-holiday-visa-new-zealand";
+import caravanMotorhomeInsuranceNewZealand, { faq as faqCaravanMotorhomeInsuranceNewZealand } from "@/lib/content/gaps-caravan-motorhome-insurance-new-zealand";
+import campervanBreakdownRoadsideAssistanceNewZealand, { faq as faqCampervanBreakdownRoadsideAssistanceNewZealand } from "@/lib/content/gaps-campervan-breakdown-roadside-assistance-new-zealand";
+import bringingMedicinesNewZealandPharmacy, { faq as faqBringingMedicinesNewZealandPharmacy } from "@/lib/content/gaps-bringing-medicines-new-zealand-pharmacy";
+import lostStolenPassportTheftCampingNewZealand, { faq as faqLostStolenPassportTheftCampingNewZealand } from "@/lib/content/gaps-lost-stolen-passport-theft-camping-new-zealand";
+import emergencyNumbersNewZealand, { faq as faqEmergencyNumbersNewZealand } from "@/lib/content/gaps-emergency-numbers-new-zealand";
 
 const withFaq = (item: Article, faq: Article["faq"]): Article => ({ ...item, faq: item.faq ?? faq });
 
@@ -47,7 +60,8 @@ const withFaq = (item: Article, faq: Article["faq"]): Article => ({ ...item, faq
  * Te Anau to Milford Sound (26 Jan), Queenstown to Te Anau (27 Jan), Tekapo to Wānaka (28 Jan)
  * and Rotorua to Wellington (29 Jan), then the Queen Charlotte Track (30 Jan), fishing licences (31 Jan), car hire (1 Feb), eSIMs, SIM cards and coverage (2 Feb), holiday park cabins (3 Feb), the Otago Central Rail Trail (4 Feb), the Queenstown to Invercargill drive (5 Feb), Lord of the Rings locations (6 Feb), New Zealand and Australia in one trip (7 Feb) and travel without a car (8 Feb),
  * farm stays (9 Feb), rooftop tents (10 Feb),
- * the Auckland to Hamilton drive (11 Feb) and October and November (12 Feb).
+ * the Auckland to Hamilton drive (11 Feb) and October and November (12 Feb),
+ * then insurance, accidents and medical costs (13 to 25 Feb).
  */
 export const gapsArticles: Article[] = [
   withFaq(janToMarch, faqJanToMarch),
@@ -84,4 +98,17 @@ export const gapsArticles: Article[] = [
   withFaq(rooftopTents, faqRooftopTents),
   withFaq(aucklandHamilton, faqAucklandHamilton),
   withFaq(octoberNovember, faqOctoberNovember),
+  withFaq(doYouNeedTravelInsuranceNewZealand, faqDoYouNeedTravelInsuranceNewZealand),
+  withFaq(accCoverVisitorsNewZealand, faqAccCoverVisitorsNewZealand),
+  withFaq(hospitalDoctorCostsVisitorsNewZealand, faqHospitalDoctorCostsVisitorsNewZealand),
+  withFaq(ambulanceHelicopterRescueCostNewZealand, faqAmbulanceHelicopterRescueCostNewZealand),
+  withFaq(campervanHireInsuranceExcessNewZealand, faqCampervanHireInsuranceExcessNewZealand),
+  withFaq(doAustraliansNeedTravelInsuranceNewZealand, faqDoAustraliansNeedTravelInsuranceNewZealand),
+  withFaq(carAccidentNewZealandVisitors, faqCarAccidentNewZealandVisitors),
+  withFaq(healthInsuranceWorkingHolidayVisaNewZealand, faqHealthInsuranceWorkingHolidayVisaNewZealand),
+  withFaq(caravanMotorhomeInsuranceNewZealand, faqCaravanMotorhomeInsuranceNewZealand),
+  withFaq(campervanBreakdownRoadsideAssistanceNewZealand, faqCampervanBreakdownRoadsideAssistanceNewZealand),
+  withFaq(bringingMedicinesNewZealandPharmacy, faqBringingMedicinesNewZealandPharmacy),
+  withFaq(lostStolenPassportTheftCampingNewZealand, faqLostStolenPassportTheftCampingNewZealand),
+  withFaq(emergencyNumbersNewZealand, faqEmergencyNumbersNewZealand),
 ];

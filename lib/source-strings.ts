@@ -362,6 +362,19 @@ export const introCtaStrings = {
   "doc-booking-cancellation-refund-policy-new-zealand": "While you sort the refund, the <a>KiwiCamping app</a> shows which nearby DOC campsites take bookings and which are first come, first served, so a replacement night is a quick look.",
   "dangerous-animals-new-zealand-camping": "Before you pitch near dunes, a river or the bush, the <a>KiwiCamping app</a> lets you look at a campsite's photos and facilities first, so nothing about its setting is a surprise.",
   "new-zealand-campervan-4-to-6-weeks-itinerary": "For a trip this long, the <a>KiwiCamping app</a> lets you save each week's camps to a dated trip and see the distance of every leg, so six weeks stay one plan.",
+  "do-you-need-travel-insurance-new-zealand": "With the policy sorted, put your nights in order in the <a>KiwiCamping app</a> and see how far each campsite is from the next town.",
+  "acc-cover-visitors-new-zealand": "Most tramping injuries start with tired legs, so keep walking days short and pick the closest campsite in the <a>KiwiCamping app</a>.",
+  "hospital-doctor-costs-visitors-new-zealand": "Before you head for a remote campsite, use the <a>KiwiCamping app</a> to see which towns you pass on the way in and out.",
+  "ambulance-helicopter-rescue-cost-new-zealand": "Tell someone your plan before every tramp, and use the <a>KiwiCamping app</a> to give them the name of each campsite on your route.",
+  "campervan-hire-insurance-excess-new-zealand": "Gravel is where most damage happens, so look at the road to each campsite in the <a>KiwiCamping app</a> before you choose your cover.",
+  "do-australians-need-travel-insurance-new-zealand": "Flying in for a week or two? Set out your nights in the <a>KiwiCamping app</a> and see whether both islands really fit.",
+  "car-accident-new-zealand-visitors": "Tired drivers cause a lot of these crashes, so use the <a>KiwiCamping app</a> to find a campsite an hour closer than the one you planned.",
+  "health-insurance-working-holiday-visa-new-zealand": "Orchard work moves with the seasons, and the <a>KiwiCamping app</a> helps you find a campsite close to the next town that is hiring.",
+  "caravan-motorhome-insurance-new-zealand": "Low mileage and safe overnight stops keep a policy cheap, and the <a>KiwiCamping app</a> makes it easier to pick both.",
+  "campervan-breakdown-roadside-assistance-new-zealand": "Some valleys have one road in and no signal, so look up the drive in the <a>KiwiCamping app</a> while you still have reception.",
+  "bringing-medicines-new-zealand-pharmacy": "If your medicine has to stay cold, look for powered sites in the <a>KiwiCamping app</a> before you settle on a route.",
+  "lost-stolen-passport-theft-camping-new-zealand": "Car parks at track ends are the usual spot for thieves, and the <a>KiwiCamping app</a> can show you a campsite to leave the van at instead.",
+  "emergency-numbers-new-zealand": "Look up which nights are out of range, then use the <a>KiwiCamping app</a> to place them between towns and not back to back.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 export type SummerKey = keyof typeof summerStrings;

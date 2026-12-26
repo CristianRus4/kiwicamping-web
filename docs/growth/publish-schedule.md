@@ -283,3 +283,16 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-02-10 | rooftop-tents-new-zealand | scheduled |
 | 2027-02-11 | auckland-to-hamilton-drive-guide | scheduled |
 | 2027-02-12 | new-zealand-in-october-november-camping | scheduled |
+| 2027-02-13 | do-you-need-travel-insurance-new-zealand | scheduled |
+| 2027-02-14 | acc-cover-visitors-new-zealand | scheduled |
+| 2027-02-15 | hospital-doctor-costs-visitors-new-zealand | scheduled |
+| 2027-02-16 | ambulance-helicopter-rescue-cost-new-zealand | scheduled |
+| 2027-02-17 | campervan-hire-insurance-excess-new-zealand | scheduled |
+| 2027-02-18 | do-australians-need-travel-insurance-new-zealand | scheduled |
+| 2027-02-19 | car-accident-new-zealand-visitors | scheduled |
+| 2027-02-20 | health-insurance-working-holiday-visa-new-zealand | scheduled |
+| 2027-02-21 | caravan-motorhome-insurance-new-zealand | scheduled |
+| 2027-02-22 | campervan-breakdown-roadside-assistance-new-zealand | scheduled |
+| 2027-02-23 | bringing-medicines-new-zealand-pharmacy | scheduled |
+| 2027-02-24 | lost-stolen-passport-theft-camping-new-zealand | scheduled |
+| 2027-02-25 | emergency-numbers-new-zealand | scheduled |

@@ -37,7 +37,15 @@ assert.doesNotMatch(content, /—/, "Em dashes are prohibited in public English 
 assert.doesNotMatch(content, /\\u2014/, "Escaped em dashes are prohibited");
 // Guards against AussieCamps copy leaking into the New Zealand site. A bare country name is fine
 // (travellers do come from Australia); Australian-specific phrasing and branding is not.
-assert.doesNotMatch(content, /AussieCamps|Australian|Traditional Owners|(?:across|around|throughout|in) Australia\b|Australia's|not available yet|these names are intentionally|the website does not|editorial landscape image|realistic itinerary/i, "Foreign, internal or generic copy found");
+// Health and travel insurance rules differ for Australian citizens, so these guides have to name them,
+// and the slug of the guide written for them may appear wherever it is imported or related. Every other
+// phrase below still fails in those files.
+const namesAustralians = new Set(["do-australians-need-travel-insurance-new-zealand", "do-you-need-travel-insurance-new-zealand", "hospital-doctor-costs-visitors-new-zealand", "ambulance-helicopter-rescue-cost-new-zealand"].map((slug) => `lib/content/gaps-${slug}.ts`));
+const guardedCopy = sisterLinkText((await Promise.all(publicFiles.map(async (file) => {
+  const text = (await readFile(resolve(root, file), "utf8")).replace(/do-australians-need-travel-insurance-new-zealand|doAustraliansNeedTravelInsuranceNewZealand/gi, "");
+  return namesAustralians.has(file) ? text.replace(/\bAustralians?\b|\bhealth funds in Australia\b/g, "") : text;
+}))).join("\n"));
+assert.doesNotMatch(guardedCopy, /AussieCamps|Australian|Traditional Owners|(?:across|around|throughout|in) Australia\b|Australia's|not available yet|these names are intentionally|the website does not|editorial landscape image|realistic itinerary/i, "Foreign, internal or generic copy found");
 assert.doesNotMatch(content, /https:\/\/images\.unsplash\.com/i, "Remote article images are prohibited");
 // A cited source never links to an App Store page: every App Store link in the export must be ours, with its
 // placement (tests/rendered-html.test.mjs), and a source is only rendered once its guide publishes. Cite the vendor's page.

@@ -24,6 +24,17 @@ type LinkTarget = { pattern: RegExp; slug: string };
 const targets: LinkTarget[] = [
   // Twins on the sister site (lib/sister-links.ts): each phrase names AussieCamps, so it wins its paragraph.
   ...Object.entries(sisterLinks).map(([slug, { pattern }]) => ({ pattern, slug })),
+  // Insurance, accident and medical cost guides (Feb and Mar 2027): phrases only their own prose uses.
+  { pattern: /\bworking holiday insurance guide\b/i, slug: "health-insurance-working-holiday-visa-new-zealand" },
+  { pattern: /\bhospital costs and ambulance guides\b/i, slug: "hospital-doctor-costs-visitors-new-zealand" },
+  { pattern: /\bemergency numbers guide\b/i, slug: "emergency-numbers-new-zealand" },
+  { pattern: /\bhospital and doctor costs guide\b/i, slug: "hospital-doctor-costs-visitors-new-zealand" },
+  { pattern: /\bbreakdown and roadside guide\b/i, slug: "campervan-breakdown-roadside-assistance-new-zealand" },
+  { pattern: /\bmotorhome and caravan insurance guide\b/i, slug: "caravan-motorhome-insurance-new-zealand" },
+  { pattern: /\bWOF and registration guide\b/i, slug: "wof-registration-campervan-new-zealand" },
+  { pattern: /\bphone coverage guide\b/i, slug: "esim-sim-card-phone-coverage-new-zealand-camping" },
+  { pattern: /\broad safety guide on wildlife and livestock\b/i, slug: "wildlife-livestock-road-safety-new-zealand" },
+  { pattern: /\baccident guide\b/i, slug: "car-accident-new-zealand-visitors" },
   // Coromandel guides (22 and 23 Dec 2026): phrases written for the link sentences, so they win their paragraph.
   { pattern: /\bguide to camping in the Coromandel\b/i, slug: "camping-in-coromandel" },
   { pattern: /\bH[aā]hei and Hot Water Beach camping guide\b/i, slug: "hahei-hot-water-beach-camping" },
