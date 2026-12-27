@@ -111,7 +111,7 @@ const currencyDigits = (currency: string) => currency === "JPY" || currency === 
  * Regulations 2015, Schedule 1). Update the figures and the date together; every page that quotes
  * them (intro, table, FAQ, worked example) reads them from here, so no translation changes.
  */
-export const fuelPrices = { week: "2026-10-23", regular: 3.61, premium: 3.81, diesel: 3.24, rucPer1000: 76 } as const;
+export const fuelPrices = { week: "2026-12-11", regular: 2.95, premium: 3.14, diesel: 2.73, rucPer1000: 76 } as const;
 
 /**
  * The English fuel calculator's search snippet, with this week's prices filled in from `fuelPrices`.
