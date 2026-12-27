@@ -665,7 +665,7 @@ export const seasonalArticles: Article[] = [
   a({
     slug: "camping-without-self-contained-vehicle-new-zealand",
     hubs: ["camping", "freedom-camping"],
-    title: "Camping Without a Self-Contained Vehicle in New Zealand (2027): Where You Can Stay",
+    title: "Camping in NZ Without a Self-Contained Vehicle (2027)",
     description: "No green warrant? Where a car, an uncertified van or a non-self-contained hire campervan can stay in 2026: council sites that allow it, DOC land and campsites, campgrounds, costs and fines.",
     category: "Trip planning",
     region: "New Zealand",
