@@ -35,21 +35,11 @@ export function previewPhoto(place: Place): Image | undefined {
   return { url: url.href, alt: place.name, type: extension === "png" ? "image/png" : "image/jpeg" };
 }
 
-/**
- * A holiday park's title: its name and town, then what the page shows (Cristian, 15 Dec 2026). People search a
- * park by name and town ("tasman holiday park waihi beach"); the pages sat at position 10 to 13 with about 0.1%
- * of 1,500 to 2,300 impressions each as clicks under "<park>: photos, facilities and booking". The town is left
- * out when the name already says it; the tail shortens so the title fits about 60 characters before the suffix.
- */
-export function holidayParkTitle(place: Pick<Place, "name" | "locality">): string {
-  const town = place.locality && !place.name.toLowerCase().includes(place.locality.toLowerCase()) ? `, ${place.locality}` : "";
-  const head = `${place.name}${town}`;
-  return [`${head}: sites, facilities and map`, `${head}: facilities and map`, `${head}: map`].find((title) => title.length <= 60) ?? head;
-}
-
 export function placeMetadata(place: Place): Metadata {
-  // The words people search with: "<campsite> camping", "<hut>" with bunks and booking, "<park>" and its town.
-  const title = place.type === "holiday_park" ? holidayParkTitle(place)
+  // The words people search with: "<campsite> camping", "<hut>" with bunks and booking, "<park>" with booking.
+  // Holiday parks went back to this title on 28 Dec 2026 (Cristian): under "<Park>, <Town>: sites, facilities and
+  // map" (15 Dec) they lost 69% of impressions and slipped from position 13.8 to 17.0, more than any other place page.
+  const title = place.type === "holiday_park" ? `${place.name}: photos, facilities and booking`
     : place.type === "doc_hut" ? `${place.name}: DOC hut photos, bunks and facilities`
     : !isListingType(place.type) ? `${place.name}: ${typeLabel(place).one.toLowerCase()} in ${[place.locality, place.stateName].filter(Boolean).join(", ")}`
     : `${place.name} camping: DOC campsite photos, facilities and fees`;
