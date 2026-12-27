@@ -11,30 +11,30 @@ export const costsWhvArticlesB: Article[] = [
     slug: "working-holiday-road-trip-budget-new-zealand-2026",
     publishAt: "2026-11-11",
     title: "Working Holiday Road Trip Budget in NZ 2027: Per Week",
-    description: "A week of camping and fuel in a van costs about $318 to $878 depending on where you sleep. See visa funds, minimum wage, DOC fees and the arithmetic behind each figure.",
+    description: "A week of camping and fuel in a van costs about $260 to $820 depending on where you sleep. See visa funds, minimum wage, DOC fees and the arithmetic behind each figure.",
     category: "Costs & budget",
     region: "New Zealand",
     places: ["DOC campsites","Holiday parks","Freedom camping","Cook Strait ferry"],
     imageAlt: "Neat rows of grapevines in the Wairau Valley, Marlborough, with dry hills in the distance",
     related: ["doc-campsite-pass-new-zealand","campervan-hire-cost-new-zealand-2026","camping-fees-new-zealand-2026","new-zealand-road-trip-fuel-cost-2026","new-zealand-travel-cost-2026","working-holiday-apps-new-zealand"],
     intro:
-      "Camping and fuel for a week on a New Zealand road trip cost about $318 if you use free DOC campsites and freedom camp, and up to about $878 a week if every night is a powered holiday park site, at 800 km a week in a petrol van. That excludes food, the van itself and the visa. Immigration New Zealand asks working holiday applicants for NZ$4,200 in funds from most countries and lists a visa cost from NZ$770, and the adult minimum wage is $23.95 an hour from 1 April 2026. All figures are in New Zealand dollars, were read on 21 October 2026 and show their arithmetic so you can change the assumptions.",
+      "Camping and fuel for a week on a New Zealand road trip cost about $260 if you use free DOC campsites and freedom camp, and up to about $820 a week if every night is a powered holiday park site, at 800 km a week in a petrol van. That excludes food, the van itself and the visa. Immigration New Zealand asks working holiday applicants for NZ$4,200 in funds from most countries and lists a visa cost from NZ$770, and the adult minimum wage is $23.95 an hour from 1 April 2026. All figures are in New Zealand dollars, were read on 21 October 2026 (fuel prices on 11 December 2026) and show their arithmetic so you can change the assumptions.",
     sections: [
       s("Before you fly: visa and funds", [
         "Immigration New Zealand publishes a working holiday page for each eligible country. The Germany, Canada, USA, France, Ireland and Japan pages ask for at least $4,200 in funds, and the United Kingdom page asks for at least $350 a month. You also need an onward ticket or the money to buy one, on top of those funds, and the evidence is bank or credit card statements. Every country page shows the visa cost as \"from $770\", and the exact fee for your passport shows only after you enter your country details.",
         "The International Visitor Levy is $100 for many working holiday travellers, and Immigration New Zealand's levy page explains who pays. This guide could not confirm from the page text whether it is charged in addition to the $770, so check your application summary. The visa lets you work in temporary jobs for the length of the visa, study for up to 6 months in total and needs no job offer, but not a permanent job, and you cannot operate a business. Age limits are 18 to 30 on most country pages and 18 to 35 for the United Kingdom and Canada.",
       ], ["Funds differ by country","The $770 is a starting figure","Check the levy on your application"]),
       s("What a week costs by camping style", [
-        "The table uses two stated assumptions. Fuel is 800 km a week at 11 litres per 100 km, which is 88 litres, at MBIE's national board price for regular petrol of $3.617 a litre on 16 October 2026 (provisional): 88 times $3.617 is about $318. Camping uses the DOC fees page and, for holiday parks, the planning range of $25 to $80 a site per night used in the camping fees guide, since holiday park chains publish nightly prices only in their booking engines.",
-        "A diesel van changes the fuel line. At $3.245 a litre, 88 litres cost about $286, and road user charges on a hire van at thl's $8.04 per 100 km add about $64 for 800 km, so about $350 for the week. A van you own pays RUC by the 1,000 km, and the rate is on the NZTA page.",
+        "The table uses two stated assumptions. Fuel is 800 km a week at 11 litres per 100 km, which is 88 litres, at MBIE's national board price for regular petrol of $2.950 a litre on 11 December 2026 (provisional): 88 times $2.950 is about $260. Camping uses the DOC fees page and, for holiday parks, the planning range of $25 to $80 a site per night used in the camping fees guide, since holiday park chains publish nightly prices only in their booking engines.",
+        "A diesel van changes the fuel line. At $2.725 a litre, 88 litres cost about $240, and road user charges on a hire van at thl's $8.04 per 100 km add about $64 for 800 km, so about $304 for the week. A van you own pays RUC by the 1,000 km, and the rate is on the NZTA page.",
       ], ["Change the kilometres to match your route","Holiday park prices are site prices, not per person","Diesel adds RUC"], {
-        caption: "Camping plus fuel for one week, 7 nights, 800 km at 11 L/100 km in a petrol van at $3.617 a litre. Food and the van are not included.",
+        caption: "Camping plus fuel for one week, 7 nights, 800 km at 11 L/100 km in a petrol van at $2.950 a litre. Food and the van are not included.",
         head: ["Camping style","Camping, 7 nights","With fuel, solo traveller","With fuel, two adults in one van"],
         rows: [
-          ["Free: basic DOC campsites and freedom camping","$0","$318","$318"],
-          ["DOC standard campsites, $10 to $20 per adult a night","$70 to $140 per adult","$388 to $458","$458 to $598"],
-          ["DOC serviced unpowered, $25 per adult a night","$175 per adult","$493","$668"],
-          ["Holiday park site, $25 to $80 a night (planning range)","$175 to $560 per site","$493 to $878","$493 to $878"],
+          ["Free: basic DOC campsites and freedom camping","$0","$260","$260"],
+          ["DOC standard campsites, $10 to $20 per adult a night","$70 to $140 per adult","$330 to $400","$400 to $540"],
+          ["DOC serviced unpowered, $25 per adult a night","$175 per adult","$435","$610"],
+          ["Holiday park site, $25 to $80 a night (planning range)","$175 to $560 per site","$435 to $820","$435 to $820"],
         ],
       }),
       s("Camping costs: DOC fees and the Campsite Pass", [
@@ -47,7 +47,7 @@ export const costsWhvArticlesB: Article[] = [
       ], ["Book the ferry early in summer","Price the van separately from running costs","Compare hire with buy and sell"]),
       s("What you can earn", [
         "From 1 April 2026 the adult minimum wage is $23.95 an hour before tax, which is $191.60 for an 8-hour day and $958 for a 40-hour week. The starting-out and training rates are $19.16 an hour. Employment New Zealand says temporary migrant workers have the same minimum rights, and the rates are reviewed each year.",
-        "Compare that with a week's camping and fuel of $318 to $878: at the minimum wage, one 40-hour week before tax covers every row in the table, but food, the van and tax are still to come. Harvest and hospitality hours vary, so treat the figure as a ceiling, not a promise. Thinking about Australia next? The AussieCamps guide to a working holiday road trip budget in Australia covers the same plan there.",
+        "Compare that with a week's camping and fuel of $260 to $820: at the minimum wage, one 40-hour week before tax covers every row in the table, but food, the van and tax are still to come. Harvest and hospitality hours vary, so treat the figure as a ceiling, not a promise. Thinking about Australia next? The AussieCamps guide to a working holiday road trip budget in Australia covers the same plan there.",
       ], ["Rates are before tax","Starting-out rate is $19.16","Hours vary by job and season"]),
       s("Plan the route and the nights in KiwiCamping", [
         `KiwiCamping lists 287 DOC campsites and 927 DOC huts in its bundled data (as of 24 August 2026), with each place's category and fee from DOC. Filter by cost to find free places, save the ones you want and build a trip with ordered stops, dates, and the distance and drive time between them, so your kilometres, and with them your fuel line, come from a real route. Place pages keep working with no bars on the phone; maps, routes, the forecast and photos come back once you have signal. KiwiCamping is free to download, with in-app purchases.`,
@@ -56,7 +56,7 @@ export const costsWhvArticlesB: Article[] = [
     ],
     faq: [
       ["How much money do I need for a working holiday in New Zealand?", "Immigration New Zealand asks for at least $4,200 in funds on the Germany, Canada, USA, France, Ireland and Japan pages, and at least $350 a month for the United Kingdom, plus an onward ticket or the money to buy one. The visa cost shows as from $770, with the exact fee shown when you apply."],
-      ["How much does a week on a road trip in New Zealand cost?", "Camping and fuel come to about $318 to $878 a week in a petrol van at 800 km a week: $318 with free campsites, up to $878 on powered holiday park sites at a $25 to $80 planning range. Food, the van and the visa are extra."],
+      ["How much does a week on a road trip in New Zealand cost?", "Camping and fuel come to about $260 to $820 a week in a petrol van at 800 km a week: $260 with free campsites, up to $820 on powered holiday park sites at a $25 to $80 planning range. Food, the van and the visa are extra."],
       ["Is the DOC Campsite Pass worth it for a working holiday?", "At $295 for an adult it pays only if you stay many nights at paid DOC campsites. At $25 a night it covers about 12 nights, and it allows 7 nights in 30 days at a single campsite and adds $3 per user per night at powered sites."],
       ["What is the minimum wage in New Zealand in 2026?", "$23.95 an hour for adults from 1 April 2026, before tax, which is $958 for a 40-hour week. The starting-out and training rates are $19.16, and temporary migrant workers have the same minimum rights."],
     ],
