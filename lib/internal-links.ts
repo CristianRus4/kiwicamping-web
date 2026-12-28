@@ -1,5 +1,8 @@
 import { allArticles, articleHref, isScheduled, sitePath } from "@/lib/site";
 import { currentGuide } from "@/lib/merged-guides";
+import { isPickedLink, pickedSpan } from "@/lib/picked-links";
+import { isHiddenTranslation } from "@/lib/hidden-translations";
+import { routedLocaleForSegment } from "@/lib/locales";
 import { routeAt } from "@/lib/routes";
 import { isSisterLink, sisterLinks } from "@/lib/sister-links";
 
@@ -266,10 +269,13 @@ export type LinkSpan = { start: number; end: number; slug: string };
  * written into en.json for translators (`markGuideLinks`), and therefore the links a translation
  * carries (`renderGuideLinks`).
  */
-export function selectLinks(paragraphs: readonly string[], currentSlug: string, budget = 4): (LinkSpan | null)[] {
-  const used = new Set<string>([currentSlug]);
-  let remaining = budget;
-  return paragraphs.map((paragraph) => {
+export function selectLinks(paragraphs: readonly string[], currentSlug: string, budget = 4, withPicked = true): (LinkSpan | null)[] {
+  // Hand-picked links first (lib/picked-links.json): they keep their paragraph, their target and their part of the budget.
+  const picked = paragraphs.map((paragraph) => (withPicked ? pickedSpan(currentSlug, paragraph) : null));
+  const used = new Set<string>([currentSlug, ...picked.flatMap((span) => span?.slug ?? [])]);
+  let remaining = budget - picked.filter(Boolean).length;
+  return paragraphs.map((paragraph, index) => {
+    if (picked[index]) return picked[index];
     if (remaining <= 0) return null;
     for (const target of live) {
       if (used.has(target.slug)) continue;
@@ -344,6 +350,9 @@ export const stripGuideLinks = (text: string) => text.replace(guideMarkup, "$2")
  */
 export function renderGuideLinks(text: string, root: string, currentSlug = ""): string {
   const clean = (part: string) => escapeHtml(part.replace(/<\/?a\b[^>]*>/g, ""));
+  // A hand-picked link waits as plain text while this edition keeps its target out of search (lib/hidden-translations.ts).
+  const locale = routedLocaleForSegment(root.replace(/^\/|\/$/g, ""));
+  const keptOut = (slug: string) => locale !== undefined && isHiddenTranslation(locale, slug) && isPickedLink(currentSlug, slug);
   let html = "";
   let last = 0;
   for (const match of text.matchAll(guideMarkup)) {
@@ -351,7 +360,7 @@ export function renderGuideLinks(text: string, root: string, currentSlug = ""): 
     const inner = clean(match[2]);
     const slug = currentGuide(match[1]);
     html += isSisterLink(slug) ? `<a href="${guideHref(slug, root)}">${inner}</a>`
-      : bySlug.has(slug) && slug !== currentSlug && !isScheduled(slug) ? `<a href="${sitePath(guideHref(slug, root))}">${inner}</a>` : inner;
+      : bySlug.has(slug) && slug !== currentSlug && !isScheduled(slug) && !keptOut(slug) ? `<a href="${sitePath(guideHref(slug, root))}">${inner}</a>` : inner;
     last = match.index! + match[0].length;
   }
   return html + clean(text.slice(last));

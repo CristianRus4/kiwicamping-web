@@ -87,6 +87,25 @@ const { translationSourceText } = await import("../lib/translation-source.ts");
 // Translators work from en.json, so it must say exactly what the English site says.
 assert.equal(await readFile(resolve(root, "lib/translations/en.json"), "utf8"), translationSourceText(), "lib/translations/en.json is stale: run `npm run translations:source`");
 
+// Hand-picked links (lib/picked-links.json): each matches one paragraph of its guide, links to another
+// guide once, and is really the link the page shows.
+const { pickedLinks, pickedParts } = await import("../lib/picked-links.ts");
+const { selectLinks: selectGuideLinks } = await import("../lib/internal-links.ts");
+const { allArticles: everyGuide } = await import("../lib/site.ts");
+for (const [slug, picks] of Object.entries(pickedLinks)) {
+  const guide = everyGuide.find((article) => article.slug === slug);
+  assert.ok(guide, `picked-links.json: no guide ${slug}`);
+  assert.equal(new Set(picks.map((pick) => pick.to)).size, picks.length, `picked-links.json: ${slug} links the same guide twice`);
+  const spans = guide.sections.flatMap((section) => selectGuideLinks(section.body, slug));
+  for (const { at, to } of picks) {
+    assert.ok(to !== slug && everyGuide.some((article) => article.slug === to), `picked-links.json: ${slug} links to ${to}, which is not another guide`);
+    const { before, phrase, after } = pickedParts(at);
+    const hits = guide.sections.flatMap((section) => section.body).filter((text) => text.includes(before + phrase + after)).length;
+    assert.ok(phrase && hits === 1, `picked-links.json: "${at}" matches ${hits} paragraphs of ${slug}, expected 1. Update or remove it.`);
+    assert.equal(spans.filter((span) => span?.slug === to).length, 1, `picked-links.json: ${slug} should link to ${to} exactly once`);
+  }
+}
+
 // The registry is the only hand-kept list of languages; the barrel and engine config follow it.
 const stale = staleFiles();
 assert.equal(stale.length, 0, `Stale locale files, run npm run locales:sync: ${stale.join(", ")}`);
