@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-ohope-whakatane",
-  publishAt: "2027-01-25",
+  publishAt: "2027-02-23",
   title: "Camping in Ōhope and Whakatāne 2027: Beach Parks, DOC and Free Spots",
   description: "Camping in Ōhope and Whakatāne: which holiday park suits you, DOC's Matatā beach site at $12 an adult, four council spots for certified vans and what is closed in summer.",
   category: "Camping guides",

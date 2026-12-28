@@ -9,7 +9,7 @@ const s = (heading: string, body: string[], tips?: string[], table?: ArticleTabl
  */
 export const article: Article = a({
   slug: "camping-in-rotorua",
-  publishAt: "2027-01-13",
+  publishAt: "2027-01-19",
   title: "Camping in Rotorua 2027: Holiday Parks, Lake Camps and DOC Campsites Compared",
   description: "Camping in Rotorua costs from $49 a night for two at Tasman Holiday Parks, $56 at Blue Lake TOP 10 and $60 at Rotorua Thermal, or from $20 at council lake reserves. Parks, DOC campsites, dogs and cabins compared.",
   category: "Camping guides",

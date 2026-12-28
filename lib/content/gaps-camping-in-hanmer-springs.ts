@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-in-hanmer-springs",
-  publishAt: "2027-02-02",
+  publishAt: "2027-04-13",
   title: "Camping in Hanmer Springs 2027: Sites Near the Hot Pools",
   description: "Camping in Hanmer Springs: holiday parks within walking distance of the pools from about $50 powered, DOC's high country sites, and where vans can park 8pm to 8am.",
   category: "Camping guides",

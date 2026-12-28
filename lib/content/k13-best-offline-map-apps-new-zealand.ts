@@ -17,7 +17,7 @@ export const faq = [
 export default a({
   slug: "best-offline-map-apps-new-zealand",
   listicle: true,
-  publishAt: "2026-12-29",
+  publishAt: "2027-02-16",
   title: "7 Best Offline Map Apps for New Zealand in 2027: Driving, Campervans and Tramping",
   description: "The best offline map and navigation apps for New Zealand in 2027, for driving, campervans and tramping without signal: Google Maps, Apple Maps, Organic Maps, Guru Maps, NZ Topo Maps and Gaia GPS compared. Checked 21 December 2026.",
   category: "App guides",

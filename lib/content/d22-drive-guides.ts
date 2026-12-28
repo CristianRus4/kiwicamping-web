@@ -10,7 +10,7 @@ const s = (heading: string, body: string[], tips?: string[], table?: ArticleTabl
 export const d22DriveArticles: Article[] = [
   a({
     slug: "queenstown-to-wanaka-drive-guide",
-    publishAt: "2027-02-26",
+    publishAt: "2027-04-09",
     title: "Queenstown to Wānaka Drive 2027: Crown Range or Cromwell, Time, Stops and Camping",
     description: "By car, Queenstown to Wānaka is 67 km and about 1 h 15 over the Crown Range, or 114 km and about 1 h 35 via Cromwell. Allow longer in a campervan. Which road, where to stop and camp.",
     category: "Road trips",
@@ -83,7 +83,7 @@ export const d22DriveArticles: Article[] = [
   }),
   a({
     slug: "picton-to-nelson-drive-guide",
-    publishAt: "2027-01-06",
+    publishAt: "2027-07-06",
     title: "Picton to Nelson Drive 2027: Queen Charlotte Drive or SH6, Time, Stops and Camping",
     description: "By car, Picton to Nelson is 107 km and about 1 h 55 by Queen Charlotte Drive, or 143 km and about 2 h 10 through Blenheim. Allow longer in a campervan. Which road, where to stop and camp.",
     category: "Road trips",

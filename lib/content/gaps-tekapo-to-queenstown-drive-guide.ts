@@ -17,7 +17,7 @@ export const faq = [
 
 export const article = a({
   slug: "tekapo-to-queenstown-drive-guide",
-  publishAt: "2027-02-28",
+  publishAt: "2027-05-04",
   title: "Tekapo to Queenstown Drive 2027: Time, Route, Stops and Camping",
   description: "By car, Tekapo to Queenstown is 256 km and about 3 h 20 via Twizel, Ōmārama, the Lindis Pass and Cromwell. Allow longer in a campervan. Where to stop, camp free and what a site costs.",
   category: "Road trips",

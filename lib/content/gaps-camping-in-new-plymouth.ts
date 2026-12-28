@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-in-new-plymouth",
-  publishAt: "2027-01-27",
+  publishAt: "2027-02-09",
   title: "Camping in New Plymouth 2027: Seaside Parks, Ōākura and Maunga Views",
   description: "Camping in New Plymouth: seafront holiday parks from $30, Ōākura and Urenui beach camps, how far the maunga is, and the council's three-night rule for vans.",
   category: "Camping guides",

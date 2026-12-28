@@ -17,7 +17,7 @@ export const faq = [
 
 export default a({
   slug: "doc-booking-cancellation-refund-policy-new-zealand",
-  publishAt: "2026-12-30",
+  publishAt: "2027-06-01",
   title: "DOC Cancellation and Refund Policy 2027: Fees by Notice and How to Cancel",
   description: "What DOC refunds when you cancel a hut, campsite, Great Walk or cabin booking, by booking type and days of notice, plus how to cancel, change dates and claim for a closure.",
   category: "Rules & safety",

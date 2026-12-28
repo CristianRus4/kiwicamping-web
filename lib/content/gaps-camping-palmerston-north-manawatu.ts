@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-palmerston-north-manawatu",
-  publishAt: "2027-02-08",
+  publishAt: "2027-05-21",
   title: "Camping in Palmerston North and Manawatū 2027: Domains From $8",
   description: "Camping in Palmerston North and Manawatū: Ashhurst Domain from $8 an adult, free river nights for self-contained vans, Pohangina, Foxton Beach and Levin.",
   category: "Camping guides",

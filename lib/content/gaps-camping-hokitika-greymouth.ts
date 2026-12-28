@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-hokitika-greymouth",
-  publishAt: "2027-01-29",
+  publishAt: "2027-04-02",
   title: "Camping in Hokitika and Greymouth 2027: Lakes, Beach Parks and DOC",
   description: "Camping in Hokitika and Greymouth: DOC lake sites at Māhinapua and Kaniere, beach holiday parks, where Westland and Grey let vans stay, and how to handle rain.",
   category: "Camping guides",

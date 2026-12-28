@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-waipu-mangawhai",
-  publishAt: "2027-01-19",
+  publishAt: "2027-02-05",
   title: "Camping in Waipū and Mangawhai 2027: Beach Sites Near Auckland",
   description: "Camping at Waipū Cove, Mangawhai Heads and Langs Beach: which bay to choose, sites from $33, summer minimum stays, and Kaipara's rules for self-contained vans.",
   category: "Camping guides",

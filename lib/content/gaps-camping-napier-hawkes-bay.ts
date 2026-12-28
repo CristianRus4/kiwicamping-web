@@ -19,7 +19,7 @@ export const faq = [
 
 const article = a({
   slug: "camping-napier-hawkes-bay",
-  publishAt: "2027-01-16",
+  publishAt: "2027-02-02",
   title: "Camping in Napier and Hawke's Bay 2027: Holiday Parks, Free Sites and Beach Camps",
   description: "Where to camp in Napier and Hawke's Bay: holiday parks from $40 a night for two, free self-contained sites, beach camps at Waipatiki and Waimārama, and what is closed at Cape Kidnappers.",
   category: "Camping guides",

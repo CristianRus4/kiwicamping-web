@@ -18,7 +18,7 @@ export const faq = [
 
 export const article = a({
   slug: "auckland-to-hamilton-drive-guide",
-  publishAt: "2027-02-11",
+  publishAt: "2027-05-18",
   title: "Auckland to Hamilton Drive 2027: 125 km, Time, Stops and Camping",
   description: "Auckland to Hamilton is about 125 km and 1 h 30 by car. The stops worth making, the Miranda detour, train and bus options, and where to camp, with prices for two.",
   category: "Road trips",

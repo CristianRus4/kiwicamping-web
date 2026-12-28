@@ -17,7 +17,7 @@ export const faq = [
 export default a({
   slug: "doc-hut-cancellation-alerts-new-zealand",
   listicle: true,
-  publishAt: "2026-12-31",
+  publishAt: "2027-06-04",
   title: "Best DOC Hut Cancellation Alert Apps and Services in New Zealand (2027)",
   description: "Every DOC hut and Great Walk cancellation alert service we could find for 2027, compared on price, free plans, alert speed and coverage: Great Walk Huts, Schnerp, Great Walks Online, Reserve Nature, HutSnag and more. Checked 21 December 2026.",
   category: "App guides",

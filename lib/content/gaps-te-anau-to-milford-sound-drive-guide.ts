@@ -18,7 +18,7 @@ export const faq = [
 
 export const article = a({
   slug: "te-anau-to-milford-sound-drive-guide",
-  publishAt: "2027-01-26",
+  publishAt: "2027-03-05",
   title: "Te Anau to Milford Sound Drive 2027: Stops, Time, Parking and Campsites",
   description: "Te Anau to Milford Sound is 120 km, about 2 to 2.5 hours by car each way. The Milford Road stops in order, DOC campsites at $18 an adult, Milford parking fees and when to leave.",
   category: "Road trips",

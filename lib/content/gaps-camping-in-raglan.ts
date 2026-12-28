@@ -9,7 +9,7 @@ const s = (heading: string, body: string[], tips?: string[], table?: ArticleTabl
  */
 export const article: Article = a({
   slug: "camping-in-raglan",
-  publishAt: "2027-01-14",
+  publishAt: "2027-01-26",
   title: "Camping in Raglan 2027: Raglan Holiday Park, Solscape and Where to Park for the Night",
   description: "Camp at Raglan Holiday Park Papahua from $54 a night for two, or park a self-contained van at Solscape from $47. Peak season runs 13 December 2026 to 8 February 2027. Prices, dogs, surf lessons and what to do.",
   category: "Camping guides",

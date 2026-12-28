@@ -18,7 +18,7 @@ export const faq = [
 
 export default a({
   slug: "kiwi-camp-new-zealand",
-  publishAt: "2027-01-01",
+  publishAt: "2027-03-30",
   title: "Kiwi Camp NZ 2027: Locations, Prices and How the Penny Key Works",
   description: "KiwiCamp in New Zealand: all seven locations from Tongariro to Hokitika, nightly prices from NZ$0 to NZ$45, shower and power prices, the Penny key and app, and the site rules. Checked 21 December 2026.",
   category: "Camping guides",

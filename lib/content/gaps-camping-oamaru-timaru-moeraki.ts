@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-oamaru-timaru-moeraki",
-  publishAt: "2027-01-31",
+  publishAt: "2027-04-06",
   title: "Camping in Ōamaru, Moeraki and Timaru 2027: Coast Stops and Penguins",
   description: "Camping in Ōamaru, Moeraki and Timaru: holiday parks, two DOC sites at $15 an adult, penguin-watching from the campsite and where vans may stop on SH1.",
   category: "Camping guides",

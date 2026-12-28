@@ -17,7 +17,7 @@ export const faq = [
 
 export default a({
   slug: "car-hire-new-zealand",
-  publishAt: "2027-03-06",
+  publishAt: "2027-05-07",
   title: "Car Hire New Zealand 2027: Cost, Age Rules, One-Way and Ferry",
   description: "A hire hatch in Christchurch was quoted at $66 a day for a July week and $118.80 in February. Under 25 and over 70 rules, one-way hires, the ferry, excess and camping.",
   category: "Trip planning",

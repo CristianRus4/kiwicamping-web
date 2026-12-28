@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "car-accident-new-zealand-visitors",
-  publishAt: "2027-02-19",
+  publishAt: "2027-07-27",
   title: "Car or Campervan Accident in New Zealand: What to Do and Who Pays",
   description: "What to do after a crash in New Zealand: when to call 111 or *555, the 24 hour rule for injuries, the 48 hour rule for damaged property, and who pays for the van.",
   category: "Rules & safety",

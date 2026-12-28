@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-cromwell-alexandra-clyde",
-  publishAt: "2027-02-01",
+  publishAt: "2027-03-26",
   title: "Camping in Cromwell and Alexandra 2027: Free Lake Sites and Parks",
   description: "Camping in Cromwell, Clyde and Alexandra: four free sites on Lake Dunstan with 1 and 3 night limits, holiday parks, fruit season tips and fire rules.",
   category: "Camping guides",

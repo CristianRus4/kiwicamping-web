@@ -19,7 +19,7 @@ export const faq = [
 
 export default a({
   slug: "rooftop-tents-new-zealand",
-  publishAt: "2027-02-10",
+  publishAt: "2027-08-06",
   title: "Rooftop Tents in New Zealand 2027: Hire, Prices and Freedom Camping",
   description: "A rooftop tent counts as vehicle camping in New Zealand, so most council freedom camping is out. Hire from $75 a night, buy from about $2,000, and where to sleep.",
   category: "Trip planning",

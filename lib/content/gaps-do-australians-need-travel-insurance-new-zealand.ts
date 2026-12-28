@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "do-australians-need-travel-insurance-new-zealand",
-  publishAt: "2027-02-18",
+  publishAt: "2027-07-23",
   title: "Do Australians Need Travel Insurance for New Zealand? (2027)",
   description: "Australians get urgent public hospital care in New Zealand but not ambulances, GP visits or a flight home. What the health agreement and ACC cover, and what is left.",
   category: "Trip planning",

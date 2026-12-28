@@ -12,7 +12,7 @@ export const faq = [
 
 export default a({
   slug: "campervan-breakdown-roadside-assistance-new-zealand",
-  publishAt: "2027-02-22",
+  publishAt: "2027-08-13",
   title: "Campervan Breakdown in New Zealand: Who to Call and What It Costs",
   description: "What to do when a campervan breaks down in New Zealand, AA prices to join at the roadside from $209, free help for overseas club members, and what hire firms charge for.",
   category: "Rules & safety",

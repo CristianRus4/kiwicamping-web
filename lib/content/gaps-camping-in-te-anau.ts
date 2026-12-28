@@ -19,7 +19,7 @@ export const faq = [
 
 export const article = a({
   slug: "camping-in-te-anau",
-  publishAt: "2027-01-23",
+  publishAt: "2027-03-02",
   title: "Camping in Te Anau 2027: Holiday Parks, DOC Campsites and Manapouri",
   description: "Camping in Te Anau in 2027: town holiday parks from $75 powered for two on a February night, Manapouri from $58, DOC camps on the Milford Road and at Mavora, and dog rules.",
   category: "Camping guides",

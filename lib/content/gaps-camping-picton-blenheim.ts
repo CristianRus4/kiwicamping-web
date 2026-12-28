@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-picton-blenheim",
-  publishAt: "2027-01-28",
+  publishAt: "2027-03-16",
   title: "Camping in Picton and Blenheim 2027: Ferry Nights, DOC Bays, Wineries",
   description: "Camping in Picton and Blenheim: where to sleep before an early ferry, DOC beach sites at $15 an adult, dog-friendly parks and what vans can use for free.",
   category: "Camping guides",

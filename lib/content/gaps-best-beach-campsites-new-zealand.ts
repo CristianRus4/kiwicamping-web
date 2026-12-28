@@ -17,7 +17,7 @@ export const faq = [
 
 const article = a({
   slug: "best-beach-campsites-new-zealand",
-  publishAt: "2027-01-15",
+  publishAt: "2027-01-05",
   title: "Best Beach Campsites in New Zealand 2027: Where to Book and What It Costs",
   description: "The beach campsites worth booking in New Zealand, from Tapotupotu and Maitai Bay to Waikawau Bay, Kaiteriteri and Punakaiki, with prices for two adults. DOC beach camps cost $30 to $40 a night.",
   category: "Camping guides",

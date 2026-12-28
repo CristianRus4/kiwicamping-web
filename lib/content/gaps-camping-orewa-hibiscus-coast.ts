@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-orewa-hibiscus-coast",
-  publishAt: "2027-01-05",
+  publishAt: "2027-01-22",
   title: "Camping in Ōrewa 2027: Beachfront Sites, Shakespear and Wenderholm",
   description: "Camping in Ōrewa and on the Hibiscus Coast: beachfront holiday park sites from $40, Te Hāruhi Bay at Shakespear from $18.50 an adult, gate times and where vans may stop.",
   category: "Camping guides",

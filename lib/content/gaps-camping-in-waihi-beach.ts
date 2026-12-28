@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-in-waihi-beach",
-  publishAt: "2027-01-07",
+  publishAt: "2027-01-15",
   title: "Camping in Waihī Beach 2027: Bowentown, Athenree and the Gorge",
   description: "Camping in Waihī Beach: beachfront parks, hot pools at Athenree, DOC's Dickey Flat at $10 an adult, and which council spots close to vans from Labour weekend to Easter.",
   category: "Camping guides",

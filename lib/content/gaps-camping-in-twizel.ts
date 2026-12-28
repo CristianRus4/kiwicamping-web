@@ -19,7 +19,7 @@ export const faq = [
 
 export const article = a({
   slug: "camping-in-twizel",
-  publishAt: "2027-01-22",
+  publishAt: "2027-02-26",
   title: "Camping in Twizel 2027: Holiday Parks, DOC Campsites and Mount Cook",
   description: "Camping in Twizel in 2027: powered sites $55 to $60 for a late January night, free DOC camps at Lake Poaka and Temple, Lake Ōhau, and White Horse Hill at Aoraki Mount Cook.",
   category: "Camping guides",

@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "camping-invercargill-bluff",
-  publishAt: "2027-02-03",
+  publishAt: "2027-05-25",
   title: "Camping in Invercargill and Bluff 2027: Last Stop Before Rakiura",
   description: "Camping in Invercargill, Bluff and Riverton: holiday parks from $44, a small campground in Bluff for the Stewart Island ferry, and how to camp in the southern wind.",
   category: "Camping guides",

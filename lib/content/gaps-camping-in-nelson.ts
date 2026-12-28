@@ -18,7 +18,7 @@ export const faq = [
 
 export const article = a({
   slug: "camping-in-nelson",
-  publishAt: "2027-01-18",
+  publishAt: "2027-01-29",
   title: "Camping in Nelson 2027: Tāhuna Beach, Maitai Valley, Brook Valley and More",
   description: "Where to camp in Nelson in 2027: Tāhuna Beach 4.5 km from town, Maitai and Brook valleys, Nelson City TOP 10, Mapua and Nelson Lakes, with prices, dog rules and dump station.",
   category: "Camping guides",

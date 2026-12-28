@@ -18,7 +18,7 @@ export const faq = [
 
 export default a({
   slug: "esim-sim-card-phone-coverage-new-zealand-camping",
-  publishAt: "2027-03-07",
+  publishAt: "2027-05-11",
   title: "eSIM and SIM Cards in New Zealand 2027: Coverage for Camping",
   description: "One NZ and Spark visitor eSIMs start at $29. Plans compared, where camps lose signal, satellite texting, and whether your phone can call 111.",
   category: "Trip planning",
