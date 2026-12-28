@@ -17,7 +17,7 @@ export const faq = [
 
 export const article = a({
   slug: "camping-in-whangarei",
-  publishAt: "2027-01-21",
+  publishAt: "2027-02-19",
   title: "Camping in Whangārei 2027: Holiday Parks, DOC Sites and Tutukaka Coast",
   description: "Camping in Whangārei and the Tutukaka Coast: what a site costs for two, DOC campsites from $18 an adult, holiday parks in town and at the beach, and which base to choose.",
   category: "Camping guides",

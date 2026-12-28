@@ -12,7 +12,7 @@ From 2026-11-11 every guide is published (the owner's call): the dated rows afte
 
 ## Rules
 
-- At most one new guide per day on this site.
+- At most two new guides a week on this site (the owner's call, 28 December 2026): Tuesday and Friday, summer and dated guides first, then each guide before its own season. No new batches are written before February 2027.
 - `publishAt` is only for new guides. Never set it on a guide that is already live (the SEO audit fails,
   because every live URL must stay; see `docs/growth/url-baseline.txt`) or on a legacy `.html` guide
   (the build throws: those are always published).
@@ -24,11 +24,13 @@ From 2026-11-11 every guide is published (the owner's call): the dated rows afte
 
 ## How to
 
-1. Pick the first free day in the table (one guide per day).
+1. Pick the first free Tuesday or Friday in the table (two guides a week).
 2. Set `publishAt` on the article, run `npm run translations:source`, and commit both.
 3. Add a row here with status `scheduled`.
 4. After the guide is live, change its status to `live`.
 Whenever a date is added or moved, run `python3 scripts/seo/amply_export.py` and commit `docs/growth/amply/` in the same commit, so Amply's content calendar follows.
+
+Fees and rules in a guide were checked when it was written. Before a guide opens on or after 1 July 2027, check its fees again on the official pages in its facts file, because most change on 1 July.
 
 To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run build:pages`.
 
@@ -237,62 +239,74 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2026-12-26 | auckland-to-rotorua-drive-guide | scheduled |
 | 2026-12-27 | christchurch-to-aoraki-mount-cook-drive-guide | scheduled |
 | 2026-12-28 | dunedin-to-queenstown-drive-guide | scheduled |
-| 2026-12-29 | best-offline-map-apps-new-zealand | scheduled |
-| 2026-12-30 | doc-booking-cancellation-refund-policy-new-zealand | scheduled |
-| 2026-12-31 | doc-hut-cancellation-alerts-new-zealand | scheduled |
-| 2027-01-01 | kiwi-camp-new-zealand | scheduled |
-| 2027-01-02 | do-you-need-travel-insurance-new-zealand | scheduled (moved from 2027-02-13 on 26 Dec) |
-| 2027-01-03 | hospital-doctor-costs-visitors-new-zealand | scheduled (moved from 2027-02-15 on 26 Dec) |
-| 2027-01-04 | best-campervan-hire-apps-new-zealand | scheduled (moved from 2026-12-30 on 22 Dec to free that day) |
-| 2027-01-05 | queenstown-to-wanaka-drive-guide | scheduled |
-| 2027-01-06 | picton-to-nelson-drive-guide | scheduled |
-| 2027-01-07 | dangerous-animals-new-zealand-camping | scheduled |
-| 2027-01-08 | ambulance-helicopter-rescue-cost-new-zealand | scheduled (moved from 2027-02-16 on 26 Dec) |
-| 2027-01-09 | new-zealand-in-january-february-march-camping | scheduled |
-| 2027-01-10 | hot-pools-hot-springs-camping-new-zealand | scheduled |
-| 2027-01-11 | camping-tauranga-mount-maunganui-papamoa | scheduled |
-| 2027-01-12 | camping-in-wanaka | scheduled |
-| 2027-01-13 | camping-in-rotorua | scheduled |
-| 2027-01-14 | camping-in-raglan | scheduled |
-| 2027-01-15 | best-beach-campsites-new-zealand | scheduled |
-| 2027-01-16 | camping-napier-hawkes-bay | scheduled |
-| 2027-01-17 | camping-in-gisborne | scheduled |
-| 2027-01-18 | camping-in-nelson | scheduled |
-| 2027-01-19 | tekapo-to-queenstown-drive-guide | scheduled |
-| 2027-01-20 | easter-camping-new-zealand-2027 | scheduled (moved from 2026-12-23 on 22 Dec to free that day) |
-| 2027-01-21 | camping-in-whangarei | scheduled |
-| 2027-01-22 | camping-in-twizel | scheduled |
-| 2027-01-23 | camping-in-te-anau | scheduled |
-| 2027-01-24 | camping-in-dunedin | scheduled |
-| 2027-01-25 | rotorua-to-taupo-drive-guide | scheduled |
-| 2027-01-26 | te-anau-to-milford-sound-drive-guide | scheduled |
-| 2027-01-27 | queenstown-to-te-anau-drive-guide | scheduled |
-| 2027-01-28 | tekapo-to-wanaka-drive-guide | scheduled |
-| 2027-01-29 | rotorua-to-wellington-drive-guide | scheduled |
-| 2027-01-30 | queen-charlotte-track-camping | scheduled |
-| 2027-01-31 | fishing-licence-camping-new-zealand | scheduled |
-| 2027-02-01 | car-hire-new-zealand | scheduled |
-| 2027-02-02 | esim-sim-card-phone-coverage-new-zealand-camping | scheduled |
-| 2027-02-03 | holiday-park-cabins-new-zealand | scheduled |
-| 2027-02-04 | otago-central-rail-trail-camping | scheduled |
-| 2027-02-05 | queenstown-to-invercargill-drive-guide | scheduled |
-| 2027-02-06 | lord-of-the-rings-locations-campervan-route | scheduled |
-| 2027-02-07 | new-zealand-and-australia-one-trip | scheduled |
-| 2027-02-08 | travel-new-zealand-without-a-car | scheduled |
-| 2027-02-09 | farm-stays-new-zealand | scheduled |
-| 2027-02-10 | rooftop-tents-new-zealand | scheduled |
-| 2027-02-11 | auckland-to-hamilton-drive-guide | scheduled |
-| 2027-02-12 | new-zealand-in-october-november-camping | scheduled |
-| 2027-02-13 | rankers-vs-campermate | scheduled (moved from 2027-01-02 on 26 Dec) |
-| 2027-02-14 | acc-cover-visitors-new-zealand | scheduled |
-| 2027-02-15 | hipcamp-vs-campable | scheduled (moved from 2027-01-03 on 26 Dec) |
-| 2027-02-16 | new-zealand-campervan-4-to-6-weeks-itinerary | scheduled (moved from 2027-01-08 on 26 Dec) |
-| 2027-02-17 | campervan-hire-insurance-excess-new-zealand | scheduled |
-| 2027-02-18 | do-australians-need-travel-insurance-new-zealand | scheduled |
-| 2027-02-19 | car-accident-new-zealand-visitors | scheduled |
-| 2027-02-20 | health-insurance-working-holiday-visa-new-zealand | scheduled |
-| 2027-02-21 | caravan-motorhome-insurance-new-zealand | scheduled |
-| 2027-02-22 | campervan-breakdown-roadside-assistance-new-zealand | scheduled |
-| 2027-02-23 | bringing-medicines-new-zealand-pharmacy | scheduled |
-| 2027-02-24 | lost-stolen-passport-theft-camping-new-zealand | scheduled |
-| 2027-02-25 | emergency-numbers-new-zealand | scheduled |
+| 2026-12-29 | new-zealand-in-january-february-march-camping | scheduled (was 2027-01-09) |
+| 2027-01-01 | camping-tauranga-mount-maunganui-papamoa | scheduled (was 2027-01-11) |
+| 2027-01-05 | best-beach-campsites-new-zealand | scheduled (was 2027-01-15) |
+| 2027-01-08 | camping-in-wanaka | scheduled (was 2027-01-12) |
+| 2027-01-12 | easter-camping-new-zealand-2027 | scheduled (was 2027-01-20) |
+| 2027-01-15 | camping-in-waihi-beach | scheduled (was 2027-01-07) |
+| 2027-01-19 | camping-in-rotorua | scheduled (was 2027-01-13) |
+| 2027-01-22 | camping-orewa-hibiscus-coast | scheduled (was 2027-01-05) |
+| 2027-01-26 | camping-in-raglan | scheduled (was 2027-01-14) |
+| 2027-01-29 | camping-in-nelson | scheduled (was 2027-01-18) |
+| 2027-02-02 | camping-napier-hawkes-bay | scheduled (was 2027-01-16) |
+| 2027-02-05 | camping-waipu-mangawhai | scheduled (was 2027-01-19) |
+| 2027-02-09 | camping-in-new-plymouth | scheduled (was 2027-01-27) |
+| 2027-02-12 | hot-pools-hot-springs-camping-new-zealand | scheduled (was 2027-01-10) |
+| 2027-02-16 | best-offline-map-apps-new-zealand | scheduled (was 2026-12-29) |
+| 2027-02-19 | camping-in-whangarei | scheduled (was 2027-01-21) |
+| 2027-02-23 | camping-ohope-whakatane | scheduled (was 2027-01-25) |
+| 2027-02-26 | camping-in-twizel | scheduled (was 2027-01-22) |
+| 2027-03-02 | camping-in-te-anau | scheduled (was 2027-01-23) |
+| 2027-03-05 | te-anau-to-milford-sound-drive-guide | scheduled (was 2027-01-26) |
+| 2027-03-09 | camping-in-gisborne | scheduled (was 2027-01-17) |
+| 2027-03-12 | best-campervan-hire-apps-new-zealand | scheduled (was 2027-01-04) |
+| 2027-03-16 | camping-picton-blenheim | scheduled (was 2027-01-28) |
+| 2027-03-19 | camping-in-dunedin | scheduled (was 2027-01-24) |
+| 2027-03-23 | otago-central-rail-trail-camping | scheduled (was 2027-02-04) |
+| 2027-03-26 | camping-cromwell-alexandra-clyde | scheduled (was 2027-02-01) |
+| 2027-03-30 | kiwi-camp-new-zealand | scheduled (was 2027-01-01) |
+| 2027-04-02 | camping-hokitika-greymouth | scheduled (was 2027-01-29) |
+| 2027-04-06 | camping-oamaru-timaru-moeraki | scheduled (was 2027-01-31) |
+| 2027-04-09 | queenstown-to-wanaka-drive-guide | scheduled (was 2027-02-26) |
+| 2027-04-13 | camping-in-hanmer-springs | scheduled (was 2027-02-02) |
+| 2027-04-16 | do-you-need-travel-insurance-new-zealand | scheduled (was 2027-01-02) |
+| 2027-04-20 | hospital-doctor-costs-visitors-new-zealand | scheduled (was 2027-01-03) |
+| 2027-04-23 | holiday-park-cabins-new-zealand | scheduled (was 2027-03-08) |
+| 2027-04-27 | lord-of-the-rings-locations-campervan-route | scheduled (was 2027-02-06) |
+| 2027-04-30 | queenstown-to-te-anau-drive-guide | scheduled (was 2027-03-02) |
+| 2027-05-04 | tekapo-to-queenstown-drive-guide | scheduled (was 2027-02-28) |
+| 2027-05-07 | car-hire-new-zealand | scheduled (was 2027-03-06) |
+| 2027-05-11 | esim-sim-card-phone-coverage-new-zealand-camping | scheduled (was 2027-03-07) |
+| 2027-05-14 | rotorua-to-taupo-drive-guide | scheduled (was 2027-03-01) |
+| 2027-05-18 | auckland-to-hamilton-drive-guide | scheduled (was 2027-02-11) |
+| 2027-05-21 | camping-palmerston-north-manawatu | scheduled (was 2027-02-08) |
+| 2027-05-25 | camping-invercargill-bluff | scheduled (was 2027-02-03) |
+| 2027-05-28 | queenstown-to-invercargill-drive-guide | scheduled (was 2027-02-05) |
+| 2027-06-01 | doc-booking-cancellation-refund-policy-new-zealand | scheduled (was 2026-12-30) |
+| 2027-06-04 | doc-hut-cancellation-alerts-new-zealand | scheduled (was 2026-12-31) |
+| 2027-06-08 | tekapo-to-wanaka-drive-guide | scheduled (was 2027-03-03) |
+| 2027-06-11 | rotorua-to-wellington-drive-guide | scheduled (was 2027-03-04) |
+| 2027-06-15 | campervan-hire-insurance-excess-new-zealand | scheduled (was 2027-02-17) |
+| 2027-06-18 | new-zealand-and-australia-one-trip | scheduled (was 2027-02-07) |
+| 2027-06-22 | new-zealand-campervan-4-to-6-weeks-itinerary | scheduled (was 2027-02-16) |
+| 2027-06-25 | acc-cover-visitors-new-zealand | scheduled (was 2027-02-14) |
+| 2027-06-29 | ambulance-helicopter-rescue-cost-new-zealand | scheduled (was 2027-01-08) |
+| 2027-07-02 | farm-stays-new-zealand | scheduled (was 2027-02-09) |
+| 2027-07-06 | picton-to-nelson-drive-guide | scheduled (was 2027-01-06) |
+| 2027-07-09 | new-zealand-in-october-november-camping | scheduled (was 2027-02-12) |
+| 2027-07-13 | travel-new-zealand-without-a-car | scheduled (was 2027-03-09) |
+| 2027-07-16 | health-insurance-working-holiday-visa-new-zealand | scheduled (was 2027-02-20) |
+| 2027-07-20 | rankers-vs-campermate | scheduled (was 2027-02-13) |
+| 2027-07-23 | do-australians-need-travel-insurance-new-zealand | scheduled (was 2027-02-18) |
+| 2027-07-27 | car-accident-new-zealand-visitors | scheduled (was 2027-02-19) |
+| 2027-07-30 | queen-charlotte-track-camping | scheduled (was 2027-01-30) |
+| 2027-08-03 | hipcamp-vs-campable | scheduled (was 2027-02-15) |
+| 2027-08-06 | rooftop-tents-new-zealand | scheduled (was 2027-02-10) |
+| 2027-08-10 | caravan-motorhome-insurance-new-zealand | scheduled (was 2027-02-21) |
+| 2027-08-13 | campervan-breakdown-roadside-assistance-new-zealand | scheduled (was 2027-02-22) |
+| 2027-08-17 | bringing-medicines-new-zealand-pharmacy | scheduled (was 2027-02-23) |
+| 2027-08-20 | fishing-licence-camping-new-zealand | scheduled (was 2027-03-05) |
+| 2027-08-24 | lost-stolen-passport-theft-camping-new-zealand | scheduled (was 2027-02-24) |
+| 2027-08-27 | emergency-numbers-new-zealand | scheduled (was 2027-02-25) |
+| 2027-08-31 | dangerous-animals-new-zealand-camping | scheduled (was 2027-02-27) |

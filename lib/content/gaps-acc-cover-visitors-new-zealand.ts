@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "acc-cover-visitors-new-zealand",
-  publishAt: "2027-02-14",
+  publishAt: "2027-06-25",
   title: "What ACC Covers for Visitors to New Zealand (2027)",
   description: "ACC helps pay for treatment if a visitor is injured in New Zealand, whoever was at fault. What counts as an accident, what you still pay and how a claim works.",
   category: "Rules & safety",

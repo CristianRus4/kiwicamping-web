@@ -9,7 +9,7 @@ const s = (heading: string, body: string[], tips?: string[], table?: ArticleTabl
  */
 export const article: Article = a({
   slug: "new-zealand-in-january-february-march-camping",
-  publishAt: "2027-01-09",
+  publishAt: "2026-12-29",
   title: "New Zealand in January, February and March 2027: Weather, Where to Camp and What to Pack",
   description: "Daily highs of 20 to 25°C in January and February from Kaitaia to Te Anau, with average lows and rain for ten places, swimming advice and what a very strong El Niño changes in 2027.",
   category: "Trip planning",

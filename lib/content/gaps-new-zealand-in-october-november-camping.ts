@@ -16,7 +16,7 @@ export const faq = [
 
 export const article = a({
   slug: "new-zealand-in-october-november-camping",
-  publishAt: "2027-02-12",
+  publishAt: "2027-07-09",
   title: "New Zealand in October and November 2027: Weather, Camping and What to Pack",
   description: "Daily highs of 15 to 21°C from Kaitaia to Te Anau, average lows and rain for ten places, swimming, the dates that fill campsites and park prices for two.",
   category: "Trip planning",

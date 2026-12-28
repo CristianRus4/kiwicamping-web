@@ -18,7 +18,7 @@ export const faq = [
 
 export const article = a({
   slug: "camping-in-wanaka",
-  publishAt: "2027-01-12",
+  publishAt: "2027-01-08",
   title: "Camping in Wānaka 2027: Holiday Parks, DOC Campsites, Glendhu Bay and Hāwea",
   description: "Camping in Wānaka in 2027: Outlet Camp from $44 a night for two, the town and Glendhu Bay holiday parks, Albert Town, Lake Hāwea and DOC campsites at $15 an adult, with dog rules and Christmas bookings.",
   category: "Camping guides",

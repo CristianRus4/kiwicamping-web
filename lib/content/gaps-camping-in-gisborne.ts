@@ -18,7 +18,7 @@ export const faq = [
 
 export const article = a({
   slug: "camping-in-gisborne",
-  publishAt: "2027-01-17",
+  publishAt: "2027-03-09",
   title: "Camping in Gisborne 2027: Holiday Parks, Tatapouri, Tolaga Bay and Anaura Bay",
   description: "Where to camp in Gisborne in 2027: Waikanae Beach, the showgrounds, Tatapouri, Tolaga Bay and Anaura Bay, with prices for two from $30, dog rules, dump stations and drive times.",
   category: "Camping guides",

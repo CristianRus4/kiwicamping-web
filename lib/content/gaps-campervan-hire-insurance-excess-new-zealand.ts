@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "campervan-hire-insurance-excess-new-zealand",
-  publishAt: "2027-02-17",
+  publishAt: "2027-06-15",
   title: "Campervan Hire Insurance and Excess in New Zealand (2027)",
   description: "The standard excess on a New Zealand campervan is $3,000 to $7,500. What it costs a day to cut it to zero, what is never covered, and when travel insurance is cheaper.",
   category: "Costs & budget",

@@ -12,7 +12,7 @@ export const faq = [
 
 export default a({
   slug: "lost-stolen-passport-theft-camping-new-zealand",
-  publishAt: "2027-02-24",
+  publishAt: "2027-08-24",
   title: "Lost Passport or Van Break-in in New Zealand: What to Do",
   description: "What to do if your passport is lost or thieves break into your van in New Zealand: call 105, tell your embassy, move your visa for free and claim on your insurance.",
   category: "Rules & safety",

@@ -18,7 +18,7 @@ export const faq = [
 
 export default a({
   slug: "farm-stays-new-zealand",
-  publishAt: "2027-02-09",
+  publishAt: "2027-07-02",
   title: "Farm Stays in New Zealand 2027: Prices, Cottages and Farm Camping",
   description: "New Zealand farm stays: rooms and cottages from about $100 a night, farm camping for two from $40. Real farms in both islands and what to ask before you book.",
   category: "Trip planning",

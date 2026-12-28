@@ -17,7 +17,7 @@ export const faq = [
 
 export default a({
   slug: "holiday-park-cabins-new-zealand",
-  publishAt: "2027-02-03",
+  publishAt: "2027-04-23",
   title: "Holiday Park Cabins in New Zealand 2027: Types, Prices and What to Bring",
   description: "A basic holiday park cabin for two cost $97 to $215 a night on autumn 2027 dates at six New Zealand parks. Kitchen and ensuite cabins, linen, dogs and cancellation.",
   category: "Camping guides",

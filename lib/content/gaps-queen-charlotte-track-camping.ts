@@ -17,7 +17,7 @@ export const faq = [
 
 export default a({
   slug: "queen-charlotte-track-camping",
-  publishAt: "2027-01-30",
+  publishAt: "2027-07-30",
   title: "Queen Charlotte Track Camping 2027: DOC Campsites, Pass and Boat Costs",
   description: "The Queen Charlotte Track has six DOC campsites at $10 to $15 an adult, all booked ahead. Which to stay at, the land pass, the boats, and what four nights cost two people.",
   category: "Camping guides",

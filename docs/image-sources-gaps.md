@@ -51,3 +51,15 @@ Real photographs from Wikimedia Commons for the guides published from 9 January 
 | `bringing-medicines-new-zealand-pharmacy` | Unichem pharmacy Willis Street, 23 Dec 2026.jpg | Andykatib | CC0 | [Source](https://commons.wikimedia.org/wiki/File:Unichem_pharmacy_Willis_Street,_23_Dec_2026.jpg) |
 | `lost-stolen-passport-theft-camping-new-zealand` | Milford Sound car park.jpg | othree | CC BY 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Milford_Sound_car_park.jpg) |
 | `emergency-numbers-new-zealand` | Rees Valley.jpg | Eli Duke | CC BY-SA 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Rees_Valley.jpg) |
+| `camping-orewa-hibiscus-coast` | Morning walk on Orewa Beach (4) (5623671763).jpg | Kristina D.C. Hoeppner | CC BY-SA 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Morning_walk_on_Orewa_Beach_(4)_(5623671763).jpg) |
+| `camping-in-waihi-beach` | Anzac Bay from Bowentown.jpg | Gadfium | CC0 | [Source](https://commons.wikimedia.org/wiki/File:Anzac_Bay_from_Bowentown.jpg) |
+| `camping-waipu-mangawhai` | Waipu Cove.jpg | Gadfium | CC0 | [Source](https://commons.wikimedia.org/wiki/File:Waipu_Cove.jpg) |
+| `camping-ohope-whakatane` | Ohope Beach kz01.jpg | Krzysztof Ziarnek, Kenraiz | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Ohope_Beach_kz01.jpg) |
+| `camping-in-new-plymouth` | Te Rewa Rewa Bridge (8391762700).jpg | russellstreet | CC BY-SA 2.0 | [Source](https://commons.wikimedia.org/wiki/File:Te_Rewa_Rewa_Bridge_(8391762700).jpg) |
+| `camping-picton-blenheim` | Queen Charlotte Sound Picton Dec 2011.JPG | Andy king50 | CC BY-SA 3.0 | [Source](https://commons.wikimedia.org/wiki/File:Queen_Charlotte_Sound_Picton_Dec_2011.JPG) |
+| `camping-hokitika-greymouth` | A pier on Lake Kaniere, West Coast, New Zealand 02.jpg | Michal Klajban | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:A_pier_on_Lake_Kaniere,_West_Coast,_New_Zealand_02.jpg) |
+| `camping-oamaru-timaru-moeraki` | Moeraki Boulders-Nueva Zelanda04.JPG | Diego Delso | CC BY-SA 3.0 | [Source](https://commons.wikimedia.org/wiki/File:Moeraki_Boulders-Nueva_Zelanda04.JPG) |
+| `camping-cromwell-alexandra-clyde` | Dunstan Cycle Trail.jpg | TheKiwiAbroad | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Dunstan_Cycle_Trail.jpg) |
+| `camping-in-hanmer-springs` | Hanmer Springs Alpine Village view from Conical Hill- North Canterbury- South Island- New Zealand.jpg | FutureKiwi | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Hanmer_Springs_Alpine_Village_view_from_Conical_Hill-_North_Canterbury-_South_Island-_New_Zealand.jpg) |
+| `camping-invercargill-bluff` | Stirling Point Pilot Station, Bluff, New Zealand.jpg | Thomas Berwing | CC BY-SA 4.0 | [Source](https://commons.wikimedia.org/wiki/File:Stirling_Point_Pilot_Station,_Bluff,_New_Zealand.jpg) |
+| `camping-palmerston-north-manawatu` | Wind turbines of Te Apiti wind farm above Manawatu Gorge from Big Slip lookout.jpg | Pseudopanax at English Wikipedia | Public domain | [Source](https://commons.wikimedia.org/wiki/File:Wind_turbines_of_Te_Apiti_wind_farm_above_Manawatu_Gorge_from_Big_Slip_lookout.jpg) |

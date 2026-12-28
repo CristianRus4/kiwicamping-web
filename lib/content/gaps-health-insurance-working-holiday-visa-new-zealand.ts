@@ -12,7 +12,7 @@ export const faq = [
 
 export default a({
   slug: "health-insurance-working-holiday-visa-new-zealand",
-  publishAt: "2027-02-20",
+  publishAt: "2027-07-16",
   title: "Working Holiday Visa Insurance for New Zealand: What You Must Have",
   description: "Most New Zealand working holiday visas require medical insurance for the whole stay. Which countries are exempt, what the policy needs to include and what officers ask for.",
   category: "Trip planning",

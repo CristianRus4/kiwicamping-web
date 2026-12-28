@@ -17,7 +17,7 @@ export const faq = [
 
 export const article = a({
   slug: "rotorua-to-taupo-drive-guide",
-  publishAt: "2027-01-25",
+  publishAt: "2027-05-14",
   title: "Rotorua to Taupō Drive 2027: 83 km, Time, Stops and Camping",
   description: "Rotorua to Taupō is about 83 km and 1 h 10 by car on SH5. Wai-O-Tapu, Waikite Valley, Orakei Korako and Huka Falls, with ticket prices and campsites for two.",
   category: "Road trips",

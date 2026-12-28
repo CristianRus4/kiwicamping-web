@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "emergency-numbers-new-zealand",
-  publishAt: "2027-02-25",
+  publishAt: "2027-08-27",
   title: "Emergency Numbers in New Zealand: 111, 105 and *555 Explained",
   description: "Dial 111 in New Zealand for police, fire or ambulance. When to use 105, *555 and Healthline, how to text 111, and how to get help from a campsite without signal.",
   category: "Rules & safety",

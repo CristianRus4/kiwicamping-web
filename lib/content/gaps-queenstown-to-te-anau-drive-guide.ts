@@ -17,7 +17,7 @@ export const faq = [
 
 export const article = a({
   slug: "queenstown-to-te-anau-drive-guide",
-  publishAt: "2027-01-27",
+  publishAt: "2027-04-30",
   title: "Queenstown to Te Anau Drive 2027: 170 km, Stops, Bus and Camping",
   description: "Queenstown to Te Anau is about 170 km and 2 hours by car. The route via Kingston and Mossburn, where to stop, the $75 bus and where to camp on the way.",
   category: "Road trips",

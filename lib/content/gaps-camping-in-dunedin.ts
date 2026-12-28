@@ -19,7 +19,7 @@ export const faq = [
 
 export const article = a({
   slug: "camping-in-dunedin",
-  publishAt: "2027-01-24",
+  publishAt: "2027-03-19",
   title: "Camping in Dunedin 2027: Holiday Parks, Peninsula Sites and Prices",
   description: "Camping in Dunedin in 2027: tent sites for two from $50 on the Otago Peninsula and $57 by St Kilda beach, Waikouaiti from $35, DOC, freedom camping and dogs.",
   category: "Camping guides",

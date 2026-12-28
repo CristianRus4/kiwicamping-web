@@ -17,7 +17,7 @@ export const faq = [
 
 export default a({
   slug: "new-zealand-and-australia-one-trip",
-  publishAt: "2027-02-07",
+  publishAt: "2027-06-18",
   title: "New Zealand and Australia in One Trip 2027: Order, Days, Visas and Flights",
   description: "Both countries in one trip: Auckland to Sydney is about 3 h 35 by air. Which to visit first, how many days each, NZeTA and entry rules for Australia, biosecurity and vehicles.",
   category: "Trip planning",

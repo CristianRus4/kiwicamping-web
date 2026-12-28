@@ -17,7 +17,7 @@ export const faq = [
 
 export default a({
   slug: "dangerous-animals-new-zealand-camping",
-  publishAt: "2027-01-07",
+  publishAt: "2027-08-31",
   title: "Are There Dangerous Animals in New Zealand? Snakes, Spiders, Sharks and Sandflies",
   description: "New Zealand has no land snakes and only two rare venomous spiders. What each animal can do to a camper, where you meet it and what to do, with advice from Health NZ, DOC and the National Poisons Centre.",
   category: "Rules & safety",

@@ -25,6 +25,9 @@ type LinkTarget = { pattern: RegExp; slug: string };
 const targets: LinkTarget[] = [
   // Twins on the sister site (lib/sister-links.ts): each phrase names AussieCamps, so it wins its paragraph.
   ...Object.entries(sisterLinks).map(([slug, { pattern }]) => ({ pattern, slug })),
+  // Town, rest area and drive guides (Jan and Feb 2027): phrases only their own prose uses.
+  { pattern: /\bguide to camping in Whang[aā]rei\b/i, slug: "camping-in-whangarei" },
+  { pattern: /\bguide to camping on the rail trail\b/i, slug: "otago-central-rail-trail-camping" },
   // Insurance, accident and medical cost guides (Feb and Mar 2027): phrases only their own prose uses.
   { pattern: /\bworking holiday insurance guide\b/i, slug: "health-insurance-working-holiday-visa-new-zealand" },
   { pattern: /\bhospital costs and ambulance guides\b/i, slug: "hospital-doctor-costs-visitors-new-zealand" },

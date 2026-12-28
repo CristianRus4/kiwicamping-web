@@ -18,7 +18,7 @@ export const faq = [
 
 export default a({
   slug: "otago-central-rail-trail-camping",
-  publishAt: "2027-02-04",
+  publishAt: "2027-03-23",
   title: "Otago Central Rail Trail Camping 2027: Campgrounds, Prices and a Tent Plan",
   description: "You can camp on the Otago Central Rail Trail: two basic trailside areas and campgrounds in five towns. Tent and cabin prices, distances and a 4 day plan for 152 km.",
   category: "Camping guides",

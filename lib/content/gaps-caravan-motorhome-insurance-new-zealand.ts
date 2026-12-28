@@ -12,7 +12,7 @@ export const faq = [
 
 export default a({
   slug: "caravan-motorhome-insurance-new-zealand",
-  publishAt: "2027-02-21",
+  publishAt: "2027-08-10",
   title: "Caravan and Motorhome Insurance in New Zealand (2027)",
   description: "Motorhome and caravan insurance is optional in New Zealand. What comprehensive and third party cover include, typical limits, and how to insure a van you live in.",
   category: "Costs & budget",

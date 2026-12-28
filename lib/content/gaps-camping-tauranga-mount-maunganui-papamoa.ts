@@ -18,7 +18,7 @@ export const faq = [
 
 export const article = a({
   slug: "camping-tauranga-mount-maunganui-papamoa",
-  publishAt: "2027-01-11",
+  publishAt: "2027-01-01",
   title: "Camping in Tauranga, Mount Maunganui and Papamoa 2027: Where to Stay",
   description: "Camping near Tauranga in 2027: the Mount Maunganui holiday park is closed and Mauao can't be climbed, so stay at Papamoa Beach, Cosy Corner or McLaren Falls ($30 an adult in peak season).",
   category: "Camping guides",

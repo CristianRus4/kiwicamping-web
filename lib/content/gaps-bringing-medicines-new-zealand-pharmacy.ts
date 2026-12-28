@@ -13,7 +13,7 @@ export const faq = [
 
 export default a({
   slug: "bringing-medicines-new-zealand-pharmacy",
-  publishAt: "2027-02-23",
+  publishAt: "2027-08-17",
   title: "Bringing Medicines to New Zealand and Using a Pharmacy (2027)",
   description: "You can bring three months of prescription medicine to New Zealand, but only one month of a controlled drug. What to declare and how to get more from a pharmacy.",
   category: "Rules & safety",

@@ -17,7 +17,7 @@ export const faq = [
 
 export const article = a({
   slug: "queenstown-to-invercargill-drive-guide",
-  publishAt: "2027-02-05",
+  publishAt: "2027-05-28",
   title: "Queenstown to Invercargill Drive 2027: 187 km, Bus and Camping",
   description: "Queenstown to Invercargill is about 187 km and 2 hours 35 by car on State Highway 6. Drive times, the $85 bus, free sites and Invercargill holiday park prices.",
   category: "Road trips",

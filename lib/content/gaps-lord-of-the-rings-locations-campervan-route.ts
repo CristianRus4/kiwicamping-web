@@ -18,7 +18,7 @@ export const faq = [
 
 export const article = a({
   slug: "lord-of-the-rings-locations-campervan-route",
-  publishAt: "2027-02-06",
+  publishAt: "2027-04-27",
   title: "Lord of the Rings Locations by Campervan 2027: Route and Camps",
   description: "Lord of the Rings locations in New Zealand by campervan: Hobbiton, Mordor, Rivendell, Edoras and Glenorchy, the driving legs, DOC camps from $10 an adult and what to book.",
   category: "Road trips",

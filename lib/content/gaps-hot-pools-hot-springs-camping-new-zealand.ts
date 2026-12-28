@@ -9,7 +9,7 @@ const s = (heading: string, body: string[], tips?: string[], table?: ArticleTabl
  */
 export const article: Article = a({
   slug: "hot-pools-hot-springs-camping-new-zealand",
-  publishAt: "2027-01-10",
+  publishAt: "2027-02-12",
   title: "Hot Pools and Hot Springs for Campers in New Zealand 2027: Free Soaks, Paid Pools and Where to Camp",
   description: "Free hot stream soaks at Taupō and Kerosene Creek, plus Waikite Valley, Athenree, Ngāwhā, Mōrere, Polynesian Spa, Hanmer, Tekapo and Welcome Flat: prices for two, where to camp and the amoeba rule.",
   category: "Camping guides",
