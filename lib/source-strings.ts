@@ -387,6 +387,13 @@ export const introCtaStrings = {
   "camping-in-hanmer-springs": "Look up which park is the shortest walk to the pools, and tonight's low, in the <a>KiwiCamping app</a>.",
   "camping-invercargill-bluff": "Wind speed matters more than price here, so look at both in the <a>KiwiCamping app</a> before you pick a site.",
   "camping-palmerston-north-manawatu": "Passing through? See the nearest domain, dump station and beach camp to your route in the <a>KiwiCamping app</a>.",
+  "camping-app-prices-new-zealand-2027": "For one more option on the table, <a>get KiwiCamping for iPhone</a>: it is free to download, shows no ads and needs no account before you search.",
+  "best-offline-map-apps-new-zealand": "Before the signal drops, the <a>KiwiCamping app</a> lets you pick and save tonight's campsite or holiday park, so you know where the offline map is taking you.",
+  "best-campervan-hire-apps-new-zealand": "Once the keys are in your hand, the <a>KiwiCamping app</a> shows which campsites and holiday parks suit your van, so the nights are planned before you leave the depot.",
+  "doc-hut-cancellation-alerts-new-zealand": "While you wait for a bed to open, the <a>KiwiCamping app</a> lists bookable and first come DOC huts and campsites near each Great Walk, with fees, so a back-up night is ready to save.",
+  "rankers-vs-campermate": "If reviews and bookings are covered and you want DOC campsites, huts and tracks on one map you can plan around, the <a>KiwiCamping app</a> sits beside either of them.",
+  "hipcamp-vs-campable": "For the public campsites, huts and dump stations between your farm and vineyard nights, the <a>KiwiCamping app</a> puts them on one map and a dated trip.",
+  "kiwi-camp-new-zealand": "For the nights between KiwiCamp sites, the <a>KiwiCamping app</a> puts DOC campsites, holiday parks and freedom camping spots on one map, with the fees and facilities of each.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 export type SummerKey = keyof typeof summerStrings;
