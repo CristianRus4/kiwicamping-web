@@ -17,7 +17,7 @@ export const faq = [
 
 export const article = a({
   slug: "tekapo-to-wanaka-drive-guide",
-  publishAt: "2027-01-28",
+  publishAt: "2027-03-03",
   title: "Tekapo to Wānaka Drive 2027: 201 km, Lindis Pass, Stops and Camping",
   description: "Tekapo to Wānaka is about 201 km and 2 h 35 by car over the Lindis Pass. What to stop for, a one-day plan, the free camps and what two people pay for a site.",
   category: "Road trips",

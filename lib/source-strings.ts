@@ -375,6 +375,18 @@ export const introCtaStrings = {
   "bringing-medicines-new-zealand-pharmacy": "If your medicine has to stay cold, look for powered sites in the <a>KiwiCamping app</a> before you settle on a route.",
   "lost-stolen-passport-theft-camping-new-zealand": "Car parks at track ends are the usual spot for thieves, and the <a>KiwiCamping app</a> can show you a campsite to leave the van at instead.",
   "emergency-numbers-new-zealand": "Look up which nights are out of range, then use the <a>KiwiCamping app</a> to place them between towns and not back to back.",
+  "camping-orewa-hibiscus-coast": "Compare both before you book: the <a>KiwiCamping app</a> maps the Hibiscus Coast camps with their facilities and the forecast.",
+  "camping-in-waihi-beach": "Line up beach, hot pool and gorge nights in the <a>KiwiCamping app</a> before you ring around for space.",
+  "camping-waipu-mangawhai": "Check who still has the short stay you want: the <a>KiwiCamping app</a> lists the camps from Mangawhai to Bream Bay with contact details.",
+  "camping-ohope-whakatane": "Get the <a>KiwiCamping app</a> to see the beach, harbour and river camps side by side before you choose.",
+  "camping-in-new-plymouth": "See which of these is closest to the water tonight in the <a>KiwiCamping app</a>, along with its forecast.",
+  "camping-picton-blenheim": "Sailing soon? Find the camp nearest the terminal, or the bay furthest from it, in the <a>KiwiCamping app</a>.",
+  "camping-hokitika-greymouth": "Rain radar first, campsite second: the <a>KiwiCamping app</a> shows the forecast at each lake and town camp.",
+  "camping-oamaru-timaru-moeraki": "Work out which stop breaks your State Highway 1 drive best with the <a>KiwiCamping app</a> and its driving distances.",
+  "camping-cromwell-alexandra-clyde": "Check which Lake Dunstan site takes tents, and how far the next shower is, in the <a>KiwiCamping app</a>.",
+  "camping-in-hanmer-springs": "Look up which park is the shortest walk to the pools, and tonight's low, in the <a>KiwiCamping app</a>.",
+  "camping-invercargill-bluff": "Wind speed matters more than price here, so look at both in the <a>KiwiCamping app</a> before you pick a site.",
+  "camping-palmerston-north-manawatu": "Passing through? See the nearest domain, dump station and beach camp to your route in the <a>KiwiCamping app</a>.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 export type SummerKey = keyof typeof summerStrings;

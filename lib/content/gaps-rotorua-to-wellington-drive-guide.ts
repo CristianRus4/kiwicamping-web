@@ -18,7 +18,7 @@ export const faq = [
 
 export const article = a({
   slug: "rotorua-to-wellington-drive-guide",
-  publishAt: "2027-01-29",
+  publishAt: "2027-03-04",
   title: "Rotorua to Wellington Drive 2027: 455 km via Taupō, Stops and Camping",
   description: "Rotorua to Wellington is about 455 km and 6 h 20 by car through Taupō and the Desert Road. Stops, the halfway night, camp prices, the bus, and Taupō to Wellington.",
   category: "Road trips",

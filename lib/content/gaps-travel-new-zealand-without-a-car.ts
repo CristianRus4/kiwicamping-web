@@ -18,7 +18,7 @@ export const faq = [
 
 export default a({
   slug: "travel-new-zealand-without-a-car",
-  publishAt: "2027-02-08",
+  publishAt: "2027-03-09",
   title: "New Zealand Without a Car 2027: Bus, Train, Ferry and Camping",
   description: "Yes, you can tour New Zealand without a car: InterCity passes start at $140 for 10 hours. Train days and fares, the ferry on foot and campsites near the stops.",
   category: "Trip planning",

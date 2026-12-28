@@ -244,9 +244,9 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-02 | do-you-need-travel-insurance-new-zealand | scheduled (moved from 2027-02-13 on 26 Dec) |
 | 2027-01-03 | hospital-doctor-costs-visitors-new-zealand | scheduled (moved from 2027-02-15 on 26 Dec) |
 | 2027-01-04 | best-campervan-hire-apps-new-zealand | scheduled (moved from 2026-12-30 on 22 Dec to free that day) |
-| 2027-01-05 | queenstown-to-wanaka-drive-guide | scheduled |
+| 2027-02-26 | queenstown-to-wanaka-drive-guide | scheduled (moved from 2027-01-05 on 28 Dec) |
 | 2027-01-06 | picton-to-nelson-drive-guide | scheduled |
-| 2027-01-07 | dangerous-animals-new-zealand-camping | scheduled |
+| 2027-02-27 | dangerous-animals-new-zealand-camping | scheduled (moved from 2027-01-07 on 28 Dec) |
 | 2027-01-08 | ambulance-helicopter-rescue-cost-new-zealand | scheduled (moved from 2027-02-16 on 26 Dec) |
 | 2027-01-09 | new-zealand-in-january-february-march-camping | scheduled |
 | 2027-01-10 | hot-pools-hot-springs-camping-new-zealand | scheduled |
@@ -258,27 +258,27 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-01-16 | camping-napier-hawkes-bay | scheduled |
 | 2027-01-17 | camping-in-gisborne | scheduled |
 | 2027-01-18 | camping-in-nelson | scheduled |
-| 2027-01-19 | tekapo-to-queenstown-drive-guide | scheduled |
+| 2027-02-28 | tekapo-to-queenstown-drive-guide | scheduled (moved from 2027-01-19 on 28 Dec) |
 | 2027-01-20 | easter-camping-new-zealand-2027 | scheduled (moved from 2026-12-23 on 22 Dec to free that day) |
 | 2027-01-21 | camping-in-whangarei | scheduled |
 | 2027-01-22 | camping-in-twizel | scheduled |
 | 2027-01-23 | camping-in-te-anau | scheduled |
 | 2027-01-24 | camping-in-dunedin | scheduled |
-| 2027-01-25 | rotorua-to-taupo-drive-guide | scheduled |
+| 2027-03-01 | rotorua-to-taupo-drive-guide | scheduled (moved from 2027-01-25 on 28 Dec) |
 | 2027-01-26 | te-anau-to-milford-sound-drive-guide | scheduled |
-| 2027-01-27 | queenstown-to-te-anau-drive-guide | scheduled |
-| 2027-01-28 | tekapo-to-wanaka-drive-guide | scheduled |
-| 2027-01-29 | rotorua-to-wellington-drive-guide | scheduled |
+| 2027-03-02 | queenstown-to-te-anau-drive-guide | scheduled (moved from 2027-01-27 on 28 Dec) |
+| 2027-03-03 | tekapo-to-wanaka-drive-guide | scheduled (moved from 2027-01-28 on 28 Dec) |
+| 2027-03-04 | rotorua-to-wellington-drive-guide | scheduled (moved from 2027-01-29 on 28 Dec) |
 | 2027-01-30 | queen-charlotte-track-camping | scheduled |
-| 2027-01-31 | fishing-licence-camping-new-zealand | scheduled |
-| 2027-02-01 | car-hire-new-zealand | scheduled |
-| 2027-02-02 | esim-sim-card-phone-coverage-new-zealand-camping | scheduled |
-| 2027-02-03 | holiday-park-cabins-new-zealand | scheduled |
+| 2027-03-05 | fishing-licence-camping-new-zealand | scheduled (moved from 2027-01-31 on 28 Dec) |
+| 2027-03-06 | car-hire-new-zealand | scheduled (moved from 2027-02-01 on 28 Dec) |
+| 2027-03-07 | esim-sim-card-phone-coverage-new-zealand-camping | scheduled (moved from 2027-02-02 on 28 Dec) |
+| 2027-03-08 | holiday-park-cabins-new-zealand | scheduled (moved from 2027-02-03 on 28 Dec) |
 | 2027-02-04 | otago-central-rail-trail-camping | scheduled |
 | 2027-02-05 | queenstown-to-invercargill-drive-guide | scheduled |
 | 2027-02-06 | lord-of-the-rings-locations-campervan-route | scheduled |
 | 2027-02-07 | new-zealand-and-australia-one-trip | scheduled |
-| 2027-02-08 | travel-new-zealand-without-a-car | scheduled |
+| 2027-03-09 | travel-new-zealand-without-a-car | scheduled (moved from 2027-02-08 on 28 Dec) |
 | 2027-02-09 | farm-stays-new-zealand | scheduled |
 | 2027-02-10 | rooftop-tents-new-zealand | scheduled |
 | 2027-02-11 | auckland-to-hamilton-drive-guide | scheduled |
@@ -296,3 +296,15 @@ To preview a site as it will be on a given day: `BUILD_DATE=2026-11-05 npm run b
 | 2027-02-23 | bringing-medicines-new-zealand-pharmacy | scheduled |
 | 2027-02-24 | lost-stolen-passport-theft-camping-new-zealand | scheduled |
 | 2027-02-25 | emergency-numbers-new-zealand | scheduled |
+| 2027-01-05 | camping-orewa-hibiscus-coast | scheduled |
+| 2027-01-07 | camping-in-waihi-beach | scheduled |
+| 2027-01-19 | camping-waipu-mangawhai | scheduled |
+| 2027-01-25 | camping-ohope-whakatane | scheduled |
+| 2027-01-27 | camping-in-new-plymouth | scheduled |
+| 2027-01-28 | camping-picton-blenheim | scheduled |
+| 2027-01-29 | camping-hokitika-greymouth | scheduled |
+| 2027-01-31 | camping-oamaru-timaru-moeraki | scheduled |
+| 2027-02-01 | camping-cromwell-alexandra-clyde | scheduled |
+| 2027-02-02 | camping-in-hanmer-springs | scheduled |
+| 2027-02-03 | camping-invercargill-bluff | scheduled |
+| 2027-02-08 | camping-palmerston-north-manawatu | scheduled |

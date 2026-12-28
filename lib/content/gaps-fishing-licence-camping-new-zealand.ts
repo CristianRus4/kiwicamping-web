@@ -16,7 +16,7 @@ export const faq = [
 
 export default a({
   slug: "fishing-licence-camping-new-zealand",
-  publishAt: "2027-01-31",
+  publishAt: "2027-03-05",
   title: "Fishing Licence NZ 2027: Who Needs One, What It Costs and Where to Camp",
   description: "You need no licence to fish the sea in New Zealand. For trout and salmon it is $25 a day for residents and $39 for visitors, and Taupō has its own. Rules and camps by the water.",
   category: "Rules & safety",

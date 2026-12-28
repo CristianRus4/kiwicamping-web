@@ -46,22 +46,25 @@ import campervanBreakdownRoadsideAssistanceNewZealand, { faq as faqCampervanBrea
 import bringingMedicinesNewZealandPharmacy, { faq as faqBringingMedicinesNewZealandPharmacy } from "@/lib/content/gaps-bringing-medicines-new-zealand-pharmacy";
 import lostStolenPassportTheftCampingNewZealand, { faq as faqLostStolenPassportTheftCampingNewZealand } from "@/lib/content/gaps-lost-stolen-passport-theft-camping-new-zealand";
 import emergencyNumbersNewZealand, { faq as faqEmergencyNumbersNewZealand } from "@/lib/content/gaps-emergency-numbers-new-zealand";
+import campingOrewaHibiscusCoast, { faq as faqCampingOrewaHibiscusCoast } from "@/lib/content/gaps-camping-orewa-hibiscus-coast";
+import campingInWaihiBeach, { faq as faqCampingInWaihiBeach } from "@/lib/content/gaps-camping-in-waihi-beach";
+import campingWaipuMangawhai, { faq as faqCampingWaipuMangawhai } from "@/lib/content/gaps-camping-waipu-mangawhai";
+import campingOhopeWhakatane, { faq as faqCampingOhopeWhakatane } from "@/lib/content/gaps-camping-ohope-whakatane";
+import campingInNewPlymouth, { faq as faqCampingInNewPlymouth } from "@/lib/content/gaps-camping-in-new-plymouth";
+import campingPictonBlenheim, { faq as faqCampingPictonBlenheim } from "@/lib/content/gaps-camping-picton-blenheim";
+import campingHokitikaGreymouth, { faq as faqCampingHokitikaGreymouth } from "@/lib/content/gaps-camping-hokitika-greymouth";
+import campingOamaruTimaruMoeraki, { faq as faqCampingOamaruTimaruMoeraki } from "@/lib/content/gaps-camping-oamaru-timaru-moeraki";
+import campingCromwellAlexandraClyde, { faq as faqCampingCromwellAlexandraClyde } from "@/lib/content/gaps-camping-cromwell-alexandra-clyde";
+import campingInHanmerSprings, { faq as faqCampingInHanmerSprings } from "@/lib/content/gaps-camping-in-hanmer-springs";
+import campingInvercargillBluff, { faq as faqCampingInvercargillBluff } from "@/lib/content/gaps-camping-invercargill-bluff";
+import campingPalmerstonNorthManawatu, { faq as faqCampingPalmerstonNorthManawatu } from "@/lib/content/gaps-camping-palmerston-north-manawatu";
 
 const withFaq = (item: Article, faq: Article["faq"]): Article => ({ ...item, faq: item.faq ?? faq });
 
 /**
- * Guides added from the gaps research of 22 December 2026, in publishing order:
- * New Zealand in January to March 2027 (9 Jan), hot pools and hot springs for campers (10 Jan),
- * camping in Tauranga, Mount Maunganui and Papamoa (11 Jan), camping in Wānaka (12 Jan),
- * camping in Rotorua (13 Jan), camping in Raglan (14 Jan), the best beach campsites (15 Jan),
- * camping in Napier and Hawke's Bay (16 Jan), camping in Gisborne (17 Jan), camping in Nelson (18 Jan),
- * the Tekapo to Queenstown drive (19 Jan), camping in Whangārei (21 Jan), camping in Twizel (22 Jan),
- * camping in Te Anau (23 Jan), camping in Dunedin (24 Jan), then the drives from Rotorua to Taupō (25 Jan),
- * Te Anau to Milford Sound (26 Jan), Queenstown to Te Anau (27 Jan), Tekapo to Wānaka (28 Jan)
- * and Rotorua to Wellington (29 Jan), then the Queen Charlotte Track (30 Jan), fishing licences (31 Jan), car hire (1 Feb), eSIMs, SIM cards and coverage (2 Feb), holiday park cabins (3 Feb), the Otago Central Rail Trail (4 Feb), the Queenstown to Invercargill drive (5 Feb), Lord of the Rings locations (6 Feb), New Zealand and Australia in one trip (7 Feb) and travel without a car (8 Feb),
- * farm stays (9 Feb), rooftop tents (10 Feb),
- * the Auckland to Hamilton drive (11 Feb) and October and November (12 Feb),
- * then insurance, accidents and medical costs (14 to 25 Feb; travel insurance, hospital and ambulance on 2, 3 and 8 Jan).
+ * Guides added from the gaps research of 22 December 2026, then insurance, accidents and medical costs
+ * (26 December) and the town guides (28 December). Each guide's `publishAt` is its opening day; the list
+ * of days is in docs/growth/publish-schedule.md.
  */
 export const gapsArticles: Article[] = [
   withFaq(janToMarch, faqJanToMarch),
@@ -111,4 +114,16 @@ export const gapsArticles: Article[] = [
   withFaq(bringingMedicinesNewZealandPharmacy, faqBringingMedicinesNewZealandPharmacy),
   withFaq(lostStolenPassportTheftCampingNewZealand, faqLostStolenPassportTheftCampingNewZealand),
   withFaq(emergencyNumbersNewZealand, faqEmergencyNumbersNewZealand),
+  withFaq(campingOrewaHibiscusCoast, faqCampingOrewaHibiscusCoast),
+  withFaq(campingInWaihiBeach, faqCampingInWaihiBeach),
+  withFaq(campingWaipuMangawhai, faqCampingWaipuMangawhai),
+  withFaq(campingOhopeWhakatane, faqCampingOhopeWhakatane),
+  withFaq(campingInNewPlymouth, faqCampingInNewPlymouth),
+  withFaq(campingPictonBlenheim, faqCampingPictonBlenheim),
+  withFaq(campingHokitikaGreymouth, faqCampingHokitikaGreymouth),
+  withFaq(campingOamaruTimaruMoeraki, faqCampingOamaruTimaruMoeraki),
+  withFaq(campingCromwellAlexandraClyde, faqCampingCromwellAlexandraClyde),
+  withFaq(campingInHanmerSprings, faqCampingInHanmerSprings),
+  withFaq(campingInvercargillBluff, faqCampingInvercargillBluff),
+  withFaq(campingPalmerstonNorthManawatu, faqCampingPalmerstonNorthManawatu),
 ];
