@@ -33,6 +33,7 @@ import { lakesWalksViewsArticles } from "@/lib/content/lakes-walks-views";
 import { wikiK1Articles } from "@/lib/content/wiki-k1";
 import type { Article, ArticleCategory } from "@/lib/article-model";
 import { assertPublishAt, isPublished, scheduleFixture } from "@/lib/publish";
+import { isMerged } from "@/lib/merged-guides";
 import { applyScreenFigures } from "@/lib/screen-figures";
 export type { Article, ArticleCategory, ArticleFigure, ArticleInput, ArticlePriceTable, ArticleSection, ArticleTable } from "@/lib/article-model";
 export { makeArticle, section, articleHref } from "@/lib/article-model";
@@ -121,9 +122,9 @@ for (const item of allArticles) {
 }
 
 /** The guides this build publishes: every guide whose publishAt, if it has one, has come (lib/publish.ts). */
-export const articles: Article[] = allArticles.filter((item) => isPublished(item));
-const scheduledSlugs = new Set(allArticles.filter((item) => !isPublished(item)).map((item) => item.slug));
-/** A guide that is written but not yet published, which nothing may link to or name. */
+export const articles: Article[] = allArticles.filter((item) => isPublished(item) && !isMerged(item.slug));
+const scheduledSlugs = new Set(allArticles.filter((item) => !isPublished(item) || isMerged(item.slug)).map((item) => item.slug));
+/** A guide that is written but not yet published, or merged into another (lib/merged-guides.ts), which nothing may link to or name. */
 export const isScheduled = (slug: string) => scheduledSlugs.has(slug);
 
 export const categories: ArticleCategory[] = ["Road trips", "Camping guides", "Rules & safety", "Trip planning", "Costs & budget", "App guides"];

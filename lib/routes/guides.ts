@@ -1,6 +1,7 @@
 import type { ExportRoute } from "@/lib/routes";
 import { localeRoot, routedLocales } from "@/lib/locales";
 import { isArticleTranslated, isTranslated, localeArticles } from "@/lib/localized";
+import { isHiddenTranslation } from "@/lib/hidden-translations";
 import { articleDates, translationDate } from "@/lib/article-dates";
 import { articleHref, articles, sitePath } from "@/lib/site";
 
@@ -15,6 +16,8 @@ export const guidePageKey = (slug: string) => `guide:${slug}`;
  * A legacy article keeps its English .html URL (/best-nz-camping-apps.html), which already ranks;
  * English /guides/<legacy-slug>/ never exists. Its translations live at /<segment>/guides/<slug>/
  * and share its page key, so hreflang pairs the two.
+ *
+ * A translation listed in lib/hidden-translations.json is served but not indexable.
  */
 export function guideRoutes(): ExportRoute[] {
   const english = articles.map((article) => ({
@@ -22,7 +25,7 @@ export function guideRoutes(): ExportRoute[] {
     pageKey: guidePageKey(article.slug), lastmod: articleDates(article.slug)?.modified,
   }));
   const localized = routedLocales.flatMap((locale) => localeArticles.filter(({ slug }) => isArticleTranslated(locale, slug)).map(({ slug }) => ({
-    path: sitePath(`${localeRoot(locale)}/guides/${slug}`), locale, kind: "guide" as const, indexable: isTranslated(locale),
+    path: sitePath(`${localeRoot(locale)}/guides/${slug}`), locale, kind: "guide" as const, indexable: isTranslated(locale) && !isHiddenTranslation(locale, slug),
     pageKey: guidePageKey(slug), lastmod: translationDate(slug, locale) ?? articleDates(slug)?.modified,
   })));
   return [...english, ...localized];

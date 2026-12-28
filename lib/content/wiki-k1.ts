@@ -36,6 +36,14 @@ export const wikiK1Articles: Article[] = [
           ["Choosing several filters", "Users say places match any of them", "Places must match all of them"],
         ],
       }),
+      s("How much WikiCamps NZ costs", [
+        "WikiCamps NZ is NZ$7.99, paid once, and WikiCamps says there are no subscriptions or hidden fees. It is priced per platform, so moving to a different kind of phone means buying it again.",
+        "Each country is its own app. Planning a trip that starts in Sydney and ends in Christchurch means buying WikiCamps Australia as well, and keeping two apps with two sets of saved places.",
+      ], ["NZ$7.99 once", "No subscription", "Each country is a separate app"]),
+      s("Does WikiCamps work offline?", [
+        "WikiCamps says its Offline Mode lets you use maps and up to three of your planned trips without signal. You download them first, while you're still connected.",
+        "The catch is the account. Many WikiCamps users say the app logs them out now and then, and the WikiCamps login needs signal to get back in. Being stuck at a sign-in screen in a valley with no coverage is the last thing you want.",
+      ], ["Download first", "Up to three planned trips", "Signing back in needs signal"]),
       s("No login, no ads, straight to the map", [
         "Open KiwiCamping and you are already looking at the map of New Zealand. There is no account to create, no password to remember and no code to wait for, so there is nothing to get stuck behind at a West Coast campsite.",
         "Pick a filter, tap a place to see its fees and facilities, and add it to your trip. That is the whole routine. There are no ads anywhere, and your saved places and trips sync privately through the iCloud already on your iPhone.",
@@ -122,6 +130,20 @@ export const wikiK1Articles: Article[] = [
         "Tap Share on a trip or a collection and choose Collaborate to invite your partner through iCloud. You both add stops, reorder them, tick them off and edit notes, and the changes appear within seconds, with no account and no login.",
         "Send copy makes a link anyone can open in a web browser to see the stops, dates and notes, which is ideal for family back home. Share as image turns the trip into a picture with the route, stops and nights, and a shared place opens straight in the app for friends who have it.",
       ], ["Collaborate: one trip, both phones", "Send copy opens in any browser", "Share as image"]),
+      s("How to switch and move your trip over", [
+        "When you switch from WikiCamps, moving a trip takes a few minutes. Open your WikiCamps trip or jot down its stops, then rebuild it in KiwiCamping with the steps below.",
+        "Start with the nights that are booked, such as DOC campsites in summer or a ferry crossing, and fill the gaps later. Every favourite spot can come with you: add it by name, type its address, or drop a pin on the map and add that to the trip.",
+      ], ["Add stops by name, address or pin", "Booked nights first", "Start at Home in one tap"], {
+        caption: "Moving a trip from WikiCamps to KiwiCamping.",
+        head: ["Step", "What to do"],
+        rows: [
+          ["1. Download", "Get KiwiCamping from the App Store; it opens straight to the map, with no account"],
+          ["2. Make a trip", "Create a trip and tap Start at Home"],
+          ["3. Add each stop", "Tap Add stop and search a place name, an address or one of your pins"],
+          ["4. Put them in order", "Drag the stops into the order you will drive and check each drive time"],
+          ["5. Add the details", "Set a date and notes on each stop and check the weather"],
+        ],
+      }),
       s("Why switchers pick KiwiCamping", [
         "It is the calmer way to camp in New Zealand: open it, find a spot, go. No ads, no account, DOC's own details, and a trip that two of you can plan at the same time.",
         "The You tab adds a little fun too, with a map that fills in the regions you have visited. KiwiCamping is free to download, with in-app purchases, and our verdict on whether WikiCamps NZ is worth it covers the price question in more detail.",

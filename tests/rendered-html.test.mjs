@@ -10,8 +10,8 @@ import { appStoreUrl, ctaPlacements } from "../lib/app-store.ts";
 import { isArticleTranslated, isStaticPageTranslated, isTranslated, publishedLocales } from "../lib/localized.ts";
 import { liveLocales, localeCodes, localeEntry } from "../lib/locales.ts";
 import { allArticles, articles, isScheduled } from "../lib/site.ts";
-import { isPublished } from "../lib/publish.ts";
 import { redirects } from "../lib/redirects.ts";
+import { isHiddenTranslation } from "../lib/hidden-translations.ts";
 import { screenFigures } from "../lib/screen-figures.ts";
 import { introCtaStrings } from "../lib/source-strings.ts";
 import { guideIntroCta, splitIntroCta } from "../lib/intro-cta.ts";
@@ -116,7 +116,7 @@ test("a published locale translates the whole interface",async()=>{
     assert.match(html,published?/name="robots" content="index/:/name="robots" content="noindex/,`${locale} robots meta must match its translation state`);
     if(published)for(const phrase of ["Download app","Explore the guides","Made for plans"])assert.ok(!html.includes(phrase),`${locale} leaked English chrome: ${phrase}`);
     // A guide is published, and indexable, once its translation is complete and the locale is live (docs/TRANSLATIONS.md).
-    const translatedGuide=isArticleTranslated(locale,"doc-hut-rules-etiquette")&&published;
+    const translatedGuide=isArticleTranslated(locale,"doc-hut-rules-etiquette")&&!isHiddenTranslation(locale,"doc-hut-rules-etiquette")&&published;
     if(translatedGuide)assert.match(await(await fetchPage(`/${locale}/guides/doc-hut-rules-etiquette`)).text(),/name="robots" content="index, follow/,`${locale} guide robots must match its translation state`);
     assert.equal(sitemap.includes(`/${locale}/guides/doc-hut-rules-etiquette/`),translatedGuide,`${locale} guide sitemap presence must match its translation state`);
   }
@@ -216,7 +216,7 @@ test("the top guides end their first paragraph with the app sentence and its int
     if(locale==="en")english.add(slug);
   }
   // A guide scheduled after the build date is not on any page yet, so its sentence cannot be either.
-  const dueSlugs=new Set(allArticles.filter((article)=>isPublished(article)).map((article)=>article.slug));
+  const dueSlugs=new Set(articles.map((article)=>article.slug));
   assert.deepEqual([...english].sort(),Object.keys(introCtaStrings).filter((slug)=>dueSlugs.has(slug)).sort(),"every published English guide with a sentence shows it");
 });
 
@@ -384,7 +384,7 @@ test("every ranking URL is still exported and names itself as canonical",async()
 test("a localised guide carries its language, its own date and localised breadcrumbs",async()=>{
   const { translationDate }=await import("../lib/article-dates.ts");
   const slug="doc-hut-rules-etiquette";
-  const locale=locales.find((code)=>isTranslated(code)&&isArticleTranslated(code,slug));
+  const locale=locales.find((code)=>isTranslated(code)&&isArticleTranslated(code,slug)&&!isHiddenTranslation(code,slug));
   assert.ok(locale,"some live locale translates the hut etiquette guide");
   const url=`https://campingapp.nz/${locale}/guides/${slug}/`;
   const html=(await pagesPromise).find((page)=>page.path===`/${locale}/guides/${slug}/`).html;
@@ -413,7 +413,7 @@ test("a translated legacy guide and its .html original list each other",async()=
     const url=`https://campingapp.nz/${locale}/guides/${slug}/`;
     const translated=isArticleTranslated(locale,slug);
     assert.equal(pages.has(url),translated,`${url} must be exported exactly when translated`);
-    const indexable=isTranslated(locale)&&translated;
+    const indexable=isTranslated(locale)&&translated&&!isHiddenTranslation(locale,slug);
     const listed=english.includes(`<link rel="alternate" hrefLang="${localeEntry(locale).hreflang[0]}" href="${url}"`);
     assert.equal(listed,indexable,`${legacy} must list ${url} as an alternate exactly when it is indexable`);
     if(indexable)assert.ok(pages.get(url).includes(`hrefLang="x-default" href="${legacy}"`),`${url} must name the .html original as x-default`);
@@ -425,7 +425,7 @@ test("guide links survive translation as data-guide markup",async()=>{
   // English renders exactly as before: marking the links and rendering the markup at the site root
   // gives the same HTML as linking the plain prose.
   for(const article of articles)for(const section of article.sections){
-    assert.deepEqual(markGuideLinks(section.body,article.slug).map((text)=>renderGuideLinks(text,"")),linkProse(section.body,article.slug),`${article.slug}: ${section.heading}`);
+    assert.deepEqual(markGuideLinks(section.body,article.slug).map((text)=>renderGuideLinks(text,"",article.slug)),linkProse(section.body,article.slug),`${article.slug}: ${section.heading}`);
   }
   assert.equal(renderGuideLinks('Mit <a data-guide="doc-hut-rules-etiquette">Hütten</a> & mehr',"/de"),'Mit <a href="/de/guides/doc-hut-rules-etiquette/">Hütten</a> &amp; mehr');
   assert.equal(renderGuideLinks('<a data-guide="no-such-guide">kein Ziel</a>',"/de"),"kein Ziel","an unknown slug keeps its words and loses the link");

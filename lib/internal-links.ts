@@ -1,4 +1,5 @@
 import { allArticles, articleHref, isScheduled, sitePath } from "@/lib/site";
+import { currentGuide } from "@/lib/merged-guides";
 import { routeAt } from "@/lib/routes";
 import { isSisterLink, sisterLinks } from "@/lib/sister-links";
 
@@ -300,8 +301,10 @@ export function linkProse(paragraphs: readonly string[], currentSlug: string, pr
   const spans = selectLinks(paragraphs, currentSlug, budget);
   return paragraphs.map((paragraph, index) => {
     const span = spans[index];
-    if (!span || isScheduled(span.slug)) return escapeHtml(paragraph);
-    return escapeHtml(paragraph.slice(0, span.start)) + `<a href="${guideHref(span.slug, prefix)}">${escapeHtml(paragraph.slice(span.start, span.end))}</a>` + escapeHtml(paragraph.slice(span.end));
+    // A link to a merged guide goes to its replacement, unless this is that guide.
+    const slug = span && currentGuide(span.slug);
+    if (!span || !slug || slug === currentSlug || isScheduled(slug)) return escapeHtml(paragraph);
+    return escapeHtml(paragraph.slice(0, span.start)) + `<a href="${guideHref(slug, prefix)}">${escapeHtml(paragraph.slice(span.start, span.end))}</a>` + escapeHtml(paragraph.slice(span.end));
   });
 }
 
@@ -333,17 +336,19 @@ export const stripGuideLinks = (text: string) => text.replace(guideMarkup, "$2")
  * `<a data-guide="slug">` naming a guide that exists (or an AussieCamps twin, lib/sister-links.ts), rewritten to that guide's URL under `root`
  * (the edition's home path from `localeRoot`, e.g. `/de`; "" for English, where a legacy guide
  * links to its .html URL), or to its English URL when that edition has not translated it. Any other tag is shown as text, never interpreted; a stray or unknown
- * link, or one to a guide not yet published, is reduced to its text.
+ * link, or one to a guide not yet published, is reduced to its text. A link to a merged guide goes to its
+ * replacement (lib/merged-guides.ts), or is text when `currentSlug` is that guide.
  */
-export function renderGuideLinks(text: string, root: string): string {
+export function renderGuideLinks(text: string, root: string, currentSlug = ""): string {
   const clean = (part: string) => escapeHtml(part.replace(/<\/?a\b[^>]*>/g, ""));
   let html = "";
   let last = 0;
   for (const match of text.matchAll(guideMarkup)) {
     html += clean(text.slice(last, match.index));
     const inner = clean(match[2]);
-    html += isSisterLink(match[1]) ? `<a href="${guideHref(match[1], root)}">${inner}</a>`
-      : bySlug.has(match[1]) && !isScheduled(match[1]) ? `<a href="${sitePath(guideHref(match[1], root))}">${inner}</a>` : inner;
+    const slug = currentGuide(match[1]);
+    html += isSisterLink(slug) ? `<a href="${guideHref(slug, root)}">${inner}</a>`
+      : bySlug.has(slug) && slug !== currentSlug && !isScheduled(slug) ? `<a href="${sitePath(guideHref(slug, root))}">${inner}</a>` : inner;
     last = match.index! + match[0].length;
   }
   return html + clean(text.slice(last));

@@ -35,7 +35,7 @@ export const sisterLinks: Readonly<Record<string, { pattern: RegExp; url: string
   "aussiecamps-best-fuel-price-apps-australia": { pattern: /\bAussieCamps guide to fuel price apps in Australia\b/, url: "https://aussiecamps.app/guides/best-fuel-price-apps-australia/" },
   "aussiecamps-mosquitoes-march-flies-camping-australia": { pattern: /\bAussieCamps guide to mosquitoes and march flies in Australia\b/, url: "https://aussiecamps.app/guides/mosquitoes-march-flies-camping-australia/" },
   "aussiecamps-campfires-camping-australia": { pattern: /\bAussieCamps guide to campfire rules in Australia\b/, url: "https://aussiecamps.app/guides/campfires-camping-australia/" },
-  "aussiecamps-driving-in-australia-overseas-licence": { pattern: /\bAussieCamps guide to driving on an overseas licence in Australia\b/, url: "https://aussiecamps.app/guides/driving-in-australia-overseas-licence/" },
+  "aussiecamps-driving-in-australia-overseas-licence": { pattern: /\bAussieCamps guide to driving on an overseas licence in Australia\b/, url: "https://aussiecamps.app/guides/overseas-driver-licence-australia-state-guide/" },
   "aussiecamps-best-dump-point-toilet-apps-australia": { pattern: /\bAussieCamps guide to dump point and toilet apps in Australia\b/, url: "https://aussiecamps.app/guides/best-dump-point-toilet-apps-australia/" },
   "aussiecamps-best-road-trip-planner-apps-australia": { pattern: /\bAussieCamps guide to road trip planner apps in Australia\b/, url: "https://aussiecamps.app/guides/best-road-trip-planner-apps-australia/" },
 };

@@ -14,7 +14,9 @@ import { startProdServer } from "vinext/server/prod-server";
 
 const contentDirectory = new URL("../lib/content/", import.meta.url);
 const sources = await Promise.all((await readdir(contentDirectory)).filter((name) => name.endsWith(".ts")).map((name) => readFile(new URL(name, contentDirectory), "utf8")));
-const entries = sources.flatMap((source) => [...source.matchAll(/slug:\s*"([^"]+)"(?:,\s*legacyPath:\s*"([^"]+)")?/g)].map((match) => ({ slug: match[1], legacyPath: match[2] })));
+/** Guides merged into another (lib/merged-guides.ts) are no longer published, and part of their text now lives in that guide. */
+const merged = new Set(Object.keys(JSON.parse(await readFile(new URL("../lib/merged-guides.json", import.meta.url), "utf8"))));
+const entries = sources.flatMap((source) => [...source.matchAll(/slug:\s*"([^"]+)"(?:,\s*legacyPath:\s*"([^"]+)")?/g)].map((match) => ({ slug: match[1], legacyPath: match[2] }))).filter((entry) => !merged.has(entry.slug));
 const routes = entries.map((entry) => entry.legacyPath ?? `/guides/${entry.slug}`);
 
 // Every guide written, scheduled ones included (lib/publish.ts): a far-future publish day renders them
