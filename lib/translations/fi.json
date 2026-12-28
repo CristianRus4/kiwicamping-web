@@ -379,7 +379,12 @@
     "doc-hut-cancellation-alerts-new-zealand": "Kun odotat vuoteen vapautumista, <a>KiwiCamping-sovellus</a> listaa varattavat ja ensimmäisenä tulevalle -majat ja leirintäalueet jokaisen Great Walkin lähellä maksuineen, jotta varayö on valmiina tallennettavaksi.",
     "rankers-vs-campermate": "Jos arvostelut ja varaukset on hoidettu ja haluat DOC:n leirintäalueet, majat ja polut yhdelle kartalle, jonka ympärille voi suunnitella, <a>KiwiCamping-sovellus</a> toimii kummankin rinnalla.",
     "hipcamp-vs-campable": "Maatila- ja viinitilayön väliin jääville julkisille leirintäalueille, majoille ja tyhjennyspisteille <a>KiwiCamping-sovellus</a> tuo ne yhdelle kartalle ja päivätyksi matkaksi.",
-    "kiwi-camp-new-zealand": "KiwiCamp-leirintäalueiden välisiä öitä varten <a>KiwiCamping-sovellus</a> tuo DOC:n leirintäalueet, lomapuistot ja vapaan leiriytymisen paikat yhdelle kartalle, kunkin maksuineen ja palveluineen."
+    "kiwi-camp-new-zealand": "KiwiCamp-leirintäalueiden välisiä öitä varten <a>KiwiCamping-sovellus</a> tuo DOC:n leirintäalueet, lomapuistot ja vapaan leiriytymisen paikat yhdelle kartalle, kunkin maksuineen ja palveluineen.",
+    "west-coast-south-island-road-trip": "Sade ratkaisee näiden seitsemän päivän järjestyksen, joten tarkista kunkin leirin sääennuste <a>KiwiCamping-sovelluksesta</a> ennen lähtöä.",
+    "south-island-two-week-road-trip": "Tallenna kaikki kolmetoista yötä yhdeksi matkaksi <a>KiwiCamping-sovellukseen</a>, niin näet pysähdysten väliset etäisyydet ja sään.",
+    "bay-of-islands-camping-week": "Katso saaren leirit, lomapuistot ja tuuliennuste samalta kartalta <a>KiwiCamping-sovelluksesta</a>.",
+    "arthurs-pass-camping-route": "Vertaa kuuden leirin maksuja, palveluja ja sääennusteita <a>KiwiCamping-sovelluksessa</a> ennen kuin kenttä katoaa.",
+    "christchurch-tekapo-aoraki-road-trip": "Katso <a>KiwiCamping-sovelluksesta</a>, kummalla puolella Lake Pūkakia taivas on selkeä, ja valitse sitten vuoripäiväsi."
   },
   "pages": {
     "support": {
@@ -1031,99 +1036,178 @@
       "priceTable": null
     },
     "bay-of-islands-camping-week": {
-      "title": "Bay of Islandsin leirintä: viikko Paihiasta Kerikeriin",
-      "description": "Viikko leirintää Bay of Islandsilla: saarilautat, suojaisat poukamat ja Paihian, Russellin ja Kerikerin historialliset kaupungit yhdestä tai kahdesta tukikohdasta.",
+      "title": "Leirintä Bay of Islandsilla: 7 päivän suunnitelma 2027",
+      "description": "Viikko leirillä Bay of Islandsilla: kolme yötä Paihiassa, kaksi Urupukapukan saarella ja kaksi Kerikerin pohjoispuolella, DOC:n maksut, lautat ja Waitangin hinnat.",
       "region": "Bay of Islands",
-      "imageAlt": "Veneitä tyynessä Bay of Islandsin poukamassa",
-      "intro": "Bay of Islands toimii parhaiten kahdesta tukikohdasta seitsemän eri leirin sijaan. Pidä ajoneuvo paikallaan muutaman päivän, käytä lauttoja ja veneitä veteen ja siirry sitten pohjoiseen Kerikerille ja hiljaisempiin lahtiin.",
+      "imageAlt": "Veneitä tyynessä poukamassa Bay of Islandsilla",
+      "intro": "Bay of Islandsin parhaat leirintäalueet ovat autottomalla saarella. Vietä kolme yötä lomapuistossa Paihian lähellä, lähde teltan kanssa kahdeksi yöksi Urupukapukan saarelle ja viimeistele kahdella yöllä Kerikerin pohjoispuolen rannoilla. Jos liikut matkailuautolla, jätä saariyöt väliin ja käy saarella päiväretkellä lautalla.",
       "sections": [
         {
-          "heading": "Valitse ensimmäinen tukikohta",
+          "heading": "Viikko yhdellä silmäyksellä",
           "body": [
-            "Paihia pitää lautat, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">ruokaostokset</a> ja retket kävelymatkan päässä, kun taas Russell tarjoaa pienemmän rantatunnelman päiväkävijöiden lähdettyä. Varmista pysäköinti ja myöhäisen saapumisen ehdot ennen niiden välillä valitsemista.",
-            "Käytä ensimmäinen aamu Waitangille ja varaa enemmän aikaa kuin pääkohteet antavat ymmärtää. Alue, museo ja maisema selittävät paljon enemmän, kun vierailua ei ole puristettu venelähtöjen väliin."
+            "Ajoa kertyy hyvin vähän, Whangāreista laskien koko viikossa noin 150 km. Toisesta viidenteen päivään auto voi seistä parkissa, kun lautat hoitavat liikkumisen.",
+            "Vaihda toisen ja kolmannen päivän järjestys, jos ennuste lupaa tuulta. Treaty Grounds sopii hyvin sateiseen tai tuuliseen päivään, veneretket eivät."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Ajo autolla ilman pysähdyksiä. OSRM-reititys OpenStreetMap-aineistolla, laskettu 28.12.2026, pyöristetty.",
+            "head": [
+              "Päivä",
+              "Ohjelma",
+              "Ajoaika",
+              "Yöpaikka"
+            ],
+            "rows": [
+              [
+                "1",
+                "Whangāreista Paihiaan, matkalla Kawiti Caves",
+                "70 km, 1 h 5 min",
+                "Paihia"
+              ],
+              [
+                "2",
+                "Waitangi Treaty Grounds",
+                "3 km, 5 min",
+                "Paihia"
+              ],
+              [
+                "3",
+                "Russell matkustajalautalla",
+                "0 km",
+                "Paihia"
+              ],
+              [
+                "4",
+                "Lautta Urupukapukan saarelle",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "5",
+                "Saaren polut ja uiminen",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "6",
+                "Takaisin Paihiaan, sitten Kerikeri ja Matauri Bay",
+                "59 km, 1 h 10 min",
+                "Matauri Bay"
+              ],
+              [
+                "7",
+                "Rantoja pitkin Tauranga Bayhin",
+                "21 km, 40 min",
+                "Tauranga Bay"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Anna veneen korvata tie",
+          "heading": "Kolme yötä Paihiassa",
           "body": [
-            "Purjehdus, melonta ja vesitaksit paljastavat, miksi tämä alue on lahti eikä näköalapaikkojen ketju. Tarkista merisää ja toimijan ehdot, pakkaa sitten aurinkosuoja ja lämmin kerros kirkkaana aamunakin.",
-            "Urupukapukalla ja muilla saarilla on suojelusääntöjä, jotka suojaavat villieläimiä. Puhdista varusteet, vie roskat pois ja käytä vain yöpymisille tunnistettuja leiripaikkoja ja varustusta."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kerikeri ja pohjoiset lahdet",
-          "body": [
-            "Siirry Kerikerille ruokaa, hedelmätarhoja, historiallisia paikkoja ja helpompaa pääsyä Matauri Bayhin tai Whangaroalle varten. Kesävaraukset ja paikallinen tieliikenne voivat tehdä spontaanista rannikkoyöstä vaikean.",
-            "Jätä yksi päivä määräämättä. Tuuli voi siirtää venematkan, sade voi suosia metsäkävelyä, ja joustava suunnitelma antaa viikon parhaalle lahdelle tilaa muuttua toiseksi vierailuksi."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Vedelle pääseminen on pointti",
-          "body": [
-            "Bay of Islands on merellinen kohde ja kokonaan maalla vietetty viikko ohittaa suurimman osan siitä. Vaihtoehdot ulottuvat Paihian ja Russellin väliseltä matkustajalautalta, joka kestää minuutteja ja maksaa vähän, kokopäiväisiin purjehdus-, delfiini- ja Hole in the Rock -retkiin.",
-            "Varaa säästä riippuvat retket aikaisin oleskelusi aikana eikä myöhään. Siten peruutettu päivä voidaan siirtää viikon sisällä sen sijaan, että siitä tulisi se, minkä menetit."
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">Vapaa leiriytyminen</a> on kielletty Paihiassa, joten varaa paikka lomapuistosta Paihiasta, Waitangista tai Haruru Fallsista. Tammikuussa varaa yöpaikka ennen kuin varaat veneen. Helmikuussa muista 6. päivän Waitangi Day, jolloin koko lahti täyttyy.",
+            "Jätä auto leiriin ja kävele laiturille. Kaikki vesillä liikkuva lähtee sieltä: Russellin lautta, saarilautta, delfiiniretket ja kajakit."
           ],
           "tips": [
-            "Varaa venematkat viikon alussa",
-            "Russellin lautta on halpa ja nopea",
-            "Jätä varapäivä säälle"
+            "Lomapuisto, ei tienvarsi",
+            "Laiturille kävellen",
+            "Ei 6.2. ilman varausta"
           ]
         },
         {
-          "heading": "Urupukapuka Islandin leirintä",
+          "heading": "Kaksi yötä Urupukapukan saarella",
           "body": [
-            "DOC ylläpitää leiripaikkoja Urupukapukalla, joille pääsee vesitaksilla Paihiasta tai Russellista. Se on aidosti erilainen kokemus kuin mantereen <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuisto</a>: ei ajoneuvoja, rajallinen varustus ja kannat kaiken sisään ja ulos roskat mukaan lukien.",
-            "Varaa paikka ja vene yhdessä ja tarkista paluuaikataulu huolellisesti, koska viimeinen taksi ei ole neuvoteltavissa. Ota enemmän vettä kuin luulet tarvitsevasi, koska saaren tarjonta on rajallinen ja käsittelemätöntä."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waitangi on sisäänpääsymaksun arvoinen",
-          "body": [
-            "Waitangi Treaty Grounds on maan historiallisesti tärkein yksittäinen paikka, ja opastettu retki ja kulttuuriesitys ovat se, mikä saa vierailun tuntumaan rakennusten yksin sijaan. Varaa puoli päivää ja ota opastettu vaihtoehto yksin vaeltamisen sijaan.",
-            "Täydemmän kuvan saamiseksi yhdistä se Russellin museoon ja Christ Churchiin, jossa on musketinluodin aiheuttamia vaurioita vuoden 1845 taisteluista. Nämä kaksi paikkaa yhdessä selittävät alueen paljon paremmin kuin kumpikaan yksin."
+            "DOC:lla on saarella kolme leirintäaluetta: Urupukapuka Bay, jossa on 55 telttapaikkaa, Cable Bay, jossa on 20, ja Sunset Bay, jossa on kaksi. Niille saa vain teltalla, enintään neljä henkeä paikkaa kohti, ja varaus on pakollinen. Urupukapuka Bay ja Cable Bay maksavat 18 $ aikuiselta ja 9 $ lapselta, ja Urupukapuka Bayn hinta nousee 20 ja 10 dollariin 26. joulukuuta ja 8. helmikuuta väliseksi ajaksi.",
+            "Saarella ei saa tehdä tulta eikä tuoda lemmikkejä, eikä siellä ole kauppaa, vain kahvila Otehei Bayssa, joten kanna ruokasi mukana suljetuissa rasioissa. Paihiasta kulkee lautta päivittäin huippukesällä, ja vesitaksit liikennöivät ympäri vuoden. Kysy, paljonko matkatavaraa ne ottavat. Urupukapuka Bay on 15 minuutin kävelymatkan päässä Otehei Bayn laiturista."
           ],
           "tips": [
-            "Ota opastettu retki, ei itseopastettu",
-            "Varaa puoli päivää Waitangille",
-            "Yhdistä Russelliin asiayhteyden vuoksi"
+            "Vain teltat, varaus pakollinen",
+            "Kaikki ruoka mukaan",
+            "Kysy matkatavaroista lautalla"
           ]
         },
         {
-          "heading": "Kesä täällä on aidosti vilkas",
+          "heading": "Waitangi: mitä lipulla saa",
           "body": [
-            "Tammikuu Paihiassa ja Russellissa tarkoittaa täysiä leirintäalueita, varattuja venematkoja ja lauttajonoja. Se on myös lämmin, tyyni ja täsmälleen silloin, kun vesi on parhaimmillaan, joten vaihtokauppa on todellinen eikä yksipuolinen.",
-            "Välikausi marraskuussa tai maaliskuussa antaa sinulle saman rannikon tilalla ja alhaisemmin hinnoin, vaikka vesi on viileämpää ja jotkin toimijat vähentävät aikatauluja. Tarkista, että haluamasi retki on edelleen käynnissä. Vuoden vilkkaimman yön osalta katso oppaamme <a data-guide=\"new-years-eve-summer-event-camping-new-zealand\">uudenvuodenaaton leirinnästä</a>."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Missä yöpyä lahden ympärillä",
-          "body": [
-            "Paihiassa on eniten majoitusta ja lautta Russelliin, mikä tekee siitä käytännöllisen tukikohdan viikolle ilman venettä. Se on myös vilkkain ja meluisin, erityisesti tammikuussa. Russell on hiljaisempi ja viehättävämpi mutta siellä on vähemmän leirintäalueita ja kaikki toimii lauttaaikataulun mukaan.",
-            "Kerikeri sijaitsee sisämaassa historiallisen Stone Storen ja Kemp Housen kanssa, hyvää ruokaa ja halvemmat paikat, ja se toimii hyvin pariksi yöksi, jos haluat tauon rantaviivalta. Se on noin kaksikymmentä minuuttia Paihiasta.",
-            "Vielä hiljaisempaa varten Matauri Bayn ja Tauranga Bayn leirintäalueet Bay of Islandsin pohjoispuolella antavat sinulle vertailukelpoisen rannikon murto-osalla liikenteestä, ja ne ovat helppo kiertotie matkalla pohjoiseen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Sadepäivän vaihtoehdot",
-          "body": [
-            "Northland saa runsaasti sadetta ja viikko täällä sisältää yleensä märän päivän. Waitangi Treaty Grounds, Kerikerin historialliset rakennukset ja Kawitin hehkumatoluolat lähellä Waiomiota toimivat kaikki säästä riippumatta.",
-            "Venematkat ovat se, mikä todennäköisimmin peruutetaan, mikä on peruste varata ne viikon alussa eikä säästää niitä loppuun."
+            "30. syyskuuta 2027 asti aikuisten lippu maksaa 78 $ ulkomaisilta kävijöiltä ja 39 $ Uudessa-Seelannissa asuvilta. 13-17-vuotiaat maksavat puolet, ja alle 13-vuotiaat pääsevät ilmaiseksi. Lippuun kuuluu opastettu kierros, kulttuuriesitys ja kaksi museota, ja se on voimassa kaksi päivää peräkkäin.",
+            "Käytä molemmat päivät. Mene aamupäivällä kierrokselle ja esitykseen ja palaa seuraavana päivänä aikaisin museoihin ja alueelle, kun siellä on vielä rauhallista."
           ],
           "tips": [
-            "Varaa venematkat viikon alussa",
-            "Waitangi ja Kerikeri toimivat sateessa"
+            "Voimassa kaksi päivää peräkkäin",
+            "Alle 13-vuotiaat ilmaiseksi",
+            "Ota todistus asuinpaikasta"
+          ]
+        },
+        {
+          "heading": "Russell autoa siirtämättä",
+          "body": [
+            "Matkustajalautta Paihiasta vie suoraan Russellin rantakadulle, ja kaupunki on niin pieni, että sen näkee jalan. Christ Church, Flagstaff Hill ja Long Beach täyttävät päivän.",
+            "Jos haluat leiriytyä sillä puolella, mene autolautalla Opuasta Okiatoon. Matka kestää kymmenen minuuttia. Yhdensuuntainen hinta on 19,80 $ alle 6 m:n ajoneuvolle, 33,80 $ 6-8 m:n ja 41,10 $ 8-10 m:n ajoneuvolle, matkustajat mukaan lukien."
+          ],
+          "tips": [
+            "Päiväretkelle matkustajalautta",
+            "Autolautta vain yöpyjälle"
+          ]
+        },
+        {
+          "heading": "Kerikeri ja pohjoisen rannat",
+          "body": [
+            "Kerikerissä on maan vanhin kivirakennus Stone Store, vesiputous ja viimeinen iso supermarket. Tee ostokset siellä ja aja sitten Matauri Bayhin. Rainbow Warriorin muistomerkki on niemellä rannan yläpuolella, ja näkymä Cavalli-saarille on kiipeämisen arvoinen.",
+            "Sekä Matauri Bayssa että Tauranga Bayssa on <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuisto</a> aivan hiekkarannalla. Viimeiset tieosuudet ovat kapeita ja jyrkkiä, joten saavu valoisalla. Tauranga Baysta voit jatkaa Cape Reingaan tai kääntyä takaisin etelään."
+          ],
+          "tips": [
+            "Ostokset Kerikerissä",
+            "Saavu valoisalla"
+          ]
+        },
+        {
+          "heading": "Suunnittele viikko KiwiCampingissa",
+          "body": [
+            "Kun avaat lahden KiwiCampingissa, näet <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuistot</a>, DOC:n alueet ja tyhjennyspisteet samalla kartalla sekä kunkin sääennusteen. Silloin on helppo päättää, mitkä päivät vietät saarella ja milloin käyt Waitangissa.",
+            "Tallenna ennen laivaan nousua sekä saaren leirintäalue että varapaikka mantereelta siltä varalta, että tuuli pysäyttää lautan. Sovellus on iPhonelle."
+          ],
+          "tips": [
+            "Valitse saaripäivät tuulen mukaan",
+            "Pidä varapaikka mantereella"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Voiko Bay of Islandsilla leiriytyä saarella?",
+          "Voi. DOC:lla on Urupukapukan saarella kolme telttaleirintäaluetta: Urupukapuka Bay, Cable Bay ja Sunset Bay. Varaus on pakollinen, ja ruoka pitää tuoda itse."
+        ],
+        [
+          "Voiko Urupukapukan saarelle mennä matkailuautolla?",
+          "Ei voi. Autolauttaa ei ole, ja leirintäalueille saa vain teltalla. Jätä auto Paihiaan ja lähde päiväretkelle tai teltan kanssa."
+        ],
+        [
+          "Montako päivää Bay of Islandsille tarvitaan?",
+          "Kolmessa päivässä ehtii Waitangiin, Russelliin ja yhdelle veneretkelle. Viikkoon mahtuu lisäksi kaksi yötä Urupukapukan saarella ja Kerikerin pohjoispuolen rannat."
+        ],
+        [
+          "Paljonko käynti Waitangi Treaty Groundsilla maksaa?",
+          "30. syyskuuta 2027 asti 78 $ ulkomaisilta aikuisilta ja 39 $ Uudessa-Seelannissa asuvilta. Alle 13-vuotiaat pääsevät ilmaiseksi, ja lippu on voimassa kaksi peräkkäistä päivää."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-aineistolla (laskettu 28.12.2026)"
+        },
+        {
+          "label": "DOC: Urupukapukan saari"
+        },
+        {
+          "label": "Waitangi Treaty Grounds: liput"
+        },
+        {
+          "label": "Northland Ferries: Bay of Islandsin autolautta"
+        },
+        {
+          "label": "Far North District Council: vastuullinen leiriytyminen"
+        }
+      ],
       "priceTable": null
     },
     "east-cape-road-trip": {
@@ -1614,195 +1698,480 @@
       "priceTable": null
     },
     "christchurch-tekapo-aoraki-road-trip": {
-      "title": "Christchurchista Lake Tekapolle ja Aorakille: 5 päivän road trip",
-      "description": "Canterburyn tasangot, turkoosit järvet ja vuoristosää klassisella sisämaan reitillä.",
+      "title": "Christchurchista Mount Cookille: 5 päivän leirintäreitti 2027",
+      "description": "Viisi päivää Christchurchista Tekapoon, Aoraki Mount Cookille ja Twizeliin: ajomatkat, leirit ilmaisesta 86 dollariin, Hooker Valleyn uusi silta ja pysäköintimaksut.",
       "region": "Mackenzie Country",
-      "imageAlt": "Tie kohti Aorakia Lake Pūkakin vieressä",
-      "intro": "Viisi päivää antaa Mackenzie Basinin hengittää. Matka on vahvimmillaan, kun Tekapo ja Aoraki saavat kumpikin kokonaisen päivän ja sää ratkaisee, mitkä kävelyt ja näköalapaikat kuuluvat aikatauluun.",
+      "imageAlt": "Aorakille vievä tie Lake Pūkakin vierellä",
+      "intro": "Viisi päivää on sopiva aika matkalle Christchurchista Tekapoon ja Aoraki Mount Cookille. Ajoa kertyy yhteensä noin 700 km, öitä on neljä, ja Hooker Valleyhin saat kaksi tilaisuutta osua selkeään päivään. Leiriytyminen kahdelta maksaa koko matkalta 144 dollarista noin 310 dollariin sen mukaan, paljonko haluat sähköä.",
       "sections": [
         {
-          "heading": "Ylitä Canterburyn tasangot",
+          "heading": "Viisi päivää, neljä yötä",
           "body": [
-            "Osta erikoisruoka, polttoaine ja varusteet Christchurchissa ja käytä sitten Geraldinea rennoksi ensimmäiseksi tauoksi. Voimakkaat luoteistuulet voivat vaikuttaa korkeasivuisiin ajoneuvoihin jo ennen kuin vuoret ilmestyvät.",
-            "Lake Tekapo täyttyy nopeasti huippusesonkeina. Varaa laillinen yöpymispaikka sen sijaan, että olettaisit tyhjän järvenrannan alueen sallivan leirinnän, ja suojele pimeän taivaan ympäristöä pitämällä valo matalana."
+            "Aja ylös Geraldinen ja Fairlien kautta, ole kaksi yötä vuoren juurella ja palaa Twizelin kautta. Jos toisen päivän ennuste on huono, vaihda se neljännen kanssa. Aoraki on usein pilvessä, vaikka Tekapossa paistaa aurinko.",
+            "Viimeisen päivän kotimatka on autolla lähes neljä tuntia ja matkailuautolla pidempi. Älä varaa lentoa sille iltapäivälle."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Ajo autolla ilman pysähdyksiä. OSRM-reititys OpenStreetMap-aineistolla, laskettu 28.12.2026, pyöristetty.",
+            "head": [
+              "Päivä",
+              "Reitti",
+              "Matka",
+              "Ajoaika",
+              "Yöpaikka"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Geraldine, Fairlie, Lake Tekapo",
+                "227 km",
+                "3 h 5 min",
+                "Tekapo"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Lake Pūkaki, Aoraki",
+                "107 km",
+                "1 h 25 min",
+                "White Horse Hill"
+              ],
+              [
+                "3",
+                "Hooker Valley ja Tasman Glacier",
+                "20 km",
+                "30 min",
+                "White Horse Hill"
+              ],
+              [
+                "4",
+                "Aoraki, Twizel, Lake Ruataniwha",
+                "66 km",
+                "55 min",
+                "Twizel"
+              ],
+              [
+                "5",
+                "Twizel, Lake Tekapo, Christchurch",
+                "283 km",
+                "3 h 50 min",
+                "Koti"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Tekapolta Aorakille",
+          "heading": "Reitin leirit ja niiden hinnat",
           "body": [
-            "Seuraa Lake Pūkakia pohjoiseen vasta tarkistettuasi Aorakin tien ja puiston varoitukset. Näkymä houkuttelee tiheisiin pysähdyksiin, mutta käytä muodostettuja levähdyspaikkoja ja pidä ajokaistat vapaina.",
-            "Aorakin sää muuttuu nopeasti ja suositut kävelyt voivat sulkeutua tuulen, lumivyöryn tai tulvariskin vuoksi. Aloita aikaisin, kanna kerroksia ja valitse lyhyt laaksokävely, kun vuoristoennuste kääntyy."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Twizel ja paluu",
-          "body": [
-            "Twizel tarjoaa polttoainetta, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">ruokaostoksia</a> ja suojaisen vaihtoehdon altiille ylälaaksolle. Se on myös järkevä paikka lisätä toipumisyö pitkän vaelluksen jälkeen.",
-            "Palaa Fairlien kautta tai jatka kohti Wānakaa vain realistisella <a data-guide=\"new-zealand-driving-day-planner\">ajopäivällä</a>. Maisema ei tee väsymyksestä, sivutuulesta tai vuokran palautusajoista vähemmän todellisia."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mackenzie on pimeän taivaan suojelualue",
-          "body": [
-            "Aoraki Mackenzie International Dark Sky Reserve kattaa Tekapon, Twizelin ja Aorakin alueen, ja yötaivas täällä on maailman parhaita saavutettavissa olevia. Valaistusta rajoitetaan koko suojelualueella, minkä vuoksi tähdet ovat niin hyvät kuin ovat.",
-            "Käytä punaista taskulamppua, pidä ajoneuvon ajovalot pois, kun voit, ja anna silmillesi kaksikymmentä minuuttia mukautua kunnolla. Puhelimen näyttö täydellä kirkkaudella kumoaa sen kaikille ympärillä."
+            "White Horse Hill on leiri, jonka ympärille matka kannattaa rakentaa, koska Hooker Valley Track alkaa leirintäalueelta. Varaus on pakollinen, ja alue on usein täynnä, etenkin joulusta helmikuun puoliväliin. Siellä ei ole sähköä, eikä tulta tai koiria sallita mihinkään aikaan vuodesta.",
+            "Jos se on täynnä, 20 minuutin päässä laaksossa alempana on Glentanner, jossa on sähkö ja suihkut. <a data-guide=\"freedom-camping-new-zealand-guide\">Vapaa leiriytyminen</a> on kielletty Tekapon taajamassa."
           ],
           "tips": [
-            "Käytä punaista taskulamppua yöllä",
-            "Kaksikymmentä minuuttia silmien mukautumiseen",
-            "Valaistusta rajoitetaan syystä"
+            "Varaa White Horse Hill ensin",
+            "Varalla Glentanner",
+            "Säästä: Lake Poaka"
+          ],
+          "table": {
+            "caption": "Hinta kahdelta aikuiselta yöltä. Lomapuistot: varaussivujen hinnat tammikuulle 2027 tai lähtöhinnat, tarkistettu joulukuussa 2026. DOC: aikuisten maksut, tarkistettu 28.12.2026.",
+            "head": [
+              "Leiri",
+              "Ei sähköä",
+              "Sähköpaikka",
+              "Koirat"
+            ],
+            "rows": [
+              [
+                "Lakes Edge, Tekapo",
+                "Alk. 64 $",
+                "Alk. 76 $",
+                "Kysy puistosta"
+              ],
+              [
+                "White Horse Hill, Aoraki (DOC)",
+                "40 $",
+                "Ei ole",
+                "Ei"
+              ],
+              [
+                "Glentanner, Lake Pūkaki",
+                "Alk. 74 $",
+                "Alk. 86 $",
+                "Kysy puistosta"
+              ],
+              [
+                "Twizel Holiday Park",
+                "50 $",
+                "60 $",
+                "Kysy puistosta"
+              ],
+              [
+                "Lake Ruataniwha, Twizel",
+                "Alk. 48 $",
+                "55 $",
+                "Kyllä"
+              ],
+              [
+                "Lake Middleton, Ōhau (DOC)",
+                "20 $",
+                "Ei ole",
+                "Hihnassa"
+              ],
+              [
+                "Lake Poaka, Twizel (DOC)",
+                "Ilmainen",
+                "Ei ole",
+                "Ei"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hooker Valley Track ja sen uusi silta",
+          "body": [
+            "Heinäkuussa 2026 avattiin 189 metrin riippusilta vanhan toisen sillan tilalle. DOC:n mukaan se on Uuden-Seelannin pisin, ja koko polku Hooker Lakelle on taas auki. Varaa noin kolme tuntia 10 km:n edestakaiseen matkaan lähes tasaisessa maastossa.",
+            "Se on puiston vilkkain kävelyreitti marraskuusta huhtikuuhun. Lähde ennen yhdeksää tai neljän jälkeen. Jos aikaa on vähän, käänny takaisin ensimmäiseltä sillalta, joka on 15 minuutin päässä parkkipaikalta."
+          ],
+          "tips": [
+            "1. silta: 15 min",
+            "2. silta: 45 min",
+            "Hooker Lake: 1 h 30 min"
           ]
         },
         {
-          "heading": "Tekapo on kaunis ja äärimmäisen vilkas",
+          "heading": "Mitä pysäköinti nyt maksaa",
           "body": [
-            "Church of the Good Shepherd on yksi maan eniten valokuvatuista rakennuksista ja linja-autoliikenne heijastaa sitä. Aikainen aamu ja myöhäinen ilta ovat ainoat ajat, jolloin se tuntuu valokuvien paikalta.",
-            "Se on myös toimiva kirkko eikä muistomerkki, ja jumalanpalvelukset ovat etusijalla valokuvaukseen nähden. Järvenrannan lupiinit ovat muuten haitallinen rikkaruoho eivätkä alkuperäinen piirre, vaikka ne näyttäisivät kuinka hyviltä marraskuussa."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Aorakin sää ja Hooker Valley",
-          "body": [
-            "Hooker Valley Track on puiston erottuva lyhyt kävely: kolme tuntia edestakaisin, suurelta osin tasainen, kolme riippusiltaa ja jäätikköjärvi päässä vuori yläpuolellaan. Se on useimmille saavutettavissa ja kannattaa ajoittaa aikaiseen valoon.",
-            "Kylän sää ei ole laakson sää, ja tuuli virtaa kovaa sen läpi. Ota tuulenpitävä kerros lämpimänäkin päivänä ja tarkista ennuste kävijäkeskuksessa Twizelin kaupunkiennusteen varassa olemisen sijaan."
+            "White Horse Hillin parkkipaikka maksaa 2,50 $ puolelta tunnilta tai 25 $ päivältä, vain kortilla, ja 20 minuuttia on ilmaista. Leiriytyjät pysäköivät leirintäalueelle eivätkä maksa. Tasman Glacierin parkkipaikka on maksanut 14.12.2026 alkaen 2,50 $ puolelta tunnilta tai 20 $ päivältä.",
+            "Sieltä on yli 300 porrasta ja noin 15 minuuttia näköalapaikalle, josta näkyy jää ja sen järvi. Jos leiriydyt White Horse Hillissä, tämä on ainoa pysäköinti, josta maksat."
           ],
           "tips": [
-            "Hooker Valley on kolme tuntia edestakaisin",
-            "Tuuli virtaa kovaa laakson läpi",
-            "Tarkista ennusteet kävijäkeskuksessa"
+            "Pankkikortti, ei käteistä",
+            "Leiriytyjälle ilmainen pysäköinti leirissä"
           ]
         },
         {
-          "heading": "Majoitus on keskittynyttä ja varataan loppuun",
+          "heading": "Polttoaine, ruoka ja tuuli",
           "body": [
-            "Aorakin kylässä on rajallisesti vuoteita ja White Horse Hillin <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leiripaikka</a> täyttyy päivittäin kesällä. Twizelissä ja Lake Pukakilla on enemmän vaihtoehtoja ja ne ovat kohtuullisen ajomatkan päässä, mikä tekee niistä käytännöllisen tukikohdan useimmille matkaajille.",
-            "Varaa etukäteen kesällä poikkeuksetta ja huomaa, ettei kylässä ole supermarkettia. Täydennä Twizelissä tai Fairliessa ennen laaksoon ylös menoa."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Geraldine, Fairlie ja lähestyminen",
-          "body": [
-            "Sisämaan reitti Geraldinen ja Fairlien kautta on vakiolähestymistie ja molemmat kaupungit ovat pysähtymisen arvoisia tarvikkeiden vuoksi, Fairlie ollessa viimeinen käytännöllinen täydennys ennen Tekapoa. Nousu Burkes Passin yli merkitsee siirtymää Mackenzieen ja maiseman muutos on äkillinen.",
-            "Lake Pukakin näköalapaikka matkalla Aorakille antaa klassisen näkymän järven yli vuorelle, ja väri on aidosti yhtä epäluonnollinen kuin valokuvat antavat ymmärtää, aiheuttajana suspendoitunut jäätikköjauho. Aikainen aamu on tyynin ja heijastukset parhaat ennen kuin tuuli nousee.",
-            "Tie Aorakin kylään on umpikuja, 55 kilometriä kumpaankin suuntaan valtatieltä. Sisällytä paluu päivään sen sijaan, että kohtelisit sitä pysäkkinä matkalla jonnekin, koska läpikulkureittiä ei ole."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kuumat altaat ja sadepäivän vaihtoehto",
-          "body": [
-            "Tekapo Springs ja Omaramassa olevat altaat antavat jotakin tekemistä, kun sää sulkeutuu, mikä Mackenziella tapahtuu vähäisellä varoituksella. Molemmat ovat helposti tavoitettavissa pääreitiltä.",
-            "Mount Johnin observatorion retket riippuvat säästä ja varataan loppuun. Jos ennuste on selkeä ensimmäisenä yönäsi, ota se silloin sen sijaan, että säästäisit sitä."
+            "Tankkaa Tekapossa tai Twizelissä. Aoraki Mount Cook Villagessa ei saa polttoainetta, ja kauppa on pieni. Fairlie ja Geraldine ovat hyviä paikkoja lounaalle ja piiraille menomatkalla.",
+            "Luoteistuuli on täällä todellinen vaara. Se voi puhaltaa rajuina puuskina Lake Pūkakin varrella kirkkaaltakin taivaalta, joten kelaa markiisi sisään ennen nukkumaanmenoa ja pidä ovesta kiinni, kun avaat sen. Talvella State Highway 80 on aamuisin jäinen."
           ],
           "tips": [
-            "Ota selkeä yö, kun saat sen",
-            "Kuumat altaat kattavat huonon sään päivän"
+            "Tankkaa Tekapossa tai Twizelissä",
+            "Markiisi sisään yöksi"
+          ]
+        },
+        {
+          "heading": "Kaksi selkeää tähtiyötä",
+          "body": [
+            "Tekapo, Twizel ja Aoraki ovat pimeän taivaan suojelualueella. Taivas on pimein uudenkuun aikaan, ja White Horse Hill on tähtien katseluun Tekapoa parempi, koska vieressä ei ole kaupunkia.",
+            "Talvella yöt ovat pidempiä ja kylmempiä: Twizelissä heinäkuun keskimääräinen alin lämpötila on -3 °C, tammikuussa 9 °C. Ota lämmin makuupussi kesälläkin."
+          ],
+          "tips": [
+            "Ajoita uudenkuun mukaan",
+            "Punainen valo, ei valkoista"
+          ]
+        },
+        {
+          "heading": "Suunnittele viisi päivää KiwiCampingissa",
+          "body": [
+            "Lisää White Horse Hill, Glentanner ja Twizel matkaan KiwiCampingissa ja vertaa niiden sääennusteita. Niistä näet, mikä päivä kannattaa omistaa vuorelle.",
+            "Sovelluksessa maksut ja palvelut näkyvät myös silloin, kun kenttä katoaa Lake Pūkakin varrella. Se on iPhonelle."
+          ],
+          "tips": [
+            "Vertaa ennusteita ja valitse päivä",
+            "Tallenna Glentanner varalle"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Montako päivää Tekapoon ja Mount Cookille tarvitaan?",
+          "Christchurchista viisi päivää on leppoisa aikataulu: yksi yö Tekapossa, kaksi Aorakissa ja yksi Twizelissä. Kolme päivää riittää, jos jätät pois Twizelin ja toisen vuoristoyön."
+        ],
+        [
+          "Voiko Mount Cookilla leiriytyä?",
+          "Voi, DOC:n White Horse Hillin leirintäalueella, josta Hooker Valley Track alkaa. Se maksaa 20 $ aikuiselta ja 10 $ lapselta, ja varaus on pakollinen."
+        ],
+        [
+          "Onko Hooker Valley Track auki?",
+          "On. Koko polku Hooker Lakelle avattiin uudelleen heinäkuussa 2026, kun uusi 189 metrin silta valmistui. Tarkista DOC:n tiedotteet ennen lähtöä, sillä tuuli ja lumi voivat sulkea polun."
+        ],
+        [
+          "Onko Mount Cookilla maksullinen pysäköinti?",
+          "On. White Horse Hillissä se maksaa 2,50 $ puolelta tunnilta tai 25 $ päivältä, ja 20 minuuttia on ilmaista. Paikan varanneet leiriytyjät voivat pysäköidä leirintäalueelle maksutta."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-aineistolla (laskettu 28.12.2026)"
+        },
+        {
+          "label": "DOC: Hooker Valley Track"
+        },
+        {
+          "label": "DOC: White Horse Hill Campground"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapo"
+        },
+        {
+          "label": "Glentanner Park Centre"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Mackenzie District Council: leiriytyminen"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "west-coast-south-island-road-trip": {
-      "title": "Etelä-saaren West Coastin leirintäretki",
-      "description": "Sademetsää, kalkkikiveä, jäätiköitä ja Tasmanmeri Westportista Haastiin.",
+      "title": "West Coast Eteläsaarella: 7 päivän automatkan leirintäreitti 2027",
+      "description": "7 päivän automatka West Coastilla Westportista Wānakaan: päivittäiset ajoajat, DOC:n leirintäalueet ja maksut, jäätikkökävelyt, tankkausvälit ja sadepäivät.",
       "region": "West Coast",
-      "imageAlt": "Sademetsä kohtaa Tasmanmeren West Coastilla",
-      "intro": "West Coast on matka sään läpi eikä nähtävyyksien tarkistuslista. Kuusi tai seitsemän päivää antaa sateelle liikkumavaraa, estää jäätikkölaaksoja muuttumasta kiireisiksi pysähdyksiksi ja sijoittaa jokaisen pitkän osuuden päivänvaloon.",
+      "imageAlt": "Sademetsä kohtaa Tasmaninmeren West Coastilla",
+      "intro": "Westportista Wānakaan West Coastia pitkin on noin 560 km ja alle kahdeksan tuntia ratissa, joten viikon matkalla suurin osa jokaisesta päivästä jää kävelyyn. Alla olevassa suunnitelmassa mikään ajomatka ei ylitä kahta ja puolta tuntia, kaksi yötä vietetään järven rannalla Hokitikan lähellä ja jäätiköillä on yksi varapäivä, koska sade vie sellaisen varmasti.",
       "sections": [
         {
-          "heading": "Westportista Hokitikaan",
+          "heading": "Seitsemän päivää yhdellä silmäyksellä",
           "body": [
-            "Tarkista Buller Gorge ja rannikon valtatie ennen lähtöä ja pysähdy sitten Punakaikilla vuoroveden ja aallokon mukaan eikä kiinteän minuutin. Puhallusaukot ovat luonnonilmiöitä, eivät aikataulutettuja esityksiä.",
-            "Hokitika on ensimmäinen vahva <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">täydennyspiste</a> ja hyvä paikka kuivattaa varusteita. Osta pounamua vain luotettavilta paikallisilta myyjiltä ja kohtele kulttuuritarinoita suuremmalla huolella kuin matkamuistolappua."
+            "Aloita Westportista, jos tulet Nelsonista tai Pictonista. Christchurchista tullessa ylitä Arthur's Pass ja liity reitille Hokitikassa toisena päivänä. Reitti toimii myös toisin päin Wānakasta alkaen.",
+            "Pisin osuus on kuudentena päivänä Fox Glacierilta Haast-joen yli Pleasant Flatille. Sen varrella on vähiten palveluja, joten aja se aikaisin ja täydellä tankilla."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Ajo autolla ilman pysähdyksiä. OSRM-reititys OpenStreetMap-aineistolla, laskettu 28.12.2026, pyöristetty. Matkailuautolla varaa enemmän aikaa.",
+            "head": [
+              "Päivä",
+              "Reitti",
+              "Matka",
+              "Ajoaika",
+              "Yöpaikka"
+            ],
+            "rows": [
+              [
+                "1",
+                "Westport, Punakaiki, Greymouth",
+                "101 km",
+                "1 h 20 min",
+                "Greymouth"
+              ],
+              [
+                "2",
+                "Greymouth, Hokitika, Lake Māhinapua",
+                "50 km",
+                "45 min",
+                "Lake Māhinapua"
+              ],
+              [
+                "3",
+                "Hokitika Gorge ja Lake Kaniere",
+                "116 km",
+                "1 h 50 min",
+                "Lake Māhinapua"
+              ],
+              [
+                "4",
+                "Lake Māhinapua, Franz Josef",
+                "124 km",
+                "1 h 40 min",
+                "Otto/MacDonalds"
+              ],
+              [
+                "5",
+                "Franz Josef, Fox Glacier, Lake Matheson",
+                "47 km",
+                "50 min",
+                "Fox Glacier"
+              ],
+              [
+                "6",
+                "Fox Glacier, Haast, Pleasant Flat",
+                "168 km",
+                "2 h 10 min",
+                "Pleasant Flat"
+              ],
+              [
+                "7",
+                "Pleasant Flat, Blue Pools, Wānaka",
+                "97 km",
+                "1 h 20 min",
+                "Wānaka"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Jäätikkömaa",
+          "heading": "Missä leiriytyä ja mitä se maksaa",
           "body": [
-            "Franz Josef ja Fox tarjoavat laaksokävelyjä, säästä riippuvia lentoja ja vilkasta lomamajoitusta. Nykyinen jäätikölle pääsy noudattaa merkittyjä polkuja ja sulkemisia; vanhat valokuvat eivät kerro, missä vierailijat voivat tänään turvallisesti seistä.",
-            "Pidä yksi varaamaton aktiviteettiikkuna, koska pilvet ja sade liikkuvat nopeasti. Märkä päivä voi silti sopia metsäkävelyille, kuumille altaille tai hitaalle ajolle, mutta älä koskaan ylitä estettä selkeämmän näkymän vuoksi."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Haast ja alppipoistuminen",
-          "body": [
-            "Etelään vievällä tiellä on kapeita siltoja, vesiputouksia ja hiekkakärpäsmaata. Pidä mukana karkotetta, sulje verkot aikaisin ja käytä osoitettuja pysäkkilahtia mutkissa pysähtymisen sijaan.",
-            "Tarkista ennen Haast Passin ylitystä lumi, sortumat ja sulkemiset. Tankkaa Haastissa tai Foxissa ja saavu Wānakaan ennen pimeää, koska viimeiset järvenrannan mutkat vaativat täyttä huomiota."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Sade on olosuhde, ei poikkeus",
-          "body": [
-            "Osa West Coastista saa yli viisi metriä sadetta vuodessa, ja Fox ja Franz Josef sijaitsevat missä tahansa asutun maan märimpiä seutuja. Matka, joka on suunniteltu sateen välttämisen ympärille, epäonnistuu; matka, joka on suunniteltu matkustamisen ympärille sateessa, toimii hyvin.",
-            "Pakkaa sen mukaan kunnolla: aidosti vedenpitävä kuorivaate, kuivapussit kaikelle tärkeälle, vara-sukat ja jossain ajoneuvossa paikka kuivattaa tavaroita. Palkintona ovat lähes tyhjät leirintäpaikat ja sademetsä, joka näyttää siltä kuin näyttää sään vuoksi."
+            "Tällä reitillä yövytään enimmäkseen <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leirintäalueilla</a>. Niillä on käymälät mutta ei sähköä, joten suunnittele suihkuja ja lataamista varten yö lomapuistossa Greymouthissa tai jäätiköillä. Otto/MacDonalds ja Lake Paringa on varattava etukäteen, ja molemmat ovat pieniä.",
+            "Fox Glacierin lähellä olevalla Gillespies Beachilla on kahdeksan paikkaa, ja DOC:n mukaan sinne vievä tie ei sovi matkailuautoille eikä asuntovaunuille. Ota teltta ja henkilöauto tai yövy kylässä."
           ],
           "tips": [
-            "Suunnittele matkustavasi sateessa, älä välttämään sitä",
-            "Kuivapussit kaikelle tärkeälle",
-            "Tyhjät leirintäpaikat ovat palkinto"
+            "Varaa Otto/MacDonalds ensin",
+            "Yksi sähköyö matkan puoliväliin",
+            "Gillespies Beach on teltoille"
+          ],
+          "table": {
+            "caption": "DOC:n maksut henkilöä kohti yöltä, tarkistettu 28.12.2026, pohjoisesta etelään.",
+            "head": [
+              "Leirintäalue",
+              "Aikuinen",
+              "Lapsi",
+              "Paikkoja"
+            ],
+            "rows": [
+              [
+                "Lyell, Buller Gorge",
+                "18 $",
+                "9 $",
+                "18"
+              ],
+              [
+                "Lake Māhinapua",
+                "18 $",
+                "9 $",
+                "100"
+              ],
+              [
+                "Hans Bay, Lake Kaniere",
+                "15 $",
+                "7,50 $",
+                "40"
+              ],
+              [
+                "Lake Ianthe",
+                "10 $",
+                "5 $",
+                "12"
+              ],
+              [
+                "Otto/MacDonalds",
+                "18 $",
+                "9 $",
+                "20"
+              ],
+              [
+                "Gillespies Beach",
+                "18–20 $",
+                "9–10 $",
+                "8"
+              ],
+              [
+                "Lake Paringa",
+                "18 $",
+                "9 $",
+                "12"
+              ],
+              [
+                "Pleasant Flat",
+                "15 $",
+                "7,50 $",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Punakaiki: vuorovesi, maininki ja maksullinen pysäköinti",
+          "body": [
+            "Pancake Rocksin puhallusaukot tarvitsevat nousuveden ja länsimaininkia. Katso Westportin vuorovesitaulukko ja ajoita sen mukaan 45 minuutin ajomatka perille. Tyynellä laskuvedellä kalliot ovat silti kävelyn arvoiset, mutta mitään ei puhalla.",
+            "DOC perii nyt pysäköintimaksun: 2,50 $ puolelta tunnilta tai 20 $ päivältä, vain kortilla, ensimmäiset kymmenen minuuttia ilmaiseksi. Punakaikissa ei ole huoltoasemaa, joten tankkaa Westportissa tai Greymouthissa."
+          ],
+          "tips": [
+            "Saavu nousuveden aikaan",
+            "Pankkikortti pysäköintiin",
+            "Ei polttoainetta Punakaikissa"
           ]
         },
         {
-          "heading": "Hiekkakärpäset eivät ole liioittelua",
+          "heading": "Jäätikköseutu ilman vanhojen kuvien odotuksia",
           "body": [
-            "West Coastin <a data-guide=\"sandflies-new-zealand-camping\">hiekkakärpäset</a> ovat säälimättömiä aamunkoitteessa ja hämärässä, veden lähellä ja tyynissä oloissa. Ne löytävät jokaisen raon teltan verkosta ja puremat kutisevat päiviä. Tämä yksittäinen tekijä pilaa useamman West Coastin matkan kuin sade.",
-            "Pidä mukana vahvaa karkotetta ja levitä se ennen ajoneuvosta poistumista eikä sen jälkeen. Peitä nilkat ja ranteet illalla, tarkista teltan verkko ennen kotoa lähtöä ja pakkaa antihistamiinivoidetta, koska tulet haluamaan sitä."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Jäätiköt ovat vetäytyneet kauas",
-          "body": [
-            "Franz Josefilla ja Foxilla ei enää ole laaksonpohjan pääsyä jäälle, ja päätyseinä on reilusti kävelypolkujen päätepisteen takana. Laaksokävelyt kannattaa silti tehdä, mutta ainoa tapa päästä jäälle on helikopteri, mikä on kallista ja säästä riippuvaa.",
-            "Varaa heli-vaellus aikaisin oleskelun aikana, jotta säästä johtuvan peruutuksen voi siirtää. Jos se ei lennä, Franz Josefin laaksokävely ja Foxin jäätikön näköalapaikka antavat silti mittakaavan, ja Lake Matheson heijastuskävely on kiistatta parempi kokemus."
+            "Molemmat jäätiköt ovat vetäytyneet ylös laaksoihinsa. Franz Josefin polku päättyy näköalapaikalle laaksossa, koska joki on katkaissut polun sen jälkeen, ja tie voidaan sulkea rankkasateen jälkeen. Jäälle pääsee vain helikopterilla.",
+            "Varaa lento ensimmäiselle aamulle, niin peruutetun lennon voi siirtää seuraavaan päivään. Jos pilvet voittavat, kävele Lake Mathesonin ympäri: 4,4 km:n lenkki vie 1 h 30 min ja on kauneimmillaan aamunkoitteessa tai iltahämärässä. Franz Josefin parkkipaikalla on samat maksut kuin Punakaikissa."
           ],
           "tips": [
-            "Ei enää laaksonpohjan pääsyä jäälle",
-            "Heli-vaellukset peruuntuvat usein sään vuoksi",
-            "Lake Matheson on luotettava vaihtoehto"
+            "Lennä heti ensimmäisenä aamuna",
+            "Lake Matheson aamunkoitteessa",
+            "Tarkista, että tie on auki"
           ]
         },
         {
-          "heading": "Polttoaine, ruoka ja Haastin aukko",
+          "heading": "Sade, joet ja mäkäräiset",
           "body": [
-            "Rannikolla on pitkiä välejä palveluiden välillä, ja Foxista Haastin kautta Wānakaan vievä osuus on se, jonka ympärille kannattaa suunnitella. Tankkaa ennen Haastia, pidä mukana ruokaa ja odota, ettei <a data-guide=\"kiwicamping-offline-data-guide\">kenttää</a> ole suuressa osassa sitä.",
-            "Punakaikilla, Hokitikassa ja Greymouthissa on kaikissa tarvikkeita ja ne ovat pysähdysten arvoisia sinänsä. Pancake Rocks on parhaimmillaan nousuvedellä aallokon kanssa, mikä kannattaa tarkistaa sen sijaan, että saapuisi pysähtyneen veden aikaan tyynenä päivänä."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Punakaiki, Hokitika ja pysäkit niiden välillä",
-          "body": [
-            "Pancake Rocks Punakaikilla on parhaimmillaan nousuvedellä länsiaallokon kanssa, jolloin puhallusaukot toimivat. Laskuvedellä tyynenä päivänä ne ovat yhä kiinnostavia mutta huomattavasti vähemmän dramaattisia, joten tarkista vuorovesi ennen pysähdyksen ajankohdan päättämistä.",
-            "Hokitika Gorgen vesi, noin puolen tunnin päässä kaupungista sisämaassa, on turkoosin värinen tavalla, joka näyttää valokuvissa manipuloidulta eikä ole. Se on lyhyt helppo kävely ja yksi rannikon parhaista hinta-laatusuhteen pysäkeistä.",
-            "Kaupunkien välillä rannikolla on sarja DOC:n paikkoja ja laguuneja, jotka palkitsevat suunnittelemattoman pysähdyksen. Lake Mahinapua, Lake Ianthe ja Ship Creek tarjoavat kaikki lyhyitä kävelyjä ja ovat paljon hiljaisempia kuin jäätikkökylät."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Whitebait, vihreäkivi ja paikalliset säännöt",
-          "body": [
-            "Whitebait-kausi kestää keväällä tiukoin säännöin menetelmästä ja paikasta, ja sitä pidetään täällä erittäin vakavana. Pounamu on laillisesti Ngai Tahun omistamaa, eikä vihreäkiven ottaminen joista ja rannoilta ole sallittua.",
-            "Osta pounamu sen sijaan lisensoidulta kaivertajalta, mikä tukee ihmisiä, joille se kuuluu, ja antaa sinulle paremman kappaleen kuin jokikivi."
+            "Jäätikkökylissä sataa vuodessa useita metrejä. Sade tulee rankkana ja lakkaa sitten. Pidä vuodevaatteet vedenpitävässä pussissa, leiriydy puron yläpuolelle äläkä sen viereen ja jätä yksi vapaa päivä ennen kotilentoa.",
+            "<a data-guide=\"sandflies-new-zealand-camping\">Mäkäräiset</a> purevat päivisin veden lähellä, ja tuuli tai pimeys pysäyttää ne. Laita karkotetta ennen kuin avaat oven. Rankkasateen jälkeen maanvyörymät voivat katkaista State Highway 6:n, eikä lyhyttä kiertotietä ole, joten lue NZTA:n Journey Planner joka aamu."
           ],
           "tips": [
-            "Älä ota vihreäkiveä joista",
-            "Osta pounamu lisensoidulta kaivertajalta"
+            "Kuivapussi vuodevaatteille",
+            "Karkote ennen ulos menoa",
+            "Tiedote tieoloista joka aamu"
+          ]
+        },
+        {
+          "heading": "Haast Passin yli Wānakaan",
+          "body": [
+            "Tankkaa Fox Glacierilla tai Haastissa. Puhelinverkko pätkii niiden välillä ja katoaa suureksi osaksi solaa. Pleasant Flat katkaisee ylityksen sopivasti: vuoria on molemmin puolin, ja Wānakaan on alle puolentoista tunnin matka.",
+            "Viimeisenä päivänä Blue Poolsin polku on taas auki: sillalle on noin 30 minuuttia suuntaansa, ja lähtöpaikka on 10 km Makarorasta pohjoiseen. Vesi muuttuu ruskeaksi rankkasateen jälkeen. DOC aikoo alkaa periä maksua sen parkkipaikasta tammikuussa 2027."
+          ],
+          "tips": [
+            "Täysi tankki ennen Haastia",
+            "Ylitä sola valoisalla",
+            "Blue Pools poutasäällä"
+          ]
+        },
+        {
+          "heading": "Suunnittele West Coast KiwiCampingissa",
+          "body": [
+            "Lisää seitsemän yötä matkaksi KiwiCampingiin ennen kuin lähdet Westportista tai Christchurchista. Sovellus näyttää pysähdysten väliset etäisyydet ja kunkin leirin sääennusteen, josta näet, kannattaako jäätikkö- ja järvipäivien järjestys vaihtaa.",
+            "Paikkojen tiedot voi lukea ilman verkkoyhteyttä, ja tällä tiellä olet usein ilman sitä. Sovellus on iPhonelle."
+          ],
+          "tips": [
+            "Vaihda päivät ennusteen mukaan",
+            "Tallenna sähköllinen varapaikka"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Montako päivää Eteläsaaren West Coastiin tarvitaan?",
+          "Westportista Wānakaan seitsemän päivää on leppoisa aikataulu, kun yövyt kaksi yötä Hokitikan lähellä ja kaksi jäätiköillä. Neljä päivää on vähimmäismäärä, jos jätät Westportin väliin ja aloitat Hokitikasta."
+        ],
+        [
+          "Kuinka pitkä on ajomatka Westportista Wānakaan?",
+          "Noin 560 km ja 7,5 tuntia ajoa ilman pysähdyksiä State Highway 6:ta pitkin Greymouthin, Hokitikan, Franz Josefin, Fox Glacierin ja Haastin kautta."
+        ],
+        [
+          "Voiko Franz Josef -jäätikölle kävellä?",
+          "Voit kävellä laakson näköalapaikalle, mutta et jäälle. Joki on katkaissut polun ylempää, ja jäätikölle pääsee vain helikopterilla."
+        ],
+        [
+          "Milloin on paras aika West Coastin automatkalle?",
+          "Pisimmät poutajaksot osuvat yleensä helmi-huhtikuulle ja sydäntalveen. Varaudu sateeseen minä kuukautena tahansa ja pidä yksi varapäivä."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-aineistolla (laskettu 28.12.2026)"
+        },
+        {
+          "label": "DOC: Punakaiki Pancake Rocks and Blowholes"
+        },
+        {
+          "label": "DOC: Westland Tai Poutinin kansallispuisto"
+        },
+        {
+          "label": "DOC: Mount Aspiringin kansallispuisto"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "queenstown-glenorchy-camping": {
@@ -2296,99 +2665,234 @@
       "priceTable": null
     },
     "arthurs-pass-camping-route": {
-      "title": "Arthur's Passin leirintäreitti: Christchurchista West Coastille",
-      "description": "Aja Christchurchista West Coastille Arthur's Passin yli: punosjokia, vuoristokävelyjä, missä leiriytyä matkalla ja mitä solatie vaatii.",
-      "region": "Canterbury and West Coast",
-      "imageAlt": "Arthur's Passin valtatie vuorten huippujen alla",
-      "intro": "Valtatie 73 on ylitys, joka ansaitsee kaksi tai kolme päivää. Castle Hill, Arthur's Passin kylä ja Otiran laskeutuminen palkitsevat kukin päivänvalossa, kun taas lumi, tuuli ja keat vaativat enemmän huomiota kuin pelkkä matka antaa ymmärtää.",
+      "title": "Arthur's Passin leirintä 2027: 3 päivän reitti ja DOC-leirit",
+      "description": "Kolmen päivän leirintäreitti Arthur's Passin yli: kuusi DOC:n leirintäaluetta maksuineen, parhaat lyhyet polut, pysäköintimaksut, kea, talviajo ja koirat.",
+      "region": "Canterbury ja West Coast",
+      "imageAlt": "Vuoristotie Arthur's Passin halki",
+      "intro": "State Highway 73 Christchurchista Hokitikaan on noin 250 km ja neljä tuntia ajoa, ja useimmat ajavat sen yhdessä aamupäivässä. Varaa mieluummin kolme päivää ja kaksi yötä. Reitin varrella on kuusi DOC:n leirintäaluetta, ilmaisesta 18 dollariin aikuiselta, ja polut alkavat tien vierestä.",
       "sections": [
         {
-          "heading": "Canterburyn lähestyminen",
+          "heading": "Kolme päivää",
           "body": [
-            "Lähde Christchurchista tarkistettuasi solan ennusteen ja tien tilan. Pysähdy Castle Hillillä vain muodostetulla pysäköintialueella ja kunnioita kulttuurisia ja suojeluohjeita kalkkikivimuodostelmien keskellä.",
-            "Lake Pearsonilla ja muilla leireillä on täsmälliset säännöt ajoneuvoille, tulille ja varustukselle. Varmista valittu paikka ennen saapumista ja kanna vettä, joka sopii yksinkertaiselle vuoristoyölle."
+            "Ensimmäisenä päivänä nähdään kalkkikiveä ja järviä, toisena vuoria, ja kolmantena laskeudutaan sademetsään. Itse sola on 920 metrin korkeudessa, ja jyrkkä osuus on Otiran puolella.",
+            "Osta ruoka ja polttoaine ennen lähtöä. Springfield on Canterburyn puolen viimeinen helppo tankkauspaikka, ja Arthur's Passin kyläkauppa on pieni ja kallis."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Ajo autolla ilman pysähdyksiä. OSRM-reititys OpenStreetMap-aineistolla, laskettu 28.12.2026, pyöristetty.",
+            "head": [
+              "Osuus",
+              "Matka",
+              "Ajoaika",
+              "Pysähdy"
+            ],
+            "rows": [
+              [
+                "Christchurchista Springfieldiin",
+                "66 km",
+                "1 h 5 min",
+                "Polttoaine ja ruoka"
+              ],
+              [
+                "Springfieldistä Castle Hilliin",
+                "30 km",
+                "25 min",
+                "Kalkkikivilohkareet"
+              ],
+              [
+                "Castle Hillistä Lake Pearsonille",
+                "22 km",
+                "25 min",
+                "Cave Stream, 1. yö"
+              ],
+              [
+                "Lake Pearsonilta Arthur's Pass Villageen",
+                "34 km",
+                "30 min",
+                "Kävelyt, 2. yö"
+              ],
+              [
+                "Arthur's Pass Villagesta Otiraan",
+                "13 km",
+                "15 min",
+                "Maasillan näköalapaikka"
+              ],
+              [
+                "Otirasta Kumaraan",
+                "59 km",
+                "50 min",
+                "Sademetsä ja joet"
+              ],
+              [
+                "Kumarasta Hokitikaan",
+                "29 km",
+                "25 min",
+                "Ranta ja ajopuut"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Arthur's Passin kylä",
+          "heading": "Kuusi DOC:n leirintäaluetta idästä länteen",
           "body": [
-            "Käytä kylää kävelytukikohtana ja käy DOC:n keskuksessa ajantasaisia polkuneuvoja varten. Vuoristoreitit vaihtelevat lyhyistä laaksokävelyistä vakavaan vuorikiipeilymaastoon, eivätkä pelkät nimet näytä eroa.",
-            "Keat ovat älykkäitä ja tuhoisia valvomattomien varusteiden ympärillä. Älä koskaan ruoki niitä, kiinnitä irtonaiset esineet ja suojaa kumi tai paljaat kiinnikkeet vahingoittamatta lintuja."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Otirasta rannikolle",
-          "body": [
-            "Laskeudu varovasti viaduktin ja jyrkkien rinteiden läpi käyttäen alempia vaihteita jarrujen rasittamisen sijaan. Jää, tuuli ja raskaat ajoneuvot voivat muuttaa tien luonteen nopeasti.",
-            "Saavu Hokitikaan tai Greymouthiin ennen pimeää kunnon nollausta varten. Jos sola sulkeutuu, odota tai käytä kunnolla suunniteltua vaihtoehtoa päällystämättömän oikotien etsimisen sijaan."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Korkein kolmesta vuoristoylityksestä",
-          "body": [
-            "920 metrillä Arthur's Pass on pääasiallisten alppitieylitysten korkein ja sään eniten vaikuttama. Otira Gorgen osuus länsipuolella on jyrkkä viaduktin kanssa, ja lumi, jää ja kova tuuli sulkevat sen säännöllisesti talvella.",
-            "Tarkista NZTA:n tila ennen lähtöä, kanna ketjuja talvella ja kohtele sulkemista syynä reitittää uudelleen eikä odottaa. Lewis Pass- ja Haast Pass -vaihtoehdot ovat molemmat pitkiä kiertoteitä."
+            "Lake Pearson on kaunein: vedessä uiskentelee uikkuja eikä moottoriveneitä ole. Klondyke Corner on tilava, jokitasangolla 8 km ennen kylää. Avalanche Creek on aivan kylässä: kätevä ja siellä on vesivessat, mutta enimmäkseen parkkipaikka, ja junat ja rekat kulkevat ohi yölläkin.",
+            "Varaa verkossa, saman yön paikan voi varata kello 20 asti. Varaus puhelimitse tai paikan päällä maksaa 10 $ enemmän. Kirjoitushetkellä DOC oli avannut varaukset 30. kesäkuuta 2027 asti."
           ],
           "tips": [
-            "Korkein pääasiallinen alppiylitys 920 m",
-            "Otira Gorge on jyrkkä viaduktin kanssa",
-            "Kanna ketjuja talvella"
+            "Maisemaa: Lake Pearson",
+            "Tilaa: Klondyke Corner",
+            "Vesivessat: Avalanche Creek"
+          ],
+          "table": {
+            "caption": "DOC:n maksut henkilöä kohti yöltä, tarkistettu 28.12.2026. Etäisyydet Arthur's Pass Villagesta.",
+            "head": [
+              "Leirintäalue",
+              "Aikuinen",
+              "Lapsi",
+              "Paikkoja",
+              "Matka"
+            ],
+            "rows": [
+              [
+                "Mistletoe Flats",
+                "15 $",
+                "7,50 $",
+                "10",
+                "Craigieburn"
+              ],
+              [
+                "Lake Pearson / Moana Rua",
+                "15 $",
+                "7,50 $",
+                "20",
+                "35 km"
+              ],
+              [
+                "Hawdon Shelter",
+                "10 $",
+                "5 $",
+                "30",
+                "24 km"
+              ],
+              [
+                "Andrews Shelter",
+                "Ilmainen",
+                "Ilmainen",
+                "20",
+                "Mount White Road"
+              ],
+              [
+                "Klondyke Corner",
+                "15 $",
+                "7,50 $",
+                "40",
+                "8 km"
+              ],
+              [
+                "Avalanche Creek",
+                "18 $",
+                "9 $",
+                "30",
+                "0 km"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Päivä 1: Castle Hill ja Cave Stream",
+          "body": [
+            "Kura Tāwhiti eli Castle Hill on kalkkikivitornien kenttä, jossa voi kuljeskella tunnin. Se on Ngāi Tahu -heimolle pyhä paikka, joten syö eväät parkkipaikalla äläkä astu kasvien päälle. Pysäköinti muuttuu maksulliseksi tammikuun 2027 puolivälissä.",
+            "Cave Streamillä kierrä luolan yläpuolinen lenkkipolku. Luolan läpi kulkeminen tarkoittaa syvää, kylmää vettä pimeässä, ja siellä on kuollut ihmisiä. DOC:n mukaan viimeaikaiset tulvat ovat tehneet siitä entistä vaikeamman."
+          ],
+          "tips": [
+            "Ei koiria Castle Hillille",
+            "Kierrä Cave Streamin yläpuolelta"
           ]
         },
         {
-          "heading": "Keat vahingoittavat ajoneuvoasi",
+          "heading": "Päivä 2: kävelyt kylästä",
           "body": [
-            "Keat Arthur's Passilla ja Otirassa ovat älykkäitä, uteliaita ja tuhoisia, ja ne riisuvat kumitiivisteitä, tuulilasinpyyhkimiä, kattotelineitä ja kaiken pehmeän pysäköidystä ajoneuvosta. Tämä ei ole pieni riski; se on normaali lopputulos auton jättämisestä valvomatta pysäköintialueille.",
-            "Älä koskaan ruoki niitä, koska ihmisen ruoka on se, mikä on houkutellut ne pysäköintialueille ja teille, joilla ne kuolevat. Pakkaa pois kaikki irtonainen ja odota niiden avaavan laukun, jonka luulit olevan turvassa."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kävelyt ovat lyhyitä ja jyrkkiä",
-          "body": [
-            "Devils Punchbowl Falls on tunnin edestakainen matka ja enimmäkseen portaita. Avalanche Peak on vakava alppipäivä aidolla altistuksella ja ilman suojaa, eikä sitä pidä yrittää huonossa säässä tai ilman kunnollisia varusteita, vaikka se on kyltitetty polku kylästä.",
-            "Castle Hill itäisellä lähestymisellä on helppo kävely kalkkikivimuodostelmien läpi ja toimii hyvin taukona ajossa. Se on myös merkittävä paikka Ngāi Tahulle, joten pysy poluilla ja kohtele sitä sen mukaisesti."
+            "Devils Punchbowl Falls putoaa 131 metriä. Polulla noustaan yli 400 porrasta pyökkimetsän läpi tasanteelle, jolla kastuu läpimäräksi, kun putouksessa on paljon vettä. Älä ylitä Wardens Creekiä, jos vesi virtaa vuolaana.",
+            "Avalanche Peak on aivan toisenlainen päivä: 1 100 metrin nousu 2,5 km:n matkalla huipulle, joka on 1 833 metrissä. Vuorella on kuollut ihmisiä. Lähde vain selkeällä säällä, aikaisin ja sen jälkeen, kun olet kysynyt neuvoa vierailukeskuksesta."
           ],
           "tips": [
-            "Avalanche Peak on oikea alppireitti",
-            "Devils Punchbowl on tunti portaita",
-            "Castle Hill on helppo tienvarsipysäkki"
+            "Putouspolku, jos purot eivät tulvi",
+            "Avalanche Peak vain selkeällä"
           ]
         },
         {
-          "heading": "Kylän palvelut ovat minimaaliset",
+          "heading": "Maksullinen pysäköinti, varkaat ja kea",
           "body": [
-            "Arthur's Passin kylässä on pieni kauppa, kahvila ja rajallinen polttoaine, eikä se ole paikka, johon luottaa täydellisessä täydennyksessä. Täytä Springfieldissä itäpuolella tai Kumarassa länsipuolella ja kanna ruokaa ylitystä varten.",
-            "Kylän lähellä olevat <a data-guide=\"doc-campsites-new-zealand-guide\">DOC:n leiripaikat</a> ovat perustason ja voivat olla hyvin kylmiä, korkeudessa kesälläkin. Ota lämpimämpiä vuodevaatteita kuin Canterburyn tasangot antaisivat ymmärtää."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "TranzAlpine vaihtoehtona",
-          "body": [
-            "TranzAlpine-juna seuraa karkeasti samaa käytävää Christchurchin ja Greymouthin välillä ja sitä pidetään laajasti yhtenä maailman parhaista junamatkoista. Se toimii paluupäiväretkenä Christchurchista ilman ajoneuvoa tai tapana nähdä sola säässä, joka tekee ajamisesta epämiellyttävää.",
-            "Jos ajat, Otira Viaduct -näköalapaikka ja Bealey Valley antavat sinulle solan mittakaavan ilman pitkää kävelyä. Molemmissa on pysäköinti ja molemmat ovat paikkoja, joissa keat tutkivat ajoneuvoasi.",
-            "Idästä tullessa Castle Hill ja Cave Stream Scenic Reserve katkaisevat ajon. Cave Stream on aito luolan läpi kävely, joka vaatii taskulampun, lämpimät vaatteet ja huolellisuutta vedenkorkeuksien kanssa, eikä sitä pidä yrittää sateen jälkeen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mihin katkaista ylitys",
-          "body": [
-            "Arthur's Passin kylä on ilmeinen pysäkki mutta se on pieni, kylmä ja usein täynnä. Springfield itäpuolella ja Kumara tai Hokitika länsipuolella kummassakin on enemmän vaihtoehtoja ja parempia palveluita.",
-            "Jos sola on suljettu tai ennuste huono, Lewis Pass pohjoisessa on vaihtoehtoinen ylitys ja hyvä ajo itsessään, kuumin altain Maruiassa matkan varrella."
+            "14.12.2026 alkaen Devils Punchbowlin parkkipaikka on maksanut 2,50 $ puolelta tunnilta tai 20 $ päivältä, vain kortilla. Ensimmäiset kymmenen minuuttia ovat ilmaisia, eikä siellä saa yöpyä. Jos leiriydyt kylässä, kävele polulle.",
+            "DOC varoittaa autoihin murtautumisista polkujen parkkipaikoilla, joten ota arvotavarat mukaan. Kea-papukaijat repivät ikkunatiivisteitä, pyyhkijänsulkia ja telttakangasta. Älä ruoki niitä, sulje kaikki ja nosta kengät sisään."
           ],
           "tips": [
-            "Kylä on pieni ja usein täynnä",
-            "Lewis Pass on vaihtoehtoinen ylitys"
+            "Ota pankkikortti",
+            "Ei mitään penkeille",
+            "Kengät sisään yöksi"
+          ]
+        },
+        {
+          "heading": "Talvi, tuuli ja koirat",
+          "body": [
+            "Lumi voi sulkea solan toukokuun ja lokakuun välillä, ja tiellä voidaan tarvita lumiketjuja. Kova luoteistuuli tekee Porters Passista korkealle autolle raskaan ajettavan vuodenajasta riippumatta. Tarkista NZTA:n Journey Planner ennen kuin lähdet kummaltakaan puolelta.",
+            "Koirat ovat kiellettyjä kansallispuistossa. Listan leireistä ne ottaa vain Mistletoe Flats, hihnassa. Seuraava vaihtoehto on Goldsborough lähellä Hokitikaa."
+          ],
+          "tips": [
+            "Talvella lumiketjut mukaan",
+            "Koirat: vain Mistletoe Flats"
+          ]
+        },
+        {
+          "heading": "Suunnittele solan ylitys KiwiCampingissa",
+          "body": [
+            "Tallenna kaksi kuudesta leiristä KiwiCampingiin, kun sinulla on vielä kenttää Springfieldissä. Näet kunkin maksun, palvelut ja sääennusteen, ja tiedot avautuvat <a data-guide=\"kiwicamping-offline-data-guide\">ilman kenttää</a>.",
+            "Jos luvassa on lunta tai tuulta, siirrä toinen yö alemmas Lake Pearsonille ja ylitä sola seuraavana päivänä. Sovellus on iPhonelle."
+          ],
+          "tips": [
+            "Valitse Springfieldissä",
+            "Siirrä yö, jos tuulta on luvassa"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Missä Arthur's Passilla voi leiriytyä?",
+          "Kylässä Avalanche Creekissä, 8 km etelään Klondyke Cornerissa tai idempänä Hawdon Shelterissä, Andrews Shelterissä, Lake Pearsonilla ja Mistletoe Flatsissa. Kaikki kuusi ovat DOC:n leirintäalueita."
+        ],
+        [
+          "Onko Arthur's Passilla ilmaista leiriytymistä?",
+          "On. Andrews Shelter Mount White Roadilla on ilmainen, ja siellä on 20 paikkaa. Kylän vaelluspolkujen parkkipaikoilla ei saa yöpyä."
+        ],
+        [
+          "Onko Arthur's Pass vaikea ajaa matkailuautolla?",
+          "Ei kuivalla säällä. Tie on päällystetty koko matkan, ja Otiran puolella on jyrkkiä mäkiä. Lumisateessa tai kovassa tuulessa odota päivä."
+        ],
+        [
+          "Kauanko Arthur's Passin yli ajaminen kestää?",
+          "Christchurchista Hokitikaan on noin 250 km ja neljä tuntia ilman pysähdyksiä. Christchurchista kylään menee noin kaksi tuntia."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-aineistolla (laskettu 28.12.2026)"
+        },
+        {
+          "label": "DOC: Arthur's Passin kansallispuisto"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "DOC: Kura Tāwhiti (Castle Hill)"
+        },
+        {
+          "label": "DOC: Cave Stream Scenic Reserve"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "banks-peninsula-camping-weekend": {
@@ -2488,99 +2992,297 @@
       "priceTable": null
     },
     "south-island-two-week-road-trip": {
-      "title": "Eteläsaaren leirintä-road trip: realistinen 14 päivän kierros",
-      "description": "Kahden viikon reitti, joka suojelee aikaa vuorille, rannikolle ja Fiordlandille kaupunkien keräilyn sijaan.",
-      "region": "South Island",
+      "title": "Eteläsaaren automatka: 14 päivän leirintäreitti 2027",
+      "description": "14 päivän rengasmatka Christchurchista: Tekapo, Aoraki, Wānaka, Milford Sound, jäätiköt ja Arthur's Pass, ajomatkat, leirit ja noin 685 $ leirimaksuja.",
+      "region": "Eteläsaari",
       "imageAlt": "Eteläsaaren vuoristotie ja matkailuauto",
-      "intro": "Neljätoista päivää riittää mieleenpainuvaan Te Waipounamun kierrokseen, kun matkasuunnitelma hyväksyy rajat. Tämä versio valitsee Mackenzie Countryn, Wānakan, Fiordlandin ja West Coastin kahdella joustavalla yöllä säälle.",
+      "intro": "Tämä rengasreitti alkaa ja päättyy Christchurchiin, on noin 2 030 km pitkä ja ylittää Etelä-Alpit kahdesti eri solien kautta. 14 päivään mahtuu siis noin 30 tuntia ajoa, eli vähän yli kaksi tuntia päivässä. Kolmentoista yön leiriytyminen kahdelta maksaa alla olevilla leireillä noin 685 $.",
       "sections": [
         {
-          "heading": "Christchurchista Fiordlandiin",
+          "heading": "Reitti päivä päivältä",
           "body": [
-            "Anna Tekapolle tai Aorakille kaksi yötä ja matkusta sitten Wānakan kautta Te Anauun pakottamatta sekä pitkiä kävelyjä että pitkiä ajoja samalle päivälle. Queenstown voi olla täydennyspysäkki tai yö, ei velvollisuus.",
-            "Varaa vaikeasti korvattavat yöt ensin: Milfordin aktiviteetit, huippuajan DOC:n leirit ja kaikki loma-ajan oleskelut. Jätä tavalliset kaupunkien leirit joustaviksi niiden ympärille."
+            "Kahtena päivänä ei ajeta juuri lainkaan: toinen on Wānakassa ja toinen jäätiköillä. Pidä niitä varapäivinä. Kun sola suljetaan tai risteily perutaan, ne joustavat, ja muu suunnitelma pysyy koossa.",
+            "Raskaimmat päivät ovat 6, 7, 9 ja 13. DOC neuvoo varaamaan Milfordin tielle 2,5 tuntia suuntaansa, vaikka kartta näyttää vähemmän."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Ajo autolla ilman pysähdyksiä. OSRM-reititys OpenStreetMap-aineistolla, laskettu 28.12.2026, pyöristetty. Matkailuautolla varaa enemmän aikaa.",
+            "head": [
+              "Päivä",
+              "Reitti",
+              "Matka",
+              "Ajoaika"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Lake Tekapo",
+                "226 km",
+                "3 h"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Aoraki / Mount Cook",
+                "104 km",
+                "1 h 20 min"
+              ],
+              [
+                "3",
+                "Hooker Valley Track, Twizel",
+                "65 km",
+                "50 min"
+              ],
+              [
+                "4",
+                "Twizel, Lindis Pass, Wānaka",
+                "144 km",
+                "1 h 55 min"
+              ],
+              [
+                "5",
+                "Wānaka",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "6",
+                "Wānaka, Te Anau",
+                "226 km",
+                "3 h 15 min"
+              ],
+              [
+                "7",
+                "Te Anau, Milford Sound, Te Anau",
+                "235 km",
+                "5 h"
+              ],
+              [
+                "8",
+                "Te Anau, Queenstown",
+                "171 km",
+                "2 h 15 min"
+              ],
+              [
+                "9",
+                "Queenstown, Haast Pass, Pleasant Flat",
+                "165 km",
+                "2 h 30 min"
+              ],
+              [
+                "10",
+                "Pleasant Flat, Haast, Franz Josef",
+                "190 km",
+                "2 h 35 min"
+              ],
+              [
+                "11",
+                "Franz Josef",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "12",
+                "Franz Josef, Hokitika",
+                "134 km",
+                "1 h 45 min"
+              ],
+              [
+                "13",
+                "Hokitika, Punakaiki, Arthur's Pass",
+                "224 km",
+                "3 h 10 min"
+              ],
+              [
+                "14",
+                "Arthur's Pass, Christchurch",
+                "148 km",
+                "2 h 5 min"
+              ]
+            ]
+          }
         },
         {
-          "heading": "West Coast pohjoiseen",
+          "heading": "Kolmetoista yötä ja mitä ne maksavat",
           "body": [
-            "Ylitä Haast Pass vasta tarkistettuasi tien ja ennusteen. Jäätikkömaa vaatii vähintään kaksi yötä, jos lento tai suuri kävely on tärkeä, koska pilvi ja sade järjestävät suunnitelman usein uudelleen.",
-            "Hokitika tai Greymouth tarjoaa nollauksen ennen Punakaikia ja vuoristopaluuta. Käytä pyykinpesua, polttoainetta ja <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">ruokaostoksia</a> harkitusti sen sijaan, että hukkaisit aikaa pieniin asiointeihin joka päivä."
+            "Yhdistelmä on harkittu: DOC:n leirejä siellä, missä maisema on pääasia, ja <a data-guide=\"holiday-parks-new-zealand-guide\">lomapuistoja</a> muutaman yön välein sähköä, suihkuja ja pyykinpesua varten. Lomapuistojen hinnat nousevat joulun ja pääsiäisen aikaan, joten pidä näitä tavallisen kesäyön hintoina.",
+            "Jos haluat säästää, vaihda Twizel DOC:n ilmaiseen Lake Poakaan ja yksi Te Anaun yö Henry Creekiin, joka maksaa 36 $. Kokonaissumma putoaa noin 585 dollariin."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Hinta kahdelta aikuiselta yöltä. Lomapuistot: varaussivujen halvin sähköpaikan hinta tammi- tai helmikuussa 2027, tarkistettu joulukuussa 2026. DOC: aikuisten maksut, tarkistettu 28.12.2026.",
+            "head": [
+              "Yö",
+              "Leiri",
+              "Tyyppi",
+              "Yöltä"
+            ],
+            "rows": [
+              [
+                "1",
+                "Lakes Edge, Tekapo",
+                "Lomapuisto",
+                "76 $"
+              ],
+              [
+                "2",
+                "White Horse Hill, Aoraki",
+                "DOC",
+                "40 $"
+              ],
+              [
+                "3",
+                "Twizel Holiday Park",
+                "Lomapuisto",
+                "60 $"
+              ],
+              [
+                "4 ja 5",
+                "Outlet Camp, Wānaka",
+                "Lomapuisto",
+                "50 $"
+              ],
+              [
+                "6 ja 7",
+                "Te Anau Lakeview",
+                "Lomapuisto",
+                "75 $"
+              ],
+              [
+                "8",
+                "Creeksyde, Queenstown",
+                "Lomapuisto",
+                "85 $"
+              ],
+              [
+                "9",
+                "Pleasant Flat, Haast",
+                "DOC",
+                "30 $"
+              ],
+              [
+                "10 ja 11",
+                "Otto/MacDonalds, Franz Josef",
+                "DOC",
+                "36 $"
+              ],
+              [
+                "12",
+                "Lake Māhinapua, Hokitika",
+                "DOC",
+                "36 $"
+              ],
+              [
+                "13",
+                "Avalanche Creek, Arthur's Pass",
+                "DOC",
+                "36 $"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Paluu Arthur's Passin kautta",
+          "heading": "Varaa nämä neljä, jätä muut avoimiksi",
           "body": [
-            "Ylitä Arthur's Pass päivänvalossa <a data-guide=\"winter-driving-new-zealand-campervan\">lumiketjuin</a>, kun vaaditaan, ja kuljettajan tarkkaavaisuus tuoreena. Jos solan sulkeutuu, hyväksy viive sen sijaan, että venyttäisit viimeisen päivän vaaralliseksi kiertotieksi.",
-            "Pidä viimeinen yö lähellä Christchurchia siivousta, tankkausta ja vuokrauksen luovutusta varten. Varamarginaali suojaa myös matkaa, kun sää siirtää aiempaa osuutta."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kierros voittaa suoran linjan",
-          "body": [
-            "Neljätoista päivää riittää aitoon Eteläsaaren kierrokseen, jos vastustat <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Islandin</a>, Catlinsin ja Marlboroughin lisäämistä päälle. Toimiva piiri on Christchurch, Tekapo, Aoraki, Wānaka, Queenstown, Te Anau, takaisin ylös West Coastia ja Arthur's Passin yli.",
-            "Tuo muoto välttää takaisinpäin menon, ylittää Alpit kahdesti eri soloja pitkin ja jättää sinut päättämään lähelle sitä, mistä aloitit. Toisen alueen lisääminen tarkoittaa yleensä kahden yön poistamista paikoista, joiden vuoksi tulit."
+            "White Horse Hill on täynnä suurimman osan vuodesta, ja se on varattava. Samoin Otto/MacDonalds, jossa on vain 20 paikkaa. Lisää listaan Milfordin risteily ja tammikuussa Te Anaun yöt.",
+            "Kaikki muu voi koulujen lomien ulkopuolella odottaa muutaman päivän päähän. Kun jätät nämä yöt avoimiksi, voit vaihtaa sateisen päivän poutaiseen."
           ],
           "tips": [
-            "Kierros edestakaisen sijaan",
-            "Ylitä Alpit kahdella eri solalla",
-            "Alueiden lisääminen maksaa öitä"
+            "White Horse Hill",
+            "Otto/MacDonalds",
+            "Milfordin risteily",
+            "Te Anau tammikuussa"
           ]
         },
         {
-          "heading": "Varaa kolme asiaa, jotka myydään loppuun",
+          "heading": "Päivät 1-5: kuiva puoli",
           "body": [
-            "Milfordin risteilyt, Aorakin majoitus ja kaikki Great Walkit ovat osia, jotka eivät ole saatavilla myöhään. Kaikki muu tällä kierroksella voidaan järjestää muutaman päivän päästä suurimman osan vuodesta.",
-            "Varaa nämä kolme ensin ja rakenna ajo niiden ympärille. Milfordin risteilyn yrittäminen sovittaa reittiin, joka suunniteltiin ilman sitä, tarkoittaa yleensä epämiellyttävää ajopäivää toisessa päässä."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Sää muuttaa suunnitelmaa ainakin kerran",
-          "body": [
-            "Kahden viikon aikana Eteläsaarella kannattaa odottaa vähintään yhtä päivää, jona sola on suljettu, risteily peruttu tai kävely vaarallinen. Tämä on normaalia eikä huonoa onnea, ja matkasuunnitelma ilman löysyyttä muuttaa sen kriisiksi.",
-            "Rakenna kaksi joustavaa päivää ja pidä sadesään vaihtoehto jokaiselle alueelle. Te Papa ei ole täällä vaihtoehto, mutta kuuma allas, museo, panimo tai pelkkä hitaampi aamu ovat kaikki."
+            "Tekapo on tähtitaivasta varten, joten saavu ajoissa ja lepää. Aorakissa kävele Hooker Valley Track ennen yhdeksää tai neljän jälkeen: edestakaisin noin 10 km ja kolme tuntia, ja reitillä on uusi 189 metrin riippusilta, joka avattiin heinäkuussa 2026. White Horse Hillissä yöpyvät välttävät parkkipaikan 25 $ päivämaksun.",
+            "Wānakaan vievä Lindis Pass on korkeimmillaan 971 metrissä ja helppo kesällä. Käytä vapaapäivä Roys Peakiin, järveen tai pyykinpesuun."
           ],
           "tips": [
-            "Odota vähintään yksi häiriöpäivä",
-            "Pidä kaksi joustavaa päivää suunnitelmassa",
-            "Sadesään vaihtoehto aluetta kohden"
+            "Hooker Valley aikaisin tai myöhään",
+            "Tankkaa Twizelissä, ei Aorakissa"
           ]
         },
         {
-          "heading": "Etäisyydet polttoaineen ja ruoan välillä",
+          "heading": "Päivät 6-8: Fiordland",
           "body": [
-            "Eteläsaarella on pitkiä osuuksia ilman palveluita, erityisesti West Coastilla, Fiordlandin halki ja solien yli. Kohtele Twizeliä, Wānakaa, Te Anauta, Hokitikaa ja Greymouthia täydennyspisteinäsi ja täytä ohi kulkiessasi eikä silloin, kun tarvitset.",
-            "Kuuluvuus katoaa tunneiksi kerrallaan useilla näistä osuuksista. Lataa reitti, kerro jollekulle suunnitelmasi äläkä luota siihen, että voit soittaa etukäteen varauksesta."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mitä jättää pois",
-          "body": [
-            "Kaksi viikkoa ei mahdu mukavasti <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Islandia</a>, Catlinsia, Marlboroughia ja Nelsonia pääkierroksen päälle. Jokainen niistä lisää kaksi tai kolme päivää kunnolla tehtynä, ja yhden lisääminen tarkoittaa yleensä yhden yön poistamista Aorakilta tai Fiordlandilta, mikä on huono vaihtokauppa.",
-            "Yleisin katumus on West Coastin puristaminen. Se on osuus, jolla on pisimmät etäisyydet palveluiden välillä, eniten sääkatkoja ja maisema, jonka ihmiset muistavat, eikä se palkitse kiirehtimistä läpi puolentoista päivän aikana.",
-            "Jos sinun on leikattava jotakin vakiokierrokselta, Queenstown on helpoin lyhennettävä. Siellä on kallein majoitus, eniten ruuhkaa ja vähiten sille ainutlaatuista verrattuna lähellä oleviin Wānakaan ja Te Anauun."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mistä aloittaa ja lopettaa",
-          "body": [
-            "Christchurch ja Queenstown ovat kaksi pääsisääntulopistettä ja molemmat toimivat. Aloittaminen Christchurchista ja lopettaminen Queenstowniin välttää takaisinpäin menon, kun taas Christchurchin edestakainen matka välttää yhdensuuntaisen ajoneuvomaksun.",
-            "Queenstownin lennot ovat sään vaikutuksen alaisempia kuin Christchurchin, joten jos lähtösi on tiukka, Christchurchiin päättäminen on pienemmän riskin vaihtoehto."
+            "Te Anaun ja Milford Soundin välillä ei saa polttoainetta. Lähde täydellä tankilla ennen kahdeksaa, pysähtele paluumatkalla eikä menomatkalla ja varaa risteily kello 11 jälkeen, niin sinulle jää liikkumavaraa.",
+            "Sade ei pilaa Milfordia, vaan herättää vesiputoukset eloon. Tien sulkevat maanvyörymät ja lumivyöryvaara, joten tarkista tilanne ennen aamiaista. DOC:n Deepwater Basinin parkkipaikka maksaa 3,50 $ puolelta tunnilta tai 35 $ päivältä."
           ],
           "tips": [
-            "Queenstownin lennot ohjautuvat useammin muualle",
-            "Punnitse yhdensuuntaiset maksut takaisinpäin menoa vastaan"
+            "Täysi tankki Te Anaussa",
+            "Pysähdy paluumatkalla"
+          ]
+        },
+        {
+          "heading": "Päivät 9-14: märkä puoli ja kotiinpaluu",
+          "body": [
+            "Haast Pass pudottaa sinut tunnissa sademetsään. Anna jäätiköille molemmat yöt, sillä lentoja perutaan usein. Aja sitten pohjoiseen Punakaikin kautta, missä puhallusaukot toimivat nousuveden aikaan, ja käänny sisämaahan kohti Arthur's Passia.",
+            "Yövy kylässä Avalanche Creekissä ja kävele 131 metriä korkealle Devils Punchbowl Falls -putoukselle ennen viimeistä kahden tunnin ajoa Christchurchiin. Kea-papukaijat nakertavat kumia ja laukkuja, joten älä jätä mitään ulos."
+          ],
+          "tips": [
+            "Kaksi yötä jäätiköillä",
+            "Punakaiki nousuvedellä",
+            "Piilota kengät kea-papukaijoilta"
+          ]
+        },
+        {
+          "heading": "Suunnittele reitti KiwiCampingissa",
+          "body": [
+            "Lisää kolmetoista yötä KiwiCamping-matkaan, niin sovellus laskee reitin yhteen ja näyttää kunkin pysähdyksen sään. Kun siirrät yötä, etäisyydet päivittyvät samalla.",
+            "Tallenna jokaiselle yölle toinen vaihtoehto puolen tunnin säteeltä siltä varalta, että ensimmäinen on illalla täynnä. Paikkojen tiedot avautuvat ilman verkkoyhteyttä. Sovellus on iPhonelle."
+          ],
+          "tips": [
+            "Yksi varapaikka joka yölle",
+            "Katso ennuste kaksi päivää ennen"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Riittääkö kaksi viikkoa Eteläsaarelle?",
+          "Riittää yhteen rengasreittiin. Neljässätoista päivässä ehdit Tekapoon, Aorakiin, Wānakaan, Milford Soundiin, jäätiköille ja Arthur's Passille, ja kaksi varapäivää jää. Jätä Nelson, Kaikōura ja Catlins toiseen matkaan."
+        ],
+        [
+          "Montako kilometriä Eteläsaaren automatka on?",
+          "Tämä reitti on noin 2 030 km ja 30 tuntia ajoa. Jos kulutus on 12 litraa sadalla kilometrillä (100 km), matkailuauto käyttää noin 245 litraa polttoainetta."
+        ],
+        [
+          "Paljonko kahden viikon leiriytyminen Eteläsaarella maksaa?",
+          "Noin 685 $ kahdelta aikuiselta 13 yöltä, kun kuusi yötä vietetään DOC:n leirintäalueilla ja seitsemän lomapuistoissa. Hinnat koskevat tavallisia kesäöitä alkuvuonna 2027."
+        ],
+        [
+          "Kumpaan suuntaan Eteläsaari kannattaa kiertää?",
+          "Kumpikin käy. Kun ajat ensin Aorakiin, saat vakaan sään ja helpot tiet sillä aikaa, kun totut autoon, ja West Coast jää loppuun."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-reititys OpenStreetMap-aineistolla (laskettu 28.12.2026)"
+        },
+        {
+          "label": "DOC: Aoraki / Mount Cookin kansallispuisto"
+        },
+        {
+          "label": "DOC: Milford Roadin ajo-ohjeet"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "new-zealand-three-week-campervan-route": {

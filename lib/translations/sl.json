@@ -379,7 +379,12 @@
     "doc-hut-cancellation-alerts-new-zealand": "Medtem ko čakaš, da se sprosti ležišče, <a>aplikacija KiwiCamping</a> našteje koče in kampe DOC, ki jih je mogoče rezervirati ali pa veljajo po načelu kdor prej pride, blizu vsake Great Walk, s pristojbinami, tako da je rezervna noč pripravljena za shranjevanje.",
     "rankers-vs-campermate": "Če imaš ocene in rezervacije že urejene ter želiš kampe DOC, koče in steze na enem zemljevidu, okoli katerega lahko načrtuješ, <a>aplikacija KiwiCamping</a> deluje ob obeh.",
     "hipcamp-vs-campable": "Za javne kampe, koče in postaje za praznjenje med nočmi na kmetiji in v vinogradu jih <a>aplikacija KiwiCamping</a> združi na enem zemljevidu in v potovanju z datumi.",
-    "kiwi-camp-new-zealand": "Za noči med kampi KiwiCamp <a>aplikacija KiwiCamping</a> združi kampe DOC, počitniške parke in prostore za prosto kampiranje na enem zemljevidu, s ceno in ponudbo vsakega."
+    "kiwi-camp-new-zealand": "Za noči med kampi KiwiCamp <a>aplikacija KiwiCamping</a> združi kampe DOC, počitniške parke in prostore za prosto kampiranje na enem zemljevidu, s ceno in ponudbo vsakega.",
+    "west-coast-south-island-road-trip": "Vrstni red teh sedmih dni določa dež, zato pred odhodom v <a>aplikaciji KiwiCamping</a> preverite napoved za vsak kamp.",
+    "south-island-two-week-road-trip": "V <a>aplikaciji KiwiCamping</a> shranite vseh trinajst noči kot eno potovanje in videli boste razdalje in vreme med postanki.",
+    "bay-of-islands-camping-week": "Kampe na otoku, počitniške parke in napoved vetra si oglejte na enem zemljevidu v <a>aplikaciji KiwiCamping</a>.",
+    "arthurs-pass-camping-route": "Preden izgubite signal, v <a>aplikaciji KiwiCamping</a> primerjajte šest kampov po ceni, opremljenosti in napovedi.",
+    "christchurch-tekapo-aoraki-road-trip": "V <a>aplikaciji KiwiCamping</a> preverite, na kateri strani Lake Pūkakija je nebo jasno, in nato izberite dan za goro."
   },
   "pages": {
     "support": {
@@ -1031,99 +1036,178 @@
       "priceTable": null
     },
     "bay-of-islands-camping-week": {
-      "title": "Kampiranje v Bay of Islands: teden od Paihie do Kerikerija",
-      "description": "Teden kampiranja v Bay of Islands: otoški trajekti, zaščiteni zalivčki in zgodovinska mesta Paihia, Russell in Kerikeri iz enega ali dveh izhodišč.",
+      "title": "Kampiranje v Bay of Islands: načrt za 7 dni za 2027",
+      "description": "Teden kampiranja v Bay of Islands: tri noči v Paihii, dve na otoku Urupukapuka in dve severno od Kerikerija, s cenami DOC, trajekti in vstopnino za Waitangi.",
       "region": "Bay of Islands",
-      "imageAlt": "Čolni v mirnem zalivčku Bay of Islands",
-      "intro": "Bay of Islands najbolje deluje iz dveh izhodišč, ne iz sedmih različnih kampov. Vozilo nekaj dni pustite pri miru, za vodo uporabite trajekte in čolne, nato se premaknite proti severu za Kerikeri in mirnejše zalive.",
+      "imageAlt": "Čolni v mirnem zalivčku v Bay of Islands",
+      "intro": "Najlepši kampi v Bay of Islands so na otoku brez avtomobilov. Tri noči preživite v počitniškem parku blizu Paihie, dve s šotorom na otoku Urupukapuka, zadnji dve pa ob plažah severno od Kerikerija. Če potujete z avtodomom, izpustite noči na otoku in ga s trajektom obiščite za en dan.",
       "sections": [
         {
-          "heading": "Izberite prvo izhodišče",
+          "heading": "Teden na kratko",
           "body": [
-            "Paihia ima trajekte, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">nakupovanje</a> in izlete v peš oddaljenosti, Russell pa ponuja manjšo obalno vzdušje, ko dnevni obiskovalci odidejo. Preden izberete med njima, potrdite parkiranje in pogoje poznega prihoda.",
-            "Prvo jutro namenite Waitangiju in računajte več časa, kot ga kažejo glavne znamenitosti. Zemljišče, muzej in pokrajina pojasnijo veliko več, kadar obisk ni stisnjen med odhode čolnov."
+            "Vozili boste zelo malo, v vsem tednu približno 150 km iz Whangāreija. Od drugega do petega dne lahko avtodom stoji, delo pa opravijo trajekti.",
+            "Če je napovedan veter, zamenjajte drugi in tretji dan. Waitangi Treaty Grounds so dobra izbira za deževen ali vetroven dan, čolni pa ne."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Vožnja z avtom brez postankov, po usmerjanju OSRM na podatkih OpenStreetMap, izračunano 28. decembra 2026, zaokroženo.",
+            "head": [
+              "Dan",
+              "Načrt",
+              "Vožnja",
+              "Prenočišče"
+            ],
+            "rows": [
+              [
+                "1",
+                "Od Whangāreija do Paihie, mimogrede Kawiti Caves",
+                "70 km, 1 h 5 min",
+                "Paihia"
+              ],
+              [
+                "2",
+                "Waitangi Treaty Grounds",
+                "3 km, 5 min",
+                "Paihia"
+              ],
+              [
+                "3",
+                "Russell s potniškim trajektom",
+                "0 km",
+                "Paihia"
+              ],
+              [
+                "4",
+                "S trajektom na otok Urupukapuka",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "5",
+                "Sprehodi po otoku in kopanje",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "6",
+                "Nazaj v Paihio, nato Kerikeri in Matauri Bay",
+                "59 km, 1 h 10 min",
+                "Matauri Bay"
+              ],
+              [
+                "7",
+                "Plaže vse do Tauranga Baya",
+                "21 km, 40 min",
+                "Tauranga Bay"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Naj čoln nadomesti cesto",
+          "heading": "Tri noči v Paihii",
           "body": [
-            "Jadranje, kajakaštvo in vodni taksiji pokažejo, zakaj je ta regija zaliv, ne veriga razgledišč. Preverite pomorsko vreme in pogoje ponudnika, nato vzemite zaščito pred soncem in toplo plast tudi ob svetlem jutru.",
-            "Urupukapuka in drugi otoki imajo naravovarstvena pravila, ki ščitijo divje živali. Očistite opremo, odpadke odnesite s seboj in uporabljajte le kampe in objekte, določene za prenočitve."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kerikeri in severni zalivi",
-          "body": [
-            "Premaknite se v Kerikeri za hrano, nasade, zgodovinske kraje in lažji dostop do Matauri Baya ali Whangaroe. Poletne rezervacije in lokalni cestni promet lahko otežijo spontano nočitev ob obali.",
-            "Enega dne ne načrtujte. Veter lahko premakne izlet s čolnom, dež lahko daje prednost sprehodu po gozdu, prilagodljiv načrt pa najboljšemu zalivu tedna omogoči, da postane drugi obisk."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Bistvo je priti na vodo",
-          "body": [
-            "Bay of Islands je morska destinacija in teden, preživet povsem na kopnem, zamudi večino. Možnosti segajo od potniškega trajekta med Paihio in Russellom, ki traja minute in stane malo, do celodnevnih izletov z jadranjem, delfini in Hole in the Rock.",
-            "Izlete, odvisne od vremena, rezervirajte zgodaj v bivanju, ne pozno. Tako lahko odpovedan dan prestavite znotraj tedna, namesto da postane tisto, kar ste zamudili."
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">Prosto kampiranje</a> je v Paihii prepovedano, zato rezervirajte počitniški park v Paihii, Waitangiju ali Haruru Fallsu. Za januar ga rezervirajte še pred ladjo. Februarja pazite na dan Waitangi 6. februarja, ko se ves zaliv napolni.",
+            "Avtodom pustite v kampu in pojdite peš do pomola. Od tam odhaja vse po vodi: trajekt v Russell, trajekt na otok, izleti za opazovanje delfinov in kajaki."
           ],
           "tips": [
-            "Izlete s čolnom rezervirajte zgodaj v tednu",
-            "Trajekt v Russell je poceni in hiter",
-            "Pustite rezervni dan za vreme"
+            "Počitniški park, ne ob cesti",
+            "Do pomola peš",
+            "6. februar le z rezervacijo"
           ]
         },
         {
-          "heading": "Kampiranje na otoku Urupukapuka",
+          "heading": "Dve noči na otoku Urupukapuka",
           "body": [
-            "DOC upravlja kampe na Urupukapuki, dosegljive z vodnim taksijem iz Paihie ali Russella. Je resnično drugačna izkušnja od <a data-guide=\"holiday-parks-new-zealand-guide\">počitniškega parka</a> na kopnem: brez vozil, z omejenimi objekti, vse pa nosite noter in ven, vključno z odpadki.",
-            "Kamp in čoln rezervirajte skupaj in natančno preverite urnik vrnitve, saj zadnji taksi ni predmet pogajanj. Vzemite več vode, kot menite, da jo boste potrebovali, saj je oskrba na otoku omejena in neprečiščena."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waitangi je vreden vstopnine",
-          "body": [
-            "Waitangi Treaty Grounds so edini najpomembnejši zgodovinski kraj v državi, vodeni ogled in kulturni nastop pa sta tisto, zaradi česar obisk zaleže, ne le zgradbe. Računajte pol dneva in izberite vodeni ogled, namesto da se sprehajate sami.",
-            "Za popolnejšo sliko ga združite z muzejem v Russellu in cerkvijo Christ Church, ki nosi poškodbe od mušketnih krogel iz spopadov leta 1845. Kraja skupaj pojasnita regijo veliko bolje kot vsak posebej."
+            "DOC ima na otoku tri kampe: Urupukapuka Bay s 55 mesti za šotore, Cable Bay z 20 in Sunset Bay z dvema. Namenjeni so samo šotorom, na mestu so lahko največ štirje ljudje, rezervacija pa je obvezna. Urupukapuka Bay in Cable Bay staneta $18 za odraslega in $9 za otroka, v Urupukapuka Bayu pa se od 26. decembra do 8. februarja cena dvigne na $20 in $10.",
+            "Ogenj in hišni ljubljenčki niso dovoljeni, trgovine ni, le kavarna v Otehei Bayu, zato hrano prinesite s seboj v zaprtih posodah. Trajekt iz Paihie sredi poletja vozi vsak dan, vodni taksiji pa vse leto. Vprašajte, koliko prtljage vzamejo. Od pomola v Otehei Bayu do Urupukapuka Baya je 15 minut hoje."
           ],
           "tips": [
-            "Izberite vodeni ogled, ne samostojnega",
-            "Računajte pol dneva v Waitangiju",
-            "Združite z Russellom za kontekst"
+            "Le šotori, rezervacija obvezna",
+            "Vso hrano prinesite s seboj",
+            "Vprašajte glede prtljage"
           ]
         },
         {
-          "heading": "Poleti je tu resnično gneča",
+          "heading": "Waitangi: kaj dobite z vstopnico",
           "body": [
-            "Januar v Paihii in Russellu pomeni polne kampe, razprodane izlete s čolnom in vrste za trajekt. Je tudi toplo, mirno in točno takrat, ko je voda najboljša, zato je kompromis resničen in ne enostranski.",
-            "Vmesna sezona novembra ali marca vam da isto obalo s prostorom in nižjimi cenami, čeprav je voda hladnejša in nekateri ponudniki zmanjšajo urnike. Preverite, ali izlet, ki ga želite, še vozi. Za najbolj natrpano noč v letu glejte naš vodnik za <a data-guide=\"new-years-eve-summer-event-camping-new-zealand\">kampiranje za silvestrovo</a>."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kje bivati okoli zaliva",
-          "body": [
-            "Paihia ima največ nastanitev in trajekt do Russella, zato je praktično izhodišče za teden brez čolna. Je tudi najbolj natrpana in hrupna, zlasti januarja. Russell je mirnejši in lepši, a ima manj kampov, vse pa teče po urniku trajekta.",
-            "Kerikeri leži v notranjosti z zgodovinskima Stone Store in Kemp House, dobro hrano in cenejšimi kampi ter dobro deluje za nekaj noči, če si želite odmora od obale. Od Paihie je oddaljen približno dvajset minut.",
-            "Za še mirnejše kampi okoli Matauri Baya in Tauranga Baya severno od Bay of Islands dajo primerljivo obalo z delčkom prometa in so lahek ovinek na poti proti severu."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Možnosti za deževen dan",
-          "body": [
-            "Northland dobi veliko dežja in teden tu bo običajno vključeval moker dan. Waitangi Treaty Grounds, zgodovinske stavbe v Kerikeriju in jame s svetlečimi glivicami Kawiti blizu Waiomia delujejo ne glede na vreme.",
-            "Izleti s čolnom so tisto, kar je najverjetneje odpovedano, kar je argument za rezervacijo zgodaj v tednu, ne pa prihranek za konec."
+            "Do 30. septembra 2027 vstopnica za odraslega stane $78 za obiskovalce iz tujine in $39 za prebivalce Nove Zelandije. Stari od 13 do 17 let plačajo pol, mlajši od 13 let imajo prost vstop. Vključeni so vodeni ogled, kulturna predstava in dva muzeja, vstopnica pa velja dva zaporedna dneva.",
+            "Izkoristite oba dneva. Sredi dopoldneva pojdite na ogled in predstavo, naslednji dan pa se zgodaj vrnite v muzeja in na posestvo, dokler je še mirno."
           ],
           "tips": [
-            "Izlete s čolnom rezervirajte zgodaj v tednu",
-            "Waitangi in Kerikeri delujeta v dežju"
+            "Velja dva zaporedna dneva",
+            "Mlajši od 13 let brezplačno",
+            "Prebivalci: dokazilo o bivanju"
+          ]
+        },
+        {
+          "heading": "V Russell brez avtodoma",
+          "body": [
+            "Potniški trajekt iz Paihie vas pripelje naravnost na obrežje v Russellu, mesto pa je dovolj majhno, da ga obhodite peš. Christ Church, hrib Flagstaff Hill in plaža Long Beach zapolnijo ves dan.",
+            "Če želite kampirati na tisti strani, uporabite avtomobilski trajekt iz Opue v Okiato. Vožnja traja deset minut. Cena v eno smer je $19,80 za vozila do 6 m, $33,80 za vozila od 6 do 8 m in $41,10 za vozila od 8 do 10 m, potniki so vključeni."
+          ],
+          "tips": [
+            "Za izlet potniški trajekt",
+            "Z avtom le, če ostanete"
+          ]
+        },
+        {
+          "heading": "Kerikeri in plaže na severu",
+          "body": [
+            "V Kerikeriju so najstarejša kamnita stavba v državi, Stone Store, slap in zadnji veliki supermarket. Tam nakupite, nato se odpeljite v Matauri Bay. Na rtu nad plažo stoji spomenik ladji Rainbow Warrior, razgled na otoke Cavalli pa je vreden vzpona.",
+            "V Matauri Bayu in Tauranga Bayu je <a data-guide=\"holiday-parks-new-zealand-guide\">počitniški park</a> tik ob pesku. Zadnji odseki cest so ozki in strmi, zato pridite podnevi. Iz Tauranga Baya lahko nadaljujete do rta Cape Reinga ali se obrnete nazaj na jug."
+          ],
+          "tips": [
+            "Nakupite v Kerikeriju",
+            "Pridite podnevi"
+          ]
+        },
+        {
+          "heading": "Načrtujte teden v aplikaciji KiwiCamping",
+          "body": [
+            "Odprite zaliv v aplikaciji KiwiCamping in na enem mestu vidite <a data-guide=\"holiday-parks-new-zealand-guide\">počitniške parke</a>, kampe DOC in točke za praznjenje, z vremensko napovedjo za vsakega. Tako se zlahka odločite, kdaj na otok in kdaj v Waitangi.",
+            "Pred vkrcanjem shranite kamp na otoku in rezervo na celini, če bi trajekt zaradi vetra ostal v pristanu. Aplikacija je za iPhone."
+          ],
+          "tips": [
+            "Dneve na otoku izberite po vetru",
+            "Imejte rezervo na celini"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Ali lahko v Bay of Islands kampirate na otoku?",
+          "Da. DOC ima na otoku Urupukapuka tri kampe za šotore: v Urupukapuka Bayu, Cable Bayu in Sunset Bayu. Rezervacija je obvezna, hrano pa prinesete s seboj."
+        ],
+        [
+          "Ali lahko z avtodomom na otok Urupukapuka?",
+          "Ne. Avtomobilskega trajekta ni, kampi pa so samo za šotore. Avtodom pustite v Paihii in pojdite na enodnevni izlet ali s šotorom."
+        ],
+        [
+          "Koliko dni potrebujete za Bay of Islands?",
+          "V treh dneh vidite Waitangi in Russell ter se enkrat podate na vodo. Teden doda dve noči na otoku Urupukapuka in plaže severno od Kerikerija."
+        ],
+        [
+          "Koliko stane obisk Waitangi Treaty Grounds?",
+          "Do 30. septembra 2027 $78 za odrasle iz tujine in $39 za prebivalce Nove Zelandije. Otroci, mlajši od 13 let, imajo prost vstop, vstopnica pa velja dva zaporedna dneva."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Usmerjanje OSRM na podatkih OpenStreetMap (izračunano 28. decembra 2026)"
+        },
+        {
+          "label": "DOC: otok Urupukapuka"
+        },
+        {
+          "label": "Waitangi Treaty Grounds: vstopnice"
+        },
+        {
+          "label": "Northland Ferries: avtomobilski trajekt v Bay of Islands"
+        },
+        {
+          "label": "Far North District Council: odgovorno kampiranje"
+        }
+      ],
       "priceTable": null
     },
     "east-cape-road-trip": {
@@ -1614,195 +1698,480 @@
       "priceTable": null
     },
     "christchurch-tekapo-aoraki-road-trip": {
-      "title": "Od Christchurcha do jezera Tekapo in Aorakija: 5-dnevno potovanje z avtom",
-      "description": "Ravnice Canterburyja, tirkizna jezera in alpsko vreme na klasični celinski poti.",
+      "title": "Iz Christchurcha do Mount Cooka: 5 dni kampiranja 2027",
+      "description": "Pet dni iz Christchurcha v Tekapo, Aoraki Mount Cook in Twizel: dnevne vožnje, kampi od brezplačnih do $86, novi most v dolini Hooker in parkirnine.",
       "region": "Mackenzie Country",
-      "imageAlt": "Cesta proti Aorakiju ob jezeru Pūkaki",
-      "intro": "Pet dni da kotlini Mackenzie čas, da zadiha. Potovanje je najlepše, če dobita Tekapo in Aoraki vsak cel dan, vreme pa odloča, kateri sprehodi in razgledišča pridejo na spored.",
+      "imageAlt": "Cesta proti Aorakiju ob jezeru Lake Pūkaki",
+      "intro": "Pet dni je ravno prav za pot iz Christchurcha v Tekapo in k Aoraki Mount Cooku. Prevozite približno 700 km, prespite štiri noči in imate dve priložnosti, da v dolini Hooker ujamete jasen dan. Kampiranje za dva stane za vso pot od $144 do približno $310, odvisno od tega, koliko elektrike želite.",
       "sections": [
         {
-          "heading": "Čez ravnice Canterburyja",
+          "heading": "Pet dni, štiri noči",
           "body": [
-            "Posebno hrano, gorivo in opremo kupite v Christchurchu, nato si za sproščen prvi počitek izberite Geraldine. Močni severozahodni vetrovi lahko motijo visoka vozila že, preden se pojavijo gore.",
-            "Lake Tekapo se v glavni sezoni hitro napolni. Rezervirajte zakonito prenočišče in ne predpostavljajte, da prazen prostor ob jezeru dovoljuje kampiranje; temno nebo pa varujte tako, da luči ne uporabljate več, kot je treba."
+            "Peljite se gor skozi Geraldine in Fairlie, dve noči prespite pod goro in se vrnite skozi Twizel. Če je napoved za drugi dan slaba, ga zamenjajte s četrtim. Aoraki je pogosto v oblakih, ko je Tekapo obsijan s soncem.",
+            "Pot domov zadnji dan traja z avtom skoraj štiri ure, z avtodomom pa še več. Za tisto popoldne ne rezervirajte leta."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Vožnja z avtom brez postankov, po usmerjanju OSRM na podatkih OpenStreetMap, izračunano 28. decembra 2026, zaokroženo.",
+            "head": [
+              "Dan",
+              "Pot",
+              "Razdalja",
+              "Vožnja",
+              "Prenočišče"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Geraldine, Fairlie, Lake Tekapo",
+                "227 km",
+                "3 h 5 min",
+                "Tekapo"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Lake Pūkaki, Aoraki",
+                "107 km",
+                "1 h 25 min",
+                "White Horse Hill"
+              ],
+              [
+                "3",
+                "Hooker Valley in Tasman Glacier",
+                "20 km",
+                "30 min",
+                "White Horse Hill"
+              ],
+              [
+                "4",
+                "Aoraki, Twizel, Lake Ruataniwha",
+                "66 km",
+                "55 min",
+                "Twizel"
+              ],
+              [
+                "5",
+                "Twizel, Lake Tekapo, Christchurch",
+                "283 km",
+                "3 h 50 min",
+                "Doma"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Od Tekapa do Aorakija",
+          "heading": "Kampi ob poti in njihove cene",
           "body": [
-            "Ob jezeru Pūkaki se proti severu odpravite šele, ko preverite obvestila o cesti do Aorakija in o parku. Razgled vabi k pogostim postankom, a uporabljajte urejena izogibališča in pustite prometne pasove proste.",
-            "Vreme pri Aorakiju se hitro spreminja, priljubljene sprehode pa lahko zaprejo zaradi vetra, snežnih plazov ali poplav. Začnite zgodaj, vzemite plasti oblačil in ko se alpska napoved poslabša, izberite kratek sprehod po dolini."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Twizel in vrnitev",
-          "body": [
-            "Twizel ponuja gorivo, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">živila</a> in zavetno alternativo izpostavljeni zgornji dolini. Pametno je tudi mesto za dodatno noč počitka po dolgem pohodu.",
-            "Vrnite se prek Fairlieja ali nadaljujte proti Wānaki le z realističnim <a data-guide=\"new-zealand-driving-day-planner\">voznim dnevom</a>. Pokrajina ne naredi utrujenosti, bočnega vetra ali ur vračila najetega vozila nič manj resničnih."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mackenzie je rezervat temnega neba",
-          "body": [
-            "Aoraki Mackenzie International Dark Sky Reserve obsega Tekapo, Twizel in območje Aorakija, nočno nebo pa je tu eno najboljših, ki so kjerkoli dostopna. Razsvetljava je po vsem rezervatu omejena, zato so zvezde tako lepe.",
-            "Uporabljajte rdečo svetilko, po možnosti izklopite žaromete vozila in dajte očem dvajset minut, da se pravilno privadijo. Telefonski zaslon pri polni svetlosti to uniči vsem naokoli."
+            "Pot gradite okoli kampa White Horse Hill, ker se pot Hooker Valley Track začne kar v njem. Rezervacija je obvezna in kamp je pogosto poln, predvsem od božiča do sredine februarja. Nima elektrike, ogenj in psi pa niso dovoljeni v nobenem letnem času.",
+            "Če je poln, je 20 minut niže po dolini Glentanner z elektriko in tuši. <a data-guide=\"freedom-camping-new-zealand-guide\">Prosto kampiranje</a> je v kraju Tekapo prepovedano."
           ],
           "tips": [
-            "Ponoči uporabljajte rdečo svetilko",
-            "Oči se privadijo v dvajsetih minutah",
-            "Razsvetljava je omejena z razlogom"
+            "Najprej White Horse Hill",
+            "Glentanner kot rezerva",
+            "Lake Poaka za varčevanje"
+          ],
+          "table": {
+            "caption": "Cena za dva odrasla za eno noč. Počitniški parki: cene na njihovih straneh za rezervacije za januar 2027 ali začetne cene, preverjene decembra 2026. DOC: cene za odrasle, preverjene 28. decembra 2026.",
+            "head": [
+              "Kamp",
+              "Brez elektrike",
+              "Z elektriko",
+              "Psi"
+            ],
+            "rows": [
+              [
+                "Lakes Edge, Tekapo",
+                "Od $64",
+                "Od $76",
+                "Vprašajte v parku"
+              ],
+              [
+                "White Horse Hill, Aoraki (DOC)",
+                "$40",
+                "Je ni",
+                "Ne"
+              ],
+              [
+                "Glentanner, Lake Pūkaki",
+                "Od $74",
+                "Od $86",
+                "Vprašajte v parku"
+              ],
+              [
+                "Twizel Holiday Park",
+                "$50",
+                "$60",
+                "Vprašajte v parku"
+              ],
+              [
+                "Lake Ruataniwha, Twizel",
+                "Od $48",
+                "$55",
+                "Da"
+              ],
+              [
+                "Lake Middleton, Ōhau (DOC)",
+                "$20",
+                "Je ni",
+                "Na povodcu"
+              ],
+              [
+                "Lake Poaka, Twizel (DOC)",
+                "Brezplačno",
+                "Je ni",
+                "Ne"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Pot Hooker Valley Track in novi most",
+          "body": [
+            "Julija 2026 so namesto starega drugega mostu odprli 189 m dolg viseči most. Po navedbah DOC je najdaljši na Novi Zelandiji, celotna pot do jezera Hooker Lake pa je spet odprta. Za 10 km tja in nazaj po skoraj ravnem računajte približno tri ure.",
+            "Od novembra do aprila je to najbolj obiskan sprehod v parku. Na pot se odpravite pred deveto ali po četrti popoldne. Če imate malo časa, se obrnite pri prvem mostu, 15 minut od parkirišča."
+          ],
+          "tips": [
+            "Prvi most: 15 min",
+            "Drugi most: 45 min",
+            "Hooker Lake: 1 h 30 min"
           ]
         },
         {
-          "heading": "Tekapo je čudovit in izjemno natrpan",
+          "heading": "Koliko zdaj stane parkiranje",
           "body": [
-            "Cerkev Church of the Good Shepherd je ena najbolj fotografiranih stavb v državi, avtobusni promet pa to odraža. Zgodaj zjutraj in pozno zvečer je edini čas, ko je kraj podoben tistemu s fotografij.",
-            "Je tudi delujoča cerkev in ne spomenik, bogoslužja pa imajo prednost pred fotografiranjem. Volčji bob ob obali jezera je mimogrede invazivna plevelna rastlina in ne domača posebnost, kakor dobro koli izgleda novembra."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Vreme pri Aorakiju in Hooker Valley",
-          "body": [
-            "Hooker Valley Track je izstopajoč kratek sprehod v parku: tri ure tja in nazaj, večinoma raven, tri viseči mostovi in na koncu ledeniško jezero z goro nad njim. Zmore ga večina ljudi, vreden pa je zgodnje svetlobe.",
-            "Vreme v vasi ni vreme v dolini, veter pa se skozi njo močno zažene. Vzemite vetrovno plast tudi ob toplem dnevu in napoved preverite v obiskovalnem središču, ne pa se zanašajte na napoved za mesto Twizel."
+            "Parkirišče White Horse Hill stane $2,50 za vsake pol ure ali $25 na dan, samo s kartico, prvih 20 minut je brezplačnih. Kdor tam kampira, parkira na območju kampa in ne plača. Parkirišče Tasman Glacier od 14. decembra 2026 stane $2,50 za vsake pol ure ali $20 na dan.",
+            "Od tam je več kot 300 stopnic in približno 15 minut do razgleda na led in ledeniško jezero. Če kampirate na White Horse Hillu, je to edina parkirnina, ki jo plačate."
           ],
           "tips": [
-            "Hooker Valley: tri ure tja in nazaj",
-            "Veter se skozi dolino močno zažene",
-            "Napoved preverite v obiskovalnem središču"
+            "Kartica, ne gotovina",
+            "Kampisti parkirajo v kampu zastonj"
           ]
         },
         {
-          "heading": "Nastanitve so zgoščene in pogosto razprodane",
+          "heading": "Gorivo, hrana in veter",
           "body": [
-            "Vas Aoraki ima omejeno število postelj, <a data-guide=\"doc-campsites-new-zealand-guide\">kamp DOC</a> pri White Horse Hill pa je poleti vsak dan poln. Twizel in Lake Pukaki imata več možnosti in sta v razumni vozni razdalji, zato sta praktična izhodišča za večino popotnikov.",
-            "Poleti brez izjeme rezervirajte vnaprej in upoštevajte, da v vasi ni supermarketa. Zaloge dopolnite v Twizlu ali Fairlieju, preden se odpravite v dolino."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Geraldine, Fairlie in dostop",
-          "body": [
-            "Celinska pot prek Geraldinea in Fairlieja je običajen dostop in obe mesti sta vredni postanka za zaloge; Fairlie je zadnja praktična možnost za dopolnitev zalog pred Tekapom. Vzpon čez Burkes Pass zaznamuje prehod v Mackenzie in sprememba pokrajine je nenadna.",
-            "Razgledišče Lake Pukaki na poti proti Aorakiju ponuja klasičen pogled po jezeru do gore, barva pa je res tako nenaravna, kot kažejo fotografije, zaradi lebdeče ledeniške moke. Zgodaj zjutraj je najbolj mirno in odsevi so najlepši, preden se dvigne veter.",
-            "Cesta v vas Aoraki je slepa, 55 kilometrov v eno smer od avtoceste. Vrnitev vključite v dan in je ne obravnavajte kot postanka na poti kam drugam, saj ni obvozne poti."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Termalni bazeni in možnost za deževen dan",
-          "body": [
-            "Tekapo Springs in bazeni v Omaramu vam dajo kaj početi, ko se vreme zapre, kar se v Mackenziju zgodi brez opozorila. Oba sta zlahka dosegljiva z glavne poti.",
-            "Ogledi observatorija Mount John so odvisni od vremena in se razprodajo. Če je napoved prvo noč jasna, ga izkoristite takrat in ga ne prihranite za pozneje."
+            "Gorivo natočite v Tekapu ali Twizelu. V vasi Aoraki Mount Cook Village črpalke ni, trgovina pa je majhna. Fairlie in Geraldine sta na poti gor dobra za kosilo in mesne pite.",
+            "Tu je nevaren severozahodnik. Ob Lake Pūkakiju lahko močno sunkovito piha tudi pri jasnem nebu, zato pred spanjem pospravite tendo in pri odpiranju držite vrata. Pozimi zjutraj na cesti State Highway 80 pričakujte led."
           ],
           "tips": [
-            "Jasno noč izkoristite, ko jo dobite",
-            "Termalni bazeni rešijo dan slabega vremena"
+            "Gorivo v Tekapu ali Twizelu",
+            "Ponoči pospravite tendo"
+          ]
+        },
+        {
+          "heading": "Dve jasni noči za zvezde",
+          "body": [
+            "Tekapo, Twizel in Aoraki ležijo v rezervatu temnega neba. Nebo je najtemnejše okoli mlaja, White Horse Hill pa je za opazovanje boljši od Tekapa, ker ob njem ni mesta.",
+            "Pozimi so noči daljše in hladnejše: v Twizelu je julija povprečna najnižja temperatura -3 °C, januarja pa 9 °C. Toplo spalno vrečo vzemite tudi poleti."
+          ],
+          "tips": [
+            "Načrtujte okoli mlaja",
+            "Rdeča svetilka, ne bela"
+          ]
+        },
+        {
+          "heading": "Načrtujte pet dni v aplikaciji KiwiCamping",
+          "body": [
+            "White Horse Hill, Glentanner in Twizel dodajte na potovanje v aplikaciji KiwiCamping in primerjajte napovedi. Tako boste vedeli, kateri dan nameniti gori.",
+            "Cene in opremljenost so v aplikaciji berljive tudi tam, kjer ob Lake Pūkakiju zmanjka signala. Na voljo je za iPhone."
+          ],
+          "tips": [
+            "Primerjajte napovedi, nato izberite dan",
+            "Glentanner shranite za rezervo"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Koliko dni potrebujete za Tekapo in Mount Cook?",
+          "Pet dni iz Christchurcha je ravno prav, z eno nočjo v Tekapu, dvema pri Aorakiju in eno v Twizelu. Zadoščajo tudi trije dnevi, če izpustite Twizel in drugo noč v gorah."
+        ],
+        [
+          "Ali lahko kampirate pri Mount Cooku?",
+          "Da, v kampu DOC White Horse Hill Campsite, kjer se začne pot Hooker Valley Track. Stane $20 za odraslega in $10 za otroka, rezervacija pa je obvezna."
+        ],
+        [
+          "Ali je pot Hooker Valley Track odprta?",
+          "Da. Celotna pot do jezera Hooker Lake je z novim 189 m dolgim mostom spet odprta od julija 2026. Pred odhodom preverite opozorila DOC, saj jo lahko zapreta veter in sneg."
+        ],
+        [
+          "Ali je parkiranje pri Mount Cooku plačljivo?",
+          "Da, na White Horse Hillu stane $2,50 za vsake pol ure ali $25 na dan, prvih 20 minut je brezplačnih. Kampisti z rezervacijo lahko brezplačno parkirajo v kampu."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Usmerjanje OSRM na podatkih OpenStreetMap (izračunano 28. decembra 2026)"
+        },
+        {
+          "label": "DOC: Hooker Valley Track"
+        },
+        {
+          "label": "DOC: White Horse Hill Campground"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapo"
+        },
+        {
+          "label": "Glentanner Park Centre"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Mackenzie District Council: kampiranje"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "west-coast-south-island-road-trip": {
-      "title": "Potovanje s kampiranjem po West Coastu Južnega otoka",
-      "description": "Deževni gozd, apnenec, ledeniki in Tasmansko morje od Westporta do Haasta.",
+      "title": "West Coast, Južni otok: 7 dni kampiranja na poti 2027",
+      "description": "7 dni po West Coastu od Westporta do Wānake: čas vožnje po dnevih, kampi DOC in cene, sprehodi k ledenikom, kje zmanjka bencina in kaj početi v dežju.",
       "region": "West Coast",
-      "imageAlt": "Deževni gozd, ki se srečuje s Tasmanskim morjem na West Coastu",
-      "intro": "West Coast je potovanje skozi vreme, ne seznam znamenitosti. Šest ali sedem dni daje dežju prostor, preprečuje, da bi doline ledenikov postale naglo ustavljanje, in vsak dolg odsek umesti v dnevno svetlobo.",
+      "imageAlt": "Deževni gozd ob Tasmanovem morju na West Coastu",
+      "intro": "Od Westporta do Wānake po West Coastu je približno 560 km in manj kot osem ur vožnje, zato vam v enem tednu skoraj vsak dan ostane večina časa za hojo. Po spodnjem načrtu nobena vožnja ne traja več kot dve uri in pol, dve noči prespite ob jezeru blizu Hokitike, pri ledenikih pa imate rezervni dan, ker ga bo dež zagotovo potreboval.",
       "sections": [
         {
-          "heading": "Od Westporta do Hokitike",
+          "heading": "Sedem dni na kratko",
           "body": [
-            "Pred odhodom preverite Buller Gorge in obalno cesto, nato se pri Punakaikiju ustavite glede na plimo in valovanje, ne glede na določeno minuto. Izbruhne luknje so naravni pojav, ne načrtovana predstava.",
-            "Hokitika je prva dobra točka za <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">oskrbo</a> in primeren kraj za sušenje opreme. Pounamu kupujte samo pri uglednih lokalnih prodajalcih in h kulturnim zgodbam pristopite pazljiveje kot k nalepki na spominku."
+            "Če prihajate iz Nelsona ali Pictona, začnite v Westportu. Iz Christchurcha prečkajte prelaz Arthur's Pass in se načrtu pridružite drugi dan v Hokitiki. Pot lahko prevozite tudi v obratni smeri, iz Wānake.",
+            "Najdaljši odsek je šesti dan, od Fox Glacierja čez reko Haast do Pleasant Flata. Na njem je najmanj storitev, zato se odpravite zgodaj in s polnim rezervoarjem."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Vožnja z avtom brez postankov, po usmerjanju OSRM na podatkih OpenStreetMap, izračunano 28. decembra 2026, zaokroženo. Z avtodomom računajte več časa.",
+            "head": [
+              "Dan",
+              "Pot",
+              "Razdalja",
+              "Vožnja",
+              "Prenočišče"
+            ],
+            "rows": [
+              [
+                "1",
+                "Westport, Punakaiki, Greymouth",
+                "101 km",
+                "1 h 20 min",
+                "Greymouth"
+              ],
+              [
+                "2",
+                "Greymouth, Hokitika, Lake Māhinapua",
+                "50 km",
+                "45 min",
+                "Lake Māhinapua"
+              ],
+              [
+                "3",
+                "Hokitika Gorge in Lake Kaniere",
+                "116 km",
+                "1 h 50 min",
+                "Lake Māhinapua"
+              ],
+              [
+                "4",
+                "Lake Māhinapua, Franz Josef",
+                "124 km",
+                "1 h 40 min",
+                "Otto/MacDonalds"
+              ],
+              [
+                "5",
+                "Franz Josef, Fox Glacier, Lake Matheson",
+                "47 km",
+                "50 min",
+                "Fox Glacier"
+              ],
+              [
+                "6",
+                "Fox Glacier, Haast, Pleasant Flat",
+                "168 km",
+                "2 h 10 min",
+                "Pleasant Flat"
+              ],
+              [
+                "7",
+                "Pleasant Flat, Blue Pools, Wānaka",
+                "97 km",
+                "1 h 20 min",
+                "Wānaka"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Dežela ledenikov",
+          "heading": "Kje kampirati in koliko stane",
           "body": [
-            "Franz Josef in Fox ponujata sprehode po dolini, polete, odvisne od vremena, in polna počitniška bivališča. Trenutni dostop do ledenikov sledi označenim potem in zaporam; stare fotografije ne kažejo, kje lahko obiskovalci danes varno stojijo.",
-            "Ohranite eno nerezervirano aktivnost, ker se oblaki in dež hitro premikajo. Deževen dan je še vedno lahko primeren za gozdne sprehode, termalne bazene ali počasno vožnjo, a nikoli ne prestopite ograje za boljši razgled."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Haast in alpski izhod",
-          "body": [
-            "Cesta proti jugu vključuje ozke mostove, slapove in območje peščenih muh. Imejte s seboj sredstvo proti žuželkam, zgodaj zaprite mreže in uporabljajte določena odlagališča, namesto da bi se ustavljali v ovinkih.",
-            "Pred prečkanjem prelaza Haast Pass preverite sneg, plazove in zapore. Natočite gorivo v Haastu ali Foxu in do teme pridite v Wānaka, ker zadnji ovinki ob jezeru zahtevajo polno pozornost."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Dež je pogoj, ne izjema",
-          "body": [
-            "Deli West Coasta prejmejo več kot pet metrov dežja na leto, Fox in Franz Josef pa ležita v enem najbolj mokrih naseljenih krajev kjerkoli. Potovanje, načrtovano tako, da se dežju izogne, tu ne uspe; potovanje, načrtovano za vožnjo v njem, deluje odlično.",
-            "Pošteno se opremite: resnično vodoodporna jakna, vodoodporne vreče za vse pomembno, rezervne nogavice in nekje v vozilu prostor za sušenje stvari. Nagrada so skoraj prazni kampi in deževni gozd, ki je tak, kot je, zaradi vremena."
+            "Na tej poti so glavna izbira <a data-guide=\"doc-campsites-new-zealand-guide\">kampi DOC</a>. Imajo stranišča, elektrike pa ne, zato za tuširanje in polnjenje naprav načrtujte počitniški park v Greymouthu ali pri ledenikih. Za Otto/MacDonalds in Lake Paringa je rezervacija obvezna, oba pa sta majhna.",
+            "Gillespies Beach blizu Fox Glacierja ima osem mest in dovozno cesto, ki po navedbah DOC ni primerna za avtodome in prikolice. Pojdite z avtom in šotorom ali pa ostanite v vasi."
           ],
           "tips": [
-            "Načrtujte vožnjo v dežju, ne izogibanje",
-            "Vodoodporne vreče za vse pomembno",
-            "Prazni kampi so nagrada"
+            "Najprej Otto/MacDonalds",
+            "Vmes ena noč z elektriko",
+            "Gillespies Beach le za šotore"
+          ],
+          "table": {
+            "caption": "Pristojbine DOC na osebo na noč, preverjene 28. decembra 2026, od severa proti jugu.",
+            "head": [
+              "Kamp",
+              "Odrasli",
+              "Otrok",
+              "Mesta"
+            ],
+            "rows": [
+              [
+                "Lyell, Buller Gorge",
+                "$18",
+                "$9",
+                "18"
+              ],
+              [
+                "Lake Māhinapua",
+                "$18",
+                "$9",
+                "100"
+              ],
+              [
+                "Hans Bay, Lake Kaniere",
+                "$15",
+                "$7,50",
+                "40"
+              ],
+              [
+                "Lake Ianthe",
+                "$10",
+                "$5",
+                "12"
+              ],
+              [
+                "Otto/MacDonalds",
+                "$18",
+                "$9",
+                "20"
+              ],
+              [
+                "Gillespies Beach",
+                "$18 do $20",
+                "$9 do $10",
+                "8"
+              ],
+              [
+                "Lake Paringa",
+                "$18",
+                "$9",
+                "12"
+              ],
+              [
+                "Pleasant Flat",
+                "$15",
+                "$7,50",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Punakaiki: plima, valovi in plačljivo parkiranje",
+          "body": [
+            "Da morska voda brizga skozi luknje v skalah Pancake Rocks, morata biti plima in valovanje z zahoda. Čas plime preverite za Westport in temu prilagodite 45 minut vožnje do tja. Ob mirni oseki se skale še vedno splača videti, brizgov pa ne bo.",
+            "DOC zdaj parkirišče zaračunava: $2,50 za vsake pol ure ali $20 na dan, samo s kartico, prvih deset minut je brezplačnih. V Punakaikiju ni bencinske črpalke, zato natočite gorivo v Westportu ali Greymouthu."
+          ],
+          "tips": [
+            "Pridite ob plimi",
+            "Za parkirnino kartica",
+            "V Punakaikiju ni goriva"
           ]
         },
         {
-          "heading": "Peščene muhe niso pretiravanje",
+          "heading": "Ledeniki: ne pričakujte prizorov s starih fotografij",
           "body": [
-            "<a data-guide=\"sandflies-new-zealand-camping\">Peščene muhe</a> na West Coastu so neusmiljene ob zori in somraku, blizu vode in v mirnem vremenu. Najdejo vsako režo v mreži šotora, pike pa srbijo dneve. Ta en dejavnik pokvari več potovanj po West Coastu kot dež.",
-            "Imejte močno sredstvo proti žuželkam in ga nanesite, preden stopite iz vozila, ne po tem. Zvečer pokrijte gležnje in zapestja, pred odhodom od doma preverite mrežo šotora in vzemite antihistaminsko kremo, ker jo boste želeli."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Ledeniki so se močno umaknili",
-          "body": [
-            "Franz Josef in Fox nimata več dostopa do ledu iz dna doline, čelo ledenika pa je daleč za koncem sprehajalnih poti. Sprehodi po dolini so še vedno vredni, a edini način, da pridete na led, je helikopter, ki je drag in odvisen od vremena.",
-            "Heli-hike rezervirajte zgodaj med bivanjem, da lahko odpoved zaradi vremena prestavite. Če ne poleti, vam sprehod po dolini Franz Josef in razgledišče na ledenik Fox še vedno dasta občutek merila, sprehod z odsevom Lake Matheson pa je verjetno boljša izkušnja."
+            "Oba ledenika sta se umaknila visoko po dolinah. Pot k ledeniku Franz Josef se konča na razgledišču v dolini, ker je reka odnesla nadaljevanje, cesto pa lahko po močnem dežju zaprejo. Na led pridete samo s helikopterjem.",
+            "Polet rezervirajte za prvo dopoldne, da ga lahko ob odpovedi prestavite na naslednji dan. Če zmagajo oblaki, obhodite jezero Lake Matheson: 4,4 km dolg krog vzame 1 h 30 min, najlepši je ob zori ali v mraku. Parkirišče pri ledeniku Franz Josef ima enake cene kot v Punakaikiju."
           ],
           "tips": [
-            "Dostopa do ledu iz dna doline ni več",
-            "Heli-hike se pogosto odpovejo zaradi vremena",
-            "Lake Matheson je zanesljiva alternativa"
+            "Polet že prvo dopoldne",
+            "Lake Matheson ob zori",
+            "Preverite, ali je cesta odprta"
           ]
         },
         {
-          "heading": "Gorivo, hrana in vrzel pri Haastu",
+          "heading": "Dež, reke in peščene mušice",
           "body": [
-            "Obala ima dolge odseke brez storitev, odsek od Foxa čez Haast do Wānake pa je tisti, za katerega morate načrtovati. Natočite gorivo pred Haastom, vzemite hrano in pričakujte, da <a data-guide=\"kiwicamping-offline-data-guide\">ne bo signala</a> na večini poti.",
-            "Punakaiki, Hokitika in Greymouth imajo zaloge in so vredni postanka tudi sami po sebi. Pancake Rocks so najboljše ob visoki plimi z valovanjem, kar je vredno preveriti, namesto da pridete ob mirni vodi v zatišnem dnevu."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Punakaiki, Hokitika in postanki vmes",
-          "body": [
-            "Pancake Rocks pri Punakaikiju so najboljše ob visoki plimi z zahodnim valovanjem, ko izbruhne luknje delujejo. Ob oseki v mirnem dnevu so še vedno zanimive, a precej manj dramatične, zato pred odločitvijo o postanku preverite plimo.",
-            "Hokitika Gorge, približno pol ure v notranjost od mesta, ima vodo turkizne barve, ki je na fotografijah videti obdelana, pa ni. Je kratek lahek sprehod in eden boljših postankov za ceno na obali.",
-            "Med mesti ima obala vrsto krajev DOC in lagun, ki nagradijo nenačrtovan postanek. Lake Mahinapua, Lake Ianthe in Ship Creek imajo kratke sprehode in so veliko mirnejši od vasi ob ledenikih."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Whitebait, zeleni kamen in lokalna pravila",
-          "body": [
-            "Sezona whitebaita poteka spomladi s strogimi pravili o načinu in lokaciji, domačini pa jo jemljejo zelo resno. Pounamu je zakonito v lasti Ngai Tahu, odvzem zelenega kamna iz rek in s plaž pa ni dovoljen.",
-            "Pounamu raje kupite pri licenciranem rezbarju, kar podpre ljudi, ki jim pripada, in vam da boljši kos kot rečni kamen."
+            "V vaseh pod ledenikoma na leto pade več metrov dežja. Lije močno, potem se zjasni. Posteljnino imejte v nepremočljivi vreči, šotorite nad potokom in ne tik ob njem, pred poletom domov pa si pustite prost dan.",
+            "<a data-guide=\"sandflies-new-zealand-camping\">Peščene mušice</a> pikajo podnevi ob vodi, preženeta pa jih veter in tema. Repelent nanesite, še preden odprete vrata. Po močnem dežju lahko plazovi zaprejo cesto State Highway 6 brez kratkega obvoza, zato vsako jutro preverite NZTA Journey Planner."
           ],
           "tips": [
-            "Ne jemljite zelenega kamna iz rek",
-            "Pounamu kupite pri licenciranem rezbarju"
+            "Suha vreča za posteljnino",
+            "Repelent, preden izstopite",
+            "Vsako jutro stanje cest"
+          ]
+        },
+        {
+          "heading": "Čez prelaz Haast Pass do Wānake",
+          "body": [
+            "Gorivo natočite v Fox Glacierju ali Haastu. Telefonski signal je med krajema slab, na večjem delu prelaza pa ga sploh ni. Pleasant Flat lepo razdeli prečkanje na dva dela, z gorami na obeh straneh in z manj kot uro in pol vožnje do Wānake.",
+            "Zadnji dan je spet odprta pot do tolmunov Blue Pools: približno 30 minut v vsako smer do mostu, 10 km severno od Makarore. Po močnem dežju voda porjavi. DOC namerava januarja 2027 uvesti parkirnino na tem parkirišču."
+          ],
+          "tips": [
+            "Poln rezervoar pred Haastom",
+            "Prelaz prevozite podnevi",
+            "Blue Pools v suhem vremenu"
+          ]
+        },
+        {
+          "heading": "Načrtujte West Coast v aplikaciji KiwiCamping",
+          "body": [
+            "Sedem noči dodajte na potovanje v aplikaciji KiwiCamping, še preden zapustite Westport ali Christchurch. Prikaže razdalje med postanki in vremensko napoved za vsak kamp, zato veste, ali je bolje zamenjati ledeniški in jezerski dan.",
+            "Podatki o krajih so berljivi tudi brez signala, tega pa na tej cesti pogosto ne boste imeli. Aplikacija je za iPhone."
+          ],
+          "tips": [
+            "Dneve menjajte po napovedi",
+            "Shranite rezervo z elektriko"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Koliko dni potrebujete za West Coast na Južnem otoku?",
+          "Sedem dni od Westporta do Wānake je ravno prav, z dvema nočema blizu Hokitike in dvema pri ledenikih. Najmanj so štirje dnevi, če Westport izpustite in začnete v Hokitiki."
+        ],
+        [
+          "Kako dolga je vožnja od Westporta do Wānake?",
+          "Približno 560 km in 7,5 ure vožnje brez postankov po cesti State Highway 6 skozi Greymouth, Hokitiko, Franz Josef, Fox Glacier in Haast."
+        ],
+        [
+          "Ali lahko do ledenika Franz Josef pridete peš?",
+          "Peš lahko pridete do razgledišča v dolini, do ledu pa ne. Reka je višje po dolini prekinila pot, na ledenik pa se da priti samo s helikopterjem."
+        ],
+        [
+          "Kdaj je najboljši čas za pot po West Coastu?",
+          "Najdaljša suha obdobja so praviloma od februarja do aprila in sredi zime. Dež pričakujte v vsakem mesecu in si pustite rezervni dan."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Usmerjanje OSRM na podatkih OpenStreetMap (izračunano 28. decembra 2026)"
+        },
+        {
+          "label": "DOC: skale Pancake Rocks in morski brizgi v Punakaikiju"
+        },
+        {
+          "label": "DOC: narodni park Westland Tai Poutini"
+        },
+        {
+          "label": "DOC: narodni park Mount Aspiring"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "queenstown-glenorchy-camping": {
@@ -2296,99 +2665,234 @@
       "priceTable": null
     },
     "arthurs-pass-camping-route": {
-      "title": "Kampiranje ob poti čez Arthur's Pass: od Christchurcha do Zahodne obale",
-      "description": "Z vožnjo iz Christchurcha na Zahodno obalo čez Arthur's Pass: prepletene reke, alpski sprehodi, kje kampirati na poti in kaj zahteva cesta čez prelaz.",
-      "region": "Canterbury in Zahodna obala",
-      "imageAlt": "Avtocesta čez Arthur's Pass pod alpskimi vrhovi",
-      "intro": "State Highway 73 je prečkanje, ki si zasluži dva ali tri dni. Castle Hill, vas Arthur's Pass in spust do Otire se vsi izplačajo pri dnevni svetlobi, sneg, veter in keje pa zahtevajo več pozornosti, kot bi kazala sama razdalja.",
+      "title": "Kampiranje na Arthur's Pass: 3 dni, kampi DOC in sprehodi 2027",
+      "description": "Čez Arthur's Pass v treh dneh: šest kampov DOC s cenami, najboljši kratki sprehodi, plačljiva parkirišča, papige kea, zimska vožnja in kam smejo psi.",
+      "region": "Canterbury in West Coast",
+      "imageAlt": "Gorska cesta čez prelaz Arthur's Pass",
+      "intro": "Cesta State Highway 73 od Christchurcha do Hokitike meri približno 250 km in zahteva štiri ure vožnje, kar večina opravi v enem dopoldnevu. Namenite ji raje tri dni in dve noči. Ob poti je šest kampov DOC, od brezplačnih do $18 za odraslega, sprehodi pa se začnejo kar ob cesti.",
       "sections": [
         {
-          "heading": "Pristop iz Canterburyja",
+          "heading": "Trije dnevi",
           "body": [
-            "Iz Christchurcha odrinite po preverjeni napovedi za prelaz in stanju ceste. Pri Castle Hillu se ustavite le na urejenem parkirišču ter med apnenčastimi tvorbami spoštujte kulturna in naravovarstvena navodila.",
-            "Lake Pearson in drugi kampi imajo natančna pravila za vozila, ognje in objekte. Izbrani kamp potrdite pred prihodom in vzemite vodo, primerno za preprosto alpsko noč."
+            "Prvi dan so na vrsti apnenec in jezera, drugi gore, tretji pa se spustite v deževni gozd. Prelaz sam je na višini 920 m, strmi del pa je na strani Otire.",
+            "Hrano in gorivo kupite pred odhodom. V Springfieldu je zadnja priročna črpalka na canterburyjski strani, vaška trgovina v Arthur's Passu pa je majhna in draga."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Vožnja z avtom brez postankov, po usmerjanju OSRM na podatkih OpenStreetMap, izračunano 28. decembra 2026, zaokroženo.",
+            "head": [
+              "Odsek",
+              "Razdalja",
+              "Vožnja",
+              "Postanek za"
+            ],
+            "rows": [
+              [
+                "Od Christchurcha do Springfielda",
+                "66 km",
+                "1 h 5 min",
+                "Gorivo in hrana"
+              ],
+              [
+                "Od Springfielda do Castle Hilla",
+                "30 km",
+                "25 min",
+                "Apnenčaste skale"
+              ],
+              [
+                "Od Castle Hilla do Lake Pearsona",
+                "22 km",
+                "25 min",
+                "Cave Stream, prva noč"
+              ],
+              [
+                "Od Lake Pearsona do vasi Arthur's Pass",
+                "34 km",
+                "30 min",
+                "Sprehodi, druga noč"
+              ],
+              [
+                "Od vasi Arthur's Pass do Otire",
+                "13 km",
+                "15 min",
+                "Razgledišče na viadukt"
+              ],
+              [
+                "Od Otire do Kumare",
+                "59 km",
+                "50 min",
+                "Deževni gozd in reke"
+              ],
+              [
+                "Od Kumare do Hokitike",
+                "29 km",
+                "25 min",
+                "Plaža in naplavljen les"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Vas Arthur's Pass",
+          "heading": "Šest kampov DOC od vzhoda proti zahodu",
           "body": [
-            "Vas uporabite kot izhodišče za sprehode in obiščite center DOC za aktualne nasvete o poteh. Alpske poti segajo od kratkih sprehodov po dolini do resnega gorniškega terena, razliko pa samo imena ne pokažejo.",
-            "Keje so inteligentne in uničujoče okoli nenadzorovane opreme. Nikoli jih ne hranite, pospravite proste predmete in zaščitite gumo ali izpostavljene dele, ne da bi škodovali pticam."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Od Otire do obale",
-          "body": [
-            "Spuščajte se previdno skozi viadukt in strme dele ter uporabljajte nižje prestave namesto stalnega zaviranja. Led, veter in težka vozila lahko hitro spremenijo značaj ceste.",
-            "Do Hokitike ali Greymoutha pridite pred mrakom za popolno obnovo. Če se prelaz zapre, počakajte ali uporabite dobro načrtovano alternativo, ne pa iskanja makadamske bližnjice."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Najvišji od treh alpskih prelazov",
-          "body": [
-            "Arthur's Pass je z 920 metri najvišji in najbolj vremensko izpostavljen glavni alpski cestni prelaz. Odsek Otira Gorge na zahodni strani je strm z viaduktom, sneg, led in močan veter pa ga pozimi redno zaprejo.",
-            "Pred odhodom preverite stanje pri NZTA, pozimi vzemite verige in zaprtje obravnavajte kot razlog za spremembo poti, ne za čakanje. Alternativi prek Lewis Passa in Haast Passa sta obe dolga ovinka."
+            "Lake Pearson je najlepši, s čopastimi ponirki na vodi in brez motornih čolnov. Klondyke Corner je najprostornejši, na rečni ravnici 8 km pred vasjo. Avalanche Creek je v sami vasi: priročen in s stranišči na splakovanje, vendar bolj ali manj parkirišče, ponoči pa mimo vozijo vlaki in tovornjaki.",
+            "Rezervirajte po spletu, za isti večer do 20. ure. Rezervacija po telefonu ali osebno stane $10 več. Ob pisanju je DOC sprejemal rezervacije do 30. junija 2027."
           ],
           "tips": [
-            "Najvišji glavni alpski prelaz z 920 m",
-            "Otira Gorge je strm z viaduktom",
-            "Pozimi vzemite verige"
+            "Lake Pearson za razgled",
+            "Klondyke Corner za prostor",
+            "Avalanche Creek: splakovalni WC"
+          ],
+          "table": {
+            "caption": "Pristojbine DOC na osebo na noč, preverjene 28. decembra 2026. Razdalje so od vasi Arthur's Pass.",
+            "head": [
+              "Kamp",
+              "Odrasli",
+              "Otrok",
+              "Mesta",
+              "Razdalja"
+            ],
+            "rows": [
+              [
+                "Mistletoe Flats",
+                "$15",
+                "$7,50",
+                "10",
+                "Craigieburn"
+              ],
+              [
+                "Lake Pearson / Moana Rua",
+                "$15",
+                "$7,50",
+                "20",
+                "35 km"
+              ],
+              [
+                "Hawdon Shelter",
+                "$10",
+                "$5",
+                "30",
+                "24 km"
+              ],
+              [
+                "Andrews Shelter",
+                "Brezplačno",
+                "Brezplačno",
+                "20",
+                "Mount White Road"
+              ],
+              [
+                "Klondyke Corner",
+                "$15",
+                "$7,50",
+                "40",
+                "8 km"
+              ],
+              [
+                "Avalanche Creek",
+                "$18",
+                "$9",
+                "30",
+                "0 km"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "1. dan: Castle Hill in Cave Stream",
+          "body": [
+            "Kura Tāwhiti ali Castle Hill je polje apnenčastih stolpov, med katerimi se lahko sprehajate kakšno uro. Za ljudstvo Ngāi Tahu je to svet kraj, zato jejte na parkirišču in ne stopajte po rastlinah. Sredi januarja 2027 tam začnejo zaračunavati parkirnino.",
+            "Pri jami Cave Stream se odpravite po krožni poti nad jamo. Pot skozi jamo pomeni globoko, mrzlo vodo v temi in tam so že umirali ljudje. DOC opozarja, da je zaradi nedavnih poplav težja kot nekoč."
+          ],
+          "tips": [
+            "Na Castle Hill brez psov",
+            "Hodite nad jamo Cave Stream"
           ]
         },
         {
-          "heading": "Keje bodo poškodovale vaše vozilo",
+          "heading": "2. dan: sprehodi iz vasi",
           "body": [
-            "Keje pri Arthur's Passu in Otiri so inteligentne, radovedne in uničujoče ter odtrgajo gumijasta tesnila, brisalce, strešne nosilce in vse mehko na parkiranem vozilu. To ni majhno tveganje, ampak običajen izid, če kombi pustite brez nadzora na parkiriščih.",
-            "Nikoli jih ne hranite, saj jih človeška hrana privablja na parkirišča in ceste, kjer jih povozijo. Pospravite vse prosto in pričakujte, da bodo odprle torbo, za katero ste mislili, da je zaprta."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Sprehodi so kratki in strmi",
-          "body": [
-            "Devils Punchbowl Falls je ura hoje v obe smeri in večinoma stopnice. Avalanche Peak je resen alpski dan z resno izpostavljenostjo in brez zavetja, zato ga ne poskušajte v slabem vremenu ali brez prave opreme, čeprav je označena pot iz vasi.",
-            "Castle Hill na vzhodnem pristopu je lahek sprehod med apnenčastimi tvorbami in je dober odmor med vožnjo. Je tudi pomembno mesto za Ngāi Tahu, zato ostanite na poteh in se po tem ravnajte."
+            "Slap Devils Punchbowl Falls pada 131 m globoko. Pot se po več kot 400 stopnicah vzpne skozi bukov gozd do ploščadi, ki jo ob močnem slapu pošteno poškropi. Potoka Wardens Creek ne prečkajte, če je deroč.",
+            "Avalanche Peak je povsem drugačen dan: 1.100 m vzpona na 2,5 km do vrha na 1.833 m. Na njem so že umirali ljudje. Pojdite samo v jasnem vremenu, zgodaj zjutraj in po posvetu v centru za obiskovalce."
           ],
           "tips": [
-            "Avalanche Peak je prava alpska pot",
-            "Devils Punchbowl je ura stopnic",
-            "Castle Hill je lahek postanek ob cesti"
+            "K slapu, razen če potoki poplavljajo",
+            "Avalanche Peak le v jasnem"
           ]
         },
         {
-          "heading": "Storitve v vasi so minimalne",
+          "heading": "Plačljivo parkiranje, tatovi in papige kea",
           "body": [
-            "Vas Arthur's Pass ima majhno trgovino, kavarno in omejeno gorivo ter ni kraj, kjer bi se zanesli na popolno oskrbo. Natočite v Springfieldu na vzhodni strani ali v Kumari na zahodni strani in vzemite hrano za prečkanje.",
-            "<a data-guide=\"doc-campsites-new-zealand-guide\">Kampi DOC</a> pri vasi so preprosti in so lahko zelo hladni, saj ležijo visoko tudi poleti. Vzemite toplejšo posteljnino, kot bi pričakovali na nižinah Canterburyja."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Vlak TranzAlpine kot alternativa",
-          "body": [
-            "Vlak TranzAlpine sledi približno istemu koridorju med Christchurchem in Greymouthom in velja za eno najlepših železniških potovanj kjerkoli. Deluje kot dnevni izlet tja in nazaj iz Christchurcha brez vozila ali kot način, da prelaz vidite v vremenu, ki vožnjo naredi neprijetno.",
-            "Če vozite, vam razgledišči Otira Viaduct in Bealey Valley pokažeta velikost prelaza brez dolgega sprehoda. Obe imata parkirišče in obe sta kraja, kjer bodo keje raziskale vaše vozilo.",
-            "Če prihajate z vzhoda, vožnjo prekinjata Castle Hill in naravni rezervat Cave Stream. Cave Stream je prava jama za prehod, ki zahteva svetilko, topla oblačila in pozornost na vodostaj, po dežju pa je ne smete poskusiti."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kje prekiniti prečkanje",
-          "body": [
-            "Vas Arthur's Pass je očiten postanek, a je majhna, hladna in pogosto polna. Springfield na vzhodni strani ter Kumara ali Hokitika na zahodni strani imajo več možnosti in boljše storitve.",
-            "Če je prelaz zaprt ali je napoved slaba, je Lewis Pass na severu nadomestno prečkanje in sam po sebi lepa vožnja, z vročimi bazeni v Maruii ob poti."
+            "Od 14. decembra 2026 parkirišče Devils Punchbowl stane $2,50 za vsake pol ure ali $20 na dan, samo s kartico. Prvih deset minut je brezplačnih, spanje tam ni dovoljeno. Če kampirate v vasi, pojdite do začetka poti raje peš.",
+            "DOC opozarja na vlome na parkiriščih ob začetkih poti, zato dragocenosti vzemite s seboj. Papige kea trgajo tesnila na oknih, brisalce in šotorsko platno. Ne hranite jih, vse zaprite in čevlje pospravite noter."
           ],
           "tips": [
-            "Vas je majhna in pogosto polna",
-            "Lewis Pass je nadomestno prečkanje"
+            "Vzemite bančno kartico",
+            "Na sedežih nič",
+            "Ponoči čevlje noter"
+          ]
+        },
+        {
+          "heading": "Zima, veter in psi",
+          "body": [
+            "Med majem in oktobrom lahko sneg zapre prelaz, na cesti pa boste morda potrebovali verige. Zaradi močnega severozahodnika je prelaz Porters Pass z visokim avtodomom naporen v vsakem letnem času. Pred odhodom s katere koli strani preverite NZTA Journey Planner.",
+            "V narodnem parku so psi prepovedani. Edini kamp s tega seznama, ki jih sprejema, je Mistletoe Flats, psi pa morajo biti na povodcu. Naslednja možnost je Goldsborough blizu Hokitike."
+          ],
+          "tips": [
+            "Pozimi verige s seboj",
+            "Psi: le Mistletoe Flats"
+          ]
+        },
+        {
+          "heading": "Načrtujte prelaz v aplikaciji KiwiCamping",
+          "body": [
+            "Dokler imate v Springfieldu še signal, v aplikaciji KiwiCamping shranite dva od šestih kampov. Za vsakega dobite ceno, opremljenost in napoved, podatki pa se odprejo <a data-guide=\"kiwicamping-offline-data-guide\">tudi brez signala</a>.",
+            "Če napovedujejo sneg ali veter, drugo noč prestavite niže, k Lake Pearsonu, in prelaz prečkajte naslednji dan. Aplikacija je za iPhone."
+          ],
+          "tips": [
+            "Izberite v Springfieldu",
+            "Ob vetru prestavite noč"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Kje lahko kampirate na Arthur's Passu?",
+          "V vasi v kampu Avalanche Creek, 8 km južneje v Klondyke Cornerju ali dlje proti vzhodu v kampih Hawdon Shelter, Andrews Shelter, Lake Pearson in Mistletoe Flats. Vseh šest je kampov DOC."
+        ],
+        [
+          "Ali je na Arthur's Passu mogoče brezplačno kampirati?",
+          "Da. Andrews Shelter ob cesti Mount White Road je brezplačen in ima 20 mest. Na parkiriščih ob začetkih poti v vasi spanje ni dovoljeno."
+        ],
+        [
+          "Ali je Arthur's Pass težko prevoziti z avtodomom?",
+          "V suhem vremenu ne. Cesta je ves čas asfaltirana, na strani Otire pa so strmi klanci. V snegu ali močnem vetru počakajte en dan."
+        ],
+        [
+          "Koliko časa traja vožnja čez Arthur's Pass?",
+          "Od Christchurcha do Hokitike je približno 250 km in štiri ure brez postankov. Od Christchurcha do vasi sta približno dve uri."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Usmerjanje OSRM na podatkih OpenStreetMap (izračunano 28. decembra 2026)"
+        },
+        {
+          "label": "DOC: narodni park Arthur's Pass"
+        },
+        {
+          "label": "DOC: pot Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "DOC: Kura Tāwhiti (Castle Hill)"
+        },
+        {
+          "label": "DOC: naravni rezervat Cave Stream Scenic Reserve"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "banks-peninsula-camping-weekend": {
@@ -2488,99 +2992,297 @@
       "priceTable": null
     },
     "south-island-two-week-road-trip": {
-      "title": "Potovanje s kampiranjem po Južnem otoku: realna 14-dnevna zanka",
-      "description": "Dvotedenska pot, ki ohrani čas za gore, obalo in Fiordland, namesto da zbira mesta.",
+      "title": "Po Južnem otoku v 14 dneh: načrt kampiranja 2027",
+      "description": "14-dnevni krog po Južnem otoku iz Christchurcha: Tekapo, Aoraki, Wānaka, Milford Sound, ledeniki in Arthur's Pass, z vožnjami, kampi in okoli $685 za prenočišča.",
       "region": "Južni otok",
-      "imageAlt": "Alpska cesta na Južnem otoku in avtodom",
-      "intro": "Štirinajst dni zadošča za nepozabno zanko po Te Waipounamu, če itinerar sprejme omejitve. Ta različica izbere Mackenzie Country, Wānako, Fiordland in West Coast, z dvema prožnima nočema za vreme.",
+      "imageAlt": "Gorska cesta na Južnem otoku in avtodom",
+      "intro": "Krožna pot se začne in konča v Christchurchu, meri približno 2.030 km in dvakrat prečka Južne Alpe, vsakič po drugem prelazu. To je okoli 30 ur vožnje v 14 dneh, torej dobri dve uri na dan. Trinajst noči kampiranja za dva v spodnjih kampih stane približno $685.",
       "sections": [
         {
-          "heading": "Od Christchurcha do Fiordlanda",
+          "heading": "Krožna pot dan za dnem",
           "body": [
-            "Tekapu ali Aoraki namenite dve noči, nato potujte prek Wānake do Te Anaua, ne da bi dolge pohode in dolge vožnje silili v isti dan. Queenstown je lahko postanek za oskrbo ali ena noč, ne obveznost.",
-            "Najprej rezervirajte noči, ki jih je težko nadomestiti: aktivnosti v Milfordu, kampe DOC v visoki sezoni in vsako bivanje v času počitnic. Navadne mestne kampe pustite prožne okoli njih."
+            "Dva dneva sta skoraj brez vožnje, eden v Wānaki in eden pri ledenikih. Imejte ju za rezervo: če zaprejo prelaz ali odpovejo plovbo, ju porabite in preostanek načrta ostane cel.",
+            "Naporni so 6., 7., 9. in 13. dan. DOC za cesto Milford Road priporoča 2,5 ure v vsako smer, čeprav zemljevid kaže manj."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Vožnja z avtom brez postankov, po usmerjanju OSRM na podatkih OpenStreetMap, izračunano 28. decembra 2026, zaokroženo. Z avtodomom računajte več časa.",
+            "head": [
+              "Dan",
+              "Pot",
+              "Razdalja",
+              "Vožnja"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Lake Tekapo",
+                "226 km",
+                "3 h"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Aoraki / Mount Cook",
+                "104 km",
+                "1 h 20 min"
+              ],
+              [
+                "3",
+                "Hooker Valley Track, Twizel",
+                "65 km",
+                "50 min"
+              ],
+              [
+                "4",
+                "Twizel, Lindis Pass, Wānaka",
+                "144 km",
+                "1 h 55 min"
+              ],
+              [
+                "5",
+                "Wānaka",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "6",
+                "Wānaka, Te Anau",
+                "226 km",
+                "3 h 15 min"
+              ],
+              [
+                "7",
+                "Te Anau, Milford Sound, Te Anau",
+                "235 km",
+                "5 h"
+              ],
+              [
+                "8",
+                "Te Anau, Queenstown",
+                "171 km",
+                "2 h 15 min"
+              ],
+              [
+                "9",
+                "Queenstown, Haast Pass, Pleasant Flat",
+                "165 km",
+                "2 h 30 min"
+              ],
+              [
+                "10",
+                "Pleasant Flat, Haast, Franz Josef",
+                "190 km",
+                "2 h 35 min"
+              ],
+              [
+                "11",
+                "Franz Josef",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "12",
+                "Franz Josef, Hokitika",
+                "134 km",
+                "1 h 45 min"
+              ],
+              [
+                "13",
+                "Hokitika, Punakaiki, Arthur's Pass",
+                "224 km",
+                "3 h 10 min"
+              ],
+              [
+                "14",
+                "Arthur's Pass, Christchurch",
+                "148 km",
+                "2 h 5 min"
+              ]
+            ]
+          }
         },
         {
-          "heading": "West Coast proti severu",
+          "heading": "Trinajst noči in koliko stanejo",
           "body": [
-            "Haast Pass prečkajte šele, ko preverite cesto in napoved. Ledeniško območje potrebuje vsaj dve noči, če je pomemben polet ali večji pohod, ker oblaki in dež pogosto prerazporedijo načrt.",
-            "Hokitika ali Greymouth zagotovita ponastavitev pred Punakaikijem in alpskim povratkom. Pranje, gorivo in <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">živila</a> urejajte premišljeno, namesto da vsak dan izgubljate čas z majhnimi opravki."
+            "Mešanica je namerna: kampi DOC tam, kjer je bistvo razgled, vsakih nekaj noči pa <a data-guide=\"holiday-parks-new-zealand-guide\">počitniški parki</a> za elektriko, tuše in pranje perila. Cene v počitniških parkih se okoli božiča in velike noči zvišajo, zato naj vam te veljajo za običajno poletno noč.",
+            "Če želite porabiti manj, Twizel zamenjajte za brezplačni kamp DOC Lake Poaka, eno noč v Te Anauju pa za Henry Creek za $36. Skupni znesek tako pade na približno $585."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Cena za dva odrasla za eno noč. Počitniški parki: najnižja cena mesta z elektriko na njihovih straneh za rezervacije za januar ali februar 2027, preverjena decembra 2026. DOC: cene za odrasle, preverjene 28. decembra 2026.",
+            "head": [
+              "Noč",
+              "Kamp",
+              "Vrsta",
+              "Na noč"
+            ],
+            "rows": [
+              [
+                "1",
+                "Lakes Edge, Tekapo",
+                "Počitniški park",
+                "$76"
+              ],
+              [
+                "2",
+                "White Horse Hill, Aoraki",
+                "DOC",
+                "$40"
+              ],
+              [
+                "3",
+                "Twizel Holiday Park",
+                "Počitniški park",
+                "$60"
+              ],
+              [
+                "4 in 5",
+                "Outlet Camp, Wānaka",
+                "Počitniški park",
+                "$50"
+              ],
+              [
+                "6 in 7",
+                "Te Anau Lakeview",
+                "Počitniški park",
+                "$75"
+              ],
+              [
+                "8",
+                "Creeksyde, Queenstown",
+                "Počitniški park",
+                "$85"
+              ],
+              [
+                "9",
+                "Pleasant Flat, Haast",
+                "DOC",
+                "$30"
+              ],
+              [
+                "10 in 11",
+                "Otto/MacDonalds, Franz Josef",
+                "DOC",
+                "$36"
+              ],
+              [
+                "12",
+                "Lake Māhinapua, Hokitika",
+                "DOC",
+                "$36"
+              ],
+              [
+                "13",
+                "Avalanche Creek, Arthur's Pass",
+                "DOC",
+                "$36"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Povratek čez Arthur's Pass",
+          "heading": "Te štiri rezervirajte, drugo pustite odprto",
           "body": [
-            "Arthur's Pass prečkajte podnevi, z <a data-guide=\"winter-driving-new-zealand-campervan\">verigami za sneg</a>, kadar so potrebne, in z odpočito pozornostjo voznika. Če se prelaz zapre, sprejmite zamudo, namesto da zadnji dan raztegnete v nevaren ovinek.",
-            "Zadnjo noč preživite blizu Christchurcha za čiščenje, točenje goriva in predajo najema. Rezervna rezerva varuje tudi potovanje, ko vreme premakne prejšnji odsek."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Zanka je boljša od ravne črte",
-          "body": [
-            "Štirinajst dni zadošča za pravo zanko po Južnem otoku, če se uprete skušnjavi, da bi dodali <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, Catlins in Marlborough povrh. Izvedljiv krog je Christchurch, Tekapo, Aoraki, Wānaka, Queenstown, Te Anau, nazaj gor po West Coast in čez Arthur's Pass.",
-            "Ta oblika se izogne vračanju po isti poti, dvakrat prečka Alpe po različnih prelazih in vas pusti končati blizu mesta, kjer ste začeli. Dodajanje druge regije običajno pomeni odvzem dveh noči krajem, zaradi katerih ste prišli."
+            "White Horse Hill je večino leta poln in rezervacija je obvezna. Enako velja za Otto/MacDonalds, ki ima le 20 mest. Dodajte še plovbo po Milfordu in januarja noči v Te Anauju.",
+            "Vse drugo lahko zunaj šolskih počitnic počaka do nekaj dni prej. Prav zato, ker so te noči odprte, lahko deževen dan zamenjate za suhega."
           ],
           "tips": [
-            "Zanka namesto tja in nazaj",
-            "Alpe prečkajte po dveh različnih prelazih",
-            "Dodajanje regij vas stane noči"
+            "White Horse Hill",
+            "Otto/MacDonalds",
+            "Plovba po Milfordu",
+            "Te Anau januarja"
           ]
         },
         {
-          "heading": "Rezervirajte tri stvari, ki se razprodajo",
+          "heading": "Od 1. do 5. dne: suha stran",
           "body": [
-            "Križarjenja po Milfordu, nastanitev v Aoraki in vsak Great Walk so elementi, ki pozno ne bodo na voljo. Vse drugo na tej zanki je mogoče urediti nekaj dni vnaprej večji del leta.",
-            "Rezervirajte te tri najprej in okoli njih zgradite vožnjo. Poskus, da bi križarjenje po Milfordu vključili v pot, načrtovano brez njega, običajno pomeni neprijeten dan vožnje na enem koncu."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Vreme bo vsaj enkrat spremenilo načrt",
-          "body": [
-            "V dveh tednih na Južnem otoku računajte na vsaj en dan, ko je prelaz zaprt, križarjenje odpovedano ali pohod nevaren. To je običajno in ne smola, itinerar brez rezerve pa to spremeni v krizo.",
-            "Vgradite dva prožna dneva in imejte alternativo za slabo vreme za vsako regijo. Te Papa tu ni možnost, vroč bazen, muzej, pivovarna ali preprosto počasnejše jutro pa so."
+            "Tekapo je za opazovanje zvezd, zato pridite zgodaj in si odpočijte. Pri Aorakiju se po poti Hooker Valley Track odpravite pred deveto ali po četrti popoldne: približno 10 km in tri ure tja in nazaj, z novim 189 m dolgim visečim mostom, odprtim julija 2026. Kdor kampira na White Horse Hillu, se izogne parkirnini $25 na dan.",
+            "Cesta čez Lindis Pass proti Wānaki doseže 971 m in je poleti nezahtevna. Prost dan izkoristite za vzpon na Roys Peak, za jezero ali za pranje perila."
           ],
           "tips": [
-            "Računajte vsaj na en moten dan",
-            "V načrtu imejte dva prožna dneva",
-            "Imejte možnost za slabo vreme v vsaki regiji"
+            "Hooker Valley zgodaj ali pozno",
+            "Gorivo v Twizelu, ne pri Aorakiju"
           ]
         },
         {
-          "heading": "Razdalje med gorivom in hrano",
+          "heading": "Od 6. do 8. dne: Fiordland",
           "body": [
-            "Južni otok ima dolge odseke brez storitev, še posebej na West Coast, skozi Fiordland in čez prelaze. Twizel, Wānako, Te Anau, Hokitiko in Greymouth obravnavajte kot točke za oskrbo in natočite gorivo, ko greste mimo, ne šele, ko ga potrebujete.",
-            "Signal na nekaj teh odsekih izgine za več ur. Prenesite pot, nekomu povejte svoj načrt in se ne zanašajte, da boste lahko vnaprej poklicali glede rezervacije."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kaj izpustiti",
-          "body": [
-            "Dva tedna ne vključujeta udobno <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Islanda</a>, Catlins, Marlborougha in Nelsona povrh glavne zanke. Vsak od teh doda dva do tri dni, če je opravljen pravilno, dodajanje enega pa običajno pomeni odvzem noči Aoraki ali Fiordlandu, kar je slaba menjava.",
-            "Najpogostejše obžalovanje je stiskanje West Coast. To je odsek z najdaljšimi razdaljami med storitvami, največ motnjami zaradi vremena in pokrajino, ki si jo ljudje zapomnijo, ter ne nagrajuje hitenja skozenj v enem dnevu in pol.",
-            "Če morate iz standardne zanke kaj izpustiti, je Queenstown najlažje skrajšati. Ima najdražjo nastanitev, največ gneče in najmanj tistega, kar je zanj edinstveno, v primerjavi z bližnjima Wānako in Te Anauom."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kje začeti in končati",
-          "body": [
-            "Christchurch in Queenstown sta glavni vstopni točki in obe delujeta. Začetek v Christchurchu in konec v Queenstownu se izogne vračanju po isti poti, krožno potovanje iz Christchurcha pa se izogne enosmerni pristojbini za vozilo.",
-            "Leti v Queenstown so bolj pod vplivom vremena kot v Christchurch, zato je pri tesnem odhodu konec v Christchurchu možnost z manjšim tveganjem."
+            "Med Te Anaujem in Milford Soundom ni bencinske črpalke. Odpravite se s polnim rezervoarjem in pred osmo, postanke prihranite za pot nazaj, plovbo pa rezervirajte po 11. uri, da imate nekaj rezerve.",
+            "Dež Milforda ne pokvari, temveč oživi slapove. Cesto zapirajo zemeljski plazovi in nevarnost snežnih plazov, zato jo preverite še pred zajtrkom. Parkirišče DOC pri Deepwater Basinu stane $3,50 za pol ure ali $35 na dan."
           ],
           "tips": [
-            "Leti v Queenstown so pogosteje preusmerjeni",
-            "Primerjajte enosmerne pristojbine z vračanjem"
+            "Poln rezervoar v Te Anauju",
+            "Postanki na poti nazaj"
+          ]
+        },
+        {
+          "heading": "Od 9. do 14. dne: mokra stran in domov",
+          "body": [
+            "Prelaz Haast Pass vas v eni uri spusti v deževni gozd. Ledenikom namenite obe noči, ker polete pogosto odpovedo. Nato se odpravite na sever skozi Punakaiki, kjer morski brizgi delujejo ob plimi, in zavijte v notranjost proti prelazu Arthur's Pass.",
+            "Prespite v kampu Avalanche Creek v vasi in se pred zadnjima dvema urama do Christchurcha sprehodite do 131 m visokega slapa Devils Punchbowl Falls. Papige kea rade žvečijo gumo in torbe, zato ničesar ne puščajte zunaj."
+          ],
+          "tips": [
+            "Dve noči pri ledenikih",
+            "Punakaiki ob plimi",
+            "Čevlje skrijte pred papigami kea"
+          ]
+        },
+        {
+          "heading": "Načrtujte krog v aplikaciji KiwiCamping",
+          "body": [
+            "Trinajst noči vnesite v potovanje v aplikaciji KiwiCamping, ta pa sešteje pot in pokaže vreme na vsakem postanku. Ko prestavite noč, se z njo spremenijo tudi razdalje.",
+            "Za vsak kamp shranite še drugo izbiro v pol ure vožnje, za večer, ko bo prvi poln. Podatki o krajih se odprejo tudi brez signala. Aplikacija je za iPhone."
+          ],
+          "tips": [
+            "Ena rezerva za vsako noč",
+            "Napoved preverite dva dni prej"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Ali sta dva tedna dovolj za Južni otok?",
+          "Da, za en krog. Štirinajst dni zajame Tekapo, Aoraki, Wānako, Milford Sound, ledenika in Arthur's Pass, z dvema rezervnima dnevoma. Nelson, Kaikōuro in Catlins pustite za drugo potovanje."
+        ],
+        [
+          "Koliko kilometrov meri pot po Južnem otoku?",
+          "Ta krog meri približno 2.030 km in zahteva 30 ur vožnje. Pri porabi 12 litrov na 100 km avtodom porabi okoli 245 litrov goriva."
+        ],
+        [
+          "Koliko staneta dva tedna kampiranja po Južnem otoku?",
+          "Približno $685 za dva odrasla za 13 noči, od tega šest noči v kampih DOC in sedem v počitniških parkih. Cene veljajo za običajne poletne noči v začetku leta 2027."
+        ],
+        [
+          "V katero smer naj vozim po Južnem otoku?",
+          "Obe sta dobri. Če greste najprej k Aorakiju, imate stanovitnejše vreme in lahke ceste, dokler se še privajate na avtodom, West Coast pa ostane za konec."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Usmerjanje OSRM na podatkih OpenStreetMap (izračunano 28. decembra 2026)"
+        },
+        {
+          "label": "DOC: narodni park Aoraki / Mount Cook"
+        },
+        {
+          "label": "DOC: nasveti za pot po cesti Milford Road"
+        },
+        {
+          "label": "DOC: pot Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "new-zealand-three-week-campervan-route": {

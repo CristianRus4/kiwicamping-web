@@ -379,7 +379,12 @@
     "doc-hut-cancellation-alerts-new-zealand": "Amíg arra vársz, hogy felszabaduljon egy ágy, a <a>KiwiCamping alkalmazás</a> felsorolja a lefoglalható és az érkezési sorrendben működő DOC-kunyhókat és kempingeket az egyes Great Walkok közelében, a díjaikkal, így egy tartalék éjszaka készen áll a mentésre.",
     "rankers-vs-campermate": "Ha az értékelések és a foglalások megvannak, és DOC-kempingeket, kunyhókat és ösvényeket szeretnél egy térképen, amely köré tervezhetsz, a <a>KiwiCamping alkalmazás</a> mindkettő mellett működik.",
     "hipcamp-vs-campable": "A farmon és a szőlőbirtokon töltött éjszakák közötti nyilvános kempingekhez, kunyhókhoz és ürítőállomásokhoz a <a>KiwiCamping alkalmazás</a> egy térképre és egy dátumozott útra teszi őket.",
-    "kiwi-camp-new-zealand": "A KiwiCamp-táborhelyek közötti éjszakákra a <a>KiwiCamping alkalmazás</a> egy térképre teszi a DOC-kempingeket, a holiday parkokat és a szabad kempingezésre alkalmas helyeket, mindegyik díjával és felszereltségével."
+    "kiwi-camp-new-zealand": "A KiwiCamp-táborhelyek közötti éjszakákra a <a>KiwiCamping alkalmazás</a> egy térképre teszi a DOC-kempingeket, a holiday parkokat és a szabad kempingezésre alkalmas helyeket, mindegyik díjával és felszereltségével.",
+    "west-coast-south-island-road-trip": "A hét nap sorrendjét az eső dönti el, ezért indulás előtt nézd meg minden kemping előrejelzését a <a>KiwiCamping alkalmazásban</a>.",
+    "south-island-two-week-road-trip": "Mentsd el mind a tizenhárom éjszakát egy útként a <a>KiwiCamping alkalmazásban</a>, és lásd a megállók közti távolságot és időjárást.",
+    "bay-of-islands-camping-week": "Nézd meg egy térképen a szigeti kempingeket, a nyaralóparkokat és a szélelőrejelzést a <a>KiwiCamping alkalmazásban</a>.",
+    "arthurs-pass-camping-route": "Még a térerő elvesztése előtt hasonlítsd össze a hat kempinget díj, felszereltség és előrejelzés szerint a <a>KiwiCamping alkalmazásban</a>.",
+    "christchurch-tekapo-aoraki-road-trip": "Nézd meg a <a>KiwiCamping alkalmazásban</a>, a Lake Pūkaki melyik oldalán tiszta az ég, és úgy válaszd ki a hegyi napot."
   },
   "pages": {
     "support": {
@@ -1031,99 +1036,178 @@
       "priceTable": null
     },
     "bay-of-islands-camping-week": {
-      "title": "Bay of Islands kempingezés: egy hét Paihiától Kerikeriig",
-      "description": "Egy hét kempingezés a Bay of Islandsen: szigeti kompok, védett öblök és Paihia, Russell és Kerikeri történelmi városai egy vagy két bázisról.",
+      "title": "Kemping a Bay of Islandsen: 7 napos terv 2027-re",
+      "description": "Egy hét kempingezés a Bay of Islandsen: három éjszaka Paihiában, kettő Urupukapuka szigetén, kettő Kerikeritől északra, DOC díjakkal, kompokkal, waitangi árakkal.",
       "region": "Bay of Islands",
-      "imageAlt": "Hajók egy nyugodt Bay of Islands-i öbölben",
-      "intro": "A Bay of Islands két bázisról működik a legjobban, nem hét különböző kempingből. Tartsd néhány napig egy helyen a járművet, a vízhez használj kompokat és hajókat, majd költözz északra Kerikeribe és a csendesebb öblökhöz.",
+      "imageAlt": "Hajók egy csendes öbölben a Bay of Islandsen",
+      "intro": "A Bay of Islands legjobb kempingjei egy autómentes szigeten vannak. Tölts három éjszakát egy Paihia melletti nyaralóparkban, vigyél sátrat Urupukapuka szigetére két éjszakára, majd zárj kettővel a Kerikeritől északra fekvő strandoknál. Lakóautóval hagyd ki a szigeti éjszakákat, és komppal menj át egy napra.",
       "sections": [
         {
-          "heading": "Válaszd ki az első bázist",
+          "heading": "A hét dióhéjban",
           "body": [
-            "Paihiában a kompok, az <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">élelmiszerboltok</a> és a túrák gyalogtávolságon belül vannak, Russell pedig kisebb vízparti hangulatot kínál, miután a napi látogatók elmentek. A kettő közötti döntés előtt ellenőrizd a parkolást és a késői érkezés feltételeit.",
-            "Az első reggelt szánd Waitangira, és több időt hagyj rá, mint amit a fő látnivalók sugallnak. A terület, a múzeum és a táj sokkal többet elmagyaráz, ha a látogatás nincs beszorítva a hajóindulások közé."
+            "Alig kell vezetni: Whangāreiből indulva az egész héten kb. 150 km. A második naptól az ötödikig a lakóautó állhat, a kompok dolgoznak helyette.",
+            "Ha szelet mondanak, cseréld fel a második és a harmadik napot. A Treaty Grounds esős vagy szeles napra is jó program, a hajózás nem."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Autóval, megállás nélkül, az OpenStreetMap adataira épülő OSRM útvonaltervezés 2026. december 28-i számítása alapján, kerekítve.",
+            "head": [
+              "Nap",
+              "Program",
+              "Menetidő",
+              "Éjszaka"
+            ],
+            "rows": [
+              [
+                "1",
+                "Whangāreiből Paihiába, útközben Kawiti Caves",
+                "70 km, 1 óra 5 perc",
+                "Paihia"
+              ],
+              [
+                "2",
+                "Waitangi Treaty Grounds",
+                "3 km, 5 perc",
+                "Paihia"
+              ],
+              [
+                "3",
+                "Russell személykomppal",
+                "0 km",
+                "Paihia"
+              ],
+              [
+                "4",
+                "Komp Urupukapuka szigetére",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "5",
+                "Séták és fürdés a szigeten",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "6",
+                "Vissza Paihiába, majd Kerikeri és Matauri Bay",
+                "59 km, 1 óra 10 perc",
+                "Matauri Bay"
+              ],
+              [
+                "7",
+                "Strandok Tauranga Bayig",
+                "21 km, 40 perc",
+                "Tauranga Bay"
+              ]
+            ]
+          }
         },
         {
-          "heading": "A hajó helyettesítse az utat",
+          "heading": "Három éjszaka Paihiában",
           "body": [
-            "A vitorlázás, a kajakozás és a vízitaxik megmutatják, miért öböl ez a vidék, és nem kilátópontok láncolata. Nézd meg a tengeri időjárást és az üzemeltetők feltételeit, majd csomagolj naptakarót és egy meleg réteget még egy derült reggelre is.",
-            "Az Urupukapukára és más szigetekre természetvédelmi szabályok vonatkoznak, amelyek a vadvilágot védik. Tisztítsd meg a felszerelést, vidd el a hulladékot, és csak az éjszakázásra kijelölt kempingeket és létesítményeket használd."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kerikeri és az északi öblök",
-          "body": [
-            "Költözz Kerikeribe az ételért, a gyümölcsösökért, a történelmi helyekért és a Matauri Bay vagy Whangaroa könnyebb eléréséért. A nyári foglalások és a helyi forgalom nehézzé tehetik a spontán tengerparti éjszakát.",
-            "Hagyj egy napot beosztatlanul. A szél áthelyezhet egy hajókirándulást, az eső az erdei sétának kedvezhet, a rugalmas terv pedig helyet ad a hét legjobb öblének, hogy másodszor is meglátogasd."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "A vízre kijutni a lényeg",
-          "body": [
-            "A Bay of Islands tengeri úti cél, és a teljesen szárazföldön töltött hét a legtöbbjét kihagyja. A lehetőségek a Paihia és Russell közötti, percek alatt megtett és olcsó utaskomptól a egész napos vitorlás, delfines és Hole in the Rock hajóutakig terjednek.",
-            "Az időjárásfüggő kirándulásokat tartózkodásod elején foglald, ne a végén. Így egy elmaradt nap a héten belül átütemezhető, ahelyett hogy az maradna ki, amit lemaradtál."
+            "Paihiában tilos a <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezés</a>, ezért foglalj nyaralóparkot Paihiában, Waitangiban vagy Haruru Fallsnál. Januárra még a hajó előtt foglald le a szállást. Februárban figyelj a 6-i Waitangi Dayre, amikor az egész öböl megtelik.",
+            "Hagyd a lakóautót a kempingben, és sétálj ki a mólóhoz. Minden vízi program innen indul: a russelli komp, a szigetre menő komp, a delfinnéző hajók és a kajaktúrák."
           ],
           "tips": [
-            "A hajóutakat a hét elején foglald",
-            "A russelli komp olcsó és gyors",
-            "Hagyj tartalék napot az időjárásra"
+            "Nyaralópark, ne az út széle",
+            "Gyalog a mólóhoz",
+            "Február 6. csak foglalással"
           ]
         },
         {
-          "heading": "Kempingezés az Urupukapuka szigeten",
+          "heading": "Két éjszaka Urupukapuka szigetén",
           "body": [
-            "A DOC kempingeket üzemeltet az Urupukapukán, amely Paihiából vagy Russellből vízitaxival érhető el. Valóban más élmény, mint egy szárazföldi <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a>: nincsenek járművek, a létesítmények korlátozottak, és mindent oda és vissza kell hordanod, a hulladékodat is.",
-            "A helyet és a hajót együtt foglald le, és gondosan ellenőrizd a visszaút menetrendjét, mert az utolsó taxi nem alku tárgya. Vigyél több vizet, mint amennyire számítasz, mert a szigeten a készlet korlátozott és kezeletlen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waitangi megéri a belépődíjat",
-          "body": [
-            "A Waitangi Treaty Grounds az ország történelmi szempontból legfontosabb helye, és a vezetett túra és a kulturális előadás teszi emlékezetessé a látogatást, nem csak az épületek. Hagyj rá fél napot, és a vezetett lehetőséget válaszd, ne egyedül barangolj.",
-            "A teljesebb képért párosítsd a russelli múzeummal és a Christ Churchcsel, amely az 1845-ös harcok muskétagolyó-sérüléseit viseli. A két hely együtt sokkal jobban megmagyarázza a vidéket, mint bármelyik külön."
+            "A DOC három kempinget működtet a szigeten: Urupukapuka Bay 55 sátorhellyel, Cable Bay 20-szal és Sunset Bay kettővel. Csak sátrat lehet verni, egy helyen legfeljebb négyen, és foglalni kötelező. Urupukapuka Bay és Cable Bay díja felnőtteknek $18, gyerekeknek $9, Urupukapuka Bayben pedig december 26. és február 8. között $20 és $10.",
+            "Tűzrakás és háziállat nincs, bolt sincs, csak egy kávézó az Otehei Baynél, ezért az ennivalót zárt dobozokban vidd. A paihiai komp a nyári főszezonban naponta jár, vízitaxi egész évben közlekedik. Kérdezd meg, mennyi csomagot visznek. Urupukapuka Bay 15 perc gyalog az Otehei Bay-i mólótól."
           ],
           "tips": [
-            "Vezetett túrát válassz, ne önállót",
-            "Hagyj fél napot Waitangin",
-            "Párosítsd Russellel a háttérért"
+            "Csak sátor, foglalás kötelező",
+            "Minden ennivalót vigyél",
+            "Kérdezd meg a csomagszabályt a kompon"
           ]
         },
         {
-          "heading": "A nyár itt valóban zsúfolt",
+          "heading": "Waitangi: mit kapsz a jegyért",
           "body": [
-            "A január Paihiában és Russellben tele kempingeket, lefoglalt hajóutakat és sorokat jelent a kompnál. Egyben meleg, nyugodt, és pontosan ekkor a legjobb a víz, így az alku valódi, nem egyoldalú.",
-            "A novemberi vagy márciusi szezonszél ugyanazt a partvonalat adja helyekkel és alacsonyabb árakkal, bár a víz hűvösebb, és néhány üzemeltető csökkenti a menetrendjét. Ellenőrizd, hogy a kívánt kirándulás még közlekedik-e. Az év legforgalmasabb éjszakájáról nézd meg a <a data-guide=\"new-years-eve-summer-event-camping-new-zealand\">szilveszteri kempingezésről</a> szóló útmutatónkat."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Hol szállj meg az öböl körül",
-          "body": [
-            "Paihiában van a legtöbb szállás és a komp Russellbe, ami hajó nélkül egy hétre gyakorlati bázissá teszi. Egyben a legforgalmasabb és leghangosabb is, különösen januárban. Russell csendesebb és vonzóbb, de kevesebb kempingje van, és minden a kompmenetrenden múlik.",
-            "Kerikeri a szárazföld belsejében fekszik a történelmi Stone Store-ral és a Kemp House-szal, jó étellel és olcsóbb helyekkel, és néhány éjszakára jól működik, ha szünetet szeretnél a vízparttól. Paihiától nagyjából húsz percre van.",
-            "Valami még csendesebbért a Bay of Islandstől északra lévő Matauri Bay és Tauranga Bay körüli kempingek hasonló partvonalat adnak a forgalom töredékével, és könnyű kitérők észak felé menet."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Lehetőségek esős napra",
-          "body": [
-            "Northlandben sok eső esik, és egy itt töltött hét általában tartalmaz egy esős napot. A Waitangi Treaty Grounds, a kerikeri történelmi épületek és a Waiomio melletti Kawiti szentjánosbogár-barlangok időjárástól függetlenül működnek.",
-            "A hajóutak a leginkább lemondható dolgok, ezért érdemes őket a hét elején lefoglalni, ahelyett hogy a végére tartogatnád."
+            "2027. szeptember 30-ig a felnőttjegy külföldieknek $78, új-zélandi lakosoknak $39. A 13–17 évesek felet fizetnek, 13 év alatt ingyenes. A jegy ára tartalmaz egy vezetett túrát, egy kulturális előadást és két múzeumot, és két egymást követő napon érvényes.",
+            "Használd ki mindkét napot. Délelőtt menj a vezetett túrára és az előadásra, másnap pedig korán gyere vissza a múzeumokhoz és a parkhoz, amíg csendesek."
           ],
           "tips": [
-            "A hajóutakat a hét elején foglald",
-            "Waitangi és Kerikeri esőben is működik"
+            "Két egymást követő napig érvényes",
+            "13 év alatt ingyenes",
+            "Helyieknek: lakcímigazolás kell"
+          ]
+        },
+        {
+          "heading": "Russell a lakóautó mozdítása nélkül",
+          "body": [
+            "A paihiai személykomp egyenesen a russelli vízpartra visz, a városka pedig gyalog is bejárható. A Christ Church, a Flagstaff Hill és a Long Beach kitölt egy napot.",
+            "Ha azon az oldalon akarsz kempingezni, menj az Opua és Okiato közötti autókomppal. Tíz perc az út. Egy irányba, utasokkal együtt, 6 m alatti járműnek $19,80, 6–8 m között $33,80, 8–10 m között $41,10."
+          ],
+          "tips": [
+            "Egynapos kirándulás: személykomp",
+            "Autókomp csak ott alváshoz"
+          ]
+        },
+        {
+          "heading": "Kerikeri és az északi strandok",
+          "body": [
+            "Kerikeriben áll az ország legrégibb kőépülete, a Stone Store, van egy vízesés és az utolsó nagy szupermarket. Vásárolj be itt, aztán hajts tovább Matauri Baybe. A Rainbow Warrior emlékműve a strand fölötti hegyfokon áll, és a Cavalli-szigetekre nyíló kilátás megéri a mászást.",
+            "Matauri Bayben és Tauranga Bayben is van <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralópark</a> közvetlenül a homokon. Az utolsó útszakaszok keskenyek és meredekek, ezért világosban érkezz. Tauranga Baytől továbbmehetsz Cape Reingáig, vagy visszafordulhatsz délnek."
+          ],
+          "tips": [
+            "Bevásárlás Kerikeriben",
+            "Világosban érkezz"
+          ]
+        },
+        {
+          "heading": "Tervezd meg a hetet a KiwiCampingben",
+          "body": [
+            "Nyisd meg az öblöt a KiwiCampingben, és egy helyen látod a <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralóparkokat</a>, a DOC kempingeket és az ürítőállomásokat, mindegyik előrejelzésével. Így könnyű eldönteni, melyik nap legyen a szigeté és melyik Waitangié.",
+            "Mielőtt hajóra szállsz, mentsd el a szigeti kempinget és egy szárazföldi tartalékot arra az esetre, ha a szél leállítja a kompot. Az alkalmazás iPhone-ra érhető el."
+          ],
+          "tips": [
+            "A szigeti napot a szélhez igazítsd",
+            "Legyen szárazföldi tartalék"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Lehet kempingezni szigeten a Bay of Islandsen?",
+          "Igen. A DOC három sátoros kempinget működtet Urupukapuka szigetén: Urupukapuka Bay, Cable Bay és Sunset Bay. Foglalni kötelező, az ennivalót pedig magaddal kell vinned."
+        ],
+        [
+          "Átvihetem a lakóautót Urupukapuka szigetére?",
+          "Nem. Autókomp nincs, a kempingek pedig csak sátrazókat fogadnak. Hagyd a lakóautót Paihiában, és menj át egy napra vagy sátorral."
+        ],
+        [
+          "Hány nap kell a Bay of Islandsre?",
+          "Három napba belefér Waitangi, Russell és egy hajóút. Egy hétbe még két éjszaka Urupukapuka szigetén és a Kerikeritől északra fekvő strandok is."
+        ],
+        [
+          "Mennyibe kerül a belépő a Waitangi Treaty Groundsra?",
+          "2027. szeptember 30-ig külföldi felnőtteknek $78, új-zélandi lakosoknak $39. A 13 év alattiak ingyen mehetnek be, a jegy pedig két egymást követő napig érvényes."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (2026. december 28-i számítás)"
+        },
+        {
+          "label": "DOC: Urupukapuka Island"
+        },
+        {
+          "label": "Waitangi Treaty Grounds: jegyek"
+        },
+        {
+          "label": "Northland Ferries: autókomp a Bay of Islandsen"
+        },
+        {
+          "label": "Far North District Council: felelős kempingezés"
+        }
+      ],
       "priceTable": null
     },
     "east-cape-road-trip": {
@@ -1614,195 +1698,480 @@
       "priceTable": null
     },
     "christchurch-tekapo-aoraki-road-trip": {
-      "title": "Christchurchtől a Tekapo-tóig és Aorakiig: 5 napos road trip",
-      "description": "Canterbury-síkság, türkizkék tavak és alpesi időjárás a klasszikus belső útvonalon.",
+      "title": "Christchurchből a Mount Cookhoz: 5 napos kempingterv, 2027",
+      "description": "Öt nap Christchurchből Tekapo, Aoraki Mount Cook és Twizel felé: napi útszakaszok, kempingek az ingyenestől $86-ig, az új Hooker Valley híd és a parkolási díjak.",
       "region": "Mackenzie Country",
-      "imageAlt": "Az Aoraki felé vezető út a Pūkaki-tó mellett",
-      "intro": "Öt nap alatt a Mackenzie-medence igazán kibontakozik. Az utazás akkor a legjobb, ha Tekapo és Aoraki is kap egy teljes napot, és az időjárás dönti el, mely túrák és kilátók kerülnek a programba.",
+      "imageAlt": "Az Aoraki felé vezető út a Lake Pūkaki mellett",
+      "intro": "Christchurchből öt nap pont elég Tekapóra és az Aoraki Mount Cookra. Összesen kb. 700 km-t vezetsz, négy éjszakát alszol, és két esélyed van tiszta időt kifogni a Hooker Valleyhez. A kempingezés két főre az egész útra $144-től kb. $310-ig terjed, attól függően, mennyi áramos éjszakát szeretnél.",
       "sections": [
         {
-          "heading": "A Canterbury-síkság keresztezése",
+          "heading": "Öt nap, négy éjszaka",
           "body": [
-            "Christchurchben vásárolj speciális élelmiszert, üzemanyagot és felszerelést, majd Geraldine-ben tarts egy kényelmes első pihenőt. Az erős nyugati szél a magas oldalfalú járműveket már a hegyek előtt is megviselheti.",
-            "A Tekapo-tó csúcsidőszakban gyorsan megtelik. Foglalj szabályos éjszakai megállóhelyet, ne feltételezd, hogy egy üres tóparti terület engedélyezi a kempingezést, és a sötét égbolt védelmében tartsd alacsonyan a fényeket."
+            "Menj fel Geraldine-on és Fairlie-n át, tölts két éjszakát a hegy lábánál, majd gyere vissza Twizel felé. Ha a második napra rossz időt mondanak, cseréld fel a negyedikkel. Az Aorakin gyakran felhő ül, miközben Tekapóban süt a nap.",
+            "Az utolsó napi hazaút autóval csaknem négy óra, lakóautóval több. Arra a délutánra ne foglalj repülőjegyet."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Autóval, megállás nélkül, az OpenStreetMap adataira épülő OSRM útvonaltervezés 2026. december 28-i számítása alapján, kerekítve.",
+            "head": [
+              "Nap",
+              "Útvonal",
+              "Táv",
+              "Menetidő",
+              "Éjszaka"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Geraldine, Fairlie, Lake Tekapo",
+                "227 km",
+                "3 óra 5 perc",
+                "Tekapo"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Lake Pūkaki, Aoraki",
+                "107 km",
+                "1 óra 25 perc",
+                "White Horse Hill"
+              ],
+              [
+                "3",
+                "Hooker Valley és Tasman-gleccser",
+                "20 km",
+                "30 perc",
+                "White Horse Hill"
+              ],
+              [
+                "4",
+                "Aoraki, Twizel, Lake Ruataniwha",
+                "66 km",
+                "55 perc",
+                "Twizel"
+              ],
+              [
+                "5",
+                "Twizel, Lake Tekapo, Christchurch",
+                "283 km",
+                "3 óra 50 perc",
+                "Otthon"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Tekapotól Aorakiig",
+          "heading": "Kempingek az útvonalon és az áraik",
           "body": [
-            "A Pūkaki-tó mentén csak az Aoraki felé vezető út és a nemzeti park figyelmeztetéseinek ellenőrzése után indulj északnak. A kilátás gyakori megállásra csábít, de használd a kialakított leállóhelyeket, és hagyd szabadon a forgalmi sávokat.",
-            "Az Aoraki időjárása gyorsan változik, és a népszerű túraútvonalakat szél, lavinaveszély vagy árvíz miatt lezárhatják. Indulj korán, vigyél rétegesen öltözködéshez ruhát, és ha romlik az alpesi előrejelzés, válassz egy rövid völgytúrát."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Twizel és a visszaút",
-          "body": [
-            "Twizelben van üzemanyag, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">élelmiszer</a>, és védettebb alternatívát kínál a szélnek kitett felső völgyhöz képest. Egy hosszú túra után ez egy ésszerű hely egy pihenő éjszakára is.",
-            "Fairlie-n át térj vissza, vagy Wānaka felé csak reális <a data-guide=\"new-zealand-driving-day-planner\">vezetési nappal</a> folytasd az utat. A táj szépsége nem teszi kevésbé valóságossá a fáradtságot, az oldalszelet vagy a bérautó visszaadási időpontját."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "A Mackenzie sötétégbolt-rezervátum",
-          "body": [
-            "Az Aoraki Mackenzie International Dark Sky Reserve lefedi Tekapót, Twizelt és az Aoraki környékét, és az itteni éjszakai égbolt a világ legjobban megközelíthető csillagos egei közé tartozik. A rezervátumban mindenütt korlátozott a világítás, ezért ilyen jók a csillagok.",
-            "Használj piros zseblámpát, ahol lehet, tartsd lekapcsolva a járműved fényszóróit, és hagyj húsz percet a szemednek, hogy megfelelően hozzászokjon a sötéthez. A teljes fényerőre állított telefonképernyő ezt mindenki számára tönkreteszi a környéken."
+            "Az utat a White Horse Hill köré érdemes építeni, mert a Hooker Valley Track a kempingből indul. Foglalni kell, és gyakran tele van, főleg karácsonytól február közepéig. Áram nincs, tüzet rakni és kutyát vinni egész évben tilos.",
+            "Ha megtelt, a völgyben lejjebb, 20 percre ott a Glentanner, árammal és zuhanyzóval. Tekapo településen tilos a <a data-guide=\"freedom-camping-new-zealand-guide\">szabad kempingezés</a>."
           ],
           "tips": [
-            "Éjjel használj piros zseblámpát",
-            "Húsz perc kell a szem alkalmazkodásához",
-            "A világítás korlátozásának oka van"
+            "Először a White Horse Hillt foglald",
+            "Tartaléknak Glentanner",
+            "Spóroláshoz Lake Poaka"
+          ],
+          "table": {
+            "caption": "Egy éjszaka ára két felnőttre. Nyaralóparkok: a foglalási oldalaik 2027 januárjára vagy a kezdő árak, 2026 decemberében ellenőrizve. DOC: felnőttdíj, 2026. december 28-i állapot.",
+            "head": [
+              "Kemping",
+              "Áram nélkül",
+              "Árammal",
+              "Kutya"
+            ],
+            "rows": [
+              [
+                "Lakes Edge, Tekapo",
+                "$64-tól",
+                "$76-tól",
+                "Kérdezd meg"
+              ],
+              [
+                "White Horse Hill, Aoraki (DOC)",
+                "$40",
+                "Nincs",
+                "Nem"
+              ],
+              [
+                "Glentanner, Lake Pūkaki",
+                "$74-tól",
+                "$86-tól",
+                "Kérdezd meg"
+              ],
+              [
+                "Twizel Holiday Park",
+                "$50",
+                "$60",
+                "Kérdezd meg"
+              ],
+              [
+                "Lake Ruataniwha, Twizel",
+                "$48-tól",
+                "$55",
+                "Igen"
+              ],
+              [
+                "Lake Middleton, Ōhau (DOC)",
+                "$20",
+                "Nincs",
+                "Pórázon"
+              ],
+              [
+                "Lake Poaka, Twizel (DOC)",
+                "Ingyenes",
+                "Nincs",
+                "Nem"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "A Hooker Valley Track és az új híd",
+          "body": [
+            "2026 júliusában 189 m-es függőhidat adtak át a régi második híd helyén. A DOC szerint ez Új-Zéland leghosszabb ilyen hídja, és a Hooker-tóig vezető teljes ösvény újra járható. Az oda-vissza 10 km-es, szinte sík útra számolj kb. három órát.",
+            "Novembertől áprilisig ez a park legforgalmasabb útvonala. Indulj kilenc előtt vagy négy után. Ha kevés az időd, fordulj vissza az első hídnál, 15 percre a parkolótól."
+          ],
+          "tips": [
+            "Első híd: 15 perc",
+            "Második híd: 45 perc",
+            "Hooker-tó: 1 óra 30 perc"
           ]
         },
         {
-          "heading": "Tekapo gyönyörű és rendkívül forgalmas",
+          "heading": "Mennyibe kerül most a parkolás",
           "body": [
-            "A Jó Pásztor temploma az ország egyik legtöbbet fotózott épülete, és ezt a buszforgalom is mutatja. Kora reggel és késő este az egyetlen idő, amikor olyan a hely, mint a fényképeken.",
-            "Ez egyben működő templom, nem emlékmű, és az istentiszteletek elsőbbséget élveznek a fotózással szemben. A tópart mentén nyíló csillagfürtök egyébként inváziós gyomnövények, nem őshonos jellegzetességek, bármilyen jól mutatnak novemberben."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Aoraki időjárása és a Hooker-völgy",
-          "body": [
-            "A Hooker Valley Track a park kiemelkedő rövid túraútvonala: oda-vissza három óra, nagyrészt sík, három függőhíddal, a végén egy gleccsertóval, fölötte a heggyel. A legtöbb ember számára teljesíthető, és érdemes a kora reggeli fényhez időzíteni.",
-            "A falu időjárása nem a völgy időjárása, és a szél erősen végigsüvít rajta. Még meleg napon is vigyél szélálló réteget, és az előrejelzést a látogatóközpontban ellenőrizd, ne a twizeli városi előrejelzésre hagyatkozz."
+            "A White Horse Hill parkolója félóránként $2,50 vagy naponta $25, csak kártyával, 20 perc ingyenes. A kempingezők a kemping területén parkolnak, és nem fizetnek. A Tasman-gleccser parkolója 2026. december 14. óta félóránként $2,50 vagy naponta $20.",
+            "Onnan több mint 300 lépcső, kb. 15 perc a kilátópontig, ahonnan a jégre és a tavára látni. Ha a White Horse Hillen kempingezel, csak ezért a parkolásért fizetsz."
           ],
           "tips": [
-            "A Hooker-völgy oda-vissza három óra",
-            "A szél erősen végigsüvít a völgyön",
-            "Az előrejelzést a látogatóközpontban nézd meg"
+            "Bankkártya, készpénz nem jó",
+            "Kempingezőknek ingyen a parkolás"
           ]
         },
         {
-          "heading": "A szálláshelyek koncentráltak és elfogynak",
+          "heading": "Tankolás, ennivaló és a szél",
           "body": [
-            "Az Aoraki faluban kevés az ágy, és a White Horse Hillnél lévő <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kemping</a> nyáron naponta megtelik. Twizelben és a Pukaki-tónál több lehetőség van, és ésszerű vezetési távolságon belül vannak, ezért a legtöbb utazónak ezek a gyakorlati bázisok.",
-            "Nyáron kivétel nélkül foglalj előre, és vedd figyelembe, hogy a faluban nincs szupermarket. Pótold a készleteket Twizelben vagy Fairlie-ban, mielőtt felmész a völgybe."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Geraldine, Fairlie és a megközelítés",
-          "body": [
-            "A Geraldine-en és Fairlie-n átvezető belső útvonal a megszokott megközelítés, és mindkét város megér egy megállót utánpótlás miatt, Fairlie az utolsó észszerű bevásárlóhely Tekapo előtt. A Burkes-hágón való áthaladás jelzi a Mackenzie-be való átmenetet, és a tájkép változása hirtelen.",
-            "A Pukaki-tó kilátója az Aoraki felé vezető úton a klasszikus kilátást nyújtja a tavon át a hegyre, és a szín valóban olyan természetellenes, mint ahogy a fényképek sejtetik, amit a lebegő gleccserliszt okoz. Kora reggel a legnyugodtabb a víz, és a tükröződések a legszebbek, mielőtt feltámad a szél.",
-            "Az Aoraki faluba vezető út zsákutca, az országúttól oda-vissza egyaránt 55 kilométer. Számolj a visszaúttal a nappal, ne úgy kezeld, mint egy megállót valahová menet közben, mert nincs átmenő útvonal."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Termálmedencék és az esős napi lehetőség",
-          "body": [
-            "A Tekapo Springs és az Omarama medencéi adnak programot, amikor az idő bezárul, ami a Mackenzie-ben figyelmeztetés nélkül megtörténik. Mindkettő könnyen elérhető a főútvonalról.",
-            "A Mount John csillagvizsgáló túrái időjárásfüggők és gyorsan betelnek. Ha az előrejelzés az első estére tiszta, akkor vedd igénybe, ne tartogasd későbbre."
+            "Tankolj Tekapóban vagy Twizelben. Aoraki Mount Cook Village-ben nincs benzinkút, csak egy kis bolt. Felfelé menet Fairlie és Geraldine jó ebédre és pitére.",
+            "Itt az erős északnyugati szél a veszély. A Lake Pūkaki mentén derült égből is vadul nekilódulhat, ezért lefekvés előtt tekerd fel a napellenzőt, és ajtónyitáskor fogd meg az ajtót. Télen reggelente jeges lehet a State Highway 80."
           ],
           "tips": [
-            "Ha adódik tiszta éjszaka, használd ki",
-            "A termálmedencék megmentik a rossz idős napot"
+            "Tankolás: Tekapo vagy Twizel",
+            "Éjjel a napellenző behúzva"
+          ]
+        },
+        {
+          "heading": "Két csillagfényes éjszaka",
+          "body": [
+            "Tekapo, Twizel és Aoraki egy csillagoségbolt-rezervátum területén fekszik. Az ég újholdkor a legsötétebb, és erre a White Horse Hill jobb, mint Tekapo, mert nincs mellette város.",
+            "Télen az éjszakák hosszabbak és hidegebbek: Twizelben júliusban átlagosan -3 °C a minimum, januárban 9 °C. Még nyáron is hozz meleg hálózsákot."
+          ],
+          "tips": [
+            "Tervezz az újhold köré",
+            "Piros fény, ne fehér"
+          ]
+        },
+        {
+          "heading": "Tervezd meg az öt napot a KiwiCampingben",
+          "body": [
+            "Vedd fel a White Horse Hillt, a Glentannert és Twizelt egy útba a KiwiCampingben, és hasonlítsd össze az előrejelzéseket. Ebből kiderül, melyik nap legyen a hegyé.",
+            "Az alkalmazásban a díjak és a felszereltség akkor is olvashatók, amikor a Lake Pūkaki mentén elmegy a térerő. iPhone-ra érhető el."
+          ],
+          "tips": [
+            "Előbb az előrejelzések, aztán a nap",
+            "Ments el tartaléknak a Glentannert"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Hány nap kell Tekapóra és a Mount Cookra?",
+          "Christchurchből öt nap kényelmes, egy éjszakával Tekapóban, kettővel Aorakinál és eggyel Twizelben. Három nap is elég, ha kihagyod Twizelt és a második hegyi éjszakát."
+        ],
+        [
+          "Lehet kempingezni a Mount Cooknál?",
+          "Igen, a DOC White Horse Hill Campsite kempingjében, ahonnan a Hooker Valley Track indul. Felnőtteknek $20, gyerekeknek $10, és foglalni kötelező."
+        ],
+        [
+          "Nyitva van a Hooker Valley Track?",
+          "Igen. A Hooker-tóig vezető teljes ösvény 2026 júliusában nyílt meg újra, egy új, 189 m-es híddal. Indulás előtt nézd meg a DOC figyelmeztetéseit, mert a szél és a hó miatt lezárhatják."
+        ],
+        [
+          "Fizetni kell a parkolásért a Mount Cooknál?",
+          "Igen, a White Horse Hillen félóránként $2,50 vagy naponta $25, 20 perc ingyenes. A foglalással rendelkező kempingezők a kemping területén ingyen parkolhatnak."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (2026. december 28-i számítás)"
+        },
+        {
+          "label": "DOC: Hooker Valley Track"
+        },
+        {
+          "label": "DOC: White Horse Hill Campground"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapo"
+        },
+        {
+          "label": "Glentanner Park Centre"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Mackenzie District Council: kempingezés"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "west-coast-south-island-road-trip": {
-      "title": "Kempinges road trip a Déli-sziget nyugati partján",
-      "description": "Esőerdő, mészkő, gleccserek és a Tasman-tenger Westporttól Haastig.",
+      "title": "Road trip a nyugati parton: 7 napos kempingterv, 2027",
+      "description": "7 napos road trip a nyugati parton Westporttól Wānakáig: napi menetidők, DOC kempingek és díjak, gleccsertúrák, ritka benzinkutak és esőnapi ötletek.",
       "region": "West Coast",
-      "imageAlt": "Esőerdő találkozik a Tasman-tengerrel a nyugati parton",
-      "intro": "A nyugati part inkább utazás az időjáráson át, mint látnivalók ellenőrzőlistája. Hat-hét nap helyet ad az esőnek, megakadályozza, hogy a gleccservölgyek kapkodó megállókká váljanak, és minden hosszú szakaszt a nappali fénybe helyez.",
+      "imageAlt": "Esőerdő a Tasman-tenger partján, a nyugati parton",
+      "intro": "Westporttól a nyugati parton le Wānakáig kb. 560 km az út, nem egészen nyolc óra vezetés, így egy hét alatt minden napból sok marad gyaloglásra. Az alábbi terv minden napi vezetést két és fél óra alatt tart, két éjszakát ad egy tónál Hokitika közelében, és egy tartaléknapot hagy a gleccsereknél, mert az eső biztosan elvisz egyet.",
       "sections": [
         {
-          "heading": "Westporttól Hokitikáig",
+          "heading": "A hét nap dióhéjban",
           "body": [
-            "Indulás előtt nézd meg a Buller-szorost és a parti főutat, majd Punakaikinél a dagály és a hullámzás szerint állj meg, ne egy rögzített percre. A kürtők természeti jelenségek, nem előre megrendezett előadások.",
-            "Hokitika az első jó <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">utánpótlási</a> hely, és jó a felszerelés megszárítására. Pounamut csak megbízható helyi eladóktól vegyél, a kulturális történeteket pedig kezeld nagyobb odafigyeléssel, mint egy szuvenírcímkét."
+            "Ha Nelsonból vagy Pictonból jössz, Westportban kezdj. Christchurchből kelj át az Arthur's Pass hágón, és a második napon Hokitikánál csatlakozz a tervhez. Fordítva, Wānakából indulva is működik.",
+            "A leghosszabb szakasz a hatodik napi, Fox Glaciertől a Haast folyón át Pleasant Flatig. Itt a legkevesebb a szolgáltatás, ezért indulj korán, teli tankkal."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Autóval, megállás nélkül, az OpenStreetMap adataira épülő OSRM útvonaltervezés 2026. december 28-i számítása alapján, kerekítve. Lakóautóval számolj több idővel.",
+            "head": [
+              "Nap",
+              "Útvonal",
+              "Táv",
+              "Menetidő",
+              "Éjszaka"
+            ],
+            "rows": [
+              [
+                "1",
+                "Westport, Punakaiki, Greymouth",
+                "101 km",
+                "1 óra 20 perc",
+                "Greymouth"
+              ],
+              [
+                "2",
+                "Greymouth, Hokitika, Lake Māhinapua",
+                "50 km",
+                "45 perc",
+                "Lake Māhinapua"
+              ],
+              [
+                "3",
+                "Hokitika Gorge és Lake Kaniere",
+                "116 km",
+                "1 óra 50 perc",
+                "Lake Māhinapua"
+              ],
+              [
+                "4",
+                "Lake Māhinapua, Franz Josef",
+                "124 km",
+                "1 óra 40 perc",
+                "Otto/MacDonalds"
+              ],
+              [
+                "5",
+                "Franz Josef, Fox Glacier, Lake Matheson",
+                "47 km",
+                "50 perc",
+                "Fox Glacier"
+              ],
+              [
+                "6",
+                "Fox Glacier, Haast, Pleasant Flat",
+                "168 km",
+                "2 óra 10 perc",
+                "Pleasant Flat"
+              ],
+              [
+                "7",
+                "Pleasant Flat, Blue Pools, Wānaka",
+                "97 km",
+                "1 óra 20 perc",
+                "Wānaka"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Gleccservidék",
+          "heading": "Hol kempingezz, és mennyibe kerül",
           "body": [
-            "Franz Josef és Fox völgyi sétákat, időjárásfüggő repüléseket és forgalmas nyaralószállásokat kínál. A gleccserekhez való jelenlegi hozzáférés a kijelölt ösvényeket és lezárásokat követi; a régi fotók nem mutatják, hol állhatnak ma biztonságosan a látogatók.",
-            "Hagyj egy lefoglalatlan programablakot, mert a felhők és az eső gyorsan vonulnak. Egy esős nap még mindig lehet erdei sétákra, termálmedencékre vagy lassú autózásra való, de a jobb kilátásért soha ne lépj át korlátot."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Haast és az alpesi kijárat",
-          "body": [
-            "A déli út keskeny hidakat, vízeséseket és homokmuslica-vidéket tartalmaz. Vigyél riasztószert, zárd be korán a szúnyoghálókat, és kijelölt kitérőket használj ahelyett, hogy kanyarokban állnál meg.",
-            "A Haast-hágón való átkelés előtt nézd meg a havat, a csuszamlásokat és a lezárásokat. Tankolj Haastban vagy Foxban, és sötétedés előtt érj Wānakába, mert az utolsó tóparti kanyarok teljes figyelmet kívánnak."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Az eső az állapot, nem a kivétel",
-          "body": [
-            "A nyugati part egyes részein évi öt méternél több eső esik, Fox és Franz Josef pedig a világ legnedvesebb lakott vidékei közé tartozik. Az eső elkerülése köré tervezett út itt kudarcot vall; az esőben való utazás köré tervezett viszont jól működik.",
-            "Csomagolj hozzá rendesen: valóban vízálló külső réteg, száraz zsákok minden fontosnak, tartalék zokni, és hely a járműben, ahol a dolgok megszáradhatnak. A jutalom a szinte üres kempingek és egy esőerdő, amely az időjárás miatt néz ki úgy, ahogy."
+            "Az útvonal gerincét a <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kempingek</a> adják. Vécé van, áram nincs, ezért zuhanyozáshoz és töltéshez iktass be egy nyaralóparkot Greymouthban vagy a gleccsereknél. Az Otto/MacDonalds és a Lake Paringa helyeit előre le kell foglalni, és mindkettő kicsi.",
+            "A Fox Glacier melletti Gillespies Beachen nyolc hely van, és a DOC szerint a bekötőút nem alkalmas lakóautóknak és lakókocsiknak. Menj autóval és sátorral, vagy maradj a faluban."
           ],
           "tips": [
-            "Esőben utazásra tervezz, ne az elkerülésére",
-            "Száraz zsákok mindenhez, ami fontos",
-            "Az üres kempingek a nyeremény"
+            "Előbb az Otto/MacDonaldst foglald",
+            "Félúton egy áramos éjszaka",
+            "Gillespies Beach: sátrazóknak"
+          ],
+          "table": {
+            "caption": "DOC díjak személyenként és éjszakánként, északról délre, 2026. december 28-i állapot.",
+            "head": [
+              "Kemping",
+              "Felnőtt",
+              "Gyerek",
+              "Helyek"
+            ],
+            "rows": [
+              [
+                "Lyell, Buller Gorge",
+                "$18",
+                "$9",
+                "18"
+              ],
+              [
+                "Lake Māhinapua",
+                "$18",
+                "$9",
+                "100"
+              ],
+              [
+                "Hans Bay, Lake Kaniere",
+                "$15",
+                "$7,50",
+                "40"
+              ],
+              [
+                "Lake Ianthe",
+                "$10",
+                "$5",
+                "12"
+              ],
+              [
+                "Otto/MacDonalds",
+                "$18",
+                "$9",
+                "20"
+              ],
+              [
+                "Gillespies Beach",
+                "$18–20",
+                "$9–10",
+                "8"
+              ],
+              [
+                "Lake Paringa",
+                "$18",
+                "$9",
+                "12"
+              ],
+              [
+                "Pleasant Flat",
+                "$15",
+                "$7,50",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Punakaiki: dagály, hullámzás és fizetős parkoló",
+          "body": [
+            "A Pancake Rocks vízfúvóihoz dagály és nyugati hullámzás kell. Nézd meg a westporti árapály-táblázatot, és a 45 perces utat ehhez időzítsd. Szélcsendes apálykor is megéri odasétálni, csak a víz nem lövell fel.",
+            "A parkolóért a DOC ma már díjat szed: félóránként $2,50 vagy naponta $20, csak kártyával, az első tíz perc ingyenes. Punakaikiben nincs benzinkút, ezért Westportban vagy Greymouthban tankolj."
+          ],
+          "tips": [
+            "Dagályra érkezz",
+            "Parkoláshoz bankkártya kell",
+            "Punakaikiben nincs benzinkút"
           ]
         },
         {
-          "heading": "A homokmuslicák nem túlzás",
+          "heading": "Gleccservidék: nem olyan, mint a régi fotókon",
           "body": [
-            "A nyugati part <a data-guide=\"sandflies-new-zealand-camping\">homokmuslicái</a> könyörtelenek hajnalban és alkonyatkor, víz közelében és szélcsendben. A sátor hálójának minden rését megtalálják, a csípések napokig viszketnek. Ez az egyetlen tényező több nyugati parti utat tesz tönkre, mint az eső.",
-            "Vigyél erős riasztószert, és még a járműből való kiszállás előtt kend fel, ne utána. Este takard be a bokádat és a csuklódat, indulás előtt nézd meg a sátor hálóját, és csomagolj antihisztamin krémet, mert szükséged lesz rá."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "A gleccserek nagyot visszahúzódtak",
-          "body": [
-            "Franz Josefnek és Foxnak már nincs völgytalpi hozzáférése a jéghez, és a jégfal jóval túl van azon, ahol a sétaösvények véget érnek. A völgyi séták még mindig megérik, de a jégre jutás egyetlen módja a helikopter, ami drága és időjárásfüggő.",
-            "Foglalj helikopteres túrát a tartózkodásod elején, hogy egy időjárás miatti lemondást át lehessen ütemezni. Ha nem indul, a Franz Josef völgyi séta és a Fox gleccser kilátója még mindig megmutatja a léptéket, a Lake Matheson tükröződéses sétája pedig vitathatatlanul a jobb élmény."
+            "Mindkét gleccser messze visszahúzódott a völgyében. A Franz Josef-i túra egy völgybéli kilátópontnál ér véget, mert azon túl a folyó elvágta az ösvényt, és heves esőzés után az utat is lezárhatják. A jégre csak helikopterrel lehet feljutni.",
+            "A repülést az első reggelre foglald, hogy ha törlik, átkerülhessen a következő napra. Ha a felhők nyernek, kerüld meg a Lake Mathesont: a 4,4 km-es kör 1 óra 30 perc, hajnalban vagy alkonyatkor a legszebb. A Franz Josef-i parkolóban ugyanannyit kell fizetni, mint Punakaikiben."
           ],
           "tips": [
-            "Nincs többé völgytalpi hozzáférés a jéghez",
-            "A helikopteres túrákat gyakran lemondják az időjárás miatt",
-            "A Lake Matheson a megbízható alternatíva"
+            "Első reggel repülj",
+            "Lake Matheson hajnalban",
+            "Nézd meg, nyitva van-e az út"
           ]
         },
         {
-          "heading": "Üzemanyag, élelem és a haasti szakasz",
+          "heading": "Eső, folyók és sandfly",
           "body": [
-            "A parton hosszú szakaszok vannak szolgáltatások nélkül, és a Foxtól Haaston át Wānakáig tartó szakaszra kell tervezni. Tankolj Haast előtt, vigyél élelmet, és számíts arra, hogy a legnagyobb részén <a data-guide=\"kiwicamping-offline-data-guide\">nincs térerő</a>.",
-            "Punakaikiben, Hokitikában és Greymouthban egyaránt van ellátmány, és mindegyik önmagában is megér egy megállót. A Pancake Rocks dagálykor a legjobb, hullámzás mellett, amit érdemes megnézni ahelyett, hogy egy nyugodt napon állóvízkor érkeznél."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Punakaiki, Hokitika és a közbeeső megállók",
-          "body": [
-            "A punakaikii Pancake Rocks dagálykor a legjobb, nyugati hullámzás mellett, amikor a kürtők működnek. Apálykor, nyugodt napon még mindig érdekesek, de jóval kevésbé látványosak, ezért a megállás időpontja előtt nézd meg a dagályt.",
-            "A Hokitika Gorge, a várostól nagyjából fél órára a szárazföld belseje felé, türkizszínű vize fotókon manipuláltnak látszik, pedig nem az. Rövid, könnyű séta, és a part egyik legjobb ár-érték arányú megállója.",
-            "A városok között a parton DOC helyek és lagúnák sora jutalmaz egy nem tervezett megállót. A Lake Mahinapua, a Lake Ianthe és a Ship Creek mind rövid sétákat kínál, és jóval csendesebbek, mint a gleccserfalvak."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Whitebait, zöldkő és helyi szabályok",
-          "body": [
-            "A whitebait-szezon tavasszal tart, szigorú szabályokkal a módszerre és a helyre, és helyben nagyon komolyan veszik. A pounamu törvényesen a Ngai Tahu tulajdona, és zöldkövet folyókból és strandokról elvinni tilos.",
-            "Vegyél inkább pounamut engedéllyel rendelkező faragótól, ami támogatja azokat, akikhez tartozik, és jobb darabot ad, mint egy folyami kavics."
+            "A gleccserfalvakban évente több méter eső esik. Zuhog, aztán kitisztul. A hálófelszerelést tartsd vízhatlan zsákban, a patak fölött verj tábort, ne közvetlenül mellette, és a hazarepülés előtt hagyj egy szabad napot.",
+            "A <a data-guide=\"sandflies-new-zealand-camping\">sandfly</a>, egy apró csípős légy, nappal, a víz közelében támad, a szél és a sötétség viszont elűzi. Kend be magad rovarriasztóval, mielőtt ajtót nyitsz. Heves esők után a földcsuszamlások elzárhatják a State Highway 6 utat, és rövid kerülő nincs, ezért minden reggel nézd meg az NZTA Journey Plannert."
           ],
           "tips": [
-            "Ne vigyél zöldkövet folyókból",
-            "Pounamut engedélyes faragótól vegyél"
+            "Vízhatlan zsák az ágyneműnek",
+            "Riasztó még kiszállás előtt",
+            "Reggelente útinfó"
+          ]
+        },
+        {
+          "heading": "A Haast Pass hágón át Wānakába",
+          "body": [
+            "Tankolj Fox Glacierben vagy Haastban. A kettő között akadozik a térerő, a hágó nagy részén pedig egyáltalán nincs. A Pleasant Flat jól kettévágja az átkelést: mindkét oldalon hegyek, és Wānaka nincs másfél órára sem.",
+            "Az utolsó napon a Blue Pools ösvény ismét járható: a hídig oda kb. 30 perc, vissza ugyanennyi, Makarorától 10 km-re északra. Heves eső után a víz megbarnul. A DOC 2027 januárjától tervezi fizetőssé tenni az ottani parkolót."
+          ],
+          "tips": [
+            "Teli tank Haast előtt",
+            "A hágón világosban kelj át",
+            "Blue Pools száraz időben"
+          ]
+        },
+        {
+          "heading": "Tervezd meg a nyugati partot a KiwiCampingben",
+          "body": [
+            "Mielőtt elindulsz Westportból vagy Christchurchből, vedd fel a hét éjszakát egy útba a KiwiCampingben. Az alkalmazás mutatja a megállók közti távolságot és minden kemping időjárás-előrejelzését, amiből kiderül, érdemes-e felcserélni a gleccseres és a tavas napokat.",
+            "A helyek adatai térerő nélkül is olvashatók, márpedig ezen az úton gyakran nem lesz. Az alkalmazás iPhone-ra érhető el."
+          ],
+          "tips": [
+            "Cserélj napot az előrejelzés szerint",
+            "Ments el egy áramos tartalékot"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Hány nap kell a Déli-sziget nyugati partjára?",
+          "Westporttól Wānakáig hét nap kényelmes, két éjszakával Hokitika közelében és kettővel a gleccsereknél. Négy nap a minimum, ha Westportot kihagyod, és Hokitikában kezdesz."
+        ],
+        [
+          "Mennyi idő autóval Westportból Wānakába?",
+          "Kb. 560 km és 7,5 óra vezetés megállás nélkül, a State Highway 6 úton, Greymouthon, Hokitikán, Franz Josefen, Fox Glacieren és Haaston keresztül."
+        ],
+        [
+          "Fel lehet gyalogolni a Franz Josef-gleccserhez?",
+          "A völgyben egy kilátópontig el lehet sétálni, a jégig nem. Feljebb a folyó elvágta az ösvényt, és a gleccserre csak helikopterrel lehet feljutni."
+        ],
+        [
+          "Mikor a legjobb road tripre indulni a nyugati parton?",
+          "Februártól áprilisig és a tél közepén szoktak a leghosszabb száraz időszakok lenni. Eső bármelyik hónapban jöhet, ezért hagyj egy tartaléknapot."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (2026. december 28-i számítás)"
+        },
+        {
+          "label": "DOC: Punakaiki Pancake Rocks és vízfúvók"
+        },
+        {
+          "label": "DOC: Westland Tai Poutini Nemzeti Park"
+        },
+        {
+          "label": "DOC: Mount Aspiring Nemzeti Park"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "queenstown-glenorchy-camping": {
@@ -2296,99 +2665,234 @@
       "priceTable": null
     },
     "arthurs-pass-camping-route": {
-      "title": "Arthur's Pass kempingútvonal: Christchurchből a nyugati partra",
-      "description": "Vezess Christchurchből a nyugati partra az Arthur's Passon át: fonatos folyók, alpesi túrák, hol kempingezz útközben, és mit követel a hágóút.",
-      "region": "Canterbury és a nyugati part",
-      "imageAlt": "Az Arthur's Pass főút alpesi csúcsok alatt",
-      "intro": "A 73-as állami főút olyan átkelés, amely két-három napot érdemel. A Castle Hill, az Arthur's Pass Village és az Otira-lejtő mind megjutalmazza a nappali fényt, a hó, a szél és a keák pedig több figyelmet kívánnak, mint amennyit a távolság önmagában sugall.",
+      "title": "Arthur's Pass kemping 2027: 3 napos út, DOC helyek, túrák",
+      "description": "Három nap az Arthur's Passon át: hat DOC kemping díjakkal, a legjobb rövid túrák, fizetős parkolók, kea papagájok, téli vezetés és hogy hol maradhat a kutya.",
+      "region": "Canterbury és West Coast",
+      "imageAlt": "Hegyi út az Arthur's Pass hágón át",
+      "intro": "A State Highway 73 Christchurchtől Hokitikáig kb. 250 km és négy óra vezetés, a legtöbben egy délelőtt letudják. Szánj rá inkább három napot és két éjszakát. Útközben hat DOC kemping van, az ingyenestől a felnőttenként $18-osig, a túrák pedig közvetlenül az út mellől indulnak.",
       "sections": [
         {
-          "heading": "Canterbury felőli megközelítés",
+          "heading": "A három nap",
           "body": [
-            "Christchurchből azután indulj el, hogy megnézted a hágó előrejelzését és az útviszonyokat. A Castle Hillnél csak a kialakított parkolóban állj meg, és a mészkőformációk között tartsd tiszteletben a kulturális és természetvédelmi irányelveket.",
-            "A Lake Pearsonra és más kempingekre pontos szabályok vonatkoznak a járművekről, a tűzről és a létesítményekről. Érkezés előtt ellenőrizd a kiválasztott helyet, és vigyél egy egyszerű alpesi éjszakára elegendő vizet."
+            "Az első nap a mészkősziklákról és a tavakról szól, a második a hegyekről, a harmadikon pedig leereszkedsz az esőerdőbe. A hágó 920 m magas, a meredek rész az otirai oldalon van.",
+            "Indulás előtt vegyél ennivalót és tankolj. Canterbury felől Springfieldben van az utolsó kényelmes tankolási lehetőség, az Arthur's Pass-i falubolt pedig kicsi és drága."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Autóval, megállás nélkül, az OpenStreetMap adataira épülő OSRM útvonaltervezés 2026. december 28-i számítása alapján, kerekítve.",
+            "head": [
+              "Szakasz",
+              "Táv",
+              "Menetidő",
+              "Megállni érdemes"
+            ],
+            "rows": [
+              [
+                "Christchurch–Springfield",
+                "66 km",
+                "1 óra 5 perc",
+                "Tankolás és bevásárlás"
+              ],
+              [
+                "Springfield–Castle Hill",
+                "30 km",
+                "25 perc",
+                "Mészkősziklák"
+              ],
+              [
+                "Castle Hill–Lake Pearson",
+                "22 km",
+                "25 perc",
+                "Cave Stream, első éjszaka"
+              ],
+              [
+                "Lake Pearson–Arthur's Pass Village",
+                "34 km",
+                "30 perc",
+                "Túrák, második éjszaka"
+              ],
+              [
+                "Arthur's Pass Village–Otira",
+                "13 km",
+                "15 perc",
+                "Kilátó a völgyhídra"
+              ],
+              [
+                "Otira–Kumara",
+                "59 km",
+                "50 perc",
+                "Esőerdő és folyók"
+              ],
+              [
+                "Kumara–Hokitika",
+                "29 km",
+                "25 perc",
+                "Strand és uszadékfa"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Arthur's Pass Village",
+          "heading": "Hat DOC kemping keletről nyugatra",
           "body": [
-            "Használd a falut gyalogtúrák kiindulópontjaként, és keresd fel a DOC központot az aktuális útvonaltanácsokért. Az alpesi útvonalak a rövid völgyi sétáktól a komoly hegymászó terepig terjednek, és a nevekből nem látszik a különbség.",
-            "A keák okosak, és pusztítók a felügyelet nélkül hagyott felszerelés körül. Soha ne etesd őket, rögzítsd a szabadon lévő tárgyakat, és védd a gumi- vagy szabadon lévő szerelvényeket anélkül, hogy a madaraknak ártanál."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Otirától a partig",
-          "body": [
-            "Óvatosan ereszkedj le a viadukton és a meredek szakaszokon, a fék folyamatos nyomása helyett alacsonyabb fokozatot használva. A jég, a szél és a nehézgépjárművek gyorsan megváltoztathatják az út jellegét.",
-            "Sötétedés előtt érj el Hokitikát vagy Greymouthot a teljes feltöltődéshez. Ha a hágót lezárják, várj, vagy használj egy rendesen megtervezett alternatívát ahelyett, hogy burkolatlan rövidítést keresnél."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "A három alpesi átkelő legmagasabbika",
-          "body": [
-            "Az Arthur's Pass 920 méteren a fő alpesi közúti átkelők közül a legmagasabb és az időjárásnak leginkább kitett. Az Otira-szoros nyugati oldali szakasza meredek, viadukttal, és télen a hó, a jég és az erős szél rendszeresen lezárja.",
-            "Indulás előtt nézd meg az NZTA állapotjelentését, télen vigyél hóláncot, és a lezárást tekintsd okként az útvonal megváltoztatására, ne várakozásra. A Lewis Pass és a Haast Pass alternatívák egyaránt hosszú kerülők."
+            "A Lake Pearson a szép hely: vöcskök úsznak a vízen, motorcsónak nincs. A Klondyke Corner a tágas, a folyó menti síkon, 8 km-rel a falu előtt. Az Avalanche Creek magában a faluban van: kézre esik és vízöblítéses a vécé, de nagyrészt parkoló, éjjel pedig vonatok és kamionok járnak el mellette.",
+            "Foglalj online, aznap estére is lehet este 8-ig. Telefonon vagy személyesen $10-ral drágább a foglalás. A cikk írásakor a DOC 2027. június 30-ig nyitotta meg a foglalást."
           ],
           "tips": [
-            "A legmagasabb fő alpesi átkelő 920 m-en",
-            "Az Otira-szoros meredek, viadukttal",
-            "Télen vigyél hóláncot"
+            "Kilátás: Lake Pearson",
+            "Tér: Klondyke Corner",
+            "Vízöblítéses vécé: Avalanche Creek"
+          ],
+          "table": {
+            "caption": "DOC díjak személyenként és éjszakánként, 2026. december 28-i állapot. A távolságok Arthur's Pass Village-től értendők.",
+            "head": [
+              "Kemping",
+              "Felnőtt",
+              "Gyerek",
+              "Helyek",
+              "Táv"
+            ],
+            "rows": [
+              [
+                "Mistletoe Flats",
+                "$15",
+                "$7,50",
+                "10",
+                "Craigieburn"
+              ],
+              [
+                "Lake Pearson / Moana Rua",
+                "$15",
+                "$7,50",
+                "20",
+                "35 km"
+              ],
+              [
+                "Hawdon Shelter",
+                "$10",
+                "$5",
+                "30",
+                "24 km"
+              ],
+              [
+                "Andrews Shelter",
+                "Ingyenes",
+                "Ingyenes",
+                "20",
+                "Mount White Road"
+              ],
+              [
+                "Klondyke Corner",
+                "$15",
+                "$7,50",
+                "40",
+                "8 km"
+              ],
+              [
+                "Avalanche Creek",
+                "$18",
+                "$9",
+                "30",
+                "0 km"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "1. nap: Castle Hill és Cave Stream",
+          "body": [
+            "A Kura Tāwhiti, más néven Castle Hill, mészkőtornyok mezeje, ahol egy órát is elbarangolhatsz. A Ngāi Tahu törzs szent helye, ezért a parkolóban egyél, és ne lépj a növényekre. 2027 januárjának közepétől itt is fizetős lesz a parkolás.",
+            "Cave Streamnél a barlang fölött vezető körösvényt válaszd. A barlangon átmenni mély, hideg vizet és sötétséget jelent, és haltak már meg benne emberek. A DOC szerint a közelmúlt árvizei óta nehezebb az átkelés, mint korábban volt."
+          ],
+          "tips": [
+            "Castle Hillre kutya nem mehet",
+            "Cave Stream: a barlang fölött sétálj"
           ]
         },
         {
-          "heading": "A keák megrongálják a járművedet",
+          "heading": "2. nap: túrák a faluból",
           "body": [
-            "Az Arthur's Passnál és Otirában élő keák okosak, kíváncsiak és pusztítók, és letépik a gumitömítéseket, az ablaktörlőket, a tetőcsomagtartókat és bármit, ami puha a parkoló járművön. Ez nem kis kockázat, hanem a normális kimenetel, ha felügyelet nélkül hagysz egy lakóautót a parkolókban.",
-            "Soha ne etesd őket, mert az emberi étel vonzotta őket a parkolókba és utakra, ahol elpusztulnak. Csomagolj el mindent, ami laza, és számíts rá, hogy kinyitnak egy zsákot, amelyet biztonságosnak hittél."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "A túrák rövidek és meredekek",
-          "body": [
-            "A Devils Punchbowl Falls oda-vissza egy óra, és nagyrészt lépcső. Az Avalanche Peak komoly alpesi nap valódi kitettséggel és menedék nélkül, és rossz időben vagy megfelelő felszerelés nélkül nem szabad megpróbálni, annak ellenére sem, hogy a faluból kitáblázott útvonal vezet oda.",
-            "A Castle Hill a keleti megközelítésnél könnyű séta mészkőformációk között, és jól működik szünetként a vezetésben. Egyben jelentős hely a Ngāi Tahu számára, ezért maradj az ösvényeken, és ennek megfelelően viselkedj."
+            "A Devils Punchbowl Falls 131 m-t zuhan. Az ösvény több mint 400 lépcsőn kapaszkodik fel a bükkerdőn át egy kilátóteraszig, amelyet bő vízhozamnál eláztat a permet. Ne kelj át a Wardens Creek patakon, ha sebesen folyik.",
+            "Az Avalanche Peak egészen más program: 2,5 km alatt 1 100 m szintemelkedés egy 1 833 m magas csúcsra. Haltak már meg rajta. Csak tiszta időben indulj, korán, és előtte kérj tanácsot a látogatóközpontban."
           ],
           "tips": [
-            "Az Avalanche Peak valódi alpesi útvonal",
-            "A Devils Punchbowl egy óra lépcső",
-            "A Castle Hill könnyű útmenti megálló"
+            "Vízesés-túra, ha nem áradnak a patakok",
+            "Avalanche Peak csak tiszta időben"
           ]
         },
         {
-          "heading": "A falu szolgáltatásai minimálisak",
+          "heading": "Fizetős parkolók, tolvajok és keák",
           "body": [
-            "Az Arthur's Pass faluban van egy kis bolt, egy kávézó és korlátozott üzemanyag, és nem olyan hely, ahol teljes utánpótlásra lehet számítani. Tankolj a keleti oldalon Springfieldben vagy a nyugati oldalon Kumarában, és vigyél élelmet az átkeléshez.",
-            "A falu közelében lévő <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kempingek</a> egyszerűek és nagyon hidegek lehetnek, hiszen nyáron is magasan fekszenek. Vigyél melegebb ágyneműt, mint amit a Canterbury-síkság sugallna."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "A TranzAlpine mint alternatíva",
-          "body": [
-            "A TranzAlpine vonat nagyjából ugyanazt a folyosót követi Christchurch és Greymouth között, és széles körben a világ egyik legjobb vasúti útjaként tartják számon. Járművel nem rendelkezők számára oda-vissza napi kirándulásként működik Christchurchből, vagy úgy, hogy olyan időben lásd a hágót, amely kellemetlenné teszi a vezetést.",
-            "Ha vezetsz, az Otira Viaduct kilátó és a Bealey Valley kilátópontjai hosszú séta nélkül megmutatják a hágó léptékét. Mindkettőnél van parkoló, és mindkettő olyan hely, ahol a keák megvizsgálják a járművedet.",
-            "Keletről érkezve a Castle Hill és a Cave Stream Scenic Reserve megtöri az utat. A Cave Stream valódi barlangi átkelés, amelyhez zseblámpa, meleg ruházat és a vízszint figyelése szükséges, és eső után nem szabad megpróbálni."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Hol szakítsd meg az átkelést",
-          "body": [
-            "Az Arthur's Pass falu az egyértelmű megálló, de kicsi, hideg és gyakran tele van. Springfield a keleti oldalon, Kumara vagy Hokitika a nyugati oldalon egyaránt több lehetőséget és jobb szolgáltatásokat kínál.",
-            "Ha a hágó le van zárva vagy rossz az előrejelzés, az északi Lewis Pass az alternatív átkelő, és önmagában is jó vezetés, útközben a Maruia-i termálmedencékkel."
+            "2026. december 14. óta a Devils Punchbowl parkolója félóránként $2,50 vagy naponta $20, csak kártyával. Az első tíz perc ingyenes, éjszakázni nem lehet benne. Ha a faluban kempingezel, inkább gyalog menj az ösvényhez.",
+            "A DOC autófeltörésekre figyelmeztet a túraútvonalak parkolóiban, ezért az értékeidet vidd magaddal. A kea papagájok letépik az ablaktömítést, az ablaktörlőt és a sátorvásznat. Ne etesd őket, csukj be mindent, és a bakancsot tedd be."
           ],
           "tips": [
-            "A falu kicsi és gyakran tele van",
-            "A Lewis Pass az alternatív átkelő"
+            "Hozz bankkártyát",
+            "Semmi se maradjon az üléseken",
+            "Éjjel a bakancs bent"
+          ]
+        },
+        {
+          "heading": "Tél, szél és kutyák",
+          "body": [
+            "Május és október között a hó lezárhatja a hágót, és az úton hólánc is kellhet. Az erős északnyugati szél bármelyik évszakban megnehezíti a magas lakóautók dolgát a Porters Passon. Mielőtt bármelyik oldalról elindulsz, nézd meg az NZTA Journey Plannert.",
+            "A nemzeti parkba kutya nem vihető. A listán egyetlen kemping fogadja őket, a Mistletoe Flats, pórázon. A következő lehetőség a Hokitika melletti Goldsborough."
+          ],
+          "tips": [
+            "Télen legyen nálad hólánc",
+            "Kutyával: csak Mistletoe Flats"
+          ]
+        },
+        {
+          "heading": "Tervezd meg az átkelést a KiwiCampingben",
+          "body": [
+            "Ments el kettőt a hat kemping közül a KiwiCampingben, amíg Springfieldben még van térerő. Mindegyiknél látod a díjat, a felszereltséget és az előrejelzést, az adatok pedig <a data-guide=\"kiwicamping-offline-data-guide\">térerő nélkül</a> is megnyílnak.",
+            "Ha havat vagy szelet jósolnak, tedd át a második éjszakát lejjebb, a Lake Pearsonhoz, és másnap kelj át. Az alkalmazás iPhone-ra érhető el."
+          ],
+          "tips": [
+            "Springfieldben válassz",
+            "Ha szél jön, tedd át az éjszakát"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Hol lehet kempingezni az Arthur's Passnál?",
+          "A faluban az Avalanche Creeknél, 8 km-rel délebbre a Klondyke Cornernél, vagy keletebbre a Hawdon Shelternél, az Andrews Shelternél, a Lake Pearsonnál és a Mistletoe Flatsnél. Mind a hat DOC kemping."
+        ],
+        [
+          "Van ingyenes kemping az Arthur's Passnál?",
+          "Igen. A Mount White Road melletti Andrews Shelter ingyenes, 20 hellyel. A falubeli túraútvonalak parkolóiban nem lehet éjszakázni."
+        ],
+        [
+          "Nehéz lakóautóval átkelni az Arthur's Passon?",
+          "Száraz időben nem. Az út végig aszfaltos, az otirai oldalon meredek emelkedőkkel. Hóban vagy erős szélben várj egy napot."
+        ],
+        [
+          "Mennyi ideig tart átautózni az Arthur's Passon?",
+          "Christchurchtől Hokitikáig kb. 250 km és négy óra megállás nélkül. Christchurchtől a faluig kb. két óra."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (2026. december 28-i számítás)"
+        },
+        {
+          "label": "DOC: Arthur's Pass Nemzeti Park"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "DOC: Kura Tāwhiti (Castle Hill)"
+        },
+        {
+          "label": "DOC: Cave Stream Scenic Reserve"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "banks-peninsula-camping-weekend": {
@@ -2488,99 +2992,297 @@
       "priceTable": null
     },
     "south-island-two-week-road-trip": {
-      "title": "Kempingezős körút a Déli-szigeten: reális 14 napos kör",
-      "description": "Kéthetes útvonal, amely időt hagy a hegyeknek, a partnak és Fiordlandnek ahelyett, hogy városokat gyűjtene.",
+      "title": "Road trip a Déli-szigeten: 14 napos kempingterv, 2027",
+      "description": "14 napos kör a Déli-szigeten Christchurchből: Tekapo, Aoraki, Wānaka, Milford Sound, gleccserek, Arthur's Pass, menetidőkkel, kempingekkel, kb. $685 szállásdíjjal.",
       "region": "Déli-sziget",
-      "imageAlt": "Déli-szigeti alpesi út és lakóautó",
-      "intro": "Tizennégy nap elég egy emlékezetes Te Waipounamu-körre, ha az útiterv elfogadja a korlátokat. Ez a változat a Mackenzie Countryt, Wānakát, Fiordlandet és a West Coastot választja, két rugalmas éjszakával az időjárás számára.",
+      "imageAlt": "Hegyi út a Déli-szigeten egy lakóautóval",
+      "intro": "Ez a körút Christchurchben kezdődik és ott is ér véget, kb. 2 030 km hosszú, és kétszer, két különböző hágón kel át a Déli-Alpokon. Ez 14 nap alatt kb. 30 óra vezetés, vagyis alig több mint napi két óra. Tizenhárom kempinges éjszaka két főre az alábbi helyekkel kb. $685.",
       "sections": [
         {
-          "heading": "Christchurchtől Fiordlandig",
+          "heading": "A kör napról napra",
           "body": [
-            "Adj Tekapónak vagy Aoraki-nak két éjszakát, majd Wānakán át utazz Te Anauig úgy, hogy ne kényszerítsd ugyanarra a napra a hosszú túrákat és a hosszú vezetést. Queenstown lehet utánpótlási megálló vagy egy éjszaka, nem kötelezettség.",
-            "Előbb a nehezen pótolható éjszakákat foglald le: a Milford-programokat, a csúcsidős DOC kempingeket és minden ünnepi időszaki szállást. A hétköznapi városi kempingeket hagyd körülöttük rugalmasan."
+            "Két napon gyakorlatilag nem kell vezetni: egyet Wānakában, egyet a gleccsereknél töltesz. Kezeld őket tartaléknak: ha lezárnak egy hágót vagy törölnek egy hajóutat, ezek felfogják a csúszást, és a terv többi része nem borul fel.",
+            "A hosszú napok a 6., a 7., a 9. és a 13. A DOC a Milford Roadra irányonként 2,5 órát javasol, pedig a térkép kevesebbet mutat."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Autóval, megállás nélkül, az OpenStreetMap adataira épülő OSRM útvonaltervezés 2026. december 28-i számítása alapján, kerekítve. Lakóautóval számolj több idővel.",
+            "head": [
+              "Nap",
+              "Útvonal",
+              "Táv",
+              "Menetidő"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Lake Tekapo",
+                "226 km",
+                "3 óra"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Aoraki / Mount Cook",
+                "104 km",
+                "1 óra 20 perc"
+              ],
+              [
+                "3",
+                "Hooker Valley Track, Twizel",
+                "65 km",
+                "50 perc"
+              ],
+              [
+                "4",
+                "Twizel, Lindis Pass, Wānaka",
+                "144 km",
+                "1 óra 55 perc"
+              ],
+              [
+                "5",
+                "Wānaka",
+                "0 km",
+                "0 perc"
+              ],
+              [
+                "6",
+                "Wānaka, Te Anau",
+                "226 km",
+                "3 óra 15 perc"
+              ],
+              [
+                "7",
+                "Te Anau, Milford Sound, Te Anau",
+                "235 km",
+                "5 óra"
+              ],
+              [
+                "8",
+                "Te Anau, Queenstown",
+                "171 km",
+                "2 óra 15 perc"
+              ],
+              [
+                "9",
+                "Queenstown, Haast Pass, Pleasant Flat",
+                "165 km",
+                "2 óra 30 perc"
+              ],
+              [
+                "10",
+                "Pleasant Flat, Haast, Franz Josef",
+                "190 km",
+                "2 óra 35 perc"
+              ],
+              [
+                "11",
+                "Franz Josef",
+                "0 km",
+                "0 perc"
+              ],
+              [
+                "12",
+                "Franz Josef, Hokitika",
+                "134 km",
+                "1 óra 45 perc"
+              ],
+              [
+                "13",
+                "Hokitika, Punakaiki, Arthur's Pass",
+                "224 km",
+                "3 óra 10 perc"
+              ],
+              [
+                "14",
+                "Arthur's Pass, Christchurch",
+                "148 km",
+                "2 óra 5 perc"
+              ]
+            ]
+          }
         },
         {
-          "heading": "A West Coast északi része",
+          "heading": "Tizenhárom éjszaka és az áruk",
           "body": [
-            "A Haast Passt csak az út és az előrejelzés ellenőrzése után kelj át. A gleccservidék legalább két éjszakát kér, ha egy repülés vagy egy nagyobb túra számít, mert a felhő és az eső gyakran átrendezi a tervet.",
-            "Hokitika vagy Greymouth adja az újraindulást Punakaiki és az alpesi visszaút előtt. A mosodát, az üzemanyagot és a <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">bevásárlást</a> tudatosan intézd, ahelyett hogy minden nap kis ügyekkel veszítenél időt."
+            "A keverék szándékos: DOC kempingek ott, ahol a táj a lényeg, és néhány éjszakánként <a data-guide=\"holiday-parks-new-zealand-guide\">nyaralópark</a> az áram, a zuhany és a mosás miatt. A nyaralóparkok ára karácsony és húsvét táján emelkedik, ezért ezeket az árakat egy átlagos nyári éjszakára értsd.",
+            "Ha spórolnál, Twizel helyett aludj a DOC ingyenes Lake Poaka kempingjében, egy Te Anau-i éjszaka helyett pedig Henry Creeknél $36-ért. Így a végösszeg kb. $585."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Egy éjszaka ára két felnőttre. Nyaralóparkok: a legolcsóbb áramos hely a foglalási oldalukon 2027 januárjára vagy februárjára, 2026 decemberében ellenőrizve. DOC: felnőttdíj, 2026. december 28-i állapot.",
+            "head": [
+              "Éjszaka",
+              "Kemping",
+              "Típus",
+              "Ár/éj"
+            ],
+            "rows": [
+              [
+                "1",
+                "Lakes Edge, Tekapo",
+                "Nyaralópark",
+                "$76"
+              ],
+              [
+                "2",
+                "White Horse Hill, Aoraki",
+                "DOC",
+                "$40"
+              ],
+              [
+                "3",
+                "Twizel Holiday Park",
+                "Nyaralópark",
+                "$60"
+              ],
+              [
+                "4. és 5.",
+                "Outlet Camp, Wānaka",
+                "Nyaralópark",
+                "$50"
+              ],
+              [
+                "6. és 7.",
+                "Te Anau Lakeview",
+                "Nyaralópark",
+                "$75"
+              ],
+              [
+                "8",
+                "Creeksyde, Queenstown",
+                "Nyaralópark",
+                "$85"
+              ],
+              [
+                "9",
+                "Pleasant Flat, Haast",
+                "DOC",
+                "$30"
+              ],
+              [
+                "10. és 11.",
+                "Otto/MacDonalds, Franz Josef",
+                "DOC",
+                "$36"
+              ],
+              [
+                "12",
+                "Lake Māhinapua, Hokitika",
+                "DOC",
+                "$36"
+              ],
+              [
+                "13",
+                "Avalanche Creek, Arthur's Pass",
+                "DOC",
+                "$36"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Visszaút az Arthur's Passon át",
+          "heading": "Ezt a négyet foglald le, a többi ráér",
           "body": [
-            "Az Arthur's Passt nappal kelj át, szükség esetén <a data-guide=\"winter-driving-new-zealand-campervan\">hóláncokkal</a> és a sofőr friss figyelmével. Ha a hágót lezárják, fogadd el a késést ahelyett, hogy az utolsó napot egy veszélyes kerülőre nyújtanád.",
-            "Az utolsó éjszakát tartsd Christchurch közelében a takarításra, a tankolásra és a bérautó átadására. A tartalék ráhagyás akkor is védi az utat, ha az időjárás egy korábbi szakaszt áthelyez."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "A kör jobb, mint az egyenes",
-          "body": [
-            "Tizennégy nap elég egy valódi déli-szigeti körre, ha ellenállsz a kísértésnek, hogy ráadásul a <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart-szigetet</a>, a Catlinst és Marlboroughot is hozzáadd. Egy járható kör: Christchurch, Tekapo, Aoraki, Wānaka, Queenstown, Te Anau, vissza a West Coaston északra és át az Arthur's Passon.",
-            "Ez az alak elkerüli a visszafordulást, kétszer kel át az Alpokon két különböző hágón, és ott fejezed be, ahol kezdted. Egy második régió hozzáadása általában azt jelenti, hogy két éjszakát elveszel olyan helyekről, ahová jöttél."
+            "A White Horse Hill az év nagy részében tele van, és foglalni kell. Az Otto/MacDonalds úgyszintén, mindössze 20 helyével. Ehhez jön a Milfordi hajóút, januárban pedig a Te Anau-i éjszakák.",
+            "Az iskolai szüneteken kívül minden más ráér pár nappal előtte. Attól, hogy ezek az éjszakák nyitva maradnak, cserélhetsz el egy esős napot egy szárazra."
           ],
           "tips": [
-            "Kör, ne oda-vissza út",
-            "Az Alpokat két különböző hágón kelj át",
-            "A régiók hozzáadása éjszakákba kerül"
+            "White Horse Hill",
+            "Otto/MacDonalds",
+            "Milfordi hajóút",
+            "Te Anau januárban"
           ]
         },
         {
-          "heading": "Foglald le a három dolgot, ami elfogy",
+          "heading": "1–5. nap: a száraz oldal",
           "body": [
-            "A Milford-hajóutak, az Aoraki szállás és bármelyik Great Walk az, ami későn már nem lesz elérhető. Minden más ezen a körön az év nagy részében néhány nappal előtte is intézhető.",
-            "Először ezt a hármat foglald le, és köré építsd a vezetést. Ha egy Milford-hajóutat egy nélküle tervezett útvonalba próbálsz beilleszteni, az általában egy kellemetlen vezetési napot jelent az egyik végén."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Az időjárás legalább egyszer megváltoztatja a tervet",
-          "body": [
-            "Két hét alatt a Déli-szigeten számíthatsz legalább egy napra, amikor a hágó le van zárva, a hajóutat lemondják, vagy a túra nem biztonságos. Ez normális, nem balszerencse, egy tartalék nélküli útiterv pedig válsággá teszi.",
-            "Építs be két rugalmas napot, és minden régióhoz tarts egy esős időre való alternatívát. A Te Papa itt nem lehetőség, de egy meleg medence, egy múzeum, egy sörfőzde vagy egyszerűen egy lassabb reggel az."
+            "Tekapo a csillagokról híres, ezért érkezz korán, és pihenj. Aorakinál a Hooker Valley Track ösvényt kilenc előtt vagy négy után járd be: oda-vissza kb. 10 km és három óra, egy új, 189 m-es függőhíddal, amelyet 2026 júliusában adtak át. Aki a White Horse Hillen kempingezik, megússza a napi $25-os parkolási díjat.",
+            "A Wānaka felé vezető Lindis Pass legmagasabb pontja 971 m, nyáron könnyű út. A szabad napot szánd a Roys Peakre, a tóra vagy a mosásra."
           ],
           "tips": [
-            "Számíts legalább egy zavart napra",
-            "Tarts két rugalmas napot a tervben",
-            "Legyen esős napi opció régiónként"
+            "Hooker Valley korán vagy későn",
+            "Tankolj Twizelben, ne Aorakinál"
           ]
         },
         {
-          "heading": "Távolságok az üzemanyag és az élelem között",
+          "heading": "6–8. nap: Fiordland",
           "body": [
-            "A Déli-szigeten hosszú szakaszokon nincsenek szolgáltatások, különösen a West Coaston, Fiordlandben és a hágókon át. Twizelt, Wānakát, Te Anaut, Hokitikát és Greymouthot tekintsd utánpótlási pontnak, és tankolj, amikor áthaladsz, nem amikor szükséged van rá.",
-            "A térerő órákra eltűnik több szakaszon. Töltsd le az útvonalat, mondd el valakinek a tervedet, és ne számíts arra, hogy egy foglalás miatt előre telefonálhatsz."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mit hagyj ki",
-          "body": [
-            "Két hétbe kényelmesen nem fér bele a <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart-sziget</a>, a Catlins, Marlborough és Nelson a fő kör tetejére. Mindegyik két-három napot jelent rendesen megcsinálva, és az egyik hozzáadása általában azt jelenti, hogy elveszel egy éjszakát Aorakitól vagy Fiordlandtől, ami rossz csere.",
-            "A leggyakoribb megbánás a West Coast összenyomása. Ez a szakasz a legnagyobb szolgáltatások közti távolságokkal, a legtöbb időjárási zavarral és az emlékezetes tájjal, és nem hálálja meg, ha másfél nap alatt átsietik.",
-            "Ha a szokásos körből mégis le kell vágnod valamit, Queenstownt a legkönnyebb lerövidíteni. Itt a legdrágább a szállás, a legnagyobb a tömeg, és a legkevesebb benne az egyedi a közeli Wānakához és Te Anauhoz képest."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Hol kezdd és hol fejezd be",
-          "body": [
-            "Christchurch és Queenstown a két fő belépési pont, és mindkettő működik. Christchurchben kezdeni és Queenstownban befejezni elkerüli a visszafordulást, míg a Christchurch-i oda-vissza út elkerüli az egyirányú járműdíjat.",
-            "A queenstowni járatokat jobban érinti az időjárás, mint a christchurchieket, ezért ha szűk az indulásod, a Christchurchben befejezés a kisebb kockázatú lehetőség."
+            "Te Anau és Milford Sound között nincs benzinkút. Indulj teli tankkal és nyolc előtt, inkább visszafelé állj meg, ne odafelé, a hajóutat pedig 11 óra utánra foglald, hogy legyen mozgástered.",
+            "Az eső nem rontja el Milfordot, sőt ilyenkor kelnek életre a vízesések. Az utat a földcsuszamlás és a lavinaveszély záratja le, ezért reggeli előtt nézd meg az útinfót. A DOC Deepwater Basin parkolója félóránként $3,50 vagy naponta $35."
           ],
           "tips": [
-            "A queenstowni járatokat gyakrabban térítik el",
-            "Mérlegeld az egyirányú díjat a visszafordulással szemben"
+            "Teli tank Te Anauban",
+            "Visszafelé állj meg"
+          ]
+        },
+        {
+          "heading": "9–14. nap: az esős oldal és hazaút",
+          "body": [
+            "A Haast Passról egy óra alatt leérsz az esőerdőbe. A gleccsereknek add meg mindkét éjszakát, mert a repüléseket gyakran törlik. Aztán indulj észak felé Punakaikin át, ahol a vízfúvók dagálykor működnek, majd fordulj a szárazföld belseje felé, az Arthur's Passhoz.",
+            "Aludj a falubeli Avalanche Creek kempingben, és a Christchurchig hátralévő két óra előtt sétálj el a 131 m magas Devils Punchbowl Falls vízeséshez. A kea papagájok megrágják a gumit és a táskákat, ezért semmit se hagyj kint."
+          ],
+          "tips": [
+            "Két éjszaka a gleccsereknél",
+            "Punakaiki dagálykor",
+            "A bakancsot dugd el a keák elől"
+          ]
+        },
+        {
+          "heading": "Tervezd meg a kört a KiwiCampingben",
+          "body": [
+            "Vedd fel a tizenhárom éjszakát egy útba a KiwiCampingben: az alkalmazás összeadja az útvonalat, és mutatja az időjárást minden megállónál. Ha áthelyezel egy éjszakát, a távolságok is vele változnak.",
+            "Minden kempinghez ments el egy fél órán belül elérhető második lehetőséget arra az estére, amikor az első megtelt. A helyek adatai térerő nélkül is megnyílnak. Az alkalmazás iPhone-ra érhető el."
+          ],
+          "tips": [
+            "Éjszakánként egy tartalék",
+            "Két nappal előbb nézd az előrejelzést"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Elég két hét a Déli-szigetre?",
+          "Igen, egy körre. Tizennégy napba belefér Tekapo, Aoraki, Wānaka, Milford Sound, a gleccserek és az Arthur's Pass, két tartaléknappal. Nelsont, Kaikōurát és a Catlinst hagyd egy másik útra."
+        ],
+        [
+          "Hány kilométer egy road trip a Déli-szigeten?",
+          "Ez a kör kb. 2 030 km és 30 óra vezetés. 12 liter/100 km fogyasztással egy lakóautó nagyjából 245 liter üzemanyagot éget el."
+        ],
+        [
+          "Mennyibe kerül két hét kempingezés a Déli-szigeten?",
+          "Két felnőttnek 13 éjszakára kb. $685, hat éjszaka DOC kempingben, hét nyaralóparkban. Az árak 2027 elejének átlagos nyári éjszakáira vonatkoznak."
+        ],
+        [
+          "Melyik irányban járjam körbe a Déli-szigetet?",
+          "Mindkettő jó. Ha Aoraki felé indulsz először, kiegyensúlyozott időben és könnyű utakon szokhatod a lakóautót, a nyugati part pedig a végére marad."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM útvonaltervezés OpenStreetMap-adatokon (2026. december 28-i számítás)"
+        },
+        {
+          "label": "DOC: Aoraki / Mount Cook Nemzeti Park"
+        },
+        {
+          "label": "DOC: tanácsok a Milford Road úthoz"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "new-zealand-three-week-campervan-route": {

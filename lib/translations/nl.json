@@ -403,7 +403,12 @@
     "doc-hut-cancellation-alerts-new-zealand": "Terwijl je wacht tot er een bed vrijkomt, toont de <a>KiwiCamping-app</a> boekbare en first come DOC-hutten en -campings bij elke Great Walk, met tarieven, zodat er een reservenacht klaarstaat om te bewaren.",
     "rankers-vs-campermate": "Zijn reviews en boekingen geregeld en wil je DOC-campings, hutten en tracks op één kaart waaromheen je kunt plannen, dan past de <a>KiwiCamping-app</a> naast beide.",
     "hipcamp-vs-campable": "Voor de openbare campings, hutten en dumpstations tussen je boerderij- en wijngaardnachten zet de <a>KiwiCamping-app</a> ze op één kaart en in een reis met data.",
-    "kiwi-camp-new-zealand": "Voor de nachten tussen de KiwiCamp-locaties zet de <a>KiwiCamping-app</a> DOC-campings, holiday parks en vrij-kampeerplekken op één kaart, met de tarieven en voorzieningen van elk."
+    "kiwi-camp-new-zealand": "Voor de nachten tussen de KiwiCamp-locaties zet de <a>KiwiCamping-app</a> DOC-campings, holiday parks en vrij-kampeerplekken op één kaart, met de tarieven en voorzieningen van elk.",
+    "west-coast-south-island-road-trip": "De regen bepaalt de volgorde van deze zeven dagen, dus check voor vertrek de verwachting bij elke camping in de <a>KiwiCamping-app</a>.",
+    "south-island-two-week-road-trip": "Bewaar alle dertien nachten als één reis in de <a>KiwiCamping-app</a>, dan zie je de afstanden en het weer tussen de stops.",
+    "bay-of-islands-camping-week": "Bekijk de eilandcampings, de holiday parks en de windverwachting op één kaart in de <a>KiwiCamping-app</a>.",
+    "arthurs-pass-camping-route": "Vergelijk de zes campings op tarief, voorzieningen en verwachting in de <a>KiwiCamping-app</a> voor je geen bereik meer hebt.",
+    "christchurch-tekapo-aoraki-road-trip": "Kijk in de <a>KiwiCamping-app</a> aan welke kant van Lake Pūkaki de lucht helder is en kies dan je bergdag."
   },
   "pages": {
     "support": {
@@ -1055,99 +1060,178 @@
       "priceTable": null
     },
     "bay-of-islands-camping-week": {
-      "title": "Kamperen in de Bay of Islands: week van Paihia naar Kerikeri",
-      "description": "Een week kamperen in de Bay of Islands: eilandveerboten, beschutte baaien en de historische plaatsen Paihia, Russell en Kerikeri vanuit één of twee bases.",
+      "title": "Kamperen Bay of Islands: plan van 7 dagen voor 2027",
+      "description": "Een week kamperen in de Bay of Islands: drie nachten in Paihia, twee op Urupukapuka Island en twee boven Kerikeri, met DOC-tarieven, veerboten en Waitangi.",
       "region": "Bay of Islands",
       "imageAlt": "Boten in een rustige baai in de Bay of Islands",
-      "intro": "De Bay of Islands werkt het best vanuit twee uitvalsbases, niet vanuit zeven verschillende campings. Laat je voertuig een paar dagen staan, gebruik veerboten en boten voor het water en verhuis dan naar het noorden voor Kerikeri en de rustigere baaien.",
+      "intro": "De mooiste campings van de Bay of Islands liggen op een eiland zonder auto's. Sta drie nachten op een holiday park (uitgebreide camping) bij Paihia, ga twee nachten met een tent naar Urupukapuka Island en sluit af met twee nachten aan de stranden boven Kerikeri. Met een camper sla je de nachten op het eiland over en ga je er een dag met de veerboot heen.",
       "sections": [
         {
-          "heading": "Kies je eerste uitvalsbasis",
+          "heading": "De week in het kort",
           "body": [
-            "In Paihia liggen de veerboten, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">boodschappen</a> en tours op loopafstand, terwijl Russell een kleinschaliger sfeer aan het water heeft als de dagjesmensen vertrokken zijn. Check de parkeermogelijkheden en de regels voor late aankomst voordat je tussen de twee kiest.",
-            "Besteed de eerste ochtend aan Waitangi en reken op meer tijd dan de topattracties doen vermoeden. Het terrein, het museum en het landschap vertellen veel meer als je bezoek niet tussen bootvertrektijden wordt geperst."
+            "Je rijdt heel weinig, ongeveer 150 km in de hele week vanaf Whangārei. Van dag twee tot en met dag vijf kan de camper blijven staan en doen de veerboten het werk.",
+            "Wordt er wind verwacht, ruil dan dag twee en drie. De Treaty Grounds zijn goed te doen bij regen of wind, de boten niet."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Rijtijden met de auto zonder stops, berekend met OSRM-routering op OpenStreetMap-gegevens op 28 december 2026, afgerond.",
+            "head": [
+              "Dag",
+              "Plan",
+              "Rijtijd",
+              "Nacht"
+            ],
+            "rows": [
+              [
+                "1",
+                "Whangārei naar Paihia, onderweg Kawiti Caves",
+                "70 km, 1 uur 5 min",
+                "Paihia"
+              ],
+              [
+                "2",
+                "Waitangi Treaty Grounds",
+                "3 km, 5 min",
+                "Paihia"
+              ],
+              [
+                "3",
+                "Russell met de voetveer",
+                "0 km",
+                "Paihia"
+              ],
+              [
+                "4",
+                "Veerboot naar Urupukapuka Island",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "5",
+                "Wandelen en zwemmen op het eiland",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "6",
+                "Terug naar Paihia, dan Kerikeri en Matauri Bay",
+                "59 km, 1 uur 10 min",
+                "Matauri Bay"
+              ],
+              [
+                "7",
+                "Stranden tot Tauranga Bay",
+                "21 km, 40 min",
+                "Tauranga Bay"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Laat de boot de weg vervangen",
+          "heading": "Drie nachten in Paihia",
           "body": [
-            "Zeilen, kajakken en watertaxi’s laten zien waarom dit gebied een baai is en geen reeks uitkijkpunten. Check het zeeweer en de voorwaarden van de aanbieder en neem zonnebrandcrème en een warme laag mee, ook op een heldere ochtend.",
-            "Op Urupukapuka en andere eilanden gelden natuurbeschermingsregels die de dieren beschermen. Maak je uitrusting schoon, neem je afval mee terug en gebruik alleen de kampeerplekken en voorzieningen die voor overnachtingen zijn aangewezen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kerikeri en de noordelijke baaien",
-          "body": [
-            "Verhuis naar Kerikeri voor eten, boomgaarden, historische plekken en een makkelijkere toegang tot Matauri Bay of Whangaroa. Door boekingen in de zomer en het lokale verkeer is een spontane overnachting aan de kust lastig.",
-            "Laat één dag open. Wind kan een boottocht verschuiven, bij regen kan een boswandeling de betere keuze zijn, en met een flexibel plan krijgt de mooiste baai van de week de kans op een tweede bezoek."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Het water op is waar het om draait",
-          "body": [
-            "De Bay of Islands is een bestemming op het water en wie een week alleen op het land blijft, mist het grootste deel. De opties lopen uiteen van de passagiersveerboot tussen Paihia en Russell, die maar enkele minuten duurt en weinig kost, tot zeiltochten van een hele dag, dolfijntrips en tochten naar Hole in the Rock.",
-            "Boek weersafhankelijke trips vroeg in je verblijf en niet laat. Zo kan een geannuleerde dag binnen de week worden ingehaald en wordt het niet iets wat je hebt gemist."
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">Freedom camping</a> (vrij kamperen buiten een camping) is in Paihia verboden, dus reserveer een holiday park in Paihia, Waitangi of Haruru Falls. Reis je in januari, regel dan eerst je camping en dan pas de boot. Let in februari op Waitangi Day op de 6e, als de hele baai volloopt.",
+            "Laat de camper op de camping staan en loop naar de pier. Alles over het water vertrekt daar: de veerboot naar Russell, die naar het eiland, dolfijnentochten en kajaks."
           ],
           "tips": [
-            "Boek boottrips vroeg in de week",
-            "De veerboot naar Russell is goedkoop en snel",
-            "Houd een reservedag over voor het weer"
+            "Holiday park, niet langs de weg",
+            "Loop naar de pier",
+            "6 februari niet zonder reservering"
           ]
         },
         {
-          "heading": "Kamperen op Urupukapuka Island",
+          "heading": "Twee nachten op Urupukapuka Island",
           "body": [
-            "DOC (Department of Conservation, de Nieuw-Zeelandse natuurbeheerder) beheert kampeerplekken op Urupukapuka, dat je bereikt met een watertaxi vanuit Paihia of Russell. Het is echt iets anders dan een <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> (uitgebreide camping met huisjes en faciliteiten) op het vasteland: geen voertuigen, beperkte voorzieningen en je neemt alles zelf mee heen en terug, ook je afval.",
-            "Boek de plek en de boot samen en check het retourschema goed, want over de laatste taxi valt niet te onderhandelen. Neem meer water mee dan je denkt nodig te hebben, want het water op het eiland is beperkt beschikbaar en niet behandeld."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waitangi is het entreegeld waard",
-          "body": [
-            "De Waitangi Treaty Grounds zijn de historisch belangrijkste plek van het land, en de rondleiding en het culturele optreden zorgen ervoor dat het bezoek beklijft, meer dan de gebouwen alleen. Reken op een halve dag en kies voor de rondleiding in plaats van er alleen rond te dwalen.",
-            "Combineer het voor een vollediger beeld met het museum in Russell en Christ Church, dat nog schade van musketkogels uit de gevechten van 1845 heeft. Samen leggen de twee plekken de streek veel beter uit dan elk afzonderlijk."
+            "DOC (Department of Conservation, de Nieuw-Zeelandse natuurbeheerder) heeft drie campings op het eiland: Urupukapuka Bay met 55 tentplekken, Cable Bay met 20 en Sunset Bay met twee. Alleen tenten zijn toegestaan, met hoogstens vier personen per plek, en reserveren is verplicht. Urupukapuka Bay en Cable Bay kosten NZ$ 18 per volwassene en NZ$ 9 per kind, en Urupukapuka Bay gaat van 26 december tot en met 8 februari naar NZ$ 20 en NZ$ 10.",
+            "Vuur en huisdieren zijn verboden en behalve een café bij Otehei Bay is er geen winkel. Neem je eten dus mee in afgesloten bakken. De veerboot vanuit Paihia vaart in het hoogseizoen in de zomer dagelijks en watertaxi's varen het hele jaar. Vraag hoeveel bagage ze meenemen. Van de pier bij Otehei Bay loop je in 15 minuten naar Urupukapuka Bay."
           ],
           "tips": [
-            "Kies de rondleiding, niet zelf rondlopen",
-            "Reken op een halve dag bij Waitangi",
-            "Combineer het met Russell voor de context"
+            "Alleen tenten, reserveren verplicht",
+            "Neem al je eten mee",
+            "Vraag naar bagage op de boot"
           ]
         },
         {
-          "heading": "In de zomer is het hier echt druk",
+          "heading": "Waitangi: wat je krijgt voor je kaartje",
           "body": [
-            "Januari in Paihia en Russell betekent volle campings, volgeboekte boottrips en rijen voor de veerboot. Het is dan ook warm en kalm, en het water is precies dan op zijn best, dus er staat echt iets tegenover.",
-            "In het tussenseizoen, november of maart, krijg je dezelfde kust met ruimte en lagere prijzen, al is het water koeler en beperken sommige aanbieders hun dienstregeling. Check of de trip die je wilt dan nog doorgaat. Voor de drukste nacht van het jaar kijk je in de gids over <a data-guide=\"new-years-eve-summer-event-camping-new-zealand\">kamperen op oudejaarsavond</a>."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waar je overnacht rond de baai",
-          "body": [
-            "Paihia heeft de meeste accommodatie en de veerboot naar Russell, en is daardoor de praktische uitvalsbasis voor een week zonder boot. Het is ook de drukste en lawaaierigste plek, vooral in januari. Russell is rustiger en mooier, maar heeft minder campings en alles draait er op de dienstregeling van de veerboot.",
-            "Kerikeri ligt landinwaarts met de historische Stone Store en Kemp House, goed eten en goedkopere plekken, en is geschikt voor een paar nachten als je pauze wilt van de waterkant. Het ligt zo’n twintig minuten van Paihia.",
-            "Voor nog meer rust geven de campings rond Matauri Bay en Tauranga Bay ten noorden van de Bay of Islands je een vergelijkbare kust met een fractie van het verkeer, en ze zijn een makkelijke omweg op weg naar het noorden."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Opties bij regen",
-          "body": [
-            "Northland krijgt veel regen en in een week hier zit meestal een natte dag. De Waitangi Treaty Grounds, de historische gebouwen van Kerikeri en de glowwormgrotten van Kawiti bij Waiomio zijn bij elk weer te doen.",
-            "Boottrips worden het vaakst geannuleerd, en daarom boek je ze vroeg in de week en spaar je ze niet op voor het eind."
+            "Tot en met 30 september 2027 kost een volwassenenkaartje NZ$ 78 voor buitenlandse bezoekers en NZ$ 39 voor inwoners van Nieuw-Zeeland. Van 13 tot en met 17 jaar betaal je de helft, en onder de 13 is gratis. Je krijgt er een rondleiding, een culturele voorstelling en twee musea voor, en het kaartje is twee dagen achter elkaar geldig.",
+            "Gebruik allebei de dagen. Ga halverwege de ochtend voor de rondleiding en de voorstelling en kom de volgende dag vroeg terug voor de musea en het terrein, als het nog rustig is."
           ],
           "tips": [
-            "Boek boottrips vroeg in de week",
-            "Waitangi en Kerikeri zijn ook bij regen te doen"
+            "Twee dagen achter elkaar geldig",
+            "Onder de 13 gratis",
+            "Inwoners: neem je bewijs mee"
+          ]
+        },
+        {
+          "heading": "Naar Russell zonder de camper te verzetten",
+          "body": [
+            "De voetveer vanuit Paihia zet je zo af aan de waterkant van Russell, en het stadje is klein genoeg om te voet te bekijken. Met Christ Church, Flagstaff Hill en Long Beach vul je een dag.",
+            "Wil je aan die kant kamperen, neem dan de autoveer van Opua naar Okiato. Die doet er tien minuten over. Een enkele reis kost NZ$ 19,80 voor voertuigen onder de 6 m, NZ$ 33,80 van 6 tot 8 m en NZ$ 41,10 van 8 tot 10 m, passagiers inbegrepen."
+          ],
+          "tips": [
+            "Dagje uit: neem de voetveer",
+            "Autoveer alleen om te blijven"
+          ]
+        },
+        {
+          "heading": "Kerikeri en de stranden in het noorden",
+          "body": [
+            "In Kerikeri vind je het oudste stenen gebouw van het land, de Stone Store, een waterval en de laatste grote supermarkt. Doe daar boodschappen en rij dan naar Matauri Bay. Op de landtong boven het strand staat het monument voor de Rainbow Warrior, en het uitzicht over de Cavalli Islands is de klim waard.",
+            "Matauri Bay en Tauranga Bay hebben allebei een <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> pal op het strand. De laatste stukken weg zijn smal en steil, dus kom bij daglicht aan. Vanaf Tauranga Bay kun je door naar Cape Reinga of terug naar het zuiden."
+          ],
+          "tips": [
+            "Boodschappen in Kerikeri",
+            "Kom bij daglicht aan"
+          ]
+        },
+        {
+          "heading": "Plan de week in KiwiCamping",
+          "body": [
+            "Open de baai in KiwiCamping en je ziet <a data-guide=\"holiday-parks-new-zealand-guide\">holiday parks</a>, DOC-campings en lozingspunten (dump stations) bij elkaar, met de verwachting erbij. Zo kies je makkelijk tussen een eilanddag en Waitangi.",
+            "Bewaar voor je aan boord gaat de eilandcamping en een uitwijkplek op het vasteland, voor als de wind de veerboot tegenhoudt. De app is er voor iPhone."
+          ],
+          "tips": [
+            "Kies eilanddagen op de wind",
+            "Houd een plek op het vasteland achter"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Kun je op een eiland in de Bay of Islands kamperen?",
+          "Ja. DOC heeft drie tentcampings op Urupukapuka Island, bij Urupukapuka Bay, Cable Bay en Sunset Bay. Je moet reserveren en je eigen eten meenemen."
+        ],
+        [
+          "Kun je met een camper naar Urupukapuka Island?",
+          "Nee. Er is geen autoveer en op de campings mogen alleen tenten staan. Laat de camper in Paihia en ga voor een dag of met een tent."
+        ],
+        [
+          "Hoeveel dagen heb je nodig in de Bay of Islands?",
+          "In drie dagen doe je Waitangi, Russell en één boottocht. Met een week komen daar twee nachten op Urupukapuka Island en de stranden boven Kerikeri bij."
+        ],
+        [
+          "Wat kost een bezoek aan de Waitangi Treaty Grounds?",
+          "Tot en met 30 september 2027 NZ$ 78 voor buitenlandse volwassenen en NZ$ 39 voor inwoners van Nieuw-Zeeland. Kinderen onder de 13 zijn gratis en een kaartje geldt twee dagen achter elkaar."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-routering op OpenStreetMap-gegevens (berekend op 28 december 2026)"
+        },
+        {
+          "label": "DOC: Urupukapuka Island"
+        },
+        {
+          "label": "Waitangi Treaty Grounds: kaartjes"
+        },
+        {
+          "label": "Northland Ferries: autoveer Bay of Islands"
+        },
+        {
+          "label": "Far North District Council: verantwoord kamperen"
+        }
+      ],
       "priceTable": null
     },
     "east-cape-road-trip": {
@@ -1638,195 +1722,480 @@
       "priceTable": null
     },
     "christchurch-tekapo-aoraki-road-trip": {
-      "title": "Roadtrip van Christchurch naar Lake Tekapo en Aoraki: 5 dagen",
-      "description": "Canterbury Plains, turkooizen meren en bergweer op de klassieke route door het binnenland, van Christchurch naar Lake Tekapo en Aoraki in vijf dagen.",
+      "title": "Christchurch naar Mount Cook: campingroute van 5 dagen 2027",
+      "description": "Vijf dagen van Christchurch naar Tekapo, Aoraki Mount Cook en Twizel: ritten per dag, campings van gratis tot NZ$ 86, de Hooker Valley-brug en parkeerkosten.",
       "region": "Mackenzie Country",
       "imageAlt": "Weg naar Aoraki langs Lake Pūkaki",
-      "intro": "Met vijf dagen krijgt het Mackenzie Basin ruimte om te ademen. De reis is op zijn best als Tekapo en Aoraki elk een hele dag krijgen en het weer bepaalt welke wandelingen en uitzichtpunten op het programma staan.",
+      "intro": "Vijf dagen is precies goed voor Tekapo en Aoraki Mount Cook vanuit Christchurch. Je rijdt in totaal ongeveer 700 km, slaapt vier nachten en hebt twee kansen op een heldere dag voor de Hooker Valley. Kamperen met zijn tweeën kost voor de hele trip NZ$ 144 tot ongeveer 310, afhankelijk van hoeveel stroom je wilt.",
       "sections": [
         {
-          "heading": "Over de Canterbury Plains",
+          "heading": "Vijf dagen, vier nachten",
           "body": [
-            "Koop speciale voeding, brandstof en uitrusting in Christchurch en neem Geraldine voor een ontspannen eerste pauze. Sterke noordwestenwinden kunnen hoge voertuigen al hinderen voordat de bergen in zicht komen.",
-            "Lake Tekapo zit in het hoogseizoen snel vol. Reserveer de legale overnachtingsplek in plaats van aan te nemen dat een leeg stuk meeroever kamperen toestaat, en bescherm de donkere sterrenhemel door weinig licht te gebruiken."
+            "Rij heen via Geraldine en Fairlie, blijf twee nachten onder aan de berg en kom terug via Twizel. Is de verwachting voor dag twee slecht, ruil die dan met dag vier. Vaak hangt er bewolking op Aoraki terwijl Tekapo in de zon ligt.",
+            "De terugrit op de laatste dag is met de auto bijna vier uur, en met een camper langer. Boek geen vlucht voor die middag."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Rijtijden met de auto zonder stops, berekend met OSRM-routering op OpenStreetMap-gegevens op 28 december 2026, afgerond.",
+            "head": [
+              "Dag",
+              "Route",
+              "Afstand",
+              "Rijtijd",
+              "Nacht"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Geraldine, Fairlie, Lake Tekapo",
+                "227 km",
+                "3 uur 5 min",
+                "Tekapo"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Lake Pūkaki, Aoraki",
+                "107 km",
+                "1 uur 25 min",
+                "White Horse Hill"
+              ],
+              [
+                "3",
+                "Hooker Valley en Tasman Glacier",
+                "20 km",
+                "30 min",
+                "White Horse Hill"
+              ],
+              [
+                "4",
+                "Aoraki, Twizel, Lake Ruataniwha",
+                "66 km",
+                "55 min",
+                "Twizel"
+              ],
+              [
+                "5",
+                "Twizel, Lake Tekapo, Christchurch",
+                "283 km",
+                "3 uur 50 min",
+                "Thuis"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Van Tekapo naar Aoraki",
+          "heading": "Campings langs de route en hun prijzen",
           "body": [
-            "Rij pas langs Lake Pūkaki naar het noorden nadat je de meldingen over de weg naar Aoraki en over het park hebt gecheckt. Het uitzicht nodigt uit tot veel stops, maar gebruik aangelegde parkeerhavens en houd de rijstroken vrij.",
-            "Het weer bij Aoraki verandert snel en populaire wandelingen kunnen dichtgaan vanwege wind, lawine- of overstromingsgevaar. Vertrek vroeg, neem laagjes mee en kies een korte wandeling door de vallei als de bergvoorspelling omslaat."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Twizel en de terugweg",
-          "body": [
-            "In Twizel kun je tanken en <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">boodschappen</a> doen, en het is een beschut alternatief voor de open bovenvallei. Het is ook een verstandige plek voor een extra herstelnacht na een lange wandeling.",
-            "Rij terug via Fairlie of ga door richting Wānaka, maar alleen met een realistische <a data-guide=\"new-zealand-driving-day-planner\">rijdag</a>. Het landschap maakt vermoeidheid, zijwind of de tijden voor het inleveren van je huurcamper niet minder echt."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "De Mackenzie is een dark sky reserve",
-          "body": [
-            "Het Aoraki Mackenzie International Dark Sky Reserve omvat Tekapo, Twizel en de omgeving van Aoraki, en de nachthemel hier hoort tot de beste die je ergens kunt bezoeken. Overal in het reservaat is verlichting beperkt, en daarom zie je de sterren zo goed.",
-            "Gebruik een rode zaklamp, zet de koplampen van je voertuig uit waar dat kan en geef je ogen twintig minuten om goed te wennen. Een telefoonscherm op volle helderheid maakt dat voor iedereen om je heen weer ongedaan."
+            "Bouw je trip rond White Horse Hill, want de Hooker Valley Track begint op de camping. Reserveren is verplicht en de camping zit vaak vol, vooral van Kerst tot half februari. Er is geen stroom en vuur en honden zijn het hele jaar verboden.",
+            "Is hij vol, dan ligt Glentanner 20 minuten verderop in het dal, met stroom en douches. <a data-guide=\"freedom-camping-new-zealand-guide\">Freedom camping</a> (vrij kamperen buiten een camping) is in het dorp Tekapo verboden."
           ],
           "tips": [
-            "Gebruik ’s nachts een rode zaklamp",
-            "Twintig minuten om je ogen te laten wennen",
-            "Verlichting is niet voor niets beperkt"
+            "Boek White Horse Hill eerst",
+            "Glentanner als uitwijkplek",
+            "Lake Poaka om te besparen"
+          ],
+          "table": {
+            "caption": "Prijs voor twee volwassenen voor één nacht. Holiday parks: hun boekingspagina's voor januari 2027, of vanafprijzen, geraadpleegd in december 2026. DOC: tarieven voor volwassenen, geraadpleegd op 28 december 2026.",
+            "head": [
+              "Camping",
+              "Zonder stroom",
+              "Met stroom",
+              "Honden"
+            ],
+            "rows": [
+              [
+                "Lakes Edge, Tekapo",
+                "Vanaf NZ$ 64",
+                "Vanaf NZ$ 76",
+                "Vraag het park"
+              ],
+              [
+                "White Horse Hill, Aoraki (DOC)",
+                "NZ$ 40",
+                "Geen",
+                "Nee"
+              ],
+              [
+                "Glentanner, Lake Pūkaki",
+                "Vanaf NZ$ 74",
+                "Vanaf NZ$ 86",
+                "Vraag het park"
+              ],
+              [
+                "Twizel Holiday Park",
+                "NZ$ 50",
+                "NZ$ 60",
+                "Vraag het park"
+              ],
+              [
+                "Lake Ruataniwha, Twizel",
+                "Vanaf NZ$ 48",
+                "NZ$ 55",
+                "Ja"
+              ],
+              [
+                "Lake Middleton, Ōhau (DOC)",
+                "NZ$ 20",
+                "Geen",
+                "Aangelijnd"
+              ],
+              [
+                "Lake Poaka, Twizel (DOC)",
+                "Gratis",
+                "Geen",
+                "Nee"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "De Hooker Valley Track en de nieuwe brug",
+          "body": [
+            "In juli 2026 is een hangbrug van 189 m geopend in plaats van de oude tweede brug. Volgens DOC (Department of Conservation, de natuurbeheerder) is het de langste van Nieuw-Zeeland, en het hele pad naar Hooker Lake is weer open. Reken op ongeveer drie uur voor 10 km heen en terug over bijna vlak terrein.",
+            "Van november tot en met april is dit de drukste wandeling van het park. Vertrek voor negen uur of na vier uur 's middags. Heb je weinig tijd, keer dan om bij de eerste brug, 15 minuten van de parkeerplaats."
+          ],
+          "tips": [
+            "Eerste brug: 15 min",
+            "Tweede brug: 45 min",
+            "Hooker Lake: 1 uur 30 min"
           ]
         },
         {
-          "heading": "Tekapo is mooi en extreem druk",
+          "heading": "Wat parkeren nu kost",
           "body": [
-            "De Church of the Good Shepherd is een van de meest gefotografeerde gebouwen van het land, en dat merk je aan de touringcars. Alleen vroeg in de ochtend en laat in de avond voelt het als de plek op de foto’s.",
-            "Het is bovendien geen monument maar een kerk die nog in gebruik is, en kerkdiensten gaan voor op fotograferen. De lupinen langs de meeroever zijn overigens een invasief onkruid en geen inheemse soort, hoe mooi ze er in november ook uitzien."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Het weer bij Aoraki en de Hooker Valley",
-          "body": [
-            "De Hooker Valley Track is de uitblinker onder de korte wandelingen in het park: drie uur heen en terug, grotendeels vlak, met drie hangbruggen en aan het eind een gletsjermeer met de berg erboven. De meeste mensen kunnen hem aan, en het loont om je tijd op het vroege licht af te stemmen.",
-            "Het weer in het dorp is niet het weer in de vallei, en de wind trekt er hard doorheen. Neem ook op een warme dag een winddichte laag mee en check de voorspelling bij het bezoekerscentrum in plaats van op een stadsvoorspelling uit Twizel te vertrouwen."
+            "De parkeerplaats van White Horse Hill kost NZ$ 2,50 per half uur of NZ$ 25 per dag, alleen met bankpas of creditcard, de eerste 20 minuten zijn gratis. Kampeerders parkeren op het campingterrein en betalen niets. De parkeerplaats van Tasman Glacier kost sinds 14 december 2026 NZ$ 2,50 per half uur of NZ$ 20 per dag.",
+            "Vandaar zijn het ruim 300 treden en ongeveer 15 minuten naar het uitzicht op het ijs en het gletsjermeer. Sta je op White Horse Hill, dan is dit het enige parkeren waarvoor je betaalt."
           ],
           "tips": [
-            "Hooker Valley: drie uur heen en terug",
-            "De wind trekt hard door de vallei",
-            "Check de voorspellingen bij het bezoekerscentrum"
+            "Alleen bankpas, geen contant geld",
+            "Kampeerders parkeren gratis op de camping"
           ]
         },
         {
-          "heading": "Accommodatie is geconcentreerd en raakt volgeboekt",
+          "heading": "Brandstof, eten en de wind",
           "body": [
-            "Het dorp Aoraki heeft weinig bedden en de <a data-guide=\"doc-campsites-new-zealand-guide\">camping van DOC</a> (Department of Conservation, de Nieuw-Zeelandse natuurbeheerder) bij White Horse Hill zit in de zomer elke dag vol. Twizel en Lake Pukaki hebben meer opties en liggen op redelijke rijafstand, wat ze voor de meeste reizigers de praktische uitvalsbasis maakt.",
-            "Reserveer in de zomer altijd vooraf, zonder uitzondering, en houd er rekening mee dat er in het dorp geen supermarkt is. Doe je boodschappen in Twizel of Fairlie voordat je de vallei in rijdt."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Geraldine, Fairlie en de aanloop",
-          "body": [
-            "De route door het binnenland via Geraldine en Fairlie is de standaardroute, en beide plaatsen zijn een stop waard voor boodschappen. Fairlie is de laatste praktische plek om je voorraad aan te vullen vóór Tekapo. De klim over Burkes Pass markeert de overgang naar de Mackenzie, en het landschap verandert abrupt.",
-            "Het uitzichtpunt bij Lake Pukaki onderweg naar Aoraki geeft het klassieke uitzicht over het meer naar de berg, en de kleur is echt zo onwerkelijk als de foto’s doen vermoeden, door zwevend gletsjermeel. Vroeg in de ochtend is het het rustigst en zijn de weerspiegelingen het mooist voordat de wind opsteekt.",
-            "De weg naar het dorp Aoraki is een doodlopende weg, 55 kilometer enkele reis vanaf de highway. Reken de terugweg mee in de dag in plaats van het als een stop op weg naar ergens anders te zien, want er is geen doorgaande route."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Warmwaterbaden en een plan voor een regendag",
-          "body": [
-            "Tekapo Springs en de warmwaterbaden bij Omarama geven je iets te doen als het weer omslaat, wat in de Mackenzie met weinig waarschuwing gebeurt. Beide liggen gemakkelijk bereikbaar bij de hoofdroute.",
-            "De rondleidingen bij het Mount John-observatorium zijn weersafhankelijk en raken volgeboekt. Is de voorspelling op je eerste avond helder, ga dan meteen in plaats van het te bewaren."
+            "Tank in Tekapo of Twizel. In Aoraki Mount Cook Village kun je niet tanken en is er maar een kleine winkel. Fairlie en Geraldine zijn op de heenweg goed voor een lunch en een pie.",
+            "Het gevaar hier is de norwester, een harde noordwestenwind. Die kan bij een strakblauwe lucht met zware vlagen langs Lake Pūkaki razen. Draai dus voor het slapen de luifel in en houd de deur vast als je die opendoet. In de winter kun je 's ochtends ijs verwachten op State Highway 80."
           ],
           "tips": [
-            "Pak een heldere nacht als je er een krijgt",
-            "Warmwaterbaden redden een dag met slecht weer"
+            "Tank in Tekapo of Twizel",
+            "'s Nachts de luifel in"
+          ]
+        },
+        {
+          "heading": "Twee heldere sterrennachten",
+          "body": [
+            "Tekapo, Twizel en Aoraki liggen in een dark sky reserve, een gebied dat tegen lichtvervuiling is beschermd. Rond nieuwe maan is de hemel het donkerst, en White Horse Hill is daarvoor beter dan Tekapo, omdat er geen dorp naast je ligt.",
+            "In de winter zijn de nachten langer en kouder: in Twizel is de gemiddelde minimumtemperatuur in juli -3 °C, tegen 9 °C in januari. Neem ook in de zomer een warme slaapzak mee."
+          ],
+          "tips": [
+            "Plan rond nieuwe maan",
+            "Rood licht, geen wit"
+          ]
+        },
+        {
+          "heading": "Plan de vijf dagen in KiwiCamping",
+          "body": [
+            "Zet White Horse Hill, Glentanner en Twizel in een reis in KiwiCamping en vergelijk de verwachting bij elk. Dan weet je welke dag voor de berg is.",
+            "Ook waar het bereik langs Lake Pūkaki wegvalt, blijven tarieven en voorzieningen in de app leesbaar. De app is er voor iPhone."
+          ],
+          "tips": [
+            "Vergelijk het weer, kies dan de dag",
+            "Bewaar Glentanner als reserve"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Hoeveel dagen heb je nodig voor Tekapo en Mount Cook?",
+          "Met vijf dagen vanuit Christchurch heb je ruim de tijd, met één nacht in Tekapo, twee bij Aoraki en één in Twizel. In drie dagen lukt het als je Twizel en de tweede nacht in de bergen schrapt."
+        ],
+        [
+          "Kun je kamperen bij Mount Cook?",
+          "Ja, op White Horse Hill Campsite van DOC, waar de Hooker Valley Track begint. Het kost NZ$ 20 per volwassene en NZ$ 10 per kind, en reserveren is verplicht."
+        ],
+        [
+          "Is de Hooker Valley Track open?",
+          "Ja. Het hele pad naar Hooker Lake is in juli 2026 weer opengegaan met een nieuwe brug van 189 m. Check voor vertrek de meldingen van DOC, want door wind en sneeuw kan het pad dicht zijn."
+        ],
+        [
+          "Moet je betalen om te parkeren bij Mount Cook?",
+          "Ja, bij White Horse Hill kost het NZ$ 2,50 per half uur of NZ$ 25 per dag, de eerste 20 minuten zijn gratis. Wie een plek op de camping heeft geboekt, mag daar gratis parkeren."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-routering op OpenStreetMap-gegevens (berekend op 28 december 2026)"
+        },
+        {
+          "label": "DOC: Hooker Valley Track"
+        },
+        {
+          "label": "DOC: White Horse Hill Campground"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapo"
+        },
+        {
+          "label": "Glentanner Park Centre"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Mackenzie District Council: kamperen"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "west-coast-south-island-road-trip": {
-      "title": "Kampeerroadtrip langs de West Coast van het South Island",
-      "description": "Regenwoud, kalksteen, gletsjers en de Tasmanzee van Westport tot Haast: een roadtrip met de camper langs de West Coast van het South Island.",
+      "title": "Roadtrip West Coast, South Island: 7 dagen kamperen 2027",
+      "description": "7 dagen met de camper van Westport naar Wānaka: rijtijden per dag, DOC-campings en tarieven, gletsjerwandelingen, tankpunten en wat je doet bij regen.",
       "region": "West Coast",
-      "imageAlt": "Regenwoud dat overgaat in de Tasmanzee aan de West Coast",
-      "intro": "De West Coast is een reis door het weer en geen afvinklijstje van bezienswaardigheden. Met zes of zeven dagen heeft de regen ruimte, worden de gletsjervalleien geen haastige stops en rijd je elk lang stuk bij daglicht.",
+      "imageAlt": "Regenwoud aan de Tasmanzee aan de West Coast",
+      "intro": "Van Westport naar Wānaka langs de West Coast is ongeveer 560 km en nog geen acht uur rijden. Met een week hou je dus elke dag het grootste deel over om te wandelen. In dit plan zit je nooit langer dan twee en een half uur achter het stuur, sta je twee nachten aan een meer bij Hokitika en heb je een reservedag bij de gletsjers. De regen eist er namelijk wel eentje op.",
       "sections": [
         {
-          "heading": "Van Westport naar Hokitika",
+          "heading": "De zeven dagen in het kort",
           "body": [
-            "Check de Buller Gorge en de kustweg voordat je vertrekt. Plan je stop bij Punakaiki naar getij en deining, niet naar de klok. Blowholes zijn natuurverschijnselen, geen geplande voorstellingen.",
-            "Hokitika is de eerste plek waar je goed <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">je voorraad kunt aanvullen</a>, en een prima plek om je spullen te drogen. Koop pounamu alleen bij betrouwbare lokale verkopers en ga met meer zorg om met culturele verhalen dan een souvenirlabel doet."
+            "Kom je uit Nelson of Picton, begin dan in Westport. Vanuit Christchurch rij je over Arthur's Pass en haak je op dag twee in Hokitika aan. Vanuit Wānaka kun je de route ook andersom rijden.",
+            "De langste etappe is dag zes, van Fox Glacier over de Haast River naar Pleasant Flat. Daar zijn de minste voorzieningen, dus vertrek vroeg en met een volle tank."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Rijtijden met de auto zonder stops, berekend met OSRM-routering op OpenStreetMap-gegevens op 28 december 2026, afgerond. Reken met een camper op meer tijd.",
+            "head": [
+              "Dag",
+              "Route",
+              "Afstand",
+              "Rijtijd",
+              "Nacht"
+            ],
+            "rows": [
+              [
+                "1",
+                "Westport, Punakaiki, Greymouth",
+                "101 km",
+                "1 uur 20 min",
+                "Greymouth"
+              ],
+              [
+                "2",
+                "Greymouth, Hokitika, Lake Māhinapua",
+                "50 km",
+                "45 min",
+                "Lake Māhinapua"
+              ],
+              [
+                "3",
+                "Hokitika Gorge en Lake Kaniere",
+                "116 km",
+                "1 uur 50 min",
+                "Lake Māhinapua"
+              ],
+              [
+                "4",
+                "Lake Māhinapua, Franz Josef",
+                "124 km",
+                "1 uur 40 min",
+                "Otto/MacDonalds"
+              ],
+              [
+                "5",
+                "Franz Josef, Fox Glacier, Lake Matheson",
+                "47 km",
+                "50 min",
+                "Fox Glacier"
+              ],
+              [
+                "6",
+                "Fox Glacier, Haast, Pleasant Flat",
+                "168 km",
+                "2 uur 10 min",
+                "Pleasant Flat"
+              ],
+              [
+                "7",
+                "Pleasant Flat, Blue Pools, Wānaka",
+                "97 km",
+                "1 uur 20 min",
+                "Wānaka"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Het gletsjergebied",
+          "heading": "Waar je staat en wat het kost",
           "body": [
-            "Franz Josef en Fox bieden dalwandelingen, vluchten die van het weer afhangen en drukke vakantieaccommodatie. Hoe je nu bij de gletsjers komt, bepalen de gemarkeerde paden en afsluitingen; oude foto’s laten niet zien waar bezoekers vandaag veilig kunnen staan.",
-            "Houd één tijdvak vrij voor een activiteit die je niet vooraf boekt, want wolken en regen trekken snel voorbij. Een natte dag leent zich nog wel voor boswandelingen, hot pools of een rustige rit, maar ga nooit over een afzetting heen voor een beter uitzicht."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Haast en de route over de bergen",
-          "body": [
-            "De weg naar het zuiden heeft smalle bruggen, watervallen en gebieden vol sandflies (zandvliegjes). Neem insectenwerend middel mee, doe de horren vroeg dicht en gebruik de aangewezen uitwijkplekken in plaats van in bochten te stoppen.",
-            "Check voordat je de Haast Pass over gaat op sneeuw, aardverschuivingen en afsluitingen. Tank in Haast of Fox en zorg dat je voor het donker in Wānaka bent, want de laatste bochten langs het meer vragen je volle aandacht."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Regen is de norm, geen uitzondering",
-          "body": [
-            "Delen van de West Coast krijgen meer dan vijf meter regen per jaar, en Fox en Franz Josef liggen in een van de natste bewoonde gebieden ter wereld. Een reis die draait om het vermijden van regen mislukt hier; een reis die uitgaat van reizen in de regen werkt prima.",
-            "Pak er goed voor in: een echt waterdichte regenjas, drybags voor alles wat ertoe doet, reservesokken en een plek in het voertuig om dingen te drogen. De beloning is bijna lege campings en regenwoud dat zijn uiterlijk aan het weer te danken heeft."
+            "Op deze route draait alles om <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campings</a>, de campings van het Department of Conservation, de Nieuw-Zeelandse natuurbeheerder. Ze hebben toiletten maar geen stroom, dus plan in Greymouth of bij de gletsjers een holiday park (een uitgebreide camping) in om te douchen en op te laden. Otto/MacDonalds en Lake Paringa moet je reserveren, en ze zijn allebei klein.",
+            "Gillespies Beach, bij Fox Glacier, heeft acht plekken en een toegangsweg die volgens DOC niet geschikt is voor campers of caravans. Ga erheen met een tent en een auto, of overnacht in het dorp."
           ],
           "tips": [
-            "Reken erop dat je in de regen reist en probeer die niet te vermijden",
-            "Drybags voor alles wat ertoe doet",
-            "Lege campings zijn de beloning"
+            "Boek Otto/MacDonalds eerst",
+            "Halverwege één nacht met stroom",
+            "Gillespies Beach is voor tenten"
+          ],
+          "table": {
+            "caption": "DOC-tarieven per persoon per nacht, geraadpleegd op 28 december 2026, van noord naar zuid.",
+            "head": [
+              "Camping",
+              "Volwassene",
+              "Kind",
+              "Plekken"
+            ],
+            "rows": [
+              [
+                "Lyell, Buller Gorge",
+                "NZ$ 18",
+                "NZ$ 9",
+                "18"
+              ],
+              [
+                "Lake Māhinapua",
+                "NZ$ 18",
+                "NZ$ 9",
+                "100"
+              ],
+              [
+                "Hans Bay, Lake Kaniere",
+                "NZ$ 15",
+                "NZ$ 7,50",
+                "40"
+              ],
+              [
+                "Lake Ianthe",
+                "NZ$ 10",
+                "NZ$ 5",
+                "12"
+              ],
+              [
+                "Otto/MacDonalds",
+                "NZ$ 18",
+                "NZ$ 9",
+                "20"
+              ],
+              [
+                "Gillespies Beach",
+                "NZ$ 18–20",
+                "NZ$ 9–10",
+                "8"
+              ],
+              [
+                "Lake Paringa",
+                "NZ$ 18",
+                "NZ$ 9",
+                "12"
+              ],
+              [
+                "Pleasant Flat",
+                "NZ$ 15",
+                "NZ$ 7,50",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Punakaiki: getij, deining en betaald parkeren",
+          "body": [
+            "De spuitgaten bij de Pancake Rocks werken alleen bij vloed en een westelijke deining. Zoek het getij van Westport op en stem de rit van 45 minuten daarop af. Bij een kalme zee en eb zijn de rotsen nog steeds de wandeling waard, maar er spuit niets.",
+            "DOC vraagt nu geld voor de parkeerplaats: NZ$ 2,50 per half uur of NZ$ 20 per dag, alleen met bankpas of creditcard, de eerste tien minuten zijn gratis. In Punakaiki is geen tankstation, dus tank in Westport of Greymouth."
+          ],
+          "tips": [
+            "Kom bij vloed",
+            "Neem een bankpas mee",
+            "Geen brandstof in Punakaiki"
           ]
         },
         {
-          "heading": "De sandflies zijn geen overdrijving",
+          "heading": "Gletsjerland, anders dan op oude foto's",
           "body": [
-            "De <a data-guide=\"sandflies-new-zealand-camping\">sandflies</a> aan de West Coast zijn meedogenloos bij het ochtend- en avondgloren, vlak bij water en bij windstil weer. Ze vinden elk gaatje in het gaas van de tent en de beten jeuken dagenlang. Deze ene factor verpest meer reizen langs de West Coast dan de regen.",
-            "Neem sterk insectenwerend middel mee en smeer het op voordat je uit het voertuig stapt, niet erna. Bedek ’s avonds je enkels en polsen, controleer het gaas van de tent voordat je van huis gaat en neem antihistaminecrème mee, want die ga je nodig hebben."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "De gletsjers zijn flink teruggetrokken",
-          "body": [
-            "Bij Franz Josef en Fox kom je niet meer vanaf de dalbodem bij het ijs, en het uiteinde van de gletsjer ligt ver voorbij waar de wandelpaden ophouden. De dalwandelingen zijn nog steeds de moeite waard, maar de enige manier om op het ijs te komen is een helikopter, en die is duur en afhankelijk van het weer.",
-            "Boek een heli-hike vroeg in je verblijf, zodat een annulering door het weer opnieuw kan worden ingepland. Gaat hij niet door, dan geven de dalwandeling bij Franz Josef en het uitkijkpunt bij de Fox-gletsjer je nog steeds een idee van de schaal, en de wandeling langs Lake Matheson met de weerspiegeling is misschien zelfs de betere ervaring."
+            "Beide gletsjers hebben zich ver hun dal in teruggetrokken. De wandeling bij Franz Josef eindigt bij een uitzichtpunt in het dal, omdat de rivier het pad daarachter heeft weggeslagen. Na zware regen kan de weg erheen dicht zijn. Op het ijs kom je alleen met een helikopter.",
+            "Boek een vlucht voor je eerste ochtend, dan kun je bij annulering nog een dag opschuiven. Wint de bewolking, loop dan om Lake Matheson: 1 uur 30 min voor het rondje van 4,4 km, het mooist bij zonsopkomst of in de schemering. De parkeerplaats bij Franz Josef heeft dezelfde tarieven als die in Punakaiki."
           ],
           "tips": [
-            "Geen toegang meer tot het ijs vanaf de dalbodem",
-            "Heli-hikes vervallen vaak door het weer",
-            "Lake Matheson is het betrouwbare alternatief"
+            "Vlieg de eerste ochtend",
+            "Lake Matheson bij zonsopkomst",
+            "Check of de weg open is"
           ]
         },
         {
-          "heading": "Brandstof, eten en het stuk bij Haast",
+          "heading": "Regen, rivieren en sandflies",
           "body": [
-            "Aan de kust liggen lange stukken tussen de voorzieningen, en vooral het traject van Fox via Haast naar Wānaka vraagt om planning. Tank vol voor Haast, neem eten mee en reken erop dat je over een groot deel ervan <a data-guide=\"kiwicamping-offline-data-guide\">geen bereik</a> hebt.",
-            "In Punakaiki, Hokitika en Greymouth kun je allemaal je voorraad aanvullen, en ze zijn ook zelf een stop waard. De Pancake Rocks zijn het mooist bij hoogwater met deining. Check dat dus even, in plaats van bij kentering op een kalme dag aan te komen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Punakaiki, Hokitika en de stops ertussen",
-          "body": [
-            "De Pancake Rocks bij Punakaiki zijn het mooist bij hoogwater met westelijke deining, als de blowholes werken. Bij laagwater op een kalme dag zijn ze nog steeds interessant, maar een stuk minder spectaculair, dus check het getij voordat je beslist wanneer je stopt.",
-            "Hokitika Gorge, ongeveer een half uur landinwaarts vanaf het stadje, heeft water met een turquoise kleur die op foto’s bewerkt lijkt en dat niet is. Het is een korte, makkelijke wandeling en een van de stops aan de kust die je voor weinig moeite het meest opleveren.",
-            "Tussen de plaatsen ligt aan de kust een reeks plekken van DOC (Department of Conservation, de Nieuw-Zeelandse natuurbeheerder) en lagunes die een ongeplande stop belonen. Lake Mahinapua, Lake Ianthe en Ship Creek hebben allemaal korte wandelingen en zijn een stuk rustiger dan de gletsjerdorpen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Whitebait, greenstone en lokale regels",
-          "body": [
-            "Het whitebaitseizoen loopt in de lente, met strenge regels over methode en locatie, en wordt lokaal zeer serieus genomen. Pounamu is wettelijk eigendom van Ngai Tahu en het is niet toegestaan om greenstone uit rivieren en van stranden mee te nemen.",
-            "Koop pounamu in plaats daarvan bij een erkende steensnijder. Zo steun je de mensen aan wie het toebehoort, en je krijgt een beter stuk dan een rivierkiezel."
+            "In de gletsjerdorpen valt per jaar meerdere meters regen. Het komt met bakken uit de lucht en klaart dan weer op. Bewaar je beddengoed in een waterdichte tas, sta boven de beek en niet ernaast, en houd voor een vlucht naar huis een dag over.",
+            "<a data-guide=\"sandflies-new-zealand-camping\">Sandflies</a> (zandvliegjes) bijten overdag bij het water, en wind of donker houdt ze tegen. Smeer je in met insectenwerend middel voor je de deur opendoet. Na zware regen kunnen aardverschuivingen State Highway 6 afsluiten, zonder korte omweg. Bekijk dus elke ochtend de Journey Planner van NZTA."
           ],
           "tips": [
-            "Neem geen greenstone mee uit rivieren",
-            "Koop pounamu bij een erkende steensnijder"
+            "Beddengoed in een waterdichte tas",
+            "Eerst insmeren, dan uitstappen",
+            "Elke ochtend het wegbericht"
+          ]
+        },
+        {
+          "heading": "Via de Haast Pass naar Wānaka",
+          "body": [
+            "Tank in Fox Glacier of Haast. Daartussen is het telefoonbereik wisselvallig, en op een groot deel van de pas heb je niets. Pleasant Flat breekt de oversteek mooi in tweeën, met bergen aan beide kanten en Wānaka op nog geen anderhalf uur rijden.",
+            "Op de laatste dag kun je de Blue Pools weer bezoeken: de wandeling naar de brug is ongeveer 30 minuten heen en 30 terug, 10 km ten noorden van Makarora. Na zware regen wordt het water bruin. DOC wil vanaf januari 2027 geld gaan vragen voor die parkeerplaats."
+          ],
+          "tips": [
+            "Volle tank voor Haast",
+            "Rij de pas bij daglicht",
+            "Blue Pools bij droog weer"
+          ]
+        },
+        {
+          "heading": "Plan de West Coast in KiwiCamping",
+          "body": [
+            "Zet de zeven nachten in een reis in KiwiCamping voor je uit Westport of Christchurch vertrekt. Je ziet de afstand tussen de stops en de verwachting bij elke camping, en dus of je de gletsjerdagen en de merendagen beter kunt omruilen.",
+            "De gegevens van elke plek blijven zonder bereik leesbaar, en op deze weg heb je vaak geen bereik. De app is er voor iPhone."
+          ],
+          "tips": [
+            "Ruil dagen op basis van het weer",
+            "Bewaar een plek met stroom"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Hoeveel dagen heb je nodig voor de West Coast van het South Island?",
+          "In zeven dagen rij je op je gemak van Westport naar Wānaka, met twee nachten bij Hokitika en twee bij de gletsjers. Vier dagen is het minimum als je Westport overslaat en in Hokitika begint."
+        ],
+        [
+          "Hoe lang rij je van Westport naar Wānaka?",
+          "Ongeveer 560 km en 7,5 uur rijden zonder stops, over State Highway 6 via Greymouth, Hokitika, Franz Josef, Fox Glacier en Haast."
+        ],
+        [
+          "Kun je naar de Franz Josef Glacier lopen?",
+          "Je kunt naar een uitzichtpunt in het dal lopen, niet naar het ijs. De rivier heeft het pad verderop afgesneden, en op de gletsjer kom je alleen met een helikopter."
+        ],
+        [
+          "Wat is de beste tijd voor een roadtrip over de West Coast?",
+          "Februari tot en met april en midden in de winter zijn de droge periodes meestal het langst. Reken in elke maand op regen en houd een dag over."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-routering op OpenStreetMap-gegevens (berekend op 28 december 2026)"
+        },
+        {
+          "label": "DOC: Punakaiki Pancake Rocks and Blowholes"
+        },
+        {
+          "label": "DOC: Westland Tai Poutini National Park"
+        },
+        {
+          "label": "DOC: Mount Aspiring National Park"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "queenstown-glenorchy-camping": {
@@ -2320,99 +2689,234 @@
       "priceTable": null
     },
     "arthurs-pass-camping-route": {
-      "title": "Kampeerroute Arthur's Pass: Christchurch naar de West Coast",
-      "description": "Rij van Christchurch naar de West Coast over Arthur's Pass: vlechtende rivieren, alpiene wandelingen, kampeerplekken onderweg en wat de pasweg vraagt.",
-      "region": "Canterbury en de West Coast",
-      "imageAlt": "Highway over Arthur's Pass onder alpiene pieken",
-      "intro": "State Highway 73 is een oversteek die twee of drie dagen verdient. Castle Hill, Arthur's Pass Village en de afdaling bij Otira komen allemaal het best tot hun recht bij daglicht, terwijl sneeuw, wind en kea meer aandacht vragen dan de afstand alleen doet vermoeden.",
+      "title": "Kamperen Arthur's Pass 2027: 3 dagen, DOC-campings, wandelen",
+      "description": "In drie dagen met de camper over Arthur's Pass: zes DOC-campings met tarieven, korte wandelingen, betaald parkeren, kea's, rijden in de winter en honden.",
+      "region": "Canterbury en West Coast",
+      "imageAlt": "Bergweg over Arthur's Pass",
+      "intro": "State Highway 73 van Christchurch naar Hokitika is ongeveer 250 km en vier uur rijden, wat de meeste mensen in een ochtend doen. Trek er liever drie dagen en twee nachten voor uit. Onderweg liggen zes campings van DOC (Department of Conservation, de Nieuw-Zeelandse natuurbeheerder), van gratis tot NZ$ 18 per volwassene, en de wandelingen beginnen vlak naast de weg.",
       "sections": [
         {
-          "heading": "De aanloop vanuit Canterbury",
+          "heading": "De drie dagen",
           "body": [
-            "Vertrek uit Christchurch nadat je de weersverwachting voor de pas en de wegstatus hebt gecheckt. Stop bij Castle Hill alleen op de aangelegde parkeerplaats en houd je tussen de kalksteenformaties aan de aanwijzingen voor cultuur en natuurbehoud.",
-            "Voor Lake Pearson en andere campings gelden precieze regels voor voertuigen, vuur en voorzieningen. Check de plek die je hebt gekozen voordat je aankomt en neem genoeg water mee voor een eenvoudige nacht in de bergen."
+            "Dag één is kalksteen en meren, dag twee bergen, en op dag drie daal je af het regenwoud in. De pas zelf is 920 m hoog en het steile stuk zit aan de kant van Otira.",
+            "Doe boodschappen en tank voor je vertrekt. Springfield is aan de kant van Canterbury de laatste makkelijke plek om te tanken, en de dorpswinkel van Arthur's Pass is klein en duur."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Rijtijden met de auto zonder stops, berekend met OSRM-routering op OpenStreetMap-gegevens op 28 december 2026, afgerond.",
+            "head": [
+              "Etappe",
+              "Afstand",
+              "Rijtijd",
+              "Stop voor"
+            ],
+            "rows": [
+              [
+                "Christchurch naar Springfield",
+                "66 km",
+                "1 uur 5 min",
+                "Brandstof en eten"
+              ],
+              [
+                "Springfield naar Castle Hill",
+                "30 km",
+                "25 min",
+                "Kalksteenrotsen"
+              ],
+              [
+                "Castle Hill naar Lake Pearson",
+                "22 km",
+                "25 min",
+                "Cave Stream, eerste nacht"
+              ],
+              [
+                "Lake Pearson naar Arthur's Pass Village",
+                "34 km",
+                "30 min",
+                "Wandelen, tweede nacht"
+              ],
+              [
+                "Arthur's Pass Village naar Otira",
+                "13 km",
+                "15 min",
+                "Uitzicht op het viaduct"
+              ],
+              [
+                "Otira naar Kumara",
+                "59 km",
+                "50 min",
+                "Regenwoud en rivieren"
+              ],
+              [
+                "Kumara naar Hokitika",
+                "29 km",
+                "25 min",
+                "Strand en drijfhout"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Arthur's Pass Village",
+          "heading": "Zes DOC-campings, van oost naar west",
           "body": [
-            "Gebruik het dorp als uitvalsbasis om te wandelen en ga langs bij het bezoekerscentrum van DOC (Department of Conservation, de Nieuw-Zeelandse natuurbeheerder) voor actueel advies over de paden. Alpiene routes variëren van korte dalwandelingen tot serieus bergsportterrein, en aan de namen alleen zie je dat verschil niet.",
-            "Kea zijn intelligent en richten schade aan bij onbewaakte spullen. Voer ze nooit, berg losse voorwerpen op en bescherm rubber en vrijliggende onderdelen zonder de vogels te schaden."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Van Otira naar de kust",
-          "body": [
-            "Daal voorzichtig af langs het viaduct en de steile hellingen, en gebruik lagere versnellingen in plaats van de rem erop te houden. IJs, wind en zwaar verkeer kunnen het karakter van de weg snel veranderen.",
-            "Kom voor donker aan in Hokitika of Greymouth om echt bij te komen. Gaat de pas dicht, wacht dan of kies een goed gepland alternatief in plaats van een onverharde sluiproute te zoeken."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "De hoogste van de drie alpiene oversteken",
-          "body": [
-            "Met 920 meter is Arthur's Pass de hoogste en meest weersgevoelige van de belangrijkste alpiene wegoversteken. Het stuk door de Otira Gorge aan de westkant is steil, met een viaduct, en sneeuw, ijs en harde wind sluiten het ’s winters regelmatig af.",
-            "Check de status bij NZTA voordat je vertrekt, neem ’s winters sneeuwkettingen mee en zie een afsluiting als reden om om te rijden in plaats van te wachten. De alternatieven via Lewis Pass en Haast Pass zijn allebei lange omwegen."
+            "Lake Pearson is de mooie, met futen op het water en geen motorboten. Klondyke Corner is de ruime, op de riviervlakte 8 km voor het dorp. Avalanche Creek ligt in het dorp zelf: handig en met toiletten met spoeling, maar vooral een parkeerplaats, en 's nachts komen er treinen en vrachtwagens langs.",
+            "Boek online, voor dezelfde nacht kan dat tot 20.00 uur. Telefonisch of aan de balie boeken kost NZ$ 10 extra. Op het moment van schrijven kon je bij DOC boeken tot en met 30 juni 2027."
           ],
           "tips": [
-            "Hoogste alpiene hoofdoversteek op 920 m",
-            "Otira Gorge is steil, met een viaduct",
-            "Neem ’s winters sneeuwkettingen mee"
+            "Lake Pearson voor het uitzicht",
+            "Klondyke Corner voor de ruimte",
+            "Avalanche Creek: spoeltoiletten"
+          ],
+          "table": {
+            "caption": "DOC-tarieven per persoon per nacht, geraadpleegd op 28 december 2026. Afstanden vanaf Arthur's Pass Village.",
+            "head": [
+              "Camping",
+              "Volwassene",
+              "Kind",
+              "Plekken",
+              "Afstand"
+            ],
+            "rows": [
+              [
+                "Mistletoe Flats",
+                "NZ$ 15",
+                "NZ$ 7,50",
+                "10",
+                "Craigieburn"
+              ],
+              [
+                "Lake Pearson / Moana Rua",
+                "NZ$ 15",
+                "NZ$ 7,50",
+                "20",
+                "35 km"
+              ],
+              [
+                "Hawdon Shelter",
+                "NZ$ 10",
+                "NZ$ 5",
+                "30",
+                "24 km"
+              ],
+              [
+                "Andrews Shelter",
+                "Gratis",
+                "Gratis",
+                "20",
+                "Mount White Road"
+              ],
+              [
+                "Klondyke Corner",
+                "NZ$ 15",
+                "NZ$ 7,50",
+                "40",
+                "8 km"
+              ],
+              [
+                "Avalanche Creek",
+                "NZ$ 18",
+                "NZ$ 9",
+                "30",
+                "0 km"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dag 1: Castle Hill en Cave Stream",
+          "body": [
+            "Kura Tāwhiti, of Castle Hill, is een veld vol kalksteentorens waar je een uur tussen kunt dwalen. Voor Ngāi Tahu is het heilige grond, dus eet op de parkeerplaats en blijf van de planten af. Vanaf half januari 2027 betaal je er voor parkeren.",
+            "Loop bij Cave Stream de rondwandeling boven de grot langs. Door de grot gaan betekent diep, koud water in het donker, en er zijn daar mensen omgekomen. Volgens DOC is het door recente overstromingen moeilijker geworden dan vroeger."
+          ],
+          "tips": [
+            "Geen honden bij Castle Hill",
+            "Loop boven Cave Stream langs"
           ]
         },
         {
-          "heading": "Kea beschadigen je voertuig",
+          "heading": "Dag 2: wandelingen vanuit het dorp",
           "body": [
-            "De kea bij Arthur's Pass en Otira zijn intelligent, nieuwsgierig en vernielzuchtig, en ze slopen rubberen afdichtingen, ruitenwissers, dakdragers en alles wat zacht is aan een geparkeerd voertuig. Dat is geen klein risico: het is wat er normaal gebeurt als je een camper onbewaakt op de parkeerplaatsen achterlaat.",
-            "Voer ze nooit, want mensenvoedsel heeft ze gelokt naar de parkeerplaatsen en wegen waar ze worden doodgereden. Ruim alles op wat los ligt, en verwacht dat ze een tas openmaken waarvan je dacht dat die goed dicht zat."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "De wandelingen zijn kort en steil",
-          "body": [
-            "Devils Punchbowl Falls is een uur heen en terug en bestaat vooral uit trappen. Avalanche Peak is een serieuze alpiene dag met open, onbeschutte stukken en zonder schuilplek, en je moet er niet aan beginnen bij slecht weer of zonder goede uitrusting, ook al is het een bewegwijzerde route vanaf het dorp.",
-            "Castle Hill, aan de oostelijke kant, is een makkelijke wandeling langs kalksteenformaties en een goede pauze onderweg. Het is ook een belangrijke plek voor Ngāi Tahu, dus blijf op de paden en ga er met dat besef mee om."
+            "Devils Punchbowl Falls valt 131 m naar beneden. Het pad gaat via ruim 400 treden door beukenbos omhoog naar een platform waar je kletsnat wordt als er veel water valt. Steek Wardens Creek niet over als die snel stroomt.",
+            "Avalanche Peak is een heel ander soort dag: 1.100 m klimmen over 2,5 km naar een top op 1.833 m. Er zijn mensen omgekomen. Ga alleen bij helder weer, vertrek vroeg en vraag advies bij het bezoekerscentrum."
           ],
           "tips": [
-            "Avalanche Peak is een echte alpiene route",
-            "Devils Punchbowl is een uur trappen",
-            "Castle Hill is een makkelijke stop langs de weg"
+            "Waterval: altijd, behalve bij hoogwater",
+            "Avalanche Peak alleen bij helder weer"
           ]
         },
         {
-          "heading": "Voorzieningen in het dorp zijn minimaal",
+          "heading": "Betaald parkeren, dieven en kea's",
           "body": [
-            "Het dorp Arthur's Pass heeft een kleine winkel, een café en beperkte tankmogelijkheden, en je kunt er niet op rekenen voor een volledige bevoorrading. Tank in Springfield aan de oostkant of in Kumara aan de westkant, en neem eten mee voor de oversteek.",
-            "De <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campings</a> bij het dorp zijn eenvoudig en kunnen ook in de zomer erg koud zijn, want ze liggen hoog. Neem warmer beddengoed mee dan je op de Canterbury Plains zou denken."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "De TranzAlpine als alternatief",
-          "body": [
-            "De TranzAlpine volgt ruwweg dezelfde corridor tussen Christchurch en Greymouth en geldt algemeen als een van de mooiste treinreizen ter wereld. Je kunt hem zonder voertuig nemen voor een dagtocht heen en terug vanaf Christchurch, of om de pas te zien als het weer rijden onaangenaam maakt.",
-            "Rij je zelf, dan krijg je bij de uitkijkpunten bij de Otira Viaduct Lookout en in de Bealey Valley een goed beeld van de schaal van de pas, zonder lange wandeling. Beide hebben parkeerplaatsen en bij beide komen kea je voertuig onderzoeken.",
-            "Kom je uit het oosten, dan onderbreken Castle Hill en het Cave Stream Scenic Reserve de rit. Cave Stream is een echte grot waar je doorheen loopt. Je hebt een zaklamp en warme kleding nodig en moet goed op het waterpeil letten. Na regen moet je er niet aan beginnen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waar je de oversteek onderbreekt",
-          "body": [
-            "Het dorp Arthur's Pass is de voor de hand liggende stop, maar het is klein, koud en vaak vol. Springfield aan de oostkant en Kumara of Hokitika aan de westkant hebben allebei meer keuze en betere voorzieningen.",
-            "Is de pas dicht of de verwachting slecht, dan is de Lewis Pass in het noorden de alternatieve oversteek, en een mooie rit op zich, met onderweg de warmwaterbaden bij Maruia."
+            "Sinds 14 december 2026 kost de parkeerplaats van Devils Punchbowl NZ$ 2,50 per half uur of NZ$ 20 per dag, alleen met bankpas of creditcard. De eerste tien minuten zijn gratis en slapen mag er niet. Sta je op de camping in het dorp, loop dan naar het pad.",
+            "DOC waarschuwt voor inbraken op parkeerplaatsen bij wandelpaden, dus neem waardevolle spullen mee. Kea's (bergpapegaaien) slopen raamrubbers, ruitenwissers en tentdoek. Voer ze niet, doe alles dicht en zet je schoenen binnen."
           ],
           "tips": [
-            "Het dorp is klein en vaak vol",
-            "Lewis Pass is de alternatieve oversteek"
+            "Neem een bankpas mee",
+            "Niets op de stoelen laten",
+            "'s Nachts schoenen binnen"
+          ]
+        },
+        {
+          "heading": "Winter, wind en honden",
+          "body": [
+            "Van mei tot en met oktober kan sneeuw de pas afsluiten, en soms heb je sneeuwkettingen nodig. Bij de norwester, een harde noordwestenwind, is Porters Pass in elk seizoen zwaar werk met een hoge camper. Bekijk de Journey Planner van NZTA voor je aan een van beide kanten vertrekt.",
+            "In het nationaal park zijn honden verboden. De enige camping op deze lijst waar ze mogen komen is Mistletoe Flats, aan de lijn. De eerstvolgende optie is Goldsborough, bij Hokitika."
+          ],
+          "tips": [
+            "Kettingen mee in de winter",
+            "Met hond: alleen Mistletoe Flats"
+          ]
+        },
+        {
+          "heading": "Plan de pas in KiwiCamping",
+          "body": [
+            "Bewaar twee van de zes campings in KiwiCamping zolang je in Springfield nog bereik hebt. Je ziet van elk het tarief, de voorzieningen en de verwachting, en de gegevens openen ook <a data-guide=\"kiwicamping-offline-data-guide\">zonder bereik</a>.",
+            "Wordt er sneeuw of wind verwacht, verplaats de tweede nacht dan naar beneden, naar Lake Pearson, en steek de volgende dag over. De app is er voor iPhone."
+          ],
+          "tips": [
+            "Kies in Springfield",
+            "Wind op komst? Verzet een nacht"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Waar kun je kamperen bij Arthur's Pass?",
+          "In het dorp op Avalanche Creek, 8 km zuidelijker op Klondyke Corner, of verder naar het oosten op Hawdon Shelter, Andrews Shelter, Lake Pearson en Mistletoe Flats. Het zijn alle zes DOC-campings."
+        ],
+        [
+          "Kun je gratis kamperen bij Arthur's Pass?",
+          "Ja. Andrews Shelter, aan Mount White Road, is gratis en heeft 20 plekken. Op de parkeerplaatsen bij de wandelpaden in het dorp mag je niet slapen."
+        ],
+        [
+          "Is Arthur's Pass lastig te rijden met een camper?",
+          "Niet bij droog weer. De weg is helemaal verhard, met steile hellingen aan de kant van Otira. Ligt er sneeuw of waait het hard, wacht dan een dag."
+        ],
+        [
+          "Hoe lang rij je over Arthur's Pass?",
+          "Van Christchurch naar Hokitika is het ongeveer 250 km en vier uur zonder stops. Van Christchurch naar het dorp is het ongeveer twee uur."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-routering op OpenStreetMap-gegevens (berekend op 28 december 2026)"
+        },
+        {
+          "label": "DOC: Arthur's Pass National Park"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "DOC: Kura Tāwhiti (Castle Hill)"
+        },
+        {
+          "label": "DOC: Cave Stream Scenic Reserve"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "banks-peninsula-camping-weekend": {
@@ -2512,99 +3016,297 @@
       "priceTable": null
     },
     "south-island-two-week-road-trip": {
-      "title": "Roadtrip South Island: realistische kampeerroute van 14 dagen",
-      "description": "Een rondreis van twee weken over het South Island die tijd vrijhoudt voor bergen, kust en Fiordland, in plaats van zoveel mogelijk plaatsen af te vinken.",
+      "title": "Roadtrip South Island: campingroute van 14 dagen 2027",
+      "description": "Rondje South Island van 14 dagen vanuit Christchurch: Tekapo, Aoraki, Wānaka, Milford Sound, gletsjers en Arthur's Pass. Met ca. NZ$ 685 aan campingkosten.",
       "region": "South Island",
-      "imageAlt": "Bergweg op het South Island met een camper",
-      "intro": "Veertien dagen zijn genoeg voor een rondreis door Te Waipounamu die je bijblijft, als je in de route grenzen accepteert. Deze versie kiest voor Mackenzie Country, Wānaka, Fiordland en de West Coast, met twee flexibele nachten voor het weer.",
+      "imageAlt": "Bergweg met camper op het South Island",
+      "intro": "Dit rondje begint en eindigt in Christchurch, is ongeveer 2.030 km lang en steekt de Southern Alps twee keer over, via verschillende passen. Dat is zo'n 30 uur rijden in 14 dagen, dus iets meer dan twee uur per dag. Dertien kampeernachten voor twee personen kosten met de campings hieronder ongeveer NZ$ 685.",
       "sections": [
         {
-          "heading": "Van Christchurch naar Fiordland",
+          "heading": "De route van dag tot dag",
           "body": [
-            "Geef Tekapo of Aoraki twee nachten en rij dan via Wānaka naar Te Anau, zonder lange wandelingen en lange ritten in dezelfde dag te proppen. Queenstown mag een bevoorradingsstop zijn of een overnachting, maar het is geen verplichting.",
-            "Boek eerst de nachten die je niet kunt vervangen: activiteiten bij Milford, campings van DOC (Department of Conservation, de Nieuw-Zeelandse natuurbeheerder) in het hoogseizoen en elk verblijf in een vakantieperiode. Houd gewone campings in de stad flexibel rond die vaste punten."
+            "Op twee dagen rij je nauwelijks: één in Wānaka en één bij de gletsjers. Zie ze als reserve. Gaat een pas dicht of wordt een boottocht geannuleerd, dan vang je dat daarmee op en blijft de rest van je plan overeind.",
+            "De zware dagen zijn 6, 7, 9 en 13. DOC (Department of Conservation, de Nieuw-Zeelandse natuurbeheerder) adviseert 2,5 uur heen en 2,5 uur terug te rekenen voor de Milford Road, al geeft de kaart minder aan."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Rijtijden met de auto zonder stops, berekend met OSRM-routering op OpenStreetMap-gegevens op 28 december 2026, afgerond. Reken met een camper op meer tijd.",
+            "head": [
+              "Dag",
+              "Route",
+              "Afstand",
+              "Rijtijd"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Lake Tekapo",
+                "226 km",
+                "3 uur"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Aoraki / Mount Cook",
+                "104 km",
+                "1 uur 20 min"
+              ],
+              [
+                "3",
+                "Hooker Valley Track, Twizel",
+                "65 km",
+                "50 min"
+              ],
+              [
+                "4",
+                "Twizel, Lindis Pass, Wānaka",
+                "144 km",
+                "1 uur 55 min"
+              ],
+              [
+                "5",
+                "Wānaka",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "6",
+                "Wānaka, Te Anau",
+                "226 km",
+                "3 uur 15 min"
+              ],
+              [
+                "7",
+                "Te Anau, Milford Sound, Te Anau",
+                "235 km",
+                "5 uur"
+              ],
+              [
+                "8",
+                "Te Anau, Queenstown",
+                "171 km",
+                "2 uur 15 min"
+              ],
+              [
+                "9",
+                "Queenstown, Haast Pass, Pleasant Flat",
+                "165 km",
+                "2 uur 30 min"
+              ],
+              [
+                "10",
+                "Pleasant Flat, Haast, Franz Josef",
+                "190 km",
+                "2 uur 35 min"
+              ],
+              [
+                "11",
+                "Franz Josef",
+                "0 km",
+                "0 min"
+              ],
+              [
+                "12",
+                "Franz Josef, Hokitika",
+                "134 km",
+                "1 uur 45 min"
+              ],
+              [
+                "13",
+                "Hokitika, Punakaiki, Arthur's Pass",
+                "224 km",
+                "3 uur 10 min"
+              ],
+              [
+                "14",
+                "Arthur's Pass, Christchurch",
+                "148 km",
+                "2 uur 5 min"
+              ]
+            ]
+          }
         },
         {
-          "heading": "De West Coast in noordelijke richting",
+          "heading": "Dertien nachten en wat ze kosten",
           "body": [
-            "Steek de Haast Pass pas over nadat je de weg en de weersverwachting hebt gecheckt. Voor het gletsjergebied heb je minstens twee nachten nodig als een vlucht of een grote wandeling ertoe doet, want wolken en regen gooien het plan vaak door elkaar.",
-            "Hokitika of Greymouth is het rustpunt vóór Punakaiki en de terugweg door de bergen. Plan de was, het tanken en de <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">boodschappen</a> bewust, in plaats van elke dag tijd te verliezen aan kleine klusjes."
+            "De mix is bewust gekozen: DOC-campings waar het om het landschap gaat, en om de paar nachten een <a data-guide=\"holiday-parks-new-zealand-guide\">holiday park</a> (uitgebreide camping) voor stroom, douches en de was. Rond Kerst en Pasen zijn holiday parks duurder, dus lees deze bedragen als de prijs van een gewone zomernacht.",
+            "Wil je minder uitgeven, ruil dan Twizel voor het gratis Lake Poaka van DOC en één nacht in Te Anau voor Henry Creek à NZ$ 36. Het totaal komt dan op ongeveer NZ$ 585."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Prijs voor twee volwassenen voor één nacht. Holiday parks: laagste prijs voor een plek met stroom op hun boekingspagina's voor januari of februari 2027, geraadpleegd in december 2026. DOC: tarieven voor volwassenen, geraadpleegd op 28 december 2026.",
+            "head": [
+              "Nacht",
+              "Camping",
+              "Type",
+              "Per nacht"
+            ],
+            "rows": [
+              [
+                "1",
+                "Lakes Edge, Tekapo",
+                "Holiday park",
+                "NZ$ 76"
+              ],
+              [
+                "2",
+                "White Horse Hill, Aoraki",
+                "DOC",
+                "NZ$ 40"
+              ],
+              [
+                "3",
+                "Twizel Holiday Park",
+                "Holiday park",
+                "NZ$ 60"
+              ],
+              [
+                "4 en 5",
+                "Outlet Camp, Wānaka",
+                "Holiday park",
+                "NZ$ 50"
+              ],
+              [
+                "6 en 7",
+                "Te Anau Lakeview",
+                "Holiday park",
+                "NZ$ 75"
+              ],
+              [
+                "8",
+                "Creeksyde, Queenstown",
+                "Holiday park",
+                "NZ$ 85"
+              ],
+              [
+                "9",
+                "Pleasant Flat, Haast",
+                "DOC",
+                "NZ$ 30"
+              ],
+              [
+                "10 en 11",
+                "Otto/MacDonalds, Franz Josef",
+                "DOC",
+                "NZ$ 36"
+              ],
+              [
+                "12",
+                "Lake Māhinapua, Hokitika",
+                "DOC",
+                "NZ$ 36"
+              ],
+              [
+                "13",
+                "Avalanche Creek, Arthur's Pass",
+                "DOC",
+                "NZ$ 36"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Terug over Arthur's Pass",
+          "heading": "Boek deze vier, houd de rest los",
           "body": [
-            "Rij overdag over Arthur's Pass, met <a data-guide=\"winter-driving-new-zealand-campervan\">sneeuwkettingen</a> als die vereist zijn en met een bestuurder die nog fris is. Als de pas dichtgaat, accepteer dan de vertraging in plaats van de laatste dag uit te rekken tot een onveilige omweg.",
-            "Plan de laatste nacht in de buurt van Christchurch, voor schoonmaken, tanken en het inleveren van de huurcamper. Die extra marge beschermt de reis ook als het weer een eerder deel verschuift."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Een rondreis wint van heen en terug",
-          "body": [
-            "Veertien dagen zijn genoeg voor een echte rondreis over het South Island, als je de verleiding weerstaat om <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, de Catlins en Marlborough erbovenop te plakken. Een haalbaar rondje is Christchurch, Tekapo, Aoraki, Wānaka, Queenstown, Te Anau, via de West Coast terug naar het noorden en over Arthur's Pass.",
-            "Zo’n route voorkomt dat je dezelfde weg terug rijdt, steekt de Alpen twee keer over via verschillende passen en laat je eindigen in de buurt van waar je begon. Een tweede regio erbij betekent meestal dat je twee nachten schrapt op plekken waarvoor je kwam."
+            "White Horse Hill zit het grootste deel van het jaar vol en moet je reserveren. Dat geldt ook voor Otto/MacDonalds, met maar 20 plekken. Boek daarnaast de boottocht op Milford Sound en, in januari, de nachten in Te Anau.",
+            "De rest kan buiten de schoolvakanties wachten tot een paar dagen van tevoren. Juist door die nachten open te houden, kun je een natte dag omruilen voor een droge."
           ],
           "tips": [
-            "Een rondreis in plaats van heen en terug",
-            "Steek de Alpen over via twee verschillende passen",
-            "Extra regio’s kosten je nachten"
+            "White Horse Hill",
+            "Otto/MacDonalds",
+            "Boottocht Milford",
+            "Te Anau in januari"
           ]
         },
         {
-          "heading": "Boek eerst de drie dingen die uitverkocht raken",
+          "heading": "Dag 1 tot 5: de droge kant",
           "body": [
-            "Cruises bij Milford, accommodatie bij Aoraki en elke Great Walk (een van de meerdaagse topwandelingen van DOC) zijn de dingen die je laat niet meer krijgt. Al het andere op deze route kun je het grootste deel van het jaar een paar dagen van tevoren regelen.",
-            "Boek die drie eerst en plan de ritten eromheen. Wie een Milford-cruise probeert in te passen in een route die zonder is gepland, krijgt meestal aan één kant van de reis een vervelende rijdag."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Het weer verandert het plan minstens één keer",
-          "body": [
-            "Reken er bij twee weken op het South Island op dat er minstens één dag komt waarop de pas dicht is, de cruise wordt geannuleerd of de wandeling onveilig is. Dat is normaal en geen pech, en een reisschema zonder speling maakt er een crisis van.",
-            "Plan twee flexibele dagen in en houd voor elke regio een alternatief voor slecht weer achter de hand. Te Papa is hier geen optie, maar een hot pool, een museum, een brouwerij of gewoon een rustiger ochtend wel."
+            "Tekapo is er voor de sterren, dus kom vroeg aan en rust uit. Loop bij Aoraki de Hooker Valley Track voor negen uur of na vier uur 's middags: ongeveer 10 km en drie uur heen en terug, met een nieuwe hangbrug van 189 m die in juli 2026 is geopend. Wie op White Horse Hill kampeert, betaalt de parkeerkosten van NZ$ 25 per dag niet.",
+            "De Lindis Pass naar Wānaka is op het hoogste punt 971 m en in de zomer goed te doen. Gebruik de vrije dag voor Roys Peak, het meer of de was."
           ],
           "tips": [
-            "Reken op minstens één verstoorde dag",
-            "Houd twee flexibele dagen in het plan",
-            "Heb per regio een plan voor slecht weer"
+            "Hooker Valley vroeg of laat",
+            "Tank in Twizel, niet bij Aoraki"
           ]
         },
         {
-          "heading": "Afstanden tussen brandstof en eten",
+          "heading": "Dag 6 tot 8: Fiordland",
           "body": [
-            "Het South Island heeft lange stukken zonder voorzieningen, vooral aan de West Coast, door Fiordland en over de passen. Zie Twizel, Wānaka, Te Anau, Hokitika en Greymouth als je bevoorradingspunten en tank vol als je er langskomt, niet pas als het nodig is.",
-            "Op meerdere van deze etappes is urenlang geen bereik. Download de route, vertel iemand wat je plan is en reken er niet op dat je vooraf kunt bellen over een reservering."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Wat je beter weglaat",
-          "body": [
-            "Twee weken zijn niet ruim genoeg voor <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, de Catlins, Marlborough en Nelson bovenop de hoofdroute. Elk daarvan kost twee tot drie dagen als je het goed doet, en één erbij betekent meestal een nacht minder bij Aoraki of in Fiordland, en dat is het niet waard.",
-            "Het vaakst hebben mensen spijt van het inkorten van de West Coast. Daar liggen de langste afstanden tussen voorzieningen, verstoort het weer het vaakst de plannen en ligt het landschap dat mensen zich herinneren. Als je er in anderhalve dag doorheen jaagt, loont dat niet.",
-            "Moet je toch iets schrappen uit de standaardroute, dan is Queenstown het makkelijkst in te korten. Daar is de accommodatie het duurst, is het het drukst en is er het minst te zien dat je niet ook in het nabijgelegen Wānaka en Te Anau vindt."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waar je begint en eindigt",
-          "body": [
-            "Christchurch en Queenstown zijn de twee belangrijkste plekken om te beginnen, en beide werken. Begin je in Christchurch en eindig je in Queenstown, dan rij je niet dezelfde weg terug; met een rondreis vanuit en naar Christchurch betaal je geen toeslag voor een enkele reis.",
-            "Vluchten van en naar Queenstown hebben meer last van het weer dan die van en naar Christchurch. Is je vertrek krap, dan is eindigen in Christchurch dus de veiligere keuze."
+            "Tussen Te Anau en Milford Sound kun je niet tanken. Vertrek met een volle tank en voor acht uur, stop op de terugweg in plaats van op de heenweg en boek een boottocht na 11.00 uur, dan heb je wat speling.",
+            "Regen verpest Milford niet, die zet juist de watervallen aan. De weg gaat vooral dicht door aardverschuivingen en lawinegevaar, dus check dat voor het ontbijt. De parkeerplaats van DOC bij Deepwater Basin kost NZ$ 3,50 per half uur of NZ$ 35 per dag."
           ],
           "tips": [
-            "Vluchten naar Queenstown worden vaker omgeleid",
-            "Weeg toeslagen voor een enkele reis af tegen dezelfde weg terugrijden"
+            "Volle tank in Te Anau",
+            "Stop op de terugweg"
+          ]
+        },
+        {
+          "heading": "Dag 9 tot 14: de natte kant en terug",
+          "body": [
+            "Via de Haast Pass sta je binnen een uur in het regenwoud. Gun de gletsjers allebei de nachten, want vluchten worden vaak geannuleerd. Rij dan noordwaarts via Punakaiki, waar de spuitgaten bij vloed werken, en sla landinwaarts af naar Arthur's Pass.",
+            "Overnacht op Avalanche Creek in het dorp en loop naar Devils Punchbowl Falls, 131 m hoog, voor de laatste twee uur naar Christchurch. Kea's (bergpapegaaien) knagen aan rubber en tassen, dus laat niets buiten liggen."
+          ],
+          "tips": [
+            "Twee nachten bij de gletsjers",
+            "Punakaiki bij vloed",
+            "Verstop je schoenen voor kea's"
+          ]
+        },
+        {
+          "heading": "Plan het rondje in KiwiCamping",
+          "body": [
+            "Zet de dertien nachten in een reis in KiwiCamping: de app telt de route op en toont het weer bij elke stop. Verschuif je een nacht, dan veranderen de afstanden mee.",
+            "Bewaar bij elke camping een tweede keus binnen een half uur rijden, voor als de eerste vol is. De gegevens van een plek openen ook zonder bereik. De app is er voor iPhone."
+          ],
+          "tips": [
+            "Elke nacht een reserveplek",
+            "Check het weer twee dagen vooruit"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Is twee weken genoeg voor het South Island?",
+          "Ja, voor één rondje. In veertien dagen zie je Tekapo, Aoraki, Wānaka, Milford Sound, de gletsjers en Arthur's Pass, met twee reservedagen. Bewaar Nelson, Kaikōura en de Catlins voor een volgende reis."
+        ],
+        [
+          "Hoeveel kilometer is een roadtrip over het South Island?",
+          "Dit rondje is ongeveer 2.030 km en 30 uur rijden. Bij 12 liter per 100 km verbruikt een camper zo'n 245 liter brandstof."
+        ],
+        [
+          "Wat kost twee weken kamperen op het South Island?",
+          "Ongeveer NZ$ 685 voor twee volwassenen voor 13 nachten, met zes nachten op DOC-campings en zeven in holiday parks. De prijzen gelden voor gewone zomernachten begin 2027."
+        ],
+        [
+          "In welke richting kun je het best over het South Island rijden?",
+          "Het kan beide kanten op. Ga je eerst naar Aoraki, dan heb je stabiel weer en makkelijke wegen terwijl je aan de camper went, en komt de West Coast aan het eind."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-routering op OpenStreetMap-gegevens (berekend op 28 december 2026)"
+        },
+        {
+          "label": "DOC: Aoraki / Mount Cook National Park"
+        },
+        {
+          "label": "DOC: tips voor de Milford Road"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "new-zealand-three-week-campervan-route": {

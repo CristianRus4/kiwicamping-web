@@ -374,7 +374,12 @@
     "doc-hut-cancellation-alerts-new-zealand": "等小屋床位释放的时候，<a>KiwiCamping App</a> 会列出每条 Great Walk 经典步道附近可预订和先到先得的 DOC 小屋和营地，并附上收费，备选的一晚可以先存下来。",
     "rankers-vs-campermate": "如果评价和预订已经有了，你还想把 DOC 营地、野外小屋和步道放在一张可以据此规划的地图上，<a>KiwiCamping App</a> 可以和它们中的任何一个搭配使用。",
     "hipcamp-vs-campable": "农场和葡萄园住宿之间的公共营地、野外小屋和排污站，<a>KiwiCamping App</a> 会把它们放在一张地图和一条带日期的行程里。",
-    "kiwi-camp-new-zealand": "在 KiwiCamp 各营地之间的夜晚，<a>KiwiCamping App</a> 会把 DOC 营地、假日公园和自由露营点放在一张地图上，并附上每处的费用和设施。"
+    "kiwi-camp-new-zealand": "在 KiwiCamp 各营地之间的夜晚，<a>KiwiCamping App</a> 会把 DOC 营地、假日公园和自由露营点放在一张地图上，并附上每处的费用和设施。",
+    "west-coast-south-island-road-trip": "这 7 天怎么排要看雨，出发前在 <a>KiwiCamping App</a> 里查一下每个营地的天气预报。",
+    "south-island-two-week-road-trip": "在 <a>KiwiCamping App</a> 里把 13 晚存成一个行程，各站之间的距离和天气一目了然。",
+    "bay-of-islands-camping-week": "在 <a>KiwiCamping App</a> 的一张地图上查看岛上营地、假日公园和风力预报。",
+    "arthurs-pass-camping-route": "趁还有信号，在 <a>KiwiCamping App</a> 里按收费、设施和天气预报比较这六个营地。",
+    "christchurch-tekapo-aoraki-road-trip": "先在 <a>KiwiCamping App</a> 里看看 Pūkaki 湖哪一侧放晴，再决定哪天进山。"
   },
   "pages": {
     "support": {
@@ -1026,99 +1031,178 @@
       "priceTable": null
     },
     "bay-of-islands-camping-week": {
-      "title": "岛屿湾露营一周：从 Paihia 到 Kerikeri",
-      "description": "在岛屿湾露营一周：坐渡轮上岛、找避风小海湾，以一两个营地为大本营，逛 Paihia、Russell 和 Kerikeri 这几个历史小镇。",
+      "title": "岛屿湾露营：7天行程安排 2027",
+      "description": "岛屿湾露营一周：Paihia 住三晚、Urupukapuka 岛两晚、Kerikeri 以北两晚，附 DOC 收费、渡轮和 Waitangi 门票价格。",
       "region": "岛屿湾",
-      "imageAlt": "岛屿湾平静小海湾里的船",
-      "intro": "玩岛屿湾（Bay of Islands），最好固定两个落脚点，而不是换七个营地。头几天车别动，海上的部分交给渡轮和船，然后往北挪，去 Kerikeri 和更安静的海湾。",
+      "imageAlt": "岛屿湾平静海湾里的船只",
+      "intro": "岛屿湾最好的营地在一座没有汽车的岛上。先在 Paihia 附近的假日公园住三晚，带帐篷去 Urupukapuka 岛住两晚，最后在 Kerikeri 以北的海滩边住两晚。开露营车的话，岛上过夜就省掉，坐渡轮当天往返。",
       "sections": [
         {
-          "heading": "选好第一个落脚点",
+          "heading": "一周行程一览",
           "body": [
-            "住 Paihia，渡轮、<a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">超市</a>和各种游览项目都在步行范围内；Russell 是更小的滨水小镇，一日游的游客走了以后很有氛围。二选一之前，先确认停车和晚到入住的条件。",
-            "第一个上午留给怀唐伊（Waitangi），时间要比招牌景点看上去需要的多留一些。条约签署地、博物馆和周边景观，不夹在两班船之间赶着看，才能看懂得多。"
+            "开车很少，从 Whangārei 出发整周约 150 公里。第 2 天到第 5 天车可以一直停着，出行靠渡轮。",
+            "如果预报有风，第 2 天和第 3 天对调。下雨或刮风时逛条约签署地很合适，坐船就不行了。"
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "小汽车不停车的行驶时间，根据 2026年12月28日基于 OpenStreetMap 数据的 OSRM 路线计算，数值取整。",
+            "head": [
+              "天",
+              "安排",
+              "车程",
+              "过夜"
+            ],
+            "rows": [
+              [
+                "1",
+                "Whangārei 到 Paihia，途经 Kawiti Caves 岩洞",
+                "70 公里，1 小时 5 分",
+                "Paihia"
+              ],
+              [
+                "2",
+                "Waitangi 条约签署地",
+                "3 公里，5 分钟",
+                "Paihia"
+              ],
+              [
+                "3",
+                "坐客运渡轮去 Russell",
+                "0 公里",
+                "Paihia"
+              ],
+              [
+                "4",
+                "乘渡轮上 Urupukapuka 岛",
+                "0 公里",
+                "Urupukapuka"
+              ],
+              [
+                "5",
+                "岛上徒步和游泳",
+                "0 公里",
+                "Urupukapuka"
+              ],
+              [
+                "6",
+                "返回 Paihia，再去 Kerikeri 和 Matauri Bay",
+                "59 公里，1 小时 10 分",
+                "Matauri Bay"
+              ],
+              [
+                "7",
+                "沿海滩到 Tauranga Bay",
+                "21 公里，40 分钟",
+                "Tauranga Bay"
+              ]
+            ]
+          }
         },
         {
-          "heading": "用船代替公路",
+          "heading": "Paihia 住三晚",
           "body": [
-            "坐帆船、划皮划艇、搭水上出租车，你就会明白这里为什么是一片海湾，而不是一串观景点。先看海洋天气预报和运营商的出行条件，就算早上阳光明媚，也要带上防晒用品和一件保暖衣物。",
-            "Urupukapuka 等岛屿有保护野生动物的保育规定。装备要清洁干净，垃圾带走，只使用指定可以过夜的营地和设施。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kerikeri 和北部海湾",
-          "body": [
-            "挪到 Kerikeri，吃东西、逛果园、看历史遗迹都方便，去 Matauri Bay 或 Whangaroa 也更近。夏季预订紧张，加上当地路上车多，临时起意去海边过夜可能很难。",
-            "留一天不做安排。风大可能让出海改期，下雨可能更适合去森林徒步；计划灵活一点，这周里最喜欢的那个海湾，才有机会再去一次。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "出海才是重点",
-          "body": [
-            "岛屿湾是海上目的地，一周都待在陆地上，就错过了大半。选择从 Paihia 到 Russell 的客运渡轮（几分钟就到，花不了多少钱），到全天帆船、看海豚和去 Hole in the Rock 的行程都有。",
-            "受天气影响的行程，安排在停留期的前几天，别放到最后。这样某天取消了，还能在这周内改期，不至于成了错过的遗憾。"
+            "Paihia 禁止<a data-guide=\"freedom-camping-new-zealand-guide\">自由露营</a>，所以要在 Paihia、Waitangi 或 Haruru Falls 订假日公园。1月出行，先订营地再订船。2月要留意 6 日的怀唐伊日（Waitangi Day），整个海湾都会爆满。",
+            "车停在营地，步行去码头。所有水上项目都从那里出发：Russell 渡轮、海岛渡轮、看海豚和皮划艇。"
           ],
           "tips": [
-            "出海行程排在前几天",
-            "Russell 渡轮便宜又快",
-            "留一天应对天气"
+            "住假日公园，别停路边",
+            "步行去码头",
+            "2月6日没订位别去"
           ]
         },
         {
-          "heading": "Urupukapuka 岛露营",
+          "heading": "Urupukapuka 岛上住两晚",
           "body": [
-            "DOC 在 Urupukapuka 岛上设有营地，从 Paihia 或 Russell 坐水上出租车过去。跟本岛的<a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>完全是两种体验：没有车，设施有限，所有东西都要自己带进带出，包括垃圾。",
-            "营位和船要一起订，返程时刻表要仔细核对，因为最后一班水上出租车没得商量。水要比预想的多带一些，岛上供水有限，而且未经处理。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "怀唐伊值得买门票",
-          "body": [
-            "怀唐伊条约签署地（Waitangi Treaty Grounds）是全国历史意义最重要的地方，光看建筑不够，导览和文化表演才让这次参观真正有分量。留出半天，跟导览走，别自己随便逛。",
-            "想了解得更完整，再搭配 Russell 的博物馆和基督教堂（Christ Church），教堂上至今留着 1845 年战斗的火枪弹痕。两个地方合起来看，比只看任何一处都更能讲清这片地区。"
+            "新西兰保护部（DOC）在岛上有三个营地：Urupukapuka Bay 有 55 个帐篷营位，Cable Bay 有 20 个，Sunset Bay 有 2 个。只能搭帐篷，每个营位最多 4 人，必须预订。Urupukapuka Bay 和 Cable Bay 成人 18 新西兰元、儿童 9 新西兰元，其中 Urupukapuka Bay 在 12月26日至2月8日涨到 20 新西兰元和 10 新西兰元。",
+            "岛上禁止生火、禁带宠物，除了 Otehei Bay 的一家咖啡馆没有任何商店，食物要自带，装在密封容器里。盛夏旺季 Paihia 的渡轮每天开，水上出租船全年运营。行李能带多少要事先问清。从 Otehei Bay 码头走到 Urupukapuka Bay 要 15 分钟。"
           ],
           "tips": [
-            "跟导览，别自助参观",
-            "怀唐伊留出半天",
-            "搭配 Russell 一起看"
+            "仅限帐篷，须预订",
+            "食物全部自带",
+            "问清渡轮行李限制"
           ]
         },
         {
-          "heading": "夏季这里人真的多",
+          "heading": "Waitangi：门票包含什么",
           "body": [
-            "1月的 Paihia 和 Russell，营地满员，出海行程订满，坐渡轮要排队。不过这时天气暖、海面平静，正是海水最好的时候，所以有得有失，并不是一边倒。",
-            "11月或3月的平季，海岸线一样，人少价格也低，只是水温更低，一些运营商会减少班次。先确认想参加的那个行程还在运营。一年中最忙的那一晚，见关于<a data-guide=\"new-years-eve-summer-event-camping-new-zealand\">新年前夜露营</a>的指南。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "岛屿湾住哪里",
-          "body": [
-            "Paihia 住宿最多，又有去 Russell 的渡轮，没有船的话，这里是住一周最实际的落脚点。这里也最热闹、最吵，1月尤其如此。Russell 更安静、更漂亮，但营地更少，一切都跟着渡轮时刻表走。",
-            "Kerikeri 在内陆，有历史悠久的 Stone Store 和 Kemp House，吃得好，营位也更便宜；想离开海边歇一歇的话，住上两晚很合适。从 Paihia 过去大约二十分钟。",
-            "想再安静一点，岛屿湾以北的 Matauri Bay 和 Tauranga Bay 周边营地，海岸线不相上下，车流只有零头，北上途中绕过去也很方便。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "雨天去哪",
-          "body": [
-            "北地雨水很多，在这里待一周，通常会碰上一个下雨天。怀唐伊条约签署地、Kerikeri 的历史建筑，还有 Waiomio 附近的 Kawiti 萤火虫洞，不管天气如何都能去。",
-            "出海行程最容易取消，这也是为什么要排在一周的前几天，而不是留到最后。"
+            "2027年9月30日前，成人票海外游客 78 新西兰元，新西兰居民 39 新西兰元。13 至 17 岁半价，13 岁以下免费。门票包含导览、文化表演和两座博物馆，连续两天有效。",
+            "两天都用上。第一天上午中段去，跟导览、看表演；第二天一早再来，趁人少逛博物馆和园区。"
           ],
           "tips": [
-            "出海行程排在前几天",
-            "怀唐伊和 Kerikeri 雨天也能去"
+            "连续两天有效",
+            "13 岁以下免费",
+            "带上居住证明"
+          ]
+        },
+        {
+          "heading": "不挪车去 Russell",
+          "body": [
+            "从 Paihia 坐客运渡轮直达 Russell 海滨，镇子小，步行就能逛完。Christ Church 教堂、Flagstaff Hill 和 Long Beach 够玩一天。",
+            "想在对岸露营，就从 Opua 坐汽车渡轮到 Okiato，只要 10 分钟。单程票价含乘客：车长 6 米以下 19.80 新西兰元，6 至 8 米 33.80 新西兰元，8 至 10 米 41.10 新西兰元。"
+          ],
+          "tips": [
+            "当天往返坐客运渡轮",
+            "过夜才坐汽车渡轮"
+          ]
+        },
+        {
+          "heading": "Kerikeri 和北边的海滩",
+          "body": [
+            "Kerikeri 有全国现存最古老的石头建筑 Stone Store、一处瀑布，还有沿线最后一家大超市。在这里采购，再开去 Matauri Bay。海滩上方的岬角立着“彩虹勇士号”纪念碑，爬上去看 Cavalli Islands 群岛很值得。",
+            "Matauri Bay 和 Tauranga Bay 都有紧挨沙滩的<a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>。最后一段路又窄又陡，天黑前到。从 Tauranga Bay 可以继续往北去 Cape Reinga，也可以掉头南返。"
+          ],
+          "tips": [
+            "在 Kerikeri 采购",
+            "天黑前抵达"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 安排这一周",
+          "body": [
+            "在 KiwiCamping 里打开岛屿湾，<a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>、DOC 营地和排污站都在一张图上，还有各处天气预报。哪天上岛、哪天去 Waitangi，很容易定下来。",
+            "上船前先把岛上营地和一个大陆备选存好，以防大风停航。App 适用于 iPhone。"
+          ],
+          "tips": [
+            "看风力选上岛日",
+            "留一个大陆备选"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "岛屿湾的海岛上能露营吗？",
+          "能。DOC 在 Urupukapuka 岛设有三个帐篷营地，分别在 Urupukapuka Bay、Cable Bay 和 Sunset Bay。必须预订，食物自带。"
+        ],
+        [
+          "露营车能开上 Urupukapuka 岛吗？",
+          "不能。没有汽车渡轮，营地也只接受帐篷。车留在 Paihia，人当天往返，或者带帐篷上岛。"
+        ],
+        [
+          "岛屿湾玩几天合适？",
+          "三天可以玩 Waitangi、Russell 和一次出海。一周的话，还能在 Urupukapuka 岛住两晚，再去 Kerikeri 以北的海滩。"
+        ],
+        [
+          "参观 Waitangi 条约签署地门票多少钱？",
+          "2027年9月30日前，海外成人 78 新西兰元，新西兰居民 39 新西兰元。13 岁以下儿童免费，门票连续两天有效。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "基于 OpenStreetMap 数据的 OSRM 路线计算（2026年12月28日）"
+        },
+        {
+          "label": "DOC：Urupukapuka 岛"
+        },
+        {
+          "label": "Waitangi 条约签署地：门票"
+        },
+        {
+          "label": "Northland Ferries：岛屿湾汽车渡轮"
+        },
+        {
+          "label": "Far North 区议会：负责任露营"
+        }
+      ],
       "priceTable": null
     },
     "east-cape-road-trip": {
@@ -1609,195 +1693,480 @@
       "priceTable": null
     },
     "christchurch-tekapo-aoraki-road-trip": {
-      "title": "新西兰南岛自驾：基督城到特卡波湖和 Aoraki/库克山 5 天路线",
-      "description": "坎特伯雷平原、青绿色湖泊和高山天气，走一趟经典内陆路线。",
-      "region": "麦肯齐地区",
-      "imageAlt": "普卡基湖畔通往 Aoraki 的公路",
-      "intro": "有 5 天，麦肯齐盆地（Mackenzie Basin）就能玩得从容。特卡波和 Aoraki 各留一整天时最好，走哪些步道、去哪些观景点，交给天气来定。",
+      "title": "基督城到库克山自驾：5天露营行程 2027",
+      "description": "基督城到特卡波、Aoraki/库克山和 Twizel 五日游：每日车程、免费到 86 新西兰元的营地、Hooker Valley 新吊桥和停车收费。",
+      "region": "Mackenzie 地区",
+      "imageAlt": "Pūkaki 湖畔通往 Aoraki 的公路",
+      "intro": "从基督城出发玩特卡波和 Aoraki/库克山，五天刚好。总车程约 700 公里，住四晚，有两次机会等到晴天走 Hooker Valley。两人全程露营费 144 到约 310 新西兰元，看你要用多少电。",
       "sections": [
         {
-          "heading": "穿越坎特伯雷平原",
+          "heading": "五天四晚",
           "body": [
-            "特殊食品、油和装备在基督城买好，第一站在 Geraldine 轻松歇一歇。强劲的西北风（nor'west）甚至在山还没出现时，就可能影响高车身车辆。",
-            "旺季时特卡波湖的营地很快就满。提前订好合法的过夜点，别以为湖边没人就能露营；把灯光压低，保护这里的暗夜环境。"
+            "去程经 Geraldine 和 Fairlie，在山脚下连住两晚，回程走 Twizel。如果第 2 天预报不好，就和第 4 天对调。常见的情况是特卡波出太阳，Aoraki 却被云罩着。",
+            "最后一天返程开小车将近 4 小时，房车更久。当天下午别订航班。"
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "小汽车不停车的行驶时间，根据 2026年12月28日基于 OpenStreetMap 数据的 OSRM 路线计算，数值取整。",
+            "head": [
+              "天",
+              "路线",
+              "距离",
+              "车程",
+              "过夜"
+            ],
+            "rows": [
+              [
+                "1",
+                "基督城，Geraldine，Fairlie，特卡波湖",
+                "227 公里",
+                "3 小时 5 分",
+                "特卡波"
+              ],
+              [
+                "2",
+                "特卡波湖，Pūkaki 湖，Aoraki",
+                "107 公里",
+                "1 小时 25 分",
+                "White Horse Hill"
+              ],
+              [
+                "3",
+                "Hooker Valley 和 Tasman Glacier",
+                "20 公里",
+                "30 分钟",
+                "White Horse Hill"
+              ],
+              [
+                "4",
+                "Aoraki，Twizel，Lake Ruataniwha",
+                "66 公里",
+                "55 分钟",
+                "Twizel"
+              ],
+              [
+                "5",
+                "Twizel，特卡波湖，基督城",
+                "283 公里",
+                "3 小时 50 分",
+                "回家"
+              ]
+            ]
+          }
         },
         {
-          "heading": "特卡波到 Aoraki",
+          "heading": "沿途营地和价格",
           "body": [
-            "先查好去 Aoraki 的路况和公园警报，再沿普卡基湖（Lake Pūkaki）北上。风景让人忍不住频频停车，但要停在正规的路边停车带，别占行车道。",
-            "Aoraki 的天气变得很快，热门步道可能因为大风、雪崩或洪水风险关闭。早点出发，带上分层衣物，高山预报一变，就改走短一点的山谷步道。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Twizel 和返程",
-          "body": [
-            "Twizel 能加油、买<a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">食品杂货</a>，比没有遮挡的山谷上段更避风。长距离徒步之后，在这里多住一晚恢复体力也很合理。",
-            "返程经 Fairlie，或者继续往瓦纳卡开，前提是<a data-guide=\"new-zealand-driving-day-planner\">当天车程</a>安排得实际。风景再好，疲劳、侧风和还车时间也一样真实存在。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "麦肯齐是暗夜保护区",
-          "body": [
-            "Aoraki 麦肯齐国际暗夜保护区（Aoraki Mackenzie International Dark Sky Reserve）覆盖特卡波、Twizel 和 Aoraki 一带，这里的夜空在世界上方便到达的地方里数一数二。整个保护区都限制照明，星空才这么好。",
-            "用红光手电，能关车灯就关，给眼睛二十分钟好好适应黑暗。手机屏幕开到最亮，周围所有人的适应就都白费了。"
+            "整个行程应该围绕 White Horse Hill 来排，因为 Hooker Valley Track 步道就从营地出发。营地必须预订，经常满员，尤其是圣诞到2月中旬。营地没有电，全年禁止生火和带狗。",
+            "如果订满了，沿山谷往下 20 分钟有 Glentanner，有电也能洗澡。特卡波镇区禁止<a data-guide=\"freedom-camping-new-zealand-guide\">自由露营</a>。"
           ],
           "tips": [
-            "夜里用红光手电",
-            "眼睛适应要二十分钟",
-            "限制照明自有道理"
+            "先订 White Horse Hill",
+            "Glentanner 做备选",
+            "想省钱去 Lake Poaka"
+          ],
+          "table": {
+            "caption": "两名成人一晚的价格。假日公园：预订页面上 2027年1月的价格或起价，2026年12月查询。新西兰保护部（DOC）：成人价，2026年12月28日查询。",
+            "head": [
+              "营地",
+              "无电营位",
+              "有电营位",
+              "带狗"
+            ],
+            "rows": [
+              [
+                "Lakes Edge，特卡波",
+                "64 新西兰元起",
+                "76 新西兰元起",
+                "咨询营地"
+              ],
+              [
+                "White Horse Hill，Aoraki（DOC）",
+                "40 新西兰元",
+                "无",
+                "不可"
+              ],
+              [
+                "Glentanner，Pūkaki 湖",
+                "74 新西兰元起",
+                "86 新西兰元起",
+                "咨询营地"
+              ],
+              [
+                "Twizel Holiday Park",
+                "50 新西兰元",
+                "60 新西兰元",
+                "咨询营地"
+              ],
+              [
+                "Lake Ruataniwha，Twizel",
+                "48 新西兰元起",
+                "55 新西兰元",
+                "可以"
+              ],
+              [
+                "Lake Middleton，Ōhau（DOC）",
+                "20 新西兰元",
+                "无",
+                "须拴绳"
+              ],
+              [
+                "Lake Poaka，Twizel（DOC）",
+                "免费",
+                "无",
+                "不可"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hooker Valley Track 和新吊桥",
+          "body": [
+            "2026年7月，189 米的新悬索桥取代了原来的第二座桥。DOC 称这是新西兰最长的吊桥，到 Hooker Lake 的全程步道也重新开放了。往返 10 公里，路面几乎是平的，预留约 3 小时。",
+            "11月到4月，这是公园里人最多的步道。9 点前或下午 4 点后出发。时间紧的话，走到第一座桥就折返，离停车场 15 分钟。"
+          ],
+          "tips": [
+            "第一座桥：15 分钟",
+            "第二座桥：45 分钟",
+            "Hooker Lake：1 小时 30 分"
           ]
         },
         {
-          "heading": "特卡波很美，也非常挤",
+          "heading": "现在停车怎么收费",
           "body": [
-            "好牧羊人教堂（Church of the Good Shepherd）是全国游客拍得最多的建筑之一，旅游大巴的数量也说明了这一点。只有清晨和傍晚，这里才像照片里的样子。",
-            "这还是一座正在使用的教堂，不是纪念建筑，做礼拜优先于拍照。顺便一提，湖岸的鲁冰花是入侵杂草，不是本土植物，不管11月开得多好看。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Aoraki 的天气和胡克谷",
-          "body": [
-            "胡克谷步道（Hooker Valley Track）是公园里最出彩的短途步道：往返三小时，大部分平坦，有三座吊桥，尽头是冰川湖，山就在湖的上方。大多数人都走得下来，值得赶早上的光线去走。",
-            "村子里的天气不等于山谷里的天气，风在谷里灌得很猛。天气暖和也要带一件防风外套，天气预报去游客中心查，别依赖 Twizel 的城镇预报。"
+            "White Horse Hill 停车场每半小时 2.50 新西兰元，全天 25 新西兰元，只能刷卡，前 20 分钟免费。露营者停在营地区域内，不用付费。Tasman Glacier 停车场自 2026年12月14日起每半小时收 2.50 新西兰元，全天 20 新西兰元。",
+            "从那里爬 300 多级台阶、约 15 分钟，就能俯瞰冰川和冰湖。住 White Horse Hill 的话，整个行程只有这一处停车要付钱。"
           ],
           "tips": [
-            "胡克谷往返三小时",
-            "谷里风很猛",
-            "去游客中心查预报"
+            "刷银行卡，不收现金",
+            "露营者在营地免费停车"
           ]
         },
         {
-          "heading": "住宿集中，容易订满",
+          "heading": "油、吃的和大风",
           "body": [
-            "Aoraki 村床位有限，White Horse Hill 的 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 营地</a>夏天每天都满。Twizel 和普卡基湖一带选择更多，开车过去也不远，所以是大多数旅行者实际的落脚点。",
-            "夏天无一例外要提前订，还要注意村里没有超市。进山谷之前，在 Twizel 或 Fairlie 补给。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Geraldine、Fairlie 和进山路",
-          "body": [
-            "经 Geraldine 和 Fairlie 的内陆路线是常规走法，两个镇子都值得停下来补给，Fairlie 是到特卡波之前最后一个方便补给的地方。翻过 Burkes Pass 就进入麦肯齐，地貌一下子就变了。",
-            "去 Aoraki 路上的普卡基湖观景点，能看到沿湖望向山峰的经典画面，湖水的颜色真的就像照片里那样不真实，这是悬浮的冰川岩粉造成的。清晨最平静，起风之前倒影最好。",
-            "进 Aoraki 村的路是条死路，离主路单程 55 公里。把回程算进当天的安排，别当成顺路经过的一站，因为这里没有穿行路线。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "温泉和雨天备选",
-          "body": [
-            "天气变坏时，Tekapo Springs 和 Omarama 的温泉池都能去，而麦肯齐的天气说变就变，几乎没有预兆。两处离主路线都很近。",
-            "约翰山（Mount John）天文台的观星团看天气，也会订满。如果第一晚预报是晴天，就当晚去，别留到后面。"
+            "在特卡波或 Twizel 加油。Aoraki/库克山村没有加油站，只有一家小店。去程可以在 Fairlie 和 Geraldine 吃午饭、买肉派。",
+            "这一带要防的是西北强风。天空晴朗时，Pūkaki 湖沿岸也可能突然刮起猛烈阵风，睡前收起遮阳篷，开车门时用手扶住。冬天早上 80 号国道可能结冰。"
           ],
           "tips": [
-            "碰上晴夜就去",
-            "坏天气就去泡温泉"
+            "在特卡波或 Twizel 加油",
+            "夜里收起遮阳篷"
+          ]
+        },
+        {
+          "heading": "两个观星夜",
+          "body": [
+            "特卡波、Twizel 和 Aoraki 都在暗夜星空保护区内。新月前后天最黑，看星星 White Horse Hill 比特卡波好，因为旁边没有城镇灯光。",
+            "冬天夜更长也更冷：Twizel 7月平均最低气温 -3 °C，1月是 9 °C。夏天也要带保暖睡袋。"
+          ],
+          "tips": [
+            "按新月安排行程",
+            "用红光手电，别用白光"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 安排这五天",
+          "body": [
+            "在 KiwiCamping 里把 White Horse Hill、Glentanner 和 Twizel 加进行程，对比各处天气预报，哪天进山就清楚了。",
+            "Pūkaki 湖沿线信号弱的地方，App 里的收费和设施信息照样能看。适用于 iPhone。"
+          ],
+          "tips": [
+            "比较预报再定进山日",
+            "存好 Glentanner 备用"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "特卡波和库克山玩几天合适？",
+          "从基督城出发玩五天比较从容：特卡波一晚、Aoraki 两晚、Twizel 一晚。去掉 Twizel 和山里的第二晚，三天也行。"
+        ],
+        [
+          "库克山可以露营吗？",
+          "可以，住 DOC 的 White Horse Hill 营地，Hooker Valley Track 就从那里出发。成人 20 新西兰元、儿童 10 新西兰元，必须预订。"
+        ],
+        [
+          "Hooker Valley Track 开放吗？",
+          "开放。到 Hooker Lake 的全程步道已于 2026年7月随 189 米新桥启用重新开放。出发前查看 DOC 通知，风雪天可能关闭。"
+        ],
+        [
+          "库克山停车要收费吗？",
+          "要。White Horse Hill 每半小时 2.50 新西兰元，全天 25 新西兰元，前 20 分钟免费。已订营位的露营者可以停在营地内，不用付费。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "基于 OpenStreetMap 数据的 OSRM 路线计算（2026年12月28日）"
+        },
+        {
+          "label": "DOC：Hooker Valley Track"
+        },
+        {
+          "label": "DOC：White Horse Hill 营地"
+        },
+        {
+          "label": "Lakes Edge Holiday Park，特卡波"
+        },
+        {
+          "label": "Glentanner Park Centre"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Mackenzie 区议会：露营"
+        },
+        {
+          "label": "NZTA Waka Kotahi：Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "west-coast-south-island-road-trip": {
-      "title": "新西兰南岛西海岸自驾露营",
-      "description": "从 Westport 到哈斯特，雨林、石灰岩、冰川和塔斯曼海一路相伴。",
+      "title": "新西兰南岛西海岸自驾：7天露营路线 2027",
+      "description": "西海岸 7 天自驾，从 Westport 到瓦纳卡：每天车程、DOC 营地与收费、冰川步道、缺油路段，下雨天怎么安排。",
       "region": "西海岸",
-      "imageAlt": "西海岸雨林与塔斯曼海相接",
-      "intro": "西海岸是一段穿行在天气里的旅程，不是一张景点打卡清单。花六七天，雨来了有回旋余地，冰川山谷不会变成匆匆一停，每段长路也都能在天黑前开完。",
+      "imageAlt": "西海岸雨林与塔斯曼海相接处",
+      "intro": "沿西海岸从 Westport 南下到瓦纳卡约 560 公里，开车不到 8 小时，所以走一周的话，每天大部分时间都能留给徒步。下面的安排每天开车不超过两个半小时，在霍基蒂卡附近的湖边住两晚，冰川区多留一天机动，因为总有一天会被雨占掉。",
       "sections": [
         {
-          "heading": "Westport 到霍基蒂卡",
+          "heading": "7 天行程一览",
           "body": [
-            "出发前先查布勒峡谷（Buller Gorge）和沿海公路的路况，到了普纳凯基（Punakaiki）按潮汐和涌浪来停，别卡着固定时间。喷水洞是自然现象，不是按点开演的表演。",
-            "霍基蒂卡（Hokitika）是第一个能好好<a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">补给</a>的地方，也适合晾干装备。绿玉（pounamu）只找信誉好的本地商家买，对待背后的文化故事，要比对待纪念品标签更用心。"
+            "从尼尔森或皮克顿过来，就从 Westport 出发。从基督城过来，翻过亚瑟山口（Arthur's Pass），第 2 天在霍基蒂卡接上这条路线。从瓦纳卡反着走也行。",
+            "最长的一段在第 6 天，从 Fox Glacier 过 Haast River 到 Pleasant Flat。这段沿途服务点最少，要早点走，油箱加满。"
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "小汽车不停车的行驶时间，根据 2026年12月28日基于 OpenStreetMap 数据的 OSRM 路线计算，数值取整。开房车要多留些时间。",
+            "head": [
+              "天",
+              "路线",
+              "距离",
+              "车程",
+              "过夜"
+            ],
+            "rows": [
+              [
+                "1",
+                "Westport，Punakaiki，格雷茅斯",
+                "101 公里",
+                "1 小时 20 分",
+                "格雷茅斯"
+              ],
+              [
+                "2",
+                "格雷茅斯，霍基蒂卡，Lake Māhinapua",
+                "50 公里",
+                "45 分钟",
+                "Lake Māhinapua"
+              ],
+              [
+                "3",
+                "Hokitika Gorge 和 Lake Kaniere",
+                "116 公里",
+                "1 小时 50 分",
+                "Lake Māhinapua"
+              ],
+              [
+                "4",
+                "Lake Māhinapua，Franz Josef",
+                "124 公里",
+                "1 小时 40 分",
+                "Otto/MacDonalds"
+              ],
+              [
+                "5",
+                "Franz Josef，Fox Glacier，Lake Matheson",
+                "47 公里",
+                "50 分钟",
+                "Fox Glacier"
+              ],
+              [
+                "6",
+                "Fox Glacier，Haast，Pleasant Flat",
+                "168 公里",
+                "2 小时 10 分",
+                "Pleasant Flat"
+              ],
+              [
+                "7",
+                "Pleasant Flat，Blue Pools，瓦纳卡",
+                "97 公里",
+                "1 小时 20 分",
+                "瓦纳卡"
+              ]
+            ]
+          }
         },
         {
-          "heading": "冰川地带",
+          "heading": "在哪露营、花多少钱",
           "body": [
-            "弗朗茨约瑟夫（Franz Josef）和福克斯（Fox）有山谷步道、要看天气的观光飞行，住宿在节假日也很抢手。现在去冰川要按标记好的步道走，遵守封闭规定；旧照片不能说明游客今天站在哪里才安全。",
-            "留一个不预订的活动时段，因为云和雨来得很快。下雨天照样可以走森林步道、泡温泉或者慢慢开车，但绝不要为了看得更清楚翻越护栏。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "哈斯特和翻山离开",
-          "body": [
-            "往南的路上有窄桥、瀑布，也是沙蝇的地盘。带上驱虫剂，早点关好纱窗，停车要用指定的停车带，别停在弯道上。",
-            "翻越哈斯特山口（Haast Pass）之前，查一下有没有积雪、塌方和封路。在哈斯特或福克斯加油，天黑前赶到瓦纳卡，因为最后那段湖边弯路需要全神贯注。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "下雨是常态，不是例外",
-          "body": [
-            "西海岸部分地区年降雨量超过五米，福克斯和弗朗茨约瑟夫所在的地方，是世界上数得上最湿的有人居住地区之一。在这里想着躲雨来安排行程，注定会落空；想着冒雨出行来安排，就完全没问题。",
-            "装备要准备到位：一件真正防水的外套，重要的东西都装进防水袋，备用袜子，车里还要有地方晾东西。回报是几乎没人的营地，还有正是这种天气才养出来的雨林。"
+            "这条路线主要靠 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 营地</a>。营地有厕所、没有电，想洗澡和充电，就在格雷茅斯或冰川区安排一晚假日公园。Otto/MacDonalds 和 Lake Paringa 必须预订，而且两处都很小。",
+            "Fox Glacier 附近的 Gillespies Beach 有 8 个营位，不过新西兰保护部（DOC）说明进营地的路不适合露营车和拖挂房车。要么开小车带帐篷去，要么住在镇上。"
           ],
           "tips": [
-            "计划冒雨走，别想着躲雨",
-            "重要物品装防水袋",
-            "回报是空荡的营地"
+            "先订 Otto/MacDonalds",
+            "中途住一晚有电营位",
+            "Gillespies Beach 适合帐篷"
+          ],
+          "table": {
+            "caption": "DOC 每人每晚收费，2026年12月28日查询，按从北到南排列。",
+            "head": [
+              "营地",
+              "成人",
+              "儿童",
+              "营位数"
+            ],
+            "rows": [
+              [
+                "Lyell，Buller Gorge 峡谷",
+                "18 新西兰元",
+                "9 新西兰元",
+                "18"
+              ],
+              [
+                "Lake Māhinapua",
+                "18 新西兰元",
+                "9 新西兰元",
+                "100"
+              ],
+              [
+                "Lake Kaniere 的 Hans Bay",
+                "15 新西兰元",
+                "7.50 新西兰元",
+                "40"
+              ],
+              [
+                "Lake Ianthe",
+                "10 新西兰元",
+                "5 新西兰元",
+                "12"
+              ],
+              [
+                "Otto/MacDonalds",
+                "18 新西兰元",
+                "9 新西兰元",
+                "20"
+              ],
+              [
+                "Gillespies Beach",
+                "18 至 20 新西兰元",
+                "9 至 10 新西兰元",
+                "8"
+              ],
+              [
+                "Lake Paringa",
+                "18 新西兰元",
+                "9 新西兰元",
+                "12"
+              ],
+              [
+                "Pleasant Flat",
+                "15 新西兰元",
+                "7.50 新西兰元",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Punakaiki：潮汐、涌浪和收费停车场",
+          "body": [
+            "千层饼岩（Pancake Rocks）的喷水洞要高潮加西向涌浪才会喷。查 Westport 的潮汐时间，提前算好 45 分钟车程赶过去。风平浪静的低潮时，岩石本身仍值得走一圈，只是不会喷水。",
+            "DOC 现在对停车场收费：每半小时 2.50 新西兰元，全天 20 新西兰元，只能刷卡，前 10 分钟免费。Punakaiki 没有加油站，在 Westport 或格雷茅斯加好油。"
+          ],
+          "tips": [
+            "赶高潮时到",
+            "停车要带银行卡",
+            "Punakaiki 无加油站"
           ]
         },
         {
-          "heading": "沙蝇真不是夸张",
+          "heading": "冰川之乡，别照老照片期待",
           "body": [
-            "西海岸的<a data-guide=\"sandflies-new-zealand-camping\">沙蝇</a>在黎明和黄昏、水边和没风的时候凶得不依不饶。帐篷纱网只要有一点缝隙，沙蝇就能钻进来，咬了要痒好几天。毁掉西海岸行程的，单这一项就比下雨还多。",
-            "带强效驱虫剂，下车之前就喷，别等下车后再喷。傍晚把脚踝和手腕遮好，出门前检查帐篷纱网，再带上抗组胺药膏，因为你会用得上。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "冰川已经退得很远",
-          "body": [
-            "弗朗茨约瑟夫和福克斯都已经没法从谷底走到冰上，冰川末端远在步道尽头之外。山谷步道仍然值得走，但上冰的唯一办法是坐直升机，价格贵，还要看天气。",
-            "直升机冰川徒步要订在住宿期间的前几天，天气取消了还能改期。如果没飞成，弗朗茨约瑟夫的山谷步道和福克斯冰川观景点也能让你感受到冰川的规模，马瑟森湖（Lake Matheson）的倒影步道可以说体验还更好。"
+            "两条冰川都已退缩到山谷深处。Franz Josef 步道的终点是山谷里的观景点，因为再往前的路被河水冲断了，大雨后公路也可能封闭。想踏上冰面只能坐直升机。",
+            "直升机航班订在到达后的第一个早上，万一取消还能顺延到第二天。要是云层不散，就去走 Lake Matheson：一圈 4.4 公里，约 1 小时 30 分钟，清晨或黄昏最美。Franz Josef 停车场收费和 Punakaiki 一样。"
           ],
           "tips": [
-            "谷底已经上不了冰",
-            "直升机徒步常因天气取消",
-            "马瑟森湖是稳妥替代"
+            "第一个早上飞",
+            "清晨去 Lake Matheson",
+            "确认公路是否开放"
           ]
         },
         {
-          "heading": "加油、食物和哈斯特空白段",
+          "heading": "雨水、河流和沙蝇",
           "body": [
-            "这段海岸服务设施之间隔得很远，要重点规划的是从福克斯经哈斯特到瓦纳卡这一段。哈斯特之前加满油，带上食物，这一段大部分地方都做好<a data-guide=\"kiwicamping-offline-data-guide\">没有信号</a>的准备。",
-            "普纳凯基、霍基蒂卡和格雷茅斯（Greymouth）都能补给，本身也都值得停。千层饼岩在涨潮且有涌浪时最好看，值得先查一下，别在风平浪静的平潮时赶过去。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "普纳凯基、霍基蒂卡和沿途小站",
-          "body": [
-            "普纳凯基的千层饼岩（Pancake Rocks）在涨潮、又有西来涌浪时最好看，这时喷水洞才会喷。风平浪静的低潮时也还有看头，但没那么震撼，所以先查潮汐，再决定什么时候停。",
-            "霍基蒂卡峡谷（Hokitika Gorge）在镇子往内陆约半小时车程的地方，水是青绿色的，照片里看着像修过图，其实没有。步道短而好走，是这段海岸性价比数得上的停靠点。",
-            "镇与镇之间，海岸边有一连串 DOC 营地和泻湖，临时停下来也有收获。Lake Mahinapua、Lake Ianthe 和 Ship Creek 都有短途步道，比冰川小镇安静得多。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "银鱼、绿玉和当地规矩",
-          "body": [
-            "银鱼（whitebait）季在春天，捕捞方法和地点都有严格规定，当地人对此非常认真。绿玉依法归毛利部落 Ngai Tahu 所有，不准从河里和海滩上捡绿玉带走。",
-            "不如找持证雕刻师买绿玉，既支持了绿玉真正的主人，买到的也比河里捡的石子好。"
+            "冰川小镇一年降雨量有好几米。雨下得猛，过后又放晴。寝具单独装一个防水袋，营地扎在溪流上方的高处，别紧挨着水边，回国航班前空出一天。",
+            "<a data-guide=\"sandflies-new-zealand-camping\">沙蝇</a>白天在水边咬人，起风或天黑就消停。开车门前先涂好驱虫液。大雨后塌方可能封闭 6 号国道，而且没有就近绕行的路，每天早上都看一下新西兰交通局（NZTA Waka Kotahi）的 Journey Planner。"
           ],
           "tips": [
-            "别从河里捡绿玉",
-            "找持证雕刻师买绿玉"
+            "寝具用防水袋装",
+            "下车前先涂驱虫液",
+            "每天早上查路况"
+          ]
+        },
+        {
+          "heading": "翻越哈斯特山口去瓦纳卡",
+          "body": [
+            "在 Fox Glacier 或 Haast 加满油。两地之间手机信号时有时无，山口大部分路段没信号。Pleasant Flat 正好把这段路分成两截，两侧是山，离瓦纳卡不到一个半小时。",
+            "最后一天，Blue Pools 步道又开放了：单程约 30 分钟走到桥上，位置在 Makarora 以北 10 公里。大雨后水会变浑。DOC 计划从 2027年1月开始对那里的停车场收费。"
+          ],
+          "tips": [
+            "过 Haast 前加满油",
+            "白天翻越山口",
+            "晴天去 Blue Pools"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 规划西海岸",
+          "body": [
+            "离开 Westport 或基督城前，先把 7 晚营地加进 KiwiCamping 的行程。App 会显示各站之间的距离和每个营地的天气预报，冰川日和湖区日要不要对调，一看就知道。",
+            "没信号时地点详情照样能看，而这条路上经常没信号。App 适用于 iPhone。"
+          ],
+          "tips": [
+            "看天气预报调换日程",
+            "存一个有电营位备选"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "南岛西海岸玩几天合适？",
+          "从 Westport 到瓦纳卡走 7 天比较从容，霍基蒂卡附近住两晚，冰川区住两晚。如果跳过 Westport、从霍基蒂卡出发，最少要 4 天。"
+        ],
+        [
+          "从 Westport 开到瓦纳卡要多久？",
+          "约 560 公里，不停车开 7.5 小时，走 6 号国道，经格雷茅斯、霍基蒂卡、Franz Josef、Fox Glacier 和 Haast。"
+        ],
+        [
+          "能步行走到弗朗茨约瑟夫冰川吗？",
+          "可以走到山谷里的观景点，走不到冰面。上游的步道已被河水冲断，登上冰川只能坐直升机。"
+        ],
+        [
+          "西海岸自驾什么时候去最好？",
+          "2月至4月和仲冬连续晴天通常最长。任何月份都可能下雨，留一天机动。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "基于 OpenStreetMap 数据的 OSRM 路线计算（2026年12月28日）"
+        },
+        {
+          "label": "DOC：Punakaiki 千层饼岩与喷水洞"
+        },
+        {
+          "label": "DOC：Westland Tai Poutini 国家公园"
+        },
+        {
+          "label": "DOC：Mount Aspiring 国家公园"
+        },
+        {
+          "label": "NZTA Waka Kotahi：Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "queenstown-glenorchy-camping": {
@@ -2291,99 +2660,234 @@
       "priceTable": null
     },
     "arthurs-pass-camping-route": {
-      "title": "亚瑟山口露营路线：基督城到西海岸",
-      "description": "从基督城翻越亚瑟山口开到西海岸：辫状河、高山步道、沿途露营地，以及开这条山口公路要注意什么。",
+      "title": "亚瑟山口露营：3天路线、DOC营地与步道 2027",
+      "description": "三天露营翻越亚瑟山口（Arthur's Pass）：六个 DOC 营地及收费、热门短步道、收费停车场、啄羊鹦鹉、冬季驾驶和可带狗的营地。",
       "region": "坎特伯雷与西海岸",
-      "imageAlt": "高山群峰下的亚瑟山口公路",
-      "intro": "73 号国道（State Highway 73）这段翻山路，值得花两三天。Castle Hill、亚瑟山口村（Arthur's Pass Village）和 Otira 下山路段，都值得趁白天好好看；雪、风和啄羊鹦鹉（kea）要操心的地方，比单看里程想象的多。",
+      "imageAlt": "穿越亚瑟山口的山路",
+      "intro": "从基督城走 73 号国道到霍基蒂卡约 250 公里、开车 4 小时，多数人一上午就开完了。不如花三天两晚慢慢走。沿途有六个 DOC 营地，从免费到成人 18 新西兰元，步道入口就在公路边。",
       "sections": [
         {
-          "heading": "从坎特伯雷进山",
+          "heading": "三天怎么走",
           "body": [
-            "先查好山口天气预报和路况，再离开基督城。在 Castle Hill 只能停在修好的停车区，走在石灰岩群之间，要遵守文化和自然保护方面的指引。",
-            "Lake Pearson 等营地对车辆、用火和设施都有明确规定。到达前确认好选定的营地，带够在高山简易过夜所需的水。"
+            "第 1 天看石灰岩和湖泊，第 2 天看山，第 3 天下到雨林。山口海拔 920 米，陡的是 Otira 那一侧。",
+            "出发前备好食物、加好油。Springfield 是坎特伯雷一侧最后一个方便加油的地方，亚瑟山口村里的小店东西少又贵。"
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "小汽车不停车的行驶时间，根据 2026年12月28日基于 OpenStreetMap 数据的 OSRM 路线计算，数值取整。",
+            "head": [
+              "路段",
+              "距离",
+              "车程",
+              "停靠看点"
+            ],
+            "rows": [
+              [
+                "基督城到 Springfield",
+                "66 公里",
+                "1 小时 5 分",
+                "加油、买食物"
+              ],
+              [
+                "Springfield 到 Castle Hill",
+                "30 公里",
+                "25 分钟",
+                "石灰岩巨石"
+              ],
+              [
+                "Castle Hill 到 Lake Pearson",
+                "22 公里",
+                "25 分钟",
+                "Cave Stream，第一晚"
+              ],
+              [
+                "Lake Pearson 到亚瑟山口村",
+                "34 公里",
+                "30 分钟",
+                "步道，第二晚"
+              ],
+              [
+                "亚瑟山口村到 Otira",
+                "13 公里",
+                "15 分钟",
+                "高架桥观景台"
+              ],
+              [
+                "Otira 到 Kumara",
+                "59 公里",
+                "50 分钟",
+                "雨林与河流"
+              ],
+              [
+                "Kumara 到霍基蒂卡",
+                "29 公里",
+                "25 分钟",
+                "海滩与浮木"
+              ]
+            ]
+          }
         },
         {
-          "heading": "亚瑟山口村",
+          "heading": "六个 DOC 营地，从东到西",
           "body": [
-            "把村子当作徒步大本营，去 DOC 游客中心问清当前的步道情况。这里的高山路线，从短途河谷步道到难度很高的登山地形都有，光看名字看不出差别。",
-            "啄羊鹦鹉很聪明，对无人看管的装备破坏力很强。绝不要喂，松散的东西收好，橡胶件和外露配件要护住，但别伤到鸟。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Otira 下山到海岸",
-          "body": [
-            "过高架桥和陡坡时慢慢下，挂低速挡，别一路踩着刹车。结冰、大风和重型车辆，都可能让路况很快变样。",
-            "天黑前赶到霍基蒂卡（Hokitika）或格雷茅斯（Greymouth），好好休整一番。如果山口封闭，就等，或者改走事先规划好的替代路线，别去找未铺装的近路。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "三条高山通道里最高的",
-          "body": [
-            "亚瑟山口海拔 920 米，是几条主要翻山公路中最高、受天气影响最大的一条。西侧的 Otira Gorge 路段很陡，还有一座高架桥；冬天雪、冰和大风经常让这段路封闭。",
-            "出发前查好新西兰交通局（NZTA）发布的路况，冬天带上防滑链；碰上封路就改道，别干等。刘易斯山口（Lewis Pass）和哈斯特山口（Haast Pass）这两条替代路线，都要绕很远。"
+            "Lake Pearson 风景最美，湖上有䴙䴘，禁止机动船。Klondyke Corner 最宽敞，在村子前 8 公里的河滩上。Avalanche Creek 就在村里：方便，有冲水厕所，但基本是个停车场，夜里有火车和卡车经过。",
+            "可以网上预订，当晚的位子晚上 8 点前都能订。电话或现场预订加收 10 新西兰元。本文撰写时，新西兰保护部（DOC）已开放预订到 2027年6月30日。"
           ],
           "tips": [
-            "主要翻山路中最高，920 米",
-            "Otira Gorge 陡，有高架桥",
-            "冬天带防滑链"
+            "看风景去 Lake Pearson",
+            "要空间去 Klondyke Corner",
+            "冲水厕所在 Avalanche Creek"
+          ],
+          "table": {
+            "caption": "DOC 每人每晚收费，2026年12月28日查询。距离从亚瑟山口村算起。",
+            "head": [
+              "营地",
+              "成人",
+              "儿童",
+              "营位数",
+              "距离"
+            ],
+            "rows": [
+              [
+                "Mistletoe Flats",
+                "15 新西兰元",
+                "7.50 新西兰元",
+                "10",
+                "Craigieburn"
+              ],
+              [
+                "Lake Pearson / Moana Rua",
+                "15 新西兰元",
+                "7.50 新西兰元",
+                "20",
+                "35 公里"
+              ],
+              [
+                "Hawdon Shelter",
+                "10 新西兰元",
+                "5 新西兰元",
+                "30",
+                "24 公里"
+              ],
+              [
+                "Andrews Shelter",
+                "免费",
+                "免费",
+                "20",
+                "Mount White Road"
+              ],
+              [
+                "Klondyke Corner",
+                "15 新西兰元",
+                "7.50 新西兰元",
+                "40",
+                "8 公里"
+              ],
+              [
+                "Avalanche Creek",
+                "18 新西兰元",
+                "9 新西兰元",
+                "30",
+                "0 公里"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "第 1 天：Castle Hill 和 Cave Stream",
+          "body": [
+            "Kura Tāwhiti（即 Castle Hill）是一片石灰岩石柱群，可以在里面逛上一小时。这里是 Ngāi Tahu 部族的圣地，吃东西请回停车场，别踩踏植物。2027年1月中旬起停车开始收费。",
+            "到了 Cave Stream，走洞穴上方的环线步道。穿洞意味着在黑暗中蹚又深又冷的水，曾有人在里面丧生。DOC 表示，近期的洪水让穿洞比以前更难。"
+          ],
+          "tips": [
+            "Castle Hill 禁止带狗",
+            "走 Cave Stream 上方步道"
           ]
         },
         {
-          "heading": "啄羊鹦鹉会弄坏车",
+          "heading": "第 2 天：从村里出发徒步",
           "body": [
-            "亚瑟山口和 Otira 的啄羊鹦鹉聪明、好奇，破坏力强，会把停着的车上的橡胶密封条、雨刮、车顶行李架和一切软的东西扯下来。这不是小风险，在停车场把房车丢下不管，正常结果就是这样。",
-            "绝不要喂这些鸟。正是人类的食物，把它们引到了停车场和公路上，鸟就是在那里送命的。松散的东西都收起来，就算觉得包已经收妥，也要料到它们能打开。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "步道不长，但很陡",
-          "body": [
-            "Devils Punchbowl Falls 往返一小时，大部分是台阶。Avalanche Peak 则是一整天的正经高山路线，有真正的暴露路段，沿途没有避难处；虽然从村里就有指示牌通往步道，天气不好或装备不全时都不该去。",
-            "东边进山路上的 Castle Hill 走起来很轻松，穿行在石灰岩群之间，很适合开车途中歇一歇。这里也是 Ngāi Tahu 的重要地方，所以别离开步道，怀着应有的尊重对待。"
+            "Devils Punchbowl Falls 瀑布落差 131 米。步道穿过山毛榉林，爬 400 多级台阶到观景平台，水量大时平台上会被淋透。Wardens Creek 水流湍急时不要过溪。",
+            "Avalanche Peak 完全是另一个级别：2.5 公里内爬升 1,100 米，山顶海拔 1,833 米。曾有人在山上丧生。只在天气晴好时去，早出发，先到游客中心问清情况。"
           ],
           "tips": [
-            "Avalanche Peak 是真高山路线",
-            "Devils Punchbowl 一小时台阶",
-            "Castle Hill 路边轻松一停"
+            "溪水不涨时看瀑布",
+            "晴天才登 Avalanche Peak"
           ]
         },
         {
-          "heading": "村里服务很少",
+          "heading": "收费停车、小偷和啄羊鹦鹉",
           "body": [
-            "亚瑟山口村只有一家小商店、一家咖啡馆，加油也有限，别指望在这里全面补给。东边在 Springfield 加满油，西边在 Kumara 加，翻山路上的吃的自己带足。",
-            "村子附近的 <a data-guide=\"doc-campsites-new-zealand-guide\">DOC 营地</a>条件简单，可能非常冷，因为海拔高，夏天也一样。别按坎特伯雷平原上的感觉准备寝具，要带更保暖的。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "也可以坐 TranzAlpine",
-          "body": [
-            "TranzAlpine 火车在基督城和格雷茅斯之间，走的大致是同一条通道，很多人认为它是全世界最好的铁路旅程之一。没车的话，可以从基督城当天往返；天气差到不想开车时，也可以坐火车看山口。",
-            "如果自驾，Otira Viaduct 观景台和 Bealey Valley 的观景点不用走远路，就能感受到山口的气势。两处都有停车场，啄羊鹦鹉也都会凑过来研究停着的车。",
-            "从东边过来，可以在 Castle Hill 和 Cave Stream Scenic Reserve 停一停，把车程分开。Cave Stream 是真正要从山洞里穿过去的步道，需要手电、保暖衣物，还要留意水位；下过雨就不该去。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "在哪里中途过夜",
-          "body": [
-            "亚瑟山口村是最顺理成章的落脚点，但村子小、冷，还常常住满。东边的 Springfield、西边的 Kumara 或霍基蒂卡，选择都更多，服务也更好。",
-            "如果山口封闭或天气预报不好，北边的刘易斯山口就是替代路线，本身也是一条好路，沿途还能在 Maruia 泡温泉。"
+            "2026年12月14日起，Devils Punchbowl 停车场每半小时收费 2.50 新西兰元，全天 20 新西兰元，只能刷卡。前 10 分钟免费，不准在那里过夜。住在村里的话，直接步行去步道。",
+            "DOC 提醒步道停车场有撬车盗窃，贵重物品随身带走。啄羊鹦鹉（kea）会扯车窗胶条、雨刷和帐篷布。别喂它们，门窗帐篷关好，靴子收进里面。"
           ],
           "tips": [
-            "村子小，常住满",
-            "刘易斯山口可替代"
+            "带上银行卡",
+            "座位上别留东西",
+            "夜里靴子收进帐内"
+          ]
+        },
+        {
+          "heading": "冬季、大风和带狗",
+          "body": [
+            "5月到10月下雪可能封闭山口，上路可能需要装防滑链。无论哪个季节，西北强风都会让高车身房车过 Porters Pass 很吃力。从哪一侧出发，都先查新西兰交通局（NZTA）的 Journey Planner。",
+            "国家公园内禁止带狗。本文营地里只有 Mistletoe Flats 允许带狗，须拴绳。再往后的选择是霍基蒂卡附近的 Goldsborough。"
+          ],
+          "tips": [
+            "冬季带好防滑链",
+            "带狗只能住 Mistletoe Flats"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 规划山口行程",
+          "body": [
+            "趁在 Springfield 还有信号，在 KiwiCamping 里从六个营地中存两个。每个营地的收费、设施和天气预报都能查到，详情<a data-guide=\"kiwicamping-offline-data-guide\">没信号</a>也能打开。",
+            "如果预报有雪或大风，第二晚改住山下的 Lake Pearson，隔天再翻山。App 适用于 iPhone。"
+          ],
+          "tips": [
+            "在 Springfield 选好营地",
+            "有大风预报就调换住宿"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "亚瑟山口哪里可以露营？",
+          "村里的 Avalanche Creek、往南 8 公里的 Klondyke Corner，或更东边的 Hawdon Shelter、Andrews Shelter、Lake Pearson 和 Mistletoe Flats。六个都是 DOC 营地。"
+        ],
+        [
+          "亚瑟山口有免费营地吗？",
+          "有。Mount White Road 上的 Andrews Shelter 免费，有 20 个营位。村里步道停车场不准过夜。"
+        ],
+        [
+          "开房车过亚瑟山口难吗？",
+          "天气干燥时不难。全程铺装路面，Otira 一侧坡度陡。下雪或大风就等一天。"
+        ],
+        [
+          "开车翻越亚瑟山口要多久？",
+          "基督城到霍基蒂卡约 250 公里，不停车 4 小时。基督城到山口村约两小时。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "基于 OpenStreetMap 数据的 OSRM 路线计算（2026年12月28日）"
+        },
+        {
+          "label": "DOC：亚瑟山口国家公园"
+        },
+        {
+          "label": "DOC：Devils Punchbowl 步道"
+        },
+        {
+          "label": "DOC：Kura Tāwhiti（Castle Hill）"
+        },
+        {
+          "label": "DOC：Cave Stream 风景保护区"
+        },
+        {
+          "label": "NZTA Waka Kotahi：Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "banks-peninsula-camping-weekend": {
@@ -2483,99 +2987,297 @@
       "priceTable": null
     },
     "south-island-two-week-road-trip": {
-      "title": "新西兰南岛自驾露营：切实可行的 14 天环线",
-      "description": "两周路线，把时间留给高山、海岸和峡湾地区，而不是一个个城镇去打卡。",
+      "title": "新西兰南岛自驾：14天露营环线行程 2027",
+      "description": "从基督城出发的 14 天南岛环线：特卡波、库克山、瓦纳卡、米尔福德峡湾、冰川和亚瑟山口，含车程、营地和约 685 新西兰元营地费。",
       "region": "南岛",
-      "imageAlt": "南岛高山公路和房车",
-      "intro": "只要行程肯做取舍，14 天足够在南岛（Te Waipounamu）走一圈难忘的环线。这个版本选了麦肯齐地区（Mackenzie Country）、瓦纳卡、峡湾地区（Fiordland）和西海岸，另留两晚机动，应对天气。",
+      "imageAlt": "南岛高山公路上的房车",
+      "intro": "这条环线从基督城出发再回到基督城，全程约 2,030 公里，从两个不同的山口两次翻越南阿尔卑斯山。14 天里开车约 30 小时，平均每天两个多小时。按下面的营地，两人露营 13 晚约 685 新西兰元。",
       "sections": [
         {
-          "heading": "基督城到峡湾地区",
+          "heading": "逐日环线安排",
           "body": [
-            "特卡波或 Aoraki 留两晚，再经瓦纳卡开到蒂阿瑙（Te Anau），别把长距离徒步和长途驾驶硬塞进同一天。皇后镇可以当补给站，也可以住一晚，但不是非去不可。",
-            "先订最难替代的几晚：米尔福德的项目、旺季的 DOC 营地，以及假期里的任何住宿。普通的城镇营地保持灵活，围着这几晚来排。"
+            "有两天基本不用开车，一天在瓦纳卡，一天在冰川区。把它们当机动日：山口封闭或游船取消时用来缓冲，其余行程不受影响。",
+            "车程重的是第 6、7、9、13 天。米尔福德公路（Milford Road），新西兰保护部（DOC）建议单程按 2.5 小时算，虽然地图上显示的时间更短。"
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "小汽车不停车的行驶时间，根据 2026年12月28日基于 OpenStreetMap 数据的 OSRM 路线计算，数值取整。开房车要多留些时间。",
+            "head": [
+              "天",
+              "路线",
+              "距离",
+              "车程"
+            ],
+            "rows": [
+              [
+                "1",
+                "基督城，特卡波湖",
+                "226 公里",
+                "3 小时"
+              ],
+              [
+                "2",
+                "特卡波湖，Aoraki/库克山",
+                "104 公里",
+                "1 小时 20 分"
+              ],
+              [
+                "3",
+                "Hooker Valley Track，Twizel",
+                "65 公里",
+                "50 分钟"
+              ],
+              [
+                "4",
+                "Twizel，Lindis Pass，瓦纳卡",
+                "144 公里",
+                "1 小时 55 分"
+              ],
+              [
+                "5",
+                "瓦纳卡",
+                "0 公里",
+                "0 分钟"
+              ],
+              [
+                "6",
+                "瓦纳卡，Te Anau",
+                "226 公里",
+                "3 小时 15 分"
+              ],
+              [
+                "7",
+                "Te Anau，米尔福德峡湾，Te Anau",
+                "235 公里",
+                "5 小时"
+              ],
+              [
+                "8",
+                "Te Anau，皇后镇",
+                "171 公里",
+                "2 小时 15 分"
+              ],
+              [
+                "9",
+                "皇后镇，Haast Pass，Pleasant Flat",
+                "165 公里",
+                "2 小时 30 分"
+              ],
+              [
+                "10",
+                "Pleasant Flat，Haast，Franz Josef",
+                "190 公里",
+                "2 小时 35 分"
+              ],
+              [
+                "11",
+                "Franz Josef",
+                "0 公里",
+                "0 分钟"
+              ],
+              [
+                "12",
+                "Franz Josef，霍基蒂卡",
+                "134 公里",
+                "1 小时 45 分"
+              ],
+              [
+                "13",
+                "霍基蒂卡，Punakaiki，亚瑟山口",
+                "224 公里",
+                "3 小时 10 分"
+              ],
+              [
+                "14",
+                "亚瑟山口，基督城",
+                "148 公里",
+                "2 小时 5 分"
+              ]
+            ]
+          }
         },
         {
-          "heading": "沿西海岸北上",
+          "heading": "13 晚住哪、花多少",
           "body": [
-            "查过路况和天气预报，再翻哈斯特山口（Haast Pass）。如果观光飞行或重要的徒步对你很要紧，冰川区至少住两晚，因为云和雨经常打乱计划的顺序。",
-            "去普纳凯基（Punakaiki）和翻山返程之前，在霍基蒂卡（Hokitika）或格雷茅斯（Greymouth）休整一下。洗衣、加油、买<a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">食品杂货</a>都集中安排，别每天在小事上耗时间。"
+            "这样搭配是有意的：风景为主的地方住 DOC 营地，每隔几晚住一次<a data-guide=\"holiday-parks-new-zealand-guide\">假日公园</a>，用电、洗澡、洗衣服。圣诞和复活节前后假日公园会涨价，下面的价格按夏季普通日期看。",
+            "想省钱，可以把 Twizel 换成 DOC 免费的 Lake Poaka，再把 Te Anau 的一晚换成 36 新西兰元的 Henry Creek，总价降到约 585 新西兰元。"
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "两名成人一晚的价格。假日公园：预订页面上 2027年1月或2月最低的有电营位价，2026年12月查询。DOC：成人价，2026年12月28日查询。",
+            "head": [
+              "晚次",
+              "营地",
+              "类型",
+              "每晚价格"
+            ],
+            "rows": [
+              [
+                "1",
+                "Lakes Edge，特卡波",
+                "假日公园",
+                "76 新西兰元"
+              ],
+              [
+                "2",
+                "White Horse Hill，Aoraki",
+                "DOC",
+                "40 新西兰元"
+              ],
+              [
+                "3",
+                "Twizel Holiday Park",
+                "假日公园",
+                "60 新西兰元"
+              ],
+              [
+                "第 4、5 晚",
+                "Outlet Camp，瓦纳卡",
+                "假日公园",
+                "50 新西兰元"
+              ],
+              [
+                "第 6、7 晚",
+                "Te Anau Lakeview",
+                "假日公园",
+                "75 新西兰元"
+              ],
+              [
+                "8",
+                "Creeksyde，皇后镇",
+                "假日公园",
+                "85 新西兰元"
+              ],
+              [
+                "9",
+                "Pleasant Flat，Haast",
+                "DOC",
+                "30 新西兰元"
+              ],
+              [
+                "第 10、11 晚",
+                "Otto/MacDonalds，Franz Josef",
+                "DOC",
+                "36 新西兰元"
+              ],
+              [
+                "12",
+                "Lake Māhinapua，霍基蒂卡",
+                "DOC",
+                "36 新西兰元"
+              ],
+              [
+                "13",
+                "Avalanche Creek，亚瑟山口",
+                "DOC",
+                "36 新西兰元"
+              ]
+            ]
+          }
         },
         {
-          "heading": "经亚瑟山口返回",
+          "heading": "这四项先订，其余灵活安排",
           "body": [
-            "白天翻亚瑟山口（Arthur's Pass），要求带<a data-guide=\"winter-driving-new-zealand-campervan\">防滑链</a>时就带上，司机也要精神饱满。山口封闭的话，就接受延误，别把最后一天拉长成不安全的绕路。",
-            "最后一晚住在基督城附近，用来清洁、加油和还车。多留出的这段余量，也能在天气打乱前面某段行程时，给整趟旅行兜底。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "环线比单程好",
-          "body": [
-            "只要忍住不再加<a data-guide=\"rakiura-stewart-island-camping-guide\">斯图尔特岛</a>、卡特林斯（Catlins）和马尔堡（Marlborough），14 天足够走一圈真正的南岛环线。可行的环线是：基督城、特卡波、Aoraki、瓦纳卡、皇后镇、蒂阿瑙，再沿西海岸北上，翻亚瑟山口回来。",
-            "这样走不走回头路，两次翻越南阿尔卑斯山走的是不同的山口，最后也在起点附近结束。再加一个区域，通常就得从专程要去的地方砍掉两晚。"
+            "White Horse Hill 一年大部分时间都客满，必须预订。只有 20 个营位的 Otto/MacDonalds 也一样。另外还要订米尔福德游船，1月的话再订 Te Anau 的两晚。",
+            "除了学校假期，其他住宿提前几天再订就行。这几晚不锁死，才能拿雨天换晴天。"
           ],
           "tips": [
-            "走环线，不走往返",
-            "两次翻山走不同山口",
-            "多加区域就少住几晚"
+            "White Horse Hill",
+            "Otto/MacDonalds",
+            "米尔福德游船",
+            "1月的 Te Anau"
           ]
         },
         {
-          "heading": "先订三样会订满的",
+          "heading": "第 1 至 5 天：干燥的东侧",
           "body": [
-            "米尔福德游船、Aoraki 的住宿和任何 Great Walk 经典步道，晚了就订不到。这条环线上的其他安排，一年中大部分时间提前几天订就行。",
-            "先订这三样，再据此安排驾驶路线。原本没算进米尔福德游船的路线，再想硬塞进去，通常就意味着某一头要开上难受的一整天车。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "天气至少会改一次计划",
-          "body": [
-            "在南岛玩两周，要预料到至少有一天会碰上山口封闭、游船取消或步道不安全。这很正常，不是运气不好；行程不留余地，才会把这种事变成危机。",
-            "留出两天机动，每个区域都备好一个雨天方案。这里没有 Te Papa，但温泉、博物馆、啤酒厂，或者干脆慢悠悠过一个早上，都是选择。"
+            "特卡波是看星星的地方，早点到、先休息。到了 Aoraki/库克山，Hooker Valley Track 步道要在 9 点前或下午 4 点后走：往返约 10 公里、3 小时，途中有 2026年7月启用的 189 米新吊桥。住 White Horse Hill 的露营者不用付每天 25 新西兰元的停车费。",
+            "去瓦纳卡要翻 Lindis Pass，最高点 971 米，夏天很好开。空出的那天可以爬 Roys Peak、去湖边或者洗衣服。"
           ],
           "tips": [
-            "至少一天会出变故",
-            "行程里留两天机动",
-            "每个区域备雨天方案"
+            "Hooker Valley 趁早或傍晚走",
+            "在 Twizel 加油，库克山没油"
           ]
         },
         {
-          "heading": "加油和补给的间距",
+          "heading": "第 6 至 8 天：峡湾国家公园",
           "body": [
-            "南岛有很长的路段没有服务设施，尤其是西海岸、峡湾地区和几个山口一带。把 Twizel、瓦纳卡、蒂阿瑙、霍基蒂卡和格雷茅斯当作补给点，路过就加满油，别等到需要时才加。",
-            "其中好几段路，手机信号会一连几个小时都没有。把路线提前下载到手机上，把计划告诉别人，也别指望能打电话提前沟通预订。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "哪些地方别加",
-          "body": [
-            "两周时间，在主环线之外再加<a data-guide=\"rakiura-stewart-island-camping-guide\">斯图尔特岛</a>、卡特林斯、马尔堡和尼尔森，就不从容了。每个地方要玩好都得多花两三天，加一个通常就得从 Aoraki 或峡湾地区砍掉一晚，这笔交换不划算。",
-            "最常见的遗憾是压缩西海岸。这一段补给点间距最长，受天气干扰最多，风景也最让人难忘；用一天半匆匆赶完，就看不出这里的好。",
-            "如果非得从标准环线里砍掉一些，皇后镇最容易缩短。那里住宿最贵、人最多，和附近的瓦纳卡、蒂阿瑙相比，独有的东西也最少。"
-          ],
-          "tips": []
-        },
-        {
-          "heading": "从哪里出发、在哪里结束",
-          "body": [
-            "基督城和皇后镇是两个主要的进出点，都可以。基督城出发、皇后镇结束，不走回头路；基督城往返，则能省下异地还车费。",
-            "皇后镇的航班比基督城更容易受天气影响，所以如果回程时间卡得紧，在基督城结束风险更低。"
+            "Te Anau 到米尔福德峡湾之间没有加油站。加满油、8 点前出发，景点留到回程再停，游船订 11 点以后的班次，给自己留余地。",
+            "下雨毁不了米尔福德，反而让瀑布全开。真正让公路封闭的是塌方和雪崩风险，早饭前先查路况。DOC 的 Deepwater Basin 停车场每半小时 3.50 新西兰元，全天 35 新西兰元。"
           ],
           "tips": [
-            "皇后镇航班更常备降",
-            "异地还车费和回头路比一比"
+            "在 Te Anau 加满油",
+            "回程再停车看景"
+          ]
+        },
+        {
+          "heading": "第 9 至 14 天：多雨的西侧与返程",
+          "body": [
+            "过了 Haast Pass，一小时就下到雨林里。冰川区的两晚都别省，因为直升机航班经常取消。然后向北经过 Punakaiki（高潮时喷水洞才喷），再拐进内陆去亚瑟山口。",
+            "在村里的 Avalanche Creek 过夜，走去看高 131 米的 Devils Punchbowl Falls 瀑布，再开最后两小时回基督城。啄羊鹦鹉（kea）爱啃橡胶和包，东西别留在外面。"
+          ],
+          "tips": [
+            "冰川区住两晚",
+            "高潮时看 Punakaiki",
+            "靴子收好防啄羊鹦鹉"
+          ]
+        },
+        {
+          "heading": "用 KiwiCamping 规划环线",
+          "body": [
+            "把 13 晚营地加进 KiwiCamping 行程，App 会算出总路线，还能看每一站的天气。挪动某一晚，距离会跟着变。",
+            "每个营地半小时车程内再存一个备选，万一到了晚上首选已满就用得上。地点详情没信号也能打开。App 适用于 iPhone。"
+          ],
+          "tips": [
+            "每晚备一个后备",
+            "提前两天看预报"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "南岛两周够吗？",
+          "走一个环线够了。14 天能覆盖特卡波、库克山、瓦纳卡、米尔福德峡湾、冰川和亚瑟山口，还有两天机动。尼尔森、凯库拉和 Catlins 留到下次。"
+        ],
+        [
+          "南岛自驾一圈多少公里？",
+          "这条环线约 2,030 公里，开车约 30 小时。按每 100 公里 12 升算，房车大约用油 245 升。"
+        ],
+        [
+          "南岛露营两周要花多少钱？",
+          "两名成人 13 晚约 685 新西兰元，其中 6 晚住 DOC 营地，7 晚住假日公园。价格按 2027年初夏季普通日期计算。"
+        ],
+        [
+          "南岛自驾顺时针还是逆时针？",
+          "两个方向都行。先去 Aoraki/库克山，一开始天气稳、路好开，方便熟悉房车，西海岸放到最后。"
+        ]
+      ],
+      "sources": [
+        {
+          "label": "基于 OpenStreetMap 数据的 OSRM 路线计算（2026年12月28日）"
+        },
+        {
+          "label": "DOC：Aoraki/库克山国家公园"
+        },
+        {
+          "label": "DOC：米尔福德公路出行提示"
+        },
+        {
+          "label": "DOC：Devils Punchbowl 步道"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde"
+        },
+        {
+          "label": "NZTA Waka Kotahi：Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "new-zealand-three-week-campervan-route": {

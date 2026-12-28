@@ -379,7 +379,12 @@
     "doc-hut-cancellation-alerts-new-zealand": "Sementara menunggu katil kosong, <a>aplikasi KiwiCamping</a> menyenaraikan pondok dan tapak perkhemahan DOC yang boleh ditempah dan yang siapa cepat dia dapat berhampiran setiap Great Walk, lengkap dengan bayaran, jadi malam sandaran sedia untuk disimpan.",
     "rankers-vs-campermate": "Jika ulasan dan tempahan sudah diuruskan dan anda mahu tapak perkhemahan, pondok dan laluan DOC pada satu peta untuk dijadikan asas rancangan, <a>aplikasi KiwiCamping</a> boleh digunakan bersama mana-mana satunya.",
     "hipcamp-vs-campable": "Untuk tapak perkhemahan awam, pondok dan stesen pembuangan di antara malam-malam di ladang dan kebun anggur anda, <a>aplikasi KiwiCamping</a> meletakkannya pada satu peta dan dalam satu perjalanan bertarikh.",
-    "kiwi-camp-new-zealand": "Untuk malam-malam di antara tapak KiwiCamp, <a>aplikasi KiwiCamping</a> meletakkan tapak perkhemahan DOC, holiday park dan lokasi freedom camping pada satu peta, lengkap dengan yuran dan kemudahan setiap satunya."
+    "kiwi-camp-new-zealand": "Untuk malam-malam di antara tapak KiwiCamp, <a>aplikasi KiwiCamping</a> meletakkan tapak perkhemahan DOC, holiday park dan lokasi freedom camping pada satu peta, lengkap dengan yuran dan kemudahan setiap satunya.",
+    "west-coast-south-island-road-trip": "Hujan menentukan susunan tujuh hari ini, jadi semak ramalan cuaca di setiap tapak dalam <a>aplikasi KiwiCamping</a> sebelum bertolak.",
+    "south-island-two-week-road-trip": "Simpan tiga belas malam itu sebagai satu perjalanan dalam <a>aplikasi KiwiCamping</a> untuk melihat jarak dan cuaca antara hentian.",
+    "bay-of-islands-camping-week": "Lihat kem di pulau, taman percutian dan ramalan angin pada satu peta dalam <a>aplikasi KiwiCamping</a>.",
+    "arthurs-pass-camping-route": "Bandingkan enam kem mengikut yuran, kemudahan dan ramalan cuaca dalam <a>aplikasi KiwiCamping</a> sebelum hilang liputan.",
+    "christchurch-tekapo-aoraki-road-trip": "Semak belah Lake Pūkaki yang mana cerah dalam <a>aplikasi KiwiCamping</a>, kemudian pilih hari untuk gunung."
   },
   "pages": {
     "support": {
@@ -1031,99 +1036,178 @@
       "priceTable": null
     },
     "bay-of-islands-camping-week": {
-      "title": "Berkhemah di Bay of Islands: Seminggu dari Paihia ke Kerikeri",
-      "description": "Seminggu berkhemah di Teluk Kepulauan: feri pulau, teluk terlindung dan pekan bersejarah Paihia, Russell dan Kerikeri dari satu atau dua pangkalan.",
-      "region": "Teluk Islands",
-      "imageAlt": "Bot di teluk Bay of Islands yang tenang",
-      "intro": "Teluk Islands berfungsi paling baik dari dua pangkalan berbanding tujuh perkhemahan yang berbeza. Kekalkan kenderaan untuk beberapa hari, gunakan feri dan bot untuk air, kemudian bergerak ke utara untuk Kerikeri dan teluk yang lebih sunyi.",
+      "title": "Berkhemah di Bay of Islands: Pelan 7 Hari untuk 2027",
+      "description": "Seminggu berkhemah di Bay of Islands: tiga malam di Paihia, dua di Urupukapuka Island dan dua di utara Kerikeri, dengan yuran DOC, feri dan harga tiket Waitangi.",
+      "region": "Bay of Islands",
+      "imageAlt": "Bot di sebuah teluk kecil yang tenang di Bay of Islands",
+      "intro": "Tapak khemah terbaik di Bay of Islands terletak di sebuah pulau tanpa kereta. Bermalam tiga malam di taman percutian berhampiran Paihia, bawa khemah ke Urupukapuka Island untuk dua malam, kemudian akhiri dengan dua malam di tepi pantai utara Kerikeri. Jika menaiki campervan, langkau malam di pulau dan lawati pulau itu dengan feri pada siang hari.",
       "sections": [
         {
-          "heading": "Pilih asas pertama",
+          "heading": "Seminggu sepintas lalu",
           "body": [
-            "Paihia mengekalkan <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">barangan runcit</a> dan lawatan dalam jarak berjalan kaki, manakala Russell menawarkan suasana tepi air yang lebih kecil selepas pelawat harian pulang. Sahkan keadaan tempat letak kereta dan ketibaan lewat sebelum memilih antara kedua-duanya.",
-            "Gunakan pagi pertama untuk Waitangi dan berikan lebih banyak masa daripada yang disarankan oleh tajuk utama tarikan. Kawasan, muzium dan landskap menjelaskan jauh lebih banyak apabila lawatan tidak terdesak di antara berlepas bot."
+            "Anda memandu sangat sedikit, kira-kira 150 km sepanjang minggu dari Whangārei. Dari hari kedua hingga kelima, van boleh kekal diparkir sementara feri membawa anda.",
+            "Tukar hari kedua dan ketiga jika ramalan menunjukkan angin. Treaty Grounds sesuai untuk hari hujan atau berangin, tetapi bot tidak."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Masa memandu kereta tanpa berhenti, berdasarkan penghalaan OSRM pada data OpenStreetMap yang dikira pada 28 Disember 2026, dibundarkan.",
+            "head": [
+              "Hari",
+              "Pelan",
+              "Memandu",
+              "Bermalam"
+            ],
+            "rows": [
+              [
+                "1",
+                "Whangārei ke Paihia, singgah di Kawiti Caves",
+                "70 km, 1 jam 5 minit",
+                "Paihia"
+              ],
+              [
+                "2",
+                "Waitangi Treaty Grounds",
+                "3 km, 5 minit",
+                "Paihia"
+              ],
+              [
+                "3",
+                "Ke Russell dengan feri penumpang",
+                "0 km",
+                "Paihia"
+              ],
+              [
+                "4",
+                "Feri ke Urupukapuka Island",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "5",
+                "Jalan kaki dan berenang di pulau",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "6",
+                "Balik ke Paihia, kemudian Kerikeri dan Matauri Bay",
+                "59 km, 1 jam 10 minit",
+                "Matauri Bay"
+              ],
+              [
+                "7",
+                "Pantai-pantai ke Tauranga Bay",
+                "21 km, 40 minit",
+                "Tauranga Bay"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Biarkan bot menggantikan jalan",
+          "heading": "Tiga malam di Paihia",
           "body": [
-            "Pelayaran, kayak dan teksi air mendedahkan mengapa rantau ini adalah sebuah teluk dan bukannya barisan titik pandang. Semak cuaca laut dan keadaan pengendali, kemudian kemaskan pelindung matahari dan lapisan pakaian yang hangat walaupun pada pagi yang cerah.",
-            "Urupukapuka dan pulau-pulau lain mempunyai peraturan pemuliharaan yang melindungi hidupan liar. Peralatan bersih, bawa pulang sampah dan gunakan hanya tapak perkhemahan dan kemudahan yang dikenal pasti untuk penginapan semalam."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kerikeri dan teluk utara",
-          "body": [
-            "Pindah ke Kerikeri untuk makanan, kebun buah, tapak bersejarah dan akses yang lebih mudah ke Matauri Bay atau Whangaroa. Tempahan musim panas dan lalu lintas jalan tempatan boleh menyukarkan malam pantai secara spontan.",
-            "Biarkan satu hari tidak ditetapkan. Angin mungkin mengalihkan perjalanan bot, hujan mungkin menyukai berjalan-jalan di hutan, dan rancangan yang fleksibel memberikan bay terbaik dalam minggu itu untuk menjadi lawatan kedua."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Keluar ke air adalah intinya",
-          "body": [
-            "Teluk Kepulauan adalah destinasi marin dan seminggu yang dihabiskan sepenuhnya di darat akan terlepas kebanyakan daripadanya. Pilihan bermula daripada feri penumpang antara Paihia dan Russell, yang mengambil masa beberapa minit dan kos sedikit, sehingga pelayaran sehari penuh, lawatan lumba-lumba dan Hole in the Rock.",
-            "Tempah perjalanan yang bergantung pada cuaca pada awal penginapan anda berbanding lewat. Dengan cara itu, hari yang dibatalkan boleh dijadualkan semula dalam minggu itu dan bukannya menjadi perkara yang anda terlepas."
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">Perkhemahan bebas</a> diharamkan di Paihia, jadi tempah taman percutian di Paihia, Waitangi atau Haruru Falls. Untuk Januari, tempah taman sebelum menempah bot. Pada Februari, berhati-hati dengan Hari Waitangi pada 6 haribulan, apabila seluruh teluk penuh sesak.",
+            "Tinggalkan van di kem dan berjalan ke jeti. Semua yang di atas air bertolak dari situ: feri Russell, feri pulau, lawatan melihat ikan lumba-lumba dan kayak."
           ],
           "tips": [
-            "Tempah lawatan bot awal pada minggu itu",
-            "Feri Russell murah dan pantas",
-            "Biarkan sehari lebih untuk cuaca"
+            "Taman percutian, bukan tepi jalan",
+            "Berjalan ke jeti",
+            "Elak 6 Februari tanpa tempahan"
           ]
         },
         {
-          "heading": "Berkhemah di Pulau Urupukapuka",
+          "heading": "Dua malam di Urupukapuka Island",
           "body": [
-            "DOC mengendalikan tapak perkhemahan di Urupukapuka, boleh dicapai dengan teksi air dari Paihia atau Russell. Ia adalah pengalaman yang benar-benar berbeza daripada <a data-guide=\"holiday-parks-new-zealand-guide\">taman percutian</a> di tanah besar: tiada kenderaan, kemudahan terhad, dan anda perlu membawa segala-galanya masuk dan keluar termasuk sampah anda.",
-            "Tempah tapak dan bot bersama dan semak jadual pulang dengan teliti, kerana teksi terakhir tidak boleh dirunding. Bawa lebih banyak air daripada yang anda jangka perlukan, kerana bekalan di pulau itu terhad dan tidak dirawat."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waitangi berbaloi dengan bayaran masuk",
-          "body": [
-            "Tapak Perjanjian Waitangi adalah tapak yang paling penting dari segi sejarah di negara ini, dan lawatan berpandu serta persembahan budaya adalah apa yang menjadikan lawatan itu berkesan berbanding bangunan sahaja. Luangkan separuh hari, dan ambil pilihan berpandu berbanding menerokainya seorang diri.",
-            "Untuk gambaran yang lebih lengkap, padankannya dengan muzium Russell dan Christ Church, yang membawa kerosakan peluru musket dari pertempuran tahun 1845. Kedua-dua tapak ini bersama menjelaskan rantau tersebut jauh lebih baik daripada mana-mana tapak itu sendiri."
+            "DOC mempunyai tiga tapak khemah di pulau ini: Urupukapuka Bay dengan 55 tapak khemah, Cable Bay dengan 20 dan Sunset Bay dengan dua. Khemah sahaja, tidak lebih daripada empat orang setapak, dan tempahan wajib. Urupukapuka Bay dan Cable Bay berharga $18 bagi dewasa dan $9 bagi kanak-kanak, manakala Urupukapuka Bay naik kepada $20 dan $10 dari 26 Disember hingga 8 Februari.",
+            "Unggun api dan haiwan peliharaan tidak dibenarkan, dan tiada kedai selain kafe di Otehei Bay, jadi bawa makanan dalam bekas kedap. Feri dari Paihia beroperasi setiap hari pada puncak musim panas dan teksi air beroperasi sepanjang tahun. Tanya berapa banyak bagasi yang boleh dibawa. Urupukapuka Bay 15 minit berjalan kaki dari jeti Otehei Bay."
           ],
           "tips": [
-            "Ambil lawatan berpandu, bukan lawatan kendiri",
-            "Benarkan separuh hari di Waitangi",
-            "Pasangkan dengan Russell untuk konteks"
+            "Khemah sahaja, wajib tempah",
+            "Bawa semua makanan",
+            "Tanya had bagasi feri"
           ]
         },
         {
-          "heading": "Musim panas di sini benar-benar sibuk",
+          "heading": "Waitangi: apa yang anda dapat dengan tiket",
           "body": [
-            "Januari di Paihia dan Russell bermakna tapak perkhemahan penuh, lawatan bot ditempah, dan beratur untuk feri. Ia juga hangat, tenang dan tepat pada waktu air paling baik, jadi pertukaran itu nyata dan bukannya sehala.",
-            "Musim bahu pada November atau Mac memberikan anda garis pantai yang sama dengan ruang dan harga yang lebih rendah, walaupun airnya lebih sejuk dan sesetengah pengendali mengurangkan jadual mereka. Semak sama ada lawatan khusus yang anda mahu masih berjalan. Untuk malam paling sibuk dalam setahun, lihat panduan kami untuk <a data-guide=\"new-years-eve-summer-event-camping-new-zealand\">perkhemahan Malam Tahun Baru</a>."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Tempat menginap di sekitar bay",
-          "body": [
-            "Paihia mempunyai penginapan terbanyak dan feri ke Russell, menjadikannya pangkalan praktikal untuk seminggu tanpa bot. Ia juga yang paling sibuk dan bising, terutamanya pada bulan Januari. Russell lebih sunyi dan lebih menarik tetapi mempunyai lebih sedikit tapak perkhemahan dan segala-galanya berjalan mengikut jadual feri.",
-            "Kerikeri terletak di pedalaman dengan Stone Store dan Kemp House yang bersejarah, makanan yang enak dan tapak yang lebih murah, dan ia sesuai untuk beberapa malam jika anda mahu berehat daripada kawasan tepi air. Ia terletak kira-kira dua puluh minit dari Paihia.",
-            "Untuk sesuatu yang lebih sunyi lagi, kawasan perkhemahan di sekitar Matauri Bay dan Tauranga Bay di utara Bay of Islands memberikan anda garis pantai yang setanding dengan sebahagian kecil trafik, dan ia adalah jalan memotong yang mudah dalam perjalanan ke utara."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Pilihan hari hujan",
-          "body": [
-            "Northland menerima hujan lebat dan biasanya seminggu di sini akan merangkumi hari yang basah. Kawasan Tapak Perjanjian Waitangi, bangunan bersejarah Kerikeri dan gua cacing bercahaya Kawiti berhampiran Waiomio semuanya berfungsi tanpa mengira cuaca.",
-            "Perjalanan bot adalah perkara yang paling berkemungkinan dibatalkan, yang merupakan hujah untuk menempahnya awal pada minggu berbanding menyimpannya untuk hujung minggu."
+            "Sehingga 30 September 2027, tiket dewasa berharga $78 untuk pelawat luar negara dan $39 untuk penduduk New Zealand. Umur 13 hingga 17 bayar separuh, dan bawah 13 tahun percuma. Tiket merangkumi lawatan berpemandu, persembahan kebudayaan dan dua muzium, serta sah selama dua hari berturut-turut.",
+            "Gunakan kedua-dua hari. Pergi pada lewat pagi untuk lawatan dan persembahan, kemudian datang semula awal keesokan harinya untuk muzium dan kawasan sekitar ketika masih lengang."
           ],
           "tips": [
-            "Tempah lawatan bot awal pada minggu itu",
-            "Waitangi dan Kerikeri berfungsi dalam hujan"
+            "Sah dua hari berturut-turut",
+            "Bawah 13 tahun percuma",
+            "Bawa bukti anda penduduk"
+          ]
+        },
+        {
+          "heading": "Russell tanpa mengalihkan van",
+          "body": [
+            "Feri penumpang dari Paihia membawa anda terus ke tepi laut Russell, dan pekannya cukup kecil untuk diteroka berjalan kaki. Christ Church, Flagstaff Hill dan Long Beach sudah memenuhkan sehari.",
+            "Jika mahu berkhemah di sebelah sana, gunakan feri kereta dari Opua ke Okiato. Perjalanannya sepuluh minit. Tambang sehala, termasuk penumpang, ialah $19.80 untuk kenderaan di bawah 6 m, $33.80 untuk 6 hingga 8 m dan $41.10 untuk 8 hingga 10 m."
+          ],
+          "tips": [
+            "Feri penumpang untuk lawatan sehari",
+            "Feri kereta jika mahu bermalam"
+          ]
+        },
+        {
+          "heading": "Kerikeri dan pantai-pantai di utara",
+          "body": [
+            "Kerikeri mempunyai bangunan batu tertua di negara ini, Stone Store, sebuah air terjun dan pasar raya besar yang terakhir. Beli-belah di situ, kemudian pandu ke Matauri Bay. Tugu peringatan Rainbow Warrior berada di tanjung di atas pantai, dan pemandangan Cavalli Islands berbaloi didaki.",
+            "Matauri Bay dan Tauranga Bay masing-masing mempunyai <a data-guide=\"holiday-parks-new-zealand-guide\">taman percutian</a> betul-betul di atas pasir. Jalan terakhirnya sempit dan curam, jadi tiba pada waktu siang. Dari Tauranga Bay anda boleh meneruskan ke Cape Reinga atau berpatah balik ke selatan."
+          ],
+          "tips": [
+            "Beli-belah di Kerikeri",
+            "Tiba waktu siang"
+          ]
+        },
+        {
+          "heading": "Rancang minggu ini dalam KiwiCamping",
+          "body": [
+            "Buka kawasan teluk ini dalam KiwiCamping dan anda akan melihat <a data-guide=\"holiday-parks-new-zealand-guide\">taman percutian</a>, tapak DOC dan stesen pembuangan kumbahan sekali gus, dengan ramalan cuaca untuk setiap satu. Mudah untuk memilih antara hari di pulau dengan Waitangi.",
+            "Simpan tapak khemah di pulau dan sandaran di tanah besar sebelum menaiki bot, sekiranya angin menghentikan feri. Aplikasi ini untuk iPhone."
+          ],
+          "tips": [
+            "Pilih hari di pulau ikut angin",
+            "Simpan sandaran di tanah besar"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Bolehkah berkhemah di pulau di Bay of Islands?",
+          "Boleh. DOC mempunyai tiga tapak khemah di Urupukapuka Island, di Urupukapuka Bay, Cable Bay dan Sunset Bay. Anda mesti menempah dan membawa makanan sendiri."
+        ],
+        [
+          "Bolehkah membawa campervan ke Urupukapuka Island?",
+          "Tidak. Tiada feri kereta dan tapak khemahnya untuk khemah sahaja. Tinggalkan van di Paihia dan pergi untuk sehari atau bawa khemah."
+        ],
+        [
+          "Berapa hari diperlukan di Bay of Islands?",
+          "Tiga hari cukup untuk Waitangi, Russell dan satu lawatan bot. Seminggu menambah dua malam di Urupukapuka Island dan pantai-pantai di utara Kerikeri."
+        ],
+        [
+          "Berapa harga lawatan ke Waitangi Treaty Grounds?",
+          "Sehingga 30 September 2027, $78 untuk dewasa luar negara dan $39 untuk penduduk New Zealand. Kanak-kanak bawah 13 tahun percuma dan tiket sah dua hari berturut-turut."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Penghalaan OSRM pada data OpenStreetMap (dikira 28 Disember 2026)"
+        },
+        {
+          "label": "DOC: Urupukapuka Island"
+        },
+        {
+          "label": "Waitangi Treaty Grounds: tiket"
+        },
+        {
+          "label": "Northland Ferries: feri kenderaan Bay of Islands"
+        },
+        {
+          "label": "Far North District Council: perkhemahan bertanggungjawab"
+        }
+      ],
       "priceTable": null
     },
     "east-cape-road-trip": {
@@ -1614,195 +1698,480 @@
       "priceTable": null
     },
     "christchurch-tekapo-aoraki-road-trip": {
-      "title": "Christchurch ke Lake Tekapo dan Aoraki: perjalanan darat 5 hari",
-      "description": "Dataran Canterbury, tasik biru kehijauan dan cuaca pergunungan di laluan dalaman klasik.",
+      "title": "Road Trip Christchurch ke Mount Cook: Pelan Khemah 5 Hari 2027",
+      "description": "Lima hari dari Christchurch ke Tekapo, Aoraki Mount Cook dan Twizel: pemanduan harian, kem dari percuma hingga $86, jambatan baharu Hooker Valley dan caj parkir.",
       "region": "Mackenzie Country",
-      "imageAlt": "Jalan menuju Aoraki di sebelah Tasik Pūkaki",
-      "intro": "Lima hari biarkan Mackenzie Basin bernafas. Perjalanan paling mantap apabila Tekapo dan Aoraki masing-masing mendapat sehari penuh, dengan cuaca menentukan laluan mendaki dan tempat tontonan mana yang sesuai dalam jadual.",
+      "imageAlt": "Jalan menuju Aoraki di tepi Lake Pūkaki",
+      "intro": "Lima hari ialah tempoh yang sesuai untuk Tekapo dan Aoraki Mount Cook dari Christchurch. Anda memandu kira-kira 700 km keseluruhannya, bermalam empat malam dan mendapat dua peluang hari cerah untuk Hooker Valley. Kos berkhemah untuk dua orang bagi seluruh perjalanan ialah dari $144 hingga kira-kira $310, bergantung pada keperluan elektrik anda.",
       "sections": [
         {
-          "heading": "Lintasi Dataran Canterbury",
+          "heading": "Lima hari, empat malam",
           "body": [
-            "Beli makanan khas, bahan api dan peralatan di Christchurch, kemudian gunakan Geraldine untuk rehat pertama yang santai. Angin barat laut yang kuat boleh menjejaskan kenderaan berbadan tinggi walaupun sebelum gunung kelihatan.",
-            "Tasik Tekapo cepat penuh pada musim puncak. Tempah tempat persinggahan semalam yang sah berbanding mengandaikan kawasan tepi tasik yang kosong membenarkan perkhemahan, dan lindungi persekitaran langit gelap dengan mengekalkan cahaya rendah."
+            "Naik melalui Geraldine dan Fairlie, bermalam dua malam di kaki gunung, kemudian balik melalui Twizel. Jika ramalan hari kedua buruk, tukar dengan hari keempat. Awan sering berlegar di atas Aoraki ketika Tekapo disinari matahari.",
+            "Pemanduan pulang pada hari terakhir hampir empat jam dengan kereta, dan lebih lama dengan campervan. Jangan tempah penerbangan untuk petang itu."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Masa memandu kereta tanpa berhenti, berdasarkan penghalaan OSRM pada data OpenStreetMap yang dikira pada 28 Disember 2026, dibundarkan.",
+            "head": [
+              "Hari",
+              "Laluan",
+              "Jarak",
+              "Memandu",
+              "Bermalam"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Geraldine, Fairlie, Lake Tekapo",
+                "227 km",
+                "3 jam 5 minit",
+                "Tekapo"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Lake Pūkaki, Aoraki",
+                "107 km",
+                "1 jam 25 minit",
+                "White Horse Hill"
+              ],
+              [
+                "3",
+                "Hooker Valley dan Tasman Glacier",
+                "20 km",
+                "30 minit",
+                "White Horse Hill"
+              ],
+              [
+                "4",
+                "Aoraki, Twizel, Lake Ruataniwha",
+                "66 km",
+                "55 minit",
+                "Twizel"
+              ],
+              [
+                "5",
+                "Twizel, Lake Tekapo, Christchurch",
+                "283 km",
+                "3 jam 50 minit",
+                "Rumah"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Tekapo ke Aoraki",
+          "heading": "Kem di sepanjang laluan dan harganya",
           "body": [
-            "Ikuti Tasik Pūkaki ke utara sahaja selepas menyemak amaran jalan dan taman Aoraki. Pemandangan menggalakkan pemberhentian kerap, tetapi gunakan tempat letak kereta yang disediakan dan pastikan laluan lalu lintas sentiasa lapang.",
-            "Cuaca Aoraki berubah dengan pantas dan laluan popular boleh ditutup kerana risiko angin, salji atau banjir. Mulakan awal, bawa pakaian berlapis dan pilih laluan lembah yang pendek apabila ramalan pergunanya berubah."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Twizel dan kepulangan",
-          "body": [
-            "Twizel menyediakan <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">bahan api</a>, barangan runcit dan alternatif yang terlindung berbanding lembah atas yang terdedah. Ia juga tempat yang bijak untuk menambah malam pemulihan selepas mendaki jauh.",
-            "Pulang melalui Fairlie atau terus ke Wānaka hanya dengan <a data-guide=\"new-zealand-driving-day-planner\">hari pemanduan</a> yang realistik. Pemandangan tidak menjadikan keletihan, angin rentang atau masa pemulangan sewa kurang nyata."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mackenzie ialah rizab langit gelap",
-          "body": [
-            "Aoraki Mackenzie International Dark Sky Reserve meliputi Tekapo, Twizel dan kawasan Aoraki, dan langit malam di sini adalah antara yang terbaik yang boleh diakses di mana-mana. Pencahayaan dihadkan di seluruh rizab, itulah sebabnya bintang-bintang begitu cantik.",
-            "Gunakan lampu suluh merah, pastikan lampu hadapan kenderaan terpadam jika boleh, dan berikan mata anda dua puluh minit untuk menyesuaikan diri dengan betul. Skrin telefon pada kecerahan penuh akan membatalkan perkara itu untuk semua orang di sekeliling anda."
+            "White Horse Hill ialah kem yang patut jadi teras perjalanan anda, kerana Hooker Valley Track bermula di tapak khemah itu. Ia mesti ditempah dan sering penuh, terutamanya dari Krismas hingga pertengahan Februari. Tiada elektrik, dan unggun api serta anjing dilarang sepanjang tahun.",
+            "Jika penuh, Glentanner terletak 20 minit ke bawah lembah dengan elektrik dan pancuran mandi. <a data-guide=\"freedom-camping-new-zealand-guide\">Perkhemahan bebas</a> diharamkan di pekan Tekapo."
           ],
           "tips": [
-            "Gunakan lampu suluh merah pada waktu malam",
-            "Dua puluh minit untuk mata menyesuaikan diri",
-            "Pencahayaan dihadkan atas sebab tertentu"
+            "Tempah White Horse Hill dahulu",
+            "Glentanner sebagai sandaran",
+            "Lake Poaka untuk jimat"
+          ],
+          "table": {
+            "caption": "Harga untuk dua orang dewasa semalam. Taman percutian: halaman tempahan untuk Januari 2027, atau kadar permulaan, dibaca pada Disember 2026. DOC: yuran dewasa, dibaca pada 28 Disember 2026.",
+            "head": [
+              "Kem",
+              "Tanpa elektrik",
+              "Berelektrik",
+              "Anjing"
+            ],
+            "rows": [
+              [
+                "Lakes Edge, Tekapo",
+                "Dari $64",
+                "Dari $76",
+                "Tanya taman"
+              ],
+              [
+                "White Horse Hill, Aoraki (DOC)",
+                "$40",
+                "Tiada",
+                "Tidak"
+              ],
+              [
+                "Glentanner, Lake Pūkaki",
+                "Dari $74",
+                "Dari $86",
+                "Tanya taman"
+              ],
+              [
+                "Twizel Holiday Park",
+                "$50",
+                "$60",
+                "Tanya taman"
+              ],
+              [
+                "Lake Ruataniwha, Twizel",
+                "Dari $48",
+                "$55",
+                "Ya"
+              ],
+              [
+                "Lake Middleton, Ōhau (DOC)",
+                "$20",
+                "Tiada",
+                "Dengan tali"
+              ],
+              [
+                "Lake Poaka, Twizel (DOC)",
+                "Percuma",
+                "Tiada",
+                "Tidak"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hooker Valley Track dan jambatan baharunya",
+          "body": [
+            "Jambatan gantung sepanjang 189 m dibuka pada Julai 2026 menggantikan jambatan kedua yang lama. DOC menyebutnya yang terpanjang di New Zealand, dan seluruh denai ke Hooker Lake kini dibuka semula. Peruntukkan kira-kira tiga jam untuk 10 km pergi balik di tanah yang hampir rata.",
+            "Ini laluan paling sibuk di taman itu dari November hingga April. Mula sebelum pukul sembilan atau selepas pukul empat. Jika kesuntukan masa, patah balik di jambatan pertama, 15 minit dari tempat letak kereta."
+          ],
+          "tips": [
+            "Jambatan pertama: 15 minit",
+            "Jambatan kedua: 45 minit",
+            "Hooker Lake: 1 jam 30 minit"
           ]
         },
         {
-          "heading": "Tekapo cantik dan sangat sibuk",
+          "heading": "Kos parkir sekarang",
           "body": [
-            "Gereja Good Shepherd adalah salah satu bangunan yang paling banyak difoto di negara ini dan lalu lintas kereta mencerminkan perkara itu. Pagi awal dan lewat malam adalah satu-satunya masa ia terasa seperti di dalam gambar-gambar tersebut.",
-            "Ia juga sebuah gereja yang aktif dan bukannya monumen, dan perkhidmatan lebih diutamakan berbanding fotografi. Lupinus di sepanjang tebing tasik, secara kebetulan, adalah rumpai invasif dan bukannya ciri asli, walaupun ia kelihatan cantik pada bulan November."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "cuaca Aoraki dan Hooker Valley",
-          "body": [
-            "Hookah Valley Track adalah laluan berjalan pendek yang menonjol di taman: tiga jam pergi balik, kebanyakannya rata, tiga jambatan ayun dan tasik glasier di hujungnya dengan gunung di atasnya. Ia boleh dicapai oleh kebanyakan orang dan berbaloi untuk dilawati pada waktu awal pagi.",
-            "Cuaca di kampung tidak seperti cuaca di lembah, dan angin bertiup kencang melalui kawasan itu. Ambil lapisan kalis angin walaupun pada hari yang panas, dan semak ramalan cuaca di pusat pelawat berbanding bergantung pada ramalan cuaca bandar dari Twizel."
+            "Tempat letak kereta White Horse Hill mengenakan $2.50 bagi setiap setengah jam atau $25 sehari, kad sahaja, dengan 20 minit percuma. Pekhemah meletak kereta di kawasan tapak khemah dan tidak perlu membayar. Tempat letak kereta Tasman Glacier mengenakan $2.50 bagi setiap setengah jam atau $20 sehari sejak 14 Disember 2026.",
+            "Dari situ, ada lebih 300 anak tangga dan kira-kira 15 minit ke pemandangan ais dan tasiknya. Jika berkhemah di White Horse Hill, inilah satu-satunya parkir yang perlu anda bayar."
           ],
           "tips": [
-            "Hooker Valley adalah tiga jam pergi balik",
-            "Angin bertiup kencang melalui lembah",
-            "Semak ramalan di pusat pelawat"
+            "Kad bank, tiada tunai",
+            "Pekhemah parkir percuma di tapak"
           ]
         },
         {
-          "heading": "Penginapan adalah terhad dan habis ditempah",
+          "heading": "Minyak, makanan dan angin",
           "body": [
-            "Kampung Aoraki mempunyai bilangan katil yang terhad dan <a data-guide=\"doc-campsites-new-zealand-guide\">tapaks perkhemahan DOC</a> di White Horse Hill penuh setiap hari pada musim panas. Twizel dan Lake Pukaki mempunyai lebih banyak pilihan dan berada dalam jarak pemanduan yang munasabah, menjadikannya pangkalan praktikal untuk kebanyakan pengembara.",
-            "Tempah lebih awal pada musim panas tanpa pengecualian, dan ambil perhatian bahawa tiada pasar raya di kampung. Isi semula bekalan di Twizel atau Fairlie sebelum mendaki lembah."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Geraldine, Fairlie dan pendekatan",
-          "body": [
-            "Laluan darat melalui Geraldine dan Fairlie adalah pendekatan standard dan kedua-dua pekan itu berbaloi untuk singgah mendapatkan bekalan, dengan Fairlie menjadi tempat mengisi semula bekalan terakhir yang praktikal sebelum Tekapo. Pendakian merentasi Burkes Pass menandakan peralihan ke Mackenzie dan perubahan landskap adalah mendadak.",
-            "Pemandangan Tasik Pukaki di jalan menuju Aoraki memberikan pemandangan klasik ke atas tasik menuju gunung, dan warnanya benar-benar tidak semula seperti yang ditunjukkan dalam gambar, disebabkan oleh tepung glasier yang terampai. Pagi awal adalah yang paling tenang dan pantulan adalah yang terbaik sebelum angin bertiup.",
-            "Jalan ke perkampungan Aoraki adalah jalan buntu, 55 kilometer setiap hala dari lebuh raya. Pertimbangkan perjalanan pulang dalam hari tersebut berbanding menganggapnya sebagai persinggahan di tengah perjalanan, kerana tiada laluan terus."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kolam panas dan pilihan hari basah",
-          "body": [
-            "Tekapo Springs dan kolam-kolam di Omarama memberikan anda sesuatu untuk dilakukan apabila cuaca menjadi buruk, yang di Mackenzie ia berlaku tanpa amaran. Kedua-duanya berada dalam jangkauan mudah dari laluan utama.",
-            "Lawatan ke observatori Mount John bergantung pada cuaca dan cepat penuh. Jika ramalan cuaca cerah pada malam pertama anda, ambil ia pada waktu itu berbanding menyimpannya."
+            "Isi minyak di Tekapo atau Twizel. Tiada stesen minyak di Aoraki Mount Cook Village, hanya sebuah kedai kecil. Fairlie dan Geraldine sesuai untuk makan tengah hari dan pai semasa naik.",
+            "Bahaya utama di sini ialah angin barat laut yang kencang. Ia boleh bertiup deras di sepanjang Lake Pūkaki walaupun langit cerah, jadi gulung kanopi van sebelum tidur dan pegang pintu semasa membukanya. Pada musim sejuk, jangkakan ais di State Highway 80 pada waktu pagi."
           ],
           "tips": [
-            "Ambil malam yang cerah apabila anda mendapatkannya",
-            "Kolam panas menampung hari cuaca buruk"
+            "Isi minyak di Tekapo atau Twizel",
+            "Gulung kanopi waktu malam"
+          ]
+        },
+        {
+          "heading": "Dua malam cerah penuh bintang",
+          "body": [
+            "Tekapo, Twizel dan Aoraki berada dalam rizab langit gelap. Langit paling gelap sekitar anak bulan, dan White Horse Hill lebih baik daripada Tekapo untuk ini, kerana tiada pekan di sebelah anda.",
+            "Musim sejuk mempunyai malam yang lebih panjang dan lebih sejuk: purata suhu terendah Twizel ialah -3 °C pada Julai, berbanding 9 °C pada Januari. Bawa beg tidur yang hangat walaupun pada musim panas."
+          ],
+          "tips": [
+            "Rancang ikut anak bulan",
+            "Lampu suluh merah, bukan putih"
+          ]
+        },
+        {
+          "heading": "Rancang lima hari ini dalam KiwiCamping",
+          "body": [
+            "Masukkan White Horse Hill, Glentanner dan Twizel ke dalam perjalanan di KiwiCamping dan bandingkan ramalan cuaca setiap satu. Daripada situ anda tahu hari mana untuk gunung.",
+            "Aplikasi ini juga menyimpan yuran dan kemudahan supaya boleh dibaca ketika liputan terputus di sepanjang Lake Pūkaki. Ia untuk iPhone."
+          ],
+          "tips": [
+            "Banding ramalan, kemudian pilih hari",
+            "Simpan Glentanner sebagai sandaran"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Berapa hari diperlukan untuk Tekapo dan Mount Cook?",
+          "Lima hari dari Christchurch adalah selesa, dengan satu malam di Tekapo, dua di Aoraki dan satu di Twizel. Tiga hari memadai jika anda menggugurkan Twizel dan malam kedua di gunung."
+        ],
+        [
+          "Bolehkah berkhemah di Mount Cook?",
+          "Boleh, di White Horse Hill Campsite milik DOC, tempat Hooker Valley Track bermula. Bayarannya $20 seorang dewasa dan $10 seorang kanak-kanak, dan anda mesti menempah."
+        ],
+        [
+          "Adakah Hooker Valley Track dibuka?",
+          "Ya. Seluruh denai ke Hooker Lake dibuka semula dengan jambatan baharu 189 m pada Julai 2026. Semak makluman DOC sebelum pergi, kerana angin dan salji boleh menutupnya."
+        ],
+        [
+          "Perlukah membayar parkir di Mount Cook?",
+          "Ya, di White Horse Hill bayarannya $2.50 bagi setiap setengah jam atau $25 sehari, dengan 20 minit percuma. Pekhemah yang sudah menempah boleh parkir di tapak khemah tanpa membayar."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Penghalaan OSRM pada data OpenStreetMap (dikira 28 Disember 2026)"
+        },
+        {
+          "label": "DOC: Hooker Valley Track"
+        },
+        {
+          "label": "DOC: White Horse Hill Campground"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapo"
+        },
+        {
+          "label": "Glentanner Park Centre"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Mackenzie District Council: perkhemahan"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "west-coast-south-island-road-trip": {
-      "title": "Perjalanan perkhemahan di Pantai Barat Pulau Selatan",
-      "description": "Hutan hujan, batu kapur, glasier dan Laut Tasman dari Westport ke Haast.",
+      "title": "Road Trip West Coast, Pulau Selatan: Pelan Khemah 7 Hari 2027",
+      "description": "Road trip 7 hari di West Coast dari Westport ke Wānaka: masa memandu harian, tapak khemah DOC dan yuran, jalan kaki glasier, jarak tanpa minyak dan pelan hari hujan.",
       "region": "West Coast",
-      "imageAlt": "Hutan hujan bertemu Laut Tasman di Pantai Barat",
-      "intro": "Pantai Barat adalah satu perjalanan melalui cuaca berbanding senarai semak pemandangan. Enam atau tujuh hari memberi ruang kepada hujan untuk bergerak, menghalang lembah glasier daripada menjadi persinggahan yang tergesa-gesa dan meletakkan setiap bahagian yang panjang di dalam waktu siang.",
+      "imageAlt": "Hutan hujan bertemu Laut Tasman di West Coast",
+      "intro": "Perjalanan dari Westport ke Wānaka menyusuri West Coast adalah kira-kira 560 km dengan kurang daripada lapan jam memandu, jadi dalam seminggu sebahagian besar setiap hari boleh digunakan untuk berjalan kaki. Pelan di bawah mengehadkan setiap pemanduan kepada kurang dua setengah jam, memperuntukkan dua malam di tasik berhampiran Hokitika dan satu hari simpanan di kawasan glasier, kerana hujan pasti akan mengambil satu hari.",
       "sections": [
         {
-          "heading": "Westport ke Hokitika",
+          "heading": "Tujuh hari sepintas lalu",
           "body": [
-            "Semak Buller Gorge dan lebuh raya pantai sebelum bertolak, kemudian berhenti di Punakaiki mengikut air pasang dan ombak berbanding minit yang ditetapkan. Lubang ombak adalah ciri semula jadi, bukan persembahan yang dijadualkan.",
-            "Hokitika adalah tempat <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">bekalan semula</a> yang kukuh yang pertama dan tempat yang baik untuk mengeringkan kelengkapan. Beli pounamu hanya daripada penjual tempat yang bereputasi dan perlakukan cerita budaya dengan lebih berhati daripada label cenderamata."
+            "Mulakan di Westport jika anda datang dari Nelson atau Picton. Dari Christchurch, rentasi Arthur's Pass dan sertai pelan ini di Hokitika pada hari kedua. Pelan ini juga boleh diikuti secara terbalik dari Wānaka.",
+            "Bahagian paling panjang ialah hari keenam, dari Fox Glacier merentasi Haast River ke Pleasant Flat. Kemudahan di sini paling sedikit, jadi mulakan awal dengan tangki penuh."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Masa memandu kereta tanpa berhenti, berdasarkan penghalaan OSRM pada data OpenStreetMap yang dikira pada 28 Disember 2026, dibundarkan. Peruntukkan masa lebih jika menaiki campervan.",
+            "head": [
+              "Hari",
+              "Laluan",
+              "Jarak",
+              "Memandu",
+              "Bermalam"
+            ],
+            "rows": [
+              [
+                "1",
+                "Westport, Punakaiki, Greymouth",
+                "101 km",
+                "1 jam 20 minit",
+                "Greymouth"
+              ],
+              [
+                "2",
+                "Greymouth, Hokitika, Lake Māhinapua",
+                "50 km",
+                "45 minit",
+                "Lake Māhinapua"
+              ],
+              [
+                "3",
+                "Hokitika Gorge dan Lake Kaniere",
+                "116 km",
+                "1 jam 50 minit",
+                "Lake Māhinapua"
+              ],
+              [
+                "4",
+                "Lake Māhinapua, Franz Josef",
+                "124 km",
+                "1 jam 40 minit",
+                "Otto/MacDonalds"
+              ],
+              [
+                "5",
+                "Franz Josef, Fox Glacier, Lake Matheson",
+                "47 km",
+                "50 minit",
+                "Fox Glacier"
+              ],
+              [
+                "6",
+                "Fox Glacier, Haast, Pleasant Flat",
+                "168 km",
+                "2 jam 10 minit",
+                "Pleasant Flat"
+              ],
+              [
+                "7",
+                "Pleasant Flat, Blue Pools, Wānaka",
+                "97 km",
+                "1 jam 20 minit",
+                "Wānaka"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Negeri glasier",
+          "heading": "Tempat berkhemah dan kosnya",
           "body": [
-            "Franz Josef dan Fox menawarkan berjalan-jalan di lembah, penerbangan bergantung pada cuaca dan penginapan cuti yang sibuk. Akses glasier semasa mengikut laluan bertanda dan penutupan; gambar lama tidak menunjukkan di mana pelawat boleh berdiri dengan selamat hari ini.",
-            "Kekalkan satu tingkap aktiviti yang tidak ditempah kerana awan dan hujan bergerak dengan pantas. Hari yang basah masih sesuai untuk berjalan di hutan, kolam panas atau memandu perlahan, tetapi jangan pernah melintasi halangan untuk pemandangan yang lebih jelas."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Haast dan laluan keluar alpine",
-          "body": [
-            "Jalan ke selatan merangkumi jambatan sempit, air terjun dan kawasan nyamuk pasir. Bawa semburan penghalau serangga, tutup skrin awal dan gunakan tempat berhenti yang ditetapkan berbanding berhenti di selekoh.",
-            "Sebelum melintasi Haast Pass, semak salji, gelinciran dan penutupan. Isi minyak di Haast atau Fox dan sampai ke Wānaka sebelum gelap, kerana selekoh terakhir di tepi tasik memerlukan perhatian penuh."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Hujan adalah keadaan, bukan pengecualian",
-          "body": [
-            "Bahagian Pantai Barat menerima lebih lima meter hujan setahun, dan Fox serta Franz Josef terletak di antara kawasan paling basah di negara yang berpenghuni. Perjalanan yang dirancang untuk mengelakkan hujan di sini akan gagal; perjalanan yang dirancang untuk mengembara di dalamnya berjalan dengan baik.",
-            "Pek dengan betul: selongsong yang benar-benar kalis air, beg kering untuk segala yang penting, stoking ganti, dan tempat di dalam kenderaan untuk mengeringkan barang. Ganjaran adalah tapak perkhemahan yang hampir kosong dan hutan hujan yang kelihatan seperti itu kerana cuaca."
+            "<a data-guide=\"doc-campsites-new-zealand-guide\">Tapak khemah DOC</a> menjadi tunjang laluan ini. Ada tandas tetapi tiada elektrik, jadi rancang bermalam di taman percutian di Greymouth atau di kawasan glasier untuk mandi dan mengecas. Otto/MacDonalds dan Lake Paringa mesti ditempah, dan kedua-duanya kecil.",
+            "Gillespies Beach, berhampiran Fox Glacier, mempunyai lapan tapak dan jalan masuk yang menurut DOC tidak sesuai untuk campervan atau karavan. Bawa khemah dan kereta, atau bermalam di kampung."
           ],
           "tips": [
-            "Rancang untuk melancong dalam hujan, jangan elak ia",
-            "Beg kalis air untuk apa sahaja yang penting",
-            "Tapak perkhemahan yang kosong adalah ganjaran"
+            "Tempah Otto/MacDonalds dahulu",
+            "Satu malam berelektrik di pertengahan",
+            "Gillespies Beach untuk khemah"
+          ],
+          "table": {
+            "caption": "Yuran DOC seorang semalam, dibaca pada 28 Disember 2026, dari utara ke selatan.",
+            "head": [
+              "Tapak khemah",
+              "Dewasa",
+              "Kanak-kanak",
+              "Bil. tapak"
+            ],
+            "rows": [
+              [
+                "Lyell, Buller Gorge",
+                "$18",
+                "$9",
+                "18"
+              ],
+              [
+                "Lake Māhinapua",
+                "$18",
+                "$9",
+                "100"
+              ],
+              [
+                "Hans Bay, Lake Kaniere",
+                "$15",
+                "$7.50",
+                "40"
+              ],
+              [
+                "Lake Ianthe",
+                "$10",
+                "$5",
+                "12"
+              ],
+              [
+                "Otto/MacDonalds",
+                "$18",
+                "$9",
+                "20"
+              ],
+              [
+                "Gillespies Beach",
+                "$18 hingga $20",
+                "$9 hingga $10",
+                "8"
+              ],
+              [
+                "Lake Paringa",
+                "$18",
+                "$9",
+                "12"
+              ],
+              [
+                "Pleasant Flat",
+                "$15",
+                "$7.50",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Punakaiki: air pasang, alun dan parkir berbayar",
+          "body": [
+            "Lubang sembur di Pancake Rocks memerlukan air pasang dan alun dari barat. Semak waktu air pasang di Westport dan ambil kira pemanduan 45 minit ke sana. Ketika air surut dan laut tenang, batu-batu itu tetap berbaloi dikunjungi, tetapi tiada semburan.",
+            "DOC kini mengenakan bayaran di tempat letak kereta: $2.50 bagi setiap setengah jam atau $20 sehari, kad sahaja, dengan sepuluh minit pertama percuma. Punakaiki tiada stesen minyak, jadi isi penuh di Westport atau Greymouth."
+          ],
+          "tips": [
+            "Tiba ketika air pasang",
+            "Bawa kad bank untuk parkir",
+            "Tiada minyak di Punakaiki"
           ]
         },
         {
-          "heading": "Nyamuk pasir itu bukan satu pengada-ngada",
+          "heading": "Kawasan glasier, bukan seperti foto lama",
           "body": [
-            "<a data-guide=\"sandflies-new-zealand-camping\">Sandflies</a> Pantai Barat tidak henti-henti pada waktu subuh dan senja, berhampiran air, dan dalam keadaan tenang. Ia akan mencari sebarang celah dalam jaring khemah dan gigitan itu gatal selama berhari-hari. Faktor tunggal ini merosakkan lebih banyak perjalanan ke Pantai Barat berbanding hujan.",
-            "Bawa semburan penghalau yang kuat dan sapukan sebelum anda keluar dari kenderaan berbanding selepas itu. Tutup buku lali dan pergelangan tangan pada waktu malam, periksa jaring khemah sebelum anda pulang, dan bungkusan krim antihistamin kerana anda akan memerlukannya."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Gletser telah berundur jauh",
-          "body": [
-            "Franz Josef dan Fox tidak lagi mempunyai akses ke ais dari dasar lembah, dan muka terminal jauh melebihi tempat laluan berjalan berakhir. Laluan berjalan di lembah masih berbaloi untuk dilakukan, tetapi satu-satunya cara untuk naik ke ais adalah dengan helikopter, yang mahal dan bergantung pada cuaca.",
-            "Tempah heli-hike pada awal penginapan anda supaya pembatalan cuaca boleh dijadualkan semula. Jika ia tidak berjalan, berjalan di lembah Franz Josef dan pemandangan glasier Fox masih memberikan anda gambaran skala, dan berjalan di tasik Matheson dikatakan pengalaman yang lebih baik."
+            "Kedua-dua glasier telah mengecut jauh ke dalam lembah. Laluan jalan kaki Franz Josef berakhir di tempat tinjau di lembah, kerana sungai telah memutuskan laluan selepasnya, dan jalannya boleh ditutup selepas hujan lebat. Satu-satunya cara naik ke atas ais ialah dengan helikopter.",
+            "Tempah penerbangan untuk pagi pertama, supaya jika dibatalkan boleh dialihkan ke hari berikutnya. Jika awan menang, berjalanlah mengelilingi Lake Matheson: 1 jam 30 minit untuk pusingan 4.4 km, paling cantik waktu subuh atau senja. Tempat letak kereta Franz Josef mengenakan caj yang sama seperti Punakaiki."
           ],
           "tips": [
-            "Tiada lagi akses ais di dasar lembah",
-            "Heli-hikes sering dibatalkan kerana cuaca",
-            "Tasik Matheson adalah alternatif yang boleh dipercayai"
+            "Terbang pada pagi pertama",
+            "Lake Matheson waktu subuh",
+            "Pastikan jalan dibuka"
           ]
         },
         {
-          "heading": "Bahan api, makanan dan jurang Haast",
+          "heading": "Hujan, sungai dan lalat pasir",
           "body": [
-            "Pesisir pantai mempunyai jarak yang panjang antara perkhidmatan, dan bahagian dari Fox melalui Haast ke Wānaka adalah bahagian yang perlu dirancang. Isi minyak sebelum Haast, bawa makanan, dan jangkakan <a data-guide=\"kiwicamping-offline-data-guide\">tiada liputan</a> sepanjang sebahagian daripadanya.",
-            "Punakaiki, Hokitika dan Greymouth semuanya mempunyai bekalan dan berbaloi untuk singgah. Batu panek adalah yang terbaik semasa air pasang dengan ombak yang menghempas, yang berbaloi untuk diperiksa berbanding tiba semasa air surut pada hari yang tenang."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Punakaiki, Hokitika dan perhentian di antaranya",
-          "body": [
-            "Batu Pancake di Punakaiki paling cantik semasa air pasang tinggi dengan ombak barat yang menghempas, apabila lubang hembusan berfungsi. Pada air surut pada hari yang tenang, ia masih menarik tetapi kurang dramatik, jadi semak air pasang sebelum membuat keputusan bila hendak berhenti.",
-            "Hokitika Gorge, kira-kira separuh jam ke pedalaman dari pekan itu, mempunyai air berwarna biru kehijauan yang kelihatan seperti diubah dalam gambar dan sebenarnya tidak. Ia adalah berjalan kaki yang singkat dan mudah serta salah satu tempat persinggahan yang berbaloi di pantai.",
-            "Antara pekan-pekan itu, pantai mempunyai deretan tapak DOC dan lagun yang menawarkan pemberhentian yang tidak dirancang. Tasik Mahinapua, Tasik Ianthe dan Ship Creek semuanya mempunyai laluan berjalan yang pendek dan jauh lebih sunyi berbanding perkampungan glasier."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Ikan putih, batu hijau dan peraturan tempatan",
-          "body": [
-            "Musim ikan putih bermula pada musim bunga dengan peraturan ketat mengenai kaedah dan lokasi, dan ia diambil dengan sangat serius secara tempatan. Pounamu dimiliki secara sah oleh Ngai Tahu dan mengambil batu hijau daripada sungai dan pantai tidak dibenarkan.",
-            "Beli pounamu daripada pemahat berlesen sebaliknya, yang menyokong masyarakatnya dan memberikan anda potongan yang lebih baik daripada batu sungai."
+            "Kampung-kampung glasier menerima beberapa meter hujan setahun. Hujannya lebat, kemudian cerah. Simpan satu beg kalis air untuk peralatan tidur, berkhemah di tempat lebih tinggi daripada anak sungai dan bukan di tepinya, dan kosongkan satu hari sebelum penerbangan pulang.",
+            "<a data-guide=\"sandflies-new-zealand-camping\">Lalat pasir</a> menggigit pada waktu siang berhampiran air, dan angin atau gelap menghentikannya. Sapu penghalau serangga sebelum membuka pintu. Selepas hujan lebat, tanah runtuh boleh menutup State Highway 6 tanpa jalan pintas, jadi baca Journey Planner NZTA setiap pagi."
           ],
           "tips": [
-            "Jangan ambil greenstone dari sungai",
-            "Beli pounamu daripada pemahat berlesen"
+            "Satu beg kalis air untuk tilam",
+            "Sapu penghalau sebelum keluar",
+            "Semak laporan jalan setiap pagi"
+          ]
+        },
+        {
+          "heading": "Dari Haast Pass ke Wānaka",
+          "body": [
+            "Isi minyak di Fox Glacier atau Haast. Liputan telefon tidak menentu antara kedua-duanya dan hilang di sebahagian besar laluan pergunungan. Pleasant Flat ialah hentian yang kemas di tengah lintasan, dengan gunung di kedua-dua belah dan Wānaka kurang satu setengah jam perjalanan.",
+            "Pada hari terakhir, laluan Blue Pools sudah dibuka semula: kira-kira 30 minit sehala ke jambatan, 10 km di utara Makarora. Air bertukar keruh selepas hujan lebat. DOC merancang untuk mula mengenakan bayaran parkir di situ pada Januari 2027."
+          ],
+          "tips": [
+            "Penuhkan tangki sebelum Haast",
+            "Rentasi laluan pada waktu siang",
+            "Blue Pools ketika cuaca kering"
+          ]
+        },
+        {
+          "heading": "Rancang West Coast dalam KiwiCamping",
+          "body": [
+            "Masukkan tujuh malam itu ke dalam perjalanan di KiwiCamping sebelum meninggalkan Westport atau Christchurch. Aplikasi ini menunjukkan jarak antara hentian dan ramalan cuaca di setiap tapak, supaya anda tahu sama ada perlu menukar hari glasier dengan hari tasik.",
+            "Butiran tempat masih boleh dibaca tanpa liputan, dan di jalan ini anda akan kerap tiada liputan. Aplikasi ini untuk iPhone."
+          ],
+          "tips": [
+            "Tukar hari ikut ramalan cuaca",
+            "Simpan sandaran berelektrik"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Berapa hari diperlukan untuk West Coast di Pulau Selatan?",
+          "Tujuh hari dari Westport ke Wānaka adalah selesa, dengan dua malam berhampiran Hokitika dan dua di kawasan glasier. Minimum empat hari jika anda melangkau Westport dan bermula di Hokitika."
+        ],
+        [
+          "Berapa lama memandu dari Westport ke Wānaka?",
+          "Kira-kira 560 km dan 7.5 jam memandu tanpa berhenti, di State Highway 6 melalui Greymouth, Hokitika, Franz Josef, Fox Glacier dan Haast."
+        ],
+        [
+          "Bolehkah berjalan kaki ke Franz Josef Glacier?",
+          "Anda boleh berjalan ke tempat tinjau di lembah, bukan sampai ke ais. Sungai telah memutuskan denai di bahagian atas, dan satu-satunya cara ke atas glasier ialah dengan helikopter."
+        ],
+        [
+          "Bilakah masa terbaik untuk road trip di West Coast?",
+          "Februari hingga April dan pertengahan musim sejuk biasanya mempunyai tempoh kering paling panjang. Jangkakan hujan pada bila-bila bulan dan simpan satu hari lebih."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Penghalaan OSRM pada data OpenStreetMap (dikira 28 Disember 2026)"
+        },
+        {
+          "label": "DOC: Punakaiki Pancake Rocks and Blowholes"
+        },
+        {
+          "label": "DOC: Westland Tai Poutini National Park"
+        },
+        {
+          "label": "DOC: Mount Aspiring National Park"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "queenstown-glenorchy-camping": {
@@ -2296,99 +2665,234 @@
       "priceTable": null
     },
     "arthurs-pass-camping-route": {
-      "title": "Laluan Perkhemahan Arthur's Pass: Christchurch ke Pantai Barat",
-      "description": "Memandu dari Christchurch ke Pantai Barat melalui Arthur's Pass: sungai berjalin, berjalan di pergunungan, tempat berkhemah di sepanjang jalan, dan apa yang dituntut oleh jalan laluan tersebut.",
+      "title": "Berkhemah di Arthur's Pass 2027: Laluan 3 Hari & Tapak DOC",
+      "description": "Merentasi Arthur's Pass dalam tiga hari: enam tapak khemah DOC dan yuran, jalan kaki pendek terbaik, parkir berbayar, burung kea, memandu musim sejuk dan hal anjing.",
       "region": "Canterbury dan West Coast",
-      "imageAlt": "Lebuh raya Arthur's Pass di bawah puncak alpine",
-      "intro": "Lebuh Raya Negeri 73 adalah laluan yang memerlukan dua atau tiga hari. Castle Hill, Arthur's Pass Village dan penurunan Otira masing-masing memerlukan cahaya siang, manakala salji, angin dan kea memerlukan perhatian lebih daripada yang disarankan oleh jarak sahaja.",
+      "imageAlt": "Jalan pergunungan melalui Arthur's Pass",
+      "intro": "State Highway 73 dari Christchurch ke Hokitika kira-kira 250 km dan empat jam memandu, yang kebanyakan orang habiskan dalam satu pagi. Sebaliknya, peruntukkan tiga hari dua malam. Terdapat enam tapak khemah DOC di sepanjang jalan, dari percuma hingga $18 seorang dewasa, dan laluan jalan kaki bermula di tepi jalan.",
       "sections": [
         {
-          "heading": "Pendekatan Canterbury",
+          "heading": "Tiga hari itu",
           "body": [
-            "Tinggalkan Christchurch selepas menyemak ramalan laluan dan status jalan. Berhenti di Castle Hill hanya di kawasan letak kereta yang ditetapkan dan hormati panduan budaya serta pemuliharaan di kalangan formasi batu kapur.",
-            "Tasik Pearson dan kem lain mempunyai peraturan yang tepat untuk kenderaan, api dan kemudahan. Sahkan tapak yang dipilih sebelum tiba dan bawa air yang sesuai untuk malam di pergunungan asas."
+            "Hari pertama batu kapur dan tasik, hari kedua gunung, dan hari ketiga turun ke hutan hujan. Puncak laluan ini setinggi 920 m, dan bahagian curamnya di sebelah Otira.",
+            "Beli makanan dan isi minyak sebelum bertolak. Springfield ialah tempat terakhir yang mudah mengisi minyak di sebelah Canterbury, dan kedai kampung di Arthur's Pass kecil dan mahal."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Masa memandu kereta tanpa berhenti, berdasarkan penghalaan OSRM pada data OpenStreetMap yang dikira pada 28 Disember 2026, dibundarkan.",
+            "head": [
+              "Bahagian",
+              "Jarak",
+              "Memandu",
+              "Singgah untuk"
+            ],
+            "rows": [
+              [
+                "Christchurch ke Springfield",
+                "66 km",
+                "1 jam 5 minit",
+                "Minyak dan makanan"
+              ],
+              [
+                "Springfield ke Castle Hill",
+                "30 km",
+                "25 minit",
+                "Bongkah batu kapur"
+              ],
+              [
+                "Castle Hill ke Lake Pearson",
+                "22 km",
+                "25 minit",
+                "Cave Stream, malam pertama"
+              ],
+              [
+                "Lake Pearson ke Arthur's Pass Village",
+                "34 km",
+                "30 minit",
+                "Jalan kaki, malam kedua"
+              ],
+              [
+                "Arthur's Pass Village ke Otira",
+                "13 km",
+                "15 minit",
+                "Tempat tinjau jejambat"
+              ],
+              [
+                "Otira ke Kumara",
+                "59 km",
+                "50 minit",
+                "Hutan hujan dan sungai"
+              ],
+              [
+                "Kumara ke Hokitika",
+                "29 km",
+                "25 minit",
+                "Pantai dan kayu hanyut"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Kampung Arthur's Pass",
+          "heading": "Enam tapak khemah DOC, timur ke barat",
           "body": [
-            "Gunakan perkampungan sebagai tapak berjalan dan lawati pusat DOC untuk nasihat laluan semasa. Laluan alpina merangkumi dari berjalan di lembah yang singkat hingga kawasan pendakian yang serius, dan nama sahaja tidak menunjukkan perbezaannya.",
-            "Kea bijak dan merosakkan di sekeliling peralatan yang tidak dijaga. Jangan beri makan kepada mereka, selamatkan objek yang longgar dan lindungi getah atau bahagian yang terdedah tanpa mencederakan burung."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Otira ke pantai",
-          "body": [
-            "Turun dengan berhati-hati melalui viaduct dan cerun curam, menggunakan gear yang lebih rendah berbanding menekan brek. Ais, angin dan kenderaan berat boleh mengubah keadaan jalan dengan pantas.",
-            "Capai Hokitika atau Greymouth sebelum gelap untuk tetapan semula penuh. Jika laluan ditutup, tunggu atau gunakan alternatif yang dirancang dengan betul berbanding mencari jalan pintas yang tidak berpenjagaan."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Yang tertinggi daripada tiga lintasan alpina",
-          "body": [
-            "Pada ketinggian 920 meter, Arthur's Pass adalah laluan rentas alpina utama yang paling tinggi dan paling terjejas oleh cuaca. Bahagian Otira Gorge di sebelah barat adalah curam dengan viaduct, dan salji, ais serta angin kencang sering menutupnya pada musim sejuk.",
-            "Semak status NZTA sebelum anda bertolak, bawa rantai pada musim sejuk, dan anggap penutupan sebagai sebab untuk mengubah laluan berbanding menunggu. Laluan alternatif Lewis Pass dan Haast Pass adalah kedua-duanya jalan memutar yang panjang."
+            "Lake Pearson yang paling cantik, dengan burung grebe di air dan tiada bot bermotor. Klondyke Corner yang luas, di dataran sungai 8 km sebelum kampung. Avalanche Creek pula di dalam kampung itu sendiri: mudah dan ada tandas pam, tetapi lebih kepada tempat letak kereta, dan kereta api serta lori lalu pada waktu malam.",
+            "Tempah dalam talian, dan untuk malam itu juga, sehingga pukul 8 malam. Menempah melalui telefon atau di kaunter dikenakan tambahan $10. Semasa artikel ini ditulis, DOC telah membuka tempahan sehingga 30 Jun 2027."
           ],
           "tips": [
-            "Lintasan alpine utama tertinggi pada 920 m",
-            "Otira Gorge curam dengan viaduk",
-            "Rantaian pengangkutan pada musim sejuk"
+            "Lake Pearson untuk pemandangan",
+            "Klondyke Corner untuk ruang",
+            "Avalanche Creek untuk tandas pam"
+          ],
+          "table": {
+            "caption": "Yuran DOC seorang semalam, dibaca pada 28 Disember 2026. Jarak diukur dari Arthur's Pass Village.",
+            "head": [
+              "Tapak khemah",
+              "Dewasa",
+              "Kanak-kanak",
+              "Bil. tapak",
+              "Jarak"
+            ],
+            "rows": [
+              [
+                "Mistletoe Flats",
+                "$15",
+                "$7.50",
+                "10",
+                "Craigieburn"
+              ],
+              [
+                "Lake Pearson / Moana Rua",
+                "$15",
+                "$7.50",
+                "20",
+                "35 km"
+              ],
+              [
+                "Hawdon Shelter",
+                "$10",
+                "$5",
+                "30",
+                "24 km"
+              ],
+              [
+                "Andrews Shelter",
+                "Percuma",
+                "Percuma",
+                "20",
+                "Mount White Road"
+              ],
+              [
+                "Klondyke Corner",
+                "$15",
+                "$7.50",
+                "40",
+                "8 km"
+              ],
+              [
+                "Avalanche Creek",
+                "$18",
+                "$9",
+                "30",
+                "0 km"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hari 1: Castle Hill dan Cave Stream",
+          "body": [
+            "Kura Tāwhiti, atau Castle Hill, ialah padang menara batu kapur yang boleh anda terokai selama sejam. Ia tempat suci bagi Ngāi Tahu, jadi makanlah di tempat letak kereta dan jangan pijak tumbuhan. Caj parkir bermula di situ pada pertengahan Januari 2027.",
+            "Di Cave Stream, ikut laluan gelung di atas gua. Menyusuri gua bermakna mengharungi air yang dalam dan sejuk dalam gelap, dan sudah ada orang mati di situ. DOC berkata banjir baru-baru ini menjadikannya lebih sukar daripada dahulu."
+          ],
+          "tips": [
+            "Anjing dilarang di Castle Hill",
+            "Jalan di atas Cave Stream"
           ]
         },
         {
-          "heading": "Kea akan merosakkan kenderaan anda",
+          "heading": "Hari 2: jalan kaki dari kampung",
           "body": [
-            "Kea di Arthur's Pass dan Otira adalah pintar, ingin tahu dan merosakkan, dan mereka akan menanggalkan pengedap getah, wiper cermin hadapan, rak bumbung dan apa sahaja yang lembut pada kenderaan yang diparkir. Ini bukan risiko kecil; ia adalah hasil biasa meninggalkan van tanpa pengawasan di tempat letak kereta.",
-            "Jangan beri mereka makan, kerana makanan manusia adalah apa yang menarik mereka ke tempat letak kereta dan jalan di mana mereka dibunuh. Simpan semua barang yang longgar, dan jangkakan mereka akan membuka beg yang anda fikir selamat."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Jalannya pendek dan curam",
-          "body": [
-            "Devils Punchbowl Falls adalah perjalanan pergi dan balik selama sejam dan kebanyakannya melibatkan tangga. Avalanche Peak adalah pendakian alpine yang serius dengan pendedahan sebenar dan tiada perlindungan, dan ia tidak sepatutnya dicuba dalam cuaca buruk atau tanpa kelengkapan yang sesuai walaupun ia adalah laluan berpenanda dari kampung.",
-            "Castle Hill, di laluan timur, adalah laluan mudah melalui formasi batu kapur dan sesuai sebagai tempat berhenti semasa memandu. Ia juga merupakan tapak penting bagi Ngāi Tahu, jadi patuhi laluan dan perlakukan ia dengan sewajarnya."
+            "Devils Punchbowl Falls menjunam 131 m. Denainya mendaki lebih 400 anak tangga melalui hutan beech ke pelantar yang basah kuyup apabila air terjun penuh. Jangan rentasi Wardens Creek jika arusnya deras.",
+            "Avalanche Peak pula hari yang lain ceritanya: pendakian 1,100 m dalam jarak 2.5 km ke puncak setinggi 1,833 m. Sudah ada orang mati di situ. Pergi hanya ketika cuaca cerah, bertolak awal dan dapatkan nasihat daripada pusat pelawat."
           ],
           "tips": [
-            "Avalanche Peak adalah laluan alpin sebenar",
-            "Devils Punchbowl adalah satu jam langkah",
-            "Castle Hill adalah persinggahan tepi jalan yang mudah"
+            "Air terjun, kecuali sungai melimpah",
+            "Avalanche Peak hanya bila cerah"
           ]
         },
         {
-          "heading": "Perkhidmatan kampung adalah minimum",
+          "heading": "Parkir berbayar, pencuri dan kea",
           "body": [
-            "Kampung Arthur's Pass mempunyai kedai kecil, kafe dan bahan api terhad, dan ia bukan tempat untuk mengisi semula sepenuhnya. Isi minyak di Springfield di bahagian timur atau Kumara di bahagian barat, dan bawa makanan untuk melintasi.",
-            "<a data-guide=\"doc-campsites-new-zealand-guide\">Tapak perkhemahan DOC</a> berhampiran kampung adalah asas dan boleh menjadi sangat sejuk, kerana terletak di kawasan tinggi walaupun pada musim panas. Bawa alas tidur yang lebih hangat daripada yang disarankan oleh Canterbury Plains."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "TranzAlpine sebagai alternatif",
-          "body": [
-            "Kereta api TranzAlpine mengikut koridor yang hampir sama antara Christchurch dan Greymouth dan mendapat rating tinggi sebagai salah satu perjalanan kereta api terbaik di mana-mana. Ia berfungsi sebagai lawatan sehari pergi dan balik dari Christchurch tanpa kenderaan, atau sebagai cara untuk melihat laluan tersebut dalam cuaca yang menjadikan pemanduan tidak menyenangkan.",
-            "Jika anda memandu, sudut pandang di tempat melihat Otira Viaduct dan Bealey Valley memberikan anda gambaran skala laluan tanpa perlu berjalan jauh. Kedua-duanya mempunyai tempat letak kereta dan kedua-duanya adalah tempat di mana kea akan memeriksa kenderaan anda.",
-            "Bermula dari timur, Castle Hill dan Kawasan Pemandangan Cave Stream memecah perjalanan. Cave Stream adalah laluan gua sebenar yang memerlukan lampu suluh, pakaian yang hangat dan berhati-hati dengan paras air, dan ia tidak sepatutnya dicuba selepas hujan."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Di mana untuk memecahkan persimpangan",
-          "body": [
-            "Kampung Arthur's Pass adalah persinggahan yang jelas tetapi ia kecil, sejuk dan selalunya penuh. Springfield di bahagian timur dan Kumara atau Hokitika di bahagian barat kedua-duanya mempunyai lebih banyak pilihan dan perkhidmatan yang lebih baik.",
-            "Jika laluan ditutup atau ramalan cuaca buruk, Lewis Pass ke utara adalah laluan alternatif dan pemanduan yang bagus dengan kolam air panas di Maruia di sepanjang jalan."
+            "Sejak 14 Disember 2026, tempat letak kereta Devils Punchbowl mengenakan $2.50 bagi setiap setengah jam atau $20 sehari, kad sahaja. Sepuluh minit pertama percuma dan anda tidak boleh bermalam di situ. Jika anda berkhemah di kampung, berjalan kaki sahaja ke denai.",
+            "DOC memberi amaran tentang kereta dipecah masuk di tempat letak kereta denai, jadi bawa barang berharga bersama. Kea akan mencabut getah tingkap, pengelap cermin dan kain khemah. Jangan beri mereka makan, tutup semuanya, dan simpan kasut di dalam."
           ],
           "tips": [
-            "Kampung itu kecil dan selalunya penuh",
-            "Lewis Pass adalah laluan alternatif"
+            "Bawa kad bank",
+            "Jangan tinggalkan barang di kerusi",
+            "Kasut di dalam waktu malam"
+          ]
+        },
+        {
+          "heading": "Musim sejuk, angin dan anjing",
+          "body": [
+            "Salji boleh menutup laluan antara Mei dan Oktober, dan rantai tayar mungkin diperlukan. Angin barat laut yang kencang menjadikan Porters Pass sukar bagi van tinggi pada mana-mana musim. Semak Journey Planner NZTA sebelum bertolak dari mana-mana sebelah.",
+            "Anjing dilarang di taman negara. Satu-satunya kem dalam senarai ini yang menerimanya ialah Mistletoe Flats, dengan tali. Pilihan seterusnya ialah Goldsborough, berhampiran Hokitika."
+          ],
+          "tips": [
+            "Bawa rantai tayar pada musim sejuk",
+            "Anjing: Mistletoe Flats sahaja"
+          ]
+        },
+        {
+          "heading": "Rancang laluan ini dalam KiwiCamping",
+          "body": [
+            "Simpan dua daripada enam kem dalam KiwiCamping semasa masih ada liputan di Springfield. Anda mendapat yuran, kemudahan dan ramalan cuaca setiap satu, dan butirannya boleh dibuka <a data-guide=\"kiwicamping-offline-data-guide\">tanpa liputan</a>.",
+            "Jika salji atau angin dijangka, pindahkan malam kedua ke Lake Pearson di bawah dan rentasi pada hari berikutnya. Aplikasi ini untuk iPhone."
+          ],
+          "tips": [
+            "Pilih di Springfield",
+            "Ubah malam jika angin dijangka"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Di mana boleh berkhemah di Arthur's Pass?",
+          "Di dalam kampung di Avalanche Creek, 8 km ke selatan di Klondyke Corner, atau lebih jauh ke timur di Hawdon Shelter, Andrews Shelter, Lake Pearson dan Mistletoe Flats. Keenam-enamnya tapak khemah DOC."
+        ],
+        [
+          "Adakah perkhemahan percuma di Arthur's Pass?",
+          "Ada. Andrews Shelter, di Mount White Road, percuma dan mempunyai 20 tapak. Anda tidak boleh bermalam di tempat letak kereta denai jalan kaki di kampung."
+        ],
+        [
+          "Sukarkah memandu campervan di Arthur's Pass?",
+          "Tidak dalam cuaca kering. Jalannya berturap sepenuhnya, dengan cerun curam di sebelah Otira. Jika bersalji atau berangin kencang, tunggu sehari."
+        ],
+        [
+          "Berapa lama memandu merentasi Arthur's Pass?",
+          "Christchurch ke Hokitika kira-kira 250 km dan empat jam tanpa berhenti. Christchurch ke kampung kira-kira dua jam."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Penghalaan OSRM pada data OpenStreetMap (dikira 28 Disember 2026)"
+        },
+        {
+          "label": "DOC: Arthur's Pass National Park"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "DOC: Kura Tāwhiti (Castle Hill)"
+        },
+        {
+          "label": "DOC: Cave Stream Scenic Reserve"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "banks-peninsula-camping-weekend": {
@@ -2488,99 +2992,297 @@
       "priceTable": null
     },
     "south-island-two-week-road-trip": {
-      "title": "Perjalanan memandu berkhemah di South Island: laluan bulatan 14 hari yang realistik",
-      "description": "Laluan dua minggu yang melindungi masa untuk gunung, pantai dan Fiordland berbanding mengumpul pekan.",
+      "title": "Road Trip Pulau Selatan: Itinerari Khemah 14 Hari 2027",
+      "description": "Pusingan 14 hari Pulau Selatan dari Christchurch: Tekapo, Aoraki, Wānaka, Milford Sound, glasier dan Arthur's Pass, dengan pemanduan, kem dan yuran kira-kira $685.",
       "region": "Pulau Selatan",
-      "imageAlt": "jalan pergunungan South Island dan campervan",
-      "intro": "Empat belas hari sudah mencukupi untuk laluan Te Waipounamu yang tidak dapat dilupakan apabila jadual perjalanan menerima had. Versi ini memilih Mackenzie Country, Wānaka, Fiordland dan Pantai Barat, dengan dua malam fleksibel untuk cuaca.",
+      "imageAlt": "Jalan pergunungan Pulau Selatan dan campervan",
+      "intro": "Pusingan ini bermula dan berakhir di Christchurch, meliputi kira-kira 2,030 km dan merentasi Southern Alps dua kali melalui laluan yang berbeza. Itu bersamaan kira-kira 30 jam memandu dalam 14 hari, atau lebih sedikit daripada dua jam sehari. Tiga belas malam berkhemah untuk dua orang berjumlah kira-kira $685 dengan kem di bawah.",
       "sections": [
         {
-          "heading": "Christchurch ke Fiordland",
+          "heading": "Pusingan ini, hari demi hari",
           "body": [
-            "Berikan Tekapo atau Aoraki dua malam, kemudian melancong melalui Wānaka ke Te Anau tanpa memaksa kedua-dua berjalan jauh dan memandu jauh dalam hari yang sama. Queenstown boleh menjadi tempat singgah atau bermalam, bukan satu kewajipan.",
-            "Tempah malam-malam yang sukar diganti dahulu: aktiviti Milford, perkhemahan DOC puncak dan sebarang penginapan semasa tempoh cuti. Biarkan perkhemahan band biasa fleksibel di sekelilingnya."
+            "Dua hari hampir tidak perlu memandu langsung, satu di Wānaka dan satu di kawasan glasier. Anggap sebagai hari simpanan: apabila laluan pergunungan ditutup atau pelayaran dibatalkan, hari ini menampungnya dan pelan selebihnya terus berjalan.",
+            "Hari yang paling berat ialah hari ke-6, 7, 9 dan 13. DOC menasihatkan 2.5 jam sehala untuk Milford Road, walaupun peta menunjukkan masa lebih singkat."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Masa memandu kereta tanpa berhenti, berdasarkan penghalaan OSRM pada data OpenStreetMap yang dikira pada 28 Disember 2026, dibundarkan. Peruntukkan masa lebih jika menaiki campervan.",
+            "head": [
+              "Hari",
+              "Laluan",
+              "Jarak",
+              "Memandu"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Lake Tekapo",
+                "226 km",
+                "3 jam"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Aoraki / Mount Cook",
+                "104 km",
+                "1 jam 20 minit"
+              ],
+              [
+                "3",
+                "Hooker Valley Track, Twizel",
+                "65 km",
+                "50 minit"
+              ],
+              [
+                "4",
+                "Twizel, Lindis Pass, Wānaka",
+                "144 km",
+                "1 jam 55 minit"
+              ],
+              [
+                "5",
+                "Wānaka",
+                "0 km",
+                "0 minit"
+              ],
+              [
+                "6",
+                "Wānaka, Te Anau",
+                "226 km",
+                "3 jam 15 minit"
+              ],
+              [
+                "7",
+                "Te Anau, Milford Sound, Te Anau",
+                "235 km",
+                "5 jam"
+              ],
+              [
+                "8",
+                "Te Anau, Queenstown",
+                "171 km",
+                "2 jam 15 minit"
+              ],
+              [
+                "9",
+                "Queenstown, Haast Pass, Pleasant Flat",
+                "165 km",
+                "2 jam 30 minit"
+              ],
+              [
+                "10",
+                "Pleasant Flat, Haast, Franz Josef",
+                "190 km",
+                "2 jam 35 minit"
+              ],
+              [
+                "11",
+                "Franz Josef",
+                "0 km",
+                "0 minit"
+              ],
+              [
+                "12",
+                "Franz Josef, Hokitika",
+                "134 km",
+                "1 jam 45 minit"
+              ],
+              [
+                "13",
+                "Hokitika, Punakaiki, Arthur's Pass",
+                "224 km",
+                "3 jam 10 minit"
+              ],
+              [
+                "14",
+                "Arthur's Pass, Christchurch",
+                "148 km",
+                "2 jam 5 minit"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Pantai Barat utara",
+          "heading": "Tiga belas malam dan kosnya",
           "body": [
-            "Lintasi Haast Pass hanya selepas menyemak jalan dan ramalan. Negara glasier memerlukan sekurang-kurangnya dua malam jika penerbangan atau berjalan jauh penting, kerana awan dan hujan sering mengubah rancangan.",
-            "Hokitika atau Greymouth menyediakan reset sebelum Punakaiki dan kepulangan alpine. Gunakan laundry, fuel dan <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">barangan runcit</a> secara sengaja berbanding membuang masa untuk urusan kecil setiap hari."
+            "Gabungan ini disengajakan: kem DOC di tempat yang pemandangannya menjadi tarikan, <a data-guide=\"holiday-parks-new-zealand-guide\">taman percutian</a> setiap beberapa malam untuk elektrik, mandi dan dobi. Harga taman percutian naik sekitar Krismas dan Paskah, jadi anggap harga ini untuk malam biasa musim panas.",
+            "Untuk berjimat, tukar Twizel dengan Lake Poaka percuma milik DOC dan satu malam di Te Anau dengan Henry Creek pada harga $36. Jumlahnya turun kepada kira-kira $585."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Harga untuk dua orang dewasa semalam. Taman percutian: harga berelektrik terendah di halaman tempahan untuk Januari atau Februari 2027, dibaca pada Disember 2026. DOC: yuran dewasa, dibaca pada 28 Disember 2026.",
+            "head": [
+              "Malam",
+              "Kem",
+              "Jenis",
+              "Semalam"
+            ],
+            "rows": [
+              [
+                "1",
+                "Lakes Edge, Tekapo",
+                "Taman percutian",
+                "$76"
+              ],
+              [
+                "2",
+                "White Horse Hill, Aoraki",
+                "DOC",
+                "$40"
+              ],
+              [
+                "3",
+                "Twizel Holiday Park",
+                "Taman percutian",
+                "$60"
+              ],
+              [
+                "4 dan 5",
+                "Outlet Camp, Wānaka",
+                "Taman percutian",
+                "$50"
+              ],
+              [
+                "6 dan 7",
+                "Te Anau Lakeview",
+                "Taman percutian",
+                "$75"
+              ],
+              [
+                "8",
+                "Creeksyde, Queenstown",
+                "Taman percutian",
+                "$85"
+              ],
+              [
+                "9",
+                "Pleasant Flat, Haast",
+                "DOC",
+                "$30"
+              ],
+              [
+                "10 dan 11",
+                "Otto/MacDonalds, Franz Josef",
+                "DOC",
+                "$36"
+              ],
+              [
+                "12",
+                "Lake Māhinapua, Hokitika",
+                "DOC",
+                "$36"
+              ],
+              [
+                "13",
+                "Avalanche Creek, Arthur's Pass",
+                "DOC",
+                "$36"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Pulang Arthur's Pass",
+          "heading": "Tempah empat ini, biarkan yang lain fleksibel",
           "body": [
-            "Lintasi Arthur's Pass pada waktu siang dengan <a data-guide=\"winter-driving-new-zealand-campervan\">rantai salji</a> apabila diperlukan dan perhatian pemandu masih segar. Jika laluan ditutup, terima kelewatan itu berbanding memanjangkan hari terakhir menjadi jalan memutar yang tidak selamat.",
-            "Simpan malam terakhir berhampiran Christchurch untuk pembersihan, pengisian bahan api dan penyerahan sewaan. Margin lebih juga melindungi perjalanan apabila cuaca berubah di bahagian awal."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Satu gelung mengalahkan satu baris",
-          "body": [
-            "Empat belas hari sudah mencukupi untuk laluan bulatan South Island yang tulen jika anda menahan diri daripada menambah <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, Catlins dan Marlborough. Laluan yang boleh dilaksanakan ialah Christchurch, Tekapo, Aoraki, Wānaka, Queenstown, Te Anau, kembali melalui Pantai Barat dan merentasi Arthur's Pass.",
-            "Bentuk itu mengelakkan perjalanan ulang, merentasi Alps dua kali melalui laluan yang berbeza, dan meninggalkan anda menghabiskan masa berhampiran tempat anda bermula. Menambah kawasan kedua biasanya bermakna membuang dua malam dari tempat yang anda datang untuk."
+            "White Horse Hill penuh hampir sepanjang tahun dan mesti ditempah. Begitu juga Otto/MacDonalds, yang hanya ada 20 tapak. Tambah pelayaran Milford dan, pada Januari, malam-malam di Te Anau.",
+            "Yang lain boleh menunggu sehingga beberapa hari sebelumnya di luar cuti sekolah. Dengan membiarkan malam-malam itu terbuka, anda boleh menukar hari hujan dengan hari kering."
           ],
           "tips": [
-            "Berputar berbanding pergi dan balik",
-            "Lintasi Alps melalui dua laluan berbeza",
-            "Menambah kawasan menelan kos malam anda"
+            "White Horse Hill",
+            "Otto/MacDonalds",
+            "Pelayaran Milford",
+            "Te Anau pada Januari"
           ]
         },
         {
-          "heading": "Tempah tiga perkara yang habis dijual",
+          "heading": "Hari 1 hingga 5: bahagian kering",
           "body": [
-            "Pelayaran Milford, penginapan Aoraki dan mana-mana Great Walk adalah elemen yang tidak akan tersedia lewat. Segala-galanya yang lain dalam laluan ini boleh diatur beberapa hari lebih awal untuk kebanyakan tahun.",
-            "Tempah tiga itu dahulu dan bina pemanduan di sekelilingnya. Cuba memuatkan Milford cruise ke dalam laluan yang dirancang tanpa ia biasanya bermakna hari pemanduan yang tidak menyenangkan di satu hujung."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Cuaca akan mengubah rancangan sekurang-kurangnya sekali",
-          "body": [
-            "Sepanjang lebih dua minggu di South Island, anda harus menjangkakan sekurang-kurangnya satu hari di mana laluan ditutup, pelayaran dibatalkan atau berjalan tidak selamat. Ini adalah perkara biasa dan bukannya nasib buruk, dan jadual perjalanan tanpa ruang lapang akan menjadikannya krisis.",
-            "Bina dalam dua hari yang fleksibel dan sediakan alternatif cuaca buruk untuk setiap kawasan. Te Papa bukan pilihan di sini, tetapi kolam panas, muzium, kilang bir atau sekadar pagi yang lebih santai semuanya adalah pilihan."
+            "Tekapo terkenal dengan bintang, jadi tiba awal dan berehat. Di Aoraki, jelajahi Hooker Valley Track sebelum pukul sembilan atau selepas pukul empat: kira-kira 10 km dan tiga jam pergi balik, dengan jambatan gantung baharu sepanjang 189 m yang dibuka pada Julai 2026. Pekhemah di White Horse Hill tidak perlu membayar caj parkir $25 sehari.",
+            "Lindis Pass ke Wānaka memuncak pada 971 m dan mudah dilalui pada musim panas. Gunakan hari lapang untuk Roys Peak, tasik atau dobi."
           ],
           "tips": [
-            "Jangka satu hari terganggu sekurang-kurangnya",
-            "Kekalkan dua hari fleksibel dalam rancangan",
-            "Pilihan cuaca basah mengikut rantau"
+            "Hooker Valley awal atau lewat",
+            "Isi minyak di Twizel, bukan Aoraki"
           ]
         },
         {
-          "heading": "Jarak antara bahan api dan makanan",
+          "heading": "Hari 6 hingga 8: Fiordland",
           "body": [
-            "Pulau Selatan mempunyai kawasan yang panjang tanpa perkhidmatan, terutamanya di Pantai Barat, melalui Fiordland dan merentasi laluan gunung. Anggap Twizel, Wānaka, Te Anau, Hokitika dan Greymouth sebagai titik bekalan anda dan isi minyak apabila anda lalu berbanding apabila anda memerlukannya.",
-            "Sambungan hilang selama berjam-jam pada beberapa laluan ini. Muat turun laluan, beritahu seseorang rancangan anda dan jangan bergantung pada keupayaan untuk menelefon terlebih dahulu mengenai tempahan."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Apa yang perlu ditinggalkan",
-          "body": [
-            "Dua minggu tidak cukup untuk merangkumi <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, Catlins, Marlborough dan Nelson selain laluan utama. Setiap tempat itu menambah dua hingga tiga hari jika dilakukan dengan betul, dan menambah satu biasanya bermakna membuang satu malam dari Aoraki atau Fiordland, yang merupakan pertukaran yang buruk.",
-            "Penyesalan yang paling biasa ialah memendekkan Pantai Barat. Ia adalah bahagian dengan jarak terpanjang antara perkhidmatan, gangguan cuaca yang paling banyak dan pemandangan yang diingati orang, dan ia tidak memberikan ganjaran untuk dilalui dengan tergesa-gesa dalam sehari setengah.",
-            "Jika anda terpaksa memotong sesuatu daripada laluan standard, Queenstown adalah yang paling mudah dipendekkan. Ia mempunyai penginapan yang paling mahal, paling sesak, dan paling sedikit yang unik berbanding Wānaka dan Te Anau berdekatan."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Di mana untuk mula dan menamatkan",
-          "body": [
-            "Christchurch dan Queenstown adalah dua pintu masuk utama dan kedua-duanya berfungsi. Bermula di Christchurch dan berakhir di Queenstown mengelakkan perjalanan ulang-alik, manakala perjalanan bulatan Christchurch mengelakkan fi kenderaan sehala.",
-            "Penerbangan ke Queenstown lebih terjejas oleh cuaca berbanding Christchurch, jadi jika jadual berlepas anda ketat, menamatkan perjalanan di Christchurch adalah pilihan yang kurang berisiko."
+            "Tiada stesen minyak antara Te Anau dan Milford Sound. Bertolak dengan tangki penuh sebelum pukul lapan, berhenti melawat semasa balik dan bukan semasa pergi, dan tempah pelayaran selepas 11 pagi supaya ada masa lapang.",
+            "Hujan tidak merosakkan Milford, malah menghidupkan air terjunnya. Yang menutup jalan ialah tanah runtuh dan risiko runtuhan salji, jadi semak sebelum sarapan. Tempat letak kereta Deepwater Basin milik DOC mengenakan $3.50 setiap setengah jam atau $35 sehari."
           ],
           "tips": [
-            "Penerbangan Queenstown lebih kerap dialihkan",
-            "Timbang yuran sehala berbanding kembali"
+            "Tangki penuh di Te Anau",
+            "Berhenti semasa perjalanan balik"
+          ]
+        },
+        {
+          "heading": "Hari 9 hingga 14: bahagian basah dan pulang",
+          "body": [
+            "Haast Pass membawa anda turun ke hutan hujan dalam sejam. Peruntukkan kedua-dua malam untuk glasier, kerana penerbangan sering dibatalkan. Kemudian ke utara melalui Punakaiki, tempat lubang sembur paling hebat ketika air pasang, dan belok ke pedalaman menuju Arthur's Pass.",
+            "Bermalam di Avalanche Creek di kampung dan berjalan ke Devils Punchbowl Falls setinggi 131 m, sebelum memandu dua jam terakhir ke Christchurch. Burung kea menggigit getah dan beg, jadi jangan tinggalkan apa-apa di luar."
+          ],
+          "tips": [
+            "Dua malam di kawasan glasier",
+            "Punakaiki ketika air pasang",
+            "Sorok kasut daripada kea"
+          ]
+        },
+        {
+          "heading": "Rancang pusingan ini dalam KiwiCamping",
+          "body": [
+            "Masukkan tiga belas malam itu ke dalam perjalanan KiwiCamping, dan aplikasi akan menjumlahkan laluan serta menunjukkan cuaca di setiap hentian. Pindahkan satu malam dan jaraknya turut berubah.",
+            "Simpan pilihan kedua dalam jarak setengah jam dari setiap kem, untuk petang apabila pilihan pertama penuh. Butiran tempat boleh dibuka tanpa liputan. Aplikasi ini untuk iPhone."
+          ],
+          "tips": [
+            "Satu sandaran setiap malam",
+            "Semak ramalan dua hari awal"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Cukupkah dua minggu untuk Pulau Selatan?",
+          "Ya, untuk satu pusingan. Empat belas hari merangkumi Tekapo, Aoraki, Wānaka, Milford Sound, glasier dan Arthur's Pass dengan dua hari simpanan. Tinggalkan Nelson, Kaikōura dan Catlins untuk perjalanan lain."
+        ],
+        [
+          "Berapa kilometer road trip Pulau Selatan?",
+          "Pusingan ini kira-kira 2,030 km dan 30 jam memandu. Pada kadar 12 liter setiap 100 km, campervan menggunakan kira-kira 245 liter minyak."
+        ],
+        [
+          "Berapa kos berkhemah mengelilingi Pulau Selatan selama dua minggu?",
+          "Kira-kira $685 untuk dua orang dewasa selama 13 malam, dengan enam malam di tapak khemah DOC dan tujuh di taman percutian. Harga ini untuk malam biasa musim panas pada awal 2027."
+        ],
+        [
+          "Arah mana patut saya pandu mengelilingi Pulau Selatan?",
+          "Kedua-dua arah boleh. Pergi ke Aoraki dahulu memberi anda cuaca stabil dan jalan mudah semasa membiasakan diri dengan van, serta menyimpan West Coast untuk penghujung."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Penghalaan OSRM pada data OpenStreetMap (dikira 28 Disember 2026)"
+        },
+        {
+          "label": "DOC: Aoraki / Mount Cook National Park"
+        },
+        {
+          "label": "DOC: petua perjalanan Milford Road"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "new-zealand-three-week-campervan-route": {

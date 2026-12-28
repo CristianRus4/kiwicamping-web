@@ -403,7 +403,12 @@
     "doc-hut-cancellation-alerts-new-zealand": "Während du auf ein freies Bett wartest, listet die <a>KiwiCamping-App</a> buchbare und First-come-Hütten und Campingplätze des DOC in der Nähe jedes Great Walk mit Gebühren auf, damit eine Ausweichnacht schon bereit zum Speichern ist.",
     "rankers-vs-campermate": "Wenn Bewertungen und Buchungen abgedeckt sind und du DOC-Campingplätze, Hütten und Tracks auf einer Karte willst, nach der du planen kannst, ergänzt die <a>KiwiCamping-App</a> beide.",
     "hipcamp-vs-campable": "Für die öffentlichen Campingplätze, Hütten und Dump Stations zwischen deinen Farm- und Weingut-Nächten legt die <a>KiwiCamping-App</a> sie auf eine Karte und in eine Reise mit Datum.",
-    "kiwi-camp-new-zealand": "Für die Nächte zwischen den KiwiCamp-Plätzen legt die <a>KiwiCamping-App</a> DOC-Campingplätze, Holiday Parks und Freedom-Camping-Spots auf eine Karte, mit Gebühren und Ausstattung zu jedem."
+    "kiwi-camp-new-zealand": "Für die Nächte zwischen den KiwiCamp-Plätzen legt die <a>KiwiCamping-App</a> DOC-Campingplätze, Holiday Parks und Freedom-Camping-Spots auf eine Karte, mit Gebühren und Ausstattung zu jedem.",
+    "west-coast-south-island-road-trip": "Der Regen bestimmt die Reihenfolge dieser sieben Tage, also prüf vor der Abfahrt in der <a>KiwiCamping-App</a> die Vorhersage für jedes Camp.",
+    "south-island-two-week-road-trip": "Speichere alle dreizehn Nächte als eine Reise in der <a>KiwiCamping-App</a> und sieh Entfernung und Wetter zwischen den Stopps.",
+    "bay-of-islands-camping-week": "Sieh Inselcamps, Holiday Parks und die Windvorhersage in der <a>KiwiCamping-App</a> auf einer Karte.",
+    "arthurs-pass-camping-route": "Vergleiche die sechs Camps nach Gebühr, Ausstattung und Wetter in der <a>KiwiCamping-App</a>, bevor der Empfang weg ist.",
+    "christchurch-tekapo-aoraki-road-trip": "Schau in der <a>KiwiCamping-App</a>, auf welcher Seite des Lake Pūkaki der Himmel klar ist, und wähl dann deinen Bergtag."
   },
   "pages": {
     "support": {
@@ -1055,99 +1060,178 @@
       "priceTable": null
     },
     "bay-of-islands-camping-week": {
-      "title": "Camping in der Bay of Islands: eine Woche von Paihia bis Kerikeri",
-      "description": "Eine Woche Camping in der Bay of Islands: Inselfähren, geschützte Buchten und die historischen Orte Paihia, Russell und Kerikeri von einer oder zwei Basen aus.",
+      "title": "Camping in der Bay of Islands: Plan für 7 Tage, 2027",
+      "description": "Eine Woche Camping in der Bay of Islands: drei Nächte Paihia, zwei auf Urupukapuka Island, zwei nördlich von Kerikeri, mit DOC-Gebühren, Fähren und Waitangi-Preisen.",
       "region": "Bay of Islands",
       "imageAlt": "Boote in einer ruhigen Bucht der Bay of Islands",
-      "intro": "Die Bay of Islands funktioniert am besten von zwei Basen aus und nicht von sieben verschiedenen Camps. Lass das Fahrzeug ein paar Tage stehen, nimm Fähren und Boote für das Wasser und zieh dann nach Norden weiter, nach Kerikeri und in die ruhigeren Buchten.",
+      "intro": "Die besten Campingplätze der Bay of Islands liegen auf einer Insel ohne Autos. Verbring drei Nächte in einem Holiday Park bei Paihia, nimm für zwei das Zelt mit nach Urupukapuka Island und häng zum Schluss zwei an den Stränden nördlich von Kerikeri an. Mit dem Campervan lässt du die Inselnächte weg und fährst für einen Tag mit der Fähre rüber.",
       "sections": [
         {
-          "heading": "Die erste Basis wählen",
+          "heading": "Die Woche im Überblick",
           "body": [
-            "In Paihia liegen Fähren, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">Lebensmittelläden</a> und Touren in Gehweite, während Russell eine kleinere Atmosphäre am Wasser bietet, wenn die Tagesbesucher gegangen sind. Klär Parkplatz und die Bedingungen bei später Ankunft, bevor du dich zwischen beiden entscheidest.",
-            "Nimm dir den ersten Morgen für Waitangi und plane mehr Zeit ein, als die großen Attraktionen vermuten lassen. Gelände, Museum und Landschaft erklären viel mehr, wenn der Besuch nicht zwischen Abfahrten von Booten gequetscht wird."
+            "Du fährst sehr wenig, etwa 150 km in der ganzen Woche ab Whangārei. Von Tag zwei bis Tag fünf kann der Van stehen bleiben, die Fähren übernehmen den Rest.",
+            "Tausch Tag zwei und drei, wenn viel Wind angesagt ist. Die Treaty Grounds eignen sich gut für einen nassen oder windigen Tag, Boote nicht."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Fahrt mit dem Auto ohne Stopps, gerundet, nach OSRM-Routing auf OpenStreetMap-Daten, berechnet am 28. Dezember 2026.",
+            "head": [
+              "Tag",
+              "Programm",
+              "Fahrzeit",
+              "Nacht"
+            ],
+            "rows": [
+              [
+                "1",
+                "Whangārei nach Paihia, unterwegs die Kawiti Caves",
+                "70 km, 1 Std. 5 Min.",
+                "Paihia"
+              ],
+              [
+                "2",
+                "Waitangi Treaty Grounds",
+                "3 km, 5 Min.",
+                "Paihia"
+              ],
+              [
+                "3",
+                "Mit der Personenfähre nach Russell",
+                "0 km",
+                "Paihia"
+              ],
+              [
+                "4",
+                "Fähre nach Urupukapuka Island",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "5",
+                "Inselwanderungen und Baden",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "6",
+                "Zurück nach Paihia, dann Kerikeri und Matauri Bay",
+                "59 km, 1 Std. 10 Min.",
+                "Matauri Bay"
+              ],
+              [
+                "7",
+                "Strände bis Tauranga Bay",
+                "21 km, 40 Min.",
+                "Tauranga Bay"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Das Boot ersetzt die Straße",
+          "heading": "Drei Nächte in Paihia",
           "body": [
-            "Segeln, Kajakfahren und Wassertaxis zeigen, warum diese Region eine Bucht ist und keine Kette von Aussichtspunkten. Prüf Seewetter und die Bedingungen beim Anbieter und pack Sonnenschutz und eine warme Schicht ein, auch an einem hellen Morgen.",
-            "Auf Urupukapuka und den anderen Inseln gelten Naturschutzregeln, die die Tierwelt schützen. Reinige deine Ausrüstung, nimm Müll wieder mit und nutze nur die Campingplätze und Einrichtungen, die für Übernachtungen vorgesehen sind."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kerikeri und die nördlichen Buchten",
-          "body": [
-            "Zieh nach Kerikeri um, für Essen, Obstplantagen, historische Stätten und leichteren Zugang zur Matauri Bay oder nach Whangaroa. Buchungen im Sommer und der Verkehr vor Ort können eine spontane Nacht an der Küste schwierig machen.",
-            "Lass einen Tag unverplant. Wind kann eine Bootsfahrt verschieben, Regen spricht vielleicht für eine Waldwanderung, und ein flexibler Plan gibt der besten Bucht der Woche Raum für einen zweiten Besuch."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Raus aufs Wasser: darum geht es hier",
-          "body": [
-            "Die Bay of Islands ist ein Meeresziel, und wer eine Woche nur an Land verbringt, verpasst das meiste davon. Die Möglichkeiten reichen von der Passagierfähre zwischen Paihia und Russell, die nur Minuten braucht und wenig kostet, bis zu ganztägigen Segeltouren, Delfinfahrten und Touren zum Hole in the Rock.",
-            "Buch wetterabhängige Fahrten früh in deinem Aufenthalt und nicht spät. So lässt sich ein ausgefallener Tag innerhalb der Woche nachholen, statt zu dem zu werden, was du verpasst hast."
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">Freedom Camping</a>, also das Übernachten außerhalb von Campingplätzen, ist in Paihia verboten. Buch deshalb einen Holiday Park in Paihia, Waitangi oder Haruru Falls. Für Januar buchst du den Platz noch vor dem Boot. Im Februar solltest du den Waitangi Day am 6. im Blick haben, dann ist die ganze Bucht voll.",
+            "Lass den Van am Camp und geh zu Fuß zum Anleger. Alles auf dem Wasser startet dort: die Fähre nach Russell, die Inselfähre, Delfintouren und Kajaks."
           ],
           "tips": [
-            "Bootsfahrten früh in der Woche buchen",
-            "Die Fähre nach Russell ist billig und schnell",
-            "Einen Reservetag für das Wetter lassen"
+            "Holiday Park statt Straßenrand",
+            "Zu Fuß zum Anleger",
+            "6. Februar nie ohne Buchung"
           ]
         },
         {
-          "heading": "Camping auf Urupukapuka Island",
+          "heading": "Zwei Nächte auf Urupukapuka Island",
           "body": [
-            "DOC betreibt Campingplätze auf Urupukapuka, erreichbar mit dem Wassertaxi ab Paihia oder Russell. Es ist ein wirklich anderes Erlebnis als in einem <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> auf dem Festland: keine Fahrzeuge, begrenzte Ausstattung, und du trägst alles selbst hin und wieder hinaus, auch deinen Müll.",
-            "Buch Platz und Boot zusammen und prüf den Fahrplan für die Rückfahrt genau, denn das letzte Taxi wartet nicht. Nimm mehr Wasser mit, als du zu brauchen glaubst, denn die Versorgung auf der Insel ist begrenzt und das Wasser nicht aufbereitet."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waitangi ist den Eintritt wert",
-          "body": [
-            "Die Waitangi Treaty Grounds sind der geschichtlich wichtigste Ort des Landes, und es sind die Führung und die kulturelle Aufführung, die den Besuch wirken lassen, nicht die Gebäude allein. Plane einen halben Tag ein und nimm die Führung, statt allein herumzugehen.",
-            "Für ein vollständigeres Bild verbinde den Besuch mit dem Museum in Russell und der Christ Church, die Schäden von Musketenkugeln aus den Kämpfen von 1845 trägt. Beide Orte zusammen erklären die Region weit besser als jeder für sich."
+            "DOC (Department of Conservation, Neuseelands Naturschutzbehörde) betreibt drei Campingplätze auf der Insel: Urupukapuka Bay mit 55 Zeltplätzen, Cable Bay mit 20 und Sunset Bay mit zwei. Erlaubt sind nur Zelte, höchstens vier Personen pro Platz, und du musst buchen. Urupukapuka Bay und Cable Bay kosten 18 NZD pro Erwachsenem und 9 NZD pro Kind, in der Urupukapuka Bay sind es vom 26. Dezember bis 8. Februar 20 und 10 NZD.",
+            "Feuer und Haustiere sind verboten, und außer einem Café in der Otehei Bay gibt es nichts zu kaufen. Bring dein Essen also in verschlossenen Behältern mit. Die Fähre ab Paihia fährt in der Hochsaison im Sommer täglich, Wassertaxis fahren das ganze Jahr. Frag, wie viel Gepäck sie mitnehmen. Vom Anleger Otehei Bay läufst du 15 Minuten zur Urupukapuka Bay."
           ],
           "tips": [
-            "Die Führung nehmen, nicht auf eigene Faust",
-            "Einen halben Tag für Waitangi einplanen",
-            "Mit Russell verbinden, für den Zusammenhang"
+            "Nur Zelte, Buchung Pflicht",
+            "Alles Essen selbst mitbringen",
+            "Gepäck auf der Fähre klären"
           ]
         },
         {
-          "heading": "Im Sommer ist es hier wirklich voll",
+          "heading": "Waitangi: Was im Ticket steckt",
           "body": [
-            "Im Januar heißt das in Paihia und Russell: volle Campingplätze, ausgebuchte Bootsfahrten und Schlangen an der Fähre. Dafür ist es warm und ruhig, und genau dann ist das Wasser am besten, es ist also ein echter Kompromiss und kein reiner Nachteil.",
-            "In der Nebensaison im November oder März bekommst du dieselbe Küste mit freien Plätzen und niedrigeren Preisen, auch wenn das Wasser kühler ist und manche Anbieter ihren Fahrplan kürzen. Prüf, ob die Fahrt, die du willst, noch stattfindet. Für die belebteste Nacht des Jahres lies den Ratgeber zu <a data-guide=\"new-years-eve-summer-event-camping-new-zealand\">Camping an Silvester</a>."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Wo du rund um die Bucht übernachtest",
-          "body": [
-            "Paihia hat die meisten Unterkünfte und die Fähre nach Russell und ist damit die praktische Basis für eine Woche ohne Boot. Dort ist es auch am vollsten und lautesten, besonders im Januar. Russell ist ruhiger und schöner, hat aber weniger Campingplätze, und alles richtet sich nach dem Fährfahrplan.",
-            "Kerikeri liegt im Landesinneren mit dem historischen Stone Store und dem Kemp House, gutem Essen und günstigeren Plätzen und eignet sich für ein paar Nächte, wenn du eine Pause vom Wasser willst. Es ist rund zwanzig Minuten von Paihia entfernt.",
-            "Für noch mehr Ruhe bieten die Campingplätze rund um die Matauri Bay und die Tauranga Bay nördlich der Bay of Islands eine vergleichbare Küste mit einem Bruchteil des Verkehrs, und sie sind ein leichter Abstecher auf dem Weg nach Norden."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Ideen für Regentage",
-          "body": [
-            "In Northland regnet es reichlich, und in einer Woche gibt es meist einen nassen Tag. Die Waitangi Treaty Grounds, die historischen Gebäude in Kerikeri und die Kawiti-Glühwürmchenhöhlen bei Waiomio funktionieren bei jedem Wetter.",
-            "Bootsfahrten fallen am ehesten aus, und das ist das Argument, sie früh in der Woche zu buchen und nicht für das Ende aufzusparen."
+            "Bis zum 30. September 2027 kostet ein Erwachsenenticket 78 NZD für Gäste aus dem Ausland und 39 NZD für Menschen mit Wohnsitz in Neuseeland. Von 13 bis 17 Jahren zahlt man die Hälfte, unter 13 ist der Eintritt frei. Enthalten sind eine Führung, eine Kulturvorführung und zwei Museen, und das Ticket gilt an zwei aufeinanderfolgenden Tagen.",
+            "Nutz beide Tage. Komm am späten Vormittag für Führung und Vorführung und am nächsten Tag früh wieder für die Museen und das Gelände, solange es ruhig ist."
           ],
           "tips": [
-            "Bootsfahrten früh in der Woche buchen",
-            "Waitangi und Kerikeri funktionieren bei Regen"
+            "Gilt zwei Tage in Folge",
+            "Unter 13 frei",
+            "Wohnsitznachweis für Einheimische"
+          ]
+        },
+        {
+          "heading": "Russell, ohne den Van zu bewegen",
+          "body": [
+            "Die Personenfähre ab Paihia bringt dich direkt an die Uferpromenade von Russell, und der Ort ist klein genug für einen Rundgang zu Fuß. Christ Church, Flagstaff Hill und Long Beach füllen einen Tag.",
+            "Wenn du auf der Seite campen willst, nimm die Autofähre von Opua nach Okiato. Sie braucht zehn Minuten. Eine Fahrt kostet inklusive Mitfahrenden 19,80 NZD für Fahrzeuge unter 6 m, 33,80 NZD für 6 bis 8 m und 41,10 NZD für 8 bis 10 m."
+          ],
+          "tips": [
+            "Tagesausflug: Personenfähre",
+            "Autofähre nur zum Übernachten"
+          ]
+        },
+        {
+          "heading": "Kerikeri und die Strände im Norden",
+          "body": [
+            "In Kerikeri stehen das älteste Steinhaus des Landes, der Stone Store, dazu gibt es einen Wasserfall und den letzten großen Supermarkt. Kauf dort ein und fahr dann zur Matauri Bay. Das Denkmal für die Rainbow Warrior steht auf der Landzunge über dem Strand, und der Blick über die Cavalli Islands ist den Aufstieg wert.",
+            "Sowohl an der Matauri Bay als auch an der Tauranga Bay liegt ein <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> direkt am Sand. Die letzten Straßen sind schmal und steil, also komm bei Tageslicht an. Von der Tauranga Bay kannst du weiter zum Cape Reinga fahren oder wieder nach Süden umkehren."
+          ],
+          "tips": [
+            "In Kerikeri einkaufen",
+            "Bei Tageslicht ankommen"
+          ]
+        },
+        {
+          "heading": "Die Woche in KiwiCamping planen",
+          "body": [
+            "Öffne die Bucht in KiwiCamping, und du siehst <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Parks</a>, DOC-Plätze und Entsorgungsstationen zusammen, jeweils mit Wettervorhersage. So fällt die Wahl zwischen Inseltagen und Waitangi leicht.",
+            "Speichere vor dem Ablegen den Campingplatz auf der Insel und eine Alternative auf dem Festland, falls der Wind die Fähre stoppt. Die App gibt es für das iPhone."
+          ],
+          "tips": [
+            "Inseltage nach Wind wählen",
+            "Ausweichplatz an Land behalten"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Kann man in der Bay of Islands auf einer Insel campen?",
+          "Ja. DOC hat drei Zeltplätze auf Urupukapuka Island: in der Urupukapuka Bay, der Cable Bay und der Sunset Bay. Du musst buchen und dein Essen selbst mitbringen."
+        ],
+        [
+          "Kann man mit dem Campervan nach Urupukapuka Island?",
+          "Nein. Es gibt keine Autofähre, und auf den Campingplätzen sind nur Zelte erlaubt. Lass den Van in Paihia und fahr für einen Tag oder mit Zelt rüber."
+        ],
+        [
+          "Wie viele Tage braucht man in der Bay of Islands?",
+          "In drei Tagen schaffst du Waitangi, Russell und eine Bootstour. In einer Woche kommen zwei Nächte auf Urupukapuka Island und die Strände nördlich von Kerikeri dazu."
+        ],
+        [
+          "Was kostet der Besuch der Waitangi Treaty Grounds?",
+          "Bis zum 30. September 2027 zahlen Erwachsene aus dem Ausland 78 NZD, Menschen mit Wohnsitz in Neuseeland 39 NZD. Kinder unter 13 sind frei, und das Ticket gilt an zwei aufeinanderfolgenden Tagen."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-Routing auf OpenStreetMap-Daten (berechnet am 28. Dezember 2026)"
+        },
+        {
+          "label": "DOC: Urupukapuka Island"
+        },
+        {
+          "label": "Waitangi Treaty Grounds: Tickets"
+        },
+        {
+          "label": "Northland Ferries: Autofähre in der Bay of Islands"
+        },
+        {
+          "label": "Far North District Council: verantwortungsvolles Campen"
+        }
+      ],
       "priceTable": null
     },
     "east-cape-road-trip": {
@@ -1638,195 +1722,480 @@
       "priceTable": null
     },
     "christchurch-tekapo-aoraki-road-trip": {
-      "title": "Christchurch, Lake Tekapo und Aoraki: Roadtrip in 5 Tagen",
-      "description": "Die Canterbury Plains, türkisfarbene Seen und Wetter wie im Hochgebirge auf der klassischen Route durchs Landesinnere.",
+      "title": "Christchurch nach Mount Cook: 5 Tage mit Camping 2027",
+      "description": "Fünf Tage von Christchurch nach Tekapo, Aoraki Mount Cook und Twizel: Etappen, Camps von kostenlos bis 86 NZD, neue Hooker-Valley-Brücke und Parkgebühren.",
       "region": "Mackenzie Country",
-      "imageAlt": "Die Straße Richtung Aoraki am Lake Pūkaki",
-      "intro": "Mit fünf Tagen hat das Mackenzie Basin genug Raum. Am schönsten wird die Reise, wenn Tekapo und Aoraki je einen ganzen Tag bekommen und das Wetter entscheidet, welche Wanderungen und Aussichtspunkte auf den Plan kommen.",
+      "imageAlt": "Straße zum Aoraki am Lake Pūkaki",
+      "intro": "Fünf Tage sind genau richtig für Tekapo und Aoraki Mount Cook ab Christchurch. Du fährst insgesamt rund 700 km, schläfst vier Nächte unterwegs und hast zwei Chancen auf einen klaren Tag im Hooker Valley. Camping für zwei kostet für die ganze Reise zwischen 144 und etwa 310 NZD, je nachdem, wie viel Strom du willst.",
       "sections": [
         {
-          "heading": "Über die Canterbury Plains",
+          "heading": "Fünf Tage, vier Nächte",
           "body": [
-            "Kauf Spezialverpflegung, Sprit und Ausrüstung in Christchurch und nimm Geraldine für eine entspannte erste Pause. Starke Nordwestwinde können hohe Fahrzeuge schon beeinträchtigen, bevor die Berge überhaupt zu sehen sind.",
-            "Lake Tekapo füllt sich in der Hauptsaison schnell. Buch den legalen Übernachtungsplatz, statt anzunehmen, dass ein leeres Stück am See das Campen erlaubt, und schütze die Dunkelheit des Sternenhimmels, indem du wenig Licht benutzt."
+            "Fahr über Geraldine und Fairlie hinauf, bleib zwei Nächte am Fuß des Berges und nimm den Rückweg über Twizel. Ist die Vorhersage für Tag zwei schlecht, tausch ihn mit Tag vier. Oft hängt der Aoraki in Wolken, während in Tekapo die Sonne scheint.",
+            "Die Heimfahrt am letzten Tag dauert mit dem Auto fast vier Stunden, mit dem Campervan länger. Buch für diesen Nachmittag keinen Flug."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Fahrt mit dem Auto ohne Stopps, gerundet, nach OSRM-Routing auf OpenStreetMap-Daten, berechnet am 28. Dezember 2026.",
+            "head": [
+              "Tag",
+              "Route",
+              "Strecke",
+              "Fahrzeit",
+              "Nacht"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Geraldine, Fairlie, Lake Tekapo",
+                "227 km",
+                "3 Std. 5 Min.",
+                "Tekapo"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Lake Pūkaki, Aoraki",
+                "107 km",
+                "1 Std. 25 Min.",
+                "White Horse Hill"
+              ],
+              [
+                "3",
+                "Hooker Valley und Tasman Glacier",
+                "20 km",
+                "30 Min.",
+                "White Horse Hill"
+              ],
+              [
+                "4",
+                "Aoraki, Twizel, Lake Ruataniwha",
+                "66 km",
+                "55 Min.",
+                "Twizel"
+              ],
+              [
+                "5",
+                "Twizel, Lake Tekapo, Christchurch",
+                "283 km",
+                "3 Std. 50 Min.",
+                "Zu Hause"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Von Tekapo nach Aoraki",
+          "heading": "Camps an der Route und ihre Preise",
           "body": [
-            "Fahr am Lake Pūkaki erst nach Norden, wenn du die Warnungen für die Aoraki-Straße und den Park geprüft hast. Die Aussicht verleitet zu häufigen Stopps, nutze aber angelegte Haltebuchten und halte die Fahrspuren frei.",
-            "Das Wetter am Aoraki ändert sich schnell, und beliebte Wanderungen können wegen Wind, Lawinen oder Hochwasser gesperrt sein. Starte früh, hab Schichten dabei und wähl eine kurze Talwanderung, wenn die Vorhersage für das Hochgebirge schlechter wird."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Twizel und die Rückfahrt",
-          "body": [
-            "Twizel bietet Sprit, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">Lebensmittel</a> und eine geschützte Alternative zum ausgesetzten oberen Tal. Es ist auch ein sinnvoller Ort für eine Erholungsnacht nach einer langen Wanderung.",
-            "Fahr über Fairlie zurück oder weiter Richtung Wānaka, aber nur mit einem realistischen <a data-guide=\"new-zealand-driving-day-planner\">Fahrtag</a>. Die Landschaft macht Müdigkeit, Seitenwind und Rückgabezeiten beim Mietwagen nicht weniger real."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Das Mackenzie Country ist ein Dark-Sky-Schutzgebiet",
-          "body": [
-            "Das Aoraki Mackenzie International Dark Sky Reserve umfasst Tekapo, Twizel und das Gebiet um den Aoraki, und der Nachthimmel hier gehört zu den besten, die man irgendwo erreichen kann. Im ganzen Schutzgebiet ist Beleuchtung eingeschränkt, und deshalb sind die Sterne so gut, wie sie sind.",
-            "Nimm eine rote Taschenlampe, lass die Scheinwerfer des Fahrzeugs aus, wo du kannst, und gib deinen Augen zwanzig Minuten, um sich richtig anzupassen. Ein Handydisplay mit voller Helligkeit macht das für alle um dich herum zunichte."
+            "Rund um White Horse Hill solltest du die Reise planen, denn der Hooker Valley Track beginnt direkt am Campingplatz. Er muss gebucht werden und ist oft voll, vor allem von Weihnachten bis Mitte Februar. Es gibt keinen Strom, und Feuer und Hunde sind das ganze Jahr verboten.",
+            "Ist er voll, liegt Glentanner 20 Minuten talabwärts, mit Strom und Duschen. Im Ort Tekapo ist <a data-guide=\"freedom-camping-new-zealand-guide\">Freedom Camping</a>, also das Übernachten außerhalb von Campingplätzen, verboten."
           ],
           "tips": [
-            "Nachts eine rote Taschenlampe benutzen",
-            "Die Augen brauchen zwanzig Minuten zur Anpassung",
-            "Beleuchtung ist aus gutem Grund eingeschränkt"
+            "White Horse Hill zuerst buchen",
+            "Glentanner als Alternative",
+            "Sparen: Lake Poaka"
+          ],
+          "table": {
+            "caption": "Preis für zwei Erwachsene und eine Nacht. Holiday Parks: Buchungsseiten für Januar 2027 oder Einstiegspreise, Stand Dezember 2026. DOC: Erwachsenentarife, Stand 28. Dezember 2026.",
+            "head": [
+              "Camp",
+              "Ohne Strom",
+              "Mit Strom",
+              "Hunde"
+            ],
+            "rows": [
+              [
+                "Lakes Edge, Tekapo",
+                "Ab 64 NZD",
+                "Ab 76 NZD",
+                "Im Park erfragen"
+              ],
+              [
+                "White Horse Hill, Aoraki (DOC)",
+                "40 NZD",
+                "Keiner",
+                "Nein"
+              ],
+              [
+                "Glentanner, Lake Pūkaki",
+                "Ab 74 NZD",
+                "Ab 86 NZD",
+                "Im Park erfragen"
+              ],
+              [
+                "Twizel Holiday Park",
+                "50 NZD",
+                "60 NZD",
+                "Im Park erfragen"
+              ],
+              [
+                "Lake Ruataniwha, Twizel",
+                "Ab 48 NZD",
+                "55 NZD",
+                "Ja"
+              ],
+              [
+                "Lake Middleton, Ōhau (DOC)",
+                "20 NZD",
+                "Keiner",
+                "An der Leine"
+              ],
+              [
+                "Lake Poaka, Twizel (DOC)",
+                "Kostenlos",
+                "Keiner",
+                "Nein"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Der Hooker Valley Track und seine neue Brücke",
+          "body": [
+            "Seit Juli 2026 ersetzt eine 189 m lange Hängebrücke die alte zweite Brücke. Laut DOC ist sie die längste in Neuseeland, und der ganze Weg zum Hooker Lake ist wieder offen. Rechne mit etwa drei Stunden für 10 km hin und zurück auf fast ebenem Gelände.",
+            "Von November bis April ist es die meistbegangene Wanderung im Park. Starte vor neun oder nach vier. Wenn du wenig Zeit hast, kehr an der ersten Brücke um, 15 Minuten vom Parkplatz."
+          ],
+          "tips": [
+            "Erste Brücke: 15 Min.",
+            "Zweite Brücke: 45 Min.",
+            "Hooker Lake: 1 Std. 30 Min."
           ]
         },
         {
-          "heading": "Tekapo ist schön und extrem voll",
+          "heading": "Was Parken jetzt kostet",
           "body": [
-            "Die Church of the Good Shepherd ist eines der meistfotografierten Gebäude des Landes, und der Busverkehr spiegelt das wider. Nur am frühen Morgen und am späten Abend wirkt sie wie auf den Fotos.",
-            "Sie ist außerdem eine aktive Kirche und kein Denkmal, und Gottesdienste gehen dem Fotografieren vor. Die Lupinen am Seeufer sind übrigens ein invasives Unkraut und keine heimische Pflanze, so gut sie im November auch aussehen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Wetter am Aoraki und das Hooker Valley",
-          "body": [
-            "Der Hooker Valley Track ist die herausragende kurze Wanderung im Park: drei Stunden hin und zurück, größtenteils flach, drei Hängebrücken und am Ende ein Gletschersee mit dem Berg darüber. Für die meisten ist sie machbar und lohnt sich für das frühe Licht.",
-            "Das Wetter im Dorf ist nicht das Wetter im Tal, und der Wind wird dort stark gebündelt. Nimm auch an einem warmen Tag eine windfeste Schicht mit und prüf die Vorhersage im Besucherzentrum, statt dich auf die Stadtvorhersage aus Twizel zu verlassen."
+            "Am Parkplatz White Horse Hill zahlst du 2,50 NZD je halbe Stunde oder 25 NZD pro Tag, nur mit Karte, 20 Minuten sind frei. Wer campt, parkt auf dem Campingplatz und zahlt nichts. Der Parkplatz am Tasman Glacier kostet seit dem 14. Dezember 2026 2,50 NZD je halbe Stunde oder 20 NZD pro Tag.",
+            "Von dort sind es mehr als 300 Stufen und etwa 15 Minuten bis zum Blick auf das Eis und seinen See. Wenn du am White Horse Hill campst, ist das die einzige Parkgebühr, die du zahlst."
           ],
           "tips": [
-            "Hooker Valley Track: drei Stunden hin und zurück",
-            "Der Wind wird im Tal stark gebündelt",
-            "Vorhersagen im Besucherzentrum prüfen"
+            "Bankkarte, kein Bargeld",
+            "Campinggäste parken am Platz kostenlos"
           ]
         },
         {
-          "heading": "Unterkünfte sind konzentriert und schnell ausgebucht",
+          "heading": "Sprit, Essen und der Wind",
           "body": [
-            "Das Aoraki Village hat nur wenige Betten, und der <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-Campingplatz</a> am White Horse Hill ist im Sommer täglich voll. Twizel und Lake Pukaki haben mehr Möglichkeiten und liegen in vertretbarer Fahrentfernung, weshalb sie für die meisten Reisenden die praktische Basis sind.",
-            "Buch im Sommer ausnahmslos im Voraus und denk daran, dass es im Dorf keinen Supermarkt gibt. Kauf in Twizel oder Fairlie ein, bevor du ins Tal hinauffährst."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Geraldine, Fairlie und die Anfahrt",
-          "body": [
-            "Die Strecke durchs Landesinnere über Geraldine und Fairlie ist die übliche Anfahrt, und beide Orte lohnen einen Halt für Vorräte, wobei Fairlie die letzte praktische Einkaufsmöglichkeit vor Tekapo ist. Der Anstieg über den Burkes Pass markiert den Übergang ins Mackenzie, und der Wechsel der Landschaft kommt abrupt.",
-            "Der Aussichtspunkt am Lake Pukaki auf dem Weg zum Aoraki gibt den klassischen Blick den See hinauf zum Berg, und die Farbe ist wirklich so unnatürlich, wie die Fotos vermuten lassen, verursacht durch Gletschermehl in der Schwebe. Am frühen Morgen ist es am ruhigsten, und die Spiegelungen sind am besten, bevor der Wind aufkommt.",
-            "Die Straße ins Aoraki Village ist eine Sackgasse, vom Highway aus je 55 Kilometer hin und zurück. Rechne die Rückfahrt in den Tag ein, statt es als Zwischenstopp auf dem Weg anderswohin zu behandeln, denn es gibt keine Durchfahrt."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Heiße Becken und die Variante bei Regen",
-          "body": [
-            "Tekapo Springs und die Becken in Omarama geben dir etwas zu tun, wenn das Wetter umschlägt, was es im Mackenzie Country ohne große Vorwarnung tut. Beide liegen nah an der Hauptroute.",
-            "Die Führungen im Mount John Observatory hängen vom Wetter ab und sind ausgebucht. Wenn die Vorhersage für deine erste Nacht klar ist, nimm sie dann und spar sie nicht auf."
+            "Tank in Tekapo oder Twizel voll. In Aoraki Mount Cook Village gibt es keine Tankstelle und nur einen kleinen Laden. Fairlie und Geraldine sind auf dem Hinweg gut für Mittagessen und Pies.",
+            "Die Gefahr hier ist der Nordwester, ein kräftiger Nordwestwind. Er kann bei klarem Himmel in heftigen Böen über den Lake Pūkaki fegen. Hol deshalb vor dem Schlafen die Markise ein und halt die Tür beim Öffnen fest. Im Winter musst du morgens auf dem State Highway 80 mit Eis rechnen."
           ],
           "tips": [
-            "Eine klare Nacht nutzen, wenn du sie bekommst",
-            "Heiße Becken retten einen Tag mit schlechtem Wetter"
+            "Tanken in Tekapo oder Twizel",
+            "Markise nachts einholen"
+          ]
+        },
+        {
+          "heading": "Zwei klare Nächte voller Sterne",
+          "body": [
+            "Tekapo, Twizel und Aoraki liegen in einem Lichtschutzgebiet für Sterne (Dark Sky Reserve). Am dunkelsten ist der Himmel um Neumond, und White Horse Hill eignet sich dafür besser als Tekapo, weil keine Ortschaft daneben liegt.",
+            "Im Winter sind die Nächte länger und kälter: In Twizel liegt das mittlere Tagestief im Juli bei -3 °C, im Januar bei 9 °C. Nimm auch im Sommer einen warmen Schlafsack mit."
+          ],
+          "tips": [
+            "Rund um Neumond planen",
+            "Rotes Licht statt weißes"
+          ]
+        },
+        {
+          "heading": "Die fünf Tage in KiwiCamping planen",
+          "body": [
+            "Füg White Horse Hill, Glentanner und Twizel in KiwiCamping zu einer Reise hinzu und vergleiche die Vorhersagen. Dann weißt du, welcher Tag dem Berg gehört.",
+            "Gebühren und Ausstattung kannst du in der App auch dort lesen, wo am Lake Pūkaki der Empfang abreißt. Es gibt sie für das iPhone."
+          ],
+          "tips": [
+            "Vorhersagen vergleichen, Tag wählen",
+            "Glentanner als Reserve speichern"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Wie viele Tage braucht man für Tekapo und Mount Cook?",
+          "Fünf Tage ab Christchurch sind entspannt, mit einer Nacht in Tekapo, zwei am Aoraki und einer in Twizel. In drei Tagen klappt es, wenn du Twizel und die zweite Nacht am Berg streichst."
+        ],
+        [
+          "Kann man am Mount Cook campen?",
+          "Ja, auf dem DOC-Campingplatz White Horse Hill, wo der Hooker Valley Track beginnt. Er kostet 20 NZD pro Erwachsenem und 10 NZD pro Kind, und du musst buchen."
+        ],
+        [
+          "Ist der Hooker Valley Track offen?",
+          "Ja. Der ganze Weg zum Hooker Lake ist seit Juli 2026 mit der neuen, 189 m langen Brücke wieder offen. Prüf vor dem Start die Warnhinweise von DOC, denn Wind und Schnee können zu Sperrungen führen."
+        ],
+        [
+          "Muss man am Mount Cook fürs Parken zahlen?",
+          "Ja, am White Horse Hill sind es 2,50 NZD je halbe Stunde oder 25 NZD pro Tag, 20 Minuten sind frei. Wer den Campingplatz gebucht hat, parkt dort kostenlos."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-Routing auf OpenStreetMap-Daten (berechnet am 28. Dezember 2026)"
+        },
+        {
+          "label": "DOC: Hooker Valley Track"
+        },
+        {
+          "label": "DOC: White Horse Hill Campground"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapo"
+        },
+        {
+          "label": "Glentanner Park Centre"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Mackenzie District Council: Camping"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "west-coast-south-island-road-trip": {
-      "title": "Camping-Roadtrip an der West Coast der Südinsel",
-      "description": "Regenwald, Kalkstein, Gletscher und die Tasmansee von Westport bis Haast.",
+      "title": "Roadtrip West Coast Neuseeland: 7 Tage mit Camping 2027",
+      "description": "7 Tage an der West Coast von Westport nach Wānaka: Fahrzeiten, DOC-Campingplätze mit Preisen, Gletscherwanderungen, Tanklücken und was bei Regen geht.",
       "region": "West Coast",
-      "imageAlt": "Regenwald trifft auf die Tasmansee an der West Coast",
-      "intro": "Die West Coast ist eine Reise durch das Wetter und keine Checkliste von Sehenswürdigkeiten. Sechs oder sieben Tage geben dem Regen Raum, verhindern, dass die Gletschertäler zu gehetzten Stopps werden, und legen jede lange Etappe in die Zeit des Tageslichts.",
+      "imageAlt": "Regenwald an der Tasmansee an der West Coast",
+      "intro": "Von Westport die West Coast hinunter nach Wānaka sind es rund 560 km und keine acht Stunden am Steuer. In einer Woche bleibt also fast jeden Tag reichlich Zeit zum Wandern. Mit diesem Plan fährst du nie länger als zweieinhalb Stunden am Stück, schläfst zwei Nächte an einem See bei Hokitika und hast einen Reservetag an den Gletschern, denn den wird sich der Regen holen.",
       "sections": [
         {
-          "heading": "Von Westport nach Hokitika",
+          "heading": "Die sieben Tage im Überblick",
           "body": [
-            "Prüf die Buller Gorge und den Küstenhighway, bevor du losfährst, und halte dann in Punakaiki nach Gezeiten und Dünung und nicht nach einer festen Minute. Blowholes sind Naturphänomene und keine Vorstellungen nach Plan.",
-            "Hokitika ist die erste gute <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">Versorgung</a> und ein guter Ort, um Ausrüstung zu trocknen. Kauf Pounamu nur bei seriösen Händlern vor Ort und geh mit kulturellen Geschichten sorgfältiger um, als ein Etikett am Souvenir es tut."
+            "Starte in Westport, wenn du aus Nelson oder Picton kommst. Von Christchurch fährst du über den Arthur's Pass und steigst an Tag zwei in Hokitika ein. Die Route funktioniert auch andersherum ab Wānaka.",
+            "Die längste Etappe ist Tag sechs, von Fox Glacier über den Haast River nach Pleasant Flat. Hier gibt es am wenigsten Versorgung, also fahr früh los und mit vollem Tank."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Fahrt mit dem Auto ohne Stopps, gerundet, nach OSRM-Routing auf OpenStreetMap-Daten, berechnet am 28. Dezember 2026. Mit dem Campervan brauchst du länger.",
+            "head": [
+              "Tag",
+              "Route",
+              "Strecke",
+              "Fahrzeit",
+              "Nacht"
+            ],
+            "rows": [
+              [
+                "1",
+                "Westport, Punakaiki, Greymouth",
+                "101 km",
+                "1 Std. 20 Min.",
+                "Greymouth"
+              ],
+              [
+                "2",
+                "Greymouth, Hokitika, Lake Māhinapua",
+                "50 km",
+                "45 Min.",
+                "Lake Māhinapua"
+              ],
+              [
+                "3",
+                "Hokitika Gorge und Lake Kaniere",
+                "116 km",
+                "1 Std. 50 Min.",
+                "Lake Māhinapua"
+              ],
+              [
+                "4",
+                "Lake Māhinapua, Franz Josef",
+                "124 km",
+                "1 Std. 40 Min.",
+                "Otto/MacDonalds"
+              ],
+              [
+                "5",
+                "Franz Josef, Fox Glacier, Lake Matheson",
+                "47 km",
+                "50 Min.",
+                "Fox Glacier"
+              ],
+              [
+                "6",
+                "Fox Glacier, Haast, Pleasant Flat",
+                "168 km",
+                "2 Std. 10 Min.",
+                "Pleasant Flat"
+              ],
+              [
+                "7",
+                "Pleasant Flat, Blue Pools, Wānaka",
+                "97 km",
+                "1 Std. 20 Min.",
+                "Wānaka"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Gletscherland",
+          "heading": "Wo du campen kannst und was es kostet",
           "body": [
-            "Franz Josef und Fox bieten Talwanderungen, wetterabhängige Flüge und stark nachgefragte Unterkünfte in der Ferienzeit. Der aktuelle Zugang zu den Gletschern folgt markierten Wegen und Sperrungen, alte Fotos zeigen nicht, wo Besucher heute sicher stehen dürfen.",
-            "Lass ein Zeitfenster für eine Aktivität ohne Buchung, denn Wolken und Regen ziehen schnell. Ein nasser Tag kann trotzdem zu Waldwanderungen, heißen Becken oder einer gemächlichen Fahrt passen, aber überschreite nie eine Absperrung für eine klarere Aussicht."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Haast und der Ausgang über die Berge",
-          "body": [
-            "Die Straße nach Süden enthält schmale Brücken, Wasserfälle und Sandfly-Land. Hab Mückenmittel dabei, schließ die Netze früh und nutz ausgewiesene Haltebuchten, statt in Kurven anzuhalten.",
-            "Prüf vor dem Haast Pass auf Schnee, Erdrutsche und Sperrungen. Tank in Haast oder Fox und erreich Wānaka vor Einbruch der Dunkelheit, denn die letzten Kurven am See verlangen volle Aufmerksamkeit."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Regen ist der Normalzustand, nicht die Ausnahme",
-          "body": [
-            "Teile der West Coast bekommen über fünf Meter Regen im Jahr, und Fox und Franz Josef liegen in einer der nassesten bewohnten Gegenden überhaupt. Eine Reise, die darauf angelegt ist, Regen zu vermeiden, scheitert hier, eine, die darauf angelegt ist, im Regen zu reisen, funktioniert gut.",
-            "Pack richtig dafür: eine wirklich wasserdichte Jacke, wasserdichte Packsäcke für alles, was zählt, Ersatzsocken und im Fahrzeug einen Platz, an dem sich Dinge trocknen lassen. Der Lohn sind fast leere Campingplätze und ein Regenwald, der gerade wegen des Wetters so aussieht, wie er aussieht."
+            "Auf dieser Route übernachtest du vor allem auf <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-Campingplätzen</a> (DOC ist das Department of Conservation, Neuseelands Naturschutzbehörde). Sie haben Toiletten, aber keinen Strom. Plane deshalb zum Duschen und Laden einen Holiday Park in Greymouth oder an den Gletschern ein. Otto/MacDonalds und Lake Paringa musst du buchen, und beide sind klein.",
+            "Gillespies Beach bei Fox Glacier hat acht Stellplätze und eine Zufahrt, die laut DOC für Campervans und Wohnwagen nicht geeignet ist. Fahr mit Auto und Zelt hin oder bleib im Ort."
           ],
           "tips": [
-            "Mit Regen planen, statt ihn vermeiden zu wollen",
-            "Wasserdichte Packsäcke für alles, was zählt",
-            "Leere Campingplätze sind der Lohn"
+            "Otto/MacDonalds zuerst buchen",
+            "Eine Nacht mit Strom zur Halbzeit",
+            "Gillespies Beach: nur mit Zelt"
+          ],
+          "table": {
+            "caption": "DOC-Gebühren pro Person und Nacht, Stand 28. Dezember 2026, von Nord nach Süd.",
+            "head": [
+              "Campingplatz",
+              "Erwachsene",
+              "Kinder",
+              "Plätze"
+            ],
+            "rows": [
+              [
+                "Lyell, Buller Gorge",
+                "18 NZD",
+                "9 NZD",
+                "18"
+              ],
+              [
+                "Lake Māhinapua",
+                "18 NZD",
+                "9 NZD",
+                "100"
+              ],
+              [
+                "Hans Bay, Lake Kaniere",
+                "15 NZD",
+                "7,50 NZD",
+                "40"
+              ],
+              [
+                "Lake Ianthe",
+                "10 NZD",
+                "5 NZD",
+                "12"
+              ],
+              [
+                "Otto/MacDonalds",
+                "18 NZD",
+                "9 NZD",
+                "20"
+              ],
+              [
+                "Gillespies Beach",
+                "18–20 NZD",
+                "9–10 NZD",
+                "8"
+              ],
+              [
+                "Lake Paringa",
+                "18 NZD",
+                "9 NZD",
+                "12"
+              ],
+              [
+                "Pleasant Flat",
+                "15 NZD",
+                "7,50 NZD",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Punakaiki: Flut, Dünung und Parkgebühren",
+          "body": [
+            "Die Blowholes an den Pancake Rocks brauchen Flut und Dünung aus Westen. Schau nach den Gezeiten für Westport und rechne die 45 Minuten Fahrt dorthin ein. Auch bei ruhiger Ebbe lohnen die Felsen den Spaziergang, nur spritzt dann nichts.",
+            "DOC verlangt inzwischen Gebühren für den Parkplatz: 2,50 NZD je halbe Stunde oder 20 NZD pro Tag, nur mit Karte, die ersten zehn Minuten sind frei. In Punakaiki gibt es keine Tankstelle, tank also in Westport oder Greymouth."
+          ],
+          "tips": [
+            "Zur Flut da sein",
+            "Bankkarte fürs Parken mitnehmen",
+            "Kein Sprit in Punakaiki"
           ]
         },
         {
-          "heading": "Die Warnungen vor Sandflies sind nicht übertrieben",
+          "heading": "Gletscher, die nicht mehr wie auf alten Fotos aussehen",
           "body": [
-            "Die <a data-guide=\"sandflies-new-zealand-camping\">Sandflies</a> der West Coast sind unerbittlich im Morgengrauen und in der Dämmerung, in Wassernähe und bei Windstille. Sie finden jede Lücke im Zeltnetz, und die Stiche jucken tagelang. Dieser eine Faktor ruiniert mehr Reisen an die West Coast als der Regen.",
-            "Hab starkes Mückenmittel dabei und trag es auf, bevor du aus dem Fahrzeug steigst, nicht erst danach. Bedecke abends Knöchel und Handgelenke, prüf das Zeltnetz, bevor du von zu Hause losfährst, und pack eine Creme mit Antihistaminikum ein, denn du wirst sie brauchen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Die Gletscher haben sich weit zurückgezogen",
-          "body": [
-            "Franz Josef und Fox haben keinen Zugang zum Eis mehr vom Talboden aus, und die Gletscherzunge liegt weit hinter dem Ende der Wanderwege. Die Talwanderungen lohnen sich weiter, aber der einzige Weg aufs Eis ist ein Hubschrauber, der teuer und wetterabhängig ist.",
-            "Buch eine Heli-Hike früh in deinem Aufenthalt, damit sich eine Absage wegen Wetter verschieben lässt. Fällt sie aus, geben dir die Talwanderung am Franz Josef und der Aussichtspunkt am Fox-Gletscher trotzdem die Größenordnung, und der Spiegelungsweg am Lake Matheson ist wohl das bessere Erlebnis."
+            "Beide Gletscher haben sich weit in ihre Täler zurückgezogen. Der Weg zum Franz Josef Glacier endet an einem Aussichtspunkt im Tal, weil der Fluss den Pfad dahinter weggerissen hat, und die Zufahrt kann nach Starkregen gesperrt sein. Aufs Eis kommst du nur mit dem Helikopter.",
+            "Buch den Flug für deinen ersten Morgen, dann lässt er sich bei Ausfall auf den nächsten Tag schieben. Wenn die Wolken gewinnen, geh um den Lake Matheson: 1 Std. 30 Min. für die 4,4 km lange Runde, am schönsten in der Morgen- oder Abenddämmerung. Der Parkplatz am Franz Josef kostet so viel wie der in Punakaiki."
           ],
           "tips": [
-            "Kein Zugang zum Eis mehr vom Talboden aus",
-            "Heli-Hikes fallen wegen des Wetters oft aus",
-            "Lake Matheson ist die verlässliche Alternative"
+            "Am ersten Morgen fliegen",
+            "Lake Matheson bei Sonnenaufgang",
+            "Prüfen, ob die Straße offen ist"
           ]
         },
         {
-          "heading": "Sprit, Essen und die Lücke bei Haast",
+          "heading": "Regen, Flüsse und Sandflies",
           "body": [
-            "An der Küste gibt es lange Strecken zwischen Versorgungspunkten, und der Abschnitt von Fox über Haast nach Wānaka ist der, für den du planen solltest. Tank vor Haast voll, hab Essen dabei und rechne damit, dass es auf weiten Strecken <a data-guide=\"kiwicamping-offline-data-guide\">keinen Empfang</a> gibt.",
-            "Punakaiki, Hokitika und Greymouth haben alle Vorräte und sind auch für sich einen Halt wert. Die Pancake Rocks sind bei Flut mit Dünung am besten, und das lohnt sich zu prüfen, statt bei Stillwasser an einem ruhigen Tag anzukommen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Punakaiki, Hokitika und die Halte dazwischen",
-          "body": [
-            "Die Pancake Rocks in Punakaiki sind bei Flut mit Westdünung am besten, wenn die Blowholes arbeiten. Bei Ebbe an einem ruhigen Tag sind sie immer noch interessant, aber deutlich weniger dramatisch, prüf also die Gezeiten, bevor du entscheidest, wann du hältst.",
-            "Die Hokitika Gorge, etwa eine halbe Stunde landeinwärts von der Stadt, hat Wasser in einer türkisen Farbe, die auf Fotos bearbeitet aussieht und es nicht ist. Es ist ein kurzer leichter Weg und einer der Halte mit dem besten Gegenwert an der Küste.",
-            "Zwischen den Orten hat die Küste eine Kette von DOC-Plätzen und Lagunen, die einen ungeplanten Halt belohnen. Lake Mahinapua, Lake Ianthe und Ship Creek haben alle kurze Wanderwege und sind weit ruhiger als die Gletscherdörfer."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Whitebait, Greenstone und örtliche Regeln",
-          "body": [
-            "Die Whitebait-Saison läuft im Frühling mit strengen Regeln zu Methode und Ort und wird vor Ort sehr ernst genommen. Pounamu gehört gesetzlich Ngāi Tahu, und Greenstone aus Flüssen und von Stränden mitzunehmen ist nicht erlaubt.",
-            "Kauf Pounamu stattdessen bei einem lizenzierten Schnitzer, das unterstützt die Menschen, denen es gehört, und bringt dir ein besseres Stück als ein Kiesel aus dem Fluss."
+            "In den Gletscherorten fallen mehrere Meter Regen im Jahr. Es schüttet heftig, dann klart es auf. Halte einen wasserdichten Sack fürs Bettzeug bereit, campe oberhalb des Bachs statt direkt daneben und lass vor einem Heimflug einen Tag Luft.",
+            "<a data-guide=\"sandflies-new-zealand-camping\">Sandflies</a>, winzige stechende Kriebelmücken, beißen tagsüber in Wassernähe. Wind oder Dunkelheit stoppen sie. Trag Insektenschutz auf, bevor du die Tür öffnest. Nach Starkregen können Erdrutsche den State Highway 6 sperren, und eine kurze Umfahrung gibt es nicht. Lies also jeden Morgen den Journey Planner der NZTA."
           ],
           "tips": [
-            "Keinen Greenstone aus Flüssen mitnehmen",
-            "Pounamu bei einem lizenzierten Schnitzer kaufen"
+            "Ein Drybag fürs Bettzeug",
+            "Vor dem Aussteigen einsprühen",
+            "Jeden Morgen Straßenlage prüfen"
+          ]
+        },
+        {
+          "heading": "Über den Haast Pass nach Wānaka",
+          "body": [
+            "Tank in Fox Glacier oder Haast voll. Der Handyempfang ist zwischen den beiden Orten lückenhaft und auf großen Teilen des Passes weg. Pleasant Flat teilt die Überfahrt schön in zwei Hälften, mit Bergen auf beiden Seiten und weniger als anderthalb Stunden bis Wānaka.",
+            "Am letzten Tag kannst du wieder zu den Blue Pools laufen: etwa 30 Minuten pro Richtung bis zur Brücke, 10 km nördlich von Makarora. Nach Starkregen ist das Wasser braun. DOC will ab Januar 2027 auch an diesem Parkplatz Gebühren verlangen."
+          ],
+          "tips": [
+            "Vor Haast volltanken",
+            "Den Pass bei Tageslicht fahren",
+            "Blue Pools bei trockenem Wetter"
+          ]
+        },
+        {
+          "heading": "Die West Coast in KiwiCamping planen",
+          "body": [
+            "Leg die sieben Nächte in KiwiCamping als Reise an, bevor du Westport oder Christchurch verlässt. Die App zeigt die Entfernung zwischen den Stopps und die Wettervorhersage für jedes Camp. So siehst du, ob du Gletscher- und Seentage tauschen solltest.",
+            "Die Details zu den Orten kannst du auch ohne Empfang lesen, und der fehlt dir auf dieser Straße oft. Die App gibt es für das iPhone."
+          ],
+          "tips": [
+            "Tage nach Wetter tauschen",
+            "Ausweichplatz mit Strom speichern"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Wie viele Tage braucht man für die West Coast der Südinsel?",
+          "Sieben Tage von Westport nach Wānaka sind entspannt, mit zwei Nächten bei Hokitika und zwei an den Gletschern. Mindestens vier Tage brauchst du, wenn du Westport auslässt und in Hokitika startest."
+        ],
+        [
+          "Wie lange fährt man von Westport nach Wānaka?",
+          "Rund 560 km und 7,5 Stunden reine Fahrzeit auf dem State Highway 6 über Greymouth, Hokitika, Franz Josef, Fox Glacier und Haast."
+        ],
+        [
+          "Kann man zum Franz Josef Glacier wandern?",
+          "Du kannst zu einem Aussichtspunkt im Tal wandern, aber nicht bis zum Eis. Der Fluss hat den Weg weiter oben abgeschnitten, und auf den Gletscher kommst du nur mit dem Helikopter."
+        ],
+        [
+          "Wann ist die beste Zeit für einen Roadtrip an der West Coast?",
+          "Von Februar bis April und mitten im Winter sind die trockenen Phasen meist am längsten. Rechne in jedem Monat mit Regen und halte einen Tag in Reserve."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-Routing auf OpenStreetMap-Daten (berechnet am 28. Dezember 2026)"
+        },
+        {
+          "label": "DOC: Punakaiki Pancake Rocks and Blowholes"
+        },
+        {
+          "label": "DOC: Westland Tai Poutini National Park"
+        },
+        {
+          "label": "DOC: Mount Aspiring National Park"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "queenstown-glenorchy-camping": {
@@ -2320,99 +2689,234 @@
       "priceTable": null
     },
     "arthurs-pass-camping-route": {
-      "title": "Arthur's Pass mit dem Camper: von Christchurch zur Westküste",
-      "description": "Von Christchurch über den Arthur's Pass an die Westküste: verzweigte Flussbetten, Wanderungen in den Bergen, Campingplätze unterwegs und was die Passstraße verlangt.",
+      "title": "Camping am Arthur's Pass: 3 Tage, DOC-Plätze, Touren 2027",
+      "description": "In drei Tagen campend über den Arthur's Pass: sechs DOC-Campingplätze mit Preisen, kurze Wanderungen, Parkgebühren, Keas, Fahren im Winter und wo Hunde bleiben dürfen.",
       "region": "Canterbury und West Coast",
-      "imageAlt": "Der Arthur's Pass Highway unter schroffen Gipfeln",
-      "intro": "Der State Highway 73 ist eine Überquerung, die zwei oder drei Tage verdient. Castle Hill, Arthur's Pass Village und die Abfahrt nach Otira lohnen sich bei Tageslicht, und Schnee, Wind und Keas verlangen mehr Aufmerksamkeit, als die Entfernung allein vermuten lässt.",
+      "imageAlt": "Bergstraße über den Arthur's Pass",
+      "intro": "Auf dem State Highway 73 sind es von Christchurch nach Hokitika rund 250 km und vier Stunden Fahrt, die die meisten an einem Vormittag abspulen. Nimm dir lieber drei Tage und zwei Nächte. Unterwegs liegen sechs DOC-Campingplätze, von kostenlos bis 18 NZD pro Erwachsenem, und die Wanderungen beginnen direkt an der Straße.",
       "sections": [
         {
-          "heading": "Anfahrt durch Canterbury",
+          "heading": "Die drei Tage",
           "body": [
-            "Fahr in Christchurch erst los, wenn du Wettervorhersage und Straßenzustand für den Pass geprüft hast. Halte am Castle Hill nur auf dem angelegten Parkplatz und beachte zwischen den Kalksteinformationen die Hinweise zu Kultur und Naturschutz.",
-            "Für Lake Pearson und andere Camps gelten genaue Regeln zu Fahrzeugen, Feuer und Ausstattung. Klär den gewählten Platz vor der Ankunft und nimm Wasser für eine einfache Nacht in den Bergen mit."
+            "Tag eins gehört Kalkstein und Seen, Tag zwei den Bergen, und an Tag drei geht es hinunter in den Regenwald. Der Pass selbst ist 920 m hoch, der steile Teil liegt auf der Otira-Seite.",
+            "Kauf vor der Abfahrt Essen ein und tank voll. Springfield ist auf der Canterbury-Seite die letzte bequeme Tankmöglichkeit, und der Dorfladen in Arthur's Pass ist klein und teuer."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Fahrt mit dem Auto ohne Stopps, gerundet, nach OSRM-Routing auf OpenStreetMap-Daten, berechnet am 28. Dezember 2026.",
+            "head": [
+              "Etappe",
+              "Strecke",
+              "Fahrzeit",
+              "Stopp für"
+            ],
+            "rows": [
+              [
+                "Christchurch nach Springfield",
+                "66 km",
+                "1 Std. 5 Min.",
+                "Sprit und Essen"
+              ],
+              [
+                "Springfield nach Castle Hill",
+                "30 km",
+                "25 Min.",
+                "Kalksteinfelsen"
+              ],
+              [
+                "Castle Hill zum Lake Pearson",
+                "22 km",
+                "25 Min.",
+                "Cave Stream, erste Nacht"
+              ],
+              [
+                "Lake Pearson nach Arthur's Pass Village",
+                "34 km",
+                "30 Min.",
+                "Wanderungen, zweite Nacht"
+              ],
+              [
+                "Arthur's Pass Village nach Otira",
+                "13 km",
+                "15 Min.",
+                "Aussicht aufs Viadukt"
+              ],
+              [
+                "Otira nach Kumara",
+                "59 km",
+                "50 Min.",
+                "Regenwald und Flüsse"
+              ],
+              [
+                "Kumara nach Hokitika",
+                "29 km",
+                "25 Min.",
+                "Strand und Treibholz"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Arthur's Pass Village",
+          "heading": "Sechs DOC-Campingplätze von Ost nach West",
           "body": [
-            "Nutze das Dorf als Ausgangspunkt für Wanderungen und geh im DOC-Zentrum vorbei, um aktuelle Hinweise zu den Tracks zu bekommen. Die Routen in den Bergen reichen von kurzen Talwanderungen bis zu ernstem Hochgebirgsgelände, und an den Namen allein erkennt man den Unterschied nicht.",
-            "Keas sind intelligent und richten an unbeaufsichtigter Ausrüstung Schaden an. Füttere sie nie, sichere lose Gegenstände und schütze Gummi und freiliegende Teile, ohne den Vögeln zu schaden."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Von Otira zur Küste",
-          "body": [
-            "Fahr vorsichtig über das Viadukt und die steilen Gefälle und nutze niedrige Gänge, statt die Bremse schleifen zu lassen. Eis, Wind und schwere Fahrzeuge können den Charakter der Straße schnell verändern.",
-            "Erreich Hokitika oder Greymouth vor Einbruch der Dunkelheit, um dich richtig zu erholen. Ist der Pass gesperrt, warte oder nimm eine gut geplante Ausweichroute, statt eine unbefestigte Abkürzung zu suchen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Die höchste der drei Alpenquerungen",
-          "body": [
-            "Mit 920 Metern ist der Arthur's Pass die höchste und wetteranfälligste der großen Straßenquerungen der Alpen. Der Abschnitt der Otira Gorge auf der Westseite ist steil und hat ein Viadukt, und Schnee, Eis und starker Wind sperren ihn im Winter regelmäßig.",
-            "Prüf den Status bei NZTA, bevor du losfährst, hab im Winter Schneeketten dabei und sieh eine Sperrung als Grund, die Route zu ändern, statt zu warten. Die Alternativen über den Lewis Pass und den Haast Pass sind beide lange Umwege."
+            "Lake Pearson ist der hübsche: Haubentaucher auf dem Wasser und keine Motorboote. Klondyke Corner ist der geräumige, in den Flussauen 8 km vor dem Dorf. Avalanche Creek liegt mitten im Dorf: praktisch und mit Toiletten mit Wasserspülung, aber im Grunde ein Parkplatz, an dem nachts Züge und Lkw vorbeifahren. DOC ist das Department of Conservation, Neuseelands Naturschutzbehörde.",
+            "Du kannst online buchen, für dieselbe Nacht noch bis 20 Uhr. Buchen am Telefon oder vor Ort kostet 10 NZD mehr. Als wir das schrieben, nahm DOC Buchungen bis zum 30. Juni 2027 an."
           ],
           "tips": [
-            "Mit 920 m die höchste große Alpenquerung",
-            "Die Otira Gorge ist steil und hat ein Viadukt",
-            "Im Winter Schneeketten mitnehmen"
+            "Lake Pearson für die Aussicht",
+            "Klondyke Corner für viel Platz",
+            "Avalanche Creek für Spültoiletten"
+          ],
+          "table": {
+            "caption": "DOC-Gebühren pro Person und Nacht, Stand 28. Dezember 2026. Entfernungen ab Arthur's Pass Village.",
+            "head": [
+              "Campingplatz",
+              "Erwachsene",
+              "Kinder",
+              "Plätze",
+              "Entfernung"
+            ],
+            "rows": [
+              [
+                "Mistletoe Flats",
+                "15 NZD",
+                "7,50 NZD",
+                "10",
+                "Craigieburn"
+              ],
+              [
+                "Lake Pearson / Moana Rua",
+                "15 NZD",
+                "7,50 NZD",
+                "20",
+                "35 km"
+              ],
+              [
+                "Hawdon Shelter",
+                "10 NZD",
+                "5 NZD",
+                "30",
+                "24 km"
+              ],
+              [
+                "Andrews Shelter",
+                "Kostenlos",
+                "Kostenlos",
+                "20",
+                "Mount White Road"
+              ],
+              [
+                "Klondyke Corner",
+                "15 NZD",
+                "7,50 NZD",
+                "40",
+                "8 km"
+              ],
+              [
+                "Avalanche Creek",
+                "18 NZD",
+                "9 NZD",
+                "30",
+                "0 km"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Tag 1: Castle Hill und Cave Stream",
+          "body": [
+            "Kura Tāwhiti, auch Castle Hill genannt, ist ein Feld aus Kalksteintürmen, durch das du eine Stunde lang streifen kannst. Für die Ngāi Tahu ist es ein heiliger Ort, also iss am Parkplatz und tritt nicht auf die Pflanzen. Ab Mitte Januar 2027 kostet das Parken dort Geld.",
+            "Am Cave Stream nimmst du den Rundweg oberhalb der Höhle. Wer durch die Höhle geht, steht im Dunkeln in tiefem, kaltem Wasser, und dort sind schon Menschen gestorben. Laut DOC haben die letzten Hochwasser die Durchquerung schwieriger gemacht als früher."
+          ],
+          "tips": [
+            "Keine Hunde am Castle Hill",
+            "Oberhalb vom Cave Stream laufen"
           ]
         },
         {
-          "heading": "Keas beschädigen dein Fahrzeug",
+          "heading": "Tag 2: Wanderungen ab dem Dorf",
           "body": [
-            "Die Keas am Arthur's Pass und in Otira sind intelligent, neugierig und zerstörerisch, und sie reißen Gummidichtungen, Scheibenwischer, Dachträger und alles Weiche an einem geparkten Fahrzeug ab. Das ist kein kleines Risiko, sondern das normale Ergebnis, wenn du einen Van auf den Parkplätzen unbeaufsichtigt lässt.",
-            "Füttere sie nie, denn Essen von Menschen hat sie auf Parkplätze und Straßen gelockt, wo sie getötet werden. Verstau alles, was lose ist, und rechne damit, dass sie eine Tasche öffnen, die du für gesichert hielst."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Die Wanderungen sind kurz und steil",
-          "body": [
-            "Zu den Devils Punchbowl Falls braucht man hin und zurück eine Stunde, und der Weg besteht größtenteils aus Stufen. Der Avalanche Peak ist eine anspruchsvolle Tagestour im Hochgebirge mit echter Absturzgefahr und ohne Schutz, und obwohl er ab dem Dorf als Track ausgeschildert ist, sollte man ihn bei schlechtem Wetter oder ohne passende Ausrüstung nicht angehen.",
-            "Castle Hill an der östlichen Anfahrt ist ein leichter Spaziergang durch Kalksteinformationen und eignet sich gut als Pause auf der Fahrt. Für Ngāi Tahu ist der Ort außerdem von großer Bedeutung, bleib also auf den Wegen und verhalte dich entsprechend."
+            "Die Devils Punchbowl Falls stürzen 131 m in die Tiefe. Der Weg führt über mehr als 400 Stufen durch Südbuchenwald zu einer Plattform, die klatschnass wird, wenn der Wasserfall viel Wasser führt. Quere den Wardens Creek nicht, wenn er schnell fließt.",
+            "Der Avalanche Peak ist eine ganz andere Nummer: 1.100 m Aufstieg auf 2,5 km bis zum Gipfel auf 1.833 m. Dort sind schon Menschen ums Leben gekommen. Geh nur bei klarem Wetter, mit frühem Start und nach Rat aus dem Besucherzentrum."
           ],
           "tips": [
-            "Der Avalanche Peak ist eine echte Hochgebirgsroute",
-            "Devils Punchbowl: eine Stunde Stufen",
-            "Castle Hill ist ein leichter Halt direkt an der Straße"
+            "Wasserfall immer, nur nicht bei Hochwasser",
+            "Avalanche Peak nur bei klarer Sicht"
           ]
         },
         {
-          "heading": "Das Dorf bietet kaum Versorgung",
+          "heading": "Parkgebühren, Diebe und Keas",
           "body": [
-            "Arthur's Pass Village hat einen kleinen Laden, ein Café und wenig Sprit und ist kein Ort, an dem du dich auf eine vollständige Versorgung verlassen solltest. Tank in Springfield auf der Ostseite oder in Kumara auf der Westseite voll und nimm Essen für die Überquerung mit.",
-            "Die <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-Campingplätze</a> beim Dorf sind einfach und können sehr kalt sein, denn sie liegen auch im Sommer in großer Höhe. Nimm wärmeres Bettzeug mit, als die Canterbury Plains vermuten lassen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Der TranzAlpine als Alternative",
-          "body": [
-            "Der TranzAlpine fährt ungefähr im selben Korridor zwischen Christchurch und Greymouth und gilt weithin als eine der besten Bahnfahrten überhaupt. Er eignet sich als Tagesausflug hin und zurück ab Christchurch ohne Fahrzeug oder als Möglichkeit, den Pass bei Wetter zu sehen, bei dem das Fahren unangenehm wäre.",
-            "Fährst du selbst, vermitteln dir die Aussichtspunkte am Otira Viaduct Lookout und im Bealey Valley die Größe des Passes ohne lange Wanderung. Beide haben Parkplätze, und an beiden schauen sich Keas dein Fahrzeug an.",
-            "Aus dem Osten kommend, unterbrechen Castle Hill und das Cave Stream Scenic Reserve die Fahrt. Cave Stream ist eine echte Höhlenwanderung durch das Wasser, für die du Taschenlampe, warme Kleidung und Vorsicht beim Wasserstand brauchst, und nach Regen sollte man sie nicht versuchen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Wo du die Überquerung unterbrichst",
-          "body": [
-            "Arthur's Pass Village ist der naheliegende Halt, aber klein, kalt und oft voll. Springfield auf der Ostseite sowie Kumara oder Hokitika auf der Westseite haben mehr Möglichkeiten und bessere Versorgung.",
-            "Ist der Pass gesperrt oder die Vorhersage schlecht, ist der Lewis Pass im Norden die alternative Querung und eine schöne Fahrt für sich, mit heißen Quellen bei Maruia am Weg."
+            "Seit dem 14. Dezember 2026 kostet der Parkplatz an der Devils Punchbowl 2,50 NZD je halbe Stunde oder 20 NZD pro Tag, nur mit Karte. Die ersten zehn Minuten sind frei, übernachten darfst du dort nicht. Wenn du im Dorf campst, geh lieber zu Fuß zum Track.",
+            "DOC warnt vor Autoaufbrüchen an den Wanderparkplätzen, also nimm Wertsachen mit. Keas zerlegen Fensterdichtungen, Scheibenwischer und Zeltstoff. Füttere sie nicht, mach alles zu und stell die Stiefel nach drinnen."
           ],
           "tips": [
-            "Das Dorf ist klein und oft voll",
-            "Der Lewis Pass ist die alternative Querung"
+            "Bankkarte mitnehmen",
+            "Nichts auf den Sitzen lassen",
+            "Stiefel nachts nach drinnen"
+          ]
+        },
+        {
+          "heading": "Winter, Wind und Hunde",
+          "body": [
+            "Zwischen Mai und Oktober kann Schnee den Pass sperren, und es kann sein, dass du Schneeketten brauchst. Bei Nordwester, einem kräftigen Nordwestwind, wird der Porters Pass mit einem hohen Van zu jeder Jahreszeit anstrengend. Schau in den Journey Planner der NZTA, bevor du von einer der beiden Seiten losfährst.",
+            "Im Nationalpark sind Hunde verboten. Das einzige Camp dieser Liste, das sie aufnimmt, ist Mistletoe Flats, an der Leine. Die nächste Möglichkeit ist Goldsborough bei Hokitika."
+          ],
+          "tips": [
+            "Im Winter Schneeketten dabeihaben",
+            "Hunde: nur Mistletoe Flats"
+          ]
+        },
+        {
+          "heading": "Den Pass in KiwiCamping planen",
+          "body": [
+            "Speichere zwei der sechs Camps in KiwiCamping, solange du in Springfield noch Empfang hast. Du siehst zu jedem Gebühr, Ausstattung und Vorhersage, und die Details lassen sich <a data-guide=\"kiwicamping-offline-data-guide\">ohne Netz</a> öffnen.",
+            "Sind Schnee oder Wind angesagt, verleg die zweite Nacht hinunter an den Lake Pearson und fahr am nächsten Tag über den Pass. Die App gibt es für das iPhone."
+          ],
+          "tips": [
+            "In Springfield entscheiden",
+            "Bei Sturmwarnung Nacht verlegen"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Wo kann man am Arthur's Pass campen?",
+          "Im Dorf am Avalanche Creek, 8 km südlich am Klondyke Corner oder weiter östlich am Hawdon Shelter, Andrews Shelter, Lake Pearson und bei den Mistletoe Flats. Alle sechs sind DOC-Campingplätze."
+        ],
+        [
+          "Kann man am Arthur's Pass kostenlos campen?",
+          "Ja. Andrews Shelter an der Mount White Road ist kostenlos und hat 20 Stellplätze. Auf den Wanderparkplätzen im Dorf darfst du nicht übernachten."
+        ],
+        [
+          "Ist der Arthur's Pass mit dem Campervan schwer zu fahren?",
+          "Bei trockenem Wetter nicht. Die Straße ist durchgehend asphaltiert, mit steilen Abschnitten auf der Otira-Seite. Bei Schnee oder starkem Wind warte einen Tag."
+        ],
+        [
+          "Wie lange dauert die Fahrt über den Arthur's Pass?",
+          "Von Christchurch nach Hokitika sind es rund 250 km und vier Stunden ohne Stopps. Von Christchurch bis ins Dorf brauchst du etwa zwei Stunden."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-Routing auf OpenStreetMap-Daten (berechnet am 28. Dezember 2026)"
+        },
+        {
+          "label": "DOC: Arthur's Pass National Park"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "DOC: Kura Tāwhiti (Castle Hill)"
+        },
+        {
+          "label": "DOC: Cave Stream Scenic Reserve"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "banks-peninsula-camping-weekend": {
@@ -2512,99 +3016,297 @@
       "priceTable": null
     },
     "south-island-two-week-road-trip": {
-      "title": "Südinsel mit dem Camper: eine realistische Runde in 14 Tagen",
-      "description": "Eine Route für zwei Wochen, die Zeit für Berge, Küste und Fiordland schützt, statt Orte zu sammeln.",
+      "title": "Roadtrip Südinsel Neuseeland: 14 Tage mit Camping 2027",
+      "description": "14 Tage Südinsel-Rundreise ab Christchurch: Tekapo, Aoraki, Wānaka, Milford Sound, Gletscher und Arthur's Pass, mit Fahrzeiten, Camps und rund 685 NZD Platzgebühren.",
       "region": "Südinsel",
-      "imageAlt": "Straße in den Bergen der Südinsel mit Campervan",
-      "intro": "Vierzehn Tage reichen für eine unvergessliche Runde durch Te Waipounamu, wenn die Reiseroute Grenzen akzeptiert. Diese Version wählt Mackenzie Country, Wānaka, Fiordland und die West Coast, mit zwei flexiblen Nächten für das Wetter.",
+      "imageAlt": "Bergstraße auf der Südinsel mit Campervan",
+      "intro": "Diese Runde beginnt und endet in Christchurch, ist rund 2.030 km lang und quert die Südalpen zweimal über verschiedene Pässe. Das sind etwa 30 Stunden Fahrt in 14 Tagen, also gut zwei Stunden pro Tag. Dreizehn Campingnächte für zwei kosten mit den Camps unten rund 685 NZD.",
       "sections": [
         {
-          "heading": "Von Christchurch nach Fiordland",
+          "heading": "Die Rundreise Tag für Tag",
           "body": [
-            "Gib Tekapo oder Aoraki zwei Nächte und fahr dann über Wānaka nach Te Anau, ohne lange Wanderungen und lange Fahrten in denselben Tag zu pressen. Queenstown kann ein Versorgungsstopp oder eine Nacht sein, aber keine Pflicht.",
-            "Buch zuerst die Nächte, die sich schwer ersetzen lassen: Aktivitäten am Milford, DOC-Camps in der Hochsaison und jeden Aufenthalt in der Ferienzeit. Lass gewöhnliche Camps in Orten drumherum flexibel."
+            "An zwei Tagen wird praktisch nicht gefahren, einer in Wānaka und einer an den Gletschern. Behandle sie als Reserve: Wenn ein Pass gesperrt ist oder eine Schiffstour ausfällt, fangen sie das auf, und der restliche Plan bleibt heil.",
+            "Die langen Tage sind 6, 7, 9 und 13. DOC rechnet für die Milford Road mit 2,5 Stunden pro Richtung, auch wenn die Karte weniger anzeigt."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Fahrt mit dem Auto ohne Stopps, gerundet, nach OSRM-Routing auf OpenStreetMap-Daten, berechnet am 28. Dezember 2026. Mit dem Campervan brauchst du länger.",
+            "head": [
+              "Tag",
+              "Route",
+              "Strecke",
+              "Fahrzeit"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Lake Tekapo",
+                "226 km",
+                "3 Std."
+              ],
+              [
+                "2",
+                "Lake Tekapo, Aoraki / Mount Cook",
+                "104 km",
+                "1 Std. 20 Min."
+              ],
+              [
+                "3",
+                "Hooker Valley Track, Twizel",
+                "65 km",
+                "50 Min."
+              ],
+              [
+                "4",
+                "Twizel, Lindis Pass, Wānaka",
+                "144 km",
+                "1 Std. 55 Min."
+              ],
+              [
+                "5",
+                "Wānaka",
+                "0 km",
+                "0 Min."
+              ],
+              [
+                "6",
+                "Wānaka, Te Anau",
+                "226 km",
+                "3 Std. 15 Min."
+              ],
+              [
+                "7",
+                "Te Anau, Milford Sound, Te Anau",
+                "235 km",
+                "5 Std."
+              ],
+              [
+                "8",
+                "Te Anau, Queenstown",
+                "171 km",
+                "2 Std. 15 Min."
+              ],
+              [
+                "9",
+                "Queenstown, Haast Pass, Pleasant Flat",
+                "165 km",
+                "2 Std. 30 Min."
+              ],
+              [
+                "10",
+                "Pleasant Flat, Haast, Franz Josef",
+                "190 km",
+                "2 Std. 35 Min."
+              ],
+              [
+                "11",
+                "Franz Josef",
+                "0 km",
+                "0 Min."
+              ],
+              [
+                "12",
+                "Franz Josef, Hokitika",
+                "134 km",
+                "1 Std. 45 Min."
+              ],
+              [
+                "13",
+                "Hokitika, Punakaiki, Arthur's Pass",
+                "224 km",
+                "3 Std. 10 Min."
+              ],
+              [
+                "14",
+                "Arthur's Pass, Christchurch",
+                "148 km",
+                "2 Std. 5 Min."
+              ]
+            ]
+          }
         },
         {
-          "heading": "Die West Coast nach Norden",
+          "heading": "Dreizehn Nächte und was sie kosten",
           "body": [
-            "Fahr erst über den Haast Pass, wenn du Straße und Vorhersage geprüft hast. Das Gletscherland braucht mindestens zwei Nächte, wenn ein Flug oder eine größere Wanderung wichtig ist, denn Wolken und Regen ändern den Plan häufig.",
-            "Hokitika oder Greymouth sind der Ort, um vor Punakaiki und der Rückfahrt über die Berge wieder Ordnung zu schaffen. Erledige Wäsche, Tanken und den Einkauf von <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">Lebensmitteln</a> gezielt auf einmal, statt jeden Tag Zeit mit kleinen Besorgungen zu verlieren."
+            "Die Mischung ist Absicht: DOC-Camps dort, wo es um die Landschaft geht, und alle paar Nächte <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Parks</a> für Strom, Duschen und Wäsche. Rund um Weihnachten und Ostern steigen die Preise in den Holiday Parks, lies die Zahlen also als normale Sommernacht.",
+            "Sparen kannst du, wenn du Twizel gegen den kostenlosen DOC-Platz Lake Poaka und eine Nacht in Te Anau gegen Henry Creek für 36 NZD tauschst. Dann kommst du insgesamt auf rund 585 NZD."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Preis für zwei Erwachsene und eine Nacht. Holiday Parks: günstigster Preis mit Strom auf ihren Buchungsseiten für Januar oder Februar 2027, Stand Dezember 2026. DOC: Erwachsenentarife, Stand 28. Dezember 2026.",
+            "head": [
+              "Nacht",
+              "Camp",
+              "Art",
+              "Pro Nacht"
+            ],
+            "rows": [
+              [
+                "1",
+                "Lakes Edge, Tekapo",
+                "Holiday Park",
+                "76 NZD"
+              ],
+              [
+                "2",
+                "White Horse Hill, Aoraki",
+                "DOC",
+                "40 NZD"
+              ],
+              [
+                "3",
+                "Twizel Holiday Park",
+                "Holiday Park",
+                "60 NZD"
+              ],
+              [
+                "4 und 5",
+                "Outlet Camp, Wānaka",
+                "Holiday Park",
+                "50 NZD"
+              ],
+              [
+                "6 und 7",
+                "Te Anau Lakeview",
+                "Holiday Park",
+                "75 NZD"
+              ],
+              [
+                "8",
+                "Creeksyde, Queenstown",
+                "Holiday Park",
+                "85 NZD"
+              ],
+              [
+                "9",
+                "Pleasant Flat, Haast",
+                "DOC",
+                "30 NZD"
+              ],
+              [
+                "10 und 11",
+                "Otto/MacDonalds, Franz Josef",
+                "DOC",
+                "36 NZD"
+              ],
+              [
+                "12",
+                "Lake Māhinapua, Hokitika",
+                "DOC",
+                "36 NZD"
+              ],
+              [
+                "13",
+                "Avalanche Creek, Arthur's Pass",
+                "DOC",
+                "36 NZD"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Rückfahrt über den Arthur's Pass",
+          "heading": "Diese vier buchen, den Rest offenlassen",
           "body": [
-            "Fahr bei Tageslicht über den Arthur's Pass, mit <a data-guide=\"winter-driving-new-zealand-campervan\">Schneeketten</a>, wenn sie verlangt werden, und mit frischer Aufmerksamkeit des Fahrers. Ist der Pass gesperrt, nimm die Verzögerung hin, statt den letzten Tag in einen unsicheren Umweg zu dehnen.",
-            "Halte die letzte Nacht in der Nähe von Christchurch frei, für Reinigung, Tanken und die Rückgabe des Mietfahrzeugs. Der Spielraum schützt die Reise auch, wenn das Wetter einen früheren Abschnitt verschiebt."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Rundtour statt Einbahnstrecke",
-          "body": [
-            "Vierzehn Tage reichen für eine echte Runde durch die Südinsel, wenn du widerstehst, noch <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, die Catlins und Marlborough draufzusetzen. Ein machbarer Kreis ist Christchurch, Tekapo, Aoraki, Wānaka, Queenstown, Te Anau, zurück die West Coast hinauf und über den Arthur's Pass.",
-            "Diese Form vermeidet Rückwege, quert die Alpen zweimal über verschiedene Pässe und lässt dich ungefähr dort enden, wo du angefangen hast. Eine zweite Region dazuzunehmen heißt meist, zwei Nächte an Orten zu streichen, derentwegen du gekommen bist."
+            "White Horse Hill ist fast das ganze Jahr über voll und muss gebucht werden. Das gilt auch für Otto/MacDonalds mit nur 20 Stellplätzen. Dazu kommen die Schiffstour auf dem Milford Sound und im Januar die Nächte in Te Anau.",
+            "Alles andere reicht außerhalb der Schulferien ein paar Tage vorher. Nur wenn diese Nächte offen sind, kannst du einen nassen Tag gegen einen trockenen tauschen."
           ],
           "tips": [
-            "Eine Runde statt hin und zurück",
-            "Die Alpen über zwei verschiedene Pässe queren",
-            "Zusätzliche Regionen kosten dich Nächte"
+            "White Horse Hill",
+            "Otto/MacDonalds",
+            "Schiffstour Milford Sound",
+            "Te Anau im Januar"
           ]
         },
         {
-          "heading": "Die drei Dinge zuerst buchen, die schnell ausgebucht sind",
+          "heading": "Tage 1 bis 5: die trockene Seite",
           "body": [
-            "Milford-Cruises, Unterkünfte am Aoraki und jeder Great Walk sind die Teile, die spät nicht mehr zu haben sind. Alles andere auf dieser Runde lässt sich den größten Teil des Jahres ein paar Tage vorher regeln.",
-            "Buch diese drei zuerst und bau die Fahrten darum herum. Versuchst du, eine Milford-Cruise in eine Route zu zwängen, die ohne sie geplant wurde, bedeutet das meist einen unangenehmen Fahrtag an einem Ende."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Das Wetter ändert den Plan mindestens einmal",
-          "body": [
-            "In zwei Wochen auf der Südinsel solltest du mit mindestens einem Tag rechnen, an dem der Pass gesperrt ist, die Cruise ausfällt oder die Wanderung unsicher ist. Das ist normal und kein Pech, und eine Reiseroute ohne Spielraum macht daraus eine Krise.",
-            "Plane zwei flexible Tage ein und halte für jede Region eine Alternative bei Regen bereit. Te Papa gibt es hier nicht, aber ein heißes Becken, ein Museum, eine Brauerei oder einfach ein langsamerer Morgen tun es auch."
+            "Tekapo ist etwas für Sterne, also komm früh an und ruh dich aus. Am Aoraki gehst du den Hooker Valley Track vor neun oder nach vier: etwa 10 km und drei Stunden hin und zurück, mit einer neuen, 189 m langen Hängebrücke, die im Juli 2026 eröffnet wurde. Wer am White Horse Hill campt, spart die 25 NZD Parkgebühr pro Tag.",
+            "Der Lindis Pass nach Wānaka ist an seinem höchsten Punkt 971 m hoch und im Sommer leicht zu fahren. Nutz den freien Tag für Roys Peak, den See oder die Wäsche."
           ],
           "tips": [
-            "Mit mindestens einem gestörten Tag rechnen",
-            "Zwei flexible Tage im Plan lassen",
-            "Pro Region eine Alternative bei Regen haben"
+            "Hooker Valley früh oder spät",
+            "In Twizel tanken, nicht am Aoraki"
           ]
         },
         {
-          "heading": "Entfernungen zwischen Sprit und Essen",
+          "heading": "Tage 6 bis 8: Fiordland",
           "body": [
-            "Die Südinsel hat lange Strecken ohne Versorgung, besonders an der West Coast, durch Fiordland und über die Pässe. Nimm Twizel, Wānaka, Te Anau, Hokitika und Greymouth als Punkte zum Auffüllen und tank, wenn du vorbeikommst, nicht erst, wenn du musst.",
-            "Auf mehreren dieser Etappen fällt der Empfang stundenlang aus. Lad die Route herunter, sag jemandem, was du vorhast, und verlass dich nicht darauf, wegen einer Buchung vorab anrufen zu können."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Was du weglassen solltest",
-          "body": [
-            "Zwei Wochen bieten nicht bequem Platz für <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, die Catlins, Marlborough und Nelson zusätzlich zur Hauptrunde. Jedes davon braucht richtig gemacht zwei bis drei Tage, und eines dazuzunehmen heißt meist, eine Nacht am Aoraki oder in Fiordland zu streichen, und das lohnt sich nicht.",
-            "Am häufigsten bereuen Reisende, die West Coast zu sehr gekürzt zu haben. Sie ist der Abschnitt mit den längsten Strecken zwischen Versorgungspunkten, den meisten Wetterstörungen und der Landschaft, an die man sich erinnert, und sie belohnt es nicht, in anderthalb Tagen durchgejagt zu werden.",
-            "Musst du etwas aus der Standardrunde streichen, lässt sich Queenstown am leichtesten kürzen. Es hat die teuersten Unterkünfte, das meiste Gedränge und im Vergleich zu Wānaka und Te Anau in der Nähe am wenigsten, was nur dort zu finden ist."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Wo du anfängst und aufhörst",
-          "body": [
-            "Christchurch und Queenstown sind die beiden wichtigsten Einstiegsorte, und beide funktionieren. Wer in Christchurch beginnt und in Queenstown endet, vermeidet Rückwege, während eine Rundreise ab und bis Christchurch eine Gebühr für Einwegmiete vermeidet.",
-            "Flüge in Queenstown sind stärker vom Wetter betroffen als in Christchurch, ist deine Abreise knapp, ist ein Ende in Christchurch deshalb die risikoärmere Option."
+            "Zwischen Te Anau und Milford Sound gibt es keinen Sprit. Fahr mit vollem Tank und vor acht Uhr los, halt lieber auf dem Rückweg als auf dem Hinweg und buch eine Schiffstour nach 11 Uhr, damit du Luft hast.",
+            "Regen verdirbt den Milford Sound nicht, er schaltet die Wasserfälle an. Gesperrt wird die Straße wegen Erdrutschen und Lawinengefahr, also prüf sie vor dem Frühstück. Der DOC-Parkplatz am Deepwater Basin kostet 3,50 NZD je halbe Stunde oder 35 NZD pro Tag."
           ],
           "tips": [
-            "Flüge in Queenstown werden öfter umgeleitet",
-            "Gebühren für Einwegmiete gegen Rückwege abwägen"
+            "In Te Anau volltanken",
+            "Stopps auf dem Rückweg"
+          ]
+        },
+        {
+          "heading": "Tage 9 bis 14: die nasse Seite und zurück",
+          "body": [
+            "Der Haast Pass bringt dich innerhalb einer Stunde in den Regenwald. Gib den Gletschern beide Nächte, denn Flüge fallen oft aus. Dann geht es nach Norden über Punakaiki, wo die Blowholes bei Flut arbeiten, und landeinwärts zum Arthur's Pass.",
+            "Übernachte am Avalanche Creek im Dorf und lauf zu den 131 m hohen Devils Punchbowl Falls, bevor du die letzten zwei Stunden nach Christchurch fährst. Keas, die neuseeländischen Bergpapageien, nagen an Gummi und Taschen, also lass nichts draußen."
+          ],
+          "tips": [
+            "Zwei Nächte an den Gletschern",
+            "Punakaiki bei Flut",
+            "Stiefel vor Keas verstecken"
+          ]
+        },
+        {
+          "heading": "Die Rundreise in KiwiCamping planen",
+          "body": [
+            "Leg die dreizehn Nächte in KiwiCamping als Reise an. Die App rechnet die Route zusammen und zeigt das Wetter an jedem Stopp. Verschiebst du eine Nacht, ändern sich die Entfernungen mit.",
+            "Speichere zu jedem Camp eine zweite Wahl im Umkreis von einer halben Stunde, für den Abend, an dem die erste voll ist. Die Details zu den Orten lassen sich auch ohne Empfang öffnen. Die App gibt es für das iPhone."
+          ],
+          "tips": [
+            "Pro Nacht eine Alternative",
+            "Wetter zwei Tage vorher prüfen"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Reichen zwei Wochen für die Südinsel?",
+          "Ja, für eine Runde. In vierzehn Tagen schaffst du Tekapo, Aoraki, Wānaka, Milford Sound, die Gletscher und den Arthur's Pass und hast noch zwei Reservetage. Nelson, Kaikōura und die Catlins hebst du dir für eine andere Reise auf."
+        ],
+        [
+          "Wie viele Kilometer hat ein Roadtrip über die Südinsel?",
+          "Diese Runde ist rund 2.030 km lang, mit 30 Stunden Fahrt. Bei 12 Litern auf 100 km verbraucht ein Campervan etwa 245 Liter Sprit."
+        ],
+        [
+          "Was kostet zwei Wochen Camping rund um die Südinsel?",
+          "Rund 685 NZD für zwei Erwachsene und 13 Nächte, davon sechs auf DOC-Campingplätzen und sieben in Holiday Parks. Die Preise gelten für normale Sommernächte Anfang 2027."
+        ],
+        [
+          "In welcher Richtung fährt man am besten um die Südinsel?",
+          "Beides geht. Wenn du zuerst zum Aoraki fährst, hast du beständiges Wetter und einfache Straßen, während du den Van kennenlernst, und die West Coast kommt zum Schluss."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OSRM-Routing auf OpenStreetMap-Daten (berechnet am 28. Dezember 2026)"
+        },
+        {
+          "label": "DOC: Aoraki / Mount Cook National Park"
+        },
+        {
+          "label": "DOC: Tipps für die Fahrt auf der Milford Road"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "new-zealand-three-week-campervan-route": {

@@ -379,7 +379,12 @@
     "doc-hut-cancellation-alerts-new-zealand": "Bir yatağın boşalmasını beklerken <a>KiwiCamping uygulaması</a> her Great Walk’un yakınındaki rezerve edilebilir ve ilk gelene açık DOC kulübelerini ve kamp alanlarını ücretleriyle listeler; böylece yedek bir gece kaydetmeye hazır olur.",
     "rankers-vs-campermate": "Yorumlar ve rezervasyonlar halledilmişse ve planlayabileceğiniz tek haritada DOC kamp alanlarını, kulübeleri ve patikaları istiyorsanız <a>KiwiCamping uygulaması</a> ikisinin de yanında durur.",
     "hipcamp-vs-campable": "Çiftlik ve bağ geceleriniz arasındaki herkese açık kamp alanları, kulübeler ve atık boşaltma istasyonları için <a>KiwiCamping uygulaması</a> hepsini tek haritaya ve tarihli bir geziye koyar.",
-    "kiwi-camp-new-zealand": "KiwiCamp kampları arasındaki geceler için <a>KiwiCamping uygulaması</a> DOC kamp alanlarını, holiday park’ları ve serbest kamp noktalarını tek haritaya koyar, her birinin ücretleri ve olanaklarıyla birlikte."
+    "kiwi-camp-new-zealand": "KiwiCamp kampları arasındaki geceler için <a>KiwiCamping uygulaması</a> DOC kamp alanlarını, holiday park’ları ve serbest kamp noktalarını tek haritaya koyar, her birinin ücretleri ve olanaklarıyla birlikte.",
+    "west-coast-south-island-road-trip": "Bu yedi günün sırasını yağmur belirler. Yola çıkmadan önce her kampın hava tahminine <a>KiwiCamping uygulamasında</a> bakın.",
+    "south-island-two-week-road-trip": "On üç gecenin tamamını <a>KiwiCamping uygulamasında</a> tek gezi olarak kaydedin, duraklar arasındaki mesafeyi ve hava durumunu görün.",
+    "bay-of-islands-camping-week": "Ada kamplarını, tatil parklarını ve rüzgâr tahminini <a>KiwiCamping uygulamasında</a> tek haritada görün.",
+    "arthurs-pass-camping-route": "Telefon çekimden çıkmadan önce altı kampın ücretini, olanaklarını ve hava tahminini <a>KiwiCamping uygulamasında</a> karşılaştırın.",
+    "christchurch-tekapo-aoraki-road-trip": "Lake Pūkaki'nin hangi yakasında gökyüzünün açık olacağına <a>KiwiCamping uygulamasında</a> bakın, dağ gününüzü ona göre seçin."
   },
   "pages": {
     "support": {
@@ -1031,99 +1036,178 @@
       "priceTable": null
     },
     "bay-of-islands-camping-week": {
-      "title": "Bay of Islands'ta Kamp: Paihia'dan Kerikeri'ye Bir Hafta",
-      "description": "Bay of Islands'ta bir hafta kamp: ada vapurları, korunaklı koylar ve Paihia, Russell ve Kerikeri'nin tarihî kasabaları, bir ya da iki üsten.",
+      "title": "Bay of Islands Kamp Rehberi 2027: 7 Günlük Plan",
+      "description": "Bay of Islands'ta bir haftalık kamp: üç gece Paihia, iki gece Urupukapuka Adası, iki gece Kerikeri'nin kuzeyi. DOC ücretleri, feribotlar ve Waitangi bilet fiyatları.",
       "region": "Bay of Islands",
       "imageAlt": "Bay of Islands'ta sakin bir koyda tekneler",
-      "intro": "Bay of Islands, yedi farklı kamp yerine iki üsten en iyi şekilde işler. Aracı birkaç gün sabit tutun, su için vapurları ve tekneleri kullanın, sonra Kerikeri ve daha sakin koylar için kuzeye geçin.",
+      "intro": "Bay of Islands'ın en güzel kamp alanları arabasız bir adada. Üç gece Paihia yakınında bir tatil parkında kalın, iki geceliğine çadırla Urupukapuka Adası'na geçin, son iki geceyi de Kerikeri'nin kuzeyindeki plajlarda geçirin. Karavanla geziyorsanız ada gecelerini atlayıp adaya feribotla günübirlik gidin.",
       "sections": [
         {
-          "heading": "İlk üssü seçin",
+          "heading": "Bir bakışta hafta",
           "body": [
-            "Paihia vapurları, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">market alışverişini</a> ve turları yürüme mesafesinde tutar; Russell ise günübirlikçiler ayrıldıktan sonra daha küçük bir sahil şeridi atmosferi sunar. Aralarında seçim yapmadan önce park ve geç varış koşullarını doğrulayın.",
-            "İlk sabahı Waitangi için kullanın ve başlıktaki cazibe noktalarının düşündürdüğünden daha fazla zaman ayırın. Alan, müze ve manzara, ziyaret tekne kalkışları arasına sıkıştırılmadığında çok daha fazlasını anlatır."
+            "Çok az araç kullanıyorsunuz: Whangārei'den itibaren tüm hafta yaklaşık 150 km. İkinci günden beşinci güne kadar karavan park halinde durabilir, işi feribotlar görür.",
+            "Hava tahmini rüzgârlıysa ikinci ve üçüncü günün yerini değiştirin. Treaty Grounds yağışlı veya rüzgârlı bir güne iyi gider, tekneler gitmez."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Otomobille, molasız sürüş. 28 Aralık 2026'da OpenStreetMap verileri üzerinde OSRM rotasıyla hesaplanıp yuvarlandı.",
+            "head": [
+              "Gün",
+              "Plan",
+              "Sürüş",
+              "Konaklama"
+            ],
+            "rows": [
+              [
+                "1",
+                "Whangārei - Paihia, yolda Kawiti Caves",
+                "70 km, 1 sa 5 dk",
+                "Paihia"
+              ],
+              [
+                "2",
+                "Waitangi Treaty Grounds",
+                "3 km, 5 dk",
+                "Paihia"
+              ],
+              [
+                "3",
+                "Yolcu feribotuyla Russell",
+                "0 km",
+                "Paihia"
+              ],
+              [
+                "4",
+                "Feribotla Urupukapuka Adası",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "5",
+                "Adada yürüyüş ve yüzme",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "6",
+                "Paihia'ya dönüş, sonra Kerikeri ve Matauri Bay",
+                "59 km, 1 sa 10 dk",
+                "Matauri Bay"
+              ],
+              [
+                "7",
+                "Plajlardan Tauranga Bay'e",
+                "21 km, 40 dk",
+                "Tauranga Bay"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Yolun yerini tekne alsın",
+          "heading": "Paihia'da üç gece",
           "body": [
-            "Yelken, kano ve su taksileri, bu bölgenin neden bir manzara noktaları zinciri değil de bir koy olduğunu ortaya koyar. Deniz hava durumunu ve işletmeci koşullarını kontrol edin, sonra parlak bir sabahta bile güneş koruması ve sıcak bir kat getirin.",
-            "Urupukapuka ve diğer adalarda yaban hayatını koruyan koruma kuralları vardır. Ekipmanı temizleyin, çöpü yanınızda götürün ve yalnızca gecelemek için belirlenmiş kamp alanlarını ve olanakları kullanın."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kerikeri ve kuzey koyları",
-          "body": [
-            "Yemek, meyve bahçeleri, tarihî yerler ve Matauri Bay ya da Whangaroa'ya daha kolay erişim için Kerikeri'ye geçin. Yaz rezervasyonları ve yerel yol trafiği, plansız bir kıyı gecesini zorlaştırabilir.",
-            "Bir günü boş bırakın. Rüzgâr bir tekne gezisini kaydırabilir, yağmur bir orman yürüyüşünü öne çıkarabilir ve esnek bir plan, haftanın en iyi koyuna ikinci bir ziyaret için yer açar."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Suda olmak işin özü",
-          "body": [
-            "Bay of Islands bir deniz destinasyonudur ve bir haftayı tamamen karada geçirmek onun çoğunu kaçırır. Seçenekler, Paihia ile Russell arasında dakikalar süren ve az tutan yolcu vapurundan tam günlük yelken, yunus ve Hole in the Rock turlarına kadar uzanır.",
-            "Havaya bağlı turları kalışınızın sonunda değil başında ayırtın. Böylece iptal edilen bir gün hafta içinde yeniden planlanabilir, kaçırdığınız şey olmaz."
+            "Paihia'da <a data-guide=\"freedom-camping-new-zealand-guide\">serbest kamp</a> yasak, bu yüzden Paihia, Waitangi veya Haruru Falls'ta bir tatil parkında yer ayırtın. Ocakta gidecekseniz tekneden önce kampı ayırtın. Şubatta ayın 6'sındaki Waitangi Günü'ne dikkat: tüm koy dolar.",
+            "Karavanı kampta bırakıp iskeleye yürüyün. Denizdeki her şey oradan kalkar: Russell feribotu, ada feribotu, yunus turları ve kanolar."
           ],
           "tips": [
-            "Tekne turlarını haftanın başında ayırtın",
-            "Russell vapuru ucuz ve hızlı",
-            "Hava için yedek bir gün bırakın"
+            "Yol kenarı değil, tatil parkı",
+            "İskeleye yürüyün",
+            "6 Şubat'a rezervasyonsuz denk gelmeyin"
           ]
         },
         {
-          "heading": "Urupukapuka Island kampı",
+          "heading": "Urupukapuka Adası'nda iki gece",
           "body": [
-            "DOC, Paihia ya da Russell'dan su taksisiyle ulaşılan Urupukapuka'da kamp alanları işletir. Bir anakara <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parkı</a>ndan gerçekten farklı bir deneyimdir: araç yok, sınırlı olanaklar ve çöpünüz dahil her şeyi içeri taşıyıp dışarı çıkarırsınız.",
-            "Alanı ve tekneyi birlikte ayırtın ve dönüş tarifesini dikkatle kontrol edin; çünkü son taksi pazarlığa açık değildir. İhtiyaç duyacağınızı sandığınızdan fazla su alın; adadaki su kaynağı sınırlı ve arıtılmamıştır."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waitangi giriş ücretine değer",
-          "body": [
-            "Waitangi Treaty Grounds ülkenin tarihsel olarak en önemli tek yeridir ve ziyareti yalnızca binalar değil, rehberli tur ve kültürel gösteri etkili kılar. Yarım gün ayırın ve tek başınıza dolaşmak yerine rehberli seçeneği alın.",
-            "Daha tam bir tablo için Russell müzesi ve 1845 çatışmalarından kalma tüfek kurşunu hasarını taşıyan Christ Church ile eşleştirin. İki yer birlikte bölgeyi, her biri tek başına olduğundan çok daha iyi anlatır."
+            "DOC'un adada üç kamp alanı var: 55 çadır yeriyle Urupukapuka Bay, 20 yeriyle Cable Bay ve iki yeriyle Sunset Bay. Yalnızca çadır kurulur, bir yerde en fazla dört kişi kalabilir ve rezervasyon zorunludur. Urupukapuka Bay ve Cable Bay'de yetişkin $18, çocuk $9. Urupukapuka Bay'de ücret 26 Aralık - 8 Şubat arasında $20 ve $10'a çıkar.",
+            "Ateş yakmak da evcil hayvan getirmek de yasak; Otehei Bay'deki bir kafeden başka dükkân da yok. Yiyeceğinizi kapalı kaplarda getirin. Paihia'dan feribot yazın en yoğun döneminde her gün kalkar, deniz taksileri yıl boyu çalışır. Ne kadar bagaj aldıklarını sorun. Urupukapuka Bay, Otehei Bay iskelesine 15 dakikalık yürüyüş mesafesinde."
           ],
           "tips": [
-            "Kendi başınıza değil, rehberli turu alın",
-            "Waitangi için yarım gün ayırın",
-            "Bağlam için Russell ile eşleştirin"
+            "Yalnız çadır, rezervasyon şart",
+            "Tüm yiyeceğinizi yanınıza alın",
+            "Feribotta bagaj sınırını sorun"
           ]
         },
         {
-          "heading": "Burada yaz gerçekten kalabalıktır",
+          "heading": "Waitangi: bilete neler dahil",
           "body": [
-            "Paihia ve Russell'da Ocak, dolu kamp alanları, ayrılmış tekne turları ve vapur için kuyruklar demektir. Aynı zamanda sıcak, sakin ve suyun en iyi olduğu zamandır; bu yüzden takas tek taraflı değil, gerçektir.",
-            "Kasım ya da Mart'taki ara sezon aynı kıyı şeridini boşluk ve daha düşük fiyatlarla sunar; yine de su daha serindir ve bazı işletmeciler programlarını azaltır. İstediğiniz turun hâlâ çalıştığını kontrol edin. Yılın en yoğun gecesi için <a data-guide=\"new-years-eve-summer-event-camping-new-zealand\">Yılbaşı gecesi kampı</a> rehberimize bakın."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Koyun çevresinde nerede kalınır",
-          "body": [
-            "Paihia en çok konaklamaya ve Russell'a vapura sahiptir; bu onu tekne olmadan bir hafta için pratik üs yapar. Aynı zamanda en yoğun ve en gürültülü yerdir, özellikle Ocak'ta. Russell daha sakin ve daha çekicidir ama daha az kamp alanı vardır ve her şey vapur tarifesine göre işler.",
-            "Kerikeri, tarihî Stone Store ve Kemp House, iyi yemek ve daha ucuz alanlarla iç kesimde yer alır; sahil şeridinden bir mola istiyorsanız birkaç gece için iyi çalışır. Paihia'dan yaklaşık yirmi dakikadır.",
-            "Daha da sessizi için Bay of Islands'ın kuzeyindeki Matauri Bay ve Tauranga Bay çevresindeki kamp alanları, trafiğin çok küçük bir kısmıyla karşılaştırılabilir bir kıyı şeridi sunar ve kuzeye giderken kolay bir sapmadır."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Yağmurlu gün seçenekleri",
-          "body": [
-            "Northland önemli miktarda yağmur alır ve burada bir hafta genellikle ıslak bir gün içerir. Waitangi Treaty Grounds, Kerikeri tarihî binaları ve Waiomio yakınındaki Kawiti ışık böceği mağaraları havadan bağımsız işler.",
-            "Tekne turları iptal edilmesi en olası şeydir; bu da onları sona saklamak yerine haftanın başında ayırtmanın gerekçesidir."
+            "30 Eylül 2027'ye kadar yetişkin bileti yurt dışından gelenlere $78, Yeni Zelanda'da ikamet edenlere $39. 13-17 yaş arası yarı fiyat öder, 13 yaşından küçükler ücretsizdir. Bilet rehberli turu, kültürel gösteriyi ve iki müzeyi kapsar, art arda iki gün geçerlidir.",
+            "İki günü de kullanın. Tur ve gösteri için öğleye doğru gidin, ertesi gün müzeler ve bahçeler sakinken erkenden dönün."
           ],
           "tips": [
-            "Tekne turlarını haftanın başında ayırtın",
-            "Waitangi ve Kerikeri yağmurda da çalışır"
+            "Art arda iki gün geçerli",
+            "13 yaş altı ücretsiz",
+            "İkamet belgenizi getirin"
+          ]
+        },
+        {
+          "heading": "Karavanı yerinden oynatmadan Russell",
+          "body": [
+            "Paihia'dan kalkan yolcu feribotu sizi doğrudan Russell sahiline götürür; kasaba yürüyerek gezilecek kadar küçük. Christ Church, Flagstaff Hill ve Long Beach bir günü doldurur.",
+            "O tarafta kamp yapmak isterseniz Opua'dan Okiato'ya arabalı feribotu kullanın. Yolculuk on dakika. Tek yön ücret, yolcular dahil, 6 m'den kısa araçlar için $19,80, 6-8 m arası için $33,80, 8-10 m arası için $41,10."
+          ],
+          "tips": [
+            "Günübirlik gezi için yolcu feribotu",
+            "Arabalı feribot yalnız kalacaksanız"
+          ]
+        },
+        {
+          "heading": "Kerikeri ve kuzeydeki plajlar",
+          "body": [
+            "Kerikeri'de ülkenin en eski taş binası Stone Store, bir şelale ve son büyük süpermarket var. Alışverişi burada yapıp Matauri Bay'e sürün. Rainbow Warrior anıtı plajın yukarısındaki burunda; Cavalli Adaları manzarası tırmanışa değer.",
+            "Hem Matauri Bay'de hem Tauranga Bay'de kumsalın hemen üstünde bir <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parkı</a> var. Son yollar dar ve dik, gün ışığında varın. Tauranga Bay'den Cape Reinga'ya devam edebilir veya güneye dönebilirsiniz."
+          ],
+          "tips": [
+            "Alışveriş Kerikeri'de",
+            "Gün ışığında varın"
+          ]
+        },
+        {
+          "heading": "Haftayı KiwiCamping'de planlayın",
+          "body": [
+            "KiwiCamping'de koyu açtığınızda <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parklarını</a>, DOC alanlarını ve atık boşaltma istasyonlarını her birinin hava tahminiyle birlikte görürsünüz. Ada günleriyle Waitangi arasında seçim yapmak böylece kolaylaşır.",
+            "Rüzgâr feribotu durdurabilir; tekneye binmeden önce ada kampını ve anakarada bir yedeği kaydedin. Uygulama iPhone içindir."
+          ],
+          "tips": [
+            "Ada günlerini rüzgâra göre seçin",
+            "Anakarada bir yedek tutun"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Bay of Islands'ta bir adada kamp yapılabilir mi?",
+          "Evet. DOC'un Urupukapuka Adası'nda üç çadır kamp alanı var: Urupukapuka Bay, Cable Bay ve Sunset Bay. Rezervasyon yapmanız ve yiyeceğinizi yanınızda götürmeniz gerekir."
+        ],
+        [
+          "Urupukapuka Adası'na karavanla gidilir mi?",
+          "Hayır. Arabalı feribot yok ve kamp alanları yalnızca çadır kabul ediyor. Karavanı Paihia'da bırakıp günübirlik ya da çadırla gidin."
+        ],
+        [
+          "Bay of Islands için kaç gün gerekir?",
+          "Üç gün; Waitangi, Russell ve bir tekne gezisine yeter. Bir hafta ayırırsanız Urupukapuka Adası'nda iki gece ve Kerikeri'nin kuzeyindeki plajlar da eklenir."
+        ],
+        [
+          "Waitangi Treaty Grounds'u gezmek kaç para?",
+          "30 Eylül 2027'ye kadar yurt dışından gelen yetişkinlere $78, Yeni Zelanda'da ikamet edenlere $39. 13 yaşından küçükler ücretsiz; bilet art arda iki gün geçerli."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesabı (28 Aralık 2026)"
+        },
+        {
+          "label": "DOC: Urupukapuka Island"
+        },
+        {
+          "label": "Waitangi Treaty Grounds: biletler"
+        },
+        {
+          "label": "Northland Ferries: Bay of Islands arabalı feribotu"
+        },
+        {
+          "label": "Far North District Council: sorumlu kamp"
+        }
+      ],
       "priceTable": null
     },
     "east-cape-road-trip": {
@@ -1614,195 +1698,480 @@
       "priceTable": null
     },
     "christchurch-tekapo-aoraki-road-trip": {
-      "title": "Christchurch'ten Lake Tekapo ve Aoraki'ye 5 günlük yol gezisi",
-      "description": "Klasik iç bölge rotasında Canterbury ovaları, turkuaz göller ve alp havası.",
+      "title": "Christchurch - Mount Cook Kamp Rotası 2027: 5 Gün",
+      "description": "Christchurch'ten Tekapo, Aoraki Mount Cook ve Twizel'e beş gün: günlük sürüşler, ücretsizden $86'ya kamplar, yeni Hooker Valley köprüsü ve otopark ücretleri.",
       "region": "Mackenzie Country",
       "imageAlt": "Lake Pūkaki kıyısında Aoraki'ye giden yol",
-      "intro": "Beş gün, Mackenzie Havzası'na nefes aldırır. Gezi, Tekapo ve Aoraki'ye tam birer gün ayrıldığında en iyi halini alır; hangi yürüyüşlerin ve seyir noktalarının programa gireceğine hava durumu karar verir.",
+      "intro": "Christchurch'ten Tekapo ve Aoraki Mount Cook için beş gün ideal. Toplam yaklaşık 700 km yol yapar, dört gece kalır ve Hooker Valley için açık bir güne denk gelmek üzere iki şansınız olur. İki kişilik kamp tüm gezi boyunca, ne kadar elektrik istediğinize göre $144 ile yaklaşık $310 arasında tutar.",
       "sections": [
         {
-          "heading": "Canterbury Ovaları'nı geçmek",
+          "heading": "Beş gün, dört gece",
           "body": [
-            "Özel gıdaları, yakıtı ve ekipmanı Christchurch'te alın, rahat bir ilk mola için de Geraldine'i kullanın. Güçlü kuzeybatı rüzgârları, dağlar daha görünmeden bile yüksek gövdeli araçları etkileyebilir.",
-            "Lake Tekapo yoğun sezonlarda hızla dolar. Boş bir göl kıyısı alanının kamp yapmaya izin verdiğini varsaymak yerine yasal gecelemeyi önceden ayırtın ve ışığı düşük tutarak karanlık gökyüzü ortamını koruyun."
+            "Geraldine ve Fairlie üzerinden çıkın, dağın eteğinde iki gece kalın, sonra Twizel üzerinden dönün. İkinci günün tahmini kötüyse dördüncü günle yerini değiştirin. Tekapo güneşliyken Aoraki'nin üstünde sık sık bulut olur.",
+            "Son gün eve dönüş otomobille dört saate yakın, karavanla daha uzun. O öğleden sonraya uçuş almayın."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Otomobille, molasız sürüş. 28 Aralık 2026'da OpenStreetMap verileri üzerinde OSRM rotasıyla hesaplanıp yuvarlandı.",
+            "head": [
+              "Gün",
+              "Güzergâh",
+              "Mesafe",
+              "Sürüş",
+              "Konaklama"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Geraldine, Fairlie, Lake Tekapo",
+                "227 km",
+                "3 sa 5 dk",
+                "Tekapo"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Lake Pūkaki, Aoraki",
+                "107 km",
+                "1 sa 25 dk",
+                "White Horse Hill"
+              ],
+              [
+                "3",
+                "Hooker Valley ve Tasman Glacier",
+                "20 km",
+                "30 dk",
+                "White Horse Hill"
+              ],
+              [
+                "4",
+                "Aoraki, Twizel, Lake Ruataniwha",
+                "66 km",
+                "55 dk",
+                "Twizel"
+              ],
+              [
+                "5",
+                "Twizel, Lake Tekapo, Christchurch",
+                "283 km",
+                "3 sa 50 dk",
+                "Ev"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Tekapo'dan Aoraki'ye",
+          "heading": "Rota üzerindeki kamplar ve fiyatları",
           "body": [
-            "Lake Pūkaki boyunca kuzeye ancak Aoraki yolunu ve park uyarılarını kontrol ettikten sonra ilerleyin. Manzara sık sık durmaya teşvik eder, ancak yapılmış cepleri kullanın ve trafik şeritlerini açık bırakın.",
-            "Aoraki'de hava hızla değişir ve popüler yürüyüş yolları rüzgâr, çığ ya da sel riski nedeniyle kapanabilir. Erken yola çıkın, katmanlı giysi taşıyın ve alp tahmini bozulunca kısa bir vadi yürüyüşünü seçin."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Twizel ve dönüş",
-          "body": [
-            "Twizel yakıt, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">market alışverişi</a> ve açıkta kalan üst vadiye karşı korunaklı bir alternatif sunar. Uzun bir yürüyüşten sonra bir dinlenme gecesi eklemek için de mantıklı bir yerdir.",
-            "Fairlie üzerinden dönün ya da Wānaka'ya ancak gerçekçi bir <a data-guide=\"new-zealand-driving-day-planner\">sürüş günü</a> planıyla devam edin. Manzara; yorgunluğu, yan rüzgârı ve kiralık araç iade saatlerini daha az gerçek yapmaz."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mackenzie bir karanlık gökyüzü koruma alanıdır",
-          "body": [
-            "Aoraki Mackenzie Uluslararası Karanlık Gökyüzü Koruma Alanı; Tekapo, Twizel ve Aoraki bölgesini kapsar ve buradaki gece gökyüzü, ulaşılabilen en iyi gökyüzleri arasındadır. Koruma alanında aydınlatma her yerde kısıtlıdır; yıldızların bu kadar güzel olmasının nedeni budur.",
-            "Kırmızı bir el feneri kullanın, mümkün olduğunda araç farlarını kapalı tutun ve gözlerinizin düzgün alışması için yirmi dakika bekleyin. Tam parlaklıkta bir telefon ekranı, çevrenizdeki herkes için bunu bozar."
+            "Geziyi White Horse Hill'e göre kurun, çünkü Hooker Valley Track doğrudan bu kamp alanından başlıyor. Rezervasyon zorunlu ve alan, özellikle Noel'den şubat ortasına kadar, sık sık dolu. Elektrik yok; yılın hiçbir döneminde ateşe ve köpeğe izin verilmiyor.",
+            "Doluysa vadinin 20 dakika aşağısındaki Glentanner'da elektrik ve duş var. Tekapo kasabasında <a data-guide=\"freedom-camping-new-zealand-guide\">serbest kamp</a> yasak."
           ],
           "tips": [
-            "Geceleri kırmızı el feneri kullanın",
-            "Gözlerin alışması için yirmi dakika",
-            "Aydınlatma bir nedenle kısıtlı"
+            "Önce White Horse Hill'i ayırtın",
+            "Yedek: Glentanner",
+            "Tasarruf için Lake Poaka"
+          ],
+          "table": {
+            "caption": "İki yetişkin için tek gecelik fiyat. Tatil parkları: Ocak 2027 rezervasyon sayfaları veya başlangıç fiyatları, Aralık 2026'da bakıldı. DOC: yetişkin ücretleri, 28 Aralık 2026'da bakıldı.",
+            "head": [
+              "Kamp",
+              "Elektriksiz",
+              "Elektrikli",
+              "Köpek"
+            ],
+            "rows": [
+              [
+                "Lakes Edge, Tekapo",
+                "$64'tan",
+                "$76'dan",
+                "Parka sorun"
+              ],
+              [
+                "White Horse Hill, Aoraki (DOC)",
+                "$40",
+                "Yok",
+                "Yasak"
+              ],
+              [
+                "Glentanner, Lake Pūkaki",
+                "$74'ten",
+                "$86'dan",
+                "Parka sorun"
+              ],
+              [
+                "Twizel Holiday Park",
+                "$50",
+                "$60",
+                "Parka sorun"
+              ],
+              [
+                "Lake Ruataniwha, Twizel",
+                "$48'dan",
+                "$55",
+                "Serbest"
+              ],
+              [
+                "Lake Middleton, Ōhau (DOC)",
+                "$20",
+                "Yok",
+                "Tasmalı"
+              ],
+              [
+                "Lake Poaka, Twizel (DOC)",
+                "Ücretsiz",
+                "Yok",
+                "Yasak"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hooker Valley Track ve yeni köprüsü",
+          "body": [
+            "Temmuz 2026'da eski ikinci köprünün yerine 189 m'lik bir asma köprü açıldı. DOC'a göre Yeni Zelanda'nın en uzunu; Hooker Lake'e kadar patikanın tamamı da yeniden açık. Neredeyse düz bir arazide gidiş dönüş 10 km için yaklaşık üç saat ayırın.",
+            "Kasımdan nisana parkın en kalabalık yürüyüşü bu. Sabah dokuzdan önce ya da öğleden sonra dörtten sonra başlayın. Vaktiniz darsa otoparktan 15 dakika uzaktaki ilk köprüden dönün."
+          ],
+          "tips": [
+            "İlk köprü: 15 dk",
+            "İkinci köprü: 45 dk",
+            "Hooker Lake: 1 sa 30 dk"
           ]
         },
         {
-          "heading": "Tekapo güzel ve son derece kalabalık",
+          "heading": "Otopark artık kaça",
           "body": [
-            "Church of the Good Shepherd ülkenin en çok fotoğraflanan yapılarından biridir ve tur otobüsü trafiği bunu yansıtır. Fotoğraflardaki yer gibi hissettirdiği tek zamanlar sabahın erken saatleri ve akşamın geç saatleridir.",
-            "Burası aynı zamanda bir anıt değil, hizmet veren bir kilisedir ve ayinler fotoğrafçılığın önündedir. Bu arada göl kıyısındaki acı baklalar, Kasım'da ne kadar güzel görünseler de yerli bir özellik değil, istilacı bir yabani ottur."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Aoraki'de hava ve Hooker Valley",
-          "body": [
-            "Hooker Valley Track parkın öne çıkan kısa yürüyüşüdür: gidiş dönüş üç saat, büyük ölçüde düz, üç asma köprü ve sonunda üzerinde dağın yükseldiği bir buzul gölü. Çoğu kişi için yapılabilir ve sabah ışığına göre zamanlamaya değer.",
-            "Köydeki hava vadideki hava değildir ve rüzgâr vadiden şiddetle geçer. Sıcak bir günde bile rüzgâr geçirmez bir kat taşıyın ve Twizel'in şehir tahminine güvenmek yerine tahmini ziyaretçi merkezinden kontrol edin."
+            "White Horse Hill otoparkı yarım saati $2,50 veya günlüğü $25, yalnızca kartla; ilk 20 dakika ücretsiz. Kampçılar kamp alanına park eder ve ödemez. Tasman Glacier otoparkı 14 Aralık 2026'dan beri yarım saati $2,50 veya günlüğü $20.",
+            "Oradan buzu ve gölünü gören noktaya 300'den fazla basamak ve yaklaşık 15 dakika var. White Horse Hill'de kamp yapıyorsanız ödeyeceğiniz tek otopark ücreti bu."
           ],
           "tips": [
-            "Hooker Valley gidiş dönüş üç saat",
-            "Rüzgâr vadiden şiddetle geçer",
-            "Tahmini ziyaretçi merkezinden kontrol edin"
+            "Banka kartı, nakit geçmez",
+            "Kampçıya kamp alanında park ücretsiz"
           ]
         },
         {
-          "heading": "Konaklama bir yerde toplanmış ve doluyor",
+          "heading": "Yakıt, yiyecek ve rüzgâr",
           "body": [
-            "Aoraki köyünde yatak sayısı sınırlıdır ve White Horse Hill'deki <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanı</a> yazın her gün dolar. Twizel ve Lake Pukaki'de daha fazla seçenek vardır ve makul sürüş mesafesindedir; bu yüzden çoğu gezgin için pratik üs olurlar.",
-            "Yazın istisnasız önceden rezervasyon yapın ve köyde market olmadığını unutmayın. Vadiye çıkmadan önce Twizel ya da Fairlie'de erzak alın."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Geraldine, Fairlie ve yaklaşım",
-          "body": [
-            "Geraldine ve Fairlie üzerinden geçen iç bölge rotası standart yaklaşımdır ve iki kasaba da erzak için uğramaya değer; Fairlie, Tekapo'dan önceki son pratik ikmal noktasıdır. Burkes Pass'ın tırmanışı Mackenzie'ye geçişi işaretler ve manzaradaki değişim ani olur.",
-            "Aoraki yolu üzerindeki Lake Pukaki seyir noktası, gölün ucundaki dağa klasik bakışı sunar ve renk, fotoğrafların gösterdiği kadar gerçekten doğal değildir; askıdaki buzul tozundan kaynaklanır. Sabahın erken saatleri en sakin zamandır ve yansımalar rüzgâr çıkmadan önce en iyi halindedir.",
-            "Aoraki köyüne giden yol çıkmaz sokaktır; anayoldan her yönde 55 kilometredir. Dönüşü, bir yere giderken uğranan bir durak gibi görmek yerine güne hesaba katın, çünkü geçiş yolu yoktur."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kaplıcalar ve yağmurlu gün seçeneği",
-          "body": [
-            "Tekapo Springs ve Omarama'daki havuzlar, hava kapandığında yapacak bir şey sunar; Mackenzie'de hava çok az haber vererek kapanır. İkisi de ana rotanın kolay erişiminde.",
-            "Mount John gözlemevi turları havaya bağlıdır ve hızla dolar. İlk gecenizde tahmin açıksa, ertelemek yerine o gece katılın."
+            "Depoyu Tekapo'da veya Twizel'de doldurun. Aoraki Mount Cook Village'da benzin yok, yalnızca küçük bir dükkân var. Fairlie ve Geraldine, giderken öğle yemeği ve etli börek (pie) molası için güzel.",
+            "Buradaki asıl tehlike kuzeybatı rüzgârı. Gökyüzü açıkken bile Lake Pūkaki boyunca sert sağanaklar halinde esebilir; yatmadan önce tenteyi toplayın ve kapıyı açarken tutun. Kışın sabahları State Highway 80'de buz bekleyin."
           ],
           "tips": [
-            "Açık bir gece bulduğunuzda değerlendirin",
-            "Kaplıcalar kötü hava gününü kurtarır"
+            "Yakıt Tekapo veya Twizel'den",
+            "Gece tente kapalı"
+          ]
+        },
+        {
+          "heading": "Yıldızlar için iki açık gece",
+          "body": [
+            "Tekapo, Twizel ve Aoraki bir karanlık gökyüzü koruma alanının içinde. Gökyüzü en karanlık halini yeni ay dolaylarında alır. Yanında kasaba olmadığı için White Horse Hill bu iş için Tekapo'dan daha iyi.",
+            "Kış geceleri hem daha uzun hem daha soğuk: Twizel'de ortalama en düşük sıcaklık temmuzda -3 °C, ocakta ise 9 °C. Yazın bile sıcak tutan bir uyku tulumu getirin."
+          ],
+          "tips": [
+            "Yeni aya göre planlayın",
+            "Beyaz değil kırmızı fener"
+          ]
+        },
+        {
+          "heading": "Beş günü KiwiCamping'de planlayın",
+          "body": [
+            "KiwiCamping'de White Horse Hill, Glentanner ve Twizel'i bir geziye ekleyip hava tahminlerini karşılaştırın. Dağa hangi günü ayıracağınızı buradan anlarsınız.",
+            "Uygulama, Lake Pūkaki boyunca çekim kesildiğinde de ücret ve olanak bilgilerini okunur tutar. iPhone içindir."
+          ],
+          "tips": [
+            "Tahminleri karşılaştırıp günü seçin",
+            "Yedek olarak Glentanner'ı kaydedin"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Tekapo ve Mount Cook için kaç gün gerekir?",
+          "Christchurch'ten beş gün rahattır: bir gece Tekapo, iki gece Aoraki, bir gece Twizel. Twizel'i ve dağdaki ikinci geceyi çıkarırsanız üç gün de olur."
+        ],
+        [
+          "Mount Cook'ta kamp yapılabilir mi?",
+          "Evet, Hooker Valley Track'in başladığı DOC'un White Horse Hill kamp alanında. Yetişkin $20, çocuk $10; rezervasyon zorunlu."
+        ],
+        [
+          "Hooker Valley Track açık mı?",
+          "Evet. Hooker Lake'e kadar patikanın tamamı Temmuz 2026'da 189 m'lik yeni köprüyle yeniden açıldı. Rüzgâr ve kar kapatabildiği için gitmeden önce DOC uyarılarına bakın."
+        ],
+        [
+          "Mount Cook'ta otopark ücretli mi?",
+          "Evet, White Horse Hill'de yarım saati $2,50 veya günlüğü $25, ilk 20 dakika ücretsiz. Rezervasyonlu kampçılar kamp alanına ücret ödemeden park edebilir."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesabı (28 Aralık 2026)"
+        },
+        {
+          "label": "DOC: Hooker Valley Track"
+        },
+        {
+          "label": "DOC: White Horse Hill Campground"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapo"
+        },
+        {
+          "label": "Glentanner Park Centre"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Mackenzie District Council: kamp"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "west-coast-south-island-road-trip": {
-      "title": "Güney Adası Batı Kıyısı kamp yol gezisi",
-      "description": "Westport'tan Haast'a yağmur ormanı, kireçtaşı, buzullar ve Tasman Denizi.",
-      "region": "Batı Kıyısı",
-      "imageAlt": "Batı Kıyısı'nda Tasman Denizi ile buluşan yağmur ormanı",
-      "intro": "Batı Kıyısı, görülecek yerlerin bir kontrol listesinden çok havanın içinden bir yolculuktur. Altı ya da yedi gün yağmura hareket alanı bırakır, buzul vadilerinin aceleyle geçilen duraklara dönüşmesini önler ve her uzun kesimi gün ışığına yerleştirir.",
+      "title": "West Coast Kamp Rotası 2027: Güney Adası'nda 7 Gün",
+      "description": "Westport'tan Wānaka'ya 7 günlük West Coast rotası: günlük sürüş süreleri, DOC kamp alanları ve ücretleri, buzul yürüyüşleri, benzinsiz etaplar, yağmurlu gün planı.",
+      "region": "West Coast",
+      "imageAlt": "West Coast'ta Tasman Denizi'ne uzanan yağmur ormanı",
+      "intro": "West Coast boyunca Westport'tan Wānaka'ya yol yaklaşık 560 km ve direksiyonda sekiz saatten az. Yani bir haftada her günün büyük kısmı yürüyüşe kalıyor. Aşağıdaki planda günlük sürüş iki buçuk saati geçmiyor. Hokitika yakınındaki bir gölde iki gece kalınıyor, buzullarda da bir gün yedek tutuluyor, çünkü yağmur o günlerden birini mutlaka isteyecek.",
       "sections": [
         {
-          "heading": "Westport'tan Hokitika'ya",
+          "heading": "Bir bakışta yedi gün",
           "body": [
-            "Ayrılmadan önce Buller Gorge'u ve kıyı karayolunu kontrol edin, sonra Punakaiki'de sabit bir dakikaya göre değil gelgit ve dalgaya göre durun. Blowhole'lar doğal oluşumlardır, programlı gösteriler değildir.",
-            "Hokitika ilk güçlü <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">yeniden ikmal</a> noktasıdır ve ekipmanı kurutmak için iyi bir yerdir. Pounamu'yu yalnızca saygın yerel satıcılardan alın ve kültürel hikâyelere bir hediyelik eşya etiketinden daha fazla özenle yaklaşın."
+            "Nelson veya Picton'dan geliyorsanız Westport'tan başlayın. Christchurch'ten geliyorsanız Arthur's Pass'i aşıp plana ikinci gün Hokitika'dan katılın. Rota Wānaka'dan ters yönde de işler.",
+            "En uzun etap altıncı gün: Fox Glacier'dan Haast Nehri'ni geçip Pleasant Flat'e. Hizmet noktasının en az olduğu etap da bu, o yüzden erken ve dolu depoyla çıkın."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Otomobille, molasız sürüş. 28 Aralık 2026'da OpenStreetMap verileri üzerinde OSRM rotasıyla hesaplanıp yuvarlandı. Karavanla daha uzun süre ayırın.",
+            "head": [
+              "Gün",
+              "Güzergâh",
+              "Mesafe",
+              "Sürüş",
+              "Konaklama"
+            ],
+            "rows": [
+              [
+                "1",
+                "Westport, Punakaiki, Greymouth",
+                "101 km",
+                "1 sa 20 dk",
+                "Greymouth"
+              ],
+              [
+                "2",
+                "Greymouth, Hokitika, Lake Māhinapua",
+                "50 km",
+                "45 dk",
+                "Lake Māhinapua"
+              ],
+              [
+                "3",
+                "Hokitika Gorge ve Lake Kaniere",
+                "116 km",
+                "1 sa 50 dk",
+                "Lake Māhinapua"
+              ],
+              [
+                "4",
+                "Lake Māhinapua, Franz Josef",
+                "124 km",
+                "1 sa 40 dk",
+                "Otto/MacDonalds"
+              ],
+              [
+                "5",
+                "Franz Josef, Fox Glacier, Lake Matheson",
+                "47 km",
+                "50 dk",
+                "Fox Glacier"
+              ],
+              [
+                "6",
+                "Fox Glacier, Haast, Pleasant Flat",
+                "168 km",
+                "2 sa 10 dk",
+                "Pleasant Flat"
+              ],
+              [
+                "7",
+                "Pleasant Flat, Blue Pools, Wānaka",
+                "97 km",
+                "1 sa 20 dk",
+                "Wānaka"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Buzul bölgesi",
+          "heading": "Nerede kamp yapılır, kaça mal olur",
           "body": [
-            "Franz Josef ve Fox vadi yürüyüşleri, havaya bağlı uçuşlar ve yoğun tatil konaklaması sunar. Güncel buzul erişimi işaretli parkurları ve kapanışları izler. Eski fotoğraflar ziyaretçilerin bugün nerede güvenle durabileceğini göstermez.",
-            "Bir etkinlik penceresini rezervasyonsuz bırakın, çünkü bulut ve yağmur hızla hareket eder. Yağışlı bir gün yine de orman yürüyüşlerine, kaplıcalara ya da yavaş bir sürüşe uygun olabilir, ama daha net bir manzara için asla bir bariyeri geçmeyin."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Haast ve alp çıkışı",
-          "body": [
-            "Güneye giden yol dar köprüler, şelaleler ve kum sineği bölgesi içerir. Sinek kovucu taşıyın, sineklikleri erken kapatın ve virajlarda durmak yerine belirlenmiş cep alanlarını kullanın.",
-            "Haast Geçidi'ni aşmadan önce kar, heyelan ve kapanışları kontrol edin. Haast'ta ya da Fox'ta yakıt alın ve Wānaka'ya hava kararmadan ulaşın, çünkü son göl kıyısı virajları tam dikkat ister."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Yağmur istisna değil, koşuldur",
-          "body": [
-            "Batı Kıyısı'nın bazı bölgeleri yılda beş metreden fazla yağmur alır ve Fox ile Franz Josef dünyadaki en yağışlı yerleşik bölgelerden bazılarında yer alır. Burada yağmurdan kaçınmaya göre planlanan bir gezi başarısız olur, yağmurda yolculuk etmeye göre planlanan gezi gayet iyi gider.",
-            "Düzgünce hazırlanın: gerçekten su geçirmez bir dış kat, önemli her şey için kuru çantalar, yedek çoraplar ve araçta bir şeyleri kurutacak bir yer. Ödülü neredeyse boş kamp alanları ve görünüşünü havaya borçlu yağmur ormanıdır."
+            "Bu rotanın omurgası <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanları</a>. Tuvaletleri var ama elektrikleri yok. Duş ve şarj için Greymouth'ta veya buzullarda bir tatil parkında kalmayı planlayın. Otto/MacDonalds ve Lake Paringa için rezervasyon şart ve ikisi de küçük.",
+            "Fox Glacier yakınındaki Gillespies Beach'te sekiz yer var. DOC, giriş yolunun karavanlara ve çekme karavanlara uygun olmadığını belirtiyor. Ya çadır ve otomobille gidin ya da köyde kalın."
           ],
           "tips": [
-            "Yağmurdan kaçınmayı değil, içinde yolculuğu planlayın",
-            "Önemli her şey için kuru çantalar",
-            "Boş kamp alanları ödüldür"
+            "Önce Otto/MacDonalds'ı ayırtın",
+            "Ortada bir elektrikli gece",
+            "Gillespies Beach çadırlık"
+          ],
+          "table": {
+            "caption": "Kişi başı gecelik DOC ücretleri, kuzeyden güneye. 28 Aralık 2026'da bakıldı.",
+            "head": [
+              "Kamp alanı",
+              "Yetişkin",
+              "Çocuk",
+              "Yer sayısı"
+            ],
+            "rows": [
+              [
+                "Lyell, Buller Gorge",
+                "$18",
+                "$9",
+                "18"
+              ],
+              [
+                "Lake Māhinapua",
+                "$18",
+                "$9",
+                "100"
+              ],
+              [
+                "Hans Bay, Lake Kaniere",
+                "$15",
+                "$7,50",
+                "40"
+              ],
+              [
+                "Lake Ianthe",
+                "$10",
+                "$5",
+                "12"
+              ],
+              [
+                "Otto/MacDonalds",
+                "$18",
+                "$9",
+                "20"
+              ],
+              [
+                "Gillespies Beach",
+                "$18-$20",
+                "$9-$10",
+                "8"
+              ],
+              [
+                "Lake Paringa",
+                "$18",
+                "$9",
+                "12"
+              ],
+              [
+                "Pleasant Flat",
+                "$15",
+                "$7,50",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Punakaiki: gelgit, dalga ve ücretli otopark",
+          "body": [
+            "Pancake Rocks'taki su püskürmeleri için denizin yükselmiş olması ve batıdan dalga gelmesi gerekir. Westport'ta gelgit saatine bakın ve oraya olan 45 dakikalık yolu buna göre ayarlayın. Sakin bir alçak sularda da kayalar yürümeye değer, ama hiçbir şey fışkırmaz.",
+            "DOC artık otopark için ücret alıyor: yarım saati $2,50 veya günlüğü $20, yalnızca kartla, ilk on dakika ücretsiz. Punakaiki'de benzin istasyonu yok, depoyu Westport'ta ya da Greymouth'ta doldurun."
+          ],
+          "tips": [
+            "Deniz yükselmişken gidin",
+            "Otopark için banka kartı",
+            "Punakaiki'de benzin yok"
           ]
         },
         {
-          "heading": "Kum sinekleri abartı değil",
+          "heading": "Buzullar artık eski fotoğraflardaki gibi değil",
           "body": [
-            "Batı Kıyısı <a data-guide=\"sandflies-new-zealand-camping\">kum sinekleri</a> şafakta ve alacakaranlıkta, suyun yakınında ve durgun havada amansızdır. Çadır ağındaki her boşluğu bulurlar ve ısırıklar günlerce kaşınır. Bu tek etken, yağmurdan daha fazla Batı Kıyısı gezisini mahveder.",
-            "Güçlü sinek kovucu taşıyın ve araçtan inmeden önce sürün, sonra değil. Akşamları bilekleri ve ayak bileklerini örtün, evden çıkmadan çadır ağını kontrol edin ve antihistamin krem paketleyin, çünkü isteyeceksiniz."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Buzullar çok geri çekildi",
-          "body": [
-            "Franz Josef ve Fox'ta artık vadi tabanından buza erişim yoktur ve uç yüzey, yürüyüş parkurlarının bittiği yerin çok ötesindedir. Vadi yürüyüşleri hâlâ yapmaya değer, ama buza çıkmanın tek yolu pahalı ve havaya bağlı bir helikopterdir.",
-            "Hava iptali yeniden planlanabilsin diye bir heli-yürüyüşü konaklamanızın başında rezerve edin. Çalışmazsa Franz Josef vadi yürüyüşü ve Fox buzul seyir noktası yine de ölçeği verir ve Lake Matheson yansıma yürüyüşü tartışmasız daha iyi deneyimdir."
+            "İki buzul da vadilerinin yukarısına doğru çekildi. Franz Josef yürüyüşü vadideki bir seyir noktasında bitiyor, çünkü nehir ilerisindeki patikayı kesti. Şiddetli yağmurdan sonra yol da kapanabiliyor. Buzun üstüne çıkmanın tek yolu helikopter.",
+            "Uçuşu ilk sabahınıza ayırtın ki iptal olursa ertesi güne kalabilsin. Bulutlar kazanırsa Lake Matheson çevresinde yürüyün: 4,4 km'lik tur 1 sa 30 dk sürer, en güzeli şafakta ya da alacakaranlıkta. Franz Josef otoparkında ücretler Punakaiki ile aynı."
           ],
           "tips": [
-            "Artık vadi tabanından buza erişim yok",
-            "Heli-yürüyüşleri hava nedeniyle sık iptal olur",
-            "Lake Matheson güvenilir alternatiftir"
+            "İlk sabah uçun",
+            "Şafakta Lake Matheson",
+            "Yolun açık olduğuna bakın"
           ]
         },
         {
-          "heading": "Yakıt, yiyecek ve Haast boşluğu",
+          "heading": "Yağmur, nehirler ve kum sinekleri",
           "body": [
-            "Kıyıda hizmetler arasında uzun mesafeler vardır ve Fox'tan Haast üzerinden Wānaka'ya kesim, plan yapılması gerekendir. Haast'tan önce depoyu doldurun, yiyecek taşıyın ve çoğunda <a data-guide=\"kiwicamping-offline-data-guide\">çekim olmamasını</a> bekleyin.",
-            "Punakaiki, Hokitika ve Greymouth'un hepsinde erzak vardır ve kendi başlarına durmaya değerdir. Pancake Rocks, dalga varken yüksek gelgitte en iyisidir, durgun bir günde durgun suya gelmek yerine bunu kontrol etmeye değer."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Punakaiki, Hokitika ve aradaki duraklar",
-          "body": [
-            "Punakaiki'deki Pancake Rocks, batıdan dalga varken yüksek gelgitte, blowhole'lar çalıştığında en iyisidir. Durgun bir günde alçak gelgitte hâlâ ilginçtir ama belirgin şekilde daha az görkemlidir, bu yüzden ne zaman duracağınıza karar vermeden önce gelgiti kontrol edin.",
-            "Kasabanın yaklaşık yarım saat içeride yer alan Hokitika Gorge, fotoğraflarda oynanmış gibi görünen ama öyle olmayan turkuaz renkli suya sahiptir. Kısa ve kolay bir yürüyüştür ve kıyıdaki fiyat karşılığı en iyi duraklardan biridir.",
-            "Kasabalar arasında kıyıda plansız bir durağı ödüllendiren bir dizi DOC alanı ve lagün vardır. Lake Mahinapua, Lake Ianthe ve Ship Creek'in hepsinde kısa yürüyüşler vardır ve buzul köylerinden çok daha sakindirler."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Whitebait, yeşil taş ve yerel kurallar",
-          "body": [
-            "Whitebait sezonu ilkbaharda yöntem ve konum konusunda katı kurallarla sürer ve yerelde çok ciddiye alınır. Pounamu yasal olarak Ngai Tahu'nundur ve nehirlerden ve plajlardan yeşil taş almak yasaktır.",
-            "Bunun yerine lisanslı bir oymacıdan pounamu satın alın, bu ona ait olan insanları destekler ve size bir nehir çakılından daha iyi bir parça verir."
+            "Buzul köylerine yılda birkaç metre yağmur düşer. Sert yağar, sonra açar. Yatak takımı için su geçirmez bir çanta ayırın, çadırı derenin yanına değil yüksek bir yere kurun ve dönüş uçuşunuzdan önce bir günü boş bırakın.",
+            "<a data-guide=\"sandflies-new-zealand-camping\">Kum sinekleri</a> gündüzleri su kenarında ısırır; rüzgâr ve karanlık onları durdurur. Kapıyı açmadan önce sinek kovucu sürün. Şiddetli yağmurdan sonra heyelanlar State Highway 6'yı kapatabilir ve kısa bir alternatif yol yoktur. Bu yüzden her sabah NZTA'nın Journey Planner sayfasına bakın."
           ],
           "tips": [
-            "Nehirlerden yeşil taş almayın",
-            "Pounamu'yu lisanslı bir oymacıdan alın"
+            "Yatak takımına su geçirmez çanta",
+            "İnmeden önce sinek kovucu",
+            "Her sabah yol durumu"
+          ]
+        },
+        {
+          "heading": "Haast Pass üzerinden Wānaka'ya",
+          "body": [
+            "Depoyu Fox Glacier'da veya Haast'ta doldurun. İkisinin arasında telefon yer yer çeker, geçidin büyük bölümünde ise hiç çekmez. Pleasant Flat geçişi tam yerinde böler: iki yanınızda dağlar, Wānaka'ya da bir buçuk saatten az yol.",
+            "Son gün Blue Pools yürüyüşü yeniden açık: Makarora'nın 10 km kuzeyinden köprüye gidiş yaklaşık 30 dakika, dönüş de o kadar. Şiddetli yağmurdan sonra su kahverengiye döner. DOC, buradaki otoparkı Ocak 2027'de ücretli yapmayı planlıyor."
+          ],
+          "tips": [
+            "Haast'tan önce depo dolu",
+            "Geçidi gün ışığında aşın",
+            "Blue Pools kuru havada"
+          ]
+        },
+        {
+          "heading": "West Coast'u KiwiCamping'de planlayın",
+          "body": [
+            "Westport veya Christchurch'ten ayrılmadan önce yedi geceyi KiwiCamping'de bir geziye ekleyin. Uygulama duraklar arasındaki mesafeyi ve her kamptaki hava tahminini gösterir; buzul ve göl günlerinin yerini değiştirip değiştirmeyeceğinizi buradan anlarsınız.",
+            "Yer bilgileri çekim olmadan da okunur, bu yolda da sık sık çekimsiz kalacaksınız. Uygulama iPhone içindir."
+          ],
+          "tips": [
+            "Günleri hava tahminine göre değiştirin",
+            "Elektrikli bir yedek kaydedin"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Güney Adası'nın West Coast bölgesi için kaç gün gerekir?",
+          "Westport'tan Wānaka'ya yedi gün rahat bir süredir; iki gece Hokitika yakınında, iki gece de buzullarda. Westport'u atlayıp Hokitika'dan başlarsanız en az dört gün gerekir."
+        ],
+        [
+          "Westport'tan Wānaka'ya yol ne kadar sürer?",
+          "Molasız yaklaşık 560 km ve 7,5 saat sürüş. Yol State Highway 6 üzerinden Greymouth, Hokitika, Franz Josef, Fox Glacier ve Haast'tan geçer."
+        ],
+        [
+          "Franz Josef Buzulu'na yürüyerek gidilir mi?",
+          "Vadideki bir seyir noktasına kadar yürüyebilirsiniz, buza kadar değil. Nehir patikayı daha yukarıda kesti; buzula çıkmanın tek yolu helikopter."
+        ],
+        [
+          "West Coast yol gezisi için en iyi zaman ne?",
+          "En uzun yağışsız dönemler genellikle şubattan nisana ve kış ortasında yaşanır. Hangi ayda giderseniz gidin yağmur bekleyin ve bir gün yedek tutun."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesabı (28 Aralık 2026)"
+        },
+        {
+          "label": "DOC: Punakaiki Pancake Rocks and Blowholes"
+        },
+        {
+          "label": "DOC: Westland Tai Poutini National Park"
+        },
+        {
+          "label": "DOC: Mount Aspiring National Park"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "queenstown-glenorchy-camping": {
@@ -2296,99 +2665,234 @@
       "priceTable": null
     },
     "arthurs-pass-camping-route": {
-      "title": "Arthur's Pass Kamp Rotası: Christchurch'ten West Coast'a",
-      "description": "Christchurch'ten Arthur's Pass üzerinden West Coast'a sürün: örgülü nehirler, alpin yürüyüşler, yolda nerede kamp yapılacağı ve geçit yolunun sizden istedikleri.",
+      "title": "Arthur's Pass Kamp 2027: 3 Günlük Rota, DOC Alanları",
+      "description": "Arthur's Pass'i üç günde kamp yaparak geçin: altı DOC kamp alanı ve ücretleri, en iyi kısa yürüyüşler, ücretli otoparklar, kea'lar, kışın sürüş ve köpekle konaklama.",
       "region": "Canterbury ve West Coast",
-      "imageAlt": "Alpin zirvelerin altında Arthur's Pass karayolu",
-      "intro": "State Highway 73, iki üç günü hak eden bir geçiştir. Castle Hill, Arthur's Pass Village ve Otira inişi gün ışığını hak eder; kar, rüzgâr ve kea ise mesafenin tek başına gösterdiğinden daha fazla dikkat ister.",
+      "imageAlt": "Arthur's Pass'ten geçen dağ yolu",
+      "intro": "Christchurch'ten Hokitika'ya State Highway 73 yaklaşık 250 km ve dört saatlik sürüş; çoğu kişi bunu bir sabahta bitirir. Siz üç gün, iki gece ayırın. Yol üzerinde yetişkin başı ücreti sıfırdan $18'a uzanan altı DOC kamp alanı var ve yürüyüşler yolun kenarından başlıyor.",
       "sections": [
         {
-          "heading": "Canterbury yaklaşımı",
+          "heading": "Üç gün",
           "body": [
-            "Geçit hava tahminini ve yol durumunu kontrol ettikten sonra Christchurch'ten ayrılın. Castle Hill'de yalnızca düzenlenmiş park alanında durun ve kireçtaşı oluşumları arasında kültürel ve koruma yönergelerine saygı gösterin.",
-            "Lake Pearson ve diğer kamp alanlarında araçlar, ateşler ve olanaklar için kesin kurallar vardır. Varmadan önce seçtiğiniz alanı doğrulayın ve temel bir alpin gece için uygun su taşıyın."
+            "Birinci gün kireçtaşı ve göller, ikinci gün dağlar, üçüncü gün yağmur ormanına iniş. Geçidin kendisi 920 m yükseklikte; dik kısım Otira tarafı.",
+            "Yiyecek ve yakıtı yola çıkmadan alın. Canterbury tarafında kolayca yakıt alabileceğiniz son yer Springfield; Arthur's Pass'teki köy dükkânı ise küçük ve pahalı."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Otomobille, molasız sürüş. 28 Aralık 2026'da OpenStreetMap verileri üzerinde OSRM rotasıyla hesaplanıp yuvarlandı.",
+            "head": [
+              "Etap",
+              "Mesafe",
+              "Sürüş",
+              "Mola sebebi"
+            ],
+            "rows": [
+              [
+                "Christchurch - Springfield",
+                "66 km",
+                "1 sa 5 dk",
+                "Yakıt ve yiyecek"
+              ],
+              [
+                "Springfield - Castle Hill",
+                "30 km",
+                "25 dk",
+                "Kireçtaşı kayalar"
+              ],
+              [
+                "Castle Hill - Lake Pearson",
+                "22 km",
+                "25 dk",
+                "Cave Stream, ilk gece"
+              ],
+              [
+                "Lake Pearson - Arthur's Pass Village",
+                "34 km",
+                "30 dk",
+                "Yürüyüşler, ikinci gece"
+              ],
+              [
+                "Arthur's Pass Village - Otira",
+                "13 km",
+                "15 dk",
+                "Viyadük seyir noktası"
+              ],
+              [
+                "Otira - Kumara",
+                "59 km",
+                "50 dk",
+                "Yağmur ormanı ve nehirler"
+              ],
+              [
+                "Kumara - Hokitika",
+                "29 km",
+                "25 dk",
+                "Plaj ve sürüklenmiş kütükler"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Arthur's Pass Village",
+          "heading": "Doğudan batıya altı DOC kamp alanı",
           "body": [
-            "Köyü yürüyüş üssü olarak kullanın ve güncel parkur tavsiyesi için DOC merkezini ziyaret edin. Alpin rotalar kısa vadi yürüyüşlerinden ciddi dağcılık arazisine kadar uzanır ve fark yalnızca isimlerden anlaşılmaz.",
-            "Kea zekidir ve gözetimsiz eşyaların çevresinde yıkıcıdır. Asla beslemeyin, etrafta duran nesneleri sabitleyin ve kuşlara zarar vermeden lastik ya da açıkta kalan parçaları koruyun."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Otira'dan kıyıya",
-          "body": [
-            "Viyadük ve dik eğimlerden temkinli inin; frene yüklenmek yerine düşük vitesleri kullanın. Buz, rüzgâr ve ağır araçlar yolun karakterini çabucak değiştirebilir.",
-            "Tam bir yenilenme için karanlıktan önce Hokitika'ya ya da Greymouth'a varın. Geçit kapanırsa, asfaltsız bir kestirme aramak yerine bekleyin ya da düzgün planlanmış bir alternatif kullanın."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Üç alpin geçidin en yükseği",
-          "body": [
-            "920 metreyle Arthur's Pass, ana alpin karayolu geçitlerinin en yüksek ve havadan en çok etkilenenidir. Batı yakasındaki Otira Gorge kesimi viyadüklü ve diktir; kar, buz ve kuvvetli rüzgâr kışın onu düzenli olarak kapatır.",
-            "Yola çıkmadan önce NZTA durumuna bakın, kışın zincir taşıyın ve bir kapanmayı beklemek yerine rotayı değiştirmek için bir neden sayın. Lewis Pass ve Haast Pass alternatifleri ikisi de uzun sapmalardır."
+            "Güzel olanı Lake Pearson: suda batağanlar, motorlu tekne yok. Geniş olanı, köyden 8 km önce nehir düzlüğündeki Klondyke Corner. Avalanche Creek köyün tam içinde: kullanışlı ve sifonlu tuvaletli, ama daha çok bir otoparkı andırıyor; gece tren ve kamyon geçiyor.",
+            "İnternetten rezervasyon yapın; aynı gece için 20.00'ye kadar mümkün. Telefonla veya yüz yüze rezervasyon $10 daha pahalı. Bu yazı hazırlanırken DOC, 30 Haziran 2027'ye kadar rezervasyon açmıştı."
           ],
           "tips": [
-            "920 m ile en yüksek ana alpin geçit",
-            "Otira Gorge dik ve viyadüklü",
-            "Kışın zincir taşıyın"
+            "Manzara için Lake Pearson",
+            "Geniş alan için Klondyke Corner",
+            "Sifonlu tuvalet için Avalanche Creek"
+          ],
+          "table": {
+            "caption": "Kişi başı gecelik DOC ücretleri, 28 Aralık 2026'da bakıldı. Mesafeler Arthur's Pass Village'dan.",
+            "head": [
+              "Kamp alanı",
+              "Yetişkin",
+              "Çocuk",
+              "Yer sayısı",
+              "Mesafe"
+            ],
+            "rows": [
+              [
+                "Mistletoe Flats",
+                "$15",
+                "$7,50",
+                "10",
+                "Craigieburn"
+              ],
+              [
+                "Lake Pearson / Moana Rua",
+                "$15",
+                "$7,50",
+                "20",
+                "35 km"
+              ],
+              [
+                "Hawdon Shelter",
+                "$10",
+                "$5",
+                "30",
+                "24 km"
+              ],
+              [
+                "Andrews Shelter",
+                "Ücretsiz",
+                "Ücretsiz",
+                "20",
+                "Mount White Road"
+              ],
+              [
+                "Klondyke Corner",
+                "$15",
+                "$7,50",
+                "40",
+                "8 km"
+              ],
+              [
+                "Avalanche Creek",
+                "$18",
+                "$9",
+                "30",
+                "0 km"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "1. gün: Castle Hill ve Cave Stream",
+          "body": [
+            "Kura Tāwhiti, yani Castle Hill, aralarında bir saat dolaşabileceğiniz kireçtaşı kulelerden oluşan bir alan. Ngāi Tahu için kutsal bir yer; yemeğinizi otoparkta yiyin ve bitkilere basmayın. Ocak 2027 ortasında burada otopark ücreti başlıyor.",
+            "Cave Stream'de mağaranın üstünden dolaşan halka patikayı yürüyün. Mağaranın içinden geçmek karanlıkta derin, soğuk suya girmek demek ve orada ölenler oldu. DOC, son sellerin geçişi eskisine göre zorlaştırdığını söylüyor."
+          ],
+          "tips": [
+            "Castle Hill'de köpek yasak",
+            "Cave Stream'i üstten yürüyün"
           ]
         },
         {
-          "heading": "Kea aracınıza zarar verir",
+          "heading": "2. gün: köyden yürüyüşler",
           "body": [
-            "Arthur's Pass ve Otira'daki kealar zeki, meraklı ve yıkıcıdır; park halindeki bir araçtaki lastik contaları, silecekleri, tavan bagajlarını ve yumuşak her şeyi sökerler. Bu küçük bir risk değildir; bir karavanı otoparklarda gözetimsiz bırakmanın olağan sonucudur.",
-            "Asla beslemeyin, çünkü onları öldürüldükleri otoparklara ve yollara çeken insan yiyeceğidir. Etrafta duran her şeyi toplayın ve güvende sandığınız bir çantayı açmalarını bekleyin."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Yürüyüşler kısa ve diktir",
-          "body": [
-            "Devils Punchbowl Falls gidiş dönüş bir saattir ve çoğunlukla basamaktır. Avalanche Peak, gerçek bir açıklık ve barınak olmayan ciddi bir alpin gündür; köyden tabelalı bir parkur olmasına rağmen kötü havada ya da uygun ekipman olmadan denenmemelidir.",
-            "Doğu yaklaşımındaki Castle Hill, kireçtaşı oluşumları arasında kolay bir yürüyüştür ve sürüşte mola olarak iyi çalışır. Aynı zamanda Ngāi Tahu için önemli bir yerdir; bu yüzden patikalarda kalın ve ona göre davranın."
+            "Devils Punchbowl Falls 131 m'den dökülüyor. Patika kayın ormanının içinden 400'den fazla basamakla, şelale gürken sırılsıklam olan bir platforma çıkıyor. Wardens Creek hızlı akıyorsa karşıya geçmeyin.",
+            "Avalanche Peak bambaşka bir gün demek: 2,5 km'de 1.100 m tırmanışla 1.833 m'deki zirveye. Bu dağda ölenler oldu. Yalnızca açık havada, erken çıkarak ve ziyaretçi merkezine danıştıktan sonra gidin."
           ],
           "tips": [
-            "Avalanche Peak gerçek bir alpin rota",
-            "Devils Punchbowl bir saatlik basamak",
-            "Castle Hill kolay bir yol kenarı durağı"
+            "Dereler taşmadıysa şelale yürüyüşü",
+            "Avalanche Peak yalnız açık havada"
           ]
         },
         {
-          "heading": "Köy hizmetleri asgaridir",
+          "heading": "Ücretli otopark, hırsızlar ve kea'lar",
           "body": [
-            "Arthur's Pass köyünde küçük bir market, bir kafe ve sınırlı yakıt vardır; tam bir alışveriş için güvenilecek bir yer değildir. Doğu yakasında Springfield'da ya da batı yakasında Kumara'da depoyu doldurun ve geçiş için yiyecek taşıyın.",
-            "Köyün yakınındaki <a data-guide=\"doc-campsites-new-zealand-guide\">DOC kamp alanları</a> basittir ve yazın bile yükseklikte oldukları için çok soğuk olabilir. Canterbury Plains'in düşündüreceğinden daha sıcak yatak takımı getirin."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Alternatif olarak TranzAlpine",
-          "body": [
-            "TranzAlpine treni Christchurch ile Greymouth arasında kabaca aynı koridoru izler ve dünyanın en iyi tren yolculuklarından biri olarak yaygın biçimde değerlendirilir. Araçsız Christchurch'ten gidiş dönüş günübirlik gezi olarak ya da sürüşü hoş olmayan bir havada geçidi görmek için işe yarar.",
-            "Sürüyorsanız Otira Viaduct lookout ve Bealey Valley'deki manzara noktaları, uzun bir yürüyüş olmadan geçidin ölçeğini verir. İkisinde de park yeri var ve ikisi de kealarının aracınızı inceleyeceği yerlerdir.",
-            "Doğudan geliyorsanız Castle Hill ve Cave Stream Scenic Reserve sürüşü böler. Cave Stream, el feneri, sıcak giysi ve su seviyelerine dikkat gerektiren gerçek bir mağara geçişidir ve yağmurdan sonra denenmemelidir."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Geçişi nerede bölmeli",
-          "body": [
-            "Arthur's Pass köyü bariz duraktır ama küçük, soğuk ve çoğu zaman doludur. Doğu yakasında Springfield, batı yakasında Kumara ya da Hokitika'nın ikisinde de daha çok seçenek ve daha iyi hizmetler vardır.",
-            "Geçit kapalıysa ya da tahmin kötüyse, kuzeydeki Lewis Pass alternatif geçiştir ve yol boyunca Maruia'daki sıcak havuzlarıyla kendi başına iyi bir sürüştür."
+            "14 Aralık 2026'dan beri Devils Punchbowl otoparkı yarım saati $2,50 veya günlüğü $20, yalnızca kartla. İlk on dakika ücretsiz ve burada uyuyamazsınız. Köyde kamp yapıyorsanız patikaya yürüyerek gidin.",
+            "DOC, patika otoparklarında araçların kırılıp soyulduğu konusunda uyarıyor; değerli eşyalarınızı yanınıza alın. Kea denen dağ papağanları cam fitillerini, silecekleri ve çadır bezini parçalar. Onları beslemeyin, her yeri kapatın, botları içeri alın."
           ],
           "tips": [
-            "Köy küçük ve çoğunlukla dolu",
-            "Lewis Pass alternatif geçiş"
+            "Banka kartınızı alın",
+            "Koltuklarda bir şey bırakmayın",
+            "Gece botlar içeride"
+          ]
+        },
+        {
+          "heading": "Kış, rüzgâr ve köpekler",
+          "body": [
+            "Mayıs ile ekim arasında kar geçidi kapatabilir ve yolda zincir gerekebilir. Kuzeybatıdan esen sert rüzgâr, yüksek karavanlar için Porters Pass'i her mevsim zorlaştırır. Hangi taraftan çıkarsanız çıkın, önce NZTA'nın Journey Planner sayfasına bakın.",
+            "Milli parkta köpek yasak. Bu listede köpek kabul eden tek kamp Mistletoe Flats, o da tasmayla. Sonraki seçenek Hokitika yakınındaki Goldsborough."
+          ],
+          "tips": [
+            "Kışın zincir bulundurun",
+            "Köpek: yalnız Mistletoe Flats"
+          ]
+        },
+        {
+          "heading": "Geçidi KiwiCamping'de planlayın",
+          "body": [
+            "Springfield'de telefon hâlâ çekerken altı kamptan ikisini KiwiCamping'e kaydedin. Her birinin ücretini, olanaklarını ve hava tahminini görürsünüz; bilgiler <a data-guide=\"kiwicamping-offline-data-guide\">çekim olmadan</a> da açılır.",
+            "Kar veya rüzgâr bekleniyorsa ikinci geceyi aşağıdaki Lake Pearson'a alın ve ertesi gün geçin. Uygulama iPhone içindir."
+          ],
+          "tips": [
+            "Seçimi Springfield'de yapın",
+            "Rüzgâr beklenirse geceyi kaydırın"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Arthur's Pass'te nerede kamp yapılır?",
+          "Köydeki Avalanche Creek'te, 8 km güneydeki Klondyke Corner'da ya da daha doğudaki Hawdon Shelter, Andrews Shelter, Lake Pearson ve Mistletoe Flats'te. Altısı da DOC kamp alanı."
+        ],
+        [
+          "Arthur's Pass'te ücretsiz kamp var mı?",
+          "Evet. Mount White Road üzerindeki Andrews Shelter ücretsiz ve 20 yeri var. Köyün yürüyüş patikası otoparklarında uyuyamazsınız."
+        ],
+        [
+          "Arthur's Pass'ten karavanla geçmek zor mu?",
+          "Kuru havada değil. Yol baştan sona asfalt, Otira tarafında dik yokuşlar var. Kar veya kuvvetli rüzgâr varsa bir gün bekleyin."
+        ],
+        [
+          "Arthur's Pass'i arabayla geçmek ne kadar sürer?",
+          "Christchurch'ten Hokitika'ya molasız yaklaşık 250 km ve dört saat. Christchurch'ten köye yaklaşık iki saat."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesabı (28 Aralık 2026)"
+        },
+        {
+          "label": "DOC: Arthur's Pass National Park"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "DOC: Kura Tāwhiti (Castle Hill)"
+        },
+        {
+          "label": "DOC: Cave Stream Scenic Reserve"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "banks-peninsula-camping-weekend": {
@@ -2488,99 +2992,297 @@
       "priceTable": null
     },
     "south-island-two-week-road-trip": {
-      "title": "Güney Adası kamp yol gezisi: gerçekçi 14 günlük bir tur",
-      "description": "Kasabaları toplamak yerine dağlara, kıyıya ve Fiordland'a zaman ayıran iki haftalık bir rota.",
+      "title": "Güney Adası Yol Gezisi 2027: 14 Günlük Kamp Rotası",
+      "description": "Christchurch'ten 14 günlük Güney Adası turu: Tekapo, Aoraki, Wānaka, Milford Sound, buzullar ve Arthur's Pass; sürüşler, kamplar ve yaklaşık $685 konaklama ücreti.",
       "region": "Güney Adası",
-      "imageAlt": "Güney Adası'nda bir alpin yol ve karavan",
-      "intro": "Rota sınırları kabul ettiğinde, on dört gün unutulmaz bir Te Waipounamu turu için yeterlidir. Bu sürüm Mackenzie Country, Wānaka, Fiordland ve West Coast'u seçer ve hava durumu için iki esnek gece bırakır.",
+      "imageAlt": "Güney Adası'nda dağ yolu ve karavan",
+      "intro": "Christchurch'te başlayıp biten bu tur yaklaşık 2.030 km ve Güney Alpleri'ni iki ayrı geçitten iki kez aşıyor. 14 güne yayılan yaklaşık 30 saat sürüş demek, yani günde iki saatten biraz fazla. Aşağıdaki kamplarla iki kişinin on üç gecelik konaklaması yaklaşık $685 tutuyor.",
       "sections": [
         {
-          "heading": "Christchurch'ten Fiordland'a",
+          "heading": "Gün gün tur",
           "body": [
-            "Tekapo'ya ya da Aoraki'ye iki gece verin, sonra uzun yürüyüşleri ve uzun sürüşleri aynı güne zorlamadan Wānaka üzerinden Te Anau'ya gidin. Queenstown bir ikmal durağı ya da bir gece olabilir, bir zorunluluk değil.",
-            "Yerine konması zor geceleri önce ayırtın: Milford etkinlikleri, yoğun sezon DOC kampları ve tatil dönemi konaklamaları. Sıradan kasaba kamplarını bunların çevresinde esnek bırakın."
+            "İki günde kayda değer bir sürüş yok: biri Wānaka'da, biri buzullarda. Bunları yedek gün sayın. Bir geçit kapanır veya bir tekne turu iptal olursa açığı bu günler kapatır ve planın geri kalanı bozulmaz.",
+            "Yoğun günler 6, 7, 9 ve 13. Harita daha az gösterse de DOC, Milford Road için her yöne 2,5 saat ayırmayı öneriyor."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Otomobille, molasız sürüş. 28 Aralık 2026'da OpenStreetMap verileri üzerinde OSRM rotasıyla hesaplanıp yuvarlandı. Karavanla daha uzun süre ayırın.",
+            "head": [
+              "Gün",
+              "Güzergâh",
+              "Mesafe",
+              "Sürüş"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Lake Tekapo",
+                "226 km",
+                "3 sa"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Aoraki / Mount Cook",
+                "104 km",
+                "1 sa 20 dk"
+              ],
+              [
+                "3",
+                "Hooker Valley Track, Twizel",
+                "65 km",
+                "50 dk"
+              ],
+              [
+                "4",
+                "Twizel, Lindis Pass, Wānaka",
+                "144 km",
+                "1 sa 55 dk"
+              ],
+              [
+                "5",
+                "Wānaka",
+                "0 km",
+                "0 dk"
+              ],
+              [
+                "6",
+                "Wānaka, Te Anau",
+                "226 km",
+                "3 sa 15 dk"
+              ],
+              [
+                "7",
+                "Te Anau, Milford Sound, Te Anau",
+                "235 km",
+                "5 sa"
+              ],
+              [
+                "8",
+                "Te Anau, Queenstown",
+                "171 km",
+                "2 sa 15 dk"
+              ],
+              [
+                "9",
+                "Queenstown, Haast Pass, Pleasant Flat",
+                "165 km",
+                "2 sa 30 dk"
+              ],
+              [
+                "10",
+                "Pleasant Flat, Haast, Franz Josef",
+                "190 km",
+                "2 sa 35 dk"
+              ],
+              [
+                "11",
+                "Franz Josef",
+                "0 km",
+                "0 dk"
+              ],
+              [
+                "12",
+                "Franz Josef, Hokitika",
+                "134 km",
+                "1 sa 45 dk"
+              ],
+              [
+                "13",
+                "Hokitika, Punakaiki, Arthur's Pass",
+                "224 km",
+                "3 sa 10 dk"
+              ],
+              [
+                "14",
+                "Arthur's Pass, Christchurch",
+                "148 km",
+                "2 sa 5 dk"
+              ]
+            ]
+          }
         },
         {
-          "heading": "West Coast kuzey",
+          "heading": "On üç gece ve maliyeti",
           "body": [
-            "Haast Pass'i yalnızca yolu ve hava tahminini kontrol ettikten sonra geçin. Bir uçuş ya da büyük bir yürüyüş önemliyse buzul bölgesi en az iki gece ister, çünkü bulut ve yağmur planı sık sık yeniden sıralar.",
-            "Hokitika ya da Greymouth, Punakaiki ve alpin dönüşten önce bir toparlanma sağlar. Çamaşırı, yakıtı ve <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">market alışverişini</a> her gün küçük işlerde zaman kaybetmek yerine bilinçli şekilde yapın."
+            "Karışım bilinçli: manzaranın asıl mesele olduğu yerlerde DOC kampları, birkaç gecede bir de elektrik, duş ve çamaşır için <a data-guide=\"holiday-parks-new-zealand-guide\">tatil parkları</a>. Tatil parkı fiyatları Noel ve Paskalya döneminde yükselir, bu rakamları sıradan bir yaz gecesi fiyatı olarak okuyun.",
+            "Daha az harcamak için Twizel yerine DOC'un ücretsiz Lake Poaka alanında, Te Anau gecelerinden birinde de $36'lık Henry Creek'te kalın. Toplam yaklaşık $585'e iner."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "İki yetişkin için tek gecelik fiyat. Tatil parkları: rezervasyon sayfalarında Ocak veya Şubat 2027 için en düşük elektrikli alan fiyatı, Aralık 2026'da bakıldı. DOC: yetişkin ücretleri, 28 Aralık 2026'da bakıldı.",
+            "head": [
+              "Gece",
+              "Kamp",
+              "Tür",
+              "Gecelik"
+            ],
+            "rows": [
+              [
+                "1",
+                "Lakes Edge, Tekapo",
+                "Tatil parkı",
+                "$76"
+              ],
+              [
+                "2",
+                "White Horse Hill, Aoraki",
+                "DOC",
+                "$40"
+              ],
+              [
+                "3",
+                "Twizel Holiday Park",
+                "Tatil parkı",
+                "$60"
+              ],
+              [
+                "4 ve 5",
+                "Outlet Camp, Wānaka",
+                "Tatil parkı",
+                "$50"
+              ],
+              [
+                "6 ve 7",
+                "Te Anau Lakeview",
+                "Tatil parkı",
+                "$75"
+              ],
+              [
+                "8",
+                "Creeksyde, Queenstown",
+                "Tatil parkı",
+                "$85"
+              ],
+              [
+                "9",
+                "Pleasant Flat, Haast",
+                "DOC",
+                "$30"
+              ],
+              [
+                "10 ve 11",
+                "Otto/MacDonalds, Franz Josef",
+                "DOC",
+                "$36"
+              ],
+              [
+                "12",
+                "Lake Māhinapua, Hokitika",
+                "DOC",
+                "$36"
+              ],
+              [
+                "13",
+                "Avalanche Creek, Arthur's Pass",
+                "DOC",
+                "$36"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Arthur's Pass dönüşü",
+          "heading": "Bu dördünü ayırtın, gerisini açık bırakın",
           "body": [
-            "Arthur's Pass'i gün ışığında, gerektiğinde <a data-guide=\"winter-driving-new-zealand-campervan\">kar zincirleriyle</a> ve sürücünün dikkati tazeyken geçin. Geçit kapanırsa, son günü güvensiz bir dolambaca uzatmak yerine gecikmeyi kabul edin.",
-            "Son geceyi temizlik, yakıt ve kiralama teslimi için Christchurch yakınında tutun. Yedek pay, hava durumu önceki bir bölümü kaydırdığında geziyi de korur."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Tur, çizgiden iyidir",
-          "body": [
-            "<a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, Catlins ve Marlborough'yu da eklemeye direnirseniz, on dört gün gerçek bir Güney Adası turu için yeterlidir. Uygulanabilir bir devre şöyledir: Christchurch, Tekapo, Aoraki, Wānaka, Queenstown, Te Anau, West Coast'tan yukarı ve Arthur's Pass üzerinden dönüş.",
-            "Bu biçim geri dönüşü önler, Alpler'i iki farklı geçitle iki kez aşar ve başladığınız yerin yakınında bitirmenizi sağlar. İkinci bir bölge eklemek genellikle için geldiğiniz yerlerden iki gece çıkarmak demektir."
+            "White Horse Hill yılın büyük bölümünde doludur ve rezervasyon zorunludur. Yalnızca 20 yeri olan Otto/MacDonalds için de öyle. Bunlara Milford tekne turunu, ocak ayında gidiyorsanız Te Anau gecelerini de ekleyin.",
+            "Okul tatilleri dışında geri kalan her şey birkaç gün öncesine kadar bekleyebilir. Yağışlı bir günü güneşli bir günle değiştirebilmeniz, o geceleri açık bırakmanıza bağlı."
           ],
           "tips": [
-            "Gidiş-dönüş yerine tur",
-            "Alpler'i iki farklı geçitle aşın",
-            "Bölge eklemek size gece kaybettirir"
+            "White Horse Hill",
+            "Otto/MacDonalds",
+            "Milford tekne turu",
+            "Ocakta Te Anau"
           ]
         },
         {
-          "heading": "Tükenen üç şeyi ayırtın",
+          "heading": "1-5. günler: kurak taraf",
           "body": [
-            "Milford gemi turları, Aoraki konaklaması ve herhangi bir Great Walk, geç kalındığında bulunamayacak unsurlardır. Bu turdaki diğer her şey yılın çoğunda birkaç gün önceden ayarlanabilir.",
-            "Önce bu üçünü ayırtın ve sürüşü onların çevresinde kurun. Bir Milford gemi turunu onsuz planlanmış bir rotaya sığdırmaya çalışmak, genellikle bir uçta hoş olmayan bir sürüş günü demektir."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Hava durumu planı en az bir kez değiştirecek",
-          "body": [
-            "Güney Adası'nda iki hafta boyunca geçidin kapalı olduğu, gemi turunun iptal edildiği ya da yürüyüşün güvensiz olduğu en az bir gün beklemelisiniz. Bu kötü şans değil, normaldir; payı olmayan bir rota onu krize çevirir.",
-            "İki esnek gün ekleyin ve her bölge için yağmurlu hava alternatifi bulundurun. Te Papa burada bir seçenek değil, ama sıcak bir havuz, bir müze, bir bira fabrikası ya da yalnızca daha yavaş bir sabah hepsi seçenektir."
+            "Tekapo yıldızlarıyla ünlü, erken varıp dinlenin. Aoraki'de Hooker Valley Track'i sabah dokuzdan önce ya da öğleden sonra dörtten sonra yürüyün: gidiş dönüş yaklaşık 10 km ve üç saat, üstelik Temmuz 2026'da açılan 189 m'lik yeni bir asma köprüsü var. White Horse Hill'de kamp yapanlar günlük $25'lık otopark ücretini ödemez.",
+            "Wānaka'ya giden Lindis Pass en yüksek noktasında 971 m'ye çıkar ve yazın rahat geçilir. Boş günü Roys Peak'e, göle veya çamaşıra ayırın."
           ],
           "tips": [
-            "En az bir aksayan gün bekleyin",
-            "Planda iki esnek gün tutun",
-            "Her bölge için yağmurlu hava seçeneği bulundurun"
+            "Hooker Valley erken ya da geç",
+            "Yakıtı Aoraki'de değil Twizel'de alın"
           ]
         },
         {
-          "heading": "Yakıt ve yiyecek arasındaki mesafeler",
+          "heading": "6-8. günler: Fiordland",
           "body": [
-            "Güney Adası'nda, özellikle West Coast'ta, Fiordland'da ve geçitlerde hizmetsiz uzun ayrımlar vardır. Twizel, Wānaka, Te Anau, Hokitika ve Greymouth'u ikmal noktalarınız sayın ve ihtiyaç duyduğunuzda değil, oradan geçerken doldurun.",
-            "Bu etapların birkaçında kapsama saatlerce kaybolur. Rotayı indirin, birine planınızı söyleyin ve bir rezervasyon hakkında önceden arayabilmeye güvenmeyin."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Nelerin dışarıda bırakılacağı",
-          "body": [
-            "İki hafta, ana turun üzerine <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, Catlins, Marlborough ve Nelson'ı rahatça sığdırmaz. Bunların her biri düzgün yapıldığında iki ila üç gün ekler ve birini eklemek genellikle Aoraki'den ya da Fiordland'dan bir gece çıkarmak demektir; bu kötü bir takastır.",
-            "En yaygın pişmanlık West Coast'u sıkıştırmaktır. Hizmetler arasındaki en uzun mesafelerin, en çok hava aksamasının ve insanların hatırladığı manzaranın bulunduğu bölümdür ve bir buçuk günde acele geçilmeyi hak etmez.",
-            "Standart turdan bir şey kesmek zorundaysanız, en kolay kısaltılacak yer Queenstown'dır. En pahalı konaklamaya, en çok kalabalığa sahiptir ve yakındaki Wānaka ve Te Anau ile karşılaştırıldığında ona özgü en az şeyi sunar."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Nereden başlanıp nerede bitirilir",
-          "body": [
-            "Christchurch ve Queenstown iki ana giriş noktasıdır ve ikisi de olur. Christchurch'te başlayıp Queenstown'da bitirmek geri dönüşü önler; Christchurch'ten gidiş-dönüş ise tek yönlü araç ücretini önler.",
-            "Queenstown uçuşları hava durumundan Christchurch'ten daha çok etkilenir, bu yüzden ayrılışınız sıkışıksa Christchurch'te bitirmek daha düşük riskli seçenektir."
+            "Te Anau ile Milford Sound arasında benzin istasyonu yok. Dolu depoyla ve sekizden önce çıkın, molaları gidişte değil dönüşte verin, tekne turunu da saat 11.00'den sonraya alın ki payınız olsun.",
+            "Yağmur Milford'u bozmaz, aksine şelaleleri canlandırır. Yolu kapatan şey heyelan ve çığ riskidir, kahvaltıdan önce yol durumuna bakın. DOC'un Deepwater Basin otoparkı yarım saati $3,50 veya günlüğü $35."
           ],
           "tips": [
-            "Queenstown uçuşları daha sık yön değiştirir",
-            "Tek yönlü ücretleri geri dönüşle tartın"
+            "Te Anau'da depoyu doldurun",
+            "Molalar dönüşte"
+          ]
+        },
+        {
+          "heading": "9-14. günler: yağışlı taraf ve eve dönüş",
+          "body": [
+            "Haast Pass sizi bir saat içinde yağmur ormanına indirir. Buzullara iki geceyi de ayırın, çünkü uçuşlar sık sık iptal olur. Sonra su püskürmelerinin deniz yükselince çalıştığı Punakaiki üzerinden kuzeye gidin ve Arthur's Pass için iç kesime dönün.",
+            "Köydeki Avalanche Creek'te uyuyun ve Christchurch'e kalan son iki saatten önce 131 m yüksekliğindeki Devils Punchbowl Falls'a yürüyün. Kea denen dağ papağanları lastik ve çanta kemirir, dışarıda hiçbir şey bırakmayın."
+          ],
+          "tips": [
+            "Buzullarda iki gece",
+            "Punakaiki'ye deniz yükselince",
+            "Botları kea'lardan saklayın"
+          ]
+        },
+        {
+          "heading": "Turu KiwiCamping'de planlayın",
+          "body": [
+            "On üç geceyi KiwiCamping'de bir geziye ekleyin; uygulama güzergâhı toplar ve her duraktaki hava durumunu gösterir. Bir geceyi taşırsanız mesafeler de ona göre değişir.",
+            "Her kampın yarım saat yakınında ikinci bir seçenek kaydedin, ilki dolu çıkarsa o akşam işinize yarar. Yer bilgileri çekim olmadan da açılır. Uygulama iPhone içindir."
+          ],
+          "tips": [
+            "Her geceye bir yedek",
+            "İki gün öncesinden havaya bakın"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Güney Adası için iki hafta yeter mi?",
+          "Evet, tek bir tur için yeter. On dört gün; Tekapo, Aoraki, Wānaka, Milford Sound, buzullar ve Arthur's Pass'i iki yedek günle kapsar. Nelson, Kaikōura ve Catlins'i başka bir geziye bırakın."
+        ],
+        [
+          "Güney Adası yol gezisi kaç kilometre?",
+          "Bu tur yaklaşık 2.030 km ve 30 saat sürüş. 100 km'de 12 litre tüketen bir karavan yaklaşık 245 litre yakıt harcar."
+        ],
+        [
+          "Güney Adası'nda iki hafta kamp yapmak kaça mal olur?",
+          "İki yetişkin için 13 gece yaklaşık $685: altı gece DOC kamp alanlarında, yedi gece tatil parklarında. Fiyatlar 2027 başındaki sıradan yaz geceleri için geçerli."
+        ],
+        [
+          "Güney Adası'nı hangi yönde dolaşmalıyım?",
+          "İki yön de olur. Önce Aoraki'ye gitmek, karavana alışırken size daha istikrarlı hava ve kolay yollar sunar; West Coast da sona kalır."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "OpenStreetMap verileri üzerinde OSRM rota hesabı (28 Aralık 2026)"
+        },
+        {
+          "label": "DOC: Aoraki / Mount Cook National Park"
+        },
+        {
+          "label": "DOC: Milford Road yolculuk önerileri"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "new-zealand-three-week-campervan-route": {

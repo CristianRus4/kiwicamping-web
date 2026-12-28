@@ -394,6 +394,11 @@ export const introCtaStrings = {
   "rankers-vs-campermate": "If reviews and bookings are covered and you want DOC campsites, huts and tracks on one map you can plan around, the <a>KiwiCamping app</a> sits beside either of them.",
   "hipcamp-vs-campable": "For the public campsites, huts and dump stations between your farm and vineyard nights, the <a>KiwiCamping app</a> puts them on one map and a dated trip.",
   "kiwi-camp-new-zealand": "For the nights between KiwiCamp sites, the <a>KiwiCamping app</a> puts DOC campsites, holiday parks and freedom camping spots on one map, with the fees and facilities of each.",
+  "west-coast-south-island-road-trip": "Rain decides the order of these seven days, so check the forecast at each camp in the <a>KiwiCamping app</a> before you set off.",
+  "south-island-two-week-road-trip": "Save all thirteen nights as one trip in the <a>KiwiCamping app</a> to see the distance and the weather between stops.",
+  "bay-of-islands-camping-week": "See the island camps, the holiday parks and the wind forecast on one map in the <a>KiwiCamping app</a>.",
+  "arthurs-pass-camping-route": "Compare the six camps by fee, facilities and forecast in the <a>KiwiCamping app</a> before you lose signal.",
+  "christchurch-tekapo-aoraki-road-trip": "Check which side of Lake Pūkaki has clear sky in the <a>KiwiCamping app</a>, then choose your mountain day.",
 } satisfies Record<string, string>;
 export type IntroCtaSlug = keyof typeof introCtaStrings;
 export type SummerKey = keyof typeof summerStrings;

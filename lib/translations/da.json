@@ -374,7 +374,12 @@
     "doc-hut-cancellation-alerts-new-zealand": "Mens du venter på, at en seng bliver ledig, viser <a>KiwiCamping-appen</a> DOC-hytter og -campingpladser, der kan bookes eller bruges efter først til mølle-princippet, nær hver Great Walk, med priser, så en reservenat er klar til at gemme.",
     "rankers-vs-campermate": "Hvis anmeldelser og bookinger er dækket, og du vil have DOC-campingpladser, hytter og stier på ét kort, du kan planlægge efter, passer <a>KiwiCamping-appen</a> ved siden af begge.",
     "hipcamp-vs-campable": "Til de offentlige campingpladser, hytter og tømmestationer mellem dine nætter på gården og vingården samler <a>KiwiCamping-appen</a> dem på ét kort og i en tur med datoer.",
-    "kiwi-camp-new-zealand": "Til nætterne mellem KiwiCamp-pladserne samler <a>KiwiCamping-appen</a> DOC-campingpladser, holiday parks og steder til fri camping på ét kort, med priser og faciliteter for hver af dem."
+    "kiwi-camp-new-zealand": "Til nætterne mellem KiwiCamp-pladserne samler <a>KiwiCamping-appen</a> DOC-campingpladser, holiday parks og steder til fri camping på ét kort, med priser og faciliteter for hver af dem.",
+    "west-coast-south-island-road-trip": "Regnen bestemmer rækkefølgen på de syv dage, så tjek vejrudsigten for hver plads i <a>KiwiCamping-appen</a>, før du kører.",
+    "south-island-two-week-road-trip": "Gem alle tretten nætter som en tur i <a>KiwiCamping-appen</a>, og se afstanden og vejret mellem stoppene.",
+    "bay-of-islands-camping-week": "Se pladserne på øen, Holiday Parks og vindudsigten på ét kort i <a>KiwiCamping-appen</a>.",
+    "arthurs-pass-camping-route": "Sammenlign de seks pladser på pris, faciliteter og vejrudsigt i <a>KiwiCamping-appen</a>, før du mister dækningen.",
+    "christchurch-tekapo-aoraki-road-trip": "Tjek, hvilken side af Lake Pūkaki der har klar himmel, i <a>KiwiCamping-appen</a>, og vælg så din bjergdag."
   },
   "pages": {
     "support": {
@@ -1026,99 +1031,178 @@
       "priceTable": null
     },
     "bay-of-islands-camping-week": {
-      "title": "Camping i Bay of Islands: en uge fra Paihia til Kerikeri",
-      "description": "En uge med camping i Bay of Islands: færger til øerne, beskyttede bugter og de historiske byer Paihia, Russell og Kerikeri fra en eller to baser.",
+      "title": "Camping i Bay of Islands: 7 dages plan for 2027",
+      "description": "En uges camping i Bay of Islands: tre nætter ved Paihia, to på Urupukapuka Island og to nord for Kerikeri, med DOC-takster, færger og priser på Waitangi.",
       "region": "Bay of Islands",
-      "imageAlt": "Både i en rolig bugt i Bay of Islands",
-      "intro": "Bay of Islands fungerer bedst ud fra to baser frem for syv forskellige campingpladser. Lad køretøjet stå stille nogle dage, brug færger og både til vandet, og flyt så nordpå til Kerikeri og de roligere bugter.",
+      "imageAlt": "Både i en stille bugt i Bay of Islands",
+      "intro": "De bedste campingpladser i Bay of Islands ligger på en ø uden biler. Bo tre nætter i en Holiday Park nær Paihia, tag et telt med til Urupukapuka Island i to nætter, og slut af med to ved strandene nord for Kerikeri. Har du autocamper, så drop nætterne på øen og tag færgen derud for dagen.",
       "sections": [
         {
-          "heading": "Vælg den første base",
+          "heading": "Ugen i overblik",
           "body": [
-            "Paihia har færger, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">dagligvarer</a> og ture inden for gåafstand, mens Russell har en mindre stemning ved havnefronten, når dagsbesøgende er rejst. Tjek parkering og vilkår for sen ankomst, før du vælger mellem dem.",
-            "Brug den første morgen på Waitangi, og afsæt mere tid, end de store attraktioner antyder. Områderne, museet og landskabet forklarer langt mere, når besøget ikke er presset ind mellem afgange med både."
+            "Du kører meget lidt, cirka 150 km på hele ugen fra Whangārei. Fra dag to til dag fem kan vognen blive stående, mens færgerne gør arbejdet.",
+            "Byt om på dag to og tre, hvis der er udsigt til blæst. Treaty Grounds er et godt valg i regn eller blæst, det er bådene ikke."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Kørsel i bil uden stop, beregnet med OSRM på data fra OpenStreetMap den 28. december 2026, afrundet.",
+            "head": [
+              "Dag",
+              "Plan",
+              "Køretid",
+              "Nat"
+            ],
+            "rows": [
+              [
+                "1",
+                "Whangārei til Paihia, Kawiti Caves på vejen",
+                "70 km, 1 t. 5 min.",
+                "Paihia"
+              ],
+              [
+                "2",
+                "Waitangi Treaty Grounds",
+                "3 km, 5 min.",
+                "Paihia"
+              ],
+              [
+                "3",
+                "Russell med passagerfærge",
+                "0 km",
+                "Paihia"
+              ],
+              [
+                "4",
+                "Færge til Urupukapuka Island",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "5",
+                "Vandreture og badning på øen",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "6",
+                "Tilbage til Paihia, så Kerikeri og Matauri Bay",
+                "59 km, 1 t. 10 min.",
+                "Matauri Bay"
+              ],
+              [
+                "7",
+                "Strandene til Tauranga Bay",
+                "21 km, 40 min.",
+                "Tauranga Bay"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Lad båden erstatte vejen",
+          "heading": "Tre nætter ved Paihia",
           "body": [
-            "Sejlads, kajak og vandtaxaer viser, hvorfor området er en bugt og ikke en kæde af udsigtspunkter. Tjek vejret til søs og operatørernes vilkår, og pak solbeskyttelse og et varmt lag, selv om morgenen er lys.",
-            "Urupukapuka og andre øer har regler for naturbeskyttelse, som beskytter dyrelivet. Hold udstyret rent, tag affald med væk, og brug kun de campingpladser og faciliteter, der er anvist til overnatning."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kerikeri og de nordlige bugter",
-          "body": [
-            "Flyt til Kerikeri for mad, frugtplantager, historiske steder og lettere adgang til Matauri Bay eller Whangaroa. Sommerbookinger og lokal trafik på vejene kan gøre en spontan nat ved kysten svær.",
-            "Lad en dag stå åben. Vinden kan flytte en bådtur, regn kan tale for en skovtur, og en fleksibel plan giver ugens bedste bugt plads til at blive et genbesøg."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "At komme ud på vandet er pointen",
-          "body": [
-            "Bay of Islands er en marin destination, og en uge helt på land misser det meste. Mulighederne spænder fra passagerfærgen mellem Paihia og Russell, som tager få minutter og koster lidt, til sejlture på en hel dag, delfinture og ture til Hole in the Rock.",
-            "Book vejrafhængige ture tidligt i dit ophold og ikke sent. På den måde kan en aflyst dag flyttes inden for ugen i stedet for at blive det, du missede."
+            "<a data-guide=\"freedom-camping-new-zealand-guide\">Freedom camping</a> er forbudt i Paihia, så book en Holiday Park i Paihia, Waitangi eller Haruru Falls. Til januar skal du booke den, før du booker båden. I februar skal du være opmærksom på Waitangi Day den 6., hvor hele bugten er fyldt.",
+            "Lad vognen stå på pladsen, og gå ned til molen. Alt på vandet sejler derfra: færgen til Russell, færgen til øen, delfinture og kajakker."
           ],
           "tips": [
-            "Book bådture tidligt på ugen",
-            "Russell-færgen er billig og hurtig",
-            "Hold en ekstra dag fri til vejret"
+            "Holiday Park, ikke vejkanten",
+            "Gå ned til molen",
+            "Undgå 6. februar uden booking"
           ]
         },
         {
-          "heading": "Camping på Urupukapuka Island",
+          "heading": "To nætter på Urupukapuka Island",
           "body": [
-            "DOC driver campingpladser på Urupukapuka, som nås med vandtaxa fra Paihia eller Russell. Det er en helt anden oplevelse end en <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> på fastlandet: ingen køretøjer, begrænsede faciliteter, og du bærer alt ind og ud, også dit affald.",
-            "Book pladsen og båden sammen, og tjek tidsplanen for hjemturen nøje, for den sidste vandtaxa kan ikke forhandles. Tag mere vand med, end du regner med at få brug for, for forsyningen på øen er begrænset og ubehandlet."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waitangi er entréen værd",
-          "body": [
-            "Waitangi Treaty Grounds er det historisk vigtigste sted i landet, og det er rundvisningen og den kulturelle opførelse, der får besøget til at sidde, ikke bygningerne alene. Afsæt en halv dag, og tag rundvisningen frem for at gå rundt alene.",
-            "For at få et fuldstændigere billede kan du kombinere det med museet i Russell og Christ Church, som har skader fra musketkugler fra kampene i 1845. De to steder tilsammen forklarer området langt bedre end hver for sig."
+            "DOC har tre campingpladser på øen: Urupukapuka Bay med 55 teltpladser, Cable Bay med 20 og Sunset Bay med to. Her er kun plads til telte, højst fire personer på en plads, og du skal booke. Urupukapuka Bay og Cable Bay koster 18 NZD pr. voksen og 9 NZD pr. barn, og Urupukapuka Bay stiger til 20 og 10 NZD fra 26. december til 8. februar.",
+            "Der må ikke tændes bål, ingen kæledyr må komme med, og der er ingen butik, kun en café ved Otehei Bay, så tag maden med i lukkede beholdere. Færgen fra Paihia sejler dagligt i højsommeren, og vandtaxierne sejler hele året. Spørg, hvor meget bagage de tager med. Urupukapuka Bay ligger 15 minutters gang fra molen i Otehei Bay."
           ],
           "tips": [
-            "Tag med på rundvisningen i stedet for at gå rundt på egen hånd",
-            "Afsæt en halv dag til Waitangi",
-            "Kombinér med Russell for sammenhængen"
+            "Kun telte, skal bookes",
+            "Tag al mad med",
+            "Spørg om bagage på færgen"
           ]
         },
         {
-          "heading": "Sommeren er virkelig travl her",
+          "heading": "Waitangi: det får du for billetten",
           "body": [
-            "Januar i Paihia og Russell betyder fyldte campingpladser, udsolgte bådture og kø til færgen. Til gengæld er det varmt og roligt, og det er netop da, vandet er bedst, så der er reelt både noget at vinde og noget at tabe.",
-            "Mellemsæsonen i november eller marts giver dig den samme kyst med plads og lavere priser, selv om vandet er køligere, og nogle selskaber har færre afgange. Tjek, at den tur, du vil på, stadig kører. Til årets travleste nat, se guiden til <a data-guide=\"new-years-eve-summer-event-camping-new-zealand\">camping nytårsaften</a>."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Hvor du kan overnatte rundt om bugten",
-          "body": [
-            "Paihia har mest overnatning og færgen til Russell, og det gør den til den praktiske base for en uge uden båd. Den er også den travleste og mest støjende, især i januar. Russell er roligere og kønnere, men har færre campingpladser, og alt afhænger af færgens køreplan.",
-            "Kerikeri ligger inde i landet med den historiske Stone Store og Kemp House, god mad og billigere pladser, og den fungerer godt i et par nætter, hvis du vil have en pause fra havnefronten. Den ligger cirka tyve minutter fra Paihia.",
-            "Til noget endnu roligere giver campingpladserne omkring Matauri Bay og Tauranga Bay nord for Bay of Islands dig en sammenlignelig kyst med en brøkdel af trafikken, og de er en let omvej på vejen nordpå."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Muligheder, når det regner",
-          "body": [
-            "Northland får meget regn, og en uge her vil som regel omfatte en våd dag. Waitangi Treaty Grounds, de historiske bygninger i Kerikeri og Kawiti-grotterne med lysorme nær Waiomio virker alle uanset vejret.",
-            "Bådture er det, der oftest bliver aflyst, og det er argumentet for at booke dem tidligt på ugen frem for at gemme dem til slutningen."
+            "Frem til 30. september 2027 koster en voksenbillet 78 NZD for udenlandske gæster og 39 NZD for fastboende i New Zealand. Unge på 13 til 17 betaler halv pris, og børn under 13 kommer gratis ind. Billetten dækker en guidet tur, en kulturel forestilling og to museer og gælder to dage i træk.",
+            "Brug begge dage. Tag turen og forestillingen midt på formiddagen, og kom tidligt igen næste dag til museerne og området, mens der er stille."
           ],
           "tips": [
-            "Book bådture tidligt på ugen",
-            "Waitangi og Kerikeri fungerer i regn"
+            "Gælder to dage i træk",
+            "Gratis under 13 år",
+            "Medbring bevis på, at du bor her"
+          ]
+        },
+        {
+          "heading": "Russell uden at flytte vognen",
+          "body": [
+            "Passagerfærgen fra Paihia sejler dig direkte til havnefronten i Russell, og byen er så lille, at den kan ses til fods. Christ Church, Flagstaff Hill og Long Beach fylder en dag.",
+            "Vil du campere på den side, så tag bilfærgen fra Opua til Okiato. Det tager ti minutter. Prisen er 19,80 NZD for køretøjer under 6 m, 33,80 NZD for 6 til 8 m og 41,10 NZD for 8 til 10 m, enkeltbillet inklusive passagerer."
+          ],
+          "tips": [
+            "Passagerfærge til en dagstur",
+            "Bilfærge kun, hvis du bliver"
+          ]
+        },
+        {
+          "heading": "Kerikeri og strandene nordpå",
+          "body": [
+            "Kerikeri har landets ældste stenbygning, the Stone Store, et vandfald og det sidste store supermarked. Køb ind der, og kør så til Matauri Bay. Mindesmærket for Rainbow Warrior står på næsset over stranden, og udsigten over Cavalli Islands er turen derop værd.",
+            "Både Matauri Bay og Tauranga Bay har en <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Park</a> helt nede på sandet. Det sidste stykke vej er smalt og stejlt, så kom frem i dagslys. Fra Tauranga Bay kan du køre videre til Cape Reinga eller vende sydpå igen."
+          ],
+          "tips": [
+            "Køb ind i Kerikeri",
+            "Kom frem i dagslys"
+          ]
+        },
+        {
+          "heading": "Planlæg ugen i KiwiCamping",
+          "body": [
+            "Åbn bugten i KiwiCamping, så ser du <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Parks</a>, DOC-pladser og tømmestationer samlet med vejrudsigten for hver. Så er det let at vælge mellem dagene på øen og Waitangi.",
+            "Gem pladsen på øen og en reserve på fastlandet, før du går om bord, hvis nu blæsten stopper færgen. Appen fås til iPhone."
+          ],
+          "tips": [
+            "Vælg ødagene efter vinden",
+            "Hav en reserve på fastlandet"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Kan man campere på en ø i Bay of Islands?",
+          "Ja. DOC har tre teltpladser på Urupukapuka Island, ved Urupukapuka Bay, Cable Bay og Sunset Bay. Du skal booke og selv bære maden med derud."
+        ],
+        [
+          "Kan man tage en autocamper med til Urupukapuka Island?",
+          "Nej. Der er ingen bilfærge, og campingpladserne er kun til telte. Lad vognen stå i Paihia, og tag derud for dagen eller med telt."
+        ],
+        [
+          "Hvor mange dage skal man bruge i Bay of Islands?",
+          "På tre dage når du Waitangi, Russell og en bådtur. En uge giver plads til to nætter på Urupukapuka Island og strandene nord for Kerikeri."
+        ],
+        [
+          "Hvad koster det at besøge Waitangi Treaty Grounds?",
+          "Frem til 30. september 2027 koster det 78 NZD for udenlandske voksne og 39 NZD for fastboende i New Zealand. Børn under 13 kommer gratis ind, og billetten gælder to dage i træk."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Ruteberegning med OSRM på data fra OpenStreetMap (beregnet 28. december 2026)"
+        },
+        {
+          "label": "DOC: Urupukapuka Island"
+        },
+        {
+          "label": "Waitangi Treaty Grounds: billetter"
+        },
+        {
+          "label": "Northland Ferries: bilfærgen i Bay of Islands"
+        },
+        {
+          "label": "Far North District Council: ansvarlig camping"
+        }
+      ],
       "priceTable": null
     },
     "east-cape-road-trip": {
@@ -1609,195 +1693,480 @@
       "priceTable": null
     },
     "christchurch-tekapo-aoraki-road-trip": {
-      "title": "Christchurch til Lake Tekapo og Aoraki: roadtrip på 5 dage",
-      "description": "Canterbury-sletterne, turkise søer og alpint vejr på den klassiske rute ind i landet.",
+      "title": "Christchurch til Mount Cook: 5 dages campingtur 2027",
+      "description": "Fem dage fra Christchurch til Tekapo, Aoraki Mount Cook og Twizel: daglige køreture, pladser fra gratis til 86 NZD, den nye bro i Hooker Valley og parkeringsgebyrer.",
       "region": "Mackenzie Country",
-      "imageAlt": "Vej mod Aoraki ved Lake Pūkaki",
-      "intro": "Fem dage lader Mackenzie Basin ånde. Turen er stærkest, når Tekapo og Aoraki hver får en hel dag, og vejret bestemmer, hvilke ture og udsigtspunkter der kommer på programmet.",
+      "imageAlt": "Vej mod Aoraki langs Lake Pūkaki",
+      "intro": "Fem dage er den rette længde til Tekapo og Aoraki Mount Cook fra Christchurch. Du kører cirka 700 km i alt, sover fire nætter og får to chancer for en klar dag til Hooker Valley. Camping for to koster fra 144 til cirka 310 NZD for hele turen, alt efter hvor meget strøm du vil have.",
       "sections": [
         {
-          "heading": "Over Canterbury Plains",
+          "heading": "Fem dage, fire nætter",
           "body": [
-            "Køb specialmad, brændstof og udstyr i Christchurch, og brug så Geraldine til en afslappet første pause. Kraftig nor'west-vind kan påvirke høje køretøjer, allerede før bjergene dukker op.",
-            "Lake Tekapo bliver hurtigt fyldt i højsæsonen. Book det lovlige sted at overnatte i stedet for at gå ud fra, at et tomt område ved søen tillader camping, og beskyt mørkehimlen ved at holde lyset lavt."
+            "Kør op gennem Geraldine og Fairlie, bo to nætter under bjerget, og kør tilbage over Twizel. Ser udsigten skidt ud for dag to, så byt den med dag fire. Der ligger tit skyer om Aoraki, mens Tekapo har sol.",
+            "Hjemturen på den sidste dag tager næsten fire timer i bil og længere i autocamper. Book ikke et fly den eftermiddag."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Kørsel i bil uden stop, beregnet med OSRM på data fra OpenStreetMap den 28. december 2026, afrundet.",
+            "head": [
+              "Dag",
+              "Rute",
+              "Afstand",
+              "Køretid",
+              "Nat"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Geraldine, Fairlie, Lake Tekapo",
+                "227 km",
+                "3 t. 5 min.",
+                "Tekapo"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Lake Pūkaki, Aoraki",
+                "107 km",
+                "1 t. 25 min.",
+                "White Horse Hill"
+              ],
+              [
+                "3",
+                "Hooker Valley og Tasman Glacier",
+                "20 km",
+                "30 min.",
+                "White Horse Hill"
+              ],
+              [
+                "4",
+                "Aoraki, Twizel, Lake Ruataniwha",
+                "66 km",
+                "55 min.",
+                "Twizel"
+              ],
+              [
+                "5",
+                "Twizel, Lake Tekapo, Christchurch",
+                "283 km",
+                "3 t. 50 min.",
+                "Hjemme"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Fra Tekapo til Aoraki",
+          "heading": "Pladser på ruten og deres priser",
           "body": [
-            "Følg Lake Pūkaki mod nord først efter at have tjekket vejen til Aoraki og advarslerne fra parken. Udsigten får dig til at holde ind ofte, men brug anlagte afsatser, og hold kørebanerne fri.",
-            "Vejret ved Aoraki ændrer sig hurtigt, og populære ture kan lukke på grund af vind, laviner eller risiko for oversvømmelse. Kom tidligt af sted, hav lag med, og vælg en kort tur i dalen, når den alpine vejrudsigt slår om."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Twizel og turen tilbage",
-          "body": [
-            "Twizel har brændstof, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">dagligvarer</a> og et alternativ i læ til den udsatte øvre dal. Det er også et fornuftigt sted at lægge en hvilenat ind efter en lang vandretur.",
-            "Kør tilbage gennem Fairlie, eller fortsæt mod Wānaka, kun med en realistisk <a data-guide=\"new-zealand-driving-day-planner\">køredag</a>. Landskabet gør ikke træthed, sidevind eller tidspunkter for aflevering af lejebilen mindre virkelige."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mackenzie er et reservat for mørk himmel",
-          "body": [
-            "Aoraki Mackenzie International Dark Sky Reserve dækker Tekapo, Twizel og området omkring Aoraki, og nattehimlen her er blandt de bedste, man kan komme til noget sted. Belysning er begrænset i hele reservatet, og det er derfor, stjernerne er så gode, som de er.",
-            "Brug en rød lygte, hold køretøjets forlygter slukket, hvor du kan, og giv dine øjne tyve minutter til at vænne sig ordentligt til mørket. En telefonskærm ved fuld lysstyrke ødelægger det for alle omkring dig."
+            "White Horse Hill er den, turen skal bygges op om, for Hooker Valley Track begynder på campingpladsen. Den skal bookes og er tit fyldt, især fra jul til midten af februar. Der er ingen strøm, og bål og hunde er forbudt hele året.",
+            "Er der fyldt, ligger Glentanner 20 minutter nede i dalen med strøm og bad. <a data-guide=\"freedom-camping-new-zealand-guide\">Freedom camping</a> er forbudt i selve byen Tekapo."
           ],
           "tips": [
-            "Brug en rød lygte om natten",
-            "Tyve minutter til øjnene har vænnet sig til mørket",
-            "Belysning er begrænset af en grund"
+            "Book White Horse Hill først",
+            "Glentanner som reserve",
+            "Lake Poaka, hvis du vil spare"
+          ],
+          "table": {
+            "caption": "Pris for to voksne for en nat. Holiday Parks: deres bookingsider for januar 2027 eller startpriser, aflæst i december 2026. DOC: voksentakster, aflæst 28. december 2026.",
+            "head": [
+              "Plads",
+              "Uden strøm",
+              "Med strøm",
+              "Hunde"
+            ],
+            "rows": [
+              [
+                "Lakes Edge, Tekapo",
+                "Fra 64 NZD",
+                "Fra 76 NZD",
+                "Spørg pladsen"
+              ],
+              [
+                "White Horse Hill, Aoraki (DOC)",
+                "40 NZD",
+                "Ingen",
+                "Nej"
+              ],
+              [
+                "Glentanner, Lake Pūkaki",
+                "Fra 74 NZD",
+                "Fra 86 NZD",
+                "Spørg pladsen"
+              ],
+              [
+                "Twizel Holiday Park",
+                "50 NZD",
+                "60 NZD",
+                "Spørg pladsen"
+              ],
+              [
+                "Lake Ruataniwha, Twizel",
+                "Fra 48 NZD",
+                "55 NZD",
+                "Ja"
+              ],
+              [
+                "Lake Middleton, Ōhau (DOC)",
+                "20 NZD",
+                "Ingen",
+                "I snor"
+              ],
+              [
+                "Lake Poaka, Twizel (DOC)",
+                "Gratis",
+                "Ingen",
+                "Nej"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hooker Valley Track og den nye bro",
+          "body": [
+            "En 189 m lang hængebro åbnede i juli 2026 og erstattede den gamle bro nummer to. DOC kalder den New Zealands længste, og hele stien til Hooker Lake er åben igen. Regn med cirka tre timer for 10 km tur-retur i næsten fladt terræn.",
+            "Det er parkens mest trafikerede vandretur fra november til april. Start før klokken ni eller efter klokken 16. Har du ikke så god tid, så vend om ved den første bro, 15 minutter fra parkeringspladsen."
+          ],
+          "tips": [
+            "Første bro: 15 min.",
+            "Anden bro: 45 min.",
+            "Hooker Lake: 1 t. 30 min."
           ]
         },
         {
-          "heading": "Tekapo er smuk og ekstremt travl",
+          "heading": "Det koster det at parkere nu",
           "body": [
-            "Church of the Good Shepherd er en af de mest fotograferede bygninger i landet, og bustrafikken afspejler det. Tidligt om morgenen og sent om aftenen er de eneste tidspunkter, hvor det føles som stedet på billederne.",
-            "Det er også en kirke i brug og ikke et monument, og gudstjenester går forud for fotografering. Lupinerne langs søbredden er i øvrigt et invasivt ukrudt og ikke en naturlig del af stedet, uanset hvor flotte de ser ud i november."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Vejret ved Aoraki og Hooker Valley",
-          "body": [
-            "Hooker Valley Track er den markante korte tur i parken: tre timer frem og tilbage, for det meste flad, tre hængebroer og en gletsjersø for enden med bjerget ovenover. Den kan klares af de fleste og er værd at time til det tidlige lys.",
-            "Vejret ved landsbyen er ikke vejret i dalen, og vinden presser hårdt gennem den. Tag et vindtæt lag med, selv på en varm dag, og tjek vejrudsigten ved besøgscentret i stedet for at stole på en byvejrudsigt fra Twizel."
+            "Parkeringspladsen ved White Horse Hill koster 2,50 NZD pr. halve time eller 25 NZD pr. dag, kun med kort, og de første 20 minutter er gratis. Campister parkerer på campingpladsens område og betaler ikke. Parkeringspladsen ved Tasman Glacier har siden 14. december 2026 kostet 2,50 NZD pr. halve time eller 20 NZD pr. dag.",
+            "Derfra er der mere end 300 trin og cirka 15 minutter til udsigten over isen og gletsjersøen. Bor du på White Horse Hill, er det den eneste parkering, du betaler for."
           ],
           "tips": [
-            "Hooker Valley er tre timer frem og tilbage",
-            "Vinden presser hårdt gennem dalen",
-            "Tjek vejrudsigten ved besøgscentret"
+            "Betalingskort, ikke kontanter",
+            "Campister parkerer gratis på pladsen"
           ]
         },
         {
-          "heading": "Overnatning er koncentreret og bliver udsolgt",
+          "heading": "Brændstof, mad og vind",
           "body": [
-            "Landsbyen Aoraki har få senge, og <a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingpladsen</a> ved White Horse Hill er fyldt hver dag om sommeren. Twizel og Lake Pukaki har flere muligheder og ligger inden for rimelig køreafstand, og det gør dem til den praktiske base for de fleste rejsende.",
-            "Book i god tid om sommeren uden undtagelse, og husk, at der ikke er noget supermarked i landsbyen. Fyld forsyningerne op i Twizel eller Fairlie, før du kører op ad dalen."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Geraldine, Fairlie og tilkørslen",
-          "body": [
-            "Ruten ind i landet gennem Geraldine og Fairlie er den almindelige tilkørsel, og begge byer er et stop værd til forsyninger, med Fairlie som den sidste praktiske mulighed for at proviantere før Tekapo. Stigningen over Burkes Pass markerer overgangen til Mackenzie, og skiftet i landskabet er brat.",
-            "Udsigtspunktet ved Lake Pukaki på vejen til Aoraki giver det klassiske billede op ad søen mod bjerget, og farven er virkelig så unaturlig, som billederne antyder, og skyldes svævende gletsjermel. Tidligt om morgenen er roligst, og genspejlingerne er bedst, før vinden tager til.",
-            "Vejen ind til landsbyen Aoraki er en blindgyde, 55 kilometer hver vej fra hovedvejen. Regn turen tilbage med i dagen i stedet for at behandle den som et stop undervejs til et andet sted, for der er ingen gennemkørsel."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Varme bade og muligheden i vådt vejr",
-          "body": [
-            "Tekapo Springs og poolerne i Omarama giver dig noget at lave, når vejret slår om, hvilket i Mackenzie sker med lidt varsel. Begge ligger let tilgængeligt fra hovedruten.",
-            "Turene til observatoriet på Mount John afhænger af vejret og bliver udsolgt. Hvis vejrudsigten er klar den første nat, så tag den dér i stedet for at gemme den."
+            "Tank i Tekapo eller Twizel. Der er intet brændstof i Aoraki Mount Cook Village og kun en lille butik. Fairlie og Geraldine er gode steder til frokost og pies på vejen op.",
+            "Nordvestenvinden er faren her. Den kan komme i kraftige vindstød langs Lake Pūkaki fra en skyfri himmel, så rul markisen ind, før du går i seng, og hold fast i døren, når du åbner den. Om vinteren kan du regne med is på State Highway 80 om morgenen."
           ],
           "tips": [
-            "Tag en klar nat, når du får den",
-            "Varme bade dækker en dag med dårligt vejr"
+            "Brændstof i Tekapo eller Twizel",
+            "Markisen ind om natten"
+          ]
+        },
+        {
+          "heading": "To klare nætter med stjerner",
+          "body": [
+            "Tekapo, Twizel og Aoraki ligger inden for et dark sky reserve, et område med beskyttet nattehimmel. Himlen er mørkest omkring nymåne, og White Horse Hill er bedre end Tekapo til at se den, for der ligger ingen by ved siden af.",
+            "Om vinteren er nætterne længere og koldere: I Twizel er minimumstemperaturen i gennemsnit -3 °C i juli mod 9 °C i januar. Tag en varm sovepose med, også om sommeren."
+          ],
+          "tips": [
+            "Planlæg efter nymånen",
+            "Rød lygte, ikke hvid"
+          ]
+        },
+        {
+          "heading": "Planlæg de fem dage i KiwiCamping",
+          "body": [
+            "Læg White Horse Hill, Glentanner og Twizel ind i en tur i KiwiCamping, og sammenlign vejrudsigterne. Så ved du, hvilken dag der hører til bjerget.",
+            "Appen holder også priser og faciliteter læsbare, hvor dækningen forsvinder langs Lake Pūkaki. Den fås til iPhone."
+          ],
+          "tips": [
+            "Sammenlign udsigterne, og vælg så dag",
+            "Gem Glentanner som reserve"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Hvor mange dage skal man bruge på Tekapo og Mount Cook?",
+          "Fem dage fra Christchurch giver god tid, med en nat i Tekapo, to ved Aoraki og en i Twizel. Tre dage kan gå, hvis du dropper Twizel og den anden nat ved bjerget."
+        ],
+        [
+          "Kan man campere ved Mount Cook?",
+          "Ja, på DOC's White Horse Hill Campsite, hvor Hooker Valley Track begynder. Det koster 20 NZD pr. voksen og 10 NZD pr. barn, og du skal booke."
+        ],
+        [
+          "Er Hooker Valley Track åben?",
+          "Ja. Hele stien til Hooker Lake genåbnede med en ny 189 m lang bro i juli 2026. Tjek DOC's varsler, før du går, for blæst og sne kan lukke den."
+        ],
+        [
+          "Skal man betale for at parkere ved Mount Cook?",
+          "Ja, ved White Horse Hill koster det 2,50 NZD pr. halve time eller 25 NZD pr. dag, og de første 20 minutter er gratis. Campister med booking kan parkere på campingpladsen uden at betale."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Ruteberegning med OSRM på data fra OpenStreetMap (beregnet 28. december 2026)"
+        },
+        {
+          "label": "DOC: Hooker Valley Track"
+        },
+        {
+          "label": "DOC: White Horse Hill Campground"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapo"
+        },
+        {
+          "label": "Glentanner Park Centre"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Mackenzie District Council: camping"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "west-coast-south-island-road-trip": {
-      "title": "Roadtrip med camping på West Coast på Sydøen",
-      "description": "Regnskov, kalksten, gletsjere og Tasmanhavet fra Westport til Haast.",
+      "title": "Roadtrip på West Coast, Sydøen: 7 dages campingplan 2027",
+      "description": "7 dages roadtrip på West Coast fra Westport til Wānaka: daglige køretider, DOC-campingpladser og priser, gletsjerture, steder uden brændstof og planer for regnvejr.",
       "region": "West Coast",
-      "imageAlt": "Regnskov, der møder Tasmanhavet, på West Coast",
-      "intro": "West Coast er en rejse gennem vejr og ikke en tjekliste over seværdigheder. Seks eller syv dage giver regnen plads til at flytte sig, forhindrer, at gletsjerdalene bliver hastige stop, og lægger hver lang strækning inden for dagslys.",
+      "imageAlt": "Regnskov, der møder Tasmanhavet på West Coast",
+      "intro": "Fra Westport til Wānaka ned langs West Coast er der cirka 560 km og under otte timer bag rattet, så på en uge er det meste af hver dag fri til vandreture. Planen herunder holder hver køretur under to og en halv time, giver to nætter ved en sø nær Hokitika og har en ekstra dag i baghånden ved gletsjerne, for regnen skal nok tage en af dem.",
       "sections": [
         {
-          "heading": "Fra Westport til Hokitika",
+          "heading": "De syv dage i overblik",
           "body": [
-            "Tjek Buller Gorge og kystvejen, før du kører, og hold så ind ved Punakaiki, når tidevand og dønning passer, ikke på et bestemt klokkeslæt. Blowholes er naturfænomener og ikke forestillinger med faste tider.",
-            "Hokitika er det første gode sted at <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">proviantere</a> og et godt sted at få udstyret tørt. Køb kun pounamu hos pålidelige lokale sælgere, og behandl kulturelle fortællinger med mere omhu end en souvenirmærkat."
+            "Start i Westport, hvis du kommer fra Nelson eller Picton. Fra Christchurch kører du over Arthur's Pass og kommer ind i planen i Hokitika på dag to. Turen kan også køres den modsatte vej fra Wānaka.",
+            "Den længste etape er på dag seks, fra Fox Glacier over Haast River til Pleasant Flat. Den har færrest servicemuligheder, så kør den tidligt og med fuld tank."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Kørsel i bil uden stop, beregnet med OSRM på data fra OpenStreetMap den 28. december 2026, afrundet. Regn med længere tid i autocamper.",
+            "head": [
+              "Dag",
+              "Rute",
+              "Afstand",
+              "Køretid",
+              "Nat"
+            ],
+            "rows": [
+              [
+                "1",
+                "Westport, Punakaiki, Greymouth",
+                "101 km",
+                "1 t. 20 min.",
+                "Greymouth"
+              ],
+              [
+                "2",
+                "Greymouth, Hokitika, Lake Māhinapua",
+                "50 km",
+                "45 min.",
+                "Lake Māhinapua"
+              ],
+              [
+                "3",
+                "Hokitika Gorge og Lake Kaniere",
+                "116 km",
+                "1 t. 50 min.",
+                "Lake Māhinapua"
+              ],
+              [
+                "4",
+                "Lake Māhinapua, Franz Josef",
+                "124 km",
+                "1 t. 40 min.",
+                "Otto/MacDonalds"
+              ],
+              [
+                "5",
+                "Franz Josef, Fox Glacier, Lake Matheson",
+                "47 km",
+                "50 min.",
+                "Fox Glacier"
+              ],
+              [
+                "6",
+                "Fox Glacier, Haast, Pleasant Flat",
+                "168 km",
+                "2 t. 10 min.",
+                "Pleasant Flat"
+              ],
+              [
+                "7",
+                "Pleasant Flat, Blue Pools, Wānaka",
+                "97 km",
+                "1 t. 20 min.",
+                "Wānaka"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Gletsjerlandet",
+          "heading": "Hvor du kan campere, og hvad det koster",
           "body": [
-            "Franz Josef og Fox tilbyder ture i dalen, flyvninger, der afhænger af vejret, og travl overnatning i ferier. Den nuværende adgang til gletsjeren følger afmærkede stier og lukninger; gamle billeder viser ikke, hvor besøgende sikkert kan stå i dag.",
-            "Hav ét vindue til en aktivitet, du ikke har booket, for skyer og regn flytter sig hurtigt. En våd dag kan stadig passe til skovture, varme bade eller en langsom køretur, men kryds aldrig en afspærring for at få et klarere udsyn."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Haast og udkørslen over bjergene",
-          "body": [
-            "Vejen sydpå har smalle broer, vandfald og sandflueland. Hav insektmiddel med, luk fluenettene tidligt, og brug anviste afsatser i stedet for at holde ind i sving.",
-            "Før du krydser Haast Pass, så tjek for sne, jordskred og lukninger. Tank op i Haast eller Fox, og nå Wānaka, før det bliver mørkt, for de sidste sving ved søen kræver fuld opmærksomhed."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Regn er normalen, ikke undtagelsen",
-          "body": [
-            "Dele af West Coast får over fem meter regn om året, og Fox og Franz Josef ligger i noget af det vådeste beboede land noget sted. En tur, der er planlagt ud fra at undgå regn her, vil mislykkes; en tur, der er planlagt ud fra at rejse i den, fungerer fint.",
-            "Pak til det ordentligt: en virkelig vandtæt skaljakke, vandtætte poser til alt, der betyder noget, ekstra sokker og et sted i køretøjet til at tørre ting. Belønningen er næsten tomme campingpladser og en regnskov, der ser ud, som den gør, på grund af vejret."
+            "<a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingpladserne</a> er rygraden i denne rute. De har toiletter, men ingen strøm, så planlæg en Holiday Park i Greymouth eller ved gletsjerne til bad og opladning. Otto/MacDonalds og Lake Paringa skal bookes, og begge er små.",
+            "Gillespies Beach nær Fox Glacier har otte pladser og en tilkørselsvej, som ifølge DOC ikke egner sig til autocampere eller campingvogne. Tag et telt og en personbil, eller bliv i byen."
           ],
           "tips": [
-            "Planlæg at rejse i regn, undgå den ikke",
-            "Vandtætte poser til alt, der betyder noget",
-            "Tomme campingpladser er gevinsten"
+            "Book Otto/MacDonalds først",
+            "Én nat med strøm midtvejs",
+            "Gillespies Beach er til telte"
+          ],
+          "table": {
+            "caption": "DOC's takster pr. person pr. nat, aflæst 28. december 2026, fra nord til syd.",
+            "head": [
+              "Campingplads",
+              "Voksen",
+              "Barn",
+              "Pladser"
+            ],
+            "rows": [
+              [
+                "Lyell, Buller Gorge",
+                "18 NZD",
+                "9 NZD",
+                "18"
+              ],
+              [
+                "Lake Māhinapua",
+                "18 NZD",
+                "9 NZD",
+                "100"
+              ],
+              [
+                "Hans Bay, Lake Kaniere",
+                "15 NZD",
+                "7,50 NZD",
+                "40"
+              ],
+              [
+                "Lake Ianthe",
+                "10 NZD",
+                "5 NZD",
+                "12"
+              ],
+              [
+                "Otto/MacDonalds",
+                "18 NZD",
+                "9 NZD",
+                "20"
+              ],
+              [
+                "Gillespies Beach",
+                "18–20 NZD",
+                "9–10 NZD",
+                "8"
+              ],
+              [
+                "Lake Paringa",
+                "18 NZD",
+                "9 NZD",
+                "12"
+              ],
+              [
+                "Pleasant Flat",
+                "15 NZD",
+                "7,50 NZD",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Punakaiki: tidevand, dønning og betalt parkering",
+          "body": [
+            "Blowholes ved Pancake Rocks kræver højvande og dønning fra vest. Slå tidevandet i Westport op, og tilpas den 45 minutter lange køretur efter det. Ved lavvande i stille vejr er klipperne stadig turen værd, men der sprøjter ingenting.",
+            "DOC tager nu betaling på parkeringspladsen: 2,50 NZD pr. halve time eller 20 NZD pr. dag, kun med kort, og de første ti minutter er gratis. Punakaiki har ingen tankstation, så tank i Westport eller Greymouth."
+          ],
+          "tips": [
+            "Kom ved højvande",
+            "Tag et betalingskort med til parkering",
+            "Intet brændstof i Punakaiki"
           ]
         },
         {
-          "heading": "Sandfluerne er ikke overdrevet",
+          "heading": "Gletsjerlandet uden de gamle billeder",
           "body": [
-            "<a data-guide=\"sandflies-new-zealand-camping\">Sandfluerne</a> på West Coast er ubarmhjertige ved daggry og skumring, nær vand og i stille vejr. De finder ethvert hul i teltets net, og bidene klør i dagevis. Den ene faktor ødelægger flere ture på West Coast end regnen.",
-            "Hav stærkt insektmiddel med, og smør det på, før du stiger ud af køretøjet, og ikke efter. Dæk ankler og håndled til om aftenen, tjek teltets net, før du rejser hjemmefra, og pak antihistamincreme, for du vil få brug for den."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Gletsjerne er trukket langt tilbage",
-          "body": [
-            "Franz Josef og Fox har ikke længere adgang til isen fra dalbunden, og den yderste del af gletsjeren ligger et godt stykke ud over, hvor stierne slutter. Turene i dalen er stadig værd at tage, men den eneste vej ud på isen er en helikopter, som er dyr og afhænger af vejret.",
-            "Book en heli-hike tidligt i dit ophold, så turen kan flyttes, hvis den bliver aflyst på grund af vejret. Hvis den ikke bliver til noget, giver turen i dalen ved Franz Josef og udsigtspunktet ved Fox-gletsjeren stadig en fornemmelse af størrelsen, og gåturen rundt om Lake Matheson med spejlingerne i søen er nok den bedre oplevelse."
+            "Begge gletsjere har trukket sig tilbage op i deres dale. Turen til Franz Josef ender ved et udsigtspunkt i dalen, fordi floden har skåret stien væk længere fremme, og vejen kan lukke efter kraftig regn. Man kan kun komme ud på isen med helikopter.",
+            "Book en flyvetur til din første formiddag, så en aflysning kan flyttes til næste dag. Vinder skyerne, så gå rundt om Lake Matheson: 1 t. 30 min. for runden på 4,4 km, bedst ved daggry eller skumring. Parkeringspladsen ved Franz Josef har samme takster som Punakaiki."
           ],
           "tips": [
-            "Ingen adgang til isen fra dalbunden længere",
-            "Heli-hikes aflyses ofte på grund af vejret",
-            "Lake Matheson er det pålidelige alternativ"
+            "Flyv den første formiddag",
+            "Lake Matheson ved daggry",
+            "Tjek, at vejen er åben"
           ]
         },
         {
-          "heading": "Brændstof, mad og hullet ved Haast",
+          "heading": "Regn, floder og sandfluer",
           "body": [
-            "Kysten har lange strækninger mellem service, og strækningen fra Fox gennem Haast til Wānaka er den, du skal planlægge efter. Tank op før Haast, hav mad med, og regn med <a data-guide=\"kiwicamping-offline-data-guide\">ingen dækning</a> gennem det meste af den.",
-            "Punakaiki, Hokitika og Greymouth har alle forsyninger og er værd at stoppe ved i sig selv. Pancake Rocks er bedst ved højvande med dønning, hvilket er værd at tjekke i stedet for at komme ved stille vand en rolig dag."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Punakaiki, Hokitika og stoppene imellem",
-          "body": [
-            "Pancake Rocks ved Punakaiki er bedst ved højvande med dønning fra vest, hvor blowholes virker. Ved lavvande en rolig dag er de stadig interessante, men betydeligt mindre dramatiske, så tjek tidevandet, før du beslutter, hvornår du stopper.",
-            "Hokitika Gorge, cirka en halv time inde i landet fra byen, har vand i en turkis farve, der ser manipuleret ud på billeder og ikke er det. Det er en kort, let tur og et af de bedste stop for pengene på kysten.",
-            "Mellem byerne har kysten en perlerække af DOC-steder og laguner, der er et uplanlagt stop værd. Lake Mahinapua, Lake Ianthe og Ship Creek har alle korte gåture og er langt roligere end gletsjerbyerne."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Whitebait, greenstone og lokale regler",
-          "body": [
-            "Sæsonen for whitebait er om foråret med strenge regler for metode og sted, og den tages meget alvorligt lokalt. Pounamu ejes juridisk af Ngai Tahu, og det er ikke tilladt at tage greenstone fra floder og strande.",
-            "Køb i stedet pounamu hos en autoriseret udskærer. Det støtter de mennesker, stenen tilhører, og du får et bedre stykke end en flodsten."
+            "Gletsjerbyerne får flere meter regn om året. Det øser ned og klarer så op. Hav sengetøjet i en vandtæt pose, slå lejr oppe over bækken og ikke lige ved siden af den, og hold en dag fri før en flyrejse hjem.",
+            "<a data-guide=\"sandflies-new-zealand-camping\">Sandfluer</a> bider om dagen nær vand, og blæst eller mørke stopper dem. Smør myggemiddel på, før du åbner døren. Efter kraftig regn kan jordskred lukke State Highway 6 uden nogen kort vej udenom, så læs NZTA's Journey Planner hver morgen."
           ],
           "tips": [
-            "Tag ikke greenstone fra floder",
-            "Køb pounamu hos en autoriseret udskærer"
+            "En tør pose til sengetøjet",
+            "Myggemiddel, før du stiger ud",
+            "Vejmeldingen hver morgen"
+          ]
+        },
+        {
+          "heading": "Haast Pass til Wānaka",
+          "body": [
+            "Tank i Fox Glacier eller Haast. Mobildækningen er ustabil mellem de to og forsvinder på en stor del af passet. Pleasant Flat deler overfarten fint, med bjerge på begge sider og under halvanden time til Wānaka.",
+            "På den sidste dag kan du igen gå turen til Blue Pools: cirka 30 minutter hver vej til broen, 10 km nord for Makarora. Vandet bliver brunt efter kraftig regn. DOC planlægger at tage betaling på den parkeringsplads fra januar 2027."
+          ],
+          "tips": [
+            "Fuld tank før Haast",
+            "Kør over passet i dagslys",
+            "Blue Pools i tørvejr"
+          ]
+        },
+        {
+          "heading": "Planlæg West Coast i KiwiCamping",
+          "body": [
+            "Læg de syv nætter ind i en tur i KiwiCamping, før du forlader Westport eller Christchurch. Den viser afstanden mellem stoppene og vejrudsigten for hver plads, så du kan se, om gletsjerdagen og sødagen skal bytte plads.",
+            "Stedernes oplysninger kan stadig læses uden dækning, og den mangler du tit på den vej. Appen fås til iPhone."
+          ],
+          "tips": [
+            "Byt dage efter vejrudsigten",
+            "Gem en reserveplads med strøm"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Hvor mange dage skal man bruge på West Coast på Sydøen?",
+          "Syv dage fra Westport til Wānaka giver god tid, med to nætter nær Hokitika og to ved gletsjerne. Fire dage er minimum, hvis du springer Westport over og starter i Hokitika."
+        ],
+        [
+          "Hvor lang er køreturen fra Westport til Wānaka?",
+          "Cirka 560 km og 7,5 timers kørsel uden stop ad State Highway 6 gennem Greymouth, Hokitika, Franz Josef, Fox Glacier og Haast."
+        ],
+        [
+          "Kan man gå hen til Franz Josef Glacier?",
+          "Du kan gå til et udsigtspunkt i dalen, ikke hen til isen. Floden har skåret stien over længere oppe, og man kan kun komme ud på gletsjeren med helikopter."
+        ],
+        [
+          "Hvornår er det bedst at tage på roadtrip på West Coast?",
+          "Februar til april og midten af vinteren har som regel de længste tørre perioder. Regn med regn i alle måneder, og hav en ekstra dag i baghånden."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Ruteberegning med OSRM på data fra OpenStreetMap (beregnet 28. december 2026)"
+        },
+        {
+          "label": "DOC: Punakaiki Pancake Rocks and Blowholes"
+        },
+        {
+          "label": "DOC: Westland Tai Poutini National Park"
+        },
+        {
+          "label": "DOC: Mount Aspiring National Park"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "queenstown-glenorchy-camping": {
@@ -2291,99 +2660,234 @@
       "priceTable": null
     },
     "arthurs-pass-camping-route": {
-      "title": "Arthur's Pass: campingrute fra Christchurch til West Coast",
-      "description": "Kør fra Christchurch til West Coast over Arthur's Pass: flettede floder, alpine ture, hvor du kan campere undervejs, og hvad vejen over passet kræver af dig.",
+      "title": "Camping ved Arthur's Pass 2027: 3 dage, DOC-pladser og ture",
+      "description": "Camping over Arthur's Pass på tre dage: seks DOC-campingpladser med priser, korte vandreture, betalt parkering, kea, vinterkørsel og hvor hunde må være.",
       "region": "Canterbury og West Coast",
-      "imageAlt": "Hovedvejen over Arthur's Pass under alpine bjergtinder",
-      "intro": "State Highway 73 er en krydsning, der fortjener to-tre dage. Castle Hill, Arthur's Pass Village og nedkørslen fra Otira er hver især værd at tage i dagslys, og sne, vind og kea kræver mere opmærksomhed, end afstanden alene tilsiger.",
+      "imageAlt": "Bjergvej gennem Arthur's Pass",
+      "intro": "State Highway 73 fra Christchurch til Hokitika er cirka 250 km og fire timers kørsel, som de fleste klarer på en formiddag. Giv den i stedet tre dage og to nætter. Der ligger seks DOC-campingpladser undervejs, fra gratis til 18 NZD pr. voksen, og vandreturene begynder lige ved vejen.",
       "sections": [
         {
-          "heading": "Opkørslen fra Canterbury",
+          "heading": "De tre dage",
           "body": [
-            "Kør fra Christchurch, når du har tjekket vejrudsigten for passet og vejens status. Stop kun ved Castle Hill på den anlagte parkeringsplads, og respekter vejledningen om kultur og naturbeskyttelse blandt kalkstensformationerne.",
-            "Lake Pearson og andre campingpladser har præcise regler for køretøjer, bål og faciliteter. Tjek den valgte plads, før du ankommer, og tag vand med til en enkel nat i alpint terræn."
+            "Dag et byder på kalksten og søer, dag to på bjerge, og på dag tre går det ned i regnskoven. Selve passet ligger 920 m over havet, og det stejle stykke er på Otira-siden.",
+            "Køb mad og brændstof, før du kører. Springfield er det sidste nemme sted at tanke på Canterbury-siden, og butikken i Arthur's Pass er lille og dyr."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Kørsel i bil uden stop, beregnet med OSRM på data fra OpenStreetMap den 28. december 2026, afrundet.",
+            "head": [
+              "Etape",
+              "Afstand",
+              "Køretid",
+              "Stop for"
+            ],
+            "rows": [
+              [
+                "Christchurch til Springfield",
+                "66 km",
+                "1 t. 5 min.",
+                "Brændstof og mad"
+              ],
+              [
+                "Springfield til Castle Hill",
+                "30 km",
+                "25 min.",
+                "Kalkstensblokke"
+              ],
+              [
+                "Castle Hill til Lake Pearson",
+                "22 km",
+                "25 min.",
+                "Cave Stream, første nat"
+              ],
+              [
+                "Lake Pearson til Arthur's Pass Village",
+                "34 km",
+                "30 min.",
+                "Vandreture, anden nat"
+              ],
+              [
+                "Arthur's Pass Village til Otira",
+                "13 km",
+                "15 min.",
+                "Udsigt over viadukten"
+              ],
+              [
+                "Otira til Kumara",
+                "59 km",
+                "50 min.",
+                "Regnskov og floder"
+              ],
+              [
+                "Kumara til Hokitika",
+                "29 km",
+                "25 min.",
+                "Strand og drivtømmer"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Arthur's Pass Village",
+          "heading": "Seks DOC-pladser, fra øst til vest",
           "body": [
-            "Brug landsbyen som base for vandreture, og besøg DOC's besøgscenter for aktuelle råd om stierne. Alpine ruter spænder fra korte ture i dalen til alvorligt bjergbestigningsterræn, og navnene alene viser ikke forskellen.",
-            "Kea er intelligente og ødelæggende, når udstyr står uden opsyn. Giv dem aldrig mad, sikr løse ting, og beskyt gummi og udsatte dele uden at skade fuglene."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Fra Otira til kysten",
-          "body": [
-            "Kør forsigtigt ned gennem viadukten og de stejle fald, og brug lavere gear i stedet for at slæbe på bremserne. Is, vind og tunge køretøjer kan hurtigt ændre vejens karakter.",
-            "Nå Hokitika eller Greymouth, før det bliver mørkt, så du kan få en ordentlig pause. Hvis passet lukker, så vent, eller brug et ordentligt planlagt alternativ i stedet for at lede efter en genvej på en uasfalteret vej."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Den højeste af de tre alpine overgange",
-          "body": [
-            "Med 920 meter er Arthur's Pass den højeste og mest vejrudsatte af de vigtigste alpine vejovergange. Strækningen gennem Otira Gorge på vestsiden er stejl og har en viadukt, og sne, is og kraftig vind lukker den jævnligt om vinteren.",
-            "Tjek NZTA's status, før du kører, medbring snekæder om vinteren, og tag en lukning som en grund til at lægge ruten om i stedet for at vente. Lewis Pass og Haast Pass er begge lange omveje."
+            "Lake Pearson er den smukke, med lappedykkere på vandet og ingen motorbåde. Klondyke Corner er den rummelige, på flodsletten 8 km før byen. Avalanche Creek ligger inde i selve byen: praktisk og med toiletter med træk og slip, men mest en parkeringsplads, og tog og lastbiler kører forbi om natten.",
+            "Book online, frem til kl. 20 for samme nat. Booking pr. telefon eller ved fremmøde koster 10 NZD ekstra. Da dette blev skrevet, havde DOC åbnet for booking frem til 30. juni 2027."
           ],
           "tips": [
-            "Højeste vigtige alpine overgang på 920 m",
-            "Otira Gorge er stejl og har en viadukt",
-            "Medbring snekæder om vinteren"
+            "Lake Pearson for udsigten",
+            "Klondyke Corner for pladsen",
+            "Avalanche Creek for træk og slip"
+          ],
+          "table": {
+            "caption": "DOC's takster pr. person pr. nat, aflæst 28. december 2026. Afstandene er fra Arthur's Pass Village.",
+            "head": [
+              "Campingplads",
+              "Voksen",
+              "Barn",
+              "Pladser",
+              "Afstand"
+            ],
+            "rows": [
+              [
+                "Mistletoe Flats",
+                "15 NZD",
+                "7,50 NZD",
+                "10",
+                "Craigieburn"
+              ],
+              [
+                "Lake Pearson / Moana Rua",
+                "15 NZD",
+                "7,50 NZD",
+                "20",
+                "35 km"
+              ],
+              [
+                "Hawdon Shelter",
+                "10 NZD",
+                "5 NZD",
+                "30",
+                "24 km"
+              ],
+              [
+                "Andrews Shelter",
+                "Gratis",
+                "Gratis",
+                "20",
+                "Mount White Road"
+              ],
+              [
+                "Klondyke Corner",
+                "15 NZD",
+                "7,50 NZD",
+                "40",
+                "8 km"
+              ],
+              [
+                "Avalanche Creek",
+                "18 NZD",
+                "9 NZD",
+                "30",
+                "0 km"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dag 1: Castle Hill og Cave Stream",
+          "body": [
+            "Kura Tāwhiti, eller Castle Hill, er et område med kalkstenstårne, hvor du kan gå rundt i en times tid. Det er et helligt sted for Ngāi Tahu, så spis på parkeringspladsen, og træd ikke på planterne. Fra midten af januar 2027 skal man betale for at parkere der.",
+            "Ved Cave Stream skal du tage rundturen oven over hulen. At gå gennem hulen betyder dybt, koldt vand i mørke, og folk er døde derinde. DOC oplyser, at de seneste oversvømmelser har gjort turen sværere, end den var før."
+          ],
+          "tips": [
+            "Ingen hunde ved Castle Hill",
+            "Gå oven over Cave Stream"
           ]
         },
         {
-          "heading": "Kea vil beskadige dit køretøj",
+          "heading": "Dag 2: vandreture fra byen",
           "body": [
-            "Kea ved Arthur's Pass og Otira er intelligente, nysgerrige og ødelæggende, og de river gummilister, vinduesviskere, tagbøjler og alt blødt af et parkeret køretøj. Det er ikke en lille risiko, men det normale udfald, når en van står uden opsyn på parkeringspladserne.",
-            "Giv dem aldrig mad, for det er menneskemad, der har lokket dem ind på parkeringspladser og veje, hvor de bliver dræbt. Pak alt løst væk, og regn med, at de åbner en taske, du troede var sikret."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Turene er korte og stejle",
-          "body": [
-            "Devils Punchbowl Falls er en time frem og tilbage og for det meste trapper. Avalanche Peak er en krævende alpin dagstur med reel udsathed og uden ly, og den bør ikke forsøges i dårligt vejr eller uden ordentligt udstyr, selv om den er en skiltet rute fra landsbyen.",
-            "Castle Hill på tilkørslen fra øst er en let tur gennem kalkstensformationer og fungerer godt som en pause på køreturen. Stedet har også stor betydning for Ngāi Tahu, så hold dig til stierne, og vis stedet den respekt, det fortjener."
+            "Devils Punchbowl Falls falder 131 m. Stien går op ad mere end 400 trin gennem bøgeskov til en platform, der bliver drivvåd, når der er meget vand i faldet. Kryds ikke Wardens Creek, hvis den løber stærkt.",
+            "Avalanche Peak er en helt anden slags dag: en stigning på 1.100 m over 2,5 km til en top i 1.833 m højde. Folk er døde på det. Gå kun i klart vejr, start tidligt, og få råd på besøgscentret først."
           ],
           "tips": [
-            "Avalanche Peak er en rigtig alpin rute",
-            "Devils Punchbowl er en time med trapper",
-            "Castle Hill er et let stop ved vejen"
+            "Vandfaldsturen, hvis bækkene ikke går over",
+            "Avalanche Peak kun i klart vejr"
           ]
         },
         {
-          "heading": "Der er kun få faciliteter i landsbyen",
+          "heading": "Betalt parkering, tyve og kea",
           "body": [
-            "Arthur's Pass har en lille butik, en café og begrænset brændstof, så du skal ikke regne med at kunne proviantere ordentligt her. Tank op i Springfield på østsiden eller Kumara på vestsiden, og tag mad med til overgangen.",
-            "<a data-guide=\"doc-campsites-new-zealand-guide\">DOC-campingpladserne</a> nær landsbyen er enkle og kan være meget kolde, for de ligger højt, selv om sommeren. Tag varmere sovegrej med, end Canterbury Plains lægger op til."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "TranzAlpine som alternativ",
-          "body": [
-            "TranzAlpine-toget følger nogenlunde den samme korridor mellem Christchurch og Greymouth og regnes af mange for en af de bedste togrejser i verden. Det fungerer som en dagstur frem og tilbage fra Christchurch uden køretøj eller som en måde at se passet på, når vejret gør det ubehageligt at køre.",
-            "Hvis du kører selv, viser udsigtspunkterne ved Otira Viaduct Lookout og i Bealey Valley, hvor stort passet er, uden en lang gåtur. Begge steder er der parkering, og begge steder vil keaerne undersøge dit køretøj.",
-            "Kommer du fra øst, giver Castle Hill og Cave Stream Scenic Reserve afveksling på køreturen. Cave Stream er en rigtig hulevandring, der kræver lommelygte, varmt tøj og opmærksomhed på vandstanden, og den bør ikke forsøges efter regn."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Hvor du kan dele overgangen op",
-          "body": [
-            "Arthur's Pass er det oplagte stop, men landsbyen er lille, kold og ofte fuld. Springfield på østsiden og Kumara eller Hokitika på vestsiden har begge flere muligheder og bedre faciliteter.",
-            "Hvis passet er lukket, eller vejrudsigten er dårlig, er Lewis Pass mod nord den alternative overgang og i sig selv en god køretur, med varme bade ved Maruia undervejs."
+            "Siden 14. december 2026 har parkeringspladsen ved Devils Punchbowl kostet 2,50 NZD pr. halve time eller 20 NZD pr. dag, kun med kort. De første ti minutter er gratis, og du må ikke sove der. Camperer du i byen, så gå hen til stien i stedet.",
+            "DOC advarer om indbrud på parkeringspladserne ved vandrestierne, så tag værdigenstande med dig. Kea river tætningslister, vinduesviskere og teltdug i stykker. Fodr dem ikke, luk alt, og stil støvlerne indenfor."
           ],
           "tips": [
-            "Landsbyen er lille og ofte fuld",
-            "Lewis Pass er den alternative overgang"
+            "Tag et betalingskort med",
+            "Lad intet ligge på sæderne",
+            "Støvlerne ind om natten"
+          ]
+        },
+        {
+          "heading": "Vinter, blæst og hunde",
+          "body": [
+            "Sne kan lukke passet mellem maj og oktober, og der kan være brug for snekæder. En stærk nordvestenvind gør Porters Pass til en hård tur for en høj vogn på alle årstider. Tjek NZTA's Journey Planner, før du kører fra den ene eller den anden side.",
+            "Hunde er forbudt i nationalparken. Den eneste plads på listen, der tager imod dem, er Mistletoe Flats, og de skal være i snor. Det næste valg er Goldsborough nær Hokitika."
+          ],
+          "tips": [
+            "Tag snekæder med om vinteren",
+            "Hunde: kun Mistletoe Flats"
+          ]
+        },
+        {
+          "heading": "Planlæg passet i KiwiCamping",
+          "body": [
+            "Gem to af de seks pladser i KiwiCamping, mens du stadig har dækning i Springfield. Du får pris, faciliteter og vejrudsigt for hver, og oplysningerne kan åbnes <a data-guide=\"kiwicamping-offline-data-guide\">uden dækning</a>.",
+            "Er der sne eller blæst på vej, så flyt den anden nat ned til Lake Pearson, og kør over dagen efter. Appen fås til iPhone."
+          ],
+          "tips": [
+            "Vælg i Springfield",
+            "Flyt en nat, hvis der ventes blæst"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Hvor kan man campere ved Arthur's Pass?",
+          "Inde i byen på Avalanche Creek, 8 km mod syd på Klondyke Corner eller længere mod øst på Hawdon Shelter, Andrews Shelter, Lake Pearson og Mistletoe Flats. Alle seks er DOC-campingpladser."
+        ],
+        [
+          "Er der gratis camping ved Arthur's Pass?",
+          "Ja. Andrews Shelter på Mount White Road er gratis og har 20 pladser. Du må ikke sove på parkeringspladserne ved vandrestierne i byen."
+        ],
+        [
+          "Er det svært at køre over Arthur's Pass i autocamper?",
+          "Ikke i tørvejr. Vejen er asfalteret hele vejen, med stejle stigninger på Otira-siden. Vent en dag, hvis der er sne eller hård blæst."
+        ],
+        [
+          "Hvor lang tid tager det at køre over Arthur's Pass?",
+          "Christchurch til Hokitika er cirka 250 km og fire timer uden stop. Christchurch til byen tager cirka to timer."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Ruteberegning med OSRM på data fra OpenStreetMap (beregnet 28. december 2026)"
+        },
+        {
+          "label": "DOC: Arthur's Pass National Park"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "DOC: Kura Tāwhiti (Castle Hill)"
+        },
+        {
+          "label": "DOC: Cave Stream Scenic Reserve"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "banks-peninsula-camping-weekend": {
@@ -2483,99 +2987,297 @@
       "priceTable": null
     },
     "south-island-two-week-road-trip": {
-      "title": "Roadtrip med camping på Sydøen: en realistisk rundtur på 14 dage",
-      "description": "En rute på to uger, der giver tid til bjerge, kyst og Fiordland i stedet for at samle på byer.",
+      "title": "Roadtrip på Sydøen: 14 dages campingrute 2027",
+      "description": "14 dages rundrejse på Sydøen fra Christchurch: Tekapo, Aoraki, Wānaka, Milford Sound, gletsjerne og Arthur's Pass, med køreture, pladser og cirka 685 NZD i gebyrer.",
       "region": "Sydøen",
-      "imageAlt": "Alpin vej og autocamper på Sydøen",
-      "intro": "Fjorten dage er nok til en mindeværdig rundtur i Te Waipounamu, når rejseplanen accepterer grænser. Denne version vælger Mackenzie Country, Wānaka, Fiordland og West Coast med to fleksible nætter til vejret.",
+      "imageAlt": "Alpevej og autocamper på Sydøen",
+      "intro": "Rundturen starter og slutter i Christchurch, er cirka 2.030 km lang og krydser Southern Alps to gange ad to forskellige pas. Det giver omkring 30 timers kørsel fordelt på 14 dage, altså lidt over to timer om dagen. Tretten nætters camping for to koster cirka 685 NZD med pladserne herunder.",
       "sections": [
         {
-          "heading": "Fra Christchurch til Fiordland",
+          "heading": "Rundturen dag for dag",
           "body": [
-            "Giv Tekapo eller Aoraki to nætter, og kør så gennem Wānaka til Te Anau uden at tvinge både lange vandreture og lange køreture ind i den samme dag. Queenstown kan være et sted at proviantere eller en nat, ikke en forpligtelse.",
-            "Book de nætter, der er svære at erstatte, først: aktiviteter ved Milford, DOC-pladser i højsæsonen og ethvert ophold i en ferieperiode. Lad almindelige campingpladser i byerne være fleksible omkring dem."
+            "To dage har næsten ingen kørsel, en i Wānaka og en ved gletsjerne. Brug dem som reserve: Når et pas lukker, eller et krydstogt bliver aflyst, tager de stødet, og resten af planen holder.",
+            "De lange dage er 6, 7, 9 og 13. DOC anbefaler at afsætte 2,5 timer hver vej til Milford Road, selv om kortet siger mindre."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Kørsel i bil uden stop, beregnet med OSRM på data fra OpenStreetMap den 28. december 2026, afrundet. Regn med længere tid i autocamper.",
+            "head": [
+              "Dag",
+              "Rute",
+              "Afstand",
+              "Køretid"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Lake Tekapo",
+                "226 km",
+                "3 t."
+              ],
+              [
+                "2",
+                "Lake Tekapo, Aoraki / Mount Cook",
+                "104 km",
+                "1 t. 20 min."
+              ],
+              [
+                "3",
+                "Hooker Valley Track, Twizel",
+                "65 km",
+                "50 min."
+              ],
+              [
+                "4",
+                "Twizel, Lindis Pass, Wānaka",
+                "144 km",
+                "1 t. 55 min."
+              ],
+              [
+                "5",
+                "Wānaka",
+                "0 km",
+                "0 min."
+              ],
+              [
+                "6",
+                "Wānaka, Te Anau",
+                "226 km",
+                "3 t. 15 min."
+              ],
+              [
+                "7",
+                "Te Anau, Milford Sound, Te Anau",
+                "235 km",
+                "5 t."
+              ],
+              [
+                "8",
+                "Te Anau, Queenstown",
+                "171 km",
+                "2 t. 15 min."
+              ],
+              [
+                "9",
+                "Queenstown, Haast Pass, Pleasant Flat",
+                "165 km",
+                "2 t. 30 min."
+              ],
+              [
+                "10",
+                "Pleasant Flat, Haast, Franz Josef",
+                "190 km",
+                "2 t. 35 min."
+              ],
+              [
+                "11",
+                "Franz Josef",
+                "0 km",
+                "0 min."
+              ],
+              [
+                "12",
+                "Franz Josef, Hokitika",
+                "134 km",
+                "1 t. 45 min."
+              ],
+              [
+                "13",
+                "Hokitika, Punakaiki, Arthur's Pass",
+                "224 km",
+                "3 t. 10 min."
+              ],
+              [
+                "14",
+                "Arthur's Pass, Christchurch",
+                "148 km",
+                "2 t. 5 min."
+              ]
+            ]
+          }
         },
         {
-          "heading": "West Coast mod nord",
+          "heading": "Tretten nætter og hvad de koster",
           "body": [
-            "Kryds Haast Pass kun efter at have tjekket vejen og vejrudsigten. Gletsjerlandet kræver mindst to nætter, hvis en flyvning eller en større vandretur betyder noget, for skyer og regn omorganiserer ofte planen.",
-            "Hokitika eller Greymouth giver nulstillingen før Punakaiki og tilbagevejen over bjergene. Brug vask, brændstof og <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">dagligvarer</a> bevidst i stedet for at miste tid på små ærinder hver dag."
+            "Blandingen er bevidst: DOC-pladser, hvor naturen er pointen, og <a data-guide=\"holiday-parks-new-zealand-guide\">Holiday Parks</a> med få nætters mellemrum for strøm, bad og vaskemaskine. Priserne i Holiday Parks stiger omkring jul og påske, så læs tallene her som en almindelig sommernat.",
+            "Vil du spare, så byt Twizel ud med DOC's gratis Lake Poaka og en nat i Te Anau med Henry Creek til 36 NZD. Så kommer totalen ned på cirka 585 NZD."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Pris for to voksne for en nat. Holiday Parks: laveste pris for plads med strøm på deres bookingsider for januar eller februar 2027, aflæst i december 2026. DOC: voksentakster, aflæst 28. december 2026.",
+            "head": [
+              "Nat",
+              "Plads",
+              "Type",
+              "Pr. nat"
+            ],
+            "rows": [
+              [
+                "1",
+                "Lakes Edge, Tekapo",
+                "Holiday Park",
+                "76 NZD"
+              ],
+              [
+                "2",
+                "White Horse Hill, Aoraki",
+                "DOC",
+                "40 NZD"
+              ],
+              [
+                "3",
+                "Twizel Holiday Park",
+                "Holiday Park",
+                "60 NZD"
+              ],
+              [
+                "4 og 5",
+                "Outlet Camp, Wānaka",
+                "Holiday Park",
+                "50 NZD"
+              ],
+              [
+                "6 og 7",
+                "Te Anau Lakeview",
+                "Holiday Park",
+                "75 NZD"
+              ],
+              [
+                "8",
+                "Creeksyde, Queenstown",
+                "Holiday Park",
+                "85 NZD"
+              ],
+              [
+                "9",
+                "Pleasant Flat, Haast",
+                "DOC",
+                "30 NZD"
+              ],
+              [
+                "10 og 11",
+                "Otto/MacDonalds, Franz Josef",
+                "DOC",
+                "36 NZD"
+              ],
+              [
+                "12",
+                "Lake Māhinapua, Hokitika",
+                "DOC",
+                "36 NZD"
+              ],
+              [
+                "13",
+                "Avalanche Creek, Arthur's Pass",
+                "DOC",
+                "36 NZD"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Tilbage over Arthur's Pass",
+          "heading": "Book disse fire, og hold resten åbent",
           "body": [
-            "Kør over Arthur's Pass i dagslys, med <a data-guide=\"winter-driving-new-zealand-campervan\">snekæder</a>, når de kræves, og mens føreren stadig er frisk. Hvis passet lukker, så accepter forsinkelsen i stedet for at strække den sidste dag ud med en usikker omvej.",
-            "Hold den sidste nat nær Christchurch til rengøring, påfyldning af brændstof og aflevering af lejebilen. Den ekstra margin beskytter også turen, når vejret flytter en tidligere del."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "En rundtur slår en lige linje",
-          "body": [
-            "Fjorten dage er nok til en ægte rundtur på Sydøen, hvis du modstår at lægge <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, Catlins og Marlborough oven i. En brugbar rundtur er Christchurch, Tekapo, Aoraki, Wānaka, Queenstown, Te Anau, tilbage op ad West Coast og over Arthur's Pass.",
-            "Den form undgår at køre den samme vej to gange, krydser Alperne to gange ad forskellige pas og lader dig slutte nær det sted, hvor du begyndte. At lægge en region til betyder som regel at tage to nætter fra steder, du kom for."
+            "White Horse Hill er fyldt det meste af året og skal bookes. Det samme gælder Otto/MacDonalds, der kun har 20 pladser. Book også krydstogtet på Milford og, i januar, nætterne i Te Anau.",
+            "Alt andet kan vente til få dage før uden for skoleferierne. Når de nætter står åbne, kan du bytte en regnvejrsdag ud med en tør."
           ],
           "tips": [
-            "En rundtur frem for frem og tilbage",
-            "Kryds Alperne ad to forskellige pas",
-            "Flere regioner koster dig nætter"
+            "White Horse Hill",
+            "Otto/MacDonalds",
+            "Milford-krydstogtet",
+            "Te Anau i januar"
           ]
         },
         {
-          "heading": "Book de tre ting, der bliver udsolgt",
+          "heading": "Dag 1 til 5: den tørre side",
           "body": [
-            "Sejlture på Milford, overnatning ved Aoraki og enhver Great Walk er de ting, der ikke vil være ledige sent. Alt andet på rundturen kan ordnes nogle få dage før det meste af året.",
-            "Book de tre først, og byg kørslen op omkring dem. At prøve at passe en sejltur på Milford ind i en rute, der er planlagt uden den, betyder som regel en ubehagelig køredag i den ene ende."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Vejret vil ændre planen mindst én gang",
-          "body": [
-            "I løbet af to uger på Sydøen skal du regne med mindst én dag, hvor passet er lukket, sejlturen aflyst eller turen usikker. Det er normalt og ikke uheld, og en rejseplan uden luft gør det til en krise.",
-            "Byg to fleksible dage ind, og hav et alternativ til vådt vejr i hver region. Te Papa er ikke en mulighed her, men en varm pool, et museum, et bryggeri eller bare en langsommere morgen er alle."
+            "Tekapo handler om stjerner, så kom tidligt og hvil dig. Ved Aoraki går du Hooker Valley Track før klokken ni eller efter klokken 16: cirka 10 km og tre timer tur-retur, med en ny 189 m lang hængebro, der åbnede i juli 2026. Campister på White Horse Hill slipper for parkeringsgebyret på 25 NZD om dagen.",
+            "Lindis Pass til Wānaka når op i 971 m og er let om sommeren. Brug den fri dag på Roys Peak, søen eller vasketøjet."
           ],
           "tips": [
-            "Regn med mindst én forstyrret dag",
-            "Hav to fleksible dage i planen",
-            "Hav en mulighed til vådt vejr i hver region"
+            "Hooker Valley tidligt eller sent",
+            "Tank i Twizel, ikke ved Aoraki"
           ]
         },
         {
-          "heading": "Afstande mellem brændstof og mad",
+          "heading": "Dag 6 til 8: Fiordland",
           "body": [
-            "Sydøen har lange strækninger uden service, især på West Coast, gennem Fiordland og over passene. Se Twizel, Wānaka, Te Anau, Hokitika og Greymouth som dine steder at proviantere, og tank op, når du passerer, og ikke når du har brug for det.",
-            "Dækningen forsvinder i timevis ad gangen på flere af etaperne. Download ruten, fortæl nogen om din plan, og regn ikke med, at du kan ringe i forvejen om en booking."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Hvad du skal udelade",
-          "body": [
-            "To uger rummer ikke behageligt <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, Catlins, Marlborough og Nelson oven på hovedrundturen. Hvert af dem lægger to til tre dage til, hvis det gøres ordentligt, og at lægge ét til betyder som regel at tage en nat fra Aoraki eller Fiordland, hvilket er et dårligt bytte.",
-            "Det, folk oftest fortryder, er at presse West Coast sammen. Det er strækningen med de længste afstande mellem tankstationer og butikker, flest forstyrrelser fra vejret og det landskab, folk husker, og den er ikke værd at fare igennem på halvanden dag.",
-            "Hvis du skal skære noget fra den almindelige rundtur, er Queenstown det letteste at gøre kortere. Det har den dyreste overnatning, mest trængsel og mindst, der er unikt for det, sammenlignet med Wānaka og Te Anau i nærheden."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Hvor du skal begynde og slutte",
-          "body": [
-            "Christchurch og Queenstown er de to hovedindgange, og begge fungerer. At begynde i Christchurch og slutte i Queenstown undgår at køre den samme vej to gange, mens en rundtur fra Christchurch undgår et gebyr for envejsleje.",
-            "Flyvninger fra Queenstown er mere påvirket af vejret end fra Christchurch, så hvis din afrejse er stram, er det den mindre risikable mulighed at slutte i Christchurch."
+            "Der er intet brændstof mellem Te Anau og Milford Sound. Kør afsted med fuld tank før klokken otte, gør dine stop på vejen tilbage i stedet for på vejen derind, og book et krydstogt efter kl. 11, så du har lidt luft.",
+            "Regn ødelægger ikke Milford, den tænder for vandfaldene. Det er jordskred og lavinefare, der lukker vejen, så tjek den før morgenmaden. DOC's parkeringsplads ved Deepwater Basin koster 3,50 NZD pr. halve time eller 35 NZD pr. dag."
           ],
           "tips": [
-            "Flyvninger fra Queenstown bliver oftere omdirigeret",
-            "Vej gebyrer for envejsleje op mod at køre samme vej to gange"
+            "Fuld tank i Te Anau",
+            "Stop på vejen tilbage"
+          ]
+        },
+        {
+          "heading": "Dag 9 til 14: den våde side og hjemturen",
+          "body": [
+            "Haast Pass sender dig ned i regnskoven på en time. Giv gletsjerne begge nætter, for flyveture bliver tit aflyst. Kør derefter nordpå forbi Punakaiki, hvor blowholes virker ved højvande, og drej ind i landet mod Arthur's Pass.",
+            "Overnat på Avalanche Creek i byen, og gå til Devils Punchbowl Falls, 131 m højt, før de sidste to timer til Christchurch. Kea-papegøjer gnaver i gummi og tasker, så lad intet ligge udenfor."
+          ],
+          "tips": [
+            "To nætter ved gletsjerne",
+            "Punakaiki ved højvande",
+            "Gem støvlerne for kea"
+          ]
+        },
+        {
+          "heading": "Planlæg rundturen i KiwiCamping",
+          "body": [
+            "Læg de tretten nætter ind i en tur i KiwiCamping, så regner appen ruten sammen og viser vejret ved hvert stop. Flytter du en nat, ændrer afstandene sig med den.",
+            "Gem et andetvalg inden for en halv time fra hver plads til den aften, hvor den første er fyldt. Stedernes oplysninger kan åbnes uden dækning. Appen fås til iPhone."
+          ],
+          "tips": [
+            "En reserve for hver nat",
+            "Tjek vejrudsigten to dage før"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Er to uger nok til Sydøen?",
+          "Ja, til en rundtur. På fjorten dage når du Tekapo, Aoraki, Wānaka, Milford Sound, gletsjerne og Arthur's Pass med to dage i reserve. Gem Nelson, Kaikōura og Catlins til en anden rejse."
+        ],
+        [
+          "Hvor mange kilometer er en roadtrip på Sydøen?",
+          "Denne rundtur er cirka 2.030 km og 30 timers kørsel. Med 12 liter pr. 100 km bruger en autocamper omkring 245 liter brændstof."
+        ],
+        [
+          "Hvad koster det at campere rundt på Sydøen i to uger?",
+          "Cirka 685 NZD for to voksne i 13 nætter, med seks nætter på DOC-campingpladser og syv i Holiday Parks. Priserne gælder almindelige sommernætter i starten af 2027."
+        ],
+        [
+          "Hvilken vej rundt skal man køre på Sydøen?",
+          "Begge veje fungerer. Starter du mod Aoraki, får du stabilt vejr og lette veje, mens du lærer vognen at kende, og gemmer West Coast til sidst."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Ruteberegning med OSRM på data fra OpenStreetMap (beregnet 28. december 2026)"
+        },
+        {
+          "label": "DOC: Aoraki / Mount Cook National Park"
+        },
+        {
+          "label": "DOC: Milford Road journey tips"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "new-zealand-three-week-campervan-route": {

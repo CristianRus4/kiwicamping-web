@@ -379,7 +379,12 @@
     "doc-hut-cancellation-alerts-new-zealand": "Trong lúc chờ một giường trống, <a>ứng dụng KiwiCamping</a> liệt kê các nhà nghỉ và khu cắm trại DOC có thể đặt chỗ và theo thứ tự đến trước gần mỗi Great Walk, kèm mức phí, để bạn có sẵn một đêm dự phòng để lưu.",
     "rankers-vs-campermate": "Nếu việc đánh giá và đặt chỗ đã có sẵn và bạn muốn khu cắm trại, nhà nghỉ và đường mòn của DOC trên một bản đồ để lên kế hoạch, <a>ứng dụng KiwiCamping</a> dùng song song với một trong hai ứng dụng đó.",
     "hipcamp-vs-campable": "Cho các khu cắm trại công cộng, nhà nghỉ và trạm xả thải giữa những đêm ở nông trại và vườn nho, <a>ứng dụng KiwiCamping</a> đặt tất cả lên một bản đồ và một chuyến đi có ngày cụ thể.",
-    "kiwi-camp-new-zealand": "Cho những đêm giữa các điểm cắm trại của KiwiCamp, <a>ứng dụng KiwiCamping</a> đặt khu cắm trại DOC, holiday park và điểm cắm trại tự do lên một bản đồ, kèm phí và tiện ích của từng nơi."
+    "kiwi-camp-new-zealand": "Cho những đêm giữa các điểm cắm trại của KiwiCamp, <a>ứng dụng KiwiCamping</a> đặt khu cắm trại DOC, holiday park và điểm cắm trại tự do lên một bản đồ, kèm phí và tiện ích của từng nơi.",
+    "west-coast-south-island-road-trip": "Mưa sẽ quyết định thứ tự bảy ngày này, nên hãy xem dự báo ở từng khu trong <a>ứng dụng KiwiCamping</a> trước khi lên đường.",
+    "south-island-two-week-road-trip": "Lưu cả mười ba đêm thành một chuyến đi trong <a>ứng dụng KiwiCamping</a> để xem khoảng cách và thời tiết giữa các điểm dừng.",
+    "bay-of-islands-camping-week": "Xem khu cắm trên đảo, công viên nghỉ dưỡng và dự báo gió trên cùng một bản đồ trong <a>ứng dụng KiwiCamping</a>.",
+    "arthurs-pass-camping-route": "Trước khi mất sóng, hãy so sánh sáu khu theo phí, tiện nghi và dự báo trong <a>ứng dụng KiwiCamping</a>.",
+    "christchurch-tekapo-aoraki-road-trip": "Xem trong <a>ứng dụng KiwiCamping</a> bên nào của Lake Pūkaki đang quang trời, rồi chọn ngày lên núi."
   },
   "pages": {
     "support": {
@@ -1031,99 +1036,178 @@
       "priceTable": null
     },
     "bay-of-islands-camping-week": {
-      "title": "Cắm trại ở Bay of Islands: một tuần từ Paihia đến Kerikeri",
-      "description": "Một tuần cắm trại ở Bay of Islands: phà ra đảo, những vịnh nhỏ có che chắn và các thị trấn lịch sử Paihia, Russell và Kerikeri từ một hoặc hai căn cứ.",
+      "title": "Cắm trại Bay of Islands: kế hoạch 7 ngày cho năm 2027",
+      "description": "Một tuần cắm trại ở Bay of Islands: ba đêm ở Paihia, hai đêm trên đảo Urupukapuka, hai đêm phía bắc Kerikeri, kèm phí DOC, giá phà và vé Waitangi.",
       "region": "Bay of Islands",
-      "imageAlt": "Những chiếc thuyền trong một vịnh nhỏ yên ả ở Bay of Islands",
-      "intro": "Bay of Islands hoạt động tốt nhất từ hai căn cứ thay vì bảy điểm cắm trại khác nhau. Hãy giữ chiếc xe đứng yên vài ngày, dùng phà và thuyền để ra mặt nước, rồi chuyển lên phía bắc đến Kerikeri và các vịnh yên tĩnh hơn.",
+      "imageAlt": "Thuyền đậu trong một vịnh nhỏ êm sóng ở Bay of Islands",
+      "intro": "Những khu cắm trại đẹp nhất Bay of Islands nằm trên một hòn đảo không có ô tô. Hãy ở ba đêm tại một công viên nghỉ dưỡng gần Paihia, mang lều ra đảo Urupukapuka hai đêm, rồi kết thúc bằng hai đêm bên các bãi biển phía bắc Kerikeri. Nếu đi campervan, bạn bỏ các đêm trên đảo và đi phà ra chơi trong ngày.",
       "sections": [
         {
-          "heading": "Chọn căn cứ đầu tiên",
+          "heading": "Tóm tắt cả tuần",
           "body": [
-            "Paihia giữ phà, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">thực phẩm</a> và tour trong tầm đi bộ, trong khi Russell có bầu không khí ven biển nhỏ hơn sau khi khách đi trong ngày rời đi. Hãy xác nhận chỗ đỗ xe và điều kiện đến muộn trước khi chọn giữa hai nơi.",
-            "Hãy dùng buổi sáng đầu tiên cho Waitangi và dành nhiều thời gian hơn những gì các điểm thu hút tiêu đề gợi ý. Khuôn viên, bảo tàng và cảnh quan giải thích nhiều hơn nhiều khi chuyến thăm không bị ép giữa các chuyến thuyền khởi hành."
+            "Bạn lái rất ít, cả tuần chỉ khoảng 150 km tính từ Whangārei. Từ ngày hai đến ngày năm, xe cứ đỗ yên, việc đi lại đã có phà lo.",
+            "Nếu dự báo có gió, hãy đổi ngày hai với ngày ba. Treaty Grounds hợp cho ngày mưa gió, còn đi thuyền thì không."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Lái ô tô không dừng nghỉ, theo định tuyến OSRM trên dữ liệu OpenStreetMap tính ngày 28 tháng 12 năm 2026, đã làm tròn.",
+            "head": [
+              "Ngày",
+              "Kế hoạch",
+              "Giờ lái",
+              "Nghỉ đêm"
+            ],
+            "rows": [
+              [
+                "1",
+                "Whangārei đến Paihia, ghé Kawiti Caves dọc đường",
+                "70 km, 1 giờ 5 phút",
+                "Paihia"
+              ],
+              [
+                "2",
+                "Waitangi Treaty Grounds",
+                "3 km, 5 phút",
+                "Paihia"
+              ],
+              [
+                "3",
+                "Đi phà khách sang Russell",
+                "0 km",
+                "Paihia"
+              ],
+              [
+                "4",
+                "Đi phà ra đảo Urupukapuka",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "5",
+                "Đi bộ quanh đảo và tắm biển",
+                "0 km",
+                "Urupukapuka"
+              ],
+              [
+                "6",
+                "Về Paihia, rồi đi Kerikeri và Matauri Bay",
+                "59 km, 1 giờ 10 phút",
+                "Matauri Bay"
+              ],
+              [
+                "7",
+                "Các bãi biển đến Tauranga Bay",
+                "21 km, 40 phút",
+                "Tauranga Bay"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Để chiếc thuyền thay thế con đường",
+          "heading": "Ba đêm ở Paihia",
           "body": [
-            "Chèo thuyền buồm, chèo kayak và taxi nước cho thấy vì sao vùng này là một vịnh chứ không phải một chuỗi điểm ngắm cảnh. Hãy kiểm tra thời tiết biển và điều kiện của đơn vị vận hành, rồi mang đồ chống nắng và một lớp ấm ngay cả vào một buổi sáng nắng.",
-            "Urupukapuka và các đảo khác có quy định bảo tồn bảo vệ động vật hoang dã. Hãy làm sạch đồ, mang rác đi và chỉ dùng các điểm cắm trại và tiện nghi được chỉ định cho việc ở qua đêm."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Kerikeri và các vịnh phía bắc",
-          "body": [
-            "Hãy chuyển đến Kerikeri để có đồ ăn, vườn cây ăn quả, di tích lịch sử và lối ra Matauri Bay hay Whangaroa dễ dàng hơn. Đặt chỗ mùa hè và giao thông đường địa phương có thể khiến một đêm ven biển ngẫu hứng trở nên khó khăn.",
-            "Hãy để trống một ngày. Gió có thể dời một chuyến thuyền, mưa có thể ưu tiên một đường đi bộ trong rừng, và một kế hoạch linh hoạt cho vịnh đẹp nhất của tuần chỗ để trở thành một chuyến thăm thứ hai."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Ra mặt nước là mục đích",
-          "body": [
-            "Bay of Islands là điểm đến trên biển và một tuần ở hoàn toàn trên đất liền bỏ lỡ phần lớn nó. Các lựa chọn đi từ phà chở hành khách giữa Paihia và Russell, mất vài phút và rẻ, đến các chuyến đi thuyền buồm cả ngày, xem cá heo và Hole in the Rock.",
-            "Hãy đặt các chuyến phụ thuộc thời tiết sớm trong thời gian ở thay vì muộn. Như vậy một ngày bị hủy có thể được xếp lại trong tuần thay vì trở thành thứ bạn bỏ lỡ."
+            "Paihia cấm <a data-guide=\"freedom-camping-new-zealand-guide\">cắm trại tự do</a>, nên hãy đặt chỗ ở một công viên nghỉ dưỡng tại Paihia, Waitangi hoặc Haruru Falls. Nếu đi vào tháng 1, hãy đặt chỗ ngủ trước rồi mới đặt thuyền. Đi tháng 2 thì nhớ ngày Waitangi mùng 6, khi cả vịnh đều kín người.",
+            "Cứ để xe ở khu cắm và đi bộ ra bến. Mọi chuyến trên nước đều xuất phát từ đó: phà Russell, phà ra đảo, tour ngắm cá heo và chèo kayak."
           ],
           "tips": [
-            "Đặt các chuyến thuyền sớm trong tuần",
-            "Phà Russell rẻ và nhanh",
-            "Dành một ngày dự phòng cho thời tiết"
+            "Ở công viên nghỉ dưỡng, đừng ngủ lề đường",
+            "Đi bộ ra bến",
+            "Ngày 6 tháng 2 phải đặt trước"
           ]
         },
         {
-          "heading": "Cắm trại ở Urupukapuka Island",
+          "heading": "Hai đêm trên đảo Urupukapuka",
           "body": [
-            "DOC vận hành các điểm cắm trại trên Urupukapuka, đến bằng taxi nước từ Paihia hoặc Russell. Đó là một trải nghiệm thực sự khác với một <a data-guide=\"holiday-parks-new-zealand-guide\">công viên nghỉ dưỡng</a> trên đất liền: không có xe, tiện nghi hạn chế, và bạn mang mọi thứ vào và ra kể cả rác của bạn.",
-            "Hãy đặt điểm cắm trại và chuyến thuyền cùng nhau và kiểm tra kỹ lịch quay về, vì chuyến taxi cuối không thể thương lượng. Hãy mang nhiều nước hơn bạn nghĩ cần, vì nguồn cấp trên đảo hạn chế và chưa xử lý."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Waitangi đáng giá vé vào cửa",
-          "body": [
-            "Waitangi Treaty Grounds là địa điểm quan trọng nhất về lịch sử của cả nước, và chuyến tham quan có hướng dẫn cùng buổi biểu diễn văn hóa là điều khiến chuyến thăm đọng lại chứ không chỉ các tòa nhà. Hãy dành nửa ngày, và chọn phương án có hướng dẫn thay vì tự đi một mình.",
-            "Để có bức tranh đầy đủ hơn, hãy kết hợp nó với bảo tàng Russell và Christ Church, nơi còn dấu hư hại do đạn súng hỏa mai từ cuộc giao tranh năm 1845. Hai địa điểm cùng nhau giải thích vùng này tốt hơn nhiều so với từng nơi riêng lẻ."
+            "DOC có ba khu cắm trại trên đảo: Urupukapuka Bay với 55 chỗ dựng lều, Cable Bay với 20 và Sunset Bay với hai. Các khu này chỉ nhận lều, mỗi chỗ tối đa bốn người, và bắt buộc đặt trước. Urupukapuka Bay và Cable Bay giá $18 một người lớn và $9 một trẻ em, riêng Urupukapuka Bay tăng lên $20 và $10 từ 26 tháng 12 đến 8 tháng 2.",
+            "Trên đảo cấm đốt lửa, cấm mang thú cưng và không có cửa hàng nào ngoài một quán cà phê ở Otehei Bay, nên hãy mang đồ ăn trong hộp kín. Phà từ Paihia chạy hằng ngày vào cao điểm hè, còn taxi nước chạy quanh năm. Hãy hỏi họ cho mang bao nhiêu hành lý. Từ bến Otehei Bay đi bộ đến Urupukapuka Bay mất 15 phút."
           ],
           "tips": [
-            "Chọn chuyến tham quan có hướng dẫn, không tự đi",
-            "Dành nửa ngày ở Waitangi",
-            "Kết hợp với Russell để có bối cảnh"
+            "Chỉ lều, phải đặt trước",
+            "Tự mang đủ đồ ăn",
+            "Hỏi về hành lý trên phà"
           ]
         },
         {
-          "heading": "Mùa hè ở đây thực sự đông",
+          "heading": "Waitangi: vé gồm những gì",
           "body": [
-            "Tháng 1 ở Paihia và Russell nghĩa là các khu cắm trại kín, chuyến thuyền đã đặt và hàng chờ phà. Đó cũng là lúc ấm, lặng và đúng lúc nước đẹp nhất, nên sự đánh đổi là thật chứ không một chiều.",
-            "Mùa ngoài cao điểm vào tháng 11 hoặc tháng 3 cho bạn cùng bờ biển với không gian và giá thấp hơn, dù nước mát hơn và một số đơn vị vận hành giảm lịch. Hãy kiểm tra chuyến cụ thể bạn muốn có còn chạy không. Về đêm đông nhất trong năm, hãy xem bài hướng dẫn của chúng tôi về <a data-guide=\"new-years-eve-summer-event-camping-new-zealand\">cắm trại dịp Giao thừa</a>."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Nơi ở quanh vịnh",
-          "body": [
-            "Paihia có nhiều chỗ ở nhất và phà đến Russell, khiến nó là căn cứ thực tế cho một tuần không có thuyền. Đó cũng là nơi đông và ồn nhất, đặc biệt vào tháng 1. Russell yên tĩnh và hấp dẫn hơn nhưng có ít khu cắm trại hơn và mọi thứ chạy theo lịch phà.",
-            "Kerikeri nằm trong nội địa với Stone Store và Kemp House lịch sử, đồ ăn ngon và các điểm rẻ hơn, và hoạt động tốt trong vài đêm nếu bạn muốn nghỉ khỏi bờ nước. Nó cách Paihia khoảng hai mươi phút.",
-            "Để có nơi yên tĩnh hơn nữa, các khu cắm trại quanh Matauri Bay và Tauranga Bay phía bắc Bay of Islands cho bạn bờ biển tương đương với một phần nhỏ lượng xe cộ, và là đường vòng dễ dàng trên đường lên phía bắc."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Các lựa chọn khi trời mưa",
-          "body": [
-            "Northland có lượng mưa đáng kể và một tuần ở đây thường sẽ có một ngày ẩm ướt. Waitangi Treaty Grounds, các tòa nhà lịch sử Kerikeri và các hang đom đóm Kawiti gần Waiomio đều hoạt động bất kể thời tiết.",
-            "Các chuyến thuyền là thứ dễ bị hủy nhất, đó là lý do nên đặt chúng sớm trong tuần thay vì để dành đến cuối."
+            "Đến hết ngày 30 tháng 9 năm 2027, vé người lớn là $78 cho khách nước ngoài và $39 cho cư dân New Zealand. Từ 13 đến 17 tuổi trả nửa giá, dưới 13 tuổi miễn phí. Vé gồm một tour có hướng dẫn, một buổi biểu diễn văn hóa và hai bảo tàng, dùng được hai ngày liên tiếp.",
+            "Hãy dùng cả hai ngày. Đến giữa buổi sáng để đi tour và xem biểu diễn, rồi hôm sau quay lại sớm để thăm bảo tàng và khuôn viên lúc còn vắng."
           ],
           "tips": [
-            "Đặt các chuyến thuyền sớm trong tuần",
-            "Waitangi và Kerikeri hoạt động khi mưa"
+            "Dùng được hai ngày liền",
+            "Dưới 13 tuổi miễn phí",
+            "Cư dân nhớ mang giấy chứng minh"
+          ]
+        },
+        {
+          "heading": "Đi Russell mà không cần lấy xe",
+          "body": [
+            "Phà khách từ Paihia đưa bạn thẳng đến bờ kè Russell, và thị trấn đủ nhỏ để đi bộ tham quan. Christ Church, Flagstaff Hill và Long Beach đủ cho một ngày.",
+            "Nếu muốn cắm trại bên đó, hãy đi phà chở xe từ Opua sang Okiato, mất mười phút. Giá một chiều, đã gồm hành khách, là $19.80 cho xe dưới 6 m, $33.80 cho xe từ 6 đến 8 m và $41.10 cho xe từ 8 đến 10 m."
+          ],
+          "tips": [
+            "Đi trong ngày: phà khách",
+            "Ở lại mới đi phà chở xe"
+          ]
+        },
+        {
+          "heading": "Kerikeri và các bãi biển phía bắc",
+          "body": [
+            "Kerikeri có Stone Store, tòa nhà đá cổ nhất cả nước, một thác nước và siêu thị lớn cuối cùng. Mua sắm ở đó rồi lái đến Matauri Bay. Đài tưởng niệm tàu Rainbow Warrior nằm trên mũi đất phía trên bãi biển, và cảnh nhìn ra Cavalli Islands rất đáng công leo.",
+            "Matauri Bay và Tauranga Bay đều có một <a data-guide=\"holiday-parks-new-zealand-guide\">công viên nghỉ dưỡng</a> ngay trên bãi cát. Đoạn đường cuối hẹp và dốc, nên hãy đến khi trời còn sáng. Từ Tauranga Bay bạn có thể đi tiếp lên Cape Reinga hoặc quay về phía nam."
+          ],
+          "tips": [
+            "Mua đồ ở Kerikeri",
+            "Đến khi trời còn sáng"
+          ]
+        },
+        {
+          "heading": "Lên kế hoạch cả tuần bằng KiwiCamping",
+          "body": [
+            "Mở khu vực vịnh trong KiwiCamping, bạn sẽ thấy <a data-guide=\"holiday-parks-new-zealand-guide\">công viên nghỉ dưỡng</a>, khu DOC và trạm xả thải cùng một chỗ, kèm dự báo thời tiết cho từng nơi. Nhờ vậy việc chọn ngày ra đảo hay đi Waitangi trở nên dễ dàng.",
+            "Trước khi lên phà, hãy lưu khu cắm trại trên đảo và một chỗ dự phòng trong đất liền, phòng khi gió làm phà ngừng chạy. Ứng dụng dành cho iPhone."
+          ],
+          "tips": [
+            "Chọn ngày ra đảo theo gió",
+            "Giữ chỗ dự phòng trên đất liền"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Có cắm trại được trên đảo ở Bay of Islands không?",
+          "Được. DOC có ba khu cắm lều trên đảo Urupukapuka, tại Urupukapuka Bay, Cable Bay và Sunset Bay. Bạn phải đặt trước và tự mang đồ ăn."
+        ],
+        [
+          "Có đưa campervan ra đảo Urupukapuka được không?",
+          "Không. Không có phà chở xe ra đảo và các khu cắm trại chỉ nhận lều. Hãy để xe ở Paihia rồi đi trong ngày hoặc mang theo lều."
+        ],
+        [
+          "Nên dành mấy ngày cho Bay of Islands?",
+          "Ba ngày đủ đi Waitangi, Russell và một chuyến thuyền. Một tuần thì có thêm hai đêm trên đảo Urupukapuka và các bãi biển phía bắc Kerikeri."
+        ],
+        [
+          "Tham quan Waitangi Treaty Grounds tốn bao nhiêu?",
+          "Đến hết ngày 30 tháng 9 năm 2027, giá là $78 cho người lớn từ nước ngoài và $39 cho cư dân New Zealand. Trẻ dưới 13 tuổi miễn phí, vé dùng được hai ngày liên tiếp."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 28 tháng 12 năm 2026)"
+        },
+        {
+          "label": "DOC: Urupukapuka Island"
+        },
+        {
+          "label": "Waitangi Treaty Grounds: vé"
+        },
+        {
+          "label": "Northland Ferries: phà chở xe ở Bay of Islands"
+        },
+        {
+          "label": "Far North District Council: cắm trại có trách nhiệm"
+        }
+      ],
       "priceTable": null
     },
     "east-cape-road-trip": {
@@ -1614,195 +1698,480 @@
       "priceTable": null
     },
     "christchurch-tekapo-aoraki-road-trip": {
-      "title": "Christchurch đến Lake Tekapo và Aoraki: chuyến đi đường bộ 5 ngày",
-      "description": "Đồng bằng Canterbury, những hồ nước xanh ngọc và thời tiết núi cao trên lộ trình nội địa kinh điển.",
+      "title": "Road trip Christchurch đến Mount Cook: cắm trại 5 ngày 2027",
+      "description": "Năm ngày từ Christchurch đến Tekapo, Aoraki Mount Cook và Twizel: chặng lái mỗi ngày, khu cắm từ miễn phí đến $86, cầu mới Hooker Valley và phí đỗ xe.",
       "region": "Mackenzie Country",
-      "imageAlt": "Con đường hướng đến Aoraki bên Lake Pūkaki",
-      "intro": "Năm ngày cho phép Mackenzie Basin được thở. Hành trình mạnh nhất khi Tekapo và Aoraki mỗi nơi có trọn một ngày, với thời tiết quyết định đường đi bộ và điểm ngắm cảnh nào thuộc về lịch trình.",
+      "imageAlt": "Đường đến Aoraki bên Lake Pūkaki",
+      "intro": "Năm ngày là vừa đủ để đi Tekapo và Aoraki Mount Cook từ Christchurch. Bạn lái tổng cộng khoảng 700 km, ngủ bốn đêm và có hai cơ hội gặp ngày quang mây để đi Hooker Valley. Cắm trại cho hai người tốn từ $144 đến khoảng $310 cả chuyến, tùy bạn cần dùng điện nhiều hay ít.",
       "sections": [
         {
-          "heading": "Băng qua Canterbury Plains",
+          "heading": "Năm ngày, bốn đêm",
           "body": [
-            "Hãy mua thực phẩm chuyên dụng, xăng và thiết bị ở Christchurch, rồi dùng Geraldine cho một điểm nghỉ đầu tiên thư giãn. Gió tây bắc mạnh có thể ảnh hưởng đến xe thành cao ngay cả trước khi những ngọn núi xuất hiện.",
-            "Lake Tekapo kín nhanh vào mùa cao điểm. Hãy đặt một điểm dừng qua đêm hợp pháp thay vì cho rằng một khu vực ven hồ trống cho phép cắm trại, và bảo vệ môi trường bầu trời tối bằng cách giữ ánh sáng thấp."
+            "Đi lên qua Geraldine và Fairlie, ngủ hai đêm dưới chân núi, rồi về qua Twizel. Nếu dự báo ngày hai xấu, hãy đổi với ngày bốn. Aoraki thường bị mây phủ trong khi Tekapo đang nắng.",
+            "Chặng về nhà ngày cuối mất gần bốn tiếng nếu đi ô tô, đi campervan còn lâu hơn. Đừng đặt chuyến bay vào chiều hôm đó."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Lái ô tô không dừng nghỉ, theo định tuyến OSRM trên dữ liệu OpenStreetMap tính ngày 28 tháng 12 năm 2026, đã làm tròn.",
+            "head": [
+              "Ngày",
+              "Lộ trình",
+              "Quãng đường",
+              "Giờ lái",
+              "Nghỉ đêm"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Geraldine, Fairlie, Lake Tekapo",
+                "227 km",
+                "3 giờ 5 phút",
+                "Tekapo"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Lake Pūkaki, Aoraki",
+                "107 km",
+                "1 giờ 25 phút",
+                "White Horse Hill"
+              ],
+              [
+                "3",
+                "Hooker Valley và Tasman Glacier",
+                "20 km",
+                "30 phút",
+                "White Horse Hill"
+              ],
+              [
+                "4",
+                "Aoraki, Twizel, Lake Ruataniwha",
+                "66 km",
+                "55 phút",
+                "Twizel"
+              ],
+              [
+                "5",
+                "Twizel, Lake Tekapo, Christchurch",
+                "283 km",
+                "3 giờ 50 phút",
+                "Về nhà"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Tekapo đến Aoraki",
+          "heading": "Khu cắm dọc đường và giá",
           "body": [
-            "Hãy đi Lake Pūkaki về phía bắc chỉ sau khi kiểm tra đường Aoraki và cảnh báo công viên. Cảnh đẹp khiến bạn dừng thường xuyên, nhưng hãy dùng các chỗ tấp đã hình thành và chừa các làn xe thông thoáng.",
-            "Thời tiết ở Aoraki thay đổi nhanh và các đường đi bộ được ưa chuộng có thể đóng vì gió, tuyết lở hoặc rủi ro lũ. Hãy bắt đầu sớm, mang quần áo nhiều lớp và chọn một đường đi bộ thung lũng ngắn khi dự báo núi cao xấu đi."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Twizel và quay về",
-          "body": [
-            "Twizel cung cấp xăng, <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">thực phẩm</a> và một lựa chọn có che chắn thay cho thung lũng phía trên trống trải. Đây cũng là nơi hợp lý để thêm một đêm hồi phục sau một chuyến đi bộ dài.",
-            "Hãy quay về qua Fairlie hoặc tiếp tục hướng đến Wānaka chỉ với một <a data-guide=\"new-zealand-driving-day-planner\">ngày lái xe</a> thực tế. Phong cảnh không làm cho mệt mỏi, gió ngang hay giờ trả xe thuê bớt thật."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mackenzie là một khu bảo tồn bầu trời tối",
-          "body": [
-            "Aoraki Mackenzie International Dark Sky Reserve bao phủ Tekapo, Twizel và khu vực Aoraki, và bầu trời đêm ở đây là một trong những nơi đẹp nhất có thể tiếp cận ở bất cứ đâu. Ánh sáng bị hạn chế trên toàn khu bảo tồn, đó là lý do các vì sao đẹp đến vậy.",
-            "Hãy dùng đèn pin đỏ, tắt đèn pha xe khi có thể, và cho mắt hai mươi phút để thích nghi đúng cách. Một màn hình điện thoại ở độ sáng tối đa làm mất điều đó với mọi người xung quanh."
+            "Hãy xếp cả chuyến xoay quanh White Horse Hill, vì Hooker Valley Track bắt đầu ngay tại khu cắm này. Khu bắt buộc đặt trước và thường kín, nhất là từ Giáng sinh đến giữa tháng 2. Ở đây không có điện, và quanh năm cấm đốt lửa, cấm chó.",
+            "Nếu kín chỗ, Glentanner cách đó 20 phút xuôi thung lũng, có điện và vòi tắm. Thị trấn Tekapo cấm <a data-guide=\"freedom-camping-new-zealand-guide\">cắm trại tự do</a>."
           ],
           "tips": [
-            "Dùng đèn pin đỏ vào ban đêm",
-            "Hai mươi phút để mắt thích nghi",
-            "Ánh sáng bị hạn chế là có lý do"
+            "Đặt White Horse Hill trước",
+            "Glentanner để dự phòng",
+            "Lake Poaka cho đỡ tốn"
+          ],
+          "table": {
+            "caption": "Giá một đêm cho hai người lớn. Công viên nghỉ dưỡng: theo trang đặt chỗ cho tháng 1 năm 2027 hoặc giá khởi điểm, xem vào tháng 12 năm 2026. DOC: phí người lớn, xem ngày 28 tháng 12 năm 2026.",
+            "head": [
+              "Khu cắm",
+              "Không điện",
+              "Có điện",
+              "Chó"
+            ],
+            "rows": [
+              [
+                "Lakes Edge, Tekapo",
+                "Từ $64",
+                "Từ $76",
+                "Hỏi công viên"
+              ],
+              [
+                "White Horse Hill, Aoraki (DOC)",
+                "$40",
+                "Không có",
+                "Không"
+              ],
+              [
+                "Glentanner, Lake Pūkaki",
+                "Từ $74",
+                "Từ $86",
+                "Hỏi công viên"
+              ],
+              [
+                "Twizel Holiday Park",
+                "$50",
+                "$60",
+                "Hỏi công viên"
+              ],
+              [
+                "Lake Ruataniwha, Twizel",
+                "Từ $48",
+                "$55",
+                "Có"
+              ],
+              [
+                "Lake Middleton, Ōhau (DOC)",
+                "$20",
+                "Không có",
+                "Buộc dây"
+              ],
+              [
+                "Lake Poaka, Twizel (DOC)",
+                "Miễn phí",
+                "Không có",
+                "Không"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Hooker Valley Track và cây cầu mới",
+          "body": [
+            "Một cây cầu treo dài 189 m đã mở vào tháng 7 năm 2026, thay cho cầu thứ hai cũ. DOC cho biết đây là cầu dài nhất New Zealand, và toàn bộ đường mòn đến Hooker Lake đã mở lại. Hãy tính khoảng ba tiếng cho 10 km cả đi lẫn về trên địa hình gần như bằng phẳng.",
+            "Từ tháng 11 đến tháng 4, đây là đường đi bộ đông nhất vườn quốc gia. Hãy đi trước chín giờ sáng hoặc sau bốn giờ chiều. Nếu ít thời gian, bạn quay lại ở cây cầu đầu tiên, cách bãi đỗ xe 15 phút."
+          ],
+          "tips": [
+            "Cầu thứ nhất: 15 phút",
+            "Cầu thứ hai: 45 phút",
+            "Hooker Lake: 1 giờ 30 phút"
           ]
         },
         {
-          "heading": "Tekapo rất đẹp và cực kỳ đông",
+          "heading": "Phí đỗ xe hiện nay",
           "body": [
-            "Church of the Good Shepherd là một trong những công trình được chụp ảnh nhiều nhất cả nước và lượng xe khách phản ánh điều đó. Sáng sớm và chiều muộn là những lúc duy nhất nó giống nơi trong các bức ảnh.",
-            "Đó cũng là một nhà thờ đang hoạt động chứ không phải di tích, và các buổi lễ được ưu tiên hơn chụp ảnh. Nhân tiện, hoa lupin dọc bờ hồ là một loài cỏ dại xâm lấn chứ không phải nét bản địa, dù chúng trông đẹp thế nào vào tháng 11."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Thời tiết Aoraki và Hooker Valley",
-          "body": [
-            "Hooker Valley Track là đường đi bộ ngắn nổi bật nhất trong công viên: ba giờ khứ hồi, phần lớn bằng phẳng, ba cây cầu treo và một hồ băng ở cuối với ngọn núi phía trên. Hầu hết mọi người đều làm được và đáng canh giờ cho ánh sáng sớm.",
-            "Thời tiết ở làng không phải thời tiết trong thung lũng, và gió dồn mạnh qua đó. Hãy mang một lớp chắn gió ngay cả vào ngày ấm, và kiểm tra dự báo tại trung tâm du khách thay vì dựa vào dự báo của thị trấn từ Twizel."
+            "Bãi đỗ xe White Horse Hill thu $2.50 mỗi nửa giờ hoặc $25 một ngày, chỉ nhận thẻ, 20 phút đầu miễn phí. Khách cắm trại đỗ xe trong khu cắm và không phải trả phí. Bãi đỗ xe Tasman Glacier thu $2.50 mỗi nửa giờ hoặc $20 một ngày từ ngày 14 tháng 12 năm 2026.",
+            "Từ đó leo hơn 300 bậc, khoảng 15 phút, là đến chỗ ngắm băng và hồ băng. Nếu cắm trại ở White Horse Hill, đây là chỗ đỗ xe duy nhất bạn phải trả tiền."
           ],
           "tips": [
-            "Hooker Valley ba giờ khứ hồi",
-            "Gió dồn mạnh qua thung lũng",
-            "Kiểm tra dự báo tại trung tâm du khách"
+            "Thẻ ngân hàng, không tiền mặt",
+            "Khách cắm trại đỗ miễn phí"
           ]
         },
         {
-          "heading": "Chỗ ở tập trung và kín chỗ",
+          "heading": "Xăng, đồ ăn và gió",
           "body": [
-            "Làng Aoraki có ít giường và <a data-guide=\"doc-campsites-new-zealand-guide\">điểm cắm trại của DOC</a> ở White Horse Hill kín mỗi ngày vào mùa hè. Twizel và Lake Pukaki có nhiều lựa chọn hơn và nằm trong tầm lái xe hợp lý, khiến chúng là căn cứ thực tế cho hầu hết du khách.",
-            "Hãy đặt trước vào mùa hè không ngoại lệ, và lưu ý rằng không có siêu thị ở làng. Hãy tiếp tế ở Twizel hoặc Fairlie trước khi lên thung lũng."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Geraldine, Fairlie và đoạn tiếp cận",
-          "body": [
-            "Tuyến nội địa qua Geraldine và Fairlie là đường tiếp cận tiêu chuẩn và cả hai thị trấn đều đáng dừng để lấy đồ, trong đó Fairlie là điểm tiếp tế thực tế cuối cùng trước Tekapo. Đoạn leo qua Burkes Pass đánh dấu bước chuyển vào Mackenzie và sự thay đổi cảnh quan là đột ngột.",
-            "Điểm ngắm của Lake Pukaki trên đường đến Aoraki cho góc nhìn kinh điển lên hồ đến ngọn núi, và màu nước thực sự phi tự nhiên như các bức ảnh gợi ý, do bột băng lơ lửng gây ra. Sáng sớm lặng nhất và các hình phản chiếu đẹp nhất trước khi gió nổi lên.",
-            "Con đường vào làng Aoraki là đường cụt, dài 55 kilômét mỗi chiều từ xa lộ. Hãy tính cả chuyến về vào ngày thay vì coi nó là một điểm dừng trên đường đến nơi khác, vì không có đường đi thông."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Hồ nước nóng và lựa chọn cho ngày mưa",
-          "body": [
-            "Tekapo Springs và các hồ ở Omarama cho bạn việc để làm khi thời tiết xấu đi, ở Mackenzie điều đó xảy ra mà gần như không báo trước. Cả hai nằm trong tầm với dễ dàng từ tuyến chính.",
-            "Các tour đài quan sát Mount John phụ thuộc thời tiết và kín chỗ. Nếu dự báo quang đãng vào đêm đầu tiên của bạn, hãy đi lúc đó thay vì để dành."
+            "Hãy đổ xăng ở Tekapo hoặc Twizel. Làng Aoraki Mount Cook Village không có xăng, chỉ có một cửa hàng nhỏ. Lượt đi lên, Fairlie và Geraldine là chỗ ăn trưa và mua bánh pie ngon.",
+            "Mối nguy ở đây là gió tây bắc mạnh. Gió có thể giật dữ dọc Lake Pūkaki dù trời trong, nên hãy thu mái hiên trước khi đi ngủ và giữ chặt cửa khi mở. Mùa đông, buổi sáng State Highway 80 thường đóng băng."
           ],
           "tips": [
-            "Tận dụng một đêm quang đãng khi có",
-            "Hồ nước nóng lo cho một ngày thời tiết xấu"
+            "Đổ xăng ở Tekapo hoặc Twizel",
+            "Tối thu mái hiên"
+          ]
+        },
+        {
+          "heading": "Hai đêm quang để ngắm sao",
+          "body": [
+            "Tekapo, Twizel và Aoraki nằm trong khu bảo tồn bầu trời đêm. Trời tối nhất vào quanh kỳ trăng non, và White Horse Hill ngắm sao tốt hơn Tekapo vì bên cạnh không có thị trấn.",
+            "Mùa đông đêm dài và lạnh hơn: Twizel có nhiệt độ thấp nhất trung bình -3 °C vào tháng 7, so với 9 °C vào tháng 1. Ngay cả mùa hè cũng nên mang túi ngủ ấm."
+          ],
+          "tips": [
+            "Canh kỳ trăng non",
+            "Đèn đỏ, đừng đèn trắng"
+          ]
+        },
+        {
+          "heading": "Lên kế hoạch năm ngày bằng KiwiCamping",
+          "body": [
+            "Thêm White Horse Hill, Glentanner và Twizel vào một chuyến đi trong KiwiCamping rồi so dự báo từng nơi. Bạn sẽ biết nên dành ngày nào cho núi.",
+            "Ứng dụng cũng cho xem phí và tiện nghi ở những đoạn mất sóng dọc Lake Pūkaki. Ứng dụng dành cho iPhone."
+          ],
+          "tips": [
+            "So dự báo rồi mới chọn ngày",
+            "Lưu Glentanner để dự phòng"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Đi Tekapo và Mount Cook cần mấy ngày?",
+          "Năm ngày từ Christchurch là thoải mái: một đêm ở Tekapo, hai đêm ở Aoraki và một đêm ở Twizel. Ba ngày cũng được nếu bỏ Twizel và đêm thứ hai dưới núi."
+        ],
+        [
+          "Có cắm trại ở Mount Cook được không?",
+          "Được, tại White Horse Hill Campsite của DOC, nơi Hooker Valley Track bắt đầu. Giá $20 một người lớn và $10 một trẻ em, bắt buộc đặt trước."
+        ],
+        [
+          "Hooker Valley Track có mở không?",
+          "Có. Toàn bộ đường đến Hooker Lake đã mở lại với cây cầu mới dài 189 m vào tháng 7 năm 2026. Hãy xem cảnh báo của DOC trước khi đi, vì gió và tuyết có thể làm đóng đường."
+        ],
+        [
+          "Đỗ xe ở Mount Cook có mất phí không?",
+          "Có. Ở White Horse Hill phí là $2.50 mỗi nửa giờ hoặc $25 một ngày, 20 phút đầu miễn phí. Khách cắm trại đã đặt chỗ được đỗ trong khu cắm mà không phải trả."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 28 tháng 12 năm 2026)"
+        },
+        {
+          "label": "DOC: Hooker Valley Track"
+        },
+        {
+          "label": "DOC: White Horse Hill Campground"
+        },
+        {
+          "label": "Lakes Edge Holiday Park, Tekapo"
+        },
+        {
+          "label": "Glentanner Park Centre"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Lake Ruataniwha Holiday Park"
+        },
+        {
+          "label": "Mackenzie District Council: cắm trại"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "west-coast-south-island-road-trip": {
-      "title": "Chuyến đi đường dài cắm trại West Coast, Đảo Nam",
-      "description": "Rừng mưa, đá vôi, sông băng và biển Tasman từ Westport đến Haast.",
+      "title": "Road trip West Coast, Đảo Nam: lịch cắm trại 7 ngày 2027",
+      "description": "Road trip West Coast 7 ngày từ Westport đến Wānaka: giờ lái mỗi ngày, khu cắm trại DOC và phí, đi bộ ngắm sông băng, đoạn thiếu trạm xăng và việc nên làm khi mưa.",
       "region": "West Coast",
       "imageAlt": "Rừng mưa gặp biển Tasman ở West Coast",
-      "intro": "West Coast là hành trình xuyên qua thời tiết hơn là một danh sách điểm tham quan. Sáu hoặc bảy ngày cho mưa chỗ để di chuyển, giữ các thung lũng sông băng khỏi thành những điểm dừng vội và đặt mọi đoạn dài trong ánh sáng ban ngày.",
+      "intro": "Từ Westport đến Wānaka dọc West Coast dài khoảng 560 km, lái chưa tới tám tiếng, nên đi trong một tuần thì ngày nào bạn cũng còn gần cả ngày để đi bộ. Theo lịch dưới đây, mỗi chặng lái chưa đến hai tiếng rưỡi, bạn ngủ hai đêm bên một cái hồ gần Hokitika và có một ngày dự phòng ở vùng sông băng, vì thế nào mưa cũng lấy mất một ngày.",
       "sections": [
         {
-          "heading": "Westport đến Hokitika",
+          "heading": "Tóm tắt bảy ngày",
           "body": [
-            "Hãy kiểm tra Buller Gorge và xa lộ ven biển trước khi đi, rồi dừng ở Punakaiki theo thủy triều và sóng thay vì một phút cố định. Các lỗ phun là hiện tượng tự nhiên, không phải màn biểu diễn theo lịch.",
-            "Hokitika là điểm <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">tiếp tế</a> mạnh đầu tiên và là nơi tốt để phơi khô đồ. Hãy chỉ mua pounamu từ những người bán địa phương uy tín và đối xử với các câu chuyện văn hóa cẩn trọng hơn một nhãn lưu niệm."
+            "Nếu đến từ Nelson hoặc Picton, hãy bắt đầu ở Westport. Từ Christchurch, bạn vượt Arthur's Pass rồi nhập vào lịch trình ở Hokitika vào ngày thứ hai. Đi ngược từ Wānaka cũng được.",
+            "Chặng dài nhất là ngày thứ sáu, từ Fox Glacier qua sông Haast đến Pleasant Flat. Đây là chặng ít dịch vụ nhất, nên hãy đi sớm với bình xăng đầy."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Lái ô tô không dừng nghỉ, theo định tuyến OSRM trên dữ liệu OpenStreetMap tính ngày 28 tháng 12 năm 2026, đã làm tròn. Đi campervan thì nên tính thêm giờ.",
+            "head": [
+              "Ngày",
+              "Lộ trình",
+              "Quãng đường",
+              "Giờ lái",
+              "Nghỉ đêm"
+            ],
+            "rows": [
+              [
+                "1",
+                "Westport, Punakaiki, Greymouth",
+                "101 km",
+                "1 giờ 20 phút",
+                "Greymouth"
+              ],
+              [
+                "2",
+                "Greymouth, Hokitika, Lake Māhinapua",
+                "50 km",
+                "45 phút",
+                "Lake Māhinapua"
+              ],
+              [
+                "3",
+                "Hokitika Gorge và Lake Kaniere",
+                "116 km",
+                "1 giờ 50 phút",
+                "Lake Māhinapua"
+              ],
+              [
+                "4",
+                "Lake Māhinapua, Franz Josef",
+                "124 km",
+                "1 giờ 40 phút",
+                "Otto/MacDonalds"
+              ],
+              [
+                "5",
+                "Franz Josef, Fox Glacier, Lake Matheson",
+                "47 km",
+                "50 phút",
+                "Fox Glacier"
+              ],
+              [
+                "6",
+                "Fox Glacier, Haast, Pleasant Flat",
+                "168 km",
+                "2 giờ 10 phút",
+                "Pleasant Flat"
+              ],
+              [
+                "7",
+                "Pleasant Flat, Blue Pools, Wānaka",
+                "97 km",
+                "1 giờ 20 phút",
+                "Wānaka"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Vùng sông băng",
+          "heading": "Cắm trại ở đâu và giá bao nhiêu",
           "body": [
-            "Franz Josef và Fox có các đường đi bộ thung lũng, chuyến bay phụ thuộc thời tiết và chỗ ở đông đúc dịp lễ. Lối vào sông băng hiện tại theo các đường mòn được đánh dấu và các lệnh đóng cửa; ảnh cũ không cho biết ngày nay du khách có thể đứng ở đâu một cách an toàn.",
-            "Hãy giữ một khung giờ hoạt động chưa đặt vì mây và mưa di chuyển nhanh. Một ngày ẩm ướt vẫn có thể hợp với đi bộ rừng, suối nước nóng hay một chặng lái chậm, nhưng không bao giờ vượt rào chắn để có cảnh rõ hơn."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Haast và lối ra núi cao",
-          "body": [
-            "Con đường về phía nam có cầu hẹp, thác nước và vùng ruồi cát. Hãy mang thuốc chống ruồi, đóng cửa lưới sớm và dùng các chỗ tấp xe được chỉ định thay vì dừng ở khúc cua.",
-            "Trước khi băng qua Haast Pass, hãy kiểm tra tuyết, sạt lở và các đợt đóng đường. Hãy đổ xăng ở Haast hoặc Fox và đến Wānaka trước khi trời tối, vì các khúc cua ven hồ cuối cùng đòi hỏi sự chú ý trọn vẹn."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Mưa là điều kiện, không phải ngoại lệ",
-          "body": [
-            "Một số phần của West Coast nhận hơn năm mét mưa mỗi năm, và Fox cùng Franz Josef nằm trong một số vùng có người ở ẩm ướt nhất ở bất cứ đâu. Một chuyến đi lên kế hoạch để tránh mưa ở đây sẽ thất bại; một chuyến đi lên kế hoạch để di chuyển trong mưa thì ổn.",
-            "Hãy đóng gói đúng cách: một lớp áo ngoài thực sự chống nước, túi khô cho mọi thứ quan trọng, tất dự phòng và một chỗ trong xe để phơi đồ. Phần thưởng là các khu cắm trại gần như trống và rừng mưa trông như vậy chính vì thời tiết."
+            "Trên cung đường này, <a data-guide=\"doc-campsites-new-zealand-guide\">khu cắm trại DOC</a> là chỗ ngủ chính. Các khu này có nhà vệ sinh nhưng không có điện, nên hãy xếp một đêm ở công viên nghỉ dưỡng tại Greymouth hoặc vùng sông băng để tắm và sạc đồ. Otto/MacDonalds và Lake Paringa bắt buộc đặt trước, mà cả hai đều nhỏ.",
+            "Gillespies Beach, gần Fox Glacier, có tám chỗ và đường vào mà DOC cho là không phù hợp với campervan hay caravan. Hãy đi ô tô và mang lều, hoặc ở lại trong làng."
           ],
           "tips": [
-            "Lên kế hoạch di chuyển trong mưa, không tránh nó",
-            "Túi khô cho bất cứ thứ gì quan trọng",
-            "Khu cắm trại vắng là phần thưởng"
+            "Đặt Otto/MacDonalds trước",
+            "Một đêm có điện giữa chuyến",
+            "Gillespies Beach: chỉ hợp lều"
+          ],
+          "table": {
+            "caption": "Phí DOC mỗi người mỗi đêm, xem ngày 28 tháng 12 năm 2026, xếp từ bắc xuống nam.",
+            "head": [
+              "Khu cắm trại",
+              "Người lớn",
+              "Trẻ em",
+              "Số chỗ"
+            ],
+            "rows": [
+              [
+                "Lyell, Buller Gorge",
+                "$18",
+                "$9",
+                "18"
+              ],
+              [
+                "Lake Māhinapua",
+                "$18",
+                "$9",
+                "100"
+              ],
+              [
+                "Hans Bay, Lake Kaniere",
+                "$15",
+                "$7.50",
+                "40"
+              ],
+              [
+                "Lake Ianthe",
+                "$10",
+                "$5",
+                "12"
+              ],
+              [
+                "Otto/MacDonalds",
+                "$18",
+                "$9",
+                "20"
+              ],
+              [
+                "Gillespies Beach",
+                "$18 đến $20",
+                "$9 đến $10",
+                "8"
+              ],
+              [
+                "Lake Paringa",
+                "$18",
+                "$9",
+                "12"
+              ],
+              [
+                "Pleasant Flat",
+                "$15",
+                "$7.50",
+                "22"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Punakaiki: thủy triều, sóng lừng và phí đỗ xe",
+          "body": [
+            "Các lỗ phun nước ở Pancake Rocks chỉ hoạt động khi triều cao và có sóng lừng từ hướng tây. Hãy xem giờ triều ở Westport rồi canh giờ cho chặng lái 45 phút đến đó. Hôm triều thấp, biển lặng thì bãi đá vẫn đáng ghé, nhưng không có nước phun.",
+            "DOC hiện thu phí bãi đỗ xe: $2.50 mỗi nửa giờ hoặc $20 một ngày, chỉ nhận thẻ, mười phút đầu miễn phí. Punakaiki không có trạm xăng, nên hãy đổ xăng ở Westport hoặc Greymouth."
+          ],
+          "tips": [
+            "Đến lúc triều cao",
+            "Mang thẻ ngân hàng để trả phí đỗ",
+            "Punakaiki không có xăng"
           ]
         },
         {
-          "heading": "Ruồi cát không hề phóng đại",
+          "heading": "Vùng sông băng nay đã khác ảnh cũ",
           "body": [
-            "<a data-guide=\"sandflies-new-zealand-camping\">Ruồi cát</a> ở West Coast không ngừng vào lúc bình minh và chạng vạng, gần nước và khi trời lặng. Chúng sẽ tìm ra bất kỳ khe hở nào ở lưới lều và vết cắn ngứa nhiều ngày. Riêng yếu tố này phá hỏng nhiều chuyến đi West Coast hơn cả mưa.",
-            "Hãy mang thuốc chống ruồi mạnh và bôi trước khi ra khỏi xe thay vì sau. Hãy che cổ chân và cổ tay vào buổi tối, kiểm tra lưới lều trước khi rời nhà, và mang kem kháng histamin vì bạn sẽ cần nó."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Các sông băng đã rút đi rất xa",
-          "body": [
-            "Franz Josef và Fox không còn lối vào băng từ đáy thung lũng, và mặt băng cuối nằm xa hơn nhiều so với nơi các đường đi bộ kết thúc. Các đường đi bộ thung lũng vẫn đáng đi, nhưng cách duy nhất lên băng là trực thăng, đắt và phụ thuộc thời tiết.",
-            "Hãy đặt chuyến đi bộ bằng trực thăng sớm trong thời gian ở để một lần hủy do thời tiết có thể được sắp xếp lại. Nếu nó không chạy, đường đi bộ thung lũng Franz Josef và điểm ngắm sông băng Fox vẫn cho bạn quy mô, và đường đi bộ ngắm phản chiếu Lake Matheson có thể là trải nghiệm tốt hơn."
+            "Cả hai sông băng đều đã co lùi lên thung lũng. Đường đi bộ Franz Josef kết thúc ở một điểm ngắm trong thung lũng vì sông đã cắt mất đoạn đường phía trên, và đường ô tô vào có thể đóng sau mưa lớn. Muốn đặt chân lên băng thì chỉ có cách đi trực thăng.",
+            "Hãy đặt chuyến bay vào sáng đầu tiên, để nếu bị hủy còn dời sang hôm sau. Nếu mây dày, hãy đi bộ quanh Lake Matheson: vòng 4.4 km mất 1 giờ 30 phút, đẹp nhất lúc bình minh hoặc hoàng hôn. Bãi đỗ xe Franz Josef thu phí giống Punakaiki."
           ],
           "tips": [
-            "Không còn lối vào băng từ đáy thung lũng",
-            "Chuyến trực thăng thường bị hủy vì thời tiết",
-            "Lake Matheson là lựa chọn thay thế đáng tin cậy"
+            "Bay ngay sáng đầu tiên",
+            "Lake Matheson lúc bình minh",
+            "Kiểm tra đường có mở không"
           ]
         },
         {
-          "heading": "Xăng, đồ ăn và khoảng trống Haast",
+          "heading": "Mưa, sông suối và ruồi cát",
           "body": [
-            "Bờ biển có những đoạn dài giữa các điểm dịch vụ, và đoạn từ Fox qua Haast đến Wānaka là đoạn cần lên kế hoạch. Hãy đổ đầy trước Haast, mang thức ăn và dự kiến <a data-guide=\"kiwicamping-offline-data-guide\">không có sóng</a> trên phần lớn chặng.",
-            "Punakaiki, Hokitika và Greymouth đều có nhu yếu phẩm và đáng dừng chân vì chính chúng. Pancake Rocks đẹp nhất khi triều cao với sóng đang vào, điều đáng kiểm tra thay vì đến lúc nước lặng vào một ngày yên ả."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Punakaiki, Hokitika và các điểm dừng ở giữa",
-          "body": [
-            "Pancake Rocks ở Punakaiki đẹp nhất khi triều cao với sóng tây đang vào, lúc các lỗ phun hoạt động. Khi triều thấp vào một ngày yên ả chúng vẫn thú vị nhưng kém ấn tượng hơn đáng kể, vì vậy hãy kiểm tra thủy triều trước khi quyết định khi nào dừng.",
-            "Hokitika Gorge, cách thị trấn khoảng nửa giờ vào nội địa, có nước màu ngọc lam trông như bị chỉnh sửa trong ảnh và không phải vậy. Đó là một đường đi bộ ngắn dễ dàng và là một trong những điểm dừng giá trị hơn cả ở bờ biển.",
-            "Giữa các thị trấn, bờ biển có một chuỗi điểm DOC và đầm phá xứng đáng một lần dừng không có kế hoạch. Lake Mahinapua, Lake Ianthe và Ship Creek đều có đường đi bộ ngắn và yên tĩnh hơn nhiều so với các làng sông băng."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Cá whitebait, đá greenstone và quy định địa phương",
-          "body": [
-            "Mùa whitebait diễn ra vào mùa xuân với quy định nghiêm ngặt về phương pháp và địa điểm, và được địa phương coi rất trọng. Pounamu thuộc sở hữu hợp pháp của Ngai Tahu và lấy greenstone từ sông và bãi biển không được phép.",
-            "Hãy mua pounamu từ một thợ chạm được cấp phép thay vào đó, điều này hỗ trợ những người nó thuộc về và cho bạn một món tốt hơn một viên sỏi sông."
+            "Các làng vùng sông băng hứng vài mét mưa mỗi năm. Mưa trút xuống rất to rồi tạnh. Hãy để chăn gối trong một túi chống nước, dựng lều ở chỗ cao hơn con lạch chứ đừng sát mép nước, và chừa trống một ngày trước chuyến bay về.",
+            "<a data-guide=\"sandflies-new-zealand-camping\">Ruồi cát</a> đốt vào ban ngày ở gần nước, gió hoặc bóng tối thì chúng ngừng. Hãy bôi thuốc chống côn trùng trước khi mở cửa. Sau mưa lớn, sạt lở có thể chặn State Highway 6 mà không có đường vòng ngắn, nên sáng nào cũng hãy xem Journey Planner của NZTA."
           ],
           "tips": [
-            "Không lấy greenstone từ sông",
-            "Mua pounamu từ thợ chạm được cấp phép"
+            "Một túi khô cho chăn gối",
+            "Bôi thuốc trước khi xuống xe",
+            "Sáng nào cũng xem tình hình đường"
+          ]
+        },
+        {
+          "heading": "Qua Haast Pass đến Wānaka",
+          "body": [
+            "Hãy đổ xăng ở Fox Glacier hoặc Haast. Sóng điện thoại chập chờn giữa hai nơi và mất hẳn trên phần lớn đoạn đèo. Pleasant Flat là điểm nghỉ chia đôi chặng rất hợp lý, hai bên là núi, còn Wānaka cách chưa đến một tiếng rưỡi.",
+            "Ngày cuối, đường đi bộ Blue Pools đã mở lại: khoảng 30 phút mỗi chiều đến cây cầu, cách Makarora 10 km về phía bắc. Sau mưa lớn nước chuyển màu nâu. DOC dự định bắt đầu thu phí bãi đỗ xe ở đó vào tháng 1 năm 2027."
+          ],
+          "tips": [
+            "Đổ đầy xăng trước Haast",
+            "Qua đèo khi trời còn sáng",
+            "Đi Blue Pools ngày khô ráo"
+          ]
+        },
+        {
+          "heading": "Lên kế hoạch West Coast bằng KiwiCamping",
+          "body": [
+            "Trước khi rời Westport hoặc Christchurch, hãy thêm bảy đêm vào một chuyến đi trong KiwiCamping. Ứng dụng hiển thị khoảng cách giữa các điểm dừng và dự báo thời tiết ở từng khu, để bạn biết có nên đổi ngày đi sông băng với ngày ở hồ hay không.",
+            "Thông tin địa điểm vẫn xem được khi mất sóng, mà trên đường này bạn sẽ mất sóng thường xuyên. Ứng dụng dành cho iPhone."
+          ],
+          "tips": [
+            "Đổi ngày theo dự báo",
+            "Lưu chỗ dự phòng có điện"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Đi West Coast ở Đảo Nam cần mấy ngày?",
+          "Bảy ngày từ Westport đến Wānaka là thoải mái, với hai đêm gần Hokitika và hai đêm ở vùng sông băng. Nếu bỏ Westport và bắt đầu từ Hokitika thì cần ít nhất bốn ngày."
+        ],
+        [
+          "Lái từ Westport đến Wānaka mất bao lâu?",
+          "Khoảng 560 km và 7.5 giờ lái không dừng nghỉ, theo State Highway 6 qua Greymouth, Hokitika, Franz Josef, Fox Glacier và Haast."
+        ],
+        [
+          "Có đi bộ đến sông băng Franz Josef được không?",
+          "Bạn đi bộ được đến một điểm ngắm trong thung lũng, không đến được mặt băng. Sông đã cắt đứt đường mòn ở phía trên, và chỉ có thể lên sông băng bằng trực thăng."
+        ],
+        [
+          "Đi road trip West Coast vào lúc nào là đẹp nhất?",
+          "Từ tháng 2 đến tháng 4 và giữa mùa đông thường có những đợt khô ráo dài nhất. Tháng nào cũng có thể mưa, nên hãy chừa một ngày dự phòng."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 28 tháng 12 năm 2026)"
+        },
+        {
+          "label": "DOC: Punakaiki Pancake Rocks and Blowholes"
+        },
+        {
+          "label": "DOC: Westland Tai Poutini National Park"
+        },
+        {
+          "label": "DOC: Mount Aspiring National Park"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "queenstown-glenorchy-camping": {
@@ -2296,99 +2665,234 @@
       "priceTable": null
     },
     "arthurs-pass-camping-route": {
-      "title": "Lộ trình cắm trại Arthur's Pass: từ Christchurch đến West Coast",
-      "description": "Lái từ Christchurch đến West Coast qua Arthur's Pass: những dòng sông bện, các đường đi bộ núi cao, nơi cắm trại trên đường và những gì con đường đèo đòi hỏi.",
+      "title": "Cắm trại Arthur's Pass 2027: lộ trình 3 ngày, khu DOC, đi bộ",
+      "description": "Cắm trại qua Arthur's Pass trong ba ngày: sáu khu DOC kèm phí, đường đi bộ ngắn hay nhất, bãi xe thu phí, vẹt kea, lái mùa đông và nơi được mang chó.",
       "region": "Canterbury và West Coast",
-      "imageAlt": "Xa lộ Arthur's Pass dưới những đỉnh núi cao",
-      "intro": "State Highway 73 là một chuyến băng qua xứng đáng hai hoặc ba ngày. Castle Hill, Arthur's Pass Village và đoạn xuống Otira đều đáng đi vào ban ngày, trong khi tuyết, gió và kea đòi hỏi sự chú ý nhiều hơn quãng đường gợi ý.",
+      "imageAlt": "Đường núi qua Arthur's Pass",
+      "intro": "State Highway 73 từ Christchurch đến Hokitika dài khoảng 250 km, lái bốn tiếng, nên phần lớn mọi người đi hết trong một buổi sáng. Bạn hãy dành ra ba ngày hai đêm. Dọc đường có sáu khu cắm trại DOC, từ miễn phí đến $18 một người lớn, và các đường đi bộ bắt đầu ngay bên lộ.",
       "sections": [
         {
-          "heading": "Tiếp cận từ Canterbury",
+          "heading": "Lịch ba ngày",
           "body": [
-            "Hãy rời Christchurch sau khi kiểm tra dự báo đèo và tình trạng đường. Chỉ dừng ở Castle Hill trong khu đỗ xe đã làm sẵn và tôn trọng hướng dẫn về văn hóa và bảo tồn giữa các thành tạo đá vôi.",
-            "Lake Pearson và các điểm cắm trại khác có quy định cụ thể về xe, lửa và tiện nghi. Hãy xác nhận điểm đã chọn trước khi đến và mang nước phù hợp cho một đêm núi cao cơ bản."
+            "Ngày đầu là đá vôi và hồ, ngày hai là núi, ngày ba đổ xuống rừng mưa. Đỉnh đèo cao 920 m, đoạn dốc nằm ở phía Otira.",
+            "Hãy mua đồ ăn và đổ xăng trước khi đi. Springfield là nơi đổ xăng thuận tiện cuối cùng phía Canterbury, còn cửa hàng trong làng Arthur's Pass thì nhỏ và đắt."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Lái ô tô không dừng nghỉ, theo định tuyến OSRM trên dữ liệu OpenStreetMap tính ngày 28 tháng 12 năm 2026, đã làm tròn.",
+            "head": [
+              "Chặng",
+              "Quãng đường",
+              "Giờ lái",
+              "Dừng để"
+            ],
+            "rows": [
+              [
+                "Christchurch đến Springfield",
+                "66 km",
+                "1 giờ 5 phút",
+                "Xăng và đồ ăn"
+              ],
+              [
+                "Springfield đến Castle Hill",
+                "30 km",
+                "25 phút",
+                "Xem đá tảng vôi"
+              ],
+              [
+                "Castle Hill đến Lake Pearson",
+                "22 km",
+                "25 phút",
+                "Cave Stream, đêm đầu"
+              ],
+              [
+                "Lake Pearson đến làng Arthur's Pass",
+                "34 km",
+                "30 phút",
+                "Đi bộ, đêm thứ hai"
+              ],
+              [
+                "Làng Arthur's Pass đến Otira",
+                "13 km",
+                "15 phút",
+                "Điểm ngắm cầu cạn"
+              ],
+              [
+                "Otira đến Kumara",
+                "59 km",
+                "50 phút",
+                "Rừng mưa và sông"
+              ],
+              [
+                "Kumara đến Hokitika",
+                "29 km",
+                "25 phút",
+                "Bãi biển và gỗ lũa"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Arthur's Pass Village",
+          "heading": "Sáu khu DOC, từ đông sang tây",
           "body": [
-            "Hãy dùng ngôi làng làm căn cứ đi bộ và ghé trung tâm DOC để biết lời khuyên đường mòn hiện tại. Các tuyến núi cao đi từ những đường đi bộ thung lũng ngắn đến địa hình leo núi nghiêm túc, và riêng tên gọi không cho thấy sự khác biệt.",
-            "Kea thông minh và phá hoại quanh đồ không có người trông. Không bao giờ cho chúng ăn, cố định đồ lỏng lẻo và bảo vệ cao su hay phụ kiện lộ ra mà không làm hại những con chim."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Otira ra bờ biển",
-          "body": [
-            "Hãy xuống một cách thận trọng qua cầu cạn và các dốc đứng, dùng số thấp thay vì rà phanh. Băng, gió và xe nặng có thể thay đổi đặc tính của con đường rất nhanh.",
-            "Hãy đến Hokitika hoặc Greymouth trước khi trời tối để nghỉ ngơi trọn vẹn. Nếu đèo đóng, hãy chờ hoặc dùng một phương án thay thế được lên kế hoạch đúng cách thay vì tìm đường tắt chưa trải nhựa."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Đèo cao nhất trong ba chỗ băng qua núi cao",
-          "body": [
-            "Ở độ cao 920 mét, Arthur's Pass là đèo cao nhất và chịu ảnh hưởng thời tiết nhiều nhất trong các chỗ băng qua núi cao chính. Đoạn Otira Gorge ở phía tây dốc đứng với một cầu cạn, và tuyết, băng và gió mạnh thường xuyên đóng nó vào mùa đông.",
-            "Hãy kiểm tra tình trạng NZTA trước khi đi, mang xích vào mùa đông, và coi một đợt đóng đường là lý do để đổi lộ trình thay vì chờ đợi. Các phương án Lewis Pass và Haast Pass đều là những đường vòng dài."
+            "Lake Pearson là khu đẹp nhất, có chim lặn trên mặt nước và không có thuyền máy. Klondyke Corner là khu rộng rãi, nằm trên bãi bồi ven sông, cách làng 8 km. Avalanche Creek ở ngay trong làng: tiện và có nhà vệ sinh xả nước, nhưng phần lớn là bãi đỗ xe, lại có tàu hỏa và xe tải chạy qua ban đêm.",
+            "Đặt chỗ trực tuyến, nhận đặt cho đêm cùng ngày đến 8 giờ tối. Đặt qua điện thoại hoặc trực tiếp tốn thêm $10. Vào thời điểm viết bài, DOC đã mở đặt chỗ đến ngày 30 tháng 6 năm 2027."
           ],
           "tips": [
-            "Đèo núi cao chính cao nhất ở 920 m",
-            "Otira Gorge dốc đứng với một cầu cạn",
-            "Mang xích vào mùa đông"
+            "Lake Pearson để ngắm cảnh",
+            "Klondyke Corner rộng rãi",
+            "Avalanche Creek có toilet xả nước"
+          ],
+          "table": {
+            "caption": "Phí DOC mỗi người mỗi đêm, xem ngày 28 tháng 12 năm 2026. Khoảng cách tính từ làng Arthur's Pass.",
+            "head": [
+              "Khu cắm trại",
+              "Người lớn",
+              "Trẻ em",
+              "Số chỗ",
+              "Khoảng cách"
+            ],
+            "rows": [
+              [
+                "Mistletoe Flats",
+                "$15",
+                "$7.50",
+                "10",
+                "Craigieburn"
+              ],
+              [
+                "Lake Pearson / Moana Rua",
+                "$15",
+                "$7.50",
+                "20",
+                "35 km"
+              ],
+              [
+                "Hawdon Shelter",
+                "$10",
+                "$5",
+                "30",
+                "24 km"
+              ],
+              [
+                "Andrews Shelter",
+                "Miễn phí",
+                "Miễn phí",
+                "20",
+                "Mount White Road"
+              ],
+              [
+                "Klondyke Corner",
+                "$15",
+                "$7.50",
+                "40",
+                "8 km"
+              ],
+              [
+                "Avalanche Creek",
+                "$18",
+                "$9",
+                "30",
+                "0 km"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Ngày 1: Castle Hill và Cave Stream",
+          "body": [
+            "Kura Tāwhiti, hay Castle Hill, là một bãi những tháp đá vôi mà bạn có thể thả bộ cả tiếng. Đây là nơi linh thiêng của người Ngāi Tahu, nên hãy ăn ở bãi đỗ xe và đừng giẫm lên cây cỏ. Bãi xe ở đó bắt đầu thu phí từ giữa tháng 1 năm 2027.",
+            "Ở Cave Stream, hãy đi đường vòng phía trên hang. Đi xuyên hang nghĩa là lội nước sâu, lạnh trong bóng tối, và đã có người chết ở đó. DOC cho biết các trận lũ gần đây khiến việc này khó hơn trước."
+          ],
+          "tips": [
+            "Cấm chó ở Castle Hill",
+            "Đi phía trên Cave Stream"
           ]
         },
         {
-          "heading": "Kea sẽ làm hỏng xe của bạn",
+          "heading": "Ngày 2: đi bộ từ làng",
           "body": [
-            "Kea ở Arthur's Pass và Otira thông minh, tò mò và phá hoại, và chúng sẽ bóc gioăng cao su, cần gạt mưa, giá nóc và mọi thứ mềm trên một chiếc xe đỗ. Đây không phải rủi ro nhỏ; đó là kết quả bình thường của việc để xe van không người trông ở các bãi đỗ.",
-            "Không bao giờ cho chúng ăn, vì đồ ăn của con người là thứ đã thu hút chúng đến bãi đỗ và đường nơi chúng bị chết. Hãy cất mọi thứ lỏng lẻo và dự kiến chúng mở được cả chiếc túi bạn tưởng đã an toàn."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Các đường đi bộ ngắn và dốc",
-          "body": [
-            "Devils Punchbowl Falls cả đi và về mất một giờ và chủ yếu là bậc thang. Avalanche Peak là một ngày núi cao nghiêm túc với độ trống trải thực sự và không có chỗ trú, và không nên thử khi thời tiết xấu hay thiếu đồ đạc phù hợp dù nó là đường mòn có biển báo từ ngôi làng.",
-            "Castle Hill, ở lối tiếp cận phía đông, là đường đi bộ dễ dàng qua các thành tạo đá vôi và hợp làm điểm nghỉ trên đường lái. Đây cũng là địa điểm quan trọng đối với Ngāi Tahu, vì vậy hãy ở trên đường mòn và đối xử với nó cho phù hợp."
+            "Thác Devils Punchbowl Falls cao 131 m. Đường mòn leo hơn 400 bậc xuyên rừng sồi đến một sàn ngắm, nơi bạn sẽ ướt sũng khi thác nhiều nước. Đừng lội qua Wardens Creek nếu nước đang chảy xiết.",
+            "Avalanche Peak là một ngày hoàn toàn khác: leo 1,100 m trên quãng 2.5 km lên đỉnh cao 1,833 m. Đã có người chết ở đây. Chỉ đi khi trời quang, xuất phát sớm và hỏi ý kiến trung tâm du khách."
           ],
           "tips": [
-            "Avalanche Peak là tuyến núi cao thực sự",
-            "Devils Punchbowl là một giờ leo bậc thang",
-            "Castle Hill là điểm dừng ven đường dễ dàng"
+            "Đi thác, trừ khi suối đang lũ",
+            "Avalanche Peak: chỉ khi trời quang"
           ]
         },
         {
-          "heading": "Dịch vụ trong làng ở mức tối thiểu",
+          "heading": "Phí đỗ xe, kẻ trộm và vẹt kea",
           "body": [
-            "Làng Arthur's Pass có một cửa hàng nhỏ, một quán cà phê và ít xăng, và không phải nơi để dựa vào cho việc tiếp tế đầy đủ. Hãy đổ xăng ở Springfield phía đông hoặc Kumara phía tây, và mang thức ăn cho chuyến băng qua.",
-            "<a data-guide=\"doc-campsites-new-zealand-guide\">Khu cắm trại DOC</a> gần ngôi làng đơn sơ và có thể rất lạnh, nằm ở độ cao ngay cả vào mùa hè. Hãy mang chăn gối ấm hơn những gì đồng bằng Canterbury gợi ý."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "TranzAlpine như một lựa chọn thay thế",
-          "body": [
-            "Tàu TranzAlpine đi theo gần như cùng hành lang giữa Christchurch và Greymouth và được đánh giá rộng rãi là một trong những hành trình đường sắt đẹp nhất ở bất cứ đâu. Nó hợp làm chuyến đi trong ngày khứ hồi từ Christchurch không cần xe, hoặc cách để thấy đèo trong thời tiết khiến việc lái xe khó chịu.",
-            "Nếu bạn lái xe, các điểm ngắm cảnh ở Otira Viaduct lookout và Bealey Valley cho bạn quy mô của đèo mà không cần đi bộ dài. Cả hai đều có chỗ đỗ xe và đều là nơi kea sẽ tò mò xem xét xe của bạn.",
-            "Đến từ phía đông, Castle Hill và Cave Stream Scenic Reserve ngắt quãng chuyến lái. Cave Stream là một đường đi bộ xuyên hang thực sự cần đèn pin, quần áo ấm và cẩn trọng với mực nước, và không nên thử sau mưa."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Nơi chia chuyến băng qua",
-          "body": [
-            "Làng Arthur's Pass là điểm dừng hiển nhiên nhưng nhỏ, lạnh và thường kín chỗ. Springfield ở phía đông và Kumara hay Hokitika ở phía tây đều có nhiều lựa chọn hơn và dịch vụ tốt hơn.",
-            "Nếu đèo đóng hoặc dự báo xấu, Lewis Pass ở phía bắc là chỗ băng qua thay thế và cũng là một chặng lái đẹp, với các suối nước nóng ở Maruia dọc đường."
+            "Từ ngày 14 tháng 12 năm 2026, bãi đỗ xe Devils Punchbowl thu $2.50 mỗi nửa giờ hoặc $20 một ngày, chỉ nhận thẻ. Mười phút đầu miễn phí và không được ngủ lại đó. Nếu cắm trại trong làng, hãy đi bộ đến đầu đường mòn.",
+            "DOC cảnh báo nạn đập phá xe lấy đồ ở bãi đỗ đầu đường mòn, nên hãy mang theo đồ quý giá. Vẹt kea sẽ rỉa gioăng cửa sổ, cần gạt nước và vải lều. Đừng cho chúng ăn, đóng kín mọi thứ và cất giày vào trong."
           ],
           "tips": [
-            "Làng nhỏ và thường kín chỗ",
-            "Lewis Pass là chỗ băng qua thay thế"
+            "Mang theo thẻ ngân hàng",
+            "Không để gì trên ghế",
+            "Tối cất giày vào trong"
+          ]
+        },
+        {
+          "heading": "Mùa đông, gió và chó",
+          "body": [
+            "Tuyết có thể làm đóng đèo trong khoảng từ tháng 5 đến tháng 10, và đường có thể yêu cầu xích lốp. Mùa nào cũng vậy, gió tây bắc mạnh khiến việc lái xe van cao qua Porters Pass rất vất vả. Hãy xem Journey Planner của NZTA trước khi rời từ bất cứ phía nào.",
+            "Vườn quốc gia cấm chó. Khu duy nhất trong danh sách này nhận chó là Mistletoe Flats, với điều kiện buộc dây. Lựa chọn tiếp theo là Goldsborough, gần Hokitika."
+          ],
+          "tips": [
+            "Mùa đông mang xích lốp",
+            "Có chó: chỉ Mistletoe Flats"
+          ]
+        },
+        {
+          "heading": "Lên kế hoạch qua đèo bằng KiwiCamping",
+          "body": [
+            "Khi còn sóng ở Springfield, hãy lưu hai trong sáu khu vào KiwiCamping. Bạn xem được phí, tiện nghi và dự báo của từng khu, và thông tin vẫn mở được <a data-guide=\"kiwicamping-offline-data-guide\">khi mất sóng</a>.",
+            "Nếu sắp có tuyết hoặc gió, hãy chuyển đêm thứ hai xuống Lake Pearson và hôm sau mới qua đèo. Ứng dụng dành cho iPhone."
+          ],
+          "tips": [
+            "Chọn chỗ ở Springfield",
+            "Sắp có gió thì đổi chỗ ngủ"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Cắm trại ở đâu tại Arthur's Pass?",
+          "Ở Avalanche Creek trong làng, ở Klondyke Corner cách 8 km về phía nam, hoặc xa hơn về phía đông tại Hawdon Shelter, Andrews Shelter, Lake Pearson và Mistletoe Flats. Cả sáu đều là khu cắm trại DOC."
+        ],
+        [
+          "Arthur's Pass có chỗ cắm trại miễn phí không?",
+          "Có. Andrews Shelter, trên Mount White Road, miễn phí và có 20 chỗ. Bạn không được ngủ ở bãi đỗ xe của các đường đi bộ trong làng."
+        ],
+        [
+          "Lái campervan qua Arthur's Pass có khó không?",
+          "Trời khô thì không. Đường trải nhựa suốt tuyến, có đoạn dốc đứng ở phía Otira. Nếu có tuyết hoặc gió mạnh, hãy đợi một ngày."
+        ],
+        [
+          "Lái qua Arthur's Pass mất bao lâu?",
+          "Christchurch đến Hokitika khoảng 250 km, bốn tiếng không dừng nghỉ. Christchurch đến làng khoảng hai tiếng."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 28 tháng 12 năm 2026)"
+        },
+        {
+          "label": "DOC: Arthur's Pass National Park"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "DOC: Kura Tāwhiti (Castle Hill)"
+        },
+        {
+          "label": "DOC: Cave Stream Scenic Reserve"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "banks-peninsula-camping-weekend": {
@@ -2488,99 +2992,297 @@
       "priceTable": null
     },
     "south-island-two-week-road-trip": {
-      "title": "Chuyến đi cắm trại đường bộ South Island: vòng 14 ngày thực tế",
-      "description": "Một lộ trình hai tuần bảo vệ thời gian cho núi, bờ biển và Fiordland thay vì gom các thị trấn.",
-      "region": "South Island",
-      "imageAlt": "Con đường núi cao ở South Island và chiếc campervan",
-      "intro": "Mười bốn ngày đủ cho một vòng Te Waipounamu đáng nhớ khi lịch trình chấp nhận các giới hạn. Phiên bản này chọn Mackenzie Country, Wānaka, Fiordland và West Coast, với hai đêm linh hoạt cho thời tiết.",
+      "title": "Road trip Đảo Nam: lịch trình cắm trại 14 ngày 2027",
+      "description": "Vòng Đảo Nam 14 ngày từ Christchurch: Tekapo, Aoraki, Wānaka, Milford Sound, sông băng, Arthur's Pass, kèm giờ lái, chỗ cắm trại và khoảng $685 phí chỗ.",
+      "region": "Đảo Nam",
+      "imageAlt": "Đường núi và campervan ở Đảo Nam",
+      "intro": "Vòng này đi và về đều ở Christchurch, dài khoảng 2,030 km và vượt dãy Southern Alps hai lần qua hai con đèo khác nhau. Tổng cộng khoảng 30 giờ lái trong 14 ngày, tức trung bình hơn hai tiếng mỗi ngày. Mười ba đêm cắm trại cho hai người ở các điểm dưới đây tốn khoảng $685.",
       "sections": [
         {
-          "heading": "Christchurch đến Fiordland",
+          "heading": "Cả vòng, từng ngày một",
           "body": [
-            "Hãy cho Tekapo hoặc Aoraki hai đêm, rồi đi qua Wānaka đến Te Anau mà không ép cả những đường đi bộ dài lẫn chặng lái dài vào cùng một ngày. Queenstown có thể là điểm tiếp tế hoặc một đêm, không phải nghĩa vụ.",
-            "Hãy đặt những đêm khó thay thế trước: các hoạt động ở Milford, điểm DOC cao điểm và bất kỳ lần ở nào trong kỳ nghỉ lễ. Hãy để các điểm cắm trại thị trấn thông thường linh hoạt quanh chúng."
+            "Có hai ngày gần như không phải lái, một ở Wānaka và một ở vùng sông băng. Hãy coi đó là ngày dự phòng: khi đèo đóng hay chuyến du thuyền bị hủy, hai ngày này bù vào và phần còn lại của kế hoạch không bị ảnh hưởng.",
+            "Những ngày lái nhiều là ngày 6, 7, 9 và 13. DOC khuyên tính 2.5 giờ mỗi chiều cho Milford Road, dù bản đồ báo ít hơn."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Lái ô tô không dừng nghỉ, theo định tuyến OSRM trên dữ liệu OpenStreetMap tính ngày 28 tháng 12 năm 2026, đã làm tròn. Đi campervan thì nên tính thêm giờ.",
+            "head": [
+              "Ngày",
+              "Lộ trình",
+              "Quãng đường",
+              "Giờ lái"
+            ],
+            "rows": [
+              [
+                "1",
+                "Christchurch, Lake Tekapo",
+                "226 km",
+                "3 giờ"
+              ],
+              [
+                "2",
+                "Lake Tekapo, Aoraki / Mount Cook",
+                "104 km",
+                "1 giờ 20 phút"
+              ],
+              [
+                "3",
+                "Hooker Valley Track, Twizel",
+                "65 km",
+                "50 phút"
+              ],
+              [
+                "4",
+                "Twizel, Lindis Pass, Wānaka",
+                "144 km",
+                "1 giờ 55 phút"
+              ],
+              [
+                "5",
+                "Wānaka",
+                "0 km",
+                "0 phút"
+              ],
+              [
+                "6",
+                "Wānaka, Te Anau",
+                "226 km",
+                "3 giờ 15 phút"
+              ],
+              [
+                "7",
+                "Te Anau, Milford Sound, Te Anau",
+                "235 km",
+                "5 giờ"
+              ],
+              [
+                "8",
+                "Te Anau, Queenstown",
+                "171 km",
+                "2 giờ 15 phút"
+              ],
+              [
+                "9",
+                "Queenstown, Haast Pass, Pleasant Flat",
+                "165 km",
+                "2 giờ 30 phút"
+              ],
+              [
+                "10",
+                "Pleasant Flat, Haast, Franz Josef",
+                "190 km",
+                "2 giờ 35 phút"
+              ],
+              [
+                "11",
+                "Franz Josef",
+                "0 km",
+                "0 phút"
+              ],
+              [
+                "12",
+                "Franz Josef, Hokitika",
+                "134 km",
+                "1 giờ 45 phút"
+              ],
+              [
+                "13",
+                "Hokitika, Punakaiki, Arthur's Pass",
+                "224 km",
+                "3 giờ 10 phút"
+              ],
+              [
+                "14",
+                "Arthur's Pass, Christchurch",
+                "148 km",
+                "2 giờ 5 phút"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Về phía bắc theo West Coast",
+          "heading": "Mười ba đêm và chi phí",
           "body": [
-            "Hãy băng qua Haast Pass chỉ sau khi kiểm tra đường và dự báo. Vùng sông băng cần ít nhất hai đêm nếu một chuyến bay hay đường đi bộ lớn quan trọng, vì mây và mưa thường sắp xếp lại kế hoạch.",
-            "Hokitika hoặc Greymouth cung cấp điểm đặt lại trước Punakaiki và chặng quay về qua núi. Hãy dùng giặt giũ, xăng và <a data-guide=\"food-fuel-resupply-new-zealand-road-trip\">thực phẩm</a> một cách có chủ đích thay vì mất thời gian cho những việc vặt nhỏ mỗi ngày."
+            "Sự pha trộn này là có chủ ý: khu cắm trại DOC ở những nơi đi là để ngắm cảnh, còn cứ vài đêm lại nghỉ ở <a data-guide=\"holiday-parks-new-zealand-guide\">công viên nghỉ dưỡng</a> để có điện, tắm và giặt đồ. Giá ở công viên nghỉ dưỡng tăng vào dịp Giáng sinh và Phục sinh, nên hãy coi các giá này là giá một đêm hè bình thường.",
+            "Muốn tiết kiệm, hãy thay Twizel bằng Lake Poaka miễn phí của DOC và thay một đêm ở Te Anau bằng Henry Creek giá $36. Tổng chi phí còn khoảng $585."
           ],
-          "tips": []
+          "tips": [],
+          "table": {
+            "caption": "Giá một đêm cho hai người lớn. Công viên nghỉ dưỡng: giá chỗ có điện thấp nhất trên trang đặt chỗ cho tháng 1 hoặc tháng 2 năm 2027, xem vào tháng 12 năm 2026. DOC: phí người lớn, xem ngày 28 tháng 12 năm 2026.",
+            "head": [
+              "Đêm",
+              "Khu cắm",
+              "Loại",
+              "Giá mỗi đêm"
+            ],
+            "rows": [
+              [
+                "1",
+                "Lakes Edge, Tekapo",
+                "Công viên nghỉ dưỡng",
+                "$76"
+              ],
+              [
+                "2",
+                "White Horse Hill, Aoraki",
+                "DOC",
+                "$40"
+              ],
+              [
+                "3",
+                "Twizel Holiday Park",
+                "Công viên nghỉ dưỡng",
+                "$60"
+              ],
+              [
+                "4 và 5",
+                "Outlet Camp, Wānaka",
+                "Công viên nghỉ dưỡng",
+                "$50"
+              ],
+              [
+                "6 và 7",
+                "Te Anau Lakeview",
+                "Công viên nghỉ dưỡng",
+                "$75"
+              ],
+              [
+                "8",
+                "Creeksyde, Queenstown",
+                "Công viên nghỉ dưỡng",
+                "$85"
+              ],
+              [
+                "9",
+                "Pleasant Flat, Haast",
+                "DOC",
+                "$30"
+              ],
+              [
+                "10 và 11",
+                "Otto/MacDonalds, Franz Josef",
+                "DOC",
+                "$36"
+              ],
+              [
+                "12",
+                "Lake Māhinapua, Hokitika",
+                "DOC",
+                "$36"
+              ],
+              [
+                "13",
+                "Avalanche Creek, Arthur's Pass",
+                "DOC",
+                "$36"
+              ]
+            ]
+          }
         },
         {
-          "heading": "Quay về qua Arthur's Pass",
+          "heading": "Đặt trước bốn chỗ này, còn lại cứ để linh hoạt",
           "body": [
-            "Hãy băng qua Arthur's Pass vào ban ngày với <a data-guide=\"winter-driving-new-zealand-campervan\">xích chống trượt</a> khi được yêu cầu và sự chú ý của tài xế còn tươi. Nếu đèo đóng, hãy chấp nhận sự chậm trễ thay vì kéo dài ngày cuối thành một đường vòng không an toàn.",
-            "Hãy giữ đêm cuối gần Christchurch để dọn dẹp, đổ xăng và bàn giao xe thuê. Khoảng đệm dư cũng bảo vệ chuyến đi khi thời tiết làm dịch chuyển một đoạn trước đó."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Một vòng tốt hơn một đường thẳng",
-          "body": [
-            "Mười bốn ngày đủ cho một vòng South Island thực sự nếu bạn cưỡng lại việc thêm <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, Catlins và Marlborough lên trên. Một vòng khả thi là Christchurch, Tekapo, Aoraki, Wānaka, Queenstown, Te Anau, quay lên West Coast và qua Arthur's Pass.",
-            "Hình dạng đó tránh phải quay lại, băng qua dãy Alps hai lần bằng hai đèo khác nhau, và để bạn kết thúc gần nơi bạn bắt đầu. Thêm một vùng thứ hai thường nghĩa là bớt hai đêm từ những nơi bạn đến vì chúng."
+            "White Horse Hill kín chỗ gần như quanh năm và bắt buộc đặt trước. Otto/MacDonalds cũng vậy, vì chỉ có 20 chỗ. Đặt thêm chuyến du thuyền Milford, và nếu đi vào tháng 1 thì cả các đêm ở Te Anau.",
+            "Ngoài kỳ nghỉ của học sinh, mọi thứ còn lại có thể đợi đến trước vài ngày. Để ngỏ những đêm đó thì bạn mới đổi được một ngày mưa lấy một ngày nắng."
           ],
           "tips": [
-            "Đi vòng thay vì đi và quay lại",
-            "Băng qua dãy Alps bằng hai đèo khác nhau",
-            "Thêm vùng làm bạn mất đêm"
+            "White Horse Hill",
+            "Otto/MacDonalds",
+            "Du thuyền Milford",
+            "Te Anau vào tháng 1"
           ]
         },
         {
-          "heading": "Đặt ba thứ hết chỗ",
+          "heading": "Ngày 1 đến 5: phía khô ráo",
           "body": [
-            "Các chuyến du thuyền Milford, chỗ ở Aoraki và bất kỳ Great Walk nào là những thứ sẽ không còn muộn. Mọi thứ khác trên vòng này có thể được sắp xếp trước vài ngày trong phần lớn thời gian của năm.",
-            "Hãy đặt ba thứ đó trước và xây dựng việc lái xe quanh chúng. Cố nhét một chuyến du thuyền Milford vào một lộ trình được lên kế hoạch mà không có nó thường nghĩa là một ngày lái xe khó chịu ở một đầu."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Thời tiết sẽ làm thay đổi kế hoạch ít nhất một lần",
-          "body": [
-            "Trong hai tuần ở South Island, bạn nên chờ đợi ít nhất một ngày mà đèo bị đóng, chuyến du thuyền bị hủy hoặc đường đi bộ không an toàn. Đó là chuyện bình thường chứ không phải xui xẻo, và một lịch trình không có độ chùng biến nó thành khủng hoảng.",
-            "Hãy đưa vào hai ngày linh hoạt và giữ một phương án khi trời xấu cho mỗi vùng. Te Papa không phải lựa chọn ở đây, nhưng một hồ nước nóng, một bảo tàng, một nhà máy bia hay đơn giản là một buổi sáng chậm hơn thì đều được."
+            "Tekapo là nơi ngắm sao, nên hãy đến sớm và nghỉ ngơi. Ở Aoraki, hãy đi Hooker Valley Track trước chín giờ sáng hoặc sau bốn giờ chiều: cả đi lẫn về khoảng 10 km, mất ba tiếng, có cầu treo mới dài 189 m mở từ tháng 7 năm 2026. Ai cắm trại ở White Horse Hill thì không phải trả phí đỗ xe $25 một ngày.",
+            "Đường qua Lindis Pass đến Wānaka lên cao nhất 971 m, mùa hè đi rất dễ. Ngày rảnh thì leo Roys Peak, chơi ở hồ hoặc giặt đồ."
           ],
           "tips": [
-            "Chuẩn bị ít nhất một ngày bị gián đoạn",
-            "Giữ hai ngày linh hoạt trong kế hoạch",
-            "Có một phương án khi trời xấu cho mỗi vùng"
+            "Đi Hooker Valley sớm hoặc muộn",
+            "Đổ xăng ở Twizel, đừng đợi Aoraki"
           ]
         },
         {
-          "heading": "Khoảng cách giữa xăng và đồ ăn",
+          "heading": "Ngày 6 đến 8: Fiordland",
           "body": [
-            "South Island có những đoạn dài không có dịch vụ, đặc biệt ở West Coast, qua Fiordland và trên các đèo. Hãy coi Twizel, Wānaka, Te Anau, Hokitika và Greymouth là các điểm tiếp tế của bạn và đổ đầy khi đi qua thay vì khi cần.",
-            "Sóng biến mất nhiều giờ liền ở một số chặng này. Hãy tải lộ trình, nói cho ai đó kế hoạch của bạn và đừng trông cậy vào việc gọi trước về một đặt chỗ."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Những gì nên bỏ ra",
-          "body": [
-            "Hai tuần không thoải mái bao gồm <a data-guide=\"rakiura-stewart-island-camping-guide\">Stewart Island</a>, Catlins, Marlborough và Nelson lên trên vòng chính. Mỗi nơi thêm hai đến ba ngày nếu làm đúng, và thêm một nơi thường nghĩa là bớt một đêm từ Aoraki hay Fiordland, là một sự đánh đổi tồi.",
-            "Điều hối tiếc phổ biến nhất là nén West Coast. Đó là đoạn có khoảng cách xa nhất giữa các dịch vụ, nhiều gián đoạn thời tiết nhất và phong cảnh mà mọi người nhớ, và nó không đáng được đi vội trong một ngày rưỡi.",
-            "Nếu bạn buộc phải cắt gì đó khỏi vòng tiêu chuẩn, Queenstown là nơi dễ rút ngắn nhất. Nó có chỗ ở đắt nhất, đông đúc nhất và ít điều độc đáo nhất so với Wānaka và Te Anau gần đó."
-          ],
-          "tips": []
-        },
-        {
-          "heading": "Bắt đầu và kết thúc ở đâu",
-          "body": [
-            "Christchurch và Queenstown là hai điểm vào chính và cả hai đều dùng được. Bắt đầu ở Christchurch và kết thúc ở Queenstown tránh phải quay lại, trong khi một vòng khứ hồi từ Christchurch tránh phí trả xe khác điểm.",
-            "Các chuyến bay ở Queenstown bị ảnh hưởng thời tiết nhiều hơn Christchurch, vì vậy nếu lịch khởi hành của bạn chặt, kết thúc ở Christchurch là lựa chọn ít rủi ro hơn."
+            "Giữa Te Anau và Milford Sound không có trạm xăng. Hãy xuất phát trước tám giờ với bình đầy, để việc dừng ngắm cảnh cho lượt về thay vì lượt đi, và đặt du thuyền sau 11 giờ sáng cho thong thả.",
+            "Mưa không làm hỏng Milford, mưa chỉ làm thác nước đổ xuống. Thứ khiến đường đóng là sạt lở và nguy cơ lở tuyết, nên hãy kiểm tra trước bữa sáng. Bãi đỗ xe Deepwater Basin của DOC thu $3.50 nửa giờ hoặc $35 một ngày."
           ],
           "tips": [
-            "Các chuyến bay ở Queenstown bị chuyển hướng thường hơn",
-            "Cân nhắc phí trả xe khác điểm với việc quay lại"
+            "Đầy bình ở Te Anau",
+            "Lượt về mới dừng ngắm"
+          ]
+        },
+        {
+          "heading": "Ngày 9 đến 14: phía mưa và đường về",
+          "body": [
+            "Qua Haast Pass, chỉ một tiếng là bạn đã xuống giữa rừng mưa. Hãy dành cả hai đêm cho vùng sông băng, vì chuyến bay hay bị hủy. Sau đó đi lên phía bắc qua Punakaiki, nơi các lỗ phun hoạt động khi triều cao, rồi rẽ vào đất liền về Arthur's Pass.",
+            "Ngủ đêm ở Avalanche Creek trong làng và đi bộ đến thác Devils Punchbowl Falls cao 131 m trước khi lái hai tiếng cuối về Christchurch. Vẹt kea hay gặm cao su và túi, nên đừng để gì bên ngoài."
+          ],
+          "tips": [
+            "Hai đêm ở vùng sông băng",
+            "Punakaiki lúc triều cao",
+            "Giấu giày kẻo vẹt kea phá"
+          ]
+        },
+        {
+          "heading": "Lên kế hoạch cả vòng bằng KiwiCamping",
+          "body": [
+            "Cho mười ba đêm vào một chuyến đi trong KiwiCamping, ứng dụng sẽ cộng quãng đường và hiện thời tiết ở từng điểm dừng. Bạn dời một đêm thì khoảng cách cũng cập nhật theo.",
+            "Với mỗi khu cắm trại, hãy lưu thêm một lựa chọn thứ hai cách đó không quá nửa giờ, phòng tối hôm ấy chỗ đầu đã kín. Thông tin địa điểm vẫn mở được khi không có sóng. Ứng dụng dành cho iPhone."
+          ],
+          "tips": [
+            "Mỗi đêm một chỗ dự phòng",
+            "Xem dự báo trước hai ngày"
           ]
         }
       ],
-      "faq": [],
-      "sources": [],
+      "faq": [
+        [
+          "Hai tuần có đủ cho Đảo Nam không?",
+          "Đủ, nếu đi một vòng. Mười bốn ngày đi được Tekapo, Aoraki, Wānaka, Milford Sound, sông băng và Arthur's Pass, còn dư hai ngày dự phòng. Nelson, Kaikōura và Catlins nên để chuyến khác."
+        ],
+        [
+          "Road trip Đảo Nam dài bao nhiêu kilômét?",
+          "Vòng này dài khoảng 2,030 km, lái 30 giờ. Với mức 12 lít mỗi 100 km, một chiếc campervan tốn khoảng 245 lít nhiên liệu."
+        ],
+        [
+          "Cắm trại quanh Đảo Nam hai tuần tốn bao nhiêu?",
+          "Khoảng $685 cho hai người lớn trong 13 đêm, gồm sáu đêm ở khu cắm trại DOC và bảy đêm ở công viên nghỉ dưỡng. Đây là giá các đêm hè bình thường đầu năm 2027."
+        ],
+        [
+          "Nên lái quanh Đảo Nam theo chiều nào?",
+          "Chiều nào cũng được. Đi Aoraki trước thì bạn gặp thời tiết ổn định và đường dễ trong lúc còn đang làm quen với xe, và để West Coast đến cuối chuyến."
+        ]
+      ],
+      "sources": [
+        {
+          "label": "Định tuyến OSRM trên dữ liệu OpenStreetMap (tính ngày 28 tháng 12 năm 2026)"
+        },
+        {
+          "label": "DOC: Aoraki / Mount Cook National Park"
+        },
+        {
+          "label": "DOC: Milford Road journey tips"
+        },
+        {
+          "label": "DOC: Devils Punchbowl Walking Track"
+        },
+        {
+          "label": "Twizel Holiday Park"
+        },
+        {
+          "label": "Te Anau Lakeview Holiday Park"
+        },
+        {
+          "label": "Queenstown Holiday Park Creeksyde"
+        },
+        {
+          "label": "NZTA Waka Kotahi: Journey Planner"
+        }
+      ],
       "priceTable": null
     },
     "new-zealand-three-week-campervan-route": {

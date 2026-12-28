@@ -28,6 +28,27 @@ the new guide. The list is `lib/merged-guides.json`.
 still in the repo, so the guide is back with the next build. The sections that moved stay in the other
 guide until they are removed there too.
 
+## Rewritten guides
+
+Five weak guides that Google already showed but ranked low were rewritten on 28 December 2026, in English
+and all 28 languages. Each is now a plan or checklist with checked prices, driving times and sources, and
+has a new title (docs/growth/changelog.csv). Facts and pages: `docs/growth/seasonal/<slug>-facts.md`.
+
+| Guide | What it is now |
+|---|---|
+| west-coast-south-island-road-trip | Seven days, Westport to Wānaka |
+| south-island-two-week-road-trip | Fourteen days, loop from Christchurch |
+| bay-of-islands-camping-week | Seven days from Paihia to Kerikeri |
+| arthurs-pass-camping-route | Three days, the six DOC campsites |
+| christchurch-tekapo-aoraki-road-trip | Five days to Tekapo and Aoraki |
+
+Another 12 weak English guides have not been rewritten yet. They are guides from August without sources and with
+general text. Start with the ones Google shows most.
+
+46 translations of these five guides are still in `lib/hidden-translations.json`, although their text is new.
+They stay hidden so that the reading on 8 February 2027 compares like with like. Bring them back then if
+the English guides have gained impressions.
+
 ## Hidden translations
 
 2,308 of the 7,784 live translated guides are `noindex`: still live for readers and in the language
