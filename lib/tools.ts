@@ -7,6 +7,7 @@ import { SITE_URL, articles, sitePath } from "./site";
 import { hrefFor } from "./routes";
 import { guidePageKey } from "./routes/guides";
 import { exchangeRateDate, nzdRates } from "./currency";
+import { fuelPrices } from "./fuel-prices";
 
 /**
  * The road trip calculators: one page per tool under /tools/<slug>/, plus the /tools/ index.
@@ -105,13 +106,7 @@ export function formatMoney(value: number, currency: string, tag: string, digits
 }
 const currencyDigits = (currency: string) => currency === "JPY" || currency === "KRW" ? 0 : 2;
 
-/**
- * MBIE's national average board prices (NZD a litre, provisional) for its latest week, and the road
- * user charge for a light diesel vehicle (RUC type 1, up to 3,500 kg, Road User Charges (Rates)
- * Regulations 2015, Schedule 1). Update the figures and the date together; every page that quotes
- * them (intro, table, FAQ, worked example) reads them from here, so no translation changes.
- */
-export const fuelPrices = { week: "2026-12-11", regular: 2.95, premium: 3.14, diesel: 2.73, rucPer1000: 76 } as const;
+export { fuelPrices };
 
 /**
  * The English fuel calculator's search snippet, with this week's prices filled in from `fuelPrices`.
